@@ -1,0 +1,333 @@
+{
+  "id": "Z2in17",
+  "titolo": "Much, many, a lot of, few, little, enough, too",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "«How much money have you got?» «Not much.» «How many friends have you got?» «Quite a few.» In inglese si conta in due modi: ciò che si può contare (amici, libri) e ciò che non si può contare (denaro, acqua, tempo). Quale quantificatore usi dipende da questo.",
+    "goals": [
+      "Distinguere nomi numerabili e non numerabili",
+      "Usare much, many, a lot of, lots of",
+      "Usare few, a few, little, a little",
+      "Usare enough e too"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I nomi <b>numerabili</b> si possono contare (<i>book, apple, student</i>, plurale <i>books</i>). I <b>non numerabili</b> no (<i>water, money, time, advice, information, homework, news</i>): niente plurale, niente <i>a/an</i>, il verbo è singolare. Attenzione ai falsi amici: <i>information, advice, news, luggage, furniture</i> sono non numerabili anche se in italiano sono plurali o numerabili.",
+      "esempio_svolto": [
+        "Scegli numerabile o non numerabile",
+        "Parola: «information».",
+        "Si può dire «an information»? No: non numerabile.",
+        "Frase: I need some information.",
+        "Per contare: a piece of information."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "She gave me a useful advice.",
+          "She gave me useful advices.",
+          "She gave me an useful advices.",
+          "She gave me a useful piece of advice."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Advice è non numerabile: a piece of advice."
+      },
+      "perche": "Per contare un non numerabile si usa un'unità: <i>a glass of water, a piece of advice, a bit of news, two pieces of luggage</i>. Il nome resta singolare.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Much</b> e <b>many</b> = «molto». <b>Many</b> con i <b>numerabili</b>: <i>many books, many students.</i> <b>Much</b> con i <b>non numerabili</b>: <i>much money, much time.</i> Si usano soprattutto nelle <b>negative</b> e nelle <b>domande</b>: <i>I don't have much time. How many people came?</i> Nelle <b>affermative</b> si preferisce <b>a lot of / lots of</b>, che vale per tutti e due: <i>I have a lot of books. We have lots of time.</i>",
+      "esempio_svolto": [
+        "Scegli il quantificatore",
+        "Frase: «How ___ homework have you got?»",
+        "Homework è non numerabile: much.",
+        "Frase: How much homework have you got?",
+        "Con gli amici: How many friends have you got?"
+      ],
+      "prova": {
+        "domanda": "Completa: «We don't have ___ time.»",
+        "opzioni": [
+          "much",
+          "many",
+          "a few",
+          "a number"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Time è non numerabile, frase negativa: much."
+      },
+      "perche": "A lot of è il più sicuro. Se dubiti tra much e many, usa a lot of nelle affermative e controlla nelle negative e nelle domande.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Few, a few, little, a little</b>. <b>A few</b> (numerabili) e <b>a little</b> (non numerabili) = <i>qualche, un po'</i>: senso positivo. <b>Few</b> e <b>little</b> senza <i>a</i> = <i>pochi, quasi niente</i>: senso negativo. <i>I have a few friends here</i> (ne ho qualcuno, va bene). <i>I have few friends here</i> (ne ho pochissimi, mi dispiace). <i>There is a little milk</i> (c'è ancora un po'). <i>There is little milk</i> (quasi niente).",
+      "esempio_svolto": [
+        "Scegli il senso",
+        "Frase: «I have a little money, so I can buy a sandwich.»",
+        "A little = un po', abbastanza per un panino.",
+        "Se dico «I have little money», è un problema.",
+        "Controllo: il verbo della seconda parte decide il senso."
+      ],
+      "prova": {
+        "domanda": "Quale frase dice che c'è abbastanza tempo?",
+        "opzioni": [
+          "We have a little time. Let's hurry.",
+          "We have little time. Let's relax.",
+          "We have few time. Let's stay.",
+          "We have a few time. Let's go."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A little = un po', sufficiente. Little e few senza a sono negativi; few vuole i numerabili, time è non numerabile."
+      },
+      "perche": "Il piccolo <i>a</i> cambia il senso da negativo a positivo: <i>few</i> è un problema, <i>a few</i> è sufficiente. Lo stesso per little e a little.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Enough</b> = abbastanza. Prima del nome: <i>enough money, enough chairs</i>. <b>Dopo</b> aggettivo o avverbio: <i>old enough, fast enough</i>. <b>Too</b> = troppo, in senso negativo, con aggettivi e avverbi: <i>too hot, too fast</i>. <b>Too much / too many</b> con i nomi: <i>too much noise, too many cars</i>. Differenza: <i>very hot</i> è un fatto, <i>too hot</i> è un problema.",
+      "esempio_svolto": [
+        "Scegli la posizione",
+        "Frase: «He isn't (old) ___ to drive.»",
+        "Aggettivo: old enough.",
+        "Frase: He isn't old enough to drive.",
+        "Con un nome: We don't have enough money."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "The soup is too hot to eat.",
+          "The soup is enough hot to eat.",
+          "The soup is hot too to eat.",
+          "The soup too is hot to eat."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Too prima dell'aggettivo."
+      },
+      "perche": "Enough è come «abbastanza», too come «troppo»: il primo è sufficiente, il secondo è un problema. Si usano spesso con <i>to + infinito</i>: <i>too tired to walk, old enough to drive</i>.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errori frequenti</b>. 1) <i>Many</i> con un non numerabile: <i>many money</i> è sbagliato, serve <i>much money</i>. 2) <i>Few</i> con un non numerabile: <i>few water</i> è sbagliato, serve <i>little water</i>. 3) <i>Too</i> al posto di very: <i>I'm too happy</i> suona strano, meglio <i>very happy</i>. 4) <i>Enough</i> prima dell'aggettivo: <i>enough tall</i> è sbagliato. 5) <i>Much</i> in una frase affermativa: meglio <i>a lot of</i>.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «I have too many homework.»",
+        "Homework è non numerabile: too much.",
+        "Frase corretta: I have too much homework.",
+        "Altro: «She is enough old» diventa «She is old enough»."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "We haven't got much milk, only a little.",
+          "We haven't got many milk, only a few.",
+          "We haven't got much milk, only a few.",
+          "We haven't got many milk, only a little."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Milk è non numerabile: much e a little."
+      },
+      "perche": "Controlla sempre il nome: numerabile o no? Poi scegli. Con questa sola domanda risolvi tre errori su quattro."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale nome è non numerabile?",
+      "opzioni": [
+        "restaurant",
+        "strawberry",
+        "classroom",
+        "information"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "information",
+      "spiegazione": "Information non si conta e non ha plurale."
+    },
+    {
+      "domanda": "Completa: «How ___ people were at the party?»",
+      "opzioni": [
+        "a little",
+        "lot",
+        "many",
+        "much"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "many",
+      "spiegazione": "People è numerabile plurale: many."
+    },
+    {
+      "domanda": "Completa: «I don't have ___ money.»",
+      "opzioni": [
+        "a few",
+        "few",
+        "much",
+        "many"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "much",
+      "spiegazione": "Money è non numerabile: much nella negativa."
+    },
+    {
+      "domanda": "Quale frase dice che ha pochissimi amici?",
+      "opzioni": [
+        "I have a few friends.",
+        "I have a little friends.",
+        "I have many friends.",
+        "I have few friends."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "I have few friends.",
+      "spiegazione": "Few senza a ha senso negativo."
+    },
+    {
+      "domanda": "Completa: «She isn't tall ___ to reach the shelf.»",
+      "opzioni": [
+        "too much",
+        "very much",
+        "a lot",
+        "enough"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "enough",
+      "spiegazione": "Enough segue l'aggettivo."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "There are too much cars in the city.",
+        "There are too many car in the city.",
+        "There is too many cars in the city.",
+        "There are too many cars in the city."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "There are too many cars in the city.",
+      "spiegazione": "Cars è numerabile: too many."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "I have two pieces of luggage.",
+        "I have too much luggage.",
+        "I have many luggage.",
+        "I have a lot of luggage."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I have many luggage.",
+      "spiegazione": "Luggage è non numerabile: non vuole many."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in17-a",
+      "type": "completa",
+      "lez": "Z2in17",
+      "liv": "base",
+      "titolo": "Much o many",
+      "q": "Completa con much, many o a lot of.",
+      "lingua": "en",
+      "righe": [
+        "How {{t:many}} brothers have you got?",
+        "How {{t:much}} money do you need?",
+        "We don't have {{t:much}} time.",
+        "There are {{t:many|a lot of}} people here today."
+      ],
+      "hint": [
+        "Many con i numerabili, much con i non numerabili."
+      ],
+      "svolto": [
+        "Brothers è numerabile: many.",
+        "Money è non numerabile: much.",
+        "Time è non numerabile, negativa: much.",
+        "People è numerabile: many o a lot of."
+      ]
+    },
+    {
+      "id": "esz2in17-b",
+      "type": "completa",
+      "lez": "Z2in17",
+      "liv": "medio",
+      "titolo": "Few, little, enough, too",
+      "q": "Completa con few, a few, little, a little, enough o too.",
+      "lingua": "en",
+      "righe": [
+        "I have {{t:a few}} friends here, so I'm not alone.",
+        "There is {{t:little}} milk left: we have to buy more.",
+        "He is not old {{t:enough}} to drive.",
+        "It's {{t:too}} hot to play outside.",
+        "Can I have {{t:a little}} sugar in my tea, please?"
+      ],
+      "hint": [
+        "A few / a little = un po' (positivo). Few / little = pochi (negativo)."
+      ],
+      "svolto": [
+        "A few: qualche amico.",
+        "Little: quasi niente latte.",
+        "Enough dopo l'aggettivo.",
+        "Too prima dell'aggettivo.",
+        "A little + non numerabile."
+      ]
+    },
+    {
+      "id": "esz2in17-c",
+      "type": "problema",
+      "lez": "Z2in17",
+      "liv": "verifica",
+      "titolo": "Quantità e correzioni",
+      "q": "Scegli la risposta giusta.",
+      "lingua": "en",
+      "min": 6,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale nome è non numerabile?",
+          "o": [
+            "restaurant",
+            "advice",
+            "student",
+            "apple"
+          ],
+          "a": 1,
+          "svolto": [
+            "Advice non si conta: a piece of advice."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "I have too much homework.",
+            "I have too many homework.",
+            "I have too a lot homework.",
+            "I have many too homework."
+          ],
+          "a": 0,
+          "svolto": [
+            "Homework è non numerabile: too much."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "She is old enough to vote.",
+            "She is enough old to vote.",
+            "She is too old enough to vote.",
+            "She is very enough old to vote."
+          ],
+          "a": 0,
+          "svolto": [
+            "Enough segue l'aggettivo."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «How ___ people came to the party?»",
+          "sol": [
+            "many"
+          ],
+          "svolto": [
+            "People è numerabile: many."
+          ]
+        }
+      ]
+    }
+  ]
+}

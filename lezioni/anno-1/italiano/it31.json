@@ -1,0 +1,144 @@
+{
+  "id": "it31",
+  "titolo": "Soggetto, predicato e complemento oggetto",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "L'analisi logica serve a capire la struttura di una frase: chi fa, che cosa fa, a chi. È un metodo per smontare e rimontare frasi lunghe e per non sbagliare le virgole.",
+    "goals": [
+      "Trovare soggetto e predicato",
+      "Distinguere predicato verbale e nominale",
+      "Riconoscere il complemento oggetto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>frase minima</b> è formata da <b>soggetto</b> (chi compie o subisce l'azione) e <b>predicato</b> (che cosa si dice del soggetto). Per trovare il soggetto: domanda <b>\"chi è che?\"</b>. Può essere sottinteso (<b>Mangiamo</b> = noi mangiamo). Il <b>predicato verbale</b> è un verbo con significato proprio (<b>Marco legge</b>); il <b>predicato nominale</b> è essere + nome o aggettivo (<b>Marco è stanco</b>).",
+      "spiegazioni_alternative": [
+        "Per trovare il predicato cerca il verbo. Per il soggetto domanda al verbo: \"Chi legge?\" → Marco."
+      ],
+      "esempio_svolto": [
+        "\"Il cielo è sereno\"",
+        "<b>Soggetto</b>: il cielo. <b>Predicato nominale</b>: è sereno (copula + nome del predicato)."
+      ],
+      "prova": {
+        "domanda": "In \"Gli studenti studiano\" il soggetto è…",
+        "opzioni": [
+          "Gli studenti",
+          "studiano",
+          "Gli",
+          "non c'è"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Chi studia?"
+      },
+      "perche": "Se la frase è passiva il soggetto subisce l'azione: \"La mela è mangiata da Luca\": soggetto = la mela."
+    },
+    {
+      "testo": "Il <b>complemento oggetto</b> (o diretto) completa un verbo transitivo senza preposizione: <b>Luca mangia una mela</b>. Si individua con la domanda <b>\"chi? che cosa?\"</b> posta al verbo. Con le forme deboli del pronome (lo, la, li, le) si riconosce subito: <b>La vedo</b> (= vedo Marta).",
+      "spiegazioni_alternative": [
+        "Se si può trasformare la frase al passivo, quel complemento è oggetto: \"Luca mangia una mela\" → \"Una mela è mangiata da Luca\"."
+      ],
+      "prova": {
+        "domanda": "In \"Marta legge un libro\" il complemento oggetto è…",
+        "opzioni": [
+          "un libro",
+          "Marta",
+          "legge",
+          "nessuno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Che cosa legge?"
+      },
+      "perche": "Senza oggetto un verbo transitivo \"lascia in sospeso\" la frase: \"Luca mangia\" ... che cosa?"
+    },
+    {
+      "testo": "<b>Attributo e apposizione</b>: l'<b>attributo</b> è un aggettivo che accompagna il nome (<b>un libro interessante</b>); l'<b>apposizione</b> è un nome che precisa un altro nome (<b>Dante, il poeta</b>, <b>il fiume Po</b>). Il <b>complemento predicativo</b> completa il verbo e riferisce una qualità al soggetto o all'oggetto: <b>Marco è nato povero</b>, <b>La giuria lo dichiarò vincitore</b>.",
+      "spiegazioni_alternative": [
+        "Attributo = aggettivo che descrive. Apposizione = nome che definisce."
+      ],
+      "esempio_svolto": [
+        "\"Marta, la mia amica, vive a Roma\"",
+        "la mia amica: apposizione di Marta"
+      ],
+      "prova": {
+        "domanda": "\"Il re Carlo\" — \"re\" è…",
+        "opzioni": [
+          "apposizione",
+          "attributo",
+          "soggetto",
+          "predicato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un nome che precisa un altro nome."
+      },
+      "perche": "L'apposizione si può spesso togliere senza cambiare il senso: Dante è il poeta, ma \"Dante\" basta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Gli uccelli volano\" — il predicato è…",
+      "opzioni": [
+        "volano (verbale)",
+        "gli uccelli",
+        "è volano",
+        "non c'è"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "volano (verbale)",
+      "spiegazione": "Verbo con significato proprio."
+    },
+    {
+      "domanda": "\"Il mare è calmo\": il predicato è…",
+      "opzioni": [
+        "nominale (è calmo)",
+        "verbale (soltanto è)",
+        "attributo del soggetto",
+        "apposizione di mare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nominale (è calmo)",
+      "spiegazione": "Essere + aggettivo."
+    },
+    {
+      "domanda": "In \"Luca ha letto il libro\" il complemento oggetto risponde alla domanda…",
+      "opzioni": [
+        "che cosa?",
+        "a chi?",
+        "dove?",
+        "quando?"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "che cosa?",
+      "spiegazione": "Che cosa ha letto?"
+    },
+    {
+      "domanda": "\"Roma, capitale d'Italia\": \"capitale\" è…",
+      "opzioni": [
+        "apposizione",
+        "attributo",
+        "soggetto",
+        "oggetto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "apposizione",
+      "spiegazione": "Precisa Roma."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-it31-a",
+      "type": "completa",
+      "lez": "it31",
+      "liv": "medio",
+      "titolo": "Analisi logica di una frase semplice",
+      "q": "Nella frase «Il cane rincorre la palla» completa l’analisi.",
+      "righe": [
+        "Soggetto: {{r:il cane|cane}}",
+        "Predicato verbale: {{t:rincorre}}",
+        "Complemento oggetto: {{r:la palla|palla}}",
+        "Il verbo «rincorre» è alla {{s:prima|seconda|*terza}} persona singolare."
+      ]
+    }
+  ]
+}

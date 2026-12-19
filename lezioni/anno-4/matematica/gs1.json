@@ -1,0 +1,146 @@
+{
+  "id": "gs1",
+  "titolo": "Rette e piani nello spazio",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Nel piano due rette o si incontrano o sono parallele. Nello spazio esiste un terzo caso: rette che non si incontrano mai e non sono parallele. Capire come si dispongono rette e piani è il linguaggio della geometria solida.",
+    "goals": [
+      "Distinguere rette incidenti, parallele e sghembe",
+      "Conoscere le posizioni retta-piano e piano-piano",
+      "Capire perpendicolarità e angolo diedro"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due rette nello spazio possono essere <b>incidenti</b> (si incontrano in un punto), <b>parallele</b> (stesso piano, mai si incontrano) oppure <b>sghembe</b> (non stanno sullo stesso piano e non si incontrano). Le sghembe sono la novità rispetto al piano.",
+      "spiegazioni_alternative": [
+        "Una strada e un cavalcavia che la scavalca: non si incontrano, ma non sono parallele."
+      ],
+      "prova": {
+        "domanda": "Due rette che non si incontrano e non sono parallele si chiamano…",
+        "opzioni": [
+          "sghembe",
+          "incidenti",
+          "perpendicolari",
+          "coincidenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono rette che non stanno nello stesso piano."
+      },
+      "perche": "Nel piano non possono esistere: due rette che non si incontrano sono per forza parallele. Nello spazio hanno \"una dimensione in più\" per sfuggirsi."
+    },
+    {
+      "testo": "Retta e piano: la retta può essere <b>contenuta</b> nel piano, <b>incidente</b> (lo buca in un punto) o <b>parallela</b>. Due piani possono essere <b>incidenti</b> (si incontrano lungo una retta) o <b>paralleli</b>. Per tre punti non allineati passa un solo piano.",
+      "spiegazioni_alternative": [
+        "Immagina un foglio (piano) e una matita (retta): la matita può stare appoggiata sul foglio, bucarlo in un punto, oppure galleggiare parallela sopra. Due fogli si incrociano lungo una linea (come due pareti che si incontrano nello spigolo) oppure non si toccano mai."
+      ],
+      "prova": {
+        "domanda": "Due piani incidenti si incontrano lungo…",
+        "opzioni": [
+          "una retta",
+          "un punto",
+          "un piano",
+          "due rette"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'intersezione di due piani non paralleli è una retta."
+      },
+      "perche": "Tre punti non allineati fissano un piano, come i tre piedi di un treppiede fissano il pavimento: per questo i treppiedi non traballano."
+    },
+    {
+      "testo": "Una retta è <b>perpendicolare a un piano</b> se è perpendicolare a tutte le rette del piano che passano per il suo punto di incontro. Basta che lo sia a <b>due</b> di esse (incidenti, cioè non parallele). La distanza di un punto da un piano è la lunghezza del segmento perpendicolare.",
+      "approfondimento": "<b>Teorema delle tre perpendicolari</b>: se da un punto P esterno a un piano tracci la perpendicolare PH al piano, e da H la perpendicolare HK a una retta r del piano, allora anche PK è perpendicolare a r.",
+      "spiegazioni_alternative": [
+        "Un palo piantato dritto nel terreno è perpendicolare a ogni retta del terreno che passa per la sua base."
+      ],
+      "prova": {
+        "domanda": "Quante rette incidenti (non parallele) del piano basta controllare per dire che una retta è perpendicolare al piano?",
+        "opzioni": [
+          "Due",
+          "Una",
+          "Tutte",
+          "Tre"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Due direzioni indipendenti bastano."
+      },
+      "perche": "Due rette non parallele nel piano \"coprono\" tutte le direzioni: se la retta è perpendicolare a entrambe, lo è a tutte."
+    },
+    {
+      "testo": "L'<b>angolo diedro</b> è la parte di spazio compresa tra due semipiani con lo stesso bordo (lo spigolo). Si misura con l'<b>angolo piano corrispondente</b>: l'angolo tra due semirette, una per ogni piano, perpendicolari allo spigolo nello stesso punto. Due piani sono <b>perpendicolari</b> se formano un diedro retto.",
+      "spiegazioni_alternative": [
+        "Un libro aperto: copertina e pagina sono i due semipiani, il dorso è lo spigolo. L'apertura è il diedro."
+      ],
+      "prova": {
+        "domanda": "Un libro è aperto con le pagine a 90°. I due piani sono…",
+        "opzioni": [
+          "perpendicolari",
+          "paralleli",
+          "sghembi",
+          "coincidenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un diedro retto indica piani perpendicolari."
+      },
+      "perche": "Per misurare il diedro tagli con un piano perpendicolare allo spigolo e misuri l'angolo che vedi nella sezione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per tre punti non allineati passa…",
+      "opzioni": [
+        "un solo piano",
+        "infiniti piani",
+        "nessun piano",
+        "due piani"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un solo piano",
+      "spiegazione": "Fissano un piano."
+    },
+    {
+      "domanda": "Due piani paralleli si incontrano…",
+      "opzioni": [
+        "mai",
+        "in un punto",
+        "lungo una retta",
+        "in due punti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "mai",
+      "spiegazione": "È la definizione di paralleli."
+    },
+    {
+      "domanda": "Due rette sghembe…",
+      "opzioni": [
+        "non stanno mai sullo stesso piano",
+        "stanno sullo stesso piano e sono parallele",
+        "si incontrano in un punto del piano",
+        "sono sempre perpendicolari tra loro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non stanno mai sullo stesso piano",
+      "spiegazione": "Non sono complanari."
+    },
+    {
+      "domanda": "Una retta è perpendicolare a un piano se lo è a…",
+      "opzioni": [
+        "due rette incidenti del piano",
+        "una retta qualsiasi del piano",
+        "una retta parallela al piano",
+        "un punto qualsiasi del piano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "due rette incidenti del piano",
+      "spiegazione": "Due direzioni indipendenti coprono il piano."
+    },
+    {
+      "domanda": "Quanti gradi misura un diedro retto?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.01,
+      "suggerimento": "Come un angolo retto.",
+      "spiegazione": "90°."
+    }
+  ]
+}

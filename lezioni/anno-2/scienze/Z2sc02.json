@@ -1,0 +1,353 @@
+{
+  "id": "Z2sc02",
+  "titolo": "Magmi, serie di Bowen e rocce magmatiche",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nella stessa colata di magma, mentre si raffredda, compaiono prima cristalli verdi di olivina, poi minerali scuri, infine il quarzo. L'ordine non è casuale. Il magma che resta cambia composizione a ogni passo, e da un solo magma si possono ottenere rocce diverse.",
+    "goals": [
+      "Spiegare come si forma un magma: temperatura, pressione, acqua",
+      "Calcolare la temperatura in profondità con il gradiente geotermico",
+      "Leggere la serie di Bowen e la cristallizzazione frazionata",
+      "Classificare una roccia magmatica da grana e silice"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Come si fonde una roccia? Ci sono <b>tre modi</b>. 1) <b>Alzare la temperatura</b>. 2) <b>Abbassare la pressione</b>: roccia calda che risale si decomprime e fonde. 3) <b>Aggiungere acqua</b>: la fusione comincia a temperature più basse. La fusione è quasi sempre <b>parziale</b>: fondono prima i minerali che fondono a temperature più basse. Il magma che si forma ha una composizione diversa dalla roccia di partenza.",
+      "spiegazioni_alternative": [
+        "Fusione: più T, meno P, più acqua.",
+        "Fusione parziale: il magma ha una composizione diversa dalla roccia madre."
+      ],
+      "esempio_svolto": [
+        "Una roccia a 1300 °C risale da 60 a 20 km: la pressione scende e può fondere senza scaldarsi di più.",
+        "Cause: decompressione."
+      ],
+      "prova": {
+        "domanda": "Una roccia già calda risale rapidamente verso la superficie. Perché può fondere senza essere scaldata?",
+        "opzioni": [
+          "la pressione aumenta",
+          "perde tutta l'acqua",
+          "si trasforma in sedimento",
+          "la pressione diminuisce"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Con meno pressione il punto di fusione si abbassa: è la fusione per decompressione."
+      },
+      "perche": "È il motivo per cui il magma più comune, basaltico, nasce dalla fusione parziale di una roccia ultrabasica (peridotite) del mantello, e non fonde tutta."
+    },
+    {
+      "testo": "Dentro la crosta la temperatura cresce con la profondità: <b>gradiente geotermico</b> medio di circa <b>25-30 °C per km</b>. Con T₀ = 15 °C in superficie e g = 30 °C/km: T(z) = 15 + 30·z. A 10 km: 315 °C. A 30 km: 915 °C. Per ottenere una profondità: z = (T − 15) ÷ 30. Per 400 °C: z ≈ 12,8 km. Il valore cambia da luogo a luogo: è più alto vicino ai vulcani, più basso nelle zone antiche e stabili.",
+      "spiegazioni_alternative": [
+        "T(z) = T₀ + g·z. Profondità: z = (T − T₀) ÷ g.",
+        "Media: 25-30 °C ogni chilometro."
+      ],
+      "esempio_svolto": [
+        "A quale profondità si raggiungono 650 °C, con T₀ = 15 °C e g = 30 °C/km?",
+        "z = (650 − 15) ÷ 30 = 21,2 km."
+      ],
+      "prova": {
+        "domanda": "Con T₀ = 15 °C e g = 30 °C/km, quanto vale la temperatura a 10 km di profondità?",
+        "opzioni": [
+          "300 °C",
+          "45 °C",
+          "165 °C",
+          "315 °C"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "15 + 30 × 10 = 315 °C. Attenzione: non dimenticare i 15 °C iniziali."
+      },
+      "perche": "Il gradiente non vale all'infinito: dentro il mantello cresce molto più lentamente. Qui lo usiamo solo per la crosta."
+    },
+    {
+      "testo": "Il magma raffredda e i minerali cristallizzano in ordine: è la <b>serie di Bowen</b> (Norman Bowen, esperimenti di laboratorio, sintesi nel 1928). Due rami. <b>Discontinuo</b> (minerali scuri, ferromagnesiaci): olivina → pirosseno → anfibolo → biotite. <b>Continuo</b> (plagioclasio): da ricco di calcio a ricco di sodio. I due rami si uniscono e infine cristallizzano feldspato potassico, muscovite e <b>quarzo</b>, per ultimi. Ogni minerale ha un campo di temperatura: l'olivina cristallizza a temperature molto alte, il quarzo alle più basse (sotto circa 700 °C).",
+      "spiegazioni_alternative": [
+        "Per primo: olivina. Per ultimo: quarzo.",
+        "Due rami: scuri (discontinuo) e plagioclasi (continuo), poi si uniscono."
+      ],
+      "esempio_svolto": [
+        "Una roccia ricca di olivina e pirosseni: cristallizzata presto, da un magma basico, ad alta temperatura.",
+        "Una roccia ricca di quarzo: cristallizzata per ultima."
+      ],
+      "prova": {
+        "domanda": "Nella serie di Bowen, quale minerale cristallizza per ultimo?",
+        "opzioni": [
+          "olivina",
+          "quarzo",
+          "pirosseno",
+          "plagioclasio ricco di calcio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il quarzo cristallizza a temperature più basse, quando il magma è ormai ricco di silice."
+      },
+      "perche": "La stessa serie è il contrario della stabilità in superficie: l'olivina, nata ad alta temperatura, è il minerale che si altera più in fretta; il quarzo resiste di più."
+    },
+    {
+      "testo": "Se i primi cristalli si separano dal liquido (affondano, o restano indietro), il magma residuo cambia. È la <b>cristallizzazione frazionata</b>. Esempio: 100 kg di magma con 50% di SiO₂. Si separano 20 kg di olivina con 40% di silice, cioè 8 kg di silice. Resta: 80 kg di magma con 50 − 8 = 42 kg di silice, cioè <b>52,5%</b>. Da un magma basico si passa a uno <b>più ricco di silice</b>. Anche la viscosità cambia: i magmi acidi, ricchi di catene di tetraedri, sono molto più viscosi dei basaltici.",
+      "spiegazioni_alternative": [
+        "Togliere cristalli poveri di silice arricchisce il resto di silice.",
+        "Più silice: più viscoso."
+      ],
+      "esempio_svolto": [
+        "Formula: silice residua = (silice totale − silice nei cristalli) ÷ massa residua.",
+        "(50 − 8) ÷ 80 = 52,5%."
+      ],
+      "prova": {
+        "domanda": "Dal magma si separano cristalli di olivina, poveri di silice. Che cosa succede alla percentuale di silice del magma rimasto?",
+        "opzioni": [
+          "diminuisce",
+          "resta uguale",
+          "aumenta",
+          "diventa zero"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Togliendo cristalli con meno silice del magma, quello che resta ne è più ricco."
+      },
+      "perche": "Il frazionamento spiega come da un solo magma basaltico si possano avere rocce più acide. Non è l'unico processo (anche la fusione parziale della crosta produce magmi acidi), ma è il più semplice da calcolare.",
+      "interattivo": true
+    },
+    {
+      "testo": "I magmi si raffreddano in <b>corpi</b> di forma diversa. Nel sottosuolo: <b>batolite</b> (enorme massa di granito, oltre 100 km²), <b>filone</b> o <b>dicco</b> (taglia gli strati), <b>sill</b> (si infila fra gli strati), <b>laccolite</b> (a cupola). In superficie: colata di lava. La regola per riconoscere la roccia: <b>grana</b> (velocità di raffreddamento) e <b>silice</b> (composizione). Acida: granito (intrusiva) e riolite (effusiva). Intermedia: diorite e andesite. Basica: gabbro e basalto. In Sardegna il granito della Gallura appartiene al batolite sardo-corso, formato circa 300 milioni di anni fa.",
+      "spiegazioni_alternative": [
+        "Grana grossa = intrusiva. Grana fine = effusiva.",
+        "Silice: acida, intermedia, basica, ultrabasica."
+      ],
+      "esempio_svolto": [
+        "Roccia chiara, grana grossa, quarzo visibile: granito.",
+        "Roccia scura, grana fine, in una colata: basalto."
+      ],
+      "prova": {
+        "domanda": "Una roccia scura, a grana fine, forma una colata. Quale nome è più probabile?",
+        "opzioni": [
+          "basalto",
+          "granito",
+          "gabbro",
+          "diorite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Grana fine = effusiva; scura = basica: basalto. Il gabbro ha la stessa composizione ma grana grossa."
+      },
+      "perche": "La stessa composizione può dare rocce con nomi diversi se cambia la grana: granito e riolite, gabbro e basalto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale processo NON provoca fusione di una roccia?",
+      "opzioni": [
+        "diminuzione della pressione (decompressione)",
+        "aumento della pressione senza altri cambiamenti",
+        "aumento della temperatura oltre il solidus",
+        "aggiunta di acqua alla roccia calda"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "aumento della pressione senza altri cambiamenti",
+      "spiegazione": "Aumentare la pressione, a parità di temperatura, tende a impedire la fusione."
+    },
+    {
+      "domanda": "Gradiente geotermico 30 °C/km, T₀ = 15 °C. Qual è la temperatura a 20 km? (°C)",
+      "risposta_numerica": 615,
+      "tolleranza": 5,
+      "suggerimento": "T = 15 + 30·20.",
+      "spiegazione": "15 + 600 = 615 °C."
+    },
+    {
+      "domanda": "Con g = 25 °C/km e T₀ = 15 °C, a quale profondità si raggiungono 515 °C? (km)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "z = (515 − 15) ÷ 25.",
+      "spiegazione": "500 ÷ 25 = 20 km."
+    },
+    {
+      "domanda": "Nella serie di Bowen ramo discontinuo, quale ordine è corretto?",
+      "opzioni": [
+        "biotite, anfibolo, pirosseno, olivina",
+        "pirosseno, olivina, biotite, anfibolo",
+        "anfibolo, olivina, biotite, pirosseno",
+        "olivina, pirosseno, anfibolo, biotite"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "olivina, pirosseno, anfibolo, biotite",
+      "spiegazione": "L'ordine va dalle temperature più alte alle più basse: olivina per prima, biotite per ultima."
+    },
+    {
+      "domanda": "100 kg di magma hanno il 50% di SiO₂. Si separano 20 kg di cristalli con il 40% di silice. Qual è la percentuale di silice del magma residuo? (%)",
+      "risposta_numerica": 52.5,
+      "tolleranza": 0.2,
+      "suggerimento": "Silice dei cristalli: 0,40 · 20 = 8 kg. Magma residuo: 80 kg.",
+      "spiegazione": "(50 − 8) ÷ 80 = 52,5%."
+    },
+    {
+      "domanda": "Granito e riolite hanno la stessa composizione. Che cosa li distingue?",
+      "opzioni": [
+        "la grana: il granito si è raffreddato lentamente",
+        "la quantità di silice",
+        "il fatto che la riolite contenga olivina",
+        "l'età: il granito è sempre più recente"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la grana: il granito si è raffreddato lentamente",
+      "spiegazione": "Raffreddamento lento in profondità dà cristalli grandi (granito), rapido in superficie dà cristalli piccoli (riolite)."
+    },
+    {
+      "domanda": "Un magma molto ricco di silice, rispetto a uno basaltico, è di solito…",
+      "opzioni": [
+        "più fluido",
+        "sempre più caldo",
+        "più viscoso",
+        "privo di cristalli"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "più viscoso",
+      "spiegazione": "Le catene di tetraedri ostacolano lo scorrimento: la viscosità cresce con la silice."
+    },
+    {
+      "domanda": "Un filone che attraversa strati sedimentari si chiama…",
+      "opzioni": [
+        "sill",
+        "batolite",
+        "dicco",
+        "laccolite"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "dicco",
+      "spiegazione": "Il dicco taglia gli strati; il sill si infila fra gli strati; il batolite è una massa enorme."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-02a",
+      "type": "problema",
+      "lez": "Z2sc02",
+      "liv": "base",
+      "titolo": "Temperatura in profondità",
+      "q": "Nella crosta il gradiente geotermico è 30 °C/km e la temperatura in superficie è 15 °C.",
+      "dati": [
+        "T₀ = 15 °C",
+        "g = 30 °C/km",
+        "T = T₀ + g · z"
+      ],
+      "parti": [
+        {
+          "q": "Temperatura a 10 km (°C).",
+          "sol": {
+            "v": 315,
+            "tol": 3
+          },
+          "hint": [
+            "15 + 30 · 10."
+          ],
+          "svolto": [
+            "15 + 300 = 315 °C."
+          ]
+        },
+        {
+          "q": "Temperatura a 25 km (°C).",
+          "sol": {
+            "v": 765,
+            "tol": 5
+          },
+          "hint": [
+            "Non dimenticare i 15 °C iniziali."
+          ],
+          "svolto": [
+            "15 + 750 = 765 °C."
+          ]
+        },
+        {
+          "q": "A quale profondità si raggiungono 600 °C (km)?",
+          "sol": {
+            "v": 19.5,
+            "tol": 0.2
+          },
+          "hint": [
+            "z = (T − T₀) ÷ g."
+          ],
+          "svolto": [
+            "(600 − 15) ÷ 30 = 19,5 km."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-02b",
+      "type": "ordina",
+      "lez": "Z2sc02",
+      "liv": "medio",
+      "titolo": "La serie di Bowen",
+      "q": "Ordina i minerali dal primo all'ultimo a cristallizzare, partendo dalle temperature più alte.",
+      "items": [
+        "olivina",
+        "pirosseno",
+        "anfibolo",
+        "biotite",
+        "feldspato potassico",
+        "quarzo"
+      ],
+      "nota": "Il ramo discontinuo dei minerali scuri va da olivina a biotite. Poi si formano feldspato potassico e quarzo, ultimo."
+    },
+    {
+      "id": "esz2sc-02c",
+      "type": "problema",
+      "lez": "Z2sc02",
+      "liv": "verifica",
+      "titolo": "Cristallizzazione frazionata",
+      "q": "Un magma di 200 kg contiene il 50% di silice. Si separano 50 kg di cristalli con il 40% di silice.",
+      "dati": [
+        "magma: 200 kg, SiO₂ 50%",
+        "cristalli: 50 kg, SiO₂ 40%"
+      ],
+      "parti": [
+        {
+          "q": "Quanti kg di silice sono nei cristalli?",
+          "sol": {
+            "v": 20,
+            "tol": 0.2
+          },
+          "hint": [
+            "40% di 50 kg."
+          ],
+          "svolto": [
+            "0,40 · 50 = 20 kg."
+          ]
+        },
+        {
+          "q": "Quanti kg di magma restano?",
+          "sol": {
+            "v": 150,
+            "tol": 1
+          },
+          "hint": [
+            "200 − 50."
+          ],
+          "svolto": [
+            "200 − 50 = 150 kg."
+          ]
+        },
+        {
+          "q": "Percentuale di silice del magma rimasto.",
+          "sol": {
+            "v": 53.3,
+            "tol": 0.3
+          },
+          "hint": [
+            "Silice rimasta: 100 − 20 = 80 kg."
+          ],
+          "svolto": [
+            "80 ÷ 150 = 0,533: 53,3%."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il magma residuo è ora…",
+          "o": [
+            "basico (45-52% di silice)",
+            "intermedio (52-65%)",
+            "acido (oltre 65%)",
+            "ultrabasico"
+          ],
+          "a": 1
+        }
+      ]
+    }
+  ]
+}

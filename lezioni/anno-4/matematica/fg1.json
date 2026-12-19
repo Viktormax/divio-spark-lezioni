@@ -1,0 +1,160 @@
+{
+  "id": "fg1",
+  "titolo": "Archi associati",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Conosci seno e coseno di 30°. Devi davvero imparare altri angoli a memoria? No: 150°, 210° e 330° si ricavano da 30° ribaltando il punto sul cerchio. Cambiano solo i segni.",
+    "goals": [
+      "Riconoscere gli angoli associati",
+      "Ricavare seno e coseno con le simmetrie del cerchio",
+      "Ridurre un angolo qualsiasi al primo quadrante"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli <b>angoli opposti</b> α e −α sono specchiati rispetto all'asse x: stessa ascissa, altezza di segno opposto. Quindi <b>sin(−α) = −sin α</b> e <b>cos(−α) = cos α</b>. Il punto giallo è P, quello rosso è Q.",
+      "spiegazioni_alternative": [
+        "Immagina di guardarti allo specchio sul pavimento: l'angolo α e l'angolo −α sono uno sopra e uno sotto l'asse orizzontale. Vanno alla stessa distanza in orizzontale (stesso coseno), ma uno sale e l'altro scende (seno con segno opposto)."
+      ],
+      "prova": {
+        "domanda": "Quanto vale cos(−60°)?",
+        "opzioni": [
+          "1/2",
+          "−1/2",
+          "√3/2",
+          "−√3/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il coseno è pari: cos(−60°) = cos 60° = 1/2."
+      },
+      "perche": "Ribaltare un punto sull'asse x cambia solo il segno dell'altezza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli angoli <b>supplementari</b> α e π − α sono specchiati rispetto all'asse y: stessa altezza, ascissa opposta. <b>sin(π − α) = sin α</b> e <b>cos(π − α) = −cos α</b>. Gli angoli che <b>differiscono di π</b>, α e π + α, sono punti opposti rispetto all'origine: cambiano segno entrambi.",
+      "spiegazioni_alternative": [
+        "Prendi α e specchialo rispetto all'asse verticale: sale alla stessa altezza (stesso seno) ma sta dall'altra parte (coseno cambiato di segno). Se invece giri di mezzo giro (π), finisci dalla parte opposta e cambiano segno sia il seno sia il coseno."
+      ],
+      "esempio_svolto": [
+        "Calcolare sin 150°",
+        "150° = 180° − 30°: è il supplementare di 30°.",
+        "Il seno resta uguale: sin 150° = sin 30° = <b>1/2</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale cos 150°?",
+        "opzioni": [
+          "−√3/2",
+          "√3/2",
+          "1/2",
+          "−1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos 150° = −cos 30° = −√3/2."
+      },
+      "perche": "Specchiare sull'asse y tiene la y e cambia la x. Un mezzo giro cambia sia x sia y.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli angoli <b>complementari</b> α e π/2 − α scambiano seno e coseno: <b>sin(π/2 − α) = cos α</b> e <b>cos(π/2 − α) = sin α</b>. Per questo si chiama \"co-seno\": è il seno del complementare.",
+      "approfondimento": "Per l'angolo π/2 + α vale invece sin(π/2 + α) = cos α e cos(π/2 + α) = −sin α. Provalo con il pulsante in alto.",
+      "spiegazioni_alternative": [
+        "Due angoli sono complementari se sommati fanno 90°. In un triangolo rettangolo i due angoli acuti sono complementari: il cateto che è \"di fronte\" a uno è \"accanto\" all'altro. Per questo il seno di uno è il coseno dell'altro. Esempio: sin 30° = cos 60° = 1/2."
+      ],
+      "prova": {
+        "domanda": "sin 60° è uguale a cos di…",
+        "opzioni": [
+          "30°",
+          "60°",
+          "45°",
+          "90°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "60° + 30° = 90°: sono complementari."
+      },
+      "perche": "In un triangolo rettangolo i due angoli acuti sono complementari: il cateto opposto a uno è l'adiacente all'altro.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo pratico</b> per un angolo qualsiasi: 1) togli i giri interi per portarlo tra 0 e 2π; 2) trova l'angolo di riferimento nel primo quadrante; 3) metti il segno del quadrante. Segni: seno positivo nei quadranti I e II, coseno nel I e nel IV, tangente nel I e nel III.",
+      "spiegazioni_alternative": [
+        "Chiediti sempre due cose: \"di quale angolo del primo quadrante è parente?\" e \"in che quadrante sono, positivo o negativo?\""
+      ],
+      "esempio_svolto": [
+        "Calcolare cos 210°",
+        "210° = 180° + 30°: terzo quadrante, riferimento 30°.",
+        "Nel terzo quadrante il coseno è negativo.",
+        "cos 210° = −cos 30° = <b>−√3/2</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale sin 300°?",
+        "opzioni": [
+          "−√3/2",
+          "√3/2",
+          "−1/2",
+          "1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "300° = 360° − 60°: quarto quadrante, seno negativo, riferimento 60°."
+      },
+      "perche": "Il valore assoluto dipende solo dall'angolo di riferimento. Il quadrante decide solo il segno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "sin(−30°) = ?",
+      "opzioni": [
+        "−1/2",
+        "1/2",
+        "√3/2",
+        "−√3/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−1/2",
+      "spiegazione": "Il seno è dispari."
+    },
+    {
+      "domanda": "cos 120° = ?",
+      "opzioni": [
+        "−1/2",
+        "1/2",
+        "√3/2",
+        "−√3/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−1/2",
+      "spiegazione": "120° = 180° − 60°: cos 120° = −cos 60° = −1/2."
+    },
+    {
+      "domanda": "sin 225° = ?",
+      "opzioni": [
+        "−√2/2",
+        "√2/2",
+        "−1/2",
+        "1/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−√2/2",
+      "spiegazione": "225° = 180° + 45°: seno negativo, riferimento 45°."
+    },
+    {
+      "domanda": "sin(π/2 − α) è uguale a…",
+      "opzioni": [
+        "cos α",
+        "sin α",
+        "−cos α",
+        "−sin α"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "cos α",
+      "spiegazione": "Gli angoli complementari scambiano seno e coseno."
+    },
+    {
+      "domanda": "Quanto vale tan 135°?",
+      "risposta_numerica": -1,
+      "tolleranza": 0.01,
+      "suggerimento": "135° = 180° − 45°: il seno resta, il coseno cambia segno.",
+      "spiegazione": "(√2/2)/(−√2/2) = −1."
+    }
+  ]
+}

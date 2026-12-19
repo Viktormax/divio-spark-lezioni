@@ -1,0 +1,126 @@
+{
+  "id": "p3",
+  "titolo": "Pitagora nelle figure",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Le formule delle figure che usi ogni giorno (la diagonale del quadrato, l'altezza del triangolo equilatero) vengono tutte da Pitagora. Imparare a vederlo dentro una figura è la vera abilità.",
+    "goals": [
+      "Calcolare la diagonale di un rettangolo e di un quadrato",
+      "Trovare l'altezza di un triangolo isoscele ed equilatero",
+      "Usare un metodo fisso per i problemi con figure"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>diagonale</b> di un rettangolo lo divide in due triangoli rettangoli: <b>d = √(base² + altezza²)</b>. Per un quadrato di lato l la formula diventa <b>d = l√2</b>.",
+      "spiegazioni_alternative": [
+        "Se ti serve la diagonale, cerca il triangolo rettangolo che la contiene: i due lati della figura sono i cateti."
+      ],
+      "esempio_svolto": [
+        "Diagonale di un rettangolo 12 × 5",
+        "Base 12 e altezza 5 sono i cateti.",
+        "d² = 144 + 25 = <b>169</b>.",
+        "d = √169 = <b>13</b>."
+      ],
+      "prova": {
+        "domanda": "Diagonale di un quadrato di lato 4:",
+        "opzioni": [
+          "4√2",
+          "8",
+          "4",
+          "2√2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "l√2 = 4√2 ≈ 5,66."
+      },
+      "perche": "Nel quadrato i due cateti sono uguali a l: d² = l² + l² = 2l², quindi d = l√2. Ecco da dove viene il √2 che incontri ovunque."
+    },
+    {
+      "testo": "L'altezza di un triangolo isoscele lo divide in due triangoli rettangoli uguali. Nel <b>triangolo equilatero</b> di lato l si ottiene <b>h = l√3 / 2</b>.",
+      "approfondimento": "Questo è lo stesso triangolo \"metà equilatero\" da cui nascono gli angoli di 30° e 60°: i lati stanno nel rapporto 1 : √3 : 2. Per questo sin 60° = √3/2.",
+      "spiegazioni_alternative": [
+        "Spezza il triangolo a metà con l'altezza: ottieni un triangolo rettangolo con ipotenusa l e un cateto l/2."
+      ],
+      "esempio_svolto": [
+        "Altezza di un equilatero di lato 6",
+        "Dividi la base: metà = 3.",
+        "h² = 6² − 3² = 36 − 9 = <b>27</b>.",
+        "h = √27 = <b>3√3 ≈ 5,2</b>."
+      ],
+      "prova": {
+        "domanda": "Triangolo equilatero di lato 2. Quanto vale l'altezza?",
+        "opzioni": [
+          "√3",
+          "1",
+          "2√3",
+          "√2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "h² = 4 − 1 = 3, quindi h = √3."
+      },
+      "perche": "La base si divide in due metà da l/2. Pitagora: h² + (l/2)² = l², quindi h² = 3l²/4 e h = l√3/2."
+    },
+    {
+      "testo": "Metodo per ogni problema: 1) disegna, 2) cerca o costruisci un triangolo rettangolo (spesso tracciando un'altezza o una diagonale), 3) segna i lati che conosci, 4) applica Pitagora, 5) controlla che l'ipotenusa sia il lato più lungo.",
+      "spiegazioni_alternative": [
+        "Se non vedi il triangolo, traccia un'altezza. Quasi sempre è la mossa che sblocca il problema."
+      ],
+      "esempio_svolto": [
+        "Altezza di un trapezio isoscele",
+        "Basi 10 e 4, lato obliquo 5. Traccia le due altezze.",
+        "Ai lati restano due pezzetti di base uguali: (10 − 4) / 2 = <b>3</b>.",
+        "Triangolo rettangolo con ipotenusa 5 e cateto 3: h² = 25 − 9 = 16.",
+        "h = <b>4</b>."
+      ],
+      "perche": "I problemi sembrano diversi ma sono quasi sempre lo stesso: individuare il triangolo rettangolo nascosto. Fatto quello, il resto è meccanico."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Rettangolo 12 × 5. Quanto misura la diagonale?",
+      "risposta_numerica": 13,
+      "tolleranza": 0.01,
+      "suggerimento": "144 + 25.",
+      "spiegazione": "√169 = 13."
+    },
+    {
+      "domanda": "La diagonale di un quadrato di lato l misura…",
+      "opzioni": [
+        "l",
+        "l√2",
+        "l√3",
+        "2l"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "l√2",
+      "spiegazione": "d² = l² + l² = 2l²."
+    },
+    {
+      "domanda": "Triangolo equilatero di lato 10. Altezza, con 2 decimali?",
+      "risposta_numerica": 8.66,
+      "tolleranza": 0.02,
+      "suggerimento": "h = l√3/2 = 5√3.",
+      "spiegazione": "5 · 1,732 ≈ 8,66."
+    },
+    {
+      "domanda": "Trapezio isoscele, basi 10 e 4, lato obliquo 5. Quanto vale l'altezza?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "La proiezione del lato obliquo è (10 − 4)/2 = 3.",
+      "spiegazione": "√(25 − 9) = 4."
+    },
+    {
+      "domanda": "Qual è il primo passo in un problema con Pitagora?",
+      "opzioni": [
+        "Applicare subito la formula a tutti i dati",
+        "Disegnare e cercare un triangolo rettangolo",
+        "Calcolare l'area della figura e dividerla",
+        "Usare la calcolatrice sui numeri del testo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Disegnare e cercare un triangolo rettangolo",
+      "spiegazione": "Prima si individua il triangolo rettangolo, poi si calcola."
+    }
+  ]
+}

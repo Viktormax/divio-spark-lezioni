@@ -1,0 +1,141 @@
+{
+  "id": "cb3",
+  "titolo": "Biodiversità, estinzioni e conservazione",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nella storia della Terra molte specie si sono estinte. Il problema oggi è la velocità: il ritmo attuale di scomparsa è molte volte superiore a quello naturale, e la causa principale è una sola specie: la nostra.",
+    "goals": [
+      "Definire biodiversità e i suoi livelli",
+      "Spiegare perché serve",
+      "Elencare le principali minacce",
+      "Conoscere strumenti di conservazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>biodiversità</b> è la varietà della vita a tre livelli: <b>genetica</b> (diversità dei geni dentro una specie), di <b>specie</b> (quante specie diverse ci sono) e di <b>ecosistemi</b> (quanti ambienti diversi: foreste, praterie, barriere coralline, zone umide). Finora sono state descritte circa <b>2 milioni di specie</b>, ma si stima che quelle esistenti siano molte di più, forse alcuni milioni e più. I luoghi con molte specie endemiche e molto minacciati si chiamano <b>hotspot</b> di biodiversità; il <b>bacino del Mediterraneo</b> è uno di questi, con molte specie che vivono solo qui (<b>endemiche</b>), anche in Sardegna.",
+      "spiegazioni_alternative": [
+        "Biodiversità = geni + specie + ecosistemi.",
+        "Endemica = vive solo in quel luogo e in nessun altro posto al mondo."
+      ],
+      "esempio_svolto": [
+        "I tre livelli",
+        "Diverse varietà di vite: livello genetico. Quante specie di uccelli in un bosco: livello di specie. Bosco, stagno e prato: livello di ecosistemi."
+      ],
+      "prova": {
+        "domanda": "Una specie che vive solo in una certa area si dice…",
+        "opzioni": [
+          "endemica",
+          "invasiva",
+          "estinta",
+          "cosmopolita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Endemismo."
+      },
+      "perche": "Gli ecosistemi più diversificati sono di solito più stabili: se una specie sparisce, un'altra può svolgerne la funzione. Meno diversità significa meno \"assicurazione\" contro i cambiamenti."
+    },
+    {
+      "testo": "Perché ci serve la biodiversità? Fornisce <b>servizi ecosistemici</b>: <b>impollinazione</b> (gran parte delle colture dipende dagli insetti), <b>depurazione</b> dell'acqua e dell'aria, <b>fertilità</b> del suolo, regolazione del <b>clima</b> (foreste, oceani), protezione da frane e inondazioni, e <b>risorse</b> (cibo, legno, farmaci). Le <b>minacce</b> principali: la <b>perdita e frammentazione degli habitat</b> (deforestazione, urbanizzazione, agricoltura intensiva), le <b>specie invasive</b> (portate dall'uomo fuori dal loro areale), l'<b>inquinamento</b>, il <b>cambiamento climatico</b> e lo <b>sfruttamento eccessivo</b> (caccia, pesca). Spesso agiscono insieme.",
+      "spiegazioni_alternative": [
+        "Ricorda le cinque cause con HIPPO: Habitat, Invasive, Pollution, Population (umana), Overharvesting."
+      ],
+      "esempio_svolto": [
+        "Una catena di conseguenze",
+        "Meno api → meno impollinazione → meno frutti e semi → meno cibo per gli animali e per noi."
+      ],
+      "prova": {
+        "domanda": "La principale causa di perdita di biodiversità è…",
+        "opzioni": [
+          "la distruzione degli habitat",
+          "le eruzioni solari",
+          "le maree",
+          "la Luna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Deforestazione, urbanizzazione, agricoltura intensiva."
+      },
+      "perche": "Non è questione di estetica: l'uomo dipende dagli ecosistemi, e quando perdiamo specie rischiamo di perdere funzioni che poi costa moltissimo (o è impossibile) sostituire."
+    },
+    {
+      "testo": "L'<b>estinzione</b> è la scomparsa di una specie. È un fenomeno naturale: sono avvenute <b>cinque grandi estinzioni di massa</b> (l'ultima, 66 milioni di anni fa, eliminò i dinosauri non aviani). Oggi il tasso di estinzione è stimato in decine o centinaia di volte superiore a quello naturale: si parla di una possibile <b>sesta estinzione</b>. La <b>Lista Rossa IUCN</b> classifica le specie per rischio: <b>LC</b> (minor preoccupazione), <b>NT</b> (quasi minacciata), <b>VU</b> (vulnerabile), <b>EN</b> (in pericolo), <b>CR</b> (in pericolo critico), <b>EX</b> (estinta). Per proteggere la biodiversità servono <b>aree protette</b> (parchi, riserve), tutela degli habitat, leggi contro caccia e commercio illegale, ripopolamento e scelte quotidiane (consumi, mobilità, rifiuti).",
+      "spiegazioni_alternative": [
+        "Scala IUCN, dal meno al più grave: LC → NT → VU → EN → CR → EX."
+      ],
+      "esempio_svolto": [
+        "Leggere la Lista Rossa",
+        "\"EN\" = in pericolo; \"CR\" = in pericolo critico (rischio più alto, ancora esistente)."
+      ],
+      "prova": {
+        "domanda": "Nella Lista Rossa IUCN, \"CR\" indica…",
+        "opzioni": [
+          "in pericolo critico",
+          "minor preoccupazione",
+          "estinta",
+          "vulnerabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "CR = Critically Endangered."
+      },
+      "perche": "Una specie estinta non torna indietro. Conservare è molto più efficace e meno costoso che ripristinare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale non è un livello di biodiversità?",
+      "opzioni": [
+        "Di temperatura",
+        "Genetica",
+        "Di specie",
+        "Di ecosistemi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Di temperatura",
+      "spiegazione": "I livelli sono geni, specie, ecosistemi."
+    },
+    {
+      "domanda": "L'impollinazione è un esempio di…",
+      "opzioni": [
+        "servizio ecosistemico",
+        "specie invasiva",
+        "minaccia",
+        "estinzione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "servizio ecosistemico",
+      "spiegazione": "Un servizio gratuito che la natura offre all'uomo."
+    },
+    {
+      "domanda": "Una specie portata dall'uomo fuori dal suo areale, che danneggia gli ecosistemi in cui arriva, è…",
+      "opzioni": [
+        "invasiva",
+        "endemica",
+        "estinta",
+        "protetta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "invasiva",
+      "spiegazione": "Per esempio lo scoiattolo grigio in Italia."
+    },
+    {
+      "domanda": "Quale categoria della Lista Rossa è la più grave tra quelle di specie ancora esistenti?",
+      "opzioni": [
+        "CR",
+        "LC",
+        "VU",
+        "NT"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "CR",
+      "spiegazione": "In pericolo critico."
+    },
+    {
+      "domanda": "Quante estinzioni di massa si sono avute nella storia della Terra, secondo la scienza?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Una avvenne 66 milioni di anni fa.",
+      "spiegazione": "Cinque grandi estinzioni."
+    }
+  ]
+}

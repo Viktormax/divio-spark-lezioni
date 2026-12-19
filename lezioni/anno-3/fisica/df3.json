@@ -1,0 +1,143 @@
+{
+  "id": "df3",
+  "titolo": "Viscosità e fluidi reali",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il miele scivola lentamente, l'acqua veloce, ma entrambi sono liquidi. La differenza si chiama viscosità, ed è ciò che rende i fluidi reali più complicati di quelli ideali.",
+    "goals": [
+      "Definire la viscosità e le sue unità",
+      "Distinguere regime laminare e turbolento",
+      "Usare la legge di Poiseuille",
+      "Capire la resistenza nei tubi e nel sangue"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nei fluidi reali gli strati si muovono con velocità diverse e si \"trascinano\" a vicenda: è l'<b>attrito interno</b>, misurato dalla <b>viscosità</b> η (eta). Si misura in <b>Pa·s</b>. A temperatura ambiente: acqua η ≈ 1 mPa·s (10⁻³ Pa·s), olio d'oliva circa 80 mPa·s, miele migliaia di mPa·s, aria circa 0,018 mPa·s. La viscosità <b>diminuisce con la temperatura</b> nei liquidi (il miele caldo scorre meglio) e aumenta nei gas. Per questo in un tubo la velocità non è uniforme: è massima al centro e zero a contatto con le pareti. La conseguenza è che un fluido reale, per scorrere in un tubo, richiede una <b>differenza di pressione</b>.",
+      "spiegazioni_alternative": [
+        "Viscosità = quanto un fluido \"resiste a scorrere\". Miele alta, acqua bassa.",
+        "Nei liquidi scende se scaldi; nei gas sale."
+      ],
+      "esempio_svolto": [
+        "Ordini di grandezza",
+        "Acqua 10⁻³ Pa·s, olio d'oliva 8·10⁻² Pa·s: l'olio è circa 80 volte più viscoso."
+      ],
+      "prova": {
+        "domanda": "Scaldando un liquido, la sua viscosità…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "non cambia",
+          "diventa nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il miele caldo scorre meglio."
+      },
+      "perche": "Senza viscosità l'acqua, una volta in moto in un tubo, scorrerebbe per sempre. Nella realtà serve una pompa per vincere l'attrito interno."
+    },
+    {
+      "testo": "<b>Regime laminare e turbolento.</b> A velocità basse gli strati scorrono ordinati, in <b>regime laminare</b>. A velocità alte il moto diventa caotico, con vortici: <b>regime turbolento</b>. Il passaggio è governato dal <b>numero di Reynolds</b> Re = ρ·v·d/η, grandezza adimensionale: se Re è minore di circa 2000 in un tubo il moto è laminare, se supera circa 4000 è turbolento. Esempio: acqua (ρ = 1000, η = 10⁻³) in tubo di diametro 2 cm con v = 0,05 m/s: Re = 1000·0,05·0,02/10⁻³ = 1000 → laminare. Con v = 1 m/s: Re = 20 000 → turbolento. Il turbolento dissipa molta più energia e fa rumore (il soffio cardiaco e il rumore di un rubinetto aperto al massimo).",
+      "spiegazioni_alternative": [
+        "Re piccolo = ordinato (laminare). Re grande = caotico (turbolento).",
+        "Re = ρvd/η: più veloce, più grande, meno viscoso → più turbolento."
+      ],
+      "esempio_svolto": [
+        "Calcolare Re",
+        "Acqua in tubo da 1 cm con v = 0,3 m/s: Re = 1000·0,3·0,01/10⁻³ = <b>3000</b> (zona di transizione)."
+      ],
+      "prova": {
+        "domanda": "Il regime è turbolento quando il numero di Reynolds è…",
+        "opzioni": [
+          "molto grande",
+          "molto piccolo",
+          "esattamente 1",
+          "negativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sopra circa 4000 in un tubo."
+      },
+      "perche": "Il numero di Reynolds permette di confrontare situazioni molto diverse (un modellino in galleria del vento e l'aereo vero) perché dipende dalle proporzioni, non dalla scala."
+    },
+    {
+      "testo": "<b>Legge di Poiseuille.</b> In regime laminare, la portata di un fluido viscoso in un tubo cilindrico di raggio r e lunghezza L, sotto una differenza di pressione Δp, vale <b>Q = π·r⁴·Δp / (8·η·L)</b>. Due conseguenze importanti: Q è proporzionale al <b>raggio alla quarta</b>, e inversamente proporzionale alla lunghezza e alla viscosità. Se il raggio si dimezza, la portata cala di <b>16 volte</b> (a pari pressione); per mantenere la stessa portata la pressione deve aumentare di 16 volte. Per questo un lieve restringimento delle arterie (colesterolo) costringe il cuore a lavorare molto di più e fa salire la pressione. Si definisce anche la <b>resistenza idraulica</b> R = 8ηL/(πr⁴), con Q = Δp/R: è l'analogo della legge di Ohm.",
+      "spiegazioni_alternative": [
+        "Raggio dimezzato → portata ÷16. Raggio −20% → portata ×0,8⁴ ≈ 0,41.",
+        "Q = Δp/R: come I = V/R per i circuiti."
+      ],
+      "esempio_svolto": [
+        "Arteria ristretta",
+        "Un'arteria perde il 20% del raggio: r → 0,8r. Q ∝ r⁴ → 0,8⁴ = 0,41: la portata scende al <b>41%</b> a pari pressione."
+      ],
+      "prova": {
+        "domanda": "Se in un tubo il raggio raddoppia (stesso Δp, L, η), la portata…",
+        "opzioni": [
+          "diventa 16 volte più grande",
+          "raddoppia",
+          "diventa 4 volte",
+          "non cambia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Q ∝ r⁴ → 2⁴ = 16."
+      },
+      "perche": "La potenza quarta del raggio è un esempio classico di come piccoli cambiamenti geometrici abbiano grandi effetti: meno 20% di raggio significa circa −60% di portata."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In un tubo la velocità di un fluido viscoso è massima…",
+      "opzioni": [
+        "al centro",
+        "vicino alle pareti",
+        "ovunque uguale",
+        "dove il tubo è più lungo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "al centro",
+      "spiegazione": "A contatto con le pareti il fluido è fermo."
+    },
+    {
+      "domanda": "Acqua (ρ = 1000, η = 10⁻³ Pa·s) in tubo da 2 cm con v = 0,05 m/s. Quanto vale Re?",
+      "risposta_numerica": 1000,
+      "tolleranza": 1,
+      "suggerimento": "Re = ρvd/η.",
+      "spiegazione": "1000·0,05·0,02/10⁻³ = 1000, laminare."
+    },
+    {
+      "domanda": "Se il raggio di un tubo si dimezza (a pari Δp, L, η), la portata diventa…",
+      "opzioni": [
+        "1/16",
+        "1/2",
+        "1/4",
+        "1/8"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/16",
+      "spiegazione": "Q ∝ r⁴ → (1/2)⁴ = 1/16."
+    },
+    {
+      "domanda": "Nei liquidi, aumentando la temperatura la viscosità…",
+      "opzioni": [
+        "diminuisce",
+        "aumenta",
+        "resta uguale",
+        "diventa infinita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diminuisce",
+      "spiegazione": "Il miele caldo scorre meglio."
+    },
+    {
+      "domanda": "Un'arteria perde il 20% del raggio. A pari pressione la portata diventa circa…",
+      "opzioni": [
+        "41% di prima",
+        "80% di prima",
+        "60% di prima",
+        "20% di prima"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "41% di prima",
+      "spiegazione": "0,8⁴ ≈ 0,41."
+    }
+  ]
+}

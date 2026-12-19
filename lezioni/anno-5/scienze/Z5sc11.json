@@ -1,0 +1,346 @@
+{
+  "id": "Z5sc11",
+  "titolo": "Enzimi, energia libera e ATP",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Una persona che mangia circa 2000 kcal al giorno ricicla in 24 ore decine di chilogrammi di ATP, partendo da una scorta di circa 50 grammi. L'ATP non si accumula: si consuma e si rigenera in continuazione. Questa lezione spiega la moneta energetica della cellula e gli enzimi che rendono possibile il commercio.",
+    "goals": [
+      "Usare l'energia libera per prevedere se una reazione è spontanea",
+      "Spiegare l'accoppiamento energetico e il ruolo dell'ATP",
+      "Descrivere come gli enzimi abbassano l'energia di attivazione e calcolare effetti di temperatura",
+      "Usare l'equazione di Michaelis-Menten e interpretare l'inibizione e la regolazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b> (2° anno: ATP, fotosintesi e respirazione; 3° anno: termochimica ed entropia). L'<b>energia libera di Gibbs</b> misura la tendenza di una reazione ad avvenire a temperatura e pressione costanti: <b>ΔG = ΔH − TΔS</b>. Se <b>ΔG &lt; 0</b> la reazione è <b>spontanea</b> (<i>esoergonica</i>), se <b>ΔG &gt; 0</b> serve energia (<i>endoergonica</i>), se ΔG = 0 è all'equilibrio. Spontanea non vuol dire veloce. Nelle condizioni biochimiche standard (pH 7) si usa ΔG°'. Legame con la costante di equilibrio: <b>ΔG°' = −RT ln K</b>. Con R = 8,314 J/(mol·K) e T = 298 K, RT = 2,479 kJ/mol. L'idrolisi dell'ATP (ATP + H₂O → ADP + Pᵢ) ha ΔG°' = <b>−30,5 kJ/mol</b>, quindi K = e^(30,5/2,479) ≈ <b>2,2·10⁵</b>. Nella cellula il rapporto ATP/ADP è mantenuto lontano dall'equilibrio e il ΔG reale è circa <b>−50 kJ/mol</b>.",
+      "spiegazioni_alternative": [
+        "ΔG &lt; 0 spontanea; ΔG &gt; 0 non spontanea. ΔG°' = −RT ln K.",
+        "ATP → ADP + Pᵢ: ΔG°' = −30,5 kJ/mol (circa −50 in cellula)."
+      ],
+      "esempio_svolto": [
+        "K = e^(30,5/2,479) = e^12,3 = 2,2·10⁵.",
+        "ΔG = −50 kJ/mol in cellula: la reazione è più «spinta» che in condizioni standard."
+      ],
+      "prova": {
+        "domanda": "Una reazione ha ΔG = +15 kJ/mol. Che cosa significa?",
+        "opzioni": [
+          "avviene sempre, molto velocemente, rilasciando energia",
+          "è all'equilibrio e non cambia mai verso nessuna direzione",
+          "avviene solo in presenza di un catalizzatore adatto",
+          "non avviene da sola: richiede energia da un'altra reazione"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "ΔG positivo: endoergonica. Un catalizzatore non cambia il segno di ΔG."
+      },
+      "perche": "La cellula vive lontano dall'equilibrio: ricevere energia dal cibo e dalla luce serve a mantenere questa condizione. All'equilibrio, nel senso termodinamico, non c'è vita."
+    },
+    {
+      "testo": "<b>Accoppiamento energetico.</b> Le reazioni endoergoniche si compiono se sono <b>accoppiate</b> a una esoergonica, tramite un intermedio comune. Esempio: glucosio + Pᵢ → glucosio-6-fosfato (ΔG°' = +13,8 kJ/mol) non avviene da sola. Accoppiata all'idrolisi dell'ATP (−30,5): glucosio + ATP → glucosio-6-fosfato + ADP, con ΔG°' = 13,8 − 30,5 = <b>−16,7 kJ/mol</b>. L'ATP trasferisce il suo gruppo fosfato (<i>fosforilazione</i>) e così «carica» la molecola. Il ciclo: ATP ⇌ ADP + Pᵢ. Non è una riserva: una persona di circa 70 kg contiene circa 50 g di ATP; se produce l'energia utile del 40% di 2000 kcal (8368 kJ) con un ΔG di circa 50 kJ/mol per ATP, rigenera 8368 · 0,40 / 50 = 67 mol, cioè circa <b>34 kg</b> di ATP (M = 507 g/mol) al giorno: ogni molecola viene riciclata circa <b>680 volte</b>.",
+      "spiegazioni_alternative": [
+        "ΔG totale = somma dei ΔG: 13,8 + (−30,5) = −16,7.",
+        "ATP: riciclato, non accumulato. 34 kg/giorno ÷ 50 g ≈ 680."
+      ],
+      "esempio_svolto": [
+        "8368 kJ · 0,40 = 3347 kJ; /50 = 66,9 mol; · 507 g/mol = 34 kg.",
+        "34 000 g / 50 g = 680 cicli."
+      ],
+      "prova": {
+        "domanda": "Perché la sintesi del glucosio-6-fosfato avviene se accoppiata all'ATP?",
+        "opzioni": [
+          "perché l'ATP funge da enzima e abbassa l'energia di attivazione",
+          "perché l'ATP cede il suo calore all'ambiente circostante",
+          "perché il glucosio perde energia nel passaggio fra gli organelli",
+          "perché la somma dei ΔG (+13,8 − 30,5) è negativa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il segno della somma decide la spontaneità del processo accoppiato."
+      },
+      "perche": "Il calcolo del turnover è una stima. Il messaggio è l'ordine di grandezza: poche decine di grammi di ATP, ma decine di chilogrammi reciclati al giorno.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Gli enzimi.</b> Sono catalizzatori biologici, quasi tutti proteine (eccezione: alcuni RNA, i <b>ribozimi</b>). Abbassano l'<b>energia di attivazione</b> (E<sub>a</sub>) di una reazione, accelerandola anche milioni di volte, senza cambiare ΔG né la costante di equilibrio: arrivano prima all'equilibrio, non lo spostano. Il substrato si lega al <b>sito attivo</b>: l'enzima si adatta al substrato (adattamento indotto, Koshland, 1958). Sono specifici. Alcuni richiedono <b>cofattori</b> (ioni metallici) o <b>coenzimi</b> (molecole organiche, molte derivate dalle vitamine: NAD⁺ dalla niacina, FAD dalla riboflavina). La temperatura accelera le reazioni (equazione di Arrhenius: k ∝ e^(−Eₐ/RT)). Per Eₐ = 50 kJ/mol fra 300 K e 310 K: rapporto = e^[(50 000/8,314)(1/300 − 1/310)] = <b>1,91</b>: quasi un raddoppio ogni 10 °C. Oltre una soglia la proteina si <b>denatura</b>: l'attività crolla. Anche il pH ha un valore ottimale (pepsina circa 2, tripsina circa 8).",
+      "spiegazioni_alternative": [
+        "Enzima: abbassa Eₐ, non cambia ΔG né K. Specifico per il substrato.",
+        "Temperatura: circa ×2 ogni 10 °C, poi denaturazione."
+      ],
+      "esempio_svolto": [
+        "Arrhenius 300 → 310 K con Eₐ = 50 kJ/mol: ×1,91.",
+        "Con Eₐ = 80 kJ/mol: ×2,81."
+      ],
+      "prova": {
+        "domanda": "Che cosa fa un enzima a una reazione?",
+        "opzioni": [
+          "ne rende negativo il ΔG anche se era positivo",
+          "ne abbassa l'energia di attivazione senza cambiare ΔG",
+          "ne sposta l'equilibrio verso la formazione dei prodotti",
+          "ne aumenta la temperatura di reazione nel sito attivo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli enzimi accelerano, non decidono la direzione."
+      },
+      "perche": "Un catalizzatore abbassa la barriera, non cambia il punto di arrivo: un enzima non rende possibile una reazione che ha ΔG positivo."
+    },
+    {
+      "testo": "<b>Michaelis-Menten.</b> La velocità iniziale v di una reazione enzimatica cresce con la concentrazione del substrato [S] fino a saturare: <b>v = V<sub>max</sub> [S] / (K<sub>m</sub> + [S])</b>. V<sub>max</sub> è la velocità quando tutti gli enzimi sono occupati; <b>K<sub>m</sub></b> è la concentrazione di substrato a cui v = V<sub>max</sub>/2 (più è piccola, più l'enzima ha affinità per il substrato). Esempio: V<sub>max</sub> = 100 µmol/min, K<sub>m</sub> = 2 mM. [S] = 0,5 mM → v = 100·0,5/2,5 = <b>20</b>; [S] = 2 mM → <b>50</b>; [S] = 8 mM → <b>80</b>; [S] = 200 mM → 99. <b>Inibizione competitiva</b>: l'inibitore somiglia al substrato e occupa il sito attivo; V<sub>max</sub> resta uguale, ma K<sub>m</sub> apparente aumenta: K<sub>m</sub>' = K<sub>m</sub>(1 + [I]/K<sub>i</sub>). Con [I] = 2 mM e K<sub>i</sub> = 1 mM: K<sub>m</sub>' = 6 mM, e a [S] = 8 mM v scende da 80 a <b>57</b>. Con più substrato l'inibizione si supera. <b>Non competitiva</b>: l'inibitore si lega altrove e riduce V<sub>max</sub>. Esempi di farmaci: le statine inibiscono la HMG-CoA reduttasi (colesterolo); l'aspirina inattiva la ciclossigenasi (COX) in modo irreversibile.",
+      "spiegazioni_alternative": [
+        "v = Vmax [S]/(Km + [S]). Km = [S] a metà di Vmax.",
+        "Competitiva: Km sale, Vmax uguale. Non competitiva: Vmax scende."
+      ],
+      "esempio_svolto": [
+        "v(2 mM) = 100·2/(2+2) = 50.",
+        "Con inibitore: 100·8/(6+8) = 57,1."
+      ],
+      "prova": {
+        "domanda": "Un inibitore competitivo si può superare aumentando…",
+        "opzioni": [
+          "la temperatura oltre la soglia di denaturazione",
+          "la concentrazione dell'inibitore nell'ambiente",
+          "la concentrazione del substrato",
+          "il pH fino a portarlo a valori molto bassi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Con tanto substrato questo compete con successo per il sito attivo."
+      },
+      "perche": "La curva è un'iperbole: raddoppiare il substrato non raddoppia la velocità. Dopo la saturazione, per andare più veloce serve più enzima, non più substrato."
+    },
+    {
+      "testo": "<b>Regolazione.</b> Il metabolismo è una rete di vie controllate. (1) <b>Inibizione da prodotto finale</b> (<i>feedback</i>): il prodotto di una via inibisce il primo enzima, così non se ne spreca. (2) <b>Enzimi allosterici</b>: hanno un sito regolatore, diverso dal sito attivo, dove si lega un modulatore; per esempio la <b>fosfofruttochinasi</b> della glicolisi è inibita da ATP e citrato (cellula già «ricca») e attivata da AMP (cellula «povera»). (3) <b>Modificazioni covalenti</b>: aggiungere un fosfato (fosforilazione) accende o spegne l'enzima; è il meccanismo di adrenalina e insulina. (4) <b>Controllo della quantità di enzima</b>: la regolazione genica (operoni, 4° anno). Il risultato è l'<b>omeostasi</b>: la concentrazione di ATP nelle cellule resta quasi costante anche quando il consumo cambia di decine di volte, per esempio nel muscolo che passa dal riposo allo sforzo massimo.",
+      "spiegazioni_alternative": [
+        "Feedback: prodotto finale blocca il primo enzima. Allosterico: sito regolatore.",
+        "ATP alto → glicolisi frenata; AMP alto → glicolisi accelerata."
+      ],
+      "esempio_svolto": [
+        "PFK: inibita da ATP e citrato, attivata da AMP.",
+        "Insulina e adrenalina agiscono su enzimi tramite fosforilazione."
+      ],
+      "prova": {
+        "domanda": "Nell'inibizione a feedback, che cosa inibisce l'enzima?",
+        "opzioni": [
+          "il prodotto finale della via",
+          "il substrato iniziale della via",
+          "un enzima della via di segno opposto",
+          "la temperatura dell'organismo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Quando il prodotto è abbondante, rallenta la via che lo produce."
+      },
+      "perche": "Un controllo allosterico è veloce (secondi): serve per le emergenze. Un controllo genico è lento (ore): serve per i cambiamenti duraturi, come l'adattamento all'allenamento."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una reazione ha ΔG°' = −20 kJ/mol. Quale affermazione è corretta?",
+      "opzioni": [
+        "è sempre molto veloce a qualunque temperatura, con o senza enzima",
+        "è spontanea in condizioni standard, ma non si sa quanto sia veloce",
+        "non può avvenire in alcun caso senza l'intervento di un enzima adatto",
+        "è all'equilibrio e la sua costante di equilibrio K è uguale a 1"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "è spontanea in condizioni standard, ma non si sa quanto sia veloce",
+      "spiegazione": "Il segno di ΔG dice la direzione spontanea, non la velocità."
+    },
+    {
+      "domanda": "ΔG°' del glucosio → glucosio-6-fosfato accoppiato all'ATP: +13,8 + (−30,5). Quanto vale, in kJ/mol?",
+      "risposta_numerica": -16.7,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma algebrica.",
+      "spiegazione": "13,8 − 30,5 = −16,7 kJ/mol."
+    },
+    {
+      "domanda": "Michaelis-Menten con Vmax = 100 e Km = 2 mM: quanto vale v a [S] = 8 mM?",
+      "risposta_numerica": 80,
+      "tolleranza": 1,
+      "suggerimento": "v = 100·8/(2 + 8).",
+      "spiegazione": "800/10 = 80."
+    },
+    {
+      "domanda": "Che effetto ha un inibitore competitivo sui parametri cinetici?",
+      "opzioni": [
+        "riduce la Vmax mentre la Km apparente resta uguale",
+        "riduce sia la Vmax sia la Km apparente allo stesso modo",
+        "non cambia nessuno dei due: agisce solo sul pH",
+        "aumenta la Km apparente, mentre Vmax resta uguale"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "aumenta la Km apparente, mentre Vmax resta uguale",
+      "spiegazione": "Competizione per il sito attivo: serve più substrato per raggiungere Vmax."
+    },
+    {
+      "domanda": "Il rapporto fra le velocità a 310 K e 300 K con Eₐ = 50 kJ/mol vale circa…(due decimali)",
+      "risposta_numerica": 1.91,
+      "tolleranza": 0.03,
+      "suggerimento": "exp[(Eₐ/R)(1/300 − 1/310)].",
+      "spiegazione": "e^0,6467 = 1,91."
+    },
+    {
+      "domanda": "Quale proprietà di un enzima NON cambia mai?",
+      "opzioni": [
+        "il ΔG della reazione catalizzata",
+        "l'energia di attivazione della reazione",
+        "la velocità con cui si raggiunge l'equilibrio",
+        "la specificità per il substrato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il ΔG della reazione catalizzata",
+      "spiegazione": "Il catalizzatore non cambia lo stato di partenza e di arrivo, quindi né ΔG né K."
+    },
+    {
+      "domanda": "Se 34 kg di ATP al giorno vengono rigenerati da una scorta di 50 g, quante volte viene riciclata ogni molecola, in media?",
+      "risposta_numerica": 680,
+      "tolleranza": 10,
+      "suggerimento": "34 000 g / 50 g.",
+      "spiegazione": "34 000/50 = 680."
+    },
+    {
+      "domanda": "Perché la fosfofruttochinasi è inibita da ATP e citrato?",
+      "opzioni": [
+        "perché ATP e citrato sono i suoi substrati diretti e la saturano",
+        "perché ATP e citrato denaturano l'enzima nel sito attivo",
+        "perché con molta energia disponibile la cellula rallenta la glicolisi",
+        "perché l'enzima lavora solo quando c'è poca glicemia nel sangue"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "perché con molta energia disponibile la cellula rallenta la glicolisi",
+      "spiegazione": "Regolazione allosterica: l'abbondanza di prodotti finali frena la via."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-11a",
+      "type": "problema",
+      "lez": "Z5sc11",
+      "liv": "base",
+      "titolo": "Energia libera, equilibrio e temperatura",
+      "q": "ATP + H₂O → ADP + Pi ha ΔG°′ = −30,5 kJ/mol. Costanti: R = 8,314 J/(mol·K), T = 298 K, quindi RT = 2,479 kJ/mol.",
+      "dati": [
+        "K = e^(−ΔG°′/RT)",
+        "R = 8,314 J/(mol·K)"
+      ],
+      "parti": [
+        {
+          "q": "Costante di equilibrio K, in unità di 10⁵.",
+          "sol": {
+            "v": 2.2,
+            "tol": 0.05
+          },
+          "hint": [
+            "K = e^(30,5/2,479)."
+          ],
+          "svolto": [
+            "e^12,30 = 2,2·10⁵."
+          ]
+        },
+        {
+          "q": "Di quanto aumenta la velocità fra 300 e 310 K con Eₐ = 50 kJ/mol (fattore, due decimali)?",
+          "sol": {
+            "v": 1.91,
+            "tol": 0.02
+          },
+          "hint": [
+            "exp[Eₐ/R · (1/300 − 1/310)]."
+          ],
+          "svolto": [
+            "exp(6014 · 1,075·10⁻⁴) = 1,91."
+          ]
+        },
+        {
+          "q": "Lo stesso fattore con Eₐ = 80 kJ/mol.",
+          "sol": {
+            "v": 2.81,
+            "tol": 0.03
+          },
+          "hint": [
+            "Stessa formula con 80 000."
+          ],
+          "svolto": [
+            "exp(9622 · 1,075·10⁻⁴) = 2,81."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-11b",
+      "type": "completa",
+      "lez": "Z5sc11",
+      "liv": "medio",
+      "titolo": "Che cosa fa un enzima",
+      "q": "Completa.",
+      "righe": [
+        "Un enzima abbassa l'energia di {{s:*attivazione|reazione|equilibrio}}.",
+        "Non cambia il {{s:*ΔG e la costante di equilibrio|solo il ΔG ma non K|tutta la termodinamica}} della reazione.",
+        "Una reazione con ΔG < 0 è {{s:*esoergonica|endoergonica}}.",
+        "La velocità cresce con [S] fino a un valore massimo, detto {{s:*V_max|K_m|Q₁₀}}."
+      ]
+    },
+    {
+      "id": "esz5sc-11c",
+      "type": "problema",
+      "lez": "Z5sc11",
+      "liv": "verifica",
+      "titolo": "Michaelis-Menten",
+      "q": "Un enzima ha V_max = 100 unità e K_m = 2 mM: v = V_max · [S]/(K_m + [S]).",
+      "dati": [
+        "V_max = 100",
+        "K_m = 2 mM"
+      ],
+      "parti": [
+        {
+          "q": "Velocità con [S] = 6 mM.",
+          "sol": {
+            "v": 75,
+            "tol": 0.2
+          },
+          "hint": [
+            "100 · 6 ÷ 8."
+          ],
+          "svolto": [
+            "600 ÷ 8 = 75."
+          ]
+        },
+        {
+          "q": "Velocità con [S] = 18 mM.",
+          "sol": {
+            "v": 90,
+            "tol": 0.2
+          },
+          "hint": [
+            "100 · 18 ÷ 20."
+          ],
+          "svolto": [
+            "1800 ÷ 20 = 90."
+          ]
+        },
+        {
+          "q": "Con quale [S] (mM) si raggiunge l'80% di V_max?",
+          "sol": {
+            "v": 8,
+            "tol": 0.1
+          },
+          "hint": [
+            "0,8 = S/(2 + S)."
+          ],
+          "svolto": [
+            "S = 4 · K_m = 8 mM."
+          ]
+        },
+        {
+          "q": "Con un inibitore competitivo K_m apparente = 6 mM. Velocità con [S] = 8 mM, un decimale.",
+          "sol": {
+            "v": 57.1,
+            "tol": 0.2
+          },
+          "hint": [
+            "100 · 8 ÷ 14."
+          ],
+          "svolto": [
+            "800 ÷ 14 = 57,1."
+          ]
+        }
+      ]
+    }
+  ]
+}

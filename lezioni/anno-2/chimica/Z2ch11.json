@@ -1,0 +1,350 @@
+{
+  "id": "Z2ch11",
+  "titolo": "Idrossidi e acidi",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il tappo di una bottiglia di candeggina avverte «corrosivo». L'aceto invece è un acido che usiamo per condire l'insalata. Gli acidi e le basi hanno nomi regolari, costruiti partendo dagli ossidi e dall'acqua: basta sapere che cosa succede quando un ossido incontra una goccia d'acqua.",
+    "goals": [
+      "Ricavare un idrossido da un ossido basico e darne il nome",
+      "Ricavare un ossiacido da un'anidride e darne il nome",
+      "Associare il nome dell'acido al n.o. del non metallo",
+      "Scrivere le equazioni di formazione di idrossidi e ossiacidi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>ossido basico</b> più acqua dà un <b>idrossido</b>: ossido + H₂O → idrossido. Na₂O + H₂O → 2 NaOH. CaO + H₂O → Ca(OH)₂. Gli idrossidi contengono lo ione <b>OH⁻</b>. La formula è metallo + tanti OH quanti ne servono per la carica: NaOH, Ca(OH)₂, Al(OH)₃. Il nome: <b>idrossido di</b> metallo, con n.o. se serve: Fe(OH)₃ idrossido di ferro(III) (ferrico), Fe(OH)₂ idrossido di ferro(II) (ferroso). In acqua danno soluzioni basiche.",
+      "spiegazioni_alternative": [
+        "Per riconoscere un idrossido cerca il gruppo OH alla fine della formula, dopo il metallo."
+      ],
+      "esempio_svolto": [
+        "Scrivi la reazione tra l'ossido di potassio e l'acqua e dai nome al prodotto.",
+        "K₂O + H₂O → ?. Il metallo è K⁺: servono K⁺ e OH⁻ in rapporto 1 : 1.",
+        "K₂O + H₂O → <b>2 KOH</b>. Controllo atomi: K 2 = 2, O 1 + 1 = 2, H 2 = 2.",
+        "Nome: <b>idrossido di potassio</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula dell'idrossido di alluminio?",
+        "opzioni": [
+          "AlOH₃",
+          "Al(OH)₃",
+          "Al₃(OH)",
+          "Al(OH)₂"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Al³⁺ richiede tre OH⁻. Le parentesi mostrano che il pedice 3 vale per tutto il gruppo OH."
+      },
+      "perche": "L'idrossido è fatto da un catione metallico e da tanti OH⁻ quanti bastano a neutralizzare la sua carica. Le parentesi servono quando gli OH sono più di uno."
+    },
+    {
+      "testo": "Un'<b>anidride</b> (ossido acido) più acqua dà un <b>ossiacido</b>: anidride + H₂O → ossiacido. CO₂ + H₂O → H₂CO₃ (<b>acido carbonico</b>). SO₂ + H₂O → H₂SO₃ (<b>solforoso</b>). SO₃ + H₂O → H₂SO₄ (<b>solforico</b>). N₂O₅ + H₂O → 2 HNO₃ (<b>nitrico</b>). N₂O₃ + H₂O → 2 HNO₂ (<b>nitroso</b>). P₂O₅ + 3 H₂O → 2 H₃PO₄ (<b>fosforico</b>). L'acido ha lo stesso n.o. del non metallo dell'anidride.",
+      "esempio_svolto": [
+        "Ricava la formula dell'acido nitrico dall'anidride nitrica N₂O₅.",
+        "N₂O₅ + H₂O → H₂N₂O₆.",
+        "La formula ha un fattore 2 in comune: divido tutto per 2.",
+        "<b>HNO₃</b>. Controllo: N +5, H +1, 3 O = −6: somma 0."
+      ],
+      "prova": {
+        "domanda": "Quale acido si ottiene da SO₃ + H₂O?",
+        "opzioni": [
+          "H₂SO₃",
+          "H₂SO₄",
+          "H₂S",
+          "HSO₃"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "H₂O + SO₃ → H₂SO₄. S resta a +6 e l'acido è solforico."
+      },
+      "perche": "L'acqua porta H e O. Quando i pedici hanno un fattore comune si semplifica e si ottiene la formula dell'acido, con un coefficiente nell'equazione."
+    },
+    {
+      "testo": "Il nome dell'acido segue il numero di ossidazione. Con <b>due stati</b> (S, N, P): n.o. minore → <b>-oso</b>, maggiore → <b>-ico</b>. Con <b>quattro stati</b> (Cl, Br, I): <b>ipo...oso</b> (+1), <b>...oso</b> (+3), <b>...ico</b> (+5), <b>per...ico</b> (+7). Cloro: HClO acido ipocloroso, HClO₂ cloroso, HClO₃ clorico, HClO₄ perclorico. Ogni gradino aggiunge un ossigeno. In una famiglia come questa, più ossigeni significa n.o. maggiore.",
+      "esempio_svolto": [
+        "Qual è il n.o. del cloro in HClO₃ e come si chiama l'acido?",
+        "H +1, O −2 (3 atomi) = −6.",
+        "1 + Cl − 6 = 0, quindi Cl = <b>+5</b>.",
+        "+5 è il terzo stato: acido <b>clorico</b>."
+      ],
+      "prova": {
+        "domanda": "Come si chiama HClO₄?",
+        "opzioni": [
+          "Acido clorico",
+          "Acido cloroso",
+          "Acido ipocloroso",
+          "Acido perclorico"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Cl è +7: il quarto stato, per...ico."
+      },
+      "perche": "Non serve imparare i quattro nomi: serve il n.o. e l'ordine dei quattro stati: +1, +3, +5, +7."
+    },
+    {
+      "testo": "Per scrivere la formula di un ossiacido: parti dal n.o. del non metallo e scegli quanti H e quanti O servono perché la somma dei n.o. faccia zero. Esempio: acido fosforico, P +5. Con H₃PO₄: 3 − 8 + 5 = 0. Acido solforoso, S +4: H₂SO₃: 2 − 6 + 4 = 0. Acido carbonico, C +4: H₂CO₃. Poi controlla sempre la somma. Un acido più un idrossido dà un sale e acqua: HCl + NaOH → NaCl + H₂O. È la reazione di <b>neutralizzazione</b>.",
+      "esempio_svolto": [
+        "Scrivi la formula dell'acido nitroso (N +3).",
+        "Provo HNO₂: H +1, N +3, O −2 ·2 = −4.",
+        "Somma: 1 + 3 − 4 = 0. Funziona.",
+        "Formula: <b>HNO₂</b>. L'acido nitrico (N +5) ha un ossigeno in più: HNO₃."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula dell'acido solforico?",
+        "opzioni": [
+          "H₂SO₄",
+          "HSO₄",
+          "H₂SO₃",
+          "H₂S₂O₇"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con S +6: 2 + 6 − 8 = 0. H₂SO₃ è l'acido solforoso."
+      },
+      "perche": "La somma dei n.o. a zero è il test per ogni formula. Se non fa zero, c'è un errore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Formula dell'idrossido di calcio:",
+      "opzioni": [
+        "CaOH₂",
+        "CaOH",
+        "Ca(OH)₂",
+        "Ca₂OH"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Ca(OH)₂",
+      "spiegazione": "Ca²⁺ con due OH⁻; le parentesi racchiudono il gruppo."
+    },
+    {
+      "domanda": "Nome di Fe(OH)₃ (Stock):",
+      "opzioni": [
+        "Idrossido di ferro(II)",
+        "Triidrossido di ferro(I)",
+        "Ossido di ferro(III)",
+        "Idrossido di ferro(III)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Idrossido di ferro(III)",
+      "spiegazione": "Tre OH⁻ (−3): il ferro è +3."
+    },
+    {
+      "domanda": "Quanti atomi di ossigeno ha l'idrossido di bario, Ba(OH)₂?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Il pedice fuori dalle parentesi moltiplica il gruppo.",
+      "spiegazione": "Il gruppo OH è ripetuto due volte: 2 O e 2 H."
+    },
+    {
+      "domanda": "Qual è il prodotto di CO₂ + H₂O?",
+      "opzioni": [
+        "H₂CO₂",
+        "C(OH)₂",
+        "H₂CO₃",
+        "CH₂O₃"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "H₂CO₃",
+      "spiegazione": "2 H, 1 C e 3 O: acido carbonico."
+    },
+    {
+      "domanda": "Come si chiama H₃PO₄?",
+      "opzioni": [
+        "Acido fosforoso",
+        "Acido fosforico",
+        "Acido fosfidrico",
+        "Fosfato di idrogeno"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Acido fosforico",
+      "spiegazione": "P è +5, il n.o. maggiore: -ico."
+    },
+    {
+      "domanda": "Numero di ossidazione di Cl in HClO₂:",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "H +1, due O −2.",
+      "spiegazione": "1 + Cl − 4 = 0, quindi Cl = +3. Acido cloroso."
+    },
+    {
+      "domanda": "Quale acido contiene cloro con n.o. +1?",
+      "opzioni": [
+        "HClO",
+        "HClO₂",
+        "HClO₃",
+        "HClO₄"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "HClO",
+      "spiegazione": "1 − 2 + Cl = 0 dà +1. È l'acido ipocloroso."
+    },
+    {
+      "domanda": "Quale dei seguenti è un idracido?",
+      "opzioni": [
+        "HBr",
+        "HNO₃",
+        "H₃PO₄",
+        "H₂SO₄"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "HBr",
+      "spiegazione": "HBr ha H e un alogeno, senza ossigeno. Gli altri sono ossiacidi."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-11-b",
+      "type": "completa",
+      "lez": "Z2ch11",
+      "liv": "base",
+      "titolo": "Idrossidi",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Na₂O + H₂O → {{n:2}} NaOH",
+        "Ca(OH)₂ si chiama idrossido di {{t:calcio}}.",
+        "La formula dell'idrossido di alluminio è {{t:Al(OH)₃|Al(OH)3}}.",
+        "Dopo la parentesi di Ba(OH)₂ il pedice 2 vale per il gruppo {{t:OH}}."
+      ]
+    },
+    {
+      "id": "esz2ch-11-m",
+      "type": "problema",
+      "lez": "Z2ch11",
+      "liv": "medio",
+      "titolo": "Gli acidi del cloro",
+      "min": 7,
+      "q": "Gli ossiacidi del cloro sono HClO, HClO₂, HClO₃, HClO₄.",
+      "parti": [
+        {
+          "q": "Numero di ossidazione di Cl in HClO₃.",
+          "sol": {
+            "v": 5
+          },
+          "hint": [
+            "1 + Cl − 6 = 0."
+          ]
+        },
+        {
+          "q": "Numero di ossidazione di Cl in HClO₄.",
+          "sol": {
+            "v": 7
+          },
+          "hint": [
+            "1 + Cl − 8 = 0."
+          ]
+        },
+        {
+          "q": "Come si chiama HClO?",
+          "kind": "testo",
+          "sol": [
+            "acido ipocloroso",
+            "ipocloroso"
+          ],
+          "hint": [
+            "Cl +1: il primo stato."
+          ]
+        },
+        {
+          "q": "Come si chiama HClO₄?",
+          "kind": "testo",
+          "sol": [
+            "acido perclorico",
+            "perclorico"
+          ],
+          "hint": [
+            "Cl +7: l'ultimo stato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-11-v",
+      "type": "completa",
+      "lez": "Z2ch11",
+      "liv": "verifica",
+      "titolo": "Dall'anidride all'acido",
+      "min": 8,
+      "q": "Completa le equazioni con la formula dell'acido (puoi scrivere i pedici come cifre, per esempio H2SO4).",
+      "righe": [
+        "SO₃ + H₂O → {{t:H₂SO₄|H2SO4}}",
+        "N₂O₃ + H₂O → 2 {{t:HNO₂|HNO2}}",
+        "P₂O₅ + 3 H₂O → 2 {{t:H₃PO₄|H3PO4}}",
+        "CO₂ + H₂O → {{t:H₂CO₃|H2CO3}}",
+        "Cl₂O₇ + H₂O → 2 {{t:HClO₄|HClO4}}"
+      ]
+    },
+    {
+      "id": "esz2ch-11-o",
+      "type": "ordina",
+      "lez": "Z2ch11",
+      "liv": "medio",
+      "titolo": "Gli acidi del cloro in ordine",
+      "q": "Ordina per numero di ossidazione del cloro crescente.",
+      "items": [
+        "HClO",
+        "HClO₂",
+        "HClO₃",
+        "HClO₄"
+      ],
+      "nota": "+1; +3; +5; +7. I nomi: ipocloroso, cloroso, clorico, perclorico.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-11-ap",
+      "type": "aperta",
+      "lez": "Z2ch11",
+      "liv": "medio",
+      "titolo": "Dall'anidride all'ossiacido",
+      "q": "Spiega come si ottiene l'acido solforico a partire da SO₃ e scrivi l'equazione.",
+      "parole": [
+        25,
+        80
+      ],
+      "traccia": [
+        "Che cosa si aggiunge all'anidride?",
+        "Come si controlla il numero di ossidazione dello zolfo?"
+      ],
+      "modello": "Si ottiene facendo reagire l'anidride solforica, SO₃, con l'acqua: SO₃ + H₂O → H₂SO₄. L'acqua porta due idrogeni e un ossigeno. Lo zolfo ha numero di ossidazione +6 prima e dopo la reazione. Controllo: 2 + 6 − 8 = 0. Per questo l'acido si chiama solforico, con il suffisso -ico.",
+      "concetti": [
+        {
+          "k": "ani",
+          "nome": "Anidride + acqua",
+          "sin": [
+            "acqua",
+            "h2o",
+            "H₂O"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ac",
+          "nome": "H₂SO₄",
+          "sin": [
+            "h2so4",
+            "H₂SO₄"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "no",
+          "nome": "Numero di ossidazione +6 invariato",
+          "sin": [
+            "invariato",
+            "non cambia",
+            "prima e dopo",
+            "numero di ossidazione"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ico",
+          "nome": "Suffisso -ico",
+          "sin": [
+            "suffisso",
+            "solforico"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

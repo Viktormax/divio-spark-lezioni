@@ -1,0 +1,144 @@
+{
+  "id": "l32",
+  "titolo": "Terza declinazione: i neutri",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Nome, corpo, tempo, fiume: i neutri della 3ª hanno le stesse regole degli altri neutri, ma con desinenze proprie. Ricorda che nominativo e accusativo coincidono.",
+    "goals": [
+      "Declinare nomen, corpus, tempus",
+      "Applicare la regola dei neutri",
+      "Riconoscere i temi in -or- e -in-",
+      "Tradurre frasi con neutri"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Nomen, nominis</b> (nome, n.): <b>sing.</b> nomen, nominis, nomini, nomen, nomen, nomine; <b>plur.</b> nomina, nominum, nominibus, nomina, nomina, nominibus. Come <b>corpus, corporis</b> (corpo), <b>tempus, temporis</b> (tempo), <b>flumen, fluminis</b> (fiume), <b>carmen, carminis</b> (canto), <b>caput, capitis</b> (testa, capo), <b>opus, operis</b> (opera, lavoro). Nei neutri in -us il tema è in -or- o -er-: corpus → corporis; opus → operis. Attenzione: non tutti i nomi della 3ª in -us sono neutri: <i>virtus, virtutis</i> e <i>salus, salutis</i> sono femminili e hanno tema in -t-.",
+      "spiegazioni_alternative": [
+        "Se un nome di 3ª si chiude in -us ed è neutro (tempus), il genitivo è -oris/-eris, mai -i (cfr. lupus, lupi che è 2ª)."
+      ],
+      "esempio_svolto": [
+        "<b>Corpus aegrum</b>: un corpo malato.",
+        "<b>Flumina magna sunt.</b> I fiumi sono grandi.",
+        "<b>Poeta carmina scribit.</b> Il poeta scrive canti."
+      ],
+      "prova": {
+        "domanda": "Genitivo di \"tempus\":",
+        "opzioni": [
+          "temporis",
+          "tempi",
+          "tempus",
+          "tempis"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-oris."
+      },
+      "perche": "Regola dei neutri: nominativo, accusativo e vocativo sono uguali al singolare; al plurale terminano in -a. Il tema, per i neutri in -us, è in -or-/-er-: un residuo di una consonante r che si trasformava da s tra due vocali (rotacismo)."
+    },
+    {
+      "testo": "<b>Accordo con gli aggettivi</b>. Gli aggettivi della 1ª classe si accordano normalmente: <b>nomen bonum</b>, <b>flumina magna</b>, <b>tempora mala</b>. Attenzione: un neutro plurale in -a, come <b>nomina</b>, non è un femminile singolare di 1ª declinazione. Verbi al plurale con neutri plurali: <b>Tempora mutantur</b> (i tempi cambiano). Un neutro singolare ha il verbo al singolare: <b>Carmen pulchrum est.</b>",
+      "spiegazioni_alternative": [
+        "Neutro plurale: -a, aggettivo in -a, verbo plurale. Femminile singolare: -a, aggettivo in -a, verbo singolare."
+      ],
+      "esempio_svolto": [
+        "<b>Magna flumina Italiam fecundant.</b> I grandi fiumi rendono feconda l'Italia (Italiam: acc.)."
+      ],
+      "prova": {
+        "domanda": "\"Nomina clara\" è…",
+        "opzioni": [
+          "neutro plurale (nom. o acc.)",
+          "femminile singolare",
+          "maschile plurale",
+          "genitivo singolare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Neutro."
+      },
+      "perche": "Distinguere neutri plurali da femminili singolari è una trappola frequente: l'aggettivo e il verbo risolvono il dubbio."
+    },
+    {
+      "testo": "<b>Applicazioni</b>. <b>Poeta carmina scribit, pueri audiunt.</b> Il poeta scrive canti, i ragazzi ascoltano. <b>Nomen regis populus audit.</b> Il popolo ascolta il nome del re. <b>Cum fluminibus Italia est pulchra.</b> L'Italia è bella con i suoi fiumi. <b>Opera hominum diu manent.</b> Le opere degli uomini durano a lungo. Strategia: individua il verbo, poi i nomi in nominativo, poi quelli in altri casi. Per i neutri, l'oggetto e il soggetto si distinguono dal contesto.",
+      "spiegazioni_alternative": [
+        "Se la frase ha già un soggetto maschile/femminile ben riconoscibile, il neutro è oggetto."
+      ],
+      "esempio_svolto": [
+        "<b>Servus corpus dominae portat.</b> Il servo porta il corpo della padrona."
+      ],
+      "prova": {
+        "domanda": "In \"Rex nomen suum scribit\", \"nomen\" è…",
+        "opzioni": [
+          "accusativo (oggetto)",
+          "nominativo",
+          "genitivo",
+          "vocativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "rex è già soggetto."
+      },
+      "perche": "Con i neutri il caso non basta: serve il senso. Più traduci, più riconosci i soggetti ovvi (persone, animali) e gli oggetti (cose)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nominativo plurale di \"carmen\":",
+      "opzioni": [
+        "carmina",
+        "carmines",
+        "carmenes",
+        "carmini"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "carmina",
+      "spiegazione": "Neutro: -a."
+    },
+    {
+      "domanda": "Genitivo plurale di \"corpus\":",
+      "opzioni": [
+        "corporum",
+        "corporium",
+        "corpora",
+        "corporis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "corporum",
+      "spiegazione": "-um."
+    },
+    {
+      "domanda": "Ablativo singolare di \"flumen\":",
+      "opzioni": [
+        "flumine",
+        "flumini",
+        "flumen",
+        "flumina"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "flumine",
+      "spiegazione": "-e."
+    },
+    {
+      "domanda": "Un nome neutro della 3ª che finisce in -us, come tempus, ha genitivo…",
+      "opzioni": [
+        "in -oris o -eris",
+        "in -i, come lupus",
+        "in -ae, come rosa",
+        "uguale al nominativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in -oris o -eris",
+      "spiegazione": "Tempus, temporis; genus, generis. Non tutti i nomi in -us della 3ª sono neutri: virtus, virtutis è femminile."
+    },
+    {
+      "domanda": "Traduci \"Tempora mutantur\".",
+      "opzioni": [
+        "I tempi cambiano",
+        "Il tempo cambia",
+        "I tempi sono cambiati",
+        "Cambiano il tempo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I tempi cambiano",
+      "spiegazione": "Neutro plurale + verbo plurale."
+    }
+  ]
+}

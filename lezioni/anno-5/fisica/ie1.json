@@ -1,0 +1,134 @@
+{
+  "id": "ie1",
+  "titolo": "Induzione elettromagnetica e legge di Lenz",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Nel 1831 Faraday muove un magnete dentro una bobina e vede un galvanometro scattare: un campo magnetico che VARIA genera una corrente. Da qui nasce tutta l'elettricità industriale.",
+    "goals": [
+      "Enunciare la legge di Faraday-Neumann",
+      "Applicare la legge di Lenz",
+      "Calcolare la f.e.m. in una spira mobile",
+      "Spiegare dinamo e correnti parassite"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Legge di Faraday-Neumann</b>: la f.e.m. indotta è <b>ε = −ΔΦ(B)/Δt</b> (per N spire: −N·ΔΦ/Δt). Il flusso può cambiare variando B, la superficie S o l'angolo θ. Se il flusso è costante, non c'è f.e.m., anche con B fortissimo. Muovi il magnete nella simulazione: la f.e.m. è massima quando il flusso cambia più in fretta.",
+      "spiegazioni_alternative": [
+        "Fermo = nessun effetto. Movimento veloce = f.e.m. grande.",
+        "Il segno meno è la legge di Lenz (prossima carta)."
+      ],
+      "esempio_svolto": [
+        "Spira S = 100 cm², B passa da 0 a 0,5 T in 0,1 s",
+        "ΔΦ = 0,5·0,01 = 5×10⁻³ Wb; ε = 5×10⁻³/0,1 = <b>0,05 V</b>",
+        "Con N = 200: 10 V."
+      ],
+      "prova": {
+        "domanda": "Un magnete fermo dentro la bobina induce…",
+        "opzioni": [
+          "nessuna f.e.m.",
+          "la massima f.e.m.",
+          "una f.e.m. costante",
+          "una corrente continua"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔΦ = 0."
+      },
+      "perche": "Una corrente è indotta solo se c'è una variazione di flusso: la natura \"reagisce al cambiamento\", non alla presenza del campo. La velocità della variazione determina l'intensità.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Legge di Lenz</b>: la corrente indotta ha un verso tale da <b>opporsi alla causa</b> che l'ha generata (il segno meno). Avvicino un polo nord a una spira: nasce una corrente che crea un polo nord rivolto verso il magnete, che lo respinge. Allontanandolo: polo sud, che lo trattiene. È <b>conservazione dell'energia</b>: il lavoro che fai contro la repulsione si trasforma in energia elettrica. Se l'effetto aiutasse la causa, ricaveresti energia dal nulla.",
+      "spiegazioni_alternative": [
+        "Lenz: \"la natura odia i cambiamenti di flusso e cerca di annullarli\".",
+        "Flusso che aumenta → la corrente crea un campo opposto. Flusso che diminuisce → campo concorde."
+      ],
+      "esempio_svolto": [
+        "Una calamita scende in un tubo di rame: cade lentamente. Le correnti indotte creano un campo che la frena (freni elettromagnetici dei treni)."
+      ],
+      "prova": {
+        "domanda": "La legge di Lenz è conseguenza della conservazione…",
+        "opzioni": [
+          "dell'energia",
+          "della massa",
+          "della carica",
+          "del momento angolare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Altrimenti moto perpetuo."
+      },
+      "perche": "Se la corrente indotta avesse verso opposto, spingerebbe il magnete ad avvicinarsi sempre di più, aumentando la corrente: moto perpetuo. L'energia ci dice che il segno deve essere tale da opporsi."
+    },
+    {
+      "testo": "<b>Spira mobile in campo uniforme</b>: un lato di lunghezza L che si muove a velocità v ⟂ B ha f.e.m. <b>ε = B·L·v</b> (f.e.m. cinetica). La corrente è i = BLv/R e sul conduttore agisce una forza frenante F = B²L²v/R. <b>Correnti parassite</b> (di Foucault): nei metalli massicci si inducono correnti che dissipano calore (piano a induzione, freni) e vanno limitate con lamierini isolati nei trasformatori. <b>Dinamo</b>: induzione dal moto di una spira in B.",
+      "spiegazioni_alternative": [
+        "Più veloce muovi il conduttore, maggiore la f.e.m.: ε ∝ v."
+      ],
+      "esempio_svolto": [
+        "Sbarra L = 0,5 m, v = 4 m/s, B = 0,6 T",
+        "ε = 0,6·0,5·4 = <b>1,2 V</b>",
+        "Con R = 0,3 Ω: i = 4 A; F frenante = 0,6·4·0,5 = 1,2 N."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la velocità della sbarra, ε…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "quadruplica",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ε = BLv."
+      },
+      "perche": "Sugli elettroni del lato mobile agisce la forza di Lorentz qvB: li spinge lungo il filo creando una ddp. È la stessa legge di Faraday vista dal punto di vista della forza di Lorentz."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "ΔΦ = 0,02 Wb in 0,05 s, N = 10: |ε| (V)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "NΔΦ/Δt.",
+      "spiegazione": "4 V."
+    },
+    {
+      "domanda": "Sbarra L=0,4 m, v=5 m/s, B=0,25 T: ε (V)",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "BLv.",
+      "spiegazione": "0,5 V."
+    },
+    {
+      "domanda": "Avvicino il polo nord a una spira: sulla faccia rivolta si crea un polo…",
+      "opzioni": [
+        "nord",
+        "sud",
+        "nessuno",
+        "alternato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nord",
+      "spiegazione": "Respinge."
+    },
+    {
+      "domanda": "R = 2 Ω, ε = 1 V: i (A)",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "ε/R.",
+      "spiegazione": "0,5 A."
+    },
+    {
+      "domanda": "Se il flusso è costante la f.e.m. è…",
+      "opzioni": [
+        "nulla",
+        "massima",
+        "dipende da B",
+        "infinita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nulla",
+      "spiegazione": "ΔΦ = 0."
+    }
+  ]
+}

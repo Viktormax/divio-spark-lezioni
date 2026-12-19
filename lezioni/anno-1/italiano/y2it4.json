@@ -1,0 +1,209 @@
+{
+  "id": "y2it4",
+  "titolo": "Ortografia: i casi difficili",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Una lettera cambia tutto: «anno» e «hanno», «c'è» e «ce». In questi casi la pronuncia non aiuta, serve un test. Qui impari i test, non l'elenco delle regole a memoria.",
+    "goals": [
+      "Scrivere correttamente ho, hai, ha, hanno e distinguerli da o, ai, a, anno",
+      "Usare l'accento nelle parole che si distinguono solo per quello",
+      "Usare l'apostrofo e il troncamento senza errori",
+      "Applicare le regole sui plurali in -cia/-gia e su cu/qu/cqu"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Quattro voci di <b>avere</b> si scrivono con la <b>h</b>: <b>ho, hai, ha, hanno</b>. La h non si sente ma serve a distinguerle da <b>o</b> (scelta), <b>ai</b> e <b>a</b> (preposizioni), <b>anno</b> (dodici mesi). Test: sostituisci con <i>avevo, avevi, aveva, avevano</i>. Se la frase regge, è il verbo e serve la h. <i>Ha finito</i> = <i>aveva finito</i>; <i>Vado a Roma</i> = «vado aveva Roma»? No: preposizione.",
+      "approfondimento": "Errori tipici: «O visto» per <i>Ho visto</i>; «A fame» per <i>Ha fame</i>; «L'anno vinto» per <i>Hanno vinto</i>. Caso limite: in <i>Non ha a che fare con me</i> ci sono sia il verbo (ha) sia la preposizione (a). Il test con «aveva» vale solo per il verbo: <i>aveva a che fare</i> regge, «ha aveva che fare» no.",
+      "spiegazioni_alternative": [
+        "Se puoi mettere «avevo, avevi, aveva, avevano», scrivi la h. Se no, niente h.",
+        "«O» con l'accento non esiste: la forma è solo «o» (scelta) oppure «ho» (verbo)."
+      ],
+      "esempio_svolto": [
+        "Il test della sostituzione",
+        "Frase: «___ finito i compiti e vado ___ Roma ___ ___ Napoli.»",
+        "1) «Avevo finito» funziona: <i>Ho</i>.",
+        "2) «Vado avevo Roma» non funziona: <i>a</i> (preposizione).",
+        "3) Tra due città c'è una scelta: <i>o</i> (senza h). Poi di nuovo <i>a</i>.",
+        "Frase completa: «Ho finito i compiti e vado a Roma o a Napoli.»"
+      ],
+      "prova": {
+        "domanda": "Quale frase è scritta correttamente?",
+        "opzioni": [
+          "Anno comprato un anno di abbonamento.",
+          "Hanno comprato un hanno di abbonamento.",
+          "Anno comprato un hanno di abbonamento.",
+          "Hanno comprato un anno di abbonamento."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il primo è il verbo avere (avevano comprato); il secondo è il sostantivo anno."
+      },
+      "perche": "La h non ha suono, ma cambia la funzione della parola: ha = verbo, a = preposizione. Un errore di h non è un dettaglio: cambia la frase.",
+      "interattivo": true
+    },
+    {
+      "testo": "Molte parole di una sola sillaba si distinguono solo per l'<b>accento</b>: <b>è</b> (verbo essere) e <b>e</b> (congiunzione); <b>dà</b> (verbo dare) e <b>da</b> (preposizione); <b>là, lì</b> (luogo) e <b>la, li</b> (articolo e pronome); <b>sì</b> (risposta) e <b>si</b> (pronome); <b>sé</b> (pronome) e <b>se</b> (congiunzione); <b>né</b> (nemmeno) e <b>ne</b> (pronome). Sostituzioni utili: <b>è</b> con <i>era</i>, <b>dà</b> con <i>dava</i>, <b>là</b> con <i>in quel posto</i>.",
+      "approfondimento": "Caso limite: «se stesso» e «sé stesso» sono ammessi entrambi; oggi la seconda forma è molto diffusa. Attenzione ai monosillabi che non vogliono accento: <i>fa, sta, va, sto, qua, qui</i> (non «fà», «stà», «qù»). Errore tipico: «Né» al posto di «ne» nella frase «Ne ho due»: se non significa «nemmeno», non ci vuole l'accento.",
+      "spiegazioni_alternative": [
+        "Se puoi sostituire con «era», scrivi è; se puoi mettere «Anna» e «Luca» uniti, scrivi e.",
+        "«Né … né» viene sempre in coppia (o con un altro «non»): è la negazione che unisce."
+      ],
+      "esempio_svolto": [
+        "Metti l'accento dove serve",
+        "Frase: «Se non ha ne fame ne sete, da pure il suo panino a lui.»",
+        "«Né fame né sete» = nemmeno fame e nemmeno sete: <i>né … né</i> con l'accento.",
+        "«da pure» = «dà» (dava): verbo, accento.",
+        "Frase corretta: «Se non ha né fame né sete, dà pure il suo panino a lui.»"
+      ],
+      "prova": {
+        "domanda": "Quale frase è scritta correttamente?",
+        "opzioni": [
+          "Ne Luca ne Anna sono venuti.",
+          "Né Luca ne Anna sono venuti.",
+          "Ne Luca né Anna sono venuti.",
+          "Né Luca né Anna sono venuti."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Qui «né … né» significa «nemmeno … nemmeno» e vuole l'accento in entrambi i casi."
+      },
+      "perche": "L'accento qui non indica dove cade la voce ma quale parola è. Come per la h, serve a evitare ambiguità: «Anna da un libro» e «Anna dà un libro» sono frasi diverse.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>apostrofo</b> segna una lettera caduta davanti a una vocale (<b>elisione</b>): <i>l'amica, un'amica, c'è, dov'è</i>. <b>C'è</b> = ci + è: <i>C'è un problema</i>. <b>Ce</b> sta davanti a lo, la, li, le, ne: <i>Ce l'ho</i>, <i>Ce ne sono due</i>. <b>L'ha</b> (lo/la ha) non è <b>la</b>: <i>La vedo</i> ma <i>L'ha vista</i>. Il <b>troncamento</b> toglie invece una sillaba e non vuole l'apostrofo: <i>qual è</i>, <i>un amico</i>, <i>buon anno</i>. Fa eccezione <i>un po'</i>, che vuole l'apostrofo perché «po» da sola non esiste.",
+      "approfondimento": "Errori frequenti: «qual'è» (corretto: <i>qual è</i>), «un pò» (corretto: <i>un po'</i>), «un'amico» (corretto: <i>un amico</i>, maschile: niente apostrofo), «un amica» (corretto: <i>un'amica</i>, femminile: apostrofo). Test per un/un': sostituisci con «una»/«uno»: se «una amica» è la forma piena, ci vuole l'apostrofo.",
+      "spiegazioni_alternative": [
+        "Femminile + vocale → apostrofo (un'amica). Maschile + vocale → niente (un amico).",
+        "Prova: si dice anche «qual buon vento», davanti a consonante. Se la forma tronca esiste anche davanti a consonante, è un troncamento e non vuole l'apostrofo."
+      ],
+      "esempio_svolto": [
+        "Correggi",
+        "«Qual'è il tuo zaino? Un pò vecchio, ma ce l'ho ancora.»",
+        "«Qual'è» → <i>Qual è</i>: troncamento, niente apostrofo.",
+        "«un pò» → <i>un po'</i>: troncamento con apostrofo e senza accento.",
+        "«Ce l'ho» è corretto: ce + lo + ho, con elisione di «lo»."
+      ],
+      "prova": {
+        "domanda": "Quale scrittura è corretta?",
+        "opzioni": [
+          "Quale' la tua materia preferita?",
+          "Qua l'è la tua materia preferita?",
+          "Qual è la tua materia preferita?",
+          "Qual'è la tua materia preferita?"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "«Qual è» è un troncamento e non vuole l'apostrofo."
+      },
+      "perche": "L'apostrofo ricorda che qui c'era una lettera e ora non c'è più. Il troncamento è un'altra cosa: l'ultima sillaba cade, ma non c'è nessuna vocale da segnare."
+    },
+    {
+      "testo": "Altri punti che causano errori. <b>CU, QU, CQU</b>: quasi sempre <i>qu</i> (<i>quadro</i>), ma <i>cu</i> in <i>cuore, scuola, cuoco, cuoio</i>; <i>cqu</i> in <i>acqua, acquisto, nacque, piacque, tacque</i>; l'unica parola con <i>qq</i> è <i>soqquadro</i>. <b>Plurali in -cia e -gia</b>: se prima c'è una <b>consonante</b>, la i cade (<i>arancia → arance, spiaggia → spiagge</i>); se prima c'è una <b>vocale</b>, la i resta (<i>camicia → camicie, valigia → valigie</i>). <b>Prima di p e b</b> si scrive <b>m</b>: <i>campo, ambiente, tromba</i>. Le <b>doppie</b> cambiano il significato: <i>pala/palla, caro/carro, sete/sette</i>.",
+      "approfondimento": "Casi limite sui plurali: <i>farmacia → farmacie</i> e <i>bugia → bugie</i> mantengono la i perché è accentata (la i si sente). Errori tipici: «aqua», «squola», «quore», «arancie», «scenza» (corretto: <i>scienza</i>, con la i, come in <i>coscienza</i>). Se hai un dubbio e non senti la differenza, il dizionario è la risposta più veloce.",
+      "spiegazioni_alternative": [
+        "Plurale in -cia/-gia: guarda la lettera prima. Consonante → cade la i. Vocale → resta la i.",
+        "Prima di p e b si scrive m: campo, ambiente, tromba, impossibile."
+      ],
+      "esempio_svolto": [
+        "Plurali in -cia e -gia",
+        "«Arancia»: prima di -cia c'è la n, una consonante. Plurale <i>arance</i>.",
+        "«Camicia»: prima di -cia c'è la i della sillaba mi. Plurale <i>camicie</i>.",
+        "«Valigia»: prima c'è una vocale. Plurale <i>valigie</i>.",
+        "«Spiaggia»: prima c'è la g (doppia). Plurale <i>spiagge</i>."
+      ],
+      "prova": {
+        "domanda": "Qual è il plurale corretto di «arancia»?",
+        "opzioni": [
+          "aranci",
+          "arancee",
+          "arance",
+          "arancie"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Prima di -cia c'è la consonante n: la i cade."
+      },
+      "perche": "Sono regole con poche eccezioni: conoscerle toglie una parte consistente degli errori. Per le doppie conviene confrontare la famiglia di parole: <i>nonno, nonna, nonnino</i>."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quante h devi aggiungere per correggere? «Anno finito i compiti e a chiamato Luca: lui a detto di sì, ma non o tempo.»",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Prova la sostituzione con avevano / aveva / avevo in ogni punto sospetto.",
+      "spiegazione": "Anno→hanno, a chiamato→ha chiamato, a detto→ha detto, o tempo→ho tempo: quattro correzioni."
+    },
+    {
+      "domanda": "Quale frase contiene un errore?",
+      "opzioni": [
+        "Ce l'ho io, non preoccuparti.",
+        "Qual'è la capitale della Francia?",
+        "Un po' di pazienza, per favore.",
+        "C'è un gatto sul tetto di casa."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Qual'è la capitale della Francia?",
+      "spiegazione": "«Qual è» è un troncamento e non vuole l'apostrofo."
+    },
+    {
+      "domanda": "Il plurale di «camicia» e di «spiaggia» è, nell'ordine…",
+      "opzioni": [
+        "camicie, spiagge",
+        "camice, spiagge",
+        "camicie, spiaggie",
+        "camice, spiaggie"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "camicie, spiagge",
+      "spiegazione": "Prima di -cia c'è una vocale (la i resta); prima di -gia c'è una consonante (la i cade)."
+    },
+    {
+      "domanda": "Quale parola è scritta correttamente?",
+      "opzioni": [
+        "socquadro",
+        "sockuadro",
+        "soquadro",
+        "soqquadro"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "soqquadro",
+      "spiegazione": "Soqquadro è l'unica parola italiana con qq."
+    },
+    {
+      "domanda": "Scegli la frase corretta.",
+      "opzioni": [
+        "Ne io ne lui lo sappiamo.",
+        "Né io né lui lo sappiamo.",
+        "Ne io né lui lo sappiamo.",
+        "Né io ne lui lo sappiamo."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Né io né lui lo sappiamo.",
+      "spiegazione": "Con il significato di «nemmeno» ci vuole l'accento in entrambe le parti."
+    },
+    {
+      "domanda": "In «Dammi un po' d'acqua» quali segni servono?",
+      "opzioni": [
+        "un accento su «po» e un apostrofo su «d»",
+        "nessun segno",
+        "un accento sia su «po» sia su «d»",
+        "un apostrofo dopo «po» e uno dopo «d»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un apostrofo dopo «po» e uno dopo «d»",
+      "spiegazione": "«Un po'» è un troncamento di «poco» e «d'acqua» è un'elisione di «di»."
+    },
+    {
+      "domanda": "Completa: «Non ___ ancora deciso se andare ___ mare ___ in montagna.»",
+      "opzioni": [
+        "o, al, o",
+        "ho, a il, ho",
+        "ho, al, o",
+        "ho, al, ho"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "ho, al, o",
+      "spiegazione": "Ho = verbo avere (avevo deciso); al = a + il; o = scelta tra due possibilità."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "it41",
+  "titolo": "Fabula, intreccio e sequenze",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Un racconto è una storia più un modo di raccontarla. Distinguere i due piani è il primo passo per leggere un testo narrativo senza perdersi.",
+    "goals": [
+      "Distinguere fabula e intreccio",
+      "Dividere un testo in sequenze",
+      "Riconoscere la struttura classica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Fabula</b>: gli eventi nell'ordine cronologico in cui avvengono. <b>Intreccio</b>: l'ordine in cui l'autore li racconta. Se la storia parte dalla fine (come nei gialli), l'intreccio differisce dalla fabula.",
+      "spiegazioni_alternative": [
+        "Fabula = la storia come l'avresti vissuta. Intreccio = la storia come ti è raccontata."
+      ],
+      "esempio_svolto": [
+        "Una storia comincia con la scoperta di un furto e solo alla fine racconta come è stato commesso",
+        "La <b>fabula</b> ha prima il piano e il furto, poi la scoperta. L'<b>intreccio</b> parte dalla scoperta."
+      ],
+      "prova": {
+        "domanda": "L'intreccio è…",
+        "opzioni": [
+          "l'ordine in cui il testo racconta i fatti",
+          "l'ordine in cui accadono",
+          "il finale",
+          "il titolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Scelta dell'autore."
+      },
+      "perche": "Cambiare l'ordine crea suspense, curiosità e sorpresa. Un delitto raccontato prima del colpevole è un classico."
+    },
+    {
+      "testo": "Un testo si divide in <b>sequenze</b>: parti con unità di tempo, luogo o azione. Possono essere <b>narrative</b> (azioni), <b>descrittive</b> (aspetto di cose e persone), <b>riflessive</b> (pensieri e commenti), <b>dialogiche</b> (discorso diretto).",
+      "spiegazioni_alternative": [
+        "Cambia sequenza quando cambia tempo, luogo, personaggi o tipo di testo (dall'azione al dialogo)."
+      ],
+      "prova": {
+        "domanda": "Una sequenza che racconta come è fatta una stanza è…",
+        "opzioni": [
+          "descrittiva",
+          "narrativa",
+          "dialogica",
+          "riflessiva"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Descrive."
+      },
+      "perche": "Sapere dividere in sequenze serve per riassumere: ogni sequenza diventa una frase."
+    },
+    {
+      "testo": "<b>Schema narrativo</b>: <b>situazione iniziale</b> (equilibrio), <b>esordio</b> o evento che rompe l'equilibrio, <b>svolgimento</b> (complicazioni, <b>peripezie</b>), <b>climax</b> o punto di massima tensione, <b>scioglimento</b>, <b>situazione finale</b>. Non tutti i racconti li hanno tutti; il finale può essere aperto.",
+      "spiegazioni_alternative": [
+        "Immagina una montagna: salita (esordio e complicazioni), cima (climax), discesa (scioglimento)."
+      ],
+      "prova": {
+        "domanda": "Il momento di massima tensione si chiama…",
+        "opzioni": [
+          "climax",
+          "esordio",
+          "epilogo",
+          "prologo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Punto più alto della storia."
+      },
+      "perche": "Lo schema vale dalle fiabe ai romanzi: lo ritrovi in quasi tutte le storie."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In un giallo si parte dal delitto e poi si ricostruisce il passato: questo riguarda…",
+      "opzioni": [
+        "l'intreccio",
+        "la fabula",
+        "il titolo",
+        "le sequenze dialogiche"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'intreccio",
+      "spiegazione": "Ordine di racconto."
+    },
+    {
+      "domanda": "Una sequenza che riporta una conversazione è…",
+      "opzioni": [
+        "dialogica",
+        "descrittiva",
+        "riflessiva",
+        "narrativa pura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dialogica",
+      "spiegazione": "Discorso diretto."
+    },
+    {
+      "domanda": "Lo scioglimento si trova…",
+      "opzioni": [
+        "dopo il climax",
+        "prima dell'esordio",
+        "nel titolo",
+        "all'inizio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dopo il climax",
+      "spiegazione": "Chiude la tensione."
+    },
+    {
+      "domanda": "Un finale aperto…",
+      "opzioni": [
+        "non risolve del tutto la storia",
+        "manca del tutto",
+        "è sempre un lieto fine",
+        "è sempre tragico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non risolve del tutto la storia",
+      "spiegazione": "Lascia domande aperte."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-it41-b",
+      "type": "ordina",
+      "lez": "it41",
+      "liv": "medio",
+      "titolo": "Fabula: l’ordine dei fatti",
+      "q": "Nel racconto «La lettera nel libro» i fatti non sono narrati nell’ordine in cui accadono. Ordinali come sono accaduti davvero (fabula).",
+      "items": [
+        "Il padre di Luca scrive una lettera e la nasconde in un libro",
+        "Il padre parte per un lungo viaggio",
+        "Dieci anni dopo Luca eredita il libro",
+        "Luca trova la lettera",
+        "Luca legge la lettera e capisce perché il padre era partito"
+      ],
+      "nota": "Il racconto comincia da quando Luca trova la lettera e solo dopo, con un ricordo, torna indietro: questo è l’intreccio."
+    },
+    {
+      "id": "esit1-it41-ap",
+      "type": "aperta",
+      "lez": "it41",
+      "liv": "medio",
+      "titolo": "Analizza il brano di Marta",
+      "q": "Riprendi il brano su Marta e il nonno pescatore: <i>Marta si sveglia prima dell’alba; il nonno non esce in mare perché il vento è troppo forte; Marta capisce che il nonno non ha paura ma aspetta il momento giusto.</i><br>Rispondi: chi racconta? Dove e quando si svolge la scena? Qual è il tema del brano?",
+      "parole": [
+        40,
+        110
+      ],
+      "modello": "Il narratore è esterno, racconta in terza persona e non è un personaggio, ma segue il punto di vista di Marta. La scena si svolge all’alba, in una casa vicino al porto, tra la cucina e il mare. Il tema è la pazienza: saper aspettare il momento giusto non è paura, ma esperienza e prudenza.",
+      "concetti": [
+        {
+          "k": "nar",
+          "nome": "Narratore esterno, terza persona",
+          "sin": [
+            "narratore esterno",
+            "terza persona",
+            "esterno"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pdv",
+          "nome": "Punto di vista di Marta",
+          "sin": [
+            "punto di vista",
+            "Marta+vede",
+            "focalizzazione"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "tem",
+          "nome": "Tempo: alba",
+          "sin": [
+            "alba",
+            "mattina presto",
+            "all’alba"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "luo",
+          "nome": "Luogo: casa, porto, mare",
+          "sin": [
+            "porto",
+            "cucina",
+            "mare",
+            "casa"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "tema",
+          "nome": "Tema: pazienza, prudenza, esperienza",
+          "sin": [
+            "pazienza",
+            "prudenza",
+            "saper aspettare",
+            "esperienza",
+            "attesa",
+            "aspettare"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

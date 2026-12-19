@@ -1,0 +1,395 @@
+{
+  "id": "Z2sc09",
+  "titolo": "Meiosi, gameti e variabilità",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Due fratelli hanno gli stessi genitori, ma non sono uguali (a parte i gemelli identici). Come mai? Perché ogni uovo e ogni spermatozoo sono diversi da tutti gli altri. Il lavoro si fa con la meiosi, che mescola le carte prima di distribuirle.",
+    "goals": [
+      "Spiegare perché servono cellule aploidi",
+      "Descrivere meiosi I e II",
+      "Calcolare le combinazioni con l'assortimento indipendente",
+      "Spiegare la non disgiunzione e la sindrome di Down"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nella riproduzione sessuata due cellule si fondono: ovulo e spermatozoo. Se ognuna avesse 46 cromosomi, lo zigote ne avrebbe 92, e la generazione dopo 184. Serve una divisione che <b>dimezza</b> il numero: la <b>meiosi</b>. Produce i <b>gameti</b>, <b>aploidi</b> (n = 23). La <b>fecondazione</b> ripristina il numero diploide: 23 + 23 = 46. Il ciclo: diploide → meiosi → gameti aploidi → fecondazione → zigote diploide.",
+      "spiegazioni_alternative": [
+        "Meiosi: da 2n a n.",
+        "Fecondazione: da n + n a 2n."
+      ],
+      "esempio_svolto": [
+        "Uomo: 2n = 46, gameti 23.",
+        "Pisello: 2n = 14, gameti 7."
+      ],
+      "prova": {
+        "domanda": "Che cosa succederebbe se i gameti umani avessero 46 cromosomi?",
+        "opzioni": [
+          "lo zigote ne avrebbe 23",
+          "non avverrebbe la fecondazione",
+          "lo zigote sarebbe aploide",
+          "lo zigote ne avrebbe 92"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "46 + 46 = 92: il numero raddoppierebbe a ogni generazione."
+      },
+      "perche": "Solo le cellule della linea germinale (gonadi) fanno meiosi. Le altre cellule del corpo fanno mitosi."
+    },
+    {
+      "testo": "La meiosi è <b>due divisioni</b> consecutive dopo un'unica duplicazione del DNA. <b>Meiosi I</b>: si separano i cromosomi <b>omologhi</b> (due cromosomi duplicati, uno materno e uno paterno). Da una cellula 2n si formano due cellule n, ma ogni cromosoma ha ancora due cromatidi. <b>Meiosi II</b>: si separano i <b>cromatidi fratelli</b>, come in una mitosi. Risultato: <b>4 cellule aploidi</b>. Nella profase I gli omologhi si appaiano e possono scambiarsi tratti di DNA: <b>crossing-over</b> (<b>ricombinazione</b>).",
+      "spiegazioni_alternative": [
+        "Meiosi I: separa gli omologhi. Meiosi II: separa i cromatidi.",
+        "1 cellula 2n → 4 cellule n."
+      ],
+      "esempio_svolto": [
+        "Dopo la meiosi I: 2 cellule, ciascuna con 23 cromosomi doppi.",
+        "Dopo la meiosi II: 4 cellule, ciascuna con 23 cromosomi semplici."
+      ],
+      "prova": {
+        "domanda": "Che cosa si separa nella meiosi I?",
+        "opzioni": [
+          "i cromosomi omologhi",
+          "i cromatidi fratelli",
+          "i due nuclei figli",
+          "le coppie di centrioli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nella meiosi I si separano gli omologhi, nella II i cromatidi."
+      },
+      "perche": "La meiosi I è la «riduzione»: dimezza il numero di cromosomi. La meiosi II assomiglia a una mitosi e non lo cambia ulteriormente."
+    },
+    {
+      "testo": "Perché i gameti sono tutti diversi? Per tre motivi. <b>1. Crossing-over</b>: gli omologhi scambiano tratti di DNA. <b>2. Assortimento indipendente</b>: in metafase I ogni coppia si orienta a caso. Con 23 coppie le combinazioni sono 2²³ = <b>8 388 608</b>. <b>3. Fecondazione casuale</b>: ogni ovulo può incontrare uno qualsiasi degli spermatozoi. Combinando due genitori: (2²³)² = 2⁴⁶ ≈ <b>7,0 · 10¹³</b> (70 mila miliardi), senza contare il crossing-over. Perciò due fratelli (non gemelli identici) sono quasi certamente diversi.",
+      "spiegazioni_alternative": [
+        "2ⁿ combinazioni con n coppie.",
+        "Gemelli identici: derivano dallo stesso zigote, quindi hanno lo stesso DNA."
+      ],
+      "esempio_svolto": [
+        "Pisello: n = 7 coppie, 2⁷ = 128 combinazioni.",
+        "Uomo: 2²³ = 8 388 608."
+      ],
+      "prova": {
+        "domanda": "Un organismo ha 3 coppie di cromosomi. Quanti tipi di gameti può produrre, senza crossing-over?",
+        "opzioni": [
+          "6",
+          "3",
+          "8",
+          "9"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2³ = 8."
+      },
+      "perche": "La variabilità è la materia prima dell'evoluzione: senza di essa non ci sarebbe selezione naturale. La vedremo nell'ultimo modulo."
+    },
+    {
+      "testo": "Quando la meiosi sbaglia: <b>non disgiunzione</b>. Una coppia di omologhi (o di cromatidi) non si separa. Si formano gameti con un cromosoma di troppo o di meno. Se un gamete con due cromosomi 21 incontra un normale, lo zigote ha <b>tre cromosomi 21</b>: <b>trisomia 21</b>, la <b>sindrome di Down</b>. Nel 1959 Jérôme Lejeune e i suoi collaboratori mostrarono che le persone con sindrome di Down hanno un cromosoma in più. La probabilità aumenta con l'età materna, ma la maggior parte dei casi riguarda donne giovani, perché sono molto più numerose le gravidanze.",
+      "spiegazioni_alternative": [
+        "Non disgiunzione: gameti con n+1 o n−1.",
+        "Trisomia 21: tre cromosomi 21."
+      ],
+      "esempio_svolto": [
+        "Gamete n+1 (24) + gamete normale (23) = 47 cromosomi.",
+        "È una trisomia."
+      ],
+      "prova": {
+        "domanda": "Una persona con sindrome di Down ha nelle cellule somatiche…",
+        "opzioni": [
+          "45 cromosomi",
+          "46 cromosomi",
+          "47 cromosomi",
+          "48 cromosomi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Trisomia 21: 46 + 1 = 47."
+      },
+      "perche": "Nella maggior parte dei casi un embrione con un numero sbagliato di cromosomi non si sviluppa. Pochi cromosomi, come il 21, il 18, il 13 e i sessuali, permettono la nascita."
+    },
+    {
+      "testo": "Mitosi e meiosi a confronto.",
+      "spiegazioni_alternative": [
+        "Mitosi: 1 divisione, 2 cellule identiche.",
+        "Meiosi: 2 divisioni, 4 cellule diverse."
+      ],
+      "esempio_svolto": [
+        "Rigenerazione della pelle: mitosi.",
+        "Formazione degli spermatozoi: meiosi."
+      ],
+      "prova": {
+        "domanda": "Quale processo produce quattro cellule aploidi geneticamente diverse?",
+        "opzioni": [
+          "meiosi",
+          "mitosi",
+          "scissione binaria",
+          "citodieresi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Due divisioni, dimezzamento e ricombinazione: meiosi."
+      },
+      "perche": "Un errore frequente è pensare che la meiosi sia una mitosi doppia. Differisce nella meiosi I, dove si separano gli omologhi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Lo scopo principale della meiosi è…",
+      "opzioni": [
+        "far crescere i tessuti dell'organismo",
+        "riparare le ferite e rinnovare la pelle",
+        "duplicare il DNA due volte di fila",
+        "produrre gameti aploidi e variabili"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "produrre gameti aploidi e variabili",
+      "spiegazione": "Dimezza il numero di cromosomi e crea combinazioni nuove."
+    },
+    {
+      "domanda": "Quanti cromosomi ha un gamete umano?",
+      "risposta_numerica": 23,
+      "tolleranza": 0.1,
+      "suggerimento": "Metà di 46.",
+      "spiegazione": "n = 23."
+    },
+    {
+      "domanda": "Quanti gameti diversi può produrre un organismo con 4 coppie di cromosomi (senza crossing-over)?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "2⁴.",
+      "spiegazione": "2⁴ = 16."
+    },
+    {
+      "domanda": "Quante combinazioni di cromosomi nei gameti umani con 23 coppie, senza crossing-over?",
+      "risposta_numerica": 8388608,
+      "tolleranza": 1,
+      "suggerimento": "2²³.",
+      "spiegazione": "2²³ = 8 388 608."
+    },
+    {
+      "domanda": "Quale evento della profase I aumenta la variabilità?",
+      "opzioni": [
+        "duplicazione del DNA",
+        "crossing-over tra omologhi",
+        "separazione dei cromatidi",
+        "dissoluzione del nucleolo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "crossing-over tra omologhi",
+      "spiegazione": "Lo scambio di tratti fra omologhi produce cromosomi con nuove combinazioni."
+    },
+    {
+      "domanda": "Quante cellule si ottengono alla fine di una meiosi?",
+      "opzioni": [
+        "quattro, aploidi",
+        "due, diploidi",
+        "due, aploidi",
+        "quattro, diploidi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quattro, aploidi",
+      "spiegazione": "Due divisioni successive: 1 → 2 → 4 cellule n."
+    },
+    {
+      "domanda": "La non disgiunzione causa…",
+      "opzioni": [
+        "cromosomi più lunghi",
+        "gameti diploidi sempre fertili",
+        "gameti con un cromosoma in più o in meno",
+        "un'assenza totale di crossing-over"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "gameti con un cromosoma in più o in meno",
+      "spiegazione": "Una coppia non si separa: un gamete ha n+1, l'altro n−1."
+    },
+    {
+      "domanda": "Una persona con trisomia 21 ha quanti cromosomi in una cellula somatica?",
+      "risposta_numerica": 47,
+      "tolleranza": 0.1,
+      "suggerimento": "46 più uno.",
+      "spiegazione": "46 + 1 = 47."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-09a",
+      "type": "problema",
+      "lez": "Z2sc09",
+      "liv": "base",
+      "titolo": "Quanti gameti diversi",
+      "q": "Un organismo ha n coppie di cromosomi. Senza crossing-over i tipi di gameti sono 2ⁿ.",
+      "dati": [
+        "2ⁿ"
+      ],
+      "parti": [
+        {
+          "q": "Pisello: 7 coppie. Quanti tipi di gameti?",
+          "sol": {
+            "v": 128,
+            "tol": 0.1
+          },
+          "svolto": [
+            "2⁷ = 128."
+          ]
+        },
+        {
+          "q": "Una specie con 5 coppie. Quanti tipi di gameti?",
+          "sol": {
+            "v": 32,
+            "tol": 0.1
+          },
+          "svolto": [
+            "2⁵ = 32."
+          ]
+        },
+        {
+          "q": "Essere umano: 23 coppie. Quanti tipi di gameti?",
+          "sol": {
+            "v": 8388608,
+            "tolRel": 0.001
+          },
+          "svolto": [
+            "2²³ = 8 388 608."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-09b",
+      "type": "problema",
+      "lez": "Z2sc09",
+      "liv": "medio",
+      "titolo": "Dai gameti allo zigote",
+      "q": "Due genitori di una specie con 10 coppie di cromosomi.",
+      "dati": [
+        "n = 10 coppie"
+      ],
+      "parti": [
+        {
+          "q": "Quanti tipi di gameti produce ciascun genitore?",
+          "sol": {
+            "v": 1024,
+            "tol": 0.1
+          },
+          "hint": [
+            "2¹⁰."
+          ],
+          "svolto": [
+            "2¹⁰ = 1024."
+          ]
+        },
+        {
+          "q": "Quante combinazioni di zigoti sono possibili alla fecondazione?",
+          "sol": {
+            "v": 1048576,
+            "tolRel": 0.001
+          },
+          "hint": [
+            "Moltiplica i tipi dei due genitori."
+          ],
+          "svolto": [
+            "1024 · 1024 = 1 048 576."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa renderebbe le combinazioni ancora di più?",
+          "o": [
+            "il crossing-over",
+            "la mitosi",
+            "la citodieresi",
+            "il fuso mitotico"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-09c",
+      "type": "ordina",
+      "lez": "Z2sc09",
+      "liv": "verifica",
+      "titolo": "Le tappe della meiosi",
+      "q": "Ordina gli eventi di una meiosi.",
+      "items": [
+        "Il DNA si duplica in fase S",
+        "Gli omologhi si appaiano e scambiano tratti (crossing-over)",
+        "Gli omologhi si separano e vanno ai poli opposti",
+        "Si formano due cellule aploidi con cromosomi a due cromatidi",
+        "I cromatidi fratelli si separano",
+        "Si formano quattro cellule aploidi"
+      ],
+      "nota": "Meiosi I separa gli omologhi, meiosi II i cromatidi: da una cellula diploide quattro aploidi."
+    },
+    {
+      "id": "esz2sc-09ap",
+      "type": "aperta",
+      "lez": "Z2sc09",
+      "liv": "medio",
+      "titolo": "Mitosi e meiosi",
+      "q": "Spiega le differenze fra mitosi e meiosi: dove avvengono, quante cellule producono e a che cosa servono.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "Quante divisioni ci sono nella mitosi e quante nella meiosi?",
+        "Le cellule figlie sono identiche alla madre?"
+      ],
+      "modello": "La mitosi avviene nelle cellule del corpo, con una sola divisione, e produce due cellule figlie diploidi identiche alla madre: serve a crescere e a riparare i tessuti. La meiosi avviene nelle gonadi, con due divisioni consecutive, e produce quattro cellule aploidi, i gameti, geneticamente diverse fra loro grazie al crossing-over e all'assortimento indipendente. Serve alla riproduzione sessuata: la fecondazione ripristina il numero diploide.",
+      "concetti": [
+        {
+          "k": "dip",
+          "nome": "Diploide e aploide",
+          "sin": [
+            "diploid",
+            "aploid"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "due",
+          "nome": "Due divisioni nella meiosi",
+          "sin": [
+            "due divisioni",
+            "2 divisioni",
+            "due cellule",
+            "quattro cellule",
+            "4 cellule"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cro",
+          "nome": "Crossing-over e variabilità",
+          "sin": [
+            "crossing",
+            "variabilit",
+            "diverse",
+            "ricombinazione"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "gam",
+          "nome": "Gameti",
+          "sin": [
+            "gameti",
+            "gamete"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cre",
+          "nome": "Crescita e riparazione",
+          "sin": [
+            "crescita",
+            "riparazione",
+            "riparare"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

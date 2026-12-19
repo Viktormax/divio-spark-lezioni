@@ -1,0 +1,137 @@
+{
+  "id": "oo1",
+  "titolo": "La luce come onda: interferenza",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Se la luce è un'onda, due fasci possono annullarsi. Nel 1801 Young lo mostrò con due fenditure: luce più luce può dare il buio. Fu la prova decisiva della natura ondulatoria.",
+    "goals": [
+      "Descrivere l'esperimento di Young",
+      "Calcolare la posizione delle frange",
+      "Capire coerenza e differenza di cammino",
+      "Spiegare i colori delle bolle di sapone"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Luce monocromatica su due fenditure sottili a distanza <b>d</b>: sullo schermo (a distanza L) compaiono <b>frange chiare e scure</b> alternate. Massimi (interferenza costruttiva): <b>d·sinθ = m·λ</b>, m = 0, ±1, ±2... Minimi: <b>d·sinθ = (m + ½)·λ</b>. Per angoli piccoli la distanza tra frange è <b>Δy = λ·L/d</b>. Cambia λ e d nella simulazione.",
+      "spiegazioni_alternative": [
+        "Luce rossa (λ maggiore) → frange più larghe. Luce blu → più strette.",
+        "Se la luce fosse fatta di particelle classiche vedresti due strisce, non molte frange."
+      ],
+      "esempio_svolto": [
+        "λ = 600 nm, d = 0,2 mm, L = 2 m",
+        "Δy = 600×10⁻⁹·2/0,2×10⁻³ = <b>6 mm</b>"
+      ],
+      "prova": {
+        "domanda": "Avvicinando le fenditure (d minore), le frange…",
+        "opzioni": [
+          "si allargano",
+          "si stringono",
+          "restano",
+          "spariscono"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δy ∝ 1/d."
+      },
+      "perche": "Le due fenditure sono due sorgenti <b>coerenti</b> (derivano dalla stessa onda): le onde arrivano con una differenza di cammino Δ = d·sinθ. Se Δ è un multiplo di λ si sommano, se è un mezzo λ si annullano.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Coerenza e luce bianca</b>. Per avere interferenza stabile le sorgenti devono avere differenza di fase costante: due lampadine separate non producono frange; il laser sì. Con luce bianca la frangia centrale è bianca e le altre colorate (ogni colore ha un Δy diverso). <b>Interferenza nelle lamine sottili</b>: bolle di sapone, macchie d'olio: la luce riflessa dalle due superfici interferisce; colore dipende dallo spessore.",
+      "spiegazioni_alternative": [
+        "Le bolle di sapone cambiano colore quando si assottigliano: lo spessore decide quali colori vengono rinforzati."
+      ],
+      "esempio_svolto": [
+        "Lamina d'aria con spessore s tra vetri: massimi per 2s = (m + ½)λ",
+        "È il principio degli anelli di Newton e dei rivestimenti antiriflesso (ottica fotografica)."
+      ],
+      "prova": {
+        "domanda": "Il colore di una bolla di sapone dipende da…",
+        "opzioni": [
+          "lo spessore della lamina",
+          "il suo peso",
+          "la temperatura",
+          "la rotazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Interferenza."
+      },
+      "perche": "Nelle lamine: Δ = 2·n·s (andata e ritorno nello spessore s) più eventuale mezza lunghezza d'onda di sfasamento per riflessione su mezzo più denso. Dove interferisce costruttivamente per un colore, quel colore domina."
+    },
+    {
+      "testo": "<b>Perché la luce è un'onda (e non solo)</b>. Interferenza e diffrazione sono fenomeni tipicamente ondulatori: Young e Fresnel convinsero l'Ottocento. Poi l'effetto fotoelettrico (5° anno) mostrerà che la luce ha anche aspetto corpuscolare: <b>dualismo onda-particella</b>. La lunghezza d'onda della luce visibile va da 400 nm (violetto) a 700 nm (rosso): piccolissima, per questo serve una fenditura sottile per vedere gli effetti.",
+      "spiegazioni_alternative": [
+        "Visibile: 400-700 nm. Rosso = λ lunga, blu/violetto = λ corta."
+      ],
+      "esempio_svolto": [
+        "Frequenza della luce verde (λ = 550 nm)",
+        "f = c/λ = 3×10⁸/550×10⁻⁹ ≈ <b>5,5×10¹⁴ Hz</b>"
+      ],
+      "prova": {
+        "domanda": "La lunghezza d'onda del rosso rispetto al blu è…",
+        "opzioni": [
+          "maggiore",
+          "minore",
+          "uguale",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "700 vs 450 nm."
+      },
+      "perche": "Le onde mostrano effetti evidenti quando le dimensioni degli ostacoli sono confrontabili con λ. Per il suono (λ ~ 1 m) la diffrazione intorno a una porta è ovvia; per la luce serve una fenditura di pochi micron."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "λ = 500 nm, d = 0,1 mm, L = 1 m: Δy (mm)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "λL/d.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Se L raddoppia, Δy…",
+      "opzioni": [
+        "raddoppia",
+        "si dimezza",
+        "resta",
+        "quadruplica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "raddoppia",
+      "spiegazione": "Δy ∝ L."
+    },
+    {
+      "domanda": "Interferenza distruttiva con Δ = …",
+      "opzioni": [
+        "(m + ½)λ, con m intero",
+        "mλ, con m intero",
+        "0, cammini uguali",
+        "2λ per qualsiasi m"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(m + ½)λ, con m intero",
+      "spiegazione": "Controfase."
+    },
+    {
+      "domanda": "Frequenza di luce a 600 nm (×10¹⁴ Hz)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "c/λ.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Per avere frange stabili servono sorgenti…",
+      "opzioni": [
+        "coerenti",
+        "bianche",
+        "potenti",
+        "mobili"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "coerenti",
+      "spiegazione": "Fase costante."
+    }
+  ]
+}

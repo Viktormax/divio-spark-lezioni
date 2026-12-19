@@ -1,0 +1,140 @@
+{
+  "id": "tq1",
+  "titolo": "Il teorema dei seni",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Finora hai risolto solo triangoli rettangoli. Ma un campo, un lago o un pezzo di montagna non hanno angoli retti. Con il teorema dei seni misuri anche un lato che non puoi raggiungere, conoscendo due angoli e un lato.",
+    "goals": [
+      "Scrivere il teorema dei seni",
+      "Trovare un lato o un angolo in un triangolo qualunque",
+      "Collegare il teorema al raggio della circonferenza circoscritta"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In ogni triangolo il rapporto tra un lato e il seno dell'angolo opposto è sempre lo stesso: <b>a / sin A = b / sin B = c / sin C</b>. Cambia gli angoli e i lati: i tre rapporti restano uguali tra loro.",
+      "spiegazioni_alternative": [
+        "Se raddoppi il lato opposto a un angolo, il suo seno non cambia: la costante a/sin A cresce nello stesso modo per tutti e tre i lati."
+      ],
+      "prova": {
+        "domanda": "In un triangolo A = 30°, B = 90° e a = 5. Quanto vale b?",
+        "opzioni": [
+          "10",
+          "5",
+          "2,5",
+          "8,66"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "b = a · sin B / sin A = 5 · 1 / (1/2) = 5 · 2 = 10. Era un triangolo rettangolo: b è l'ipotenusa."
+      },
+      "perche": "Ai lati più lunghi si oppongono angoli più grandi, e il seno dell'angolo \"pesa\" proprio questa proporzione. Il teorema dice che la proporzione è esatta: lato diviso seno è una costante del triangolo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Quella costante ha un significato: <b>a / sin A = 2R</b>, dove R è il raggio della circonferenza circoscritta al triangolo. Per questo <b>a = 2R · sin A</b> si chiama anche <b>teorema della corda</b>: una corda è il doppio del raggio per il seno dell'angolo alla circonferenza che la guarda.",
+      "spiegazioni_alternative": [
+        "Il rapporto a/sin A è costante nel triangolo e vale il diametro della circonferenza circoscritta. Quindi ogni lato è uguale a 2R per il seno dell'angolo opposto. Se conosci un lato e il suo angolo opposto, conosci il diametro."
+      ],
+      "esempio_svolto": [
+        "Raggio della circonferenza circoscritta con a = 6 e A = 30°",
+        "2R = a / sin A = 6 / (1/2) = 6 · 2 = 12.",
+        "Quindi <b>R = 6</b>."
+      ],
+      "prova": {
+        "domanda": "Una corda di una circonferenza di raggio 1 sottende un angolo alla circonferenza di 90°. Quanto è lunga?",
+        "opzioni": [
+          "2",
+          "1",
+          "√2",
+          "π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = 2R sin 90° = 2: è un diametro."
+      },
+      "perche": "Se la corda è un diametro, l'angolo opposto è 90° e sin A = 1, quindi a = 2R: è il diametro. Per gli altri angoli la corda è più corta, nella misura del seno.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Risolvere un triangolo</b> vuol dire trovare tutti i suoi lati e angoli. Con <b>due angoli e un lato</b> la strada è corta: il terzo angolo si trova con 180° − A − B, poi il teorema dei seni dà gli altri due lati.",
+      "spiegazioni_alternative": [
+        "Per risolvere un triangolo usa la somma degli angoli (180°) per il terzo angolo, poi il teorema dei seni per i lati: ogni lato è proporzionale al seno del suo angolo opposto. Esempio: lati noti c = 10, A = 40°, B = 60° → C = 80°, a = 10·sin 40°/sin 80°."
+      ],
+      "esempio_svolto": [
+        "A = 45°, B = 60°, a = 6: trova b",
+        "C = 180° − 45° − 60° = <b>75°</b>.",
+        "b = a · sin B / sin A = 6 · (√3/2) / (√2/2).",
+        "Il fattore 1/2 sta sopra e sotto e si semplifica: b = 6√3 / √2.",
+        "Razionalizzo: moltiplico numeratore e denominatore per √2. 6√3 · √2 / (√2 · √2) = 6√6 / 2.",
+        "<b>b = 3√6</b>.",
+        "Controllo con la calcolatrice: 3√6 ≈ 7,35. B = 60° è maggiore di A = 45°, e infatti b &gt; a. Torna.",
+        "Con angoli non notevoli (come 40° o 80°) i seni si leggono sulla calcolatrice e il risultato resta approssimato."
+      ],
+      "prova": {
+        "domanda": "Se A = 50° e B = 70°, quanto vale C?",
+        "opzioni": [
+          "60°",
+          "120°",
+          "50°",
+          "70°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "180° − 50° − 70° = 60°."
+      },
+      "perche": "Gli angoli interni sommano sempre 180°. Con due angoli noti, il terzo è obbligato. A quel punto hai un lato e tutti e tre gli angoli, e il teorema dei seni li lega ai lati rimasti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "A = 30°, B = 45°, a = 4. Quanto vale b?",
+      "opzioni": [
+        "4√2",
+        "2√2",
+        "4√3",
+        "8"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "4√2",
+      "suggerimento": "b = a · sin B / sin A = 4 · (√2/2) / (1/2).",
+      "spiegazione": "b = 4 · (√2/2) · 2 = 4√2 (circa 5,66)."
+    },
+    {
+      "domanda": "In un triangolo a / sin A = 10. Quanto vale il raggio della circonferenza circoscritta?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "a / sin A = 2R.",
+      "spiegazione": "2R = 10, quindi R = 5."
+    },
+    {
+      "domanda": "Un triangolo ha angoli di 40° e 65°. Il terzo angolo è…",
+      "opzioni": [
+        "75°",
+        "105°",
+        "85°",
+        "65°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "75°",
+      "spiegazione": "180° − 40° − 65° = 75°."
+    },
+    {
+      "domanda": "In un triangolo, il lato più lungo è opposto…",
+      "opzioni": [
+        "all'angolo più grande",
+        "all'angolo più piccolo",
+        "all'angolo retto",
+        "al lato più corto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "all'angolo più grande",
+      "spiegazione": "Dal teorema dei seni: al lato maggiore si oppone sempre l'angolo maggiore."
+    },
+    {
+      "domanda": "B = 90°, A = 30°, b = 7. Quanto vale a?",
+      "risposta_numerica": 3.5,
+      "tolleranza": 0.02,
+      "suggerimento": "a = b · sin A / sin B.",
+      "spiegazione": "a = 7 · (1/2) / 1 = 7/2 = 3,5."
+    }
+  ]
+}

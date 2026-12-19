@@ -1,0 +1,471 @@
+{
+  "id": "Z5fa16",
+  "titolo": "Il Capitale: merce, valore, plusvalore",
+  "anno": 5,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Una maglietta costa 20 euro. Perché 20 e non 2 o 200? E se tutte le merci si scambiano al loro prezzo giusto, da dove nasce il profitto? Nel Capitale (1867) Marx risponde con una teoria che tutta l'economia successiva ha discusso: del lavoro, del valore e del plusvalore.",
+    "goals": [
+      "Distinguere valore d'uso e valore di scambio",
+      "Spiegare il valore come tempo di lavoro socialmente necessario",
+      "Spiegare il feticismo delle merci",
+      "Calcolare plusvalore e saggio di plusvalore",
+      "Calcolare il saggio di profitto e descrivere la tendenza al suo calo",
+      "Conoscere le principali discussioni sulla teoria del valore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<i>Il Capitale. Critica dell'economia politica</i>: il libro I esce nel 1867; i libri II e III saranno curati da Engels dopo la morte di Marx (1885 e 1894). Marx discute gli economisti classici (Smith, Ricardo) e vuole spiegare il <b>modo di produzione capitalistico</b>. Inizia dalla <b>merce</b>, cellula elementare della ricchezza capitalistica. Ha due aspetti: <b>valore d'uso</b> (utilità) e <b>valore di scambio</b> (rapporto con cui si scambia con altre merci).",
+      "spiegazioni_alternative": [
+        "Merce: valore d'uso (utilità) + valore di scambio (rapporto di scambio). Libro I 1867; II e III postumi."
+      ],
+      "esempio_svolto": [
+        "Due valori nella stessa cosa",
+        "Un paio di scarpe serve a camminare: valore d'uso.",
+        "Si scambia con una certa quantità di altre merci o di denaro: valore di scambio.",
+        "Non sono la stessa cosa: l'acqua serve moltissimo ma costa poco."
+      ],
+      "prova": {
+        "domanda": "Che cos'è il valore d'uso?",
+        "opzioni": [
+          "Il prezzo in denaro",
+          "Il tempo di lavoro",
+          "L'utilità di una cosa",
+          "Il guadagno del venditore"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dipende dalle qualità della cosa."
+      },
+      "perche": "Marx parte da ciò che tutti vedono, la merce, per mostrare ciò che si nasconde dietro: rapporti sociali. È una scelta di metodo."
+    },
+    {
+      "testo": "Che cosa rende scambiabili merci diverse? Per Marx, il <b>lavoro</b> speso per produrle. Il valore di una merce è misurato dal <b>tempo di lavoro socialmente necessario</b>: il tempo richiesto in condizioni medie di abilità e tecnica. Esempio: se per fare una sedia servono in media 3 ore e per un tavolino 6, il tavolino vale due sedie. Se una nuova macchina dimezza il tempo, il valore della sedia scende.",
+      "spiegazioni_alternative": [
+        "Valore = tempo di lavoro socialmente necessario. Se la tecnica migliora, il valore scende."
+      ],
+      "esempio_svolto": [
+        "Il calcolo",
+        "Tavolino: 6 ore. Sedia: 3 ore.",
+        "6 : 3 = 2: un tavolino vale due sedie.",
+        "Con una macchina la sedia richiede 1,5 ore: ora un tavolino ne vale quattro."
+      ],
+      "prova": {
+        "domanda": "Se una sedia richiede 3 ore e un tavolino 6, quante sedie vale un tavolino?",
+        "opzioni": [
+          "2",
+          "3",
+          "6",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6 : 3 = 2."
+      },
+      "perche": "Non conta il tempo effettivo di chi è lento, ma quello socialmente necessario: la media dell'epoca. È una teoria del valore-lavoro, ereditata da Smith e Ricardo e trasformata da Marx."
+    },
+    {
+      "testo": "<b>Feticismo delle merci.</b> Nel mercato i rapporti fra persone appaiono come rapporti fra cose: «una maglietta vale 20 euro» sembra una proprietà della maglietta, come il suo colore. Marx chiama <b>feticismo</b> questo effetto: nasconde che dietro ogni prezzo ci sono lavoro, cooperazione e condizioni sociali. Come un feticcio, la merce sembra avere un potere proprio.",
+      "spiegazioni_alternative": [
+        "Feticismo: il valore sembra una proprietà delle cose, ma è un rapporto sociale."
+      ],
+      "esempio_svolto": [
+        "Dietro il prezzo",
+        "Etichetta: «20 euro».",
+        "Dietro il prezzo ci sono cotone, trasporti, lavoro, condizioni di chi cuce.",
+        "Il feticismo è non vederli."
+      ],
+      "prova": {
+        "domanda": "Qual è un esempio di feticismo della merce?",
+        "opzioni": [
+          "Collezionare monete antiche per grande passione",
+          "Pregare con devozione davanti a un'immagine sacra",
+          "Risparmiare denaro per comprare una casa",
+          "Credere che il prezzo sia una proprietà dell'oggetto"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Si dimentica il rapporto sociale che c'è dietro."
+      },
+      "perche": "Il feticismo è un concetto largamente usato fuori dal marxismo (sociologia, critica dei consumi): mostra come il mercato renda invisibili le condizioni di produzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il plusvalore.</b> Se tutto si scambia a valore, da dove viene il profitto? Marx risponde con la <b>forza-lavoro</b>: il lavoratore vende la capacità di lavorare, che è una merce speciale perché, usata, crea più valore di quanto costi. Il salario corrisponde al valore della forza-lavoro (quanto serve a riprodurla). Esempio: giornata di 10 ore; in 4 ore l'operaio produce valore pari al suo salario (<b>lavoro necessario</b>), nelle altre 6 produce <b>plusvalore</b>. Saggio di plusvalore = plusvalore/capitale variabile: 6/4 = <b>150%</b>.",
+      "spiegazioni_alternative": [
+        "Giornata 10 ore: 4 necessarie + 6 di pluslavoro. Saggio di plusvalore 6/4 = 150%."
+      ],
+      "esempio_svolto": [
+        "Calcolo in denaro",
+        "Salario giornaliero: 80 euro (valore prodotto in 4 ore).",
+        "Valore creato in 10 ore: 200 euro. Plusvalore: 200 - 80 = 120.",
+        "Saggio di plusvalore: 120 / 80 = 150%."
+      ],
+      "prova": {
+        "domanda": "Una giornata di 10 ore: 4 di lavoro necessario. Quanto vale il saggio di plusvalore?",
+        "opzioni": [
+          "60%",
+          "150%",
+          "40%",
+          "250%"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "6 ore di pluslavoro / 4 ore necessarie = 1,5."
+      },
+      "perche": "Il plusvalore non viene dalla truffa nello scambio: nasce dal fatto che il lavoro crea più valore di quanto ne riceva come salario. È il punto più contestato."
+    },
+    {
+      "testo": "<b>Accumulazione e crisi.</b> Il capitalista investe in <b>capitale costante</b> c (macchine, materie prime) e <b>capitale variabile</b> v (salari). Il plusvalore è s. Il <b>saggio di profitto</b> è s/(c+v). Con la meccanizzazione c cresce rispetto a v (aumenta la «composizione organica» c/v): Marx prevede una <b>caduta tendenziale del saggio di profitto</b>. Esempio: c=150, v=50, s=50: p' = 50/200 = 25%. Dopo l'innovazione c=350, v=50, s=50: p' = 50/400 = 12,5%.",
+      "spiegazioni_alternative": [
+        "Saggio di profitto = s/(c+v). Se c cresce rispetto a v, tende a scendere."
+      ],
+      "esempio_svolto": [
+        "Il calcolo",
+        "Prima: 50 / (150 + 50) = 0,25 = 25%.",
+        "Dopo: 50 / (350 + 50) = 0,125 = 12,5%.",
+        "Il saggio si dimezza perché c cresce, con s costante."
+      ],
+      "prova": {
+        "domanda": "Con c=150, v=50, s=50 quanto vale il saggio di profitto?",
+        "opzioni": [
+          "25%",
+          "100%",
+          "33%",
+          "50%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "50 / 200 = 0,25."
+      },
+      "perche": "Il capitolo mostra come Marx lega tecnica, profitto e crisi. Il valore delle previsioni è discusso: altri fattori (aumento di produttività, nuovi mercati) agiscono in senso contrario."
+    },
+    {
+      "testo": "<b>Discussioni.</b> La teoria del valore-lavoro è stata criticata già nel 1896 da Eugen von Böhm-Bawerk (il problema della «trasformazione» dei valori in prezzi di produzione). Gli economisti marginalisti (Jevons, Menger, Walras, anni 1870) fondano il valore sull'utilità marginale e sulla domanda. Altri economisti hanno riformulato Marx (Sraffa, Okishio, il «marxismo analitico»). Il giudizio: il Capitale è un grande testo di analisi del capitalismo, la cui teoria del valore è oggi molto più discussa dei suoi temi (accumulazione, crisi, potere nel luogo di lavoro).",
+      "spiegazioni_alternative": [
+        "Critiche: Böhm-Bawerk (1896), marginalismo. Riformulazioni: Sraffa e altri. Resta attuale lo studio di accumulazione e crisi."
+      ],
+      "esempio_svolto": [
+        "Tre domande per il colloquio",
+        "Che cosa afferma Marx sul valore?",
+        "Quali critiche ha ricevuto?",
+        "Che cosa resta di utile oggi?"
+      ],
+      "prova": {
+        "domanda": "Su che cosa fondano il valore gli economisti marginalisti?",
+        "opzioni": [
+          "Sul tempo di lavoro",
+          "Sulla terra",
+          "Sull'utilità marginale",
+          "Sull'oro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È l'alternativa al valore-lavoro."
+      },
+      "perche": "Per un colloquio basta saper dire: che cosa afferma Marx, quali critiche ha ricevuto, che cosa è rimasto vivo. Un giudizio equilibrato evita sia l'adesione sia il rifiuto per principio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In quale anno esce il primo libro del Capitale?",
+      "risposta_numerica": 1867,
+      "tolleranza": 0,
+      "suggerimento": "Il libro fu pubblicato ad Amburgo.",
+      "spiegazione": "Libro I: 1867."
+    },
+    {
+      "domanda": "Quanti anni passano dal Manifesto (1848) al primo libro del Capitale (1867)?",
+      "risposta_numerica": 19,
+      "tolleranza": 0,
+      "suggerimento": "Sottrai 1848 da 1867.",
+      "spiegazione": "1867 - 1848 = 19 anni."
+    },
+    {
+      "domanda": "Come si misura il valore di una merce secondo Marx?",
+      "opzioni": [
+        "Con il prezzo che vuole il venditore",
+        "Con la quantità di oro",
+        "Con il tempo di lavoro socialmente necessario",
+        "Con la sua utilità personale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Con il tempo di lavoro socialmente necessario",
+      "spiegazione": "Teoria del valore-lavoro."
+    },
+    {
+      "domanda": "Una sedia richiede 3 ore e un tavolino 6. Con una macchina la sedia richiede 1,5 ore. Quante sedie vale un tavolino ora?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Dividi 6 per 1,5.",
+      "spiegazione": "6 / 1,5 = 4."
+    },
+    {
+      "domanda": "Giornata di 10 ore, 4 di lavoro necessario. Quante ore di pluslavoro?",
+      "risposta_numerica": 6,
+      "tolleranza": 0,
+      "suggerimento": "10 - 4.",
+      "spiegazione": "10 - 4 = 6 ore."
+    },
+    {
+      "domanda": "Salario 80 euro, valore creato in 10 ore 200 euro. Quanto vale il plusvalore?",
+      "risposta_numerica": 120,
+      "tolleranza": 0,
+      "suggerimento": "Sottrai il salario dal valore creato.",
+      "spiegazione": "200 - 80 = 120."
+    },
+    {
+      "domanda": "Con c=350, v=50, s=50 quanto vale il saggio di profitto in percentuale?",
+      "risposta_numerica": 12.5,
+      "tolleranza": 0.01,
+      "suggerimento": "s / (c + v).",
+      "spiegazione": "50 / 400 = 0,125 = 12,5%."
+    },
+    {
+      "domanda": "Quale concetto indica che i rapporti sociali appaiono rapporti fra cose?",
+      "opzioni": [
+        "Feticismo delle merci",
+        "Plusvalore",
+        "Accumulazione originaria",
+        "Capitale costante"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Feticismo delle merci",
+      "spiegazione": "Capitolo 1, par. 4."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5fa-16-a",
+      "type": "problema",
+      "lez": "Z5fa16",
+      "liv": "medio",
+      "titolo": "Plusvalore e saggio",
+      "q": "In una giornata di 10 ore l’operaio produce, in 4 ore, un valore pari al suo salario di 80 euro. Il valore creato in 10 ore è di 200 euro.",
+      "dati": [
+        "Giornata: 10 ore",
+        "Lavoro necessario: 4 ore",
+        "Salario: 80 euro",
+        "Valore creato: 200 euro"
+      ],
+      "parti": [
+        {
+          "q": "Quante ore di pluslavoro?",
+          "sol": {
+            "v": 6,
+            "tol": 0
+          },
+          "hint": [
+            "Sottrai le ore necessarie dalle ore totali."
+          ],
+          "svolto": [
+            "10 - 4 = 6 ore."
+          ]
+        },
+        {
+          "q": "Quanti euro di plusvalore?",
+          "sol": {
+            "v": 120,
+            "tol": 0
+          },
+          "hint": [
+            "Valore creato meno salario."
+          ],
+          "errs": [
+            {
+              "v": 280,
+              "msg": "Hai sommato valore creato e salario: si sottrae."
+            }
+          ],
+          "svolto": [
+            "200 - 80 = 120 euro."
+          ]
+        },
+        {
+          "q": "Quanto vale il saggio di plusvalore in percentuale (s/v)?",
+          "sol": {
+            "v": 150,
+            "tol": 0
+          },
+          "hint": [
+            "Dividi il plusvalore per il salario (capitale variabile) e moltiplica per 100."
+          ],
+          "errs": [
+            {
+              "v": 60,
+              "msg": "60% è 6/10 (pluslavoro/giornata): il saggio si calcola sul lavoro necessario."
+            }
+          ],
+          "svolto": [
+            "120 / 80 = 1,5, cioè 150%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5fa-16-b",
+      "type": "problema",
+      "lez": "Z5fa16",
+      "liv": "verifica",
+      "titolo": "Il saggio di profitto",
+      "q": "Un capitalista anticipa capitale costante c e capitale variabile v e ottiene un plusvalore s. Prima dell’innovazione: c = 150, v = 50, s = 50. Dopo: c = 350, v = 50, s = 50.",
+      "dati": [
+        "Saggio di profitto = s / (c + v)"
+      ],
+      "parti": [
+        {
+          "q": "Saggio di profitto prima (in percentuale)?",
+          "sol": {
+            "v": 25,
+            "tol": 0
+          },
+          "hint": [
+            "c + v = 200."
+          ],
+          "errs": [
+            {
+              "v": 100,
+              "msg": "100% è il saggio di plusvalore (s/v): qui serve s/(c+v)."
+            }
+          ],
+          "svolto": [
+            "50 / 200 = 0,25, cioè 25%."
+          ]
+        },
+        {
+          "q": "Saggio di profitto dopo (in percentuale)?",
+          "sol": {
+            "v": 12.5,
+            "tol": 0.05
+          },
+          "hint": [
+            "c + v = 400."
+          ],
+          "svolto": [
+            "50 / 400 = 0,125, cioè 12,5%."
+          ]
+        },
+        {
+          "q": "Quanto vale la composizione organica c/v prima?",
+          "sol": {
+            "v": 3,
+            "tol": 0
+          },
+          "hint": [
+            "Dividi c per v."
+          ],
+          "svolto": [
+            "150 / 50 = 3."
+          ]
+        },
+        {
+          "q": "Quanto vale c/v dopo?",
+          "sol": {
+            "v": 7,
+            "tol": 0
+          },
+          "hint": [
+            "Dividi c per v."
+          ],
+          "svolto": [
+            "350 / 50 = 7."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5fa-16-c",
+      "type": "completa",
+      "lez": "Z5fa16",
+      "liv": "base",
+      "titolo": "Il lessico del Capitale",
+      "q": "Completa le frasi.",
+      "righe": [
+        "Il libro I del Capitale esce nel {{n:1867}}.",
+        "La merce ha valore d’uso e valore di {{t:scambio}}.",
+        "Il valore è misurato dal tempo di lavoro {{t:socialmente necessario}}.",
+        "Il capitale che compra la forza-lavoro è il capitale {{t:variabile}}.",
+        "I rapporti sociali che appaiono come rapporti fra cose sono il {{t:feticismo}} delle merci."
+      ],
+      "hint": [
+        "Il valore di scambio e il valore d’uso sono i due aspetti della merce."
+      ],
+      "svolto": [
+        "1867, scambio, socialmente necessario, variabile, feticismo."
+      ]
+    },
+    {
+      "id": "esz5fa-16-ap",
+      "type": "aperta",
+      "lez": "Z5fa16",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "Dal valore al plusvalore",
+      "q": "Spiega come Marx spiega l’origine del profitto attraverso la forza-lavoro e il plusvalore, e indica una critica alla teoria del valore.",
+      "parole": [
+        90,
+        170
+      ],
+      "traccia": [
+        "Che cos’è il valore di una merce?",
+        "Che cos’è la forza-lavoro?",
+        "Quale critica conosci?"
+      ],
+      "modello": "Per Marx il valore di una merce è misurato dal tempo di lavoro socialmente necessario. Il profitto non nasce da un inganno nello scambio, ma dalla forza-lavoro: il lavoratore la vende in cambio di un salario che corrisponde al costo di riprodurla, e nella giornata di lavoro crea più valore di quanto riceva. La parte in più è il plusvalore, il lavoro non pagato. Il saggio di plusvalore è il rapporto fra plusvalore e capitale variabile. La teoria del valore-lavoro è stata criticata, per esempio da Böhm-Bawerk e dai marginalisti, che fondano il valore sull’utilità marginale.",
+      "concetti": [
+        {
+          "k": "val",
+          "nome": "Valore come tempo di lavoro socialmente necessario",
+          "sin": [
+            "tempo di lavoro",
+            "socialmente necessario",
+            "valore-lavoro"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "for",
+          "nome": "La forza-lavoro è una merce",
+          "sin": [
+            "forza-lavoro",
+            "forza lavoro"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "sal",
+          "nome": "Salario e costo di riproduzione",
+          "sin": [
+            "salario"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "plu",
+          "nome": "Plusvalore",
+          "sin": [
+            "plusvalore",
+            "pluslavoro",
+            "lavoro non pagato"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "cri",
+          "nome": "Critica: marginalisti o Böhm-Bawerk",
+          "sin": [
+            "Böhm-Bawerk",
+            "marginalist",
+            "utilità marginale"
+          ],
+          "peso": 2
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "plusvalore+truffa nello scambio"
+          ],
+          "msg": "Per Marx il plusvalore non nasce da un inganno nello scambio."
+        }
+      ]
+    }
+  ]
+}

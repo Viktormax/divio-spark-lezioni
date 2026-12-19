@@ -1,0 +1,160 @@
+{
+  "id": "nc2",
+  "titolo": "Coniugato, modulo e divisione",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Dividere per un numero complesso sembra impossibile: come si toglie la i dal denominatore? Con un trucco simile alla razionalizzazione dei radicali, che usa il coniugato.",
+    "goals": [
+      "Calcolare il coniugato",
+      "Calcolare il modulo (la distanza dall'origine)",
+      "Dividere numeri complessi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>coniugato</b> di z = a + bi è <b>z̄ = a − bi</b>: cambia il segno della parte immaginaria. Nel piano è il simmetrico di z rispetto all'asse reale (il cerchietto vuoto). Trascina z.",
+      "approfondimento": "z + z̄ = 2a è reale e z · z̄ = a² + b² è reale e positivo. Il coniugato \"cancella\" la parte immaginaria.",
+      "spiegazioni_alternative": [
+        "Il coniugato è il \"riflesso nello specchio\" di z rispetto all'asse orizzontale: stessa parte reale, parte immaginaria cambiata di segno. Esempio: il coniugato di 3 + 2i è 3 − 2i."
+      ],
+      "prova": {
+        "domanda": "Il coniugato di −3 + 4i è…",
+        "opzioni": [
+          "−3 − 4i",
+          "3 − 4i",
+          "3 + 4i",
+          "−3 + 4i"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cambia solo il segno della parte immaginaria."
+      },
+      "perche": "Il coniugato è lo specchio di z rispetto all'asse orizzontale: stessa parte reale, parte immaginaria opposta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>modulo</b> |z| è la distanza di z dall'origine: <b>|z| = √(a² + b²)</b>. È Pitagora sul triangolo con cateti a e b. Inoltre <b>z · z̄ = |z|²</b>.",
+      "spiegazioni_alternative": [
+        "Il modulo è la lunghezza del segmento che va dall'origine al punto. Il triangolo ha cateti a e b, quindi serve Pitagora. Esempio: |3 + 4i| = √(9 + 16) = 5."
+      ],
+      "esempio_svolto": [
+        "Modulo di 3 − 4i",
+        "|z| = √(3² + (−4)²) = √(9 + 16) = √25 = <b>5</b>."
+      ],
+      "prova": {
+        "domanda": "|6 + 8i| = ?",
+        "opzioni": [
+          "10",
+          "14",
+          "2",
+          "√14"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(36 + 64) = √100 = 10."
+      },
+      "perche": "Il segmento dall'origine al punto (a, b) ha lunghezza √(a² + b²), come ogni distanza dall'origine.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Divisione</b>: per eliminare la i dal denominatore, moltiplica numeratore e denominatore per il <b>coniugato del denominatore</b>. Il denominatore diventa (c + di)(c − di) = c² + d², un numero reale.",
+      "spiegazioni_alternative": [
+        "Per togliere la i dal denominatore moltiplichi sopra e sotto per il coniugato: è come razionalizzare un radicale. Il prodotto (c + di)(c − di) fa c² + d², un numero reale senza i. Esempio: 1/(1 + i) = (1 − i)/2."
+      ],
+      "esempio_svolto": [
+        "(1 + 2i)/(3 + i)",
+        "Moltiplico per il coniugato 3 − i: (1 + 2i)(3 − i) / ((3 + i)(3 − i)).",
+        "Numeratore: 3 − i + 6i − 2i² = 3 + 5i + 2 = 5 + 5i.",
+        "Denominatore: 9 − i² = 10.",
+        "Risultato: (5 + 5i)/10 = <b>1/2 + i/2</b>."
+      ],
+      "prova": {
+        "domanda": "Moltiplicando (2 + i)/(1 − i) per il coniugato 1 + i, il denominatore diventa…",
+        "opzioni": [
+          "2",
+          "0",
+          "1 + i",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(1 − i)(1 + i) = 1 − i² = 2."
+      },
+      "perche": "È la stessa idea della razionalizzazione: sfrutti (A + B)(A − B) = A² − B² per far sparire il termine scomodo."
+    },
+    {
+      "testo": "Le <b>equazioni di secondo grado con Δ < 0</b> hanno soluzioni complesse coniugate. Se Δ < 0, √Δ = i · √(−Δ). Esempio: x² + 2x + 5 = 0.",
+      "spiegazioni_alternative": [
+        "Se Δ è negativo la radice di Δ non esiste tra i reali, ma esiste con i: √(−4) = 2i. Le due soluzioni escono come a ± bi, specchiate rispetto all'asse reale. Esempio: x² + 2x + 5 = 0 dà x = −1 ± 2i."
+      ],
+      "esempio_svolto": [
+        "x² + 2x + 5 = 0",
+        "Δ = 4 − 20 = −16.",
+        "√Δ = √16 · i = 4i.",
+        "x = (−2 ± 4i)/2 = <b>−1 ± 2i</b>."
+      ],
+      "prova": {
+        "domanda": "x² + 4 = 0 ha come soluzioni…",
+        "opzioni": [
+          "2i e −2i",
+          "2 e −2",
+          "Nessuna",
+          "4i soltanto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x² = −4, quindi x = ±2i."
+      },
+      "perche": "Il discriminante negativo non vuol più dire \"nessuna soluzione\": le soluzioni ci sono, ma stanno fuori dalla retta reale. Sono sempre una il coniugato dell'altra."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il coniugato di 5 + 2i è…",
+      "opzioni": [
+        "5 − 2i",
+        "−5 + 2i",
+        "−5 − 2i",
+        "2 + 5i"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "5 − 2i",
+      "spiegazione": "Cambia il segno della parte immaginaria."
+    },
+    {
+      "domanda": "|3 + 4i| = ?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "√(9 + 16).",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Quanto vale z · z̄ per z = 1 + 2i?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "È |z|² = 1 + 4.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Le soluzioni di x² + 9 = 0 sono…",
+      "opzioni": [
+        "±3i",
+        "±3",
+        "Nessuna",
+        "9i"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "±3i",
+      "spiegazione": "x² = −9."
+    },
+    {
+      "domanda": "(4 + 2i)/(1 + i) = ?",
+      "opzioni": [
+        "3 − i",
+        "3 + i",
+        "2 + i",
+        "3 − 3i"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3 − i",
+      "spiegazione": "(4 + 2i)(1 − i)/2 = (6 − 2i)/2 = 3 − i."
+    }
+  ]
+}

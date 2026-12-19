@@ -1,0 +1,115 @@
+{
+  "id": "ch33",
+  "titolo": "Elementi, composti e trasformazioni",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Una sostanza pura può essere semplice (un elemento) o formata da più elementi (un composto). E può trasformarsi senza cambiare natura oppure cambiando del tutto.",
+    "goals": [
+      "Distinguere elementi e composti",
+      "Riconoscere trasformazioni fisiche e chimiche",
+      "Usare simboli e formule"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>elemento</b> non si può scomporre in sostanze più semplici con metodi chimici ordinari (ossigeno, ferro, oro). I <b>simboli</b> sono una o due lettere (O, Fe, Au, Na). Un <b>composto</b> è formato da due o più elementi in proporzioni fisse e si scompone solo con una reazione chimica (acqua: H₂O; sale: NaCl). Le proprietà di un composto sono <b>diverse</b> da quelle degli elementi che lo formano.",
+      "spiegazioni_alternative": [
+        "Elemento = un solo tipo di atomo. Composto = atomi di tipi diversi legati in proporzioni fisse."
+      ],
+      "prova": {
+        "domanda": "L'acqua è…",
+        "opzioni": [
+          "un composto",
+          "un elemento",
+          "un miscuglio",
+          "un atomo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Formata da idrogeno e ossigeno."
+      },
+      "perche": "Sodio (metallo reattivo) e cloro (gas tossico) formano il sale da cucina: tutt'altra sostanza."
+    },
+    {
+      "testo": "<b>Trasformazione fisica</b>: cambia l'aspetto o lo stato, non la composizione (fusione, evaporazione, dissoluzione del sale). <b>Trasformazione chimica</b> (reazione): cambia la composizione, le sostanze di partenza (<b>reagenti</b>) diventano nuove (<b>prodotti</b>). Segni di reazione: formazione di gas, cambio di colore, formazione di un solido, luce o calore. Esempi: combustione, ruggine, cottura di un uovo.",
+      "spiegazioni_alternative": [
+        "Domandati: è ancora la stessa sostanza? Se sì, fisica. Se no, chimica."
+      ],
+      "prova": {
+        "domanda": "La ruggine che si forma sul ferro è…",
+        "opzioni": [
+          "una trasformazione chimica",
+          "una trasformazione fisica",
+          "un passaggio di stato",
+          "una separazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nasce una nuova sostanza."
+      },
+      "perche": "Nelle trasformazioni chimiche i reagenti non sono recuperabili con mezzi fisici: il legno bruciato non torna legno."
+    },
+    {
+      "testo": "<b>Molecole</b>: gruppi di atomi legati. Possono essere di elementi (O₂, N₂, H₂) o di composti (H₂O, CO₂). La <b>formula chimica</b> indica quali atomi e quanti: nella formula H₂O il pedice 2 indica due atomi di idrogeno. Alcuni elementi esistono come <b>molecole biatomiche</b>: H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂.",
+      "spiegazioni_alternative": [
+        "Il pedice dice quanti atomi dell'elemento a sinistra. H₂ = due atomi di H. CO₂ = un C e due O."
+      ],
+      "prova": {
+        "domanda": "Quanti atomi di ossigeno in H₂SO₄?",
+        "opzioni": [
+          "4",
+          "2",
+          "1",
+          "6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "O₄: pedice 4."
+      },
+      "perche": "La formula dà in poche lettere la composizione: dalla sola formula si calcolano massa molare e proporzioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è un composto?",
+      "opzioni": [
+        "CO₂",
+        "O₂",
+        "Fe",
+        "N₂"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "CO₂",
+      "spiegazione": "Due elementi diversi."
+    },
+    {
+      "domanda": "La fusione del ghiaccio è…",
+      "opzioni": [
+        "una trasformazione fisica",
+        "una reazione chimica",
+        "una combustione",
+        "una decomposizione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una trasformazione fisica",
+      "spiegazione": "L'acqua resta H₂O."
+    },
+    {
+      "domanda": "Un segno tipico di reazione chimica è…",
+      "opzioni": [
+        "formazione di gas o cambio di colore",
+        "cambio di forma del materiale",
+        "fusione di una sostanza solida",
+        "variazione del peso totale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "formazione di gas o cambio di colore",
+      "spiegazione": "Nuove sostanze."
+    },
+    {
+      "domanda": "Quanti atomi totali in una molecola di CO₂?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "1 C + 2 O.",
+      "spiegazione": "1 + 2 = 3."
+    }
+  ]
+}

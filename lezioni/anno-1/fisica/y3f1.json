@@ -1,0 +1,203 @@
+{
+  "id": "y3f1",
+  "titolo": "Problemi di fisica: dati, unità, conversioni e cifre significative",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un problema di fisica non si risolve cercando \"la formula giusta\": si leggono i dati, si portano tutti nelle stesse unità, si sceglie il modello, si calcola e si controlla che il risultato abbia senso. Qui impari il metodo e gli errori di conversione che fanno perdere più punti.",
+    "goals": [
+      "Scrivere i dati con simbolo, valore e unità e individuare l'incognita",
+      "Convertire unità composte (km/h, g/cm³, L/min) con i fattori di conversione",
+      "Usare la notazione scientifica e le cifre significative nel risultato",
+      "Stimare un ordine di grandezza e verificare le unità del risultato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Metodo in cinque passi</b>: (1) leggi e disegna la situazione; (2) elenca i dati con unità e l'incognita; (3) converti nel Sistema Internazionale (m, kg, s); (4) scegli la relazione e <b>risolvila in modo letterale</b> prima di sostituire i numeri; (5) calcola, scrivi l'unità e controlla che sia plausibile. Esempio: un'auto percorre 180 km in 2 h 30 min. Dati: s = 180 km = 1,80·10⁵ m, t = 2,5 h = 9000 s. Incognita v = s/t = 1,80·10⁵/9000 = <b>20 m/s</b> (= 72 km/h).",
+      "spiegazioni_alternative": [
+        "Con un foglio a due colonne (Dati | Incognite) non si dimentica mai nulla."
+      ],
+      "esempio_svolto": [
+        "Un'auto percorre 180 km in 2 h 30 min. Velocità media in m/s e in km/h.",
+        "t = 2 h 30 min = 2,5 h (30 min = 0,5 h), non 2,30 h.",
+        "In km/h: 180/2,5 = <b>72 km/h</b>.",
+        "In m/s: 72/3,6 = <b>20 m/s</b>."
+      ],
+      "prova": {
+        "domanda": "2 h 15 min corrispondono a…",
+        "opzioni": [
+          "2,25 h",
+          "2,15 h",
+          "2,5 h",
+          "2,015 h"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "15 min = 15/60 = 0,25 h: i minuti sono in base 60, non decimali."
+      },
+      "perche": "Risolvere prima in forma letterale evita errori di calcolo e permette di controllare le unità: se da v = s/t ottieni m/s, la formula è coerente. Se il risultato ha l'unità sbagliata, la formula o la conversione sono sbagliate."
+    },
+    {
+      "testo": "<b>Fattori di conversione</b>. Moltiplicare per una frazione uguale a 1 non cambia la grandezza: 1 = 1000 m / 1 km = 1 h / 3600 s. Perciò <b>1 km/h = 1000/3600 m/s = 1/3,6 m/s</b>. Per la densità: 1 g/cm³ = 10⁻³ kg / 10⁻⁶ m³ = 10³ kg/m³. Per i volumi: 1 L = 1 dm³ = 10⁻³ m³; 1 mL = 1 cm³. Regola per le potenze: se la lunghezza si converte con k, la superficie con k², il volume con k³.",
+      "spiegazioni_alternative": [
+        "\"Per passare da km/h a m/s si divide per 3,6; da m/s a km/h si moltiplica per 3,6\": 20 m/s sono 72 km/h."
+      ],
+      "esempio_svolto": [
+        "Alluminio: 2,7 g/cm³ in kg/m³. Mercurio: 13,6 g/cm³; massa di 250 mL.",
+        "2,7 g/cm³ = <b>2700 kg/m³</b> (si moltiplica per 1000).",
+        "250 mL = 250 cm³; massa = 13,6 · 250 = 3400 g = <b>3,4 kg</b>."
+      ],
+      "prova": {
+        "domanda": "Un volume di 0,5 L in m³ vale…",
+        "opzioni": [
+          "5·10⁻² m³",
+          "5·10⁻¹ m³",
+          "5·10⁻⁴ m³",
+          "5·10⁻⁶ m³"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "1 L = 10⁻³ m³, quindi 0,5 L = 5·10⁻⁴ m³."
+      },
+      "perche": "La conversione per fattori scritta in colonna elimina le unità una per una: 54 km/h · (1000 m/1 km) · (1 h/3600 s) = 15 m/s. Se le unità non si semplificano come previsto, hai moltiplicato dove dovevi dividere."
+    },
+    {
+      "testo": "<b>Notazione scientifica e cifre significative</b>. Un numero si scrive a·10ⁿ con 1 ≤ a &lt; 10: 0,000 045 = 4,5·10⁻⁵; 300 000 000 = 3,00·10⁸. Le <b>cifre significative</b> sono quelle note con certezza più una incerta; gli zeri iniziali non contano (0,0045 ha 2 cifre significative), quelli finali dopo la virgola sì (2,50 ne ha 3). Nei prodotti e nei quozienti il risultato ha tante cifre significative quante il dato che ne ha meno. Nelle somme conta il numero di decimali del dato meno preciso.",
+      "spiegazioni_alternative": [
+        "Per eliminare l'ambiguità di 300 si scrive 3,00·10² (3 cifre) o 3·10² (1 cifra)."
+      ],
+      "esempio_svolto": [
+        "Un rettangolo misura 4,56 cm × 2,1 cm. Area con le cifre significative corrette.",
+        "4,56 · 2,1 = 9,576 cm².",
+        "Il dato meno preciso, 2,1, ha 2 cifre significative: A ≈ <b>9,6 cm²</b>.",
+        "Somma: 12,35 + 0,8 = 13,15. Il dato meno preciso (0,8) ha un decimale: il risultato si scrive con un decimale, <b>13,2</b> (arrotondamento usuale)."
+      ],
+      "prova": {
+        "domanda": "Quante cifre significative ha 0,0450?",
+        "opzioni": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli zeri iniziali non contano; 4, 5 e lo zero finale sì."
+      },
+      "perche": "Il numero di cifre di un risultato non dimostra la bravura: un calcolatore dà 8 cifre, ma se i dati hanno 2 cifre significative anche il risultato ne ha 2. Scrivere 9,6 e non 9,576 comunica quanto si è sicuri."
+    },
+    {
+      "testo": "<b>Ordine di grandezza e stima di Fermi</b>. L'ordine di grandezza è la potenza di 10 più vicina. Serve per controllare un risultato e per stimare quantità che non si misurano direttamente. Esempio: quanto tempo impiega la luce a venire dal Sole? Distanza 1,5·10¹¹ m, velocità c = 3,0·10⁸ m/s: t = 1,5·10¹¹/3,0·10⁸ = 5,0·10² s ≈ <b>500 s ≈ 8,3 min</b>. Se invece ti viene 5·10⁻⁶ s o 5·10⁹ s, c'è un errore nelle potenze.",
+      "esempio_svolto": [
+        "Un ciclista ha una velocità di 36 km/h. Quanti secondi servono per 2,5 km?",
+        "v = 36/3,6 = 10 m/s; s = 2500 m.",
+        "t = s/v = 2500/10 = <b>250 s</b> (circa 4 min 10 s)."
+      ],
+      "prova": {
+        "domanda": "La luce impiega circa 1,3 s per andare dalla Terra alla Luna: la distanza (c = 3·10⁸ m/s) è circa…",
+        "opzioni": [
+          "3,9·10⁵ m",
+          "3,9·10⁶ m",
+          "2,3·10⁸ m",
+          "3,9·10⁸ m"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "s = c · t = 3·10⁸ · 1,3 = 3,9·10⁸ m."
+      },
+      "perche": "I controlli di plausibilità sono il modo più veloce per accorgersi di un errore di unità (km al posto di m, minuti al posto di secondi). Se un'auto risulta viaggiare a 3·10⁵ m/s, qualcosa è andato storto."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) convertire un volume con il fattore delle lunghezze; (2) scrivere i minuti come decimali (2 h 15 min ≠ 2,15 h); (3) sommare grandezze con unità diverse; (4) arrotondare nei passaggi intermedi (si arrotonda solo alla fine); (5) lasciare il risultato senza unità. Esercizio guida: una vasca da 1,2 m × 0,80 m × 0,50 m si riempie con un flusso di 15 L/min: volume = 0,48 m³ = 480 L; tempo = 480/15 = <b>32 min</b>.",
+      "esempio_svolto": [
+        "Una vasca 1,2 m × 0,80 m × 0,50 m riempita a 15 L/min. Tempo di riempimento in minuti e ore.",
+        "V = 1,2 · 0,80 · 0,50 = 0,48 m³ = 480 L.",
+        "t = 480/15 = <b>32 min</b> ≈ 0,53 h."
+      ],
+      "prova": {
+        "domanda": "Una pompa eroga 30 L/min. Quanti m³ eroga in 1 ora?",
+        "opzioni": [
+          "0,18 m³",
+          "1,8 m³",
+          "18 m³",
+          "30 m³"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "30 · 60 = 1800 L = 1,8 m³."
+      },
+      "perche": "Un risultato senza unità non è una misura. E un risultato con unità sbagliata è un errore anche se il numero è giusto: 20 m e 20 s non sono la stessa cosa."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Converti 126 km/h in m/s.",
+      "risposta_numerica": 35,
+      "tolleranza": 0.01,
+      "suggerimento": "Dividi per 3,6.",
+      "spiegazione": "126/3,6 = 35."
+    },
+    {
+      "domanda": "Un blocco di 2,0 cm × 3,0 cm × 5,0 cm ha massa 81 g. Densità in g/cm³:",
+      "risposta_numerica": 2.7,
+      "tolleranza": 0.01,
+      "suggerimento": "d = m/V, con V in cm³.",
+      "spiegazione": "V = 30 cm³; 81/30 = 2,7."
+    },
+    {
+      "domanda": "La densità dell'acqua è 1,0 g/cm³. Quanti kg pesa 1 m³ di acqua?",
+      "risposta_numerica": 1000,
+      "tolleranza": 0.5,
+      "suggerimento": "1 m³ = 10⁶ cm³; poi converti i grammi in kg.",
+      "spiegazione": "10⁶ g = 10³ kg."
+    },
+    {
+      "domanda": "Un viaggio dura 2 h 45 min e percorre 198 km. Velocità media in km/h:",
+      "risposta_numerica": 72,
+      "tolleranza": 0.01,
+      "suggerimento": "Converti il tempo in ore decimali: 45 min = 0,75 h.",
+      "spiegazione": "198/2,75 = 72."
+    },
+    {
+      "domanda": "La luce del Sole impiega 500 s a raggiungere la Terra (c = 3,0·10⁸ m/s). Distanza in unità di 10¹¹ m:",
+      "risposta_numerica": 1.5,
+      "tolleranza": 0.01,
+      "suggerimento": "s = c·t.",
+      "spiegazione": "3,0·10⁸ · 500 = 1,5·10¹¹ m."
+    },
+    {
+      "domanda": "Una vasca di 1,2 m × 0,80 m × 0,50 m si riempie a 15 L/min. Quanti minuti servono?",
+      "risposta_numerica": 32,
+      "tolleranza": 0.5,
+      "suggerimento": "Calcola il volume in m³, passa ai litri e dividi per il flusso.",
+      "spiegazione": "480 L / 15 L/min = 32 min."
+    },
+    {
+      "domanda": "Moltiplicando 4,56 cm per 2,1 cm quante cifre significative ha il risultato?",
+      "opzioni": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "2",
+      "spiegazione": "Il dato con meno cifre significative ne ha 2."
+    },
+    {
+      "domanda": "Quale scrittura in notazione scientifica è corretta per 0,000 045?",
+      "opzioni": [
+        "45·10⁻⁶",
+        "4,5·10⁵",
+        "0,45·10⁻⁴",
+        "4,5·10⁻⁵"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "4,5·10⁻⁵",
+      "spiegazione": "a deve essere tra 1 e 10 e l'esponente negativo per un numero minore di 1."
+    },
+    {
+      "domanda": "Un'auto viaggia a 90 km/h. Quanti metri percorre in 0,8 s (tempo di reazione)?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "Converti 90 km/h in m/s.",
+      "spiegazione": "25 m/s · 0,8 s = 20 m."
+    }
+  ]
+}

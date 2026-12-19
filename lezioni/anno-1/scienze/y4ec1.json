@@ -1,0 +1,176 @@
+{
+  "id": "y4ec1",
+  "titolo": "Che cos'è un ecosistema: nicchie, reti trofiche ed energia",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "In uno stagno nessuna specie vive da sola: l'alga alimenta il girino, il girino la libellula, la libellula il pesce. Se togli un anello cambia tutto. Un ecosistema si studia come un sistema, seguendo chi mangia chi e dove va l'energia.",
+    "goals": [
+      "Definire ecosistema, biocenosi e biotopo e distinguere fattori biotici e abiotici",
+      "Distinguere habitat e nicchia ecologica",
+      "Seguire il flusso di energia lungo una catena trofica e applicare la regola del 10%",
+      "Prevedere gli effetti della scomparsa di una specie in una rete trofica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>ecosistema</b> è l'insieme degli organismi che vivono in un'area (<b>biocenosi</b> o comunità) e dell'ambiente fisico-chimico in cui vivono (<b>biotopo</b>), con tutte le interazioni fra loro. I livelli di organizzazione sono: <b>individuo → popolazione</b> (individui della stessa specie nello stesso luogo) <b>→ comunità</b> (tutte le popolazioni) <b>→ ecosistema → bioma → biosfera</b>. I <b>fattori abiotici</b> sono non viventi: luce, temperatura, acqua, salinità, pH, suolo. I <b>fattori biotici</b> sono le interazioni fra viventi: predazione, competizione, simbiosi, parassitismo. Ogni specie tollera ciascun fattore entro un <b>intervallo di tolleranza</b>, con un ottimo al centro e zone di stress ai bordi; fuori dall'intervallo non sopravvive. Il fattore più lontano dall'ottimo, il <b>fattore limitante</b>, decide dove la specie può vivere. Specie con tolleranza ampia sono <b>euriecie</b>, con tolleranza stretta <b>stenoecie</b>. Non confondere <b>habitat</b> e <b>nicchia ecologica</b>: l'habitat è il luogo in cui vive la specie (il suo «indirizzo»), la nicchia è il suo ruolo (la sua «professione»): che cosa mangia, quando è attiva, chi la mangia, quali risorse usa. Due specie con la stessa nicchia nello stesso luogo entrano in forte competizione.",
+      "spiegazioni_alternative": [
+        "Biocenosi + biotopo = ecosistema.",
+        "Habitat = dove. Nicchia = che cosa fa."
+      ],
+      "esempio_svolto": [
+        "Habitat e nicchia",
+        "La volpe sarda vive nella macchia e nei boschi (habitat). Il suo ruolo è quello di predatore opportunista che si nutre di piccoli mammiferi, uccelli, insetti e frutti (nicchia)."
+      ],
+      "prova": {
+        "domanda": "Quale è un fattore biotico?",
+        "opzioni": [
+          "La salinità dell'acqua",
+          "La competizione per il cibo",
+          "L'intensità della luce",
+          "Il pH del suolo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "I fattori biotici derivano da altri viventi. Salinità, luce e pH sono abiotici."
+      },
+      "perche": "Se una specie sparisce, non basta cercare «un altro animale»: se la nicchia era unica, il ruolo resta vuoto. Per questo la nicchia è più utile dell'elenco degli abitanti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Chi mangia chi.</b> Gli <b>autotrofi</b> o <b>produttori</b> (piante, alghe, alcuni batteri) producono sostanza organica da molecole semplici, usando in genere la luce. I <b>consumatori</b> sono eterotrofi: <b>primari</b> (erbivori), <b>secondari</b> (carnivori che mangiano erbivori), <b>terziari</b> (carnivori di carnivori). I <b>decompositori</b> (batteri, funghi) e i <b>detritivori</b> (lombrichi) demoliscono la materia morta e restituiscono i minerali al suolo. Ogni posizione è un <b>livello trofico</b>. Una <b>catena trofica</b> è una sequenza lineare; le <b>reti trofiche</b> sono molte catene intrecciate. L'energia entra con la luce, scorre in <b>un solo verso</b> e a ogni passaggio la maggior parte si perde: in media solo circa il <b>10%</b> (valori reali fra 5% e 20%) dell'energia di un livello diventa energia disponibile per il successivo; il resto serve a respirare, muoversi, produrre calore, oppure non viene mangiato o viene espulso. Per questo le <b>piramidi dell'energia</b> sono sempre «dritte». Le piramidi dei <b>numeri</b> o della <b>biomassa</b> possono invece essere rovesciate: un solo albero ospita migliaia di insetti. Mentre l'energia scorre e si disperde come calore, la <b>materia</b> circola: gli atomi sono riutilizzati. Sostanze non biodegradabili, come il mercurio o alcuni pesticidi, si <b>accumulano</b> nei tessuti e la concentrazione aumenta salendo la catena (<b>biomagnificazione</b>): i predatori in cima sono i più colpiti.",
+      "spiegazioni_alternative": [
+        "Energia: un solo verso, si perde (calore). Materia: ciclo.",
+        "Livello successivo = livello precedente × 0,10 (circa)."
+      ],
+      "esempio_svolto": [
+        "Quanta energia arriva in cima?",
+        "I produttori fissano 20 000 kcal/m²/anno. Consumatori primari: 20 000 · 0,10 = 2000. Secondari: 200. Terziari: 20. Ai terziari arriva lo 0,1% dell'energia dei produttori."
+      ],
+      "prova": {
+        "domanda": "Perché la piramide dell'energia non può mai essere rovesciata?",
+        "opzioni": [
+          "Perché i predatori sono più grandi delle prede",
+          "Perché i produttori non respirano",
+          "Perché l'energia circola come la materia",
+          "A ogni passaggio si disperde molta energia"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Ogni livello riceve solo una frazione dell'energia di quello inferiore."
+      },
+      "perche": "Il 10% spiega perché ci sono poche volpi per molti conigli, e poche aquile per molte volpi. In cima alla piramide c'è energia per pochi individui.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Reti trofiche e specie chiave.</b> Nelle reti le specie sono collegate da molte frecce: se ne tocchi una, l'effetto si propaga (<b>cascata trofica</b>). Una <b>specie chiave</b> ha un effetto sull'ecosistema molto più grande della sua abbondanza. Esempio classico: la stella marina <i>Pisaster</i> sulle coste del Pacifico. Il biologo Robert Paine, nel 1966, la rimosse da alcuni tratti di roccia: i mitili, suoi alimenti preferiti, occuparono tutto lo spazio e il numero di specie scese da circa 15 a circa 8. Un altro caso: le lontre marine mangiano i ricci di mare, che a loro volta brucano le alghe giganti (kelp); senza lontre i ricci aumentano e le foreste di kelp spariscono. Quando si analizza una rete, si segue la freccia in due direzioni: chi viene mangiato e chi mangia. Eliminare un <b>predatore</b> fa aumentare le sue prede, che consumano di più i loro alimenti (effetto <i>dall'alto verso il basso</i>); eliminare un <b>produttore</b> fa crollare chi ne dipende (effetto <i>dal basso verso l'alto</i>). Anche l'introduzione di una <b>specie alloctona invasiva</b> è un cambiamento della rete: arrivano nuove frecce, spesso senza predatori che la controllino. Attenzione agli esiti: i modelli prevedono tendenze, ma le reti reali hanno molte specie e gli effetti possono essere meno netti.",
+      "spiegazioni_alternative": [
+        "Rimuovi un predatore → prede in aumento → meno cibo per le prede delle prede.",
+        "Specie chiave = piccolo numero, grande effetto."
+      ],
+      "esempio_svolto": [
+        "Leggi la rete",
+        "Erba → cavallette e conigli; cavallette → rane; rane → serpenti; serpenti → falchi; conigli → volpi e falchi. Senza serpenti: le rane, non più predate, aumentano; le cavallette, più predate, diminuiscono; l'erba ne risente di meno; i falchi perdono una preda e dipendono di più dai conigli."
+      ],
+      "prova": {
+        "domanda": "Una specie chiave è una specie che",
+        "opzioni": [
+          "ha un impatto superiore alla sua abbondanza",
+          "è la più numerosa di tutto l'ecosistema",
+          "è sempre un grande predatore",
+          "non ha predatori in nessun caso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il concetto riguarda l'impatto, non il numero: la stella marina era poco abbondante ma decisiva."
+      },
+      "perche": "Le reti reali sono ridondanti: un predatore ha spesso più prede. Per questo gli effetti non sono sempre netti, ma la logica «chi è collegato a chi» permette di ragionare anche senza dati."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "I produttori di un ecosistema fissano 20 000 kcal/m²/anno. Se ogni passaggio conserva il 10%, quante kcal/m²/anno arrivano ai consumatori secondari?",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "Due passaggi: produttori → primari → secondari.",
+      "spiegazione": "20 000 · 0,10 = 2000 (primari); 2000 · 0,10 = 200 (secondari)."
+    },
+    {
+      "domanda": "Ai consumatori terziari arrivano 12 kcal/m²/anno. Se ogni passaggio conserva il 10%, quante ne avevano i produttori (kcal/m²/anno)?",
+      "risposta_numerica": 12000,
+      "tolleranza": 50,
+      "suggerimento": "Fai il calcolo all'indietro: tre passaggi, ognuno per 10.",
+      "spiegazione": "Ogni passaggio divide per 10: 12 · 10 · 10 · 10 = 12 000."
+    },
+    {
+      "domanda": "Una rete trofica ha: erba → cavallette e conigli; cavallette → rane; rane → serpenti; serpenti → falchi; conigli → volpi e falchi. Se i serpenti scompaiono, l'effetto più probabile è",
+      "opzioni": [
+        "le rane diminuiscono e le cavallette aumentano",
+        "i conigli scompaiono",
+        "le rane aumentano e le cavallette diminuiscono",
+        "i falchi non risentono del cambiamento"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "le rane aumentano e le cavallette diminuiscono",
+      "spiegazione": "Senza il predatore le rane aumentano e consumano più cavallette. I falchi perdono una preda e quindi ne risentono."
+    },
+    {
+      "domanda": "Il mercurio, non degradabile, ha concentrazioni più alte nei grandi pesci predatori perché",
+      "opzioni": [
+        "i predatori ne producono più degli altri",
+        "si dissolve in acqua e non ne esce",
+        "i produttori lo trasformano in proteine",
+        "si accumula e si concentra lungo la catena"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "si accumula e si concentra lungo la catena",
+      "spiegazione": "È la biomagnificazione: ogni predatore assume la quantità accumulata in molte prede."
+    },
+    {
+      "domanda": "Una quercia ospita migliaia di insetti. Perché la piramide dei numeri è rovesciata mentre quella dell'energia no?",
+      "opzioni": [
+        "Gli insetti producono energia per la quercia",
+        "Un grande produttore sostiene molti piccoli consumatori",
+        "Gli insetti non consumano energia della quercia",
+        "Il numero di individui coincide sempre con l'energia"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un grande produttore sostiene molti piccoli consumatori",
+      "spiegazione": "Il numero di individui non misura l'energia: un grande produttore sostiene molti piccoli consumatori; resta valido che l'energia diminuisce a ogni passaggio."
+    },
+    {
+      "domanda": "Quale affermazione distingue habitat e nicchia?",
+      "opzioni": [
+        "L'habitat è il ruolo, la nicchia è il luogo",
+        "Sono sinonimi",
+        "L'habitat è il luogo, la nicchia è il ruolo ecologico",
+        "L'habitat è abiotico, la nicchia è biotica"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L'habitat è il luogo, la nicchia è il ruolo ecologico",
+      "spiegazione": "Esempio: stesso habitat (un lago), nicchie diverse (predatore, detritivoro, produttore)."
+    },
+    {
+      "domanda": "I funghi che demoliscono una foglia caduta svolgono il ruolo di",
+      "opzioni": [
+        "decompositori",
+        "produttori",
+        "consumatori primari",
+        "consumatori terziari"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "decompositori",
+      "spiegazione": "Demoliscono la materia morta e restituiscono minerali al suolo."
+    },
+    {
+      "domanda": "Una specie sopravvive solo fra 12 °C e 18 °C. Si dice",
+      "opzioni": [
+        "stenoterma, con tolleranza stretta",
+        "euriterma, con tolleranza ampia",
+        "autotrofa per definizione",
+        "un decompositore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "stenoterma, con tolleranza stretta",
+      "spiegazione": "Intervallo ristretto = stenoecia (rispetto alla temperatura: stenotermia)."
+    }
+  ]
+}

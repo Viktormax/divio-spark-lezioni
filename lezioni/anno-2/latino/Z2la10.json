@@ -1,0 +1,243 @@
+{
+  "id": "Z2la10",
+  "titolo": "Il participio congiunto",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«I soldati, vedendo il nemico, fuggirono.» In italiano è un gerundio. In latino è un participio che concorda con «soldati». Si chiama congiunto perché è legato a un nome della frase. Il suo significato lo decidi tu, leggendo il senso.",
+    "goals": [
+      "Riconoscere il participio congiunto e il nome cui si lega",
+      "Tradurre con una subordinata esplicita",
+      "Scegliere il valore (temporale, causale, concessivo, relativo)",
+      "Non confondere il congiunto con il perfetto passivo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>participio congiunto</b> è un participio che concorda (in genere, numero e caso) con un nome della frase: il <b>soggetto</b> o l'<b>oggetto</b> o un altro complemento. «Milites urbem <b>oppugnantes</b> fortiter pugnaverunt.» <i>Oppugnantes</i> concorda con <i>milites</i> (nominativo plurale maschile). Traduzione: «I soldati, <b>mentre assalivano</b> la città, combatterono con valore.» «Pater filium <b>venientem</b> vidit.» <i>Venientem</i> concorda con <i>filium</i> (accusativo): «Il padre vide il figlio <b>che veniva</b>».",
+      "spiegazioni_alternative": [
+        "Participio congiunto = participio concordato con un nome della frase.",
+        "Caso del participio = caso del nome a cui si lega."
+      ],
+      "esempio_svolto": [
+        "Trovare il nome cui si lega il participio in «Pueri a magistro vocati venerunt»",
+        "<b>Vocati</b>: maschile plurale nominativo.",
+        "Concorda con <b>pueri</b>.",
+        "«I ragazzi, chiamati dal maestro, vennero»."
+      ],
+      "prova": {
+        "domanda": "In «Hostes fugientes Romani vident» il participio «fugientes» si lega a:",
+        "opzioni": [
+          "vident (il verbo principale)",
+          "Nessun nome della frase",
+          "Romani (soggetto della frase)",
+          "hostes (oggetto, accusativo plurale)"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "fugientes è accusativo plurale: concorda con hostes, oggetto di vident."
+      },
+      "perche": "In italiano il participio congiunto diventa un gerundio («vedendo»), una relativa («che veniva») o una subordinata («mentre assalivano»).",
+      "interattivo": true
+    },
+    {
+      "testo": "Il participio congiunto ha tanti <b>valori</b>. Il latino non li dice: li decide il senso. <b>Temporale</b>: «quando, mentre, dopo che». <b>Causale</b>: «poiché». <b>Concessivo</b>: «benché, pur». <b>Ipotetico</b>: «se». <b>Relativo</b>: «che». Esempio: «Caesar hostes <b>superatos</b> laudavit.» Possibili versioni: «Cesare lodò i nemici <b>vinti</b>» (relativo: che erano stati vinti), «dopo averli vinti» (temporale) o «poiché li aveva vinti» (causale). Scegli la più naturale in italiano. Un indizio: il participio presente è quasi sempre temporale o modale; il perfetto è quasi sempre temporale o causale.",
+      "spiegazioni_alternative": [
+        "Valori: temporale, causale, concessivo, ipotetico, relativo.",
+        "Il senso della frase decide."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Milites, hostes timentes, fugerunt» in due modi",
+        "Causale: «I soldati, poiché temevano i nemici, fuggirono».",
+        "Temporale: «I soldati, vedendo (mentre temevano) i nemici, fuggirono».",
+        "Scegli quella più naturale: causale."
+      ],
+      "prova": {
+        "domanda": "«Pueri, magistrum timentes, tacuerunt» (valore più naturale):",
+        "opzioni": [
+          "Causale: poiché temevano il maestro",
+          "Ipotetico: se temevano il maestro",
+          "Relativo: che temevano il maestro, tacquero",
+          "Concessivo: benché temessero il maestro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I ragazzi tacciono perché hanno paura: valore causale."
+      },
+      "perche": "Quando il valore non è chiaro, la traduzione più prudente è quella letterale («vinti i nemici») o quella temporale: non cambia il fatto, ma evita errori di interpretazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Metodo per tradurre un participio congiunto. <b>1)</b> Trova il participio e il nome con cui concorda. <b>2)</b> Leggi il tempo: presente (contemporaneo), perfetto (anteriore), futuro (posteriore). <b>3)</b> Trasformalo in una subordinata esplicita. <b>4)</b> Scegli il valore guardando il senso. Esempio: «Puellae <b>a matre vocatae</b> domum cucurrerunt.» 1) <i>vocatae</i> concorda con <i>puellae</i>. 2) Perfetto: anteriore. 3) «Dopo che furono chiamate dalla madre». 4) «Le ragazze, chiamate dalla madre, corsero a casa.»",
+      "spiegazioni_alternative": [
+        "1) nome; 2) tempo; 3) subordinata; 4) valore.",
+        "Se il participio concorda con l'oggetto, spesso si traduce con una relativa: «che veniva»."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Pater filium venientem vidit»",
+        "Participio: venientem, concorda con filium (oggetto).",
+        "Presente: contemporaneo.",
+        "«Il padre vide il figlio che veniva (mentre veniva)»."
+      ],
+      "prova": {
+        "domanda": "«Puer librum legens ridet» significa:",
+        "opzioni": [
+          "Il ragazzo ride dopo aver letto",
+          "Il ragazzo ride perché leggerà",
+          "Il ragazzo ride leggendo un libro",
+          "Il libro ride leggendo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "legens concorda con puer: presente, contemporaneo."
+      },
+      "perche": "Il metodo è lo stesso per qualunque participio. Se segui i quattro passi non sbagli la struttura."
+    },
+    {
+      "testo": "Attenzione a una trappola. Un participio perfetto con <b>est, sunt, erat...</b> non è un congiunto: è un <b>tempo composto</b> del passivo. «Pueri vocati <b>sunt</b>» = «I ragazzi furono chiamati» (perfetto passivo). «Pueri vocati <b>venerunt</b>» = «I ragazzi, chiamati, vennero» (participio congiunto: il verbo è un altro). Controlla quanti verbi finiti ci sono nella frase: se è uno solo ed è sum con il participio, è un tempo composto; se c'è un altro verbo, il participio è congiunto. Inoltre, un participio perfetto è sempre <b>passivo</b>: per dire «avendo chiamato» (attivo, anteriore) serve altro: l'ablativo assoluto o <i>cum</i> + congiuntivo.",
+      "spiegazioni_alternative": [
+        "participio + est/sunt = tempo composto; participio + altro verbo = congiunto.",
+        "Perfetto sempre passivo: niente «avendo chiamato» con un solo participio."
+      ],
+      "esempio_svolto": [
+        "Distinguere «Urbs capta est» da «Urbs capta ardet»",
+        "Prima: capta + est = perfetto passivo: «La città fu presa».",
+        "Seconda: capta + ardet (verbo finito): participio congiunto.",
+        "«La città, presa, brucia» (una volta presa, brucia)."
+      ],
+      "prova": {
+        "domanda": "«Milites a duce laudati laeti erant». Quale funzione ha «laudati»?",
+        "opzioni": [
+          "Ablativo assoluto",
+          "Futuro anteriore passivo",
+          "Perfetto passivo di laudo",
+          "Participio congiunto con milites"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il verbo principale è erant (con laeti). laudati concorda con milites ed è congiunto: «lodati dal comandante, i soldati erano lieti»."
+      },
+      "perche": "Se vedi un participio e due verbi, cerca quale dei due è quello principale: l'altro è il participio con valore di subordinata."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Milites, hostes videntes, fugerunt». Il participio concorda con:",
+      "opzioni": [
+        "Nessuno",
+        "hostes (oggetto)",
+        "fugerunt (verbo)",
+        "milites (soggetto)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "milites (soggetto)",
+      "spiegazione": "videntes è nominativo plurale: concorda con milites. Hostes è l'oggetto del participio."
+    },
+    {
+      "domanda": "Quale traduzione è più naturale per «Pueri, a matre vocati, domum cucurrerunt»?",
+      "opzioni": [
+        "I ragazzi saranno chiamati dalla madre",
+        "I ragazzi chiamarono la madre e corsero",
+        "I ragazzi, chiamati dalla madre, corsero a casa",
+        "I ragazzi corsero a chiamare la madre"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I ragazzi, chiamati dalla madre, corsero a casa",
+      "spiegazione": "vocati è un participio perfetto passivo congiunto con pueri."
+    },
+    {
+      "domanda": "In «Servus dominum dormientem vidit», chi dorme?",
+      "opzioni": [
+        "Nessuno",
+        "Il padrone",
+        "Il servo",
+        "Tutti e due"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il padrone",
+      "spiegazione": "dormientem è accusativo singolare: concorda con dominum (oggetto)."
+    },
+    {
+      "domanda": "Un participio perfetto congiunto indica di solito:",
+      "opzioni": [
+        "Un'azione contemporanea (attiva)",
+        "Un'azione abituale",
+        "Un'azione anteriore (passiva)",
+        "Un'azione futura (attiva)"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un'azione anteriore (passiva)",
+      "spiegazione": "Il perfetto è anteriore e passivo."
+    },
+    {
+      "domanda": "«Caesar, urbem captam relinquens, discessit». Valore più naturale di «relinquens»:",
+      "opzioni": [
+        "Temporale: mentre lasciava la città",
+        "Ipotetico: se lasciava",
+        "Causale: poiché lasciò",
+        "Concessivo: benché lasciasse"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Temporale: mentre lasciava la città",
+      "spiegazione": "relinquens è presente: contemporaneo a discessit. «Cesare partì lasciando la città presa»."
+    },
+    {
+      "domanda": "Quanti participi congiunti ci sono in «Milites, urbem oppugnantes et hostes fugientes videntes, fortiter pugnaverunt»?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Conta i participi che non sono il verbo principale.",
+      "spiegazione": "oppugnantes, fugientes, videntes (3). Il verbo principale è pugnaverunt."
+    },
+    {
+      "domanda": "«Puellae a patre vocatae sunt» è:",
+      "opzioni": [
+        "Perfetto attivo",
+        "Perfetto passivo",
+        "Ablativo assoluto",
+        "Participio congiunto con puellae"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perfetto passivo",
+      "spiegazione": "vocatae sunt: participio + sum = tempo composto, perfetto passivo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-10-a",
+      "type": "completa",
+      "lez": "Z2la10",
+      "liv": "base",
+      "titolo": "Trovare il nome",
+      "q": "Scrivi il nome con cui concorda il participio.",
+      "righe": [
+        "<b>Milites urbem oppugnantes pugnaverunt.</b> «oppugnantes» concorda con {{t:milites}}",
+        "<b>Pater filium venientem vidit.</b> «venientem» concorda con {{t:filium}}",
+        "<b>Puellae a matre vocatae domum cucurrerunt.</b> «vocatae» concorda con {{t:puellae}}"
+      ]
+    },
+    {
+      "id": "esz2la-10-b",
+      "type": "completa",
+      "lez": "Z2la10",
+      "liv": "medio",
+      "titolo": "Tradurre il participio congiunto",
+      "q": "Traduci. Sono accettate più varianti.",
+      "righe": [
+        "<b>Pater filium venientem vidit.</b>",
+        "Traduci: {{r:Il padre vide il figlio che veniva|Il padre vide il figlio venire|Il padre vide il figlio mentre veniva|Il padre vide il figlio che stava venendo}}",
+        "<b>Puellae a matre vocatae domum cucurrerunt.</b>",
+        "Traduci: {{r:Le ragazze, chiamate dalla madre, corsero a casa|Le ragazze chiamate dalla madre corsero a casa|Le fanciulle, chiamate dalla madre, corsero a casa}}"
+      ]
+    },
+    {
+      "id": "esz2la-10-c",
+      "type": "completa",
+      "lez": "Z2la10",
+      "liv": "verifica",
+      "titolo": "Congiunto o tempo composto?",
+      "q": "Indica che cosa è il participio.",
+      "righe": [
+        "<b>Pueri vocati sunt.</b> «vocati» è {{s:participio congiunto|*perfetto passivo}}.",
+        "<b>Pueri vocati venerunt.</b> «vocati» è {{s:*participio congiunto|perfetto passivo}}.",
+        "<b>Urbs capta ardet.</b> «capta» è {{s:*participio congiunto|perfetto passivo}}.",
+        "<b>Urbs capta est.</b> «capta» è {{s:participio congiunto|*perfetto passivo}}."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "de3",
+  "titolo": "Tangente, monotonia e teoremi",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La derivata dice di più della pendenza: dice dove la funzione cresce, dove decresce, dove ha massimi e minimi. È lo strumento che rende lo studio di funzione quasi automatico.",
+    "goals": [
+      "Scrivere la retta tangente",
+      "Collegare il segno di f′ alla crescenza",
+      "Conoscere i teoremi di Rolle e Lagrange"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Retta tangente</b> a f in x₀: <b>y − f(x₀) = f′(x₀) · (x − x₀)</b>. La pendenza è la derivata, il punto è (x₀, f(x₀)).",
+      "spiegazioni_alternative": [
+        "La retta tangente è la retta con la pendenza della derivata che passa per il punto del grafico. Scrivila con la formula punto-pendenza: y − y₀ = m(x − x₀) con m = f′(x₀)."
+      ],
+      "esempio_svolto": [
+        "f(x) = x² in x₀ = 1",
+        "f(1) = 1, f′(1) = 2.",
+        "y − 1 = 2(x − 1), cioè <b>y = 2x − 1</b>."
+      ],
+      "prova": {
+        "domanda": "Tangente a f(x) = x² in x₀ = 2.",
+        "opzioni": [
+          "y = 4x − 4",
+          "y = 2x",
+          "y = 4x",
+          "y = 2x − 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f(2) = 4, f′(2) = 4: y − 4 = 4(x − 2)."
+      },
+      "perche": "È la retta per un punto con pendenza data: una formula che conosci dal primo anno."
+    },
+    {
+      "testo": "Il <b>segno di f′</b> dice come si muove f: f′ &gt; 0 → f crescente; f′ &lt; 0 → f decrescente; f′ = 0 → punto <b>stazionario</b> (candidato a massimo, minimo o flesso a tangente orizzontale).",
+      "spiegazioni_alternative": [
+        "Il segno della derivata dice se sali o scendi. Dove la derivata cambia da positiva a negativa c'è un massimo (da sali a scendi), da negativa a positiva un minimo. Dove è zero la tangente è orizzontale."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ − 3x",
+        "f′ = 3x² − 3 = 3(x − 1)(x + 1).",
+        "f′ &gt; 0 per x &lt; −1 e x &gt; 1: crescente. f′ &lt; 0 tra −1 e 1: decrescente.",
+        "Massimo in x = −1, minimo in x = 1."
+      ],
+      "prova": {
+        "domanda": "f′(x) &lt; 0 in un intervallo: in quell'intervallo f è…",
+        "opzioni": [
+          "decrescente",
+          "crescente",
+          "costante",
+          "pari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pendenza negativa."
+      },
+      "perche": "Se la pendenza è positiva il grafico sale muovendosi verso destra. Quando la pendenza passa da positiva a negativa, hai un massimo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Teorema di Rolle</b>: se f è continua su [a, b], derivabile in (a, b) e f(a) = f(b), esiste c con f′(c) = 0. <b>Teorema di Lagrange</b>: nelle stesse ipotesi (senza f(a) = f(b)) esiste c con <b>f′(c) = [f(b) − f(a)]/(b − a)</b>: da qualche parte la tangente è parallela alla secante.",
+      "spiegazioni_alternative": [
+        "Rolle: se parti e arrivi alla stessa altezza, da qualche parte il grafico ha tangente orizzontale. Lagrange: in generale, da qualche parte la pendenza della tangente è uguale alla pendenza media tra a e b."
+      ],
+      "esempio_svolto": [
+        "Un'auto percorre 150 km in 1,5 h (velocità media 100 km/h)",
+        "Per Lagrange, in almeno un istante il tachimetro segnava <b>100 km/h</b>."
+      ],
+      "prova": {
+        "domanda": "Per Lagrange la velocità media tra due istanti coincide con la velocità istantanea…",
+        "opzioni": [
+          "in almeno un istante",
+          "in ogni istante",
+          "mai",
+          "solo all'inizio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Esiste almeno un punto c."
+      },
+      "perche": "Se parti e arrivi alla stessa quota, da qualche parte devi aver avuto pendenza zero. Lagrange: la velocità media è uguale alla velocità istantanea in almeno un istante."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f(x) = x² − 4x: in quale x ha un minimo?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "f′ = 2x − 4 = 0.",
+      "spiegazione": "x = 2."
+    },
+    {
+      "domanda": "Pendenza della tangente a x³ in x = 2.",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "3x².",
+      "spiegazione": "12."
+    },
+    {
+      "domanda": "f′(x) &gt; 0 su (a, b): f è…",
+      "opzioni": [
+        "crescente",
+        "decrescente",
+        "costante",
+        "discontinua"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "crescente",
+      "spiegazione": "Pendenza positiva."
+    },
+    {
+      "domanda": "f(x) = x² su [0, 2]. Per Lagrange, quanto vale f′(c)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "(4 − 0)/(2 − 0).",
+      "spiegazione": "f′(c) = 2, cioè c = 1."
+    }
+  ]
+}

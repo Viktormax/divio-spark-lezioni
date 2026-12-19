@@ -1,0 +1,126 @@
+{
+  "id": "fl1",
+  "titolo": "Funzioni: dominio e proprietà",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Per studiare i limiti serve conoscere bene le funzioni: dove sono definite, se sono pari o dispari, se crescono. È il linguaggio con cui descrivi tutto il resto dell'analisi.",
+    "goals": [
+      "Trovare il dominio di una funzione",
+      "Riconoscere funzioni pari, dispari, monotone",
+      "Leggere segno e zeri dal grafico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>funzione</b> assegna a ogni x del <b>dominio</b> un solo valore y = f(x). Il dominio è l'insieme dei valori per cui f(x) esiste. Regole: il denominatore non si annulla; sotto radice di indice pari ci vuole un valore ≥ 0; l'argomento di un logaritmo è &gt; 0.",
+      "spiegazioni_alternative": [
+        "Una funzione associa a ogni x un solo y. Il dominio sono gli x ammessi. Escludi gli x che annullano un denominatore, che rendono negativo un radicando di indice pari, o che rendono non positivo l'argomento di un logaritmo."
+      ],
+      "esempio_svolto": [
+        "f(x) = √(x − 2) / (x − 5)",
+        "Radice: x − 2 ≥ 0, quindi x ≥ 2.",
+        "Denominatore: x ≠ 5.",
+        "<b>Dominio: x ≥ 2 e x ≠ 5</b>."
+      ],
+      "prova": {
+        "domanda": "Dominio di ln(x − 3).",
+        "opzioni": [
+          "x > 3",
+          "x ≥ 3",
+          "x < 3",
+          "x ≠ 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'argomento del logaritmo deve essere positivo."
+      },
+      "perche": "Il dominio dice dove ha senso parlare della funzione. Ogni studio comincia da qui, perché fuori dal dominio non c'è nulla da calcolare."
+    },
+    {
+      "testo": "Una funzione è <b>pari</b> se f(−x) = f(x): il grafico è simmetrico rispetto all'asse y (es. x², cos x). È <b>dispari</b> se f(−x) = −f(x): simmetria rispetto all'origine (es. x³, sin x). È <b>periodica</b> se si ripete ogni T.",
+      "spiegazioni_alternative": [
+        "Pari: il grafico è lo stesso a destra e a sinistra dell'asse y (specchio). Dispari: ruotando il grafico di 180° attorno all'origine si sovrappone. Per verificare sostituisci −x al posto di x e confronta con f(x)."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ − 3x",
+        "f(−x) = −x³ + 3x = −f(x).",
+        "<b>Dispari</b>: simmetrica rispetto all'origine."
+      ],
+      "prova": {
+        "domanda": "f(x) = x⁴ + 1 è…",
+        "opzioni": [
+          "pari",
+          "dispari",
+          "né pari né dispari",
+          "periodica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f(−x) = x⁴ + 1 = f(x)."
+      },
+      "perche": "La simmetria dimezza il lavoro: se sai com'è per x &gt; 0, sai com'è per x &lt; 0."
+    },
+    {
+      "testo": "<b>Crescente</b>: all'aumentare di x aumenta f(x). <b>Decrescente</b>: diminuisce. Gli <b>zeri</b> sono i punti dove f(x) = 0 (il grafico taglia l'asse x). Il <b>segno</b> dice dove la funzione è sopra (&gt; 0) o sotto (&lt; 0) l'asse x.",
+      "spiegazioni_alternative": [
+        "Crescente: salendo verso destra il grafico sale. Gli zeri sono dove il grafico incontra l'asse x. Il segno dice dove il grafico sta sopra o sotto l'asse."
+      ],
+      "prova": {
+        "domanda": "Gli zeri di f si trovano risolvendo…",
+        "opzioni": [
+          "f(x) = 0",
+          "f(0) = x",
+          "f′(x) = 0",
+          "f(x) > 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono le intersezioni con l'asse x."
+      },
+      "perche": "Segno, zeri e monotonia sono i primi tre dati con cui si riconosce un grafico. Si studiano con le disequazioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dominio di 1/(x² − 9).",
+      "opzioni": [
+        "x ≠ ±3",
+        "x ≠ 3",
+        "x ≠ 9",
+        "x ≥ 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≠ ±3",
+      "spiegazione": "x² − 9 = 0 per x = ±3."
+    },
+    {
+      "domanda": "Dominio di √(4 − x).",
+      "opzioni": [
+        "x ≤ 4",
+        "x ≥ 4",
+        "x < 4",
+        "x ≠ 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≤ 4",
+      "spiegazione": "4 − x ≥ 0."
+    },
+    {
+      "domanda": "f(x) = x³ è…",
+      "opzioni": [
+        "dispari",
+        "pari",
+        "periodica",
+        "né pari né dispari"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dispari",
+      "spiegazione": "(−x)³ = −x³."
+    },
+    {
+      "domanda": "Quanti zeri ha f(x) = x² − 4?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "x = ±2.",
+      "spiegazione": "2."
+    }
+  ]
+}

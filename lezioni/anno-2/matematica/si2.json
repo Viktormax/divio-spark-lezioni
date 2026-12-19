@@ -1,0 +1,121 @@
+{
+  "id": "si2",
+  "titolo": "Metodi di risoluzione",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Per risolvere un sistema ci sono quattro strade: sostituzione, confronto, riduzione, Cramer. Sono modi diversi di fare la stessa cosa: eliminare una incognita per ritrovarsi con un'equazione di primo grado.",
+    "goals": [
+      "Risolvere per sostituzione",
+      "Risolvere per riduzione",
+      "Scegliere il metodo più comodo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Sostituzione</b>: ricavi una incognita da una equazione e la sostituisci nell'altra. Conviene quando una incognita ha coefficiente 1.",
+      "spiegazioni_alternative": [
+        "Sostituzione: dall'equazione più semplice ricavi una incognita (x = ... ), la sostituisci nell'altra e ti rimane un'equazione in una sola incognita. Poi torni indietro a trovare l'altra."
+      ],
+      "esempio_svolto": [
+        "y = 2x − 1 e 3x + y = 9",
+        "Sostituisco: 3x + 2x − 1 = 9, quindi 5x = 10, <b>x = 2</b>.",
+        "y = 2 · 2 − 1 = <b>3</b>.",
+        "Controllo: 6 + 3 = 9. Torna."
+      ],
+      "prova": {
+        "domanda": "x = y + 1 e x + y = 7: quanto vale y?",
+        "opzioni": [
+          "3",
+          "4",
+          "2",
+          "6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y + 1 + y = 7, y = 3."
+      },
+      "perche": "Dopo la sostituzione resta una sola incognita: è un'equazione di primo grado che sai già risolvere."
+    },
+    {
+      "testo": "<b>Riduzione</b> (o addizione): moltiplica le equazioni per numeri adatti perché una incognita abbia coefficienti <b>opposti</b>, poi somma membro a membro: quella incognita sparisce.",
+      "spiegazioni_alternative": [
+        "Riduzione: moltiplica le equazioni in modo che una incognita abbia coefficienti opposti; sommando membro a membro quella incognita sparisce. Esempio: x + y = 5 e x − y = 1 → 2x = 6, x = 3."
+      ],
+      "esempio_svolto": [
+        "x + y = 7 e x − y = 1",
+        "Sommo: 2x = 8, <b>x = 4</b>.",
+        "Torno in x + y = 7: <b>y = 3</b>."
+      ],
+      "prova": {
+        "domanda": "Sommando 2x + y = 5 e x − y = 1 si ottiene…",
+        "opzioni": [
+          "3x = 6",
+          "x = 6",
+          "3x + 2y = 6",
+          "x = 4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y e −y si annullano."
+      },
+      "perche": "Sommare due uguaglianze dà ancora un'uguaglianza vera. Se i coefficienti di y sono opposti, la somma non la contiene più."
+    },
+    {
+      "testo": "<b>Confronto</b>: ricavi la stessa incognita da entrambe e uguagli. <b>Cramer</b> (con i determinanti): per ax + by = c, dx + ey = f si calcola D = ae − bd; se D ≠ 0 c'è una sola soluzione. Se D = 0 il sistema è impossibile o indeterminato.",
+      "spiegazioni_alternative": [
+        "Confronto: ricavi la stessa incognita da entrambe e uguagli. Cramer usa i determinanti: D = ae − bd, e se D ≠ 0 il sistema ha una sola soluzione. Con D = 0 le rette sono parallele o coincidono."
+      ],
+      "esempio_svolto": [
+        "2x + y = 7 e x − y = −1",
+        "D = 2 · (−1) − 1 · 1 = −3, diverso da zero: soluzione unica.",
+        "Sommando le due: 3x = 6, x = 2; y = 7 − 4 = <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "Se D = 0 il sistema…",
+        "opzioni": [
+          "non ha una sola soluzione",
+          "ha una sola soluzione",
+          "ha due soluzioni",
+          "è sempre indeterminato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rette parallele o coincidenti."
+      },
+      "perche": "Il determinante D misura quanto le due rette sono \"non parallele\": zero vuol dire stessa direzione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "x + y = 5 e x − y = 1: x = ?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma: 2x = 6.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "y = x + 2 e 2x + y = 8: x = ?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "2x + x + 2 = 8.",
+      "spiegazione": "x = 2."
+    },
+    {
+      "domanda": "3x + 2y = 12 e x + 2y = 8: x = ?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Sottrai: 2x = 4.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "x + y = 4 e x + y = 7 è…",
+      "opzioni": [
+        "impossibile",
+        "determinato",
+        "indeterminato",
+        "x = 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "impossibile",
+      "spiegazione": "Stesso primo membro, secondi diversi."
+    }
+  ]
+}

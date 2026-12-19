@@ -1,0 +1,153 @@
+{
+  "id": "mx1",
+  "titolo": "Dall'osservazione all'ipotesi",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un giorno noti che le piante sul davanzale buio sono pallide e allungate, quelle vicino alla finestra sono verdi. Puoi limitarti a dire \"strano\", oppure puoi chiederti perché e scoprirlo con un metodo.",
+    "goals": [
+      "Descrivere le fasi del metodo scientifico",
+      "Distinguere osservazione, problema e ipotesi",
+      "Formulare un'ipotesi verificabile",
+      "Capire perché un'ipotesi deve poter essere smentita"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>metodo scientifico</b> (o sperimentale) nasce con Galileo Galilei nel Seicento ed è il modo con cui la scienza controlla le proprie affermazioni. Le fasi tipiche: <b>osservazione</b> di un fenomeno, <b>problema</b> (una domanda precisa), <b>ipotesi</b> (una risposta provvisoria), <b>previsione</b> (che cosa dovrei vedere se l'ipotesi è vera), <b>esperimento</b>, <b>analisi dei dati</b>, <b>conclusione</b>. Non è una ricetta rigida: spesso si torna indietro e si riformula l'ipotesi.",
+      "spiegazioni_alternative": [
+        "Schema: guardo → mi chiedo → provo una risposta → la metto alla prova → leggo i risultati → concludo.",
+        "Osservare non è solo guardare: significa annotare con precisione, possibilmente con strumenti."
+      ],
+      "esempio_svolto": [
+        "Dalla finestra al metodo",
+        "Osservazione: le piante al buio sono pallide.",
+        "Problema: la luce influisce sul colore e sulla crescita?",
+        "Ipotesi: senza luce le piante non producono clorofilla.",
+        "Previsione: due piante identiche, una al buio e una alla luce, avranno colori diversi dopo due settimane."
+      ],
+      "prova": {
+        "domanda": "Una risposta provvisoria a un problema, da mettere alla prova, si chiama…",
+        "opzioni": [
+          "ipotesi",
+          "legge",
+          "teoria",
+          "conclusione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ipotesi viene prima dell'esperimento e può essere confermata o smentita."
+      },
+      "perche": "Senza un controllo, ognuno può credere ciò che gli fa comodo. Il metodo costringe a confrontare le idee con i fatti e a rendere il confronto ripetibile da chiunque."
+    },
+    {
+      "testo": "Un'<b>ipotesi scientifica</b> deve essere <b>verificabile</b> e soprattutto <b>falsificabile</b>: deve essere possibile immaginare un risultato che la smentirebbe. \"Le piante senza luce restano pallide\" è falsificabile: basta una pianta verde cresciuta al buio per metterla in crisi. \"Esiste un mostro invisibile che nessuno strumento può rilevare\" non lo è: nessun fatto potrà mai smentirla, quindi non è scientifica. Un'ipotesi inoltre deve essere <b>precisa</b>: \"il fertilizzante fa bene\" è vaga, \"il fertilizzante A aumenta l'altezza media del 10% in 30 giorni\" è misurabile.",
+      "spiegazioni_alternative": [
+        "Domanda test: quale risultato mi farebbe dire \"ho sbagliato\"? Se non esiste, l'ipotesi non è scientifica."
+      ],
+      "esempio_svolto": [
+        "Ipotesi vaga o precisa?",
+        "\"Il caffè rende nervosi\" → vaga.",
+        "\"Dopo 2 tazzine la frequenza cardiaca a riposo aumenta di almeno 5 battiti/min\" → precisa e misurabile."
+      ],
+      "prova": {
+        "domanda": "Un'ipotesi falsificabile è un'ipotesi che…",
+        "opzioni": [
+          "può essere smentita da un risultato sperimentale",
+          "è sicuramente falsa",
+          "è stata già dimostrata",
+          "non si può misurare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Falsificabile significa: esiste un esperimento possibile che potrebbe smentirla."
+      },
+      "perche": "Una spiegazione che si adatta a qualunque risultato non spiega niente. Il valore di un'ipotesi sta nel rischio che corre di essere smentita."
+    },
+    {
+      "testo": "Dall'ipotesi si ricava una <b>previsione</b> controllabile: <b>\"se l'ipotesi è vera, allora…\"</b>. Poi si progetta l'esperimento. Se la previsione si verifica, l'ipotesi è <b>corroborata</b> (non \"dimostrata per sempre\": un altro esperimento potrebbe smentirla). Se non si verifica, l'ipotesi va corretta o abbandonata, e questo è un risultato utile quanto il contrario. Un singolo esperimento riuscito non basta: i risultati devono essere <b>ripetibili</b> da altri ricercatori in condizioni analoghe.",
+      "spiegazioni_alternative": [
+        "Previsione = \"se… allora…\". Esempio: se la luce serve alla clorofilla, allora la pianta al buio sarà più pallida.",
+        "Ripetibilità: se un risultato non si riesce a ripetere, non è affidabile."
+      ],
+      "esempio_svolto": [
+        "Un esperimento che smentisce",
+        "Ipotesi: tutte le piante al buio restano pallide.",
+        "Risultato: una pianta al buio è rimasta verde.",
+        "Conclusione: l'ipotesi, così formulata, è smentita. Si cerca una causa (quella specie? la luce residua?) e si riformula."
+      ],
+      "prova": {
+        "domanda": "Se la previsione non si verifica, che cosa si fa?",
+        "opzioni": [
+          "si rivede o si scarta l'ipotesi",
+          "si ignora il risultato",
+          "si cambiano i dati",
+          "si ripete finché esce quello atteso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I dati non si truccano: è l'ipotesi a dover cedere."
+      },
+      "perche": "La scienza avanza anche per errori scoperti. Scartare un'ipotesi sbagliata restringe il campo e porta verso quelle migliori."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è l'ordine corretto delle prime fasi del metodo scientifico?",
+      "opzioni": [
+        "osservazione, problema, ipotesi, esperimento",
+        "ipotesi, osservazione, esperimento, problema",
+        "esperimento, ipotesi, problema, osservazione",
+        "problema, esperimento, osservazione, ipotesi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "osservazione, problema, ipotesi, esperimento",
+      "spiegazione": "Si parte da ciò che si osserva, si formula la domanda, si propone una risposta, la si mette alla prova."
+    },
+    {
+      "domanda": "Quale ipotesi è falsificabile?",
+      "opzioni": [
+        "Il ghiaccio galleggia sull'acqua liquida",
+        "Esistono spiriti che nessuno può mai rilevare",
+        "La natura ha sempre uno scopo nascosto",
+        "Tutto accade per destino"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il ghiaccio galleggia sull'acqua liquida",
+      "spiegazione": "Basta un controllo sperimentale per smentirla: le altre non possono mai essere messe alla prova."
+    },
+    {
+      "domanda": "Una previsione ha la forma…",
+      "opzioni": [
+        "se l'ipotesi è vera, allora osserverò…",
+        "qualunque cosa accada, avevo ragione",
+        "è così perché lo dice l'esperto",
+        "lo dimostrerò con un solo caso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "se l'ipotesi è vera, allora osserverò…",
+      "spiegazione": "Serve un risultato atteso e controllabile."
+    },
+    {
+      "domanda": "Un esperimento ha smentito la tua ipotesi. È un fallimento della scienza?",
+      "opzioni": [
+        "No, è informazione utile: l'ipotesi va corretta",
+        "Sì, l'esperimento è da buttare",
+        "Sì, bisogna cambiare i dati",
+        "No, ma l'ipotesi resta valida lo stesso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, è informazione utile: l'ipotesi va corretta",
+      "spiegazione": "Smentire un'ipotesi restringe le spiegazioni possibili."
+    },
+    {
+      "domanda": "Un risultato scientifico è affidabile se…",
+      "opzioni": [
+        "altri lo ottengono ripetendo l'esperimento",
+        "lo ha ottenuto una persona famosa",
+        "è stato scritto su un giornale",
+        "conferma ciò che pensavamo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "altri lo ottengono ripetendo l'esperimento",
+      "spiegazione": "La ripetibilità è la garanzia."
+    }
+  ]
+}

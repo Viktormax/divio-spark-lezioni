@@ -1,0 +1,110 @@
+{
+  "id": "ch13",
+  "titolo": "Densità e temperatura",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Perché il ghiaccio galleggia e il ferro affonda? La risposta è la densità. E perché in chimica si usa il kelvin? Lo vediamo qui.",
+    "goals": [
+      "Calcolare la densità",
+      "Usare d = m/V in tutte le direzioni",
+      "Convertire °C e K"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>densità</b> è il rapporto tra massa e volume: <b>d = m / V</b>. Unità: g/cm³ o kg/m³ (1 g/cm³ = 1000 kg/m³). È una proprietà <b>intensiva</b>: non dipende dalla quantità di sostanza. Acqua: 1,0 g/cm³; ferro: 7,9 g/cm³; olio: circa 0,9 g/cm³. Un corpo <b>galleggia</b> se la sua densità è minore di quella del liquido.",
+      "spiegazioni_alternative": [
+        "Il triangolo: m in alto, d e V in basso. Copri ciò che cerchi: m = d × V, V = m / d, d = m / V."
+      ],
+      "esempio_svolto": [
+        "Un blocco di alluminio ha massa 135 g e volume 50 cm³",
+        "d = 135 / 50 = <b>2,7 g/cm³</b>",
+        "Per 200 cm³ la massa sarebbe 2,7 × 200 = <b>540 g</b>"
+      ],
+      "prova": {
+        "domanda": "54 g di una sostanza occupano 20 cm³. La densità vale…",
+        "opzioni": [
+          "2,7 g/cm³",
+          "0,37 g/cm³",
+          "74 g/cm³",
+          "34 g/cm³"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "54 / 20 = 2,7."
+      },
+      "perche": "La densità identifica una sostanza e permette di calcolare una massa dal volume (e viceversa) senza pesare."
+    },
+    {
+      "testo": "<b>Grandezze estensive</b> dipendono dalla quantità (massa, volume); <b>intensive</b> no (densità, temperatura, punto di fusione). Il <b>peso</b> è una forza (si misura in newton), la <b>massa</b> è la quantità di materia (kg): sulla Luna il peso cambia, la massa no.",
+      "spiegazioni_alternative": [
+        "Se tagli il campione a metà e la grandezza cambia, è estensiva. Se resta uguale, è intensiva."
+      ],
+      "prova": {
+        "domanda": "Quale è una grandezza intensiva?",
+        "opzioni": [
+          "la densità",
+          "la massa",
+          "il volume",
+          "il peso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non dipende dalla quantità."
+      },
+      "perche": "Distinguere estensive e intensive serve a riconoscere le sostanze: due campioni di acqua di volume diverso hanno la stessa densità."
+    },
+    {
+      "testo": "<b>Temperatura</b>: misura lo stato di agitazione delle particelle. Scala <b>Celsius</b> (°C): 0 = fusione del ghiaccio, 100 = ebollizione dell'acqua (a 1 atm). Scala <b>Kelvin</b> (K), unità SI: <b>T(K) = t(°C) + 273,15</b>. Lo zero kelvin (−273,15 °C) è lo zero assoluto: non si scende oltre. Una variazione di 1 °C equivale a una variazione di 1 K.",
+      "spiegazioni_alternative": [
+        "Per passare da °C a K aggiungi circa 273. 25 °C → 298 K. Al contrario, sottrai."
+      ],
+      "prova": {
+        "domanda": "100 °C corrispondono a…",
+        "opzioni": [
+          "373 K",
+          "173 K",
+          "273 K",
+          "473 K"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "100 + 273 = 373."
+      },
+      "perche": "In chimica le leggi dei gas funzionano solo in kelvin, perché la scala parte dallo zero assoluto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Massa 135 g, volume 50 cm³. Densità in g/cm³?",
+      "risposta_numerica": 2.7,
+      "tolleranza": 0.05,
+      "suggerimento": "d = m / V",
+      "spiegazione": "135 / 50 = 2,7."
+    },
+    {
+      "domanda": "Un blocco ha densità 2,7 g/cm³ e volume 50 cm³. Massa in g?",
+      "risposta_numerica": 135,
+      "tolleranza": 0.5,
+      "suggerimento": "m = d × V",
+      "spiegazione": "2,7 × 50 = 135."
+    },
+    {
+      "domanda": "25 °C in kelvin (arrotonda all'intero):",
+      "risposta_numerica": 298,
+      "tolleranza": 0.5,
+      "suggerimento": "Somma 273,15.",
+      "spiegazione": "298,15 K."
+    },
+    {
+      "domanda": "Il ghiaccio galleggia sull'acqua perché…",
+      "opzioni": [
+        "ha densità minore dell'acqua liquida",
+        "ha una massa minore dell'acqua",
+        "è più freddo dell'acqua liquida",
+        "è fatto di molecole più leggere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ha densità minore dell'acqua liquida",
+      "spiegazione": "Il ghiaccio è meno denso."
+    }
+  ]
+}

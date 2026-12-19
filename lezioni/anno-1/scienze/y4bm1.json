@@ -1,0 +1,179 @@
+{
+  "id": "y4bm1",
+  "titolo": "Le molecole della vita: carbonio, carboidrati e lipidi",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un panino, un cucchiaio d'olio e un pezzo di legno sono fatti degli stessi atomi di carbonio, idrogeno e ossigeno. Cambia il modo in cui sono legati: capirlo spiega perché l'olio dà più energia dello zucchero e perché noi non digeriamo il legno.",
+    "goals": [
+      "Spiegare perché il carbonio è alla base della chimica dei viventi",
+      "Descrivere condensazione e idrolisi e contare le molecole d'acqua coinvolte",
+      "Distinguere monosaccaridi, disaccaridi e polisaccaridi e le loro funzioni",
+      "Descrivere struttura e funzioni dei lipidi e calcolare l'energia di un alimento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli elementi più abbondanti nei viventi sono <b>C, H, O, N</b>, seguiti da <b>P</b> e <b>S</b>. Il <b>carbonio</b> fa quattro legami covalenti e può legarsi ad altri atomi di carbonio in catene lineari, ramificate o ad anello: per questo esistono milioni di <b>molecole organiche</b>. Le molecole sono caratterizzate da <b>gruppi funzionali</b>: l'<b>ossidrile</b> –OH (alcoli, zuccheri), il <b>carbossile</b> –COOH (acidi), il gruppo <b>amminico</b> –NH₂ e il <b>fosfato</b>. Le molecole grandi, le <b>macromolecole</b>, sono <b>polimeri</b>: lunghe catene di unità più piccole, i <b>monomeri</b>. I monomeri si uniscono per <b>condensazione</b>: si forma un legame e si libera una molecola di <b>acqua</b>. Il processo inverso, che spezza il legame aggiungendo acqua, è l'<b>idrolisi</b> ed è ciò che avviene nella digestione. Con n monomeri in catena lineare si formano <b>n − 1</b> legami e si liberano n − 1 molecole d'acqua, non n: ogni legame unisce due monomeri. Nel simulatore verifica anche che la massa del polimero è minore della somma delle masse dei monomeri.",
+      "spiegazioni_alternative": [
+        "Condensazione = si unisce e si libera H₂O. Idrolisi = si spezza e si aggiunge H₂O.",
+        "Catena lineare di n monomeri: n − 1 legami e n − 1 molecole di acqua."
+      ],
+      "esempio_svolto": [
+        "Due glucosi",
+        "Glucosio C₆H₁₂O₆ + glucosio C₆H₁₂O₆ → maltosio + H₂O. Il maltosio è C₁₂H₂₄O₁₂ − H₂O = C₁₂H₂₂O₁₁ (massa 360 − 18 = 342 g/mol)."
+      ],
+      "prova": {
+        "domanda": "In una reazione di condensazione",
+        "opzioni": [
+          "si spezza un legame aggiungendo acqua",
+          "si forma un legame e si libera acqua",
+          "si consuma ossigeno e si forma CO₂",
+          "si scinde una molecola in due uguali"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È la reazione con cui i monomeri si uniscono; quella con acqua aggiunta è l'idrolisi."
+      },
+      "perche": "Se la massa del polimero fosse la somma dei monomeri, l'acqua non verrebbe contata. Ogni condensazione «perde» 18 unità di massa: è la contabilità di una reazione chimica vera.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Carboidrati</b> (o zuccheri): formula generale vicina a (CH₂O)ₙ. I <b>monosaccaridi</b> sono i monomeri: <b>glucosio</b> (C₆H₁₂O₆, la principale fonte di energia delle cellule), <b>fruttosio</b>, <b>galattosio</b>. I <b>disaccaridi</b> hanno due unità: <b>saccarosio</b> (glucosio + fruttosio, lo zucchero da tavola), <b>lattosio</b> (glucosio + galattosio, nel latte), <b>maltosio</b> (due glucosi). I <b>polisaccaridi</b> sono catene lunghe di glucosio che differiscono per il modo in cui sono legate: l'<b>amido</b> è la riserva delle piante (patata, cereali); il <b>glicogeno</b> è la riserva degli animali, accumulata nel fegato e nei muscoli; la <b>cellulosa</b> è il componente strutturale della parete delle cellule vegetali. Anche la <b>chitina</b> (esoscheletro degli insetti, parete dei funghi) è un polisaccaride. Caso limite: amido e cellulosa sono entrambi catene di glucosio, ma i legami sono orientati in modo diverso. Noi abbiamo enzimi che tagliano i legami dell'amido e non quelli della cellulosa, che per noi è <b>fibra</b>: non dà energia, ma regola il transito intestinale. I ruminanti la digeriscono grazie ai microrganismi del loro intestino. L'energia ricavabile dagli zuccheri è circa <b>4 kcal per grammo</b>.",
+      "spiegazioni_alternative": [
+        "Riserva: amido (piante), glicogeno (animali). Struttura: cellulosa (piante), chitina (insetti, funghi).",
+        "Amido e cellulosa: stesso monomero, legami diversi."
+      ],
+      "esempio_svolto": [
+        "Quale zucchero?",
+        "Il latte contiene lattosio, formato da glucosio e galattosio. Chi non ha l'enzima lattasi non lo scinde nei due monosaccaridi e lo digerisce male (intolleranza al lattosio)."
+      ],
+      "prova": {
+        "domanda": "Il glicogeno è",
+        "opzioni": [
+          "il principale componente della parete vegetale",
+          "un lipide di riserva",
+          "uno zucchero del latte",
+          "la riserva di glucosio negli animali"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Si accumula nel fegato e nei muscoli. La parete vegetale è la cellulosa; il latte contiene lattosio."
+      },
+      "perche": "Funzione e struttura vanno insieme: l'amido e il glicogeno si spezzano facilmente quando serve energia, la cellulosa è molto stabile e resiste, come serve a una parete."
+    },
+    {
+      "testo": "<b>Lipidi.</b> Gruppo eterogeneo, accomunato dall'essere <b>idrofobi</b>: non si sciolgono in acqua. Funzioni: <b>riserva di energia</b> (circa <b>9 kcal per grammo</b>, più del doppio degli zuccheri, perché le catene hanno molti legami C–H e poco ossigeno), <b>isolamento termico</b>, componenti delle <b>membrane</b> e precursori di <b>ormoni</b> (il colesterolo è alla base degli ormoni steroidei). I <b>trigliceridi</b> sono formati da una molecola di <b>glicerolo</b> e <b>tre acidi grassi</b>, uniti con tre condensazioni (tre molecole d'acqua liberate). Gli acidi grassi <b>saturi</b> hanno solo legami singoli, catene dritte che si impacchettano bene: grassi solidi a temperatura ambiente (burro). Gli <b>insaturi</b> hanno uno o più doppi legami che piegano la catena: oli liquidi (olio d'oliva). I <b>fosfolipidi</b> hanno una testa idrofila (con fosfato) e due code idrofobe: in acqua si dispongono in un <b>doppio strato</b> con le code all'interno, ed è la struttura di base della membrana cellulare. Con il simulatore calcola l'energia di un alimento e la percentuale che viene dai lipidi.",
+      "spiegazioni_alternative": [
+        "Lipidi = idrofobi, 9 kcal/g, riserva, membrane, ormoni.",
+        "Trigliceride = glicerolo + 3 acidi grassi (3 H₂O liberate)."
+      ],
+      "esempio_svolto": [
+        "Energia di una porzione",
+        "20 g di carboidrati, 10 g di lipidi, 5 g di proteine: 20·4 + 10·9 + 5·4 = 80 + 90 + 20 = 190 kcal.",
+        "I lipidi sono solo 10 g su 35 g (il 29% della massa) ma forniscono 90 kcal su 190, cioè il 47% dell'energia."
+      ],
+      "prova": {
+        "domanda": "La parte idrofoba di un fosfolipide è",
+        "opzioni": [
+          "la coda di acidi grassi",
+          "la testa con il fosfato",
+          "il gruppo amminico",
+          "il glicerolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le code di acidi grassi respingono l'acqua; la testa con il fosfato è idrofila."
+      },
+      "perche": "La membrana è un doppio strato perché è la disposizione più stabile: le code stanno al riparo dall'acqua e le teste ci stanno a contatto. Non è una scelta, è il risultato della polarità.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una porzione contiene 25 g di carboidrati, 12 g di lipidi e 8 g di proteine. Quante kcal fornisce? (4 kcal/g per carboidrati e proteine, 9 kcal/g per i lipidi)",
+      "risposta_numerica": 240,
+      "tolleranza": 1,
+      "suggerimento": "25·4 + 12·9 + 8·4.",
+      "spiegazione": "100 + 108 + 32 = 240 kcal."
+    },
+    {
+      "domanda": "Una barretta contiene 30 g di carboidrati, 15 g di lipidi e 5 g di proteine. Quale percentuale dell'energia (arrotondata all'intero) proviene dai lipidi?",
+      "risposta_numerica": 49,
+      "tolleranza": 1,
+      "suggerimento": "Calcola l'energia di ogni componente, poi il totale, poi il rapporto.",
+      "spiegazione": "Carboidrati 120 kcal, lipidi 135, proteine 20: totale 275. 135/275 ≈ 0,49, cioè 49%."
+    },
+    {
+      "domanda": "Una proteina è una catena lineare di 120 amminoacidi. Quante molecole d'acqua si liberano nella sua sintesi?",
+      "risposta_numerica": 119,
+      "tolleranza": 0,
+      "suggerimento": "Ogni legame peptidico unisce due amminoacidi.",
+      "spiegazione": "120 amminoacidi hanno 119 legami; per ogni legame si libera una molecola d'acqua."
+    },
+    {
+      "domanda": "Il tripeptide Gly-Gly-Gly si forma da tre molecole di glicina (75 g/mol ciascuna). Qual è la sua massa molare, in g/mol?",
+      "risposta_numerica": 189,
+      "tolleranza": 1,
+      "suggerimento": "Somma le masse e sottrai l'acqua persa.",
+      "spiegazione": "3·75 − 2·18 = 225 − 36 = 189 g/mol (due legami, due molecole d'acqua)."
+    },
+    {
+      "domanda": "Due molecole di glucosio (C₆H₁₂O₆) si uniscono in una molecola di maltosio. Qual è la formula del maltosio?",
+      "opzioni": [
+        "C₁₂H₂₄O₁₂",
+        "C₁₂H₂₀O₁₀",
+        "C₁₂H₂₂O₁₁",
+        "C₆H₁₂O₆"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "C₁₂H₂₂O₁₁",
+      "spiegazione": "La condensazione libera H₂O: C₁₂H₂₄O₁₂ − H₂O = C₁₂H₂₂O₁₁."
+    },
+    {
+      "domanda": "Perché non digeriamo la cellulosa, pur essendo fatta di glucosio?",
+      "opzioni": [
+        "Non contiene glucosio",
+        "È un lipide",
+        "Le sue molecole sono troppo piccole",
+        "Mancano gli enzimi per i suoi legami"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Mancano gli enzimi per i suoi legami",
+      "spiegazione": "I legami sono diversi da quelli dell'amido e i nostri enzimi non li riconoscono."
+    },
+    {
+      "domanda": "Un trigliceride si forma da",
+      "opzioni": [
+        "tre glicerolo e un acido grasso",
+        "un glicerolo e tre acidi grassi",
+        "un glucosio e tre amminoacidi",
+        "due glicerolo e due acidi grassi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "un glicerolo e tre acidi grassi",
+      "spiegazione": "Il glicerolo ha tre gruppi –OH, ognuno si lega a un acido grasso con una condensazione."
+    },
+    {
+      "domanda": "In acqua i fosfolipidi formano un doppio strato perché",
+      "opzioni": [
+        "le code stanno verso l'acqua e le teste all'interno",
+        "si sciolgono completamente",
+        "le teste idrofile guardano l'acqua, le code stanno dentro",
+        "sono tutti idrofobi e si respingono"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "le teste idrofile guardano l'acqua, le code stanno dentro",
+      "spiegazione": "È la disposizione più stabile per una molecola con una parte che ama l'acqua e una che la evita."
+    },
+    {
+      "domanda": "Un grammo di lipidi dà più energia di un grammo di zuccheri perché",
+      "opzioni": [
+        "ha più legami C–H e meno ossigeno",
+        "contiene molta più acqua nelle molecole",
+        "è più solubile in acqua dei carboidrati",
+        "contiene più azoto delle proteine"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ha più legami C–H e meno ossigeno",
+      "spiegazione": "Le catene lipidiche sono più «ridotte»: ossidandole si libera più energia."
+    }
+  ]
+}

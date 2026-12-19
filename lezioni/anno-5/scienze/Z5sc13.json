@@ -1,0 +1,400 @@
+{
+  "id": "Z5sc13",
+  "titolo": "Catena respiratoria, chemiosmosi e bilancio dell'ATP",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Il cianuro uccide in minuti, anche se il cibo e l'ossigeno ci sono: blocca un solo enzima. Perché? Perché quasi tutto l'ATP si fa nell'ultimo tratto del percorso, dove gli elettroni del glucosio arrivano all'ossigeno. Qui l'energia si trasforma in un gradiente di protoni e poi in ATP.",
+    "goals": [
+      "Descrivere la catena respiratoria e il ruolo dell'ossigeno",
+      "Spiegare la chemiosmosi e il funzionamento dell'ATP sintasi",
+      "Calcolare il bilancio dell'ATP e il rendimento",
+      "Spiegare veleni, disaccoppianti e integrazione con lipidi e proteine"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>La catena di trasporto degli elettroni</b> si trova nella <b>membrana mitocondriale interna</b> (ripiegata in creste, per aumentare la superficie). NADH cede i suoi elettroni al <b>complesso I</b>, FADH₂ al <b>complesso II</b>; gli elettroni passano all'<b>ubichinone</b> (coenzima Q), al <b>complesso III</b>, al <b>citocromo c</b> e al <b>complesso IV</b>, che li cede all'ossigeno: <b>O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O</b>. Ogni passaggio va verso un accettore con potenziale redox più alto: la differenza fra NADH (−0,32 V) e O₂/H₂O (+0,82 V) è 1,14 V. L'energia libera è ΔG°' = −nFΔE = −2 · 96 485 · 1,14 ≈ <b>−220 kJ/mol di NADH</b>. L'energia non si perde: i complessi I, III e IV la usano per <b>pompare protoni (H⁺)</b> dalla matrice allo spazio intermembrana: circa <b>4 H⁺</b> (I), <b>4</b> (III), <b>2</b> (IV), cioè <b>10 H⁺ per NADH</b>. Per FADH₂ (che salta il complesso I): <b>6 H⁺</b>.",
+      "spiegazioni_alternative": [
+        "NADH → I → Q → III → cit. c → IV → O₂. Protoni pompati: 10 per NADH, 6 per FADH₂.",
+        "ΔG = −nFΔE: 2 · 96 485 · 1,14 = −220 kJ/mol."
+      ],
+      "esempio_svolto": [
+        "4 + 4 + 2 = 10 H⁺ per NADH; 4 + 2 = 6 per FADH₂.",
+        "1,14 V · 2 · 96 485 = 220 kJ/mol."
+      ],
+      "prova": {
+        "domanda": "Qual è la funzione dell'ossigeno nella catena respiratoria?",
+        "opzioni": [
+          "è il donatore iniziale degli elettroni al complesso I",
+          "è l'accettore finale degli elettroni e forma acqua",
+          "è la fonte del carbonio che forma l'anidride carbonica",
+          "è il substrato che l'ATP sintasi trasforma in ATP"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "O₂ + 4 e⁻ + 4 H⁺ → 2 H₂O."
+      },
+      "perche": "L'ossigeno serve solo alla fine: è l'accettore finale che «svuota» la catena. Senza O₂ gli elettroni si accumulano, il NADH non diventa NAD⁺, e anche Krebs e glicolisi si fermano."
+    },
+    {
+      "testo": "<b>Chemiosmosi.</b> Peter Mitchell (1961; Nobel 1978) propose che l'energia degli elettroni sia immagazzinata come <b>gradiente di protoni</b> attraverso la membrana. Il gradiente ha due componenti: differenza di pH (circa 1 unità, la matrice è alcalina) e differenza di potenziale elettrico (circa −150 mV all'interno). Insieme danno la <b>forza protonmotrice</b>, circa <b>200 mV</b>: l'energia per mole di H⁺ che rientra è F · Δp = 96 485 · 0,2 ≈ <b>19,3 kJ/mol</b>. I protoni rientrano nella matrice attraverso l'<b>ATP sintasi</b>, una macchina rotante (Boyer e Walker, Nobel 1997): il passaggio dei protoni fa girare un rotore (anello c), che deforma il dominio catalitico e forma ATP da ADP + Pᵢ. Per fare 1 ATP servono circa <b>4 H⁺</b> (circa 2,7 per la sintesi e 1 per portare il fosfato nel mitocondrio). Allora: NADH (10 H⁺) → 10/4 = <b>2,5 ATP</b>; FADH₂ (6 H⁺) → 6/4 = <b>1,5 ATP</b>.",
+      "spiegazioni_alternative": [
+        "Δp ≈ 200 mV; 19,3 kJ per mole di H⁺. 4 H⁺ per ATP.",
+        "NADH 2,5 ATP, FADH₂ 1,5 ATP (rapporto P/O moderno)."
+      ],
+      "esempio_svolto": [
+        "4 · 19,3 = 77 kJ per mole di ATP prodotta (circa 65% di efficienza rispetto a −50 kJ/mol).",
+        "10/4 = 2,5; 6/4 = 1,5."
+      ],
+      "prova": {
+        "domanda": "Come si forma l'ATP nella fosforilazione ossidativa?",
+        "opzioni": [
+          "gli elettroni cedono energia direttamente all'ADP nel citoplasma della cellula",
+          "l'ossigeno si lega all'ADP e forma ATP insieme all'acqua nella matrice",
+          "i protoni rientrano attraverso l'ATP sintasi e l'energia del gradiente sintetizza ATP",
+          "il glucosio trasferisce un gruppo fosfato all'ADP dentro la matrice mitocondriale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Mitchell: accoppiamento chemiosmotico."
+      },
+      "perche": "I vecchi libri di testo riportavano 3 e 2 ATP per NADH e FADH₂ (da cui 36-38 ATP per glucosio). I valori attuali (2,5 e 1,5) vengono da misure più recenti della stechiometria dell'ATP sintasi."
+    },
+    {
+      "testo": "<b>Bilancio.</b> Con i valori moderni:<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Fonte</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Quantità</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ATP per unità</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ATP</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Glicolisi + Krebs (fosf. a livello substrato)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">4</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">4</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">NADH</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">10</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2,5</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">25</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">FADH₂</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1,5</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">3</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>Totale</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>32</b></td></tr></table></div> Il NADH della glicolisi (2 molecole) deve entrare nel mitocondrio tramite una «navetta»: con la navetta glicerolo-fosfato ogni NADH citoplasmatico rende come un FADH₂ (1,5 ATP), quindi il totale scende a <b>30</b>. Si trova quindi <b>30-32 ATP</b> per glucosio, non 38. <b>Rendimento</b>: in condizioni standard 30 · 30,5/2870 ≈ <b>32%</b> (32 ATP: 34%). Con il ΔG reale dell'ATP (−50 kJ/mol): 30 · 50/2870 ≈ <b>52%</b> (32 ATP: 56%). Il resto è calore, che mantiene la temperatura corporea.",
+      "spiegazioni_alternative": [
+        "4 + 25 + 3 = 32. Con navetta glicerolo-fosfato: 30.",
+        "Rendimento: circa 32-34% (standard) o 52-56% (condizioni reali)."
+      ],
+      "esempio_svolto": [
+        "10 · 2,5 = 25; 2 · 1,5 = 3.",
+        "32 · 50 / 2870 = 55,7%."
+      ],
+      "prova": {
+        "domanda": "Con i rapporti 2,5 e 1,5, quanti ATP si ottengono da 10 NADH, 2 FADH₂ e 4 ATP da fosforilazione a livello del substrato?",
+        "opzioni": [
+          "32",
+          "38",
+          "28",
+          "36"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10·2,5 + 2·1,5 + 4 = 32."
+      },
+      "perche": "Il numero esatto dipende da convenzioni e da tipo di cellula: il valore 30-32 è la stima moderna. Il dato di 38 è ancora nei libri più vecchi: nei compiti conviene citare l'intervallo e dire quale rapporto P/O si usa."
+    },
+    {
+      "testo": "<b>Veleni e disaccoppianti.</b> <b>Cianuro</b> e <b>monossido di carbonio</b> bloccano il complesso IV: gli elettroni non arrivano all'ossigeno e la produzione di ATP cala; l'<b>oligomicina</b> blocca l'ATP sintasi. Un <b>disaccoppiante</b> fa rientrare i protoni senza passare dall'ATP sintasi: l'energia diventa solo calore. Il <b>2,4-dinitrofenolo</b> (DNP) fu usato negli anni '30 come «dimagrante», ma provoca ipertermia mortale e fu vietato come farmaco. La proteina <b>UCP1</b> del <b>tessuto adiposo bruno</b> è un disaccoppiante fisiologico: produce calore nei neonati e negli animali in letargo. L'ibernazione, il freddo e l'allenamento regolano questo calore.",
+      "spiegazioni_alternative": [
+        "Cianuro: complesso IV. Oligomicina: ATP sintasi. DNP e UCP1: disaccoppiano.",
+        "Disaccoppiare: calore invece di ATP."
+      ],
+      "esempio_svolto": [
+        "Con un disaccoppiante il consumo di ossigeno aumenta (la catena lavora a pieno ritmo) ma si produce meno ATP.",
+        "Tessuto adiposo bruno: molti mitocondri e UCP1."
+      ],
+      "prova": {
+        "domanda": "Che effetto ha un disaccoppiante sulla cellula?",
+        "opzioni": [
+          "la catena respiratoria si blocca e non consuma ossigeno",
+          "la catena respiratoria lavora, ma si produce calore e poco ATP",
+          "aumenta la sintesi di ATP perché i protoni rientrano più in fretta",
+          "il glucosio non può più entrare nel citoplasma"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "I protoni rientrano senza passare per l'ATP sintasi."
+      },
+      "perche": "L'accoppiamento fra trasporto di elettroni e sintesi di ATP non è obbligatorio: la cellula può scegliere di produrre calore. In alcune situazioni, produrre calore è lo scopo."
+    },
+    {
+      "testo": "<b>Non solo glucosio.</b> I lipidi: gli acidi grassi sono scissi in unità C₂ di acetil-CoA (<b>β-ossidazione</b>), producendo NADH e FADH₂. Il <b>palmitato</b> (C₁₆): 8 acetil-CoA (8 · 10 = 80 ATP) + 7 giri (7 · 4 = 28 ATP) − 2 ATP per attivarlo = <b>106 ATP</b>. Per grammo: 106/256,4 = 0,41 mol di ATP/g contro 30/180,16 = 0,17 mol/g del glucosio: circa <b>2,5 volte</b>. È la ragione per cui i grassi forniscono 9 kcal/g e i carboidrati 4 kcal/g. Le <b>proteine</b>: gli amminoacidi perdono il gruppo amminico (deaminazione) che diventa urea (fegato), e lo scheletro carbonioso entra nel ciclo di Krebs. <b>Regolazione ormonale</b>: dopo un pasto l'<b>insulina</b> favorisce l'ingresso del glucosio nelle cellule (trasportatore GLUT4) e l'accumulo (glicogeno, grassi); a digiuno il <b>glucagone</b> stimola il fegato a liberare glucosio dal glicogeno. L'<b>adrenalina</b> prepara allo sforzo.",
+      "spiegazioni_alternative": [
+        "Palmitato: 106 ATP. Per grammo, circa 2,5 volte il glucosio.",
+        "Insulina abbassa la glicemia; glucagone la alza."
+      ],
+      "esempio_svolto": [
+        "8 · 10 + 7 · 4 − 2 = 106 ATP.",
+        "106/256,4 = 0,413; 30/180,16 = 0,166; rapporto 2,5."
+      ],
+      "prova": {
+        "domanda": "Perché i grassi hanno un contenuto energetico per grammo circa doppio dei carboidrati?",
+        "opzioni": [
+          "perché contengono più ossigeno e quindi bruciano meglio",
+          "perché le cellule li assorbono più in fretta degli zuccheri",
+          "perché non richiedono la catena respiratoria per essere usati",
+          "perché sono più ridotti: contengono più idrogeni (elettroni) ossidabili"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Più atomi di H per carbonio: più ossidazione possibile."
+      },
+      "perche": "Il rendimento energetico per grammo dipende da quanti elettroni (idrogeni) contiene la molecola: gli acidi grassi sono molto ridotti, quindi hanno molta energia da cedere.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale molecola è l'accettore finale degli elettroni nella catena respiratoria aerobica?",
+      "opzioni": [
+        "l'ossigeno molecolare (O₂)",
+        "il NAD⁺ nel citoplasma",
+        "il citocromo c nella matrice",
+        "l'ADP nello spazio intermembrana"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'ossigeno molecolare (O₂)",
+      "spiegazione": "L'ossigeno riceve gli elettroni e diventa acqua."
+    },
+    {
+      "domanda": "Quanti protoni sono pompati complessivamente per ogni NADH (complessi I, III e IV: 4 + 4 + 2)?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma.",
+      "spiegazione": "4 + 4 + 2 = 10."
+    },
+    {
+      "domanda": "Con 4 H⁺ per ATP e 10 H⁺ per NADH, quanti ATP rende un NADH? Un decimale.",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.05,
+      "suggerimento": "10/4.",
+      "spiegazione": "10/4 = 2,5."
+    },
+    {
+      "domanda": "Quanti ATP totali per glucosio con 10 NADH · 2,5 + 2 FADH₂ · 1,5 + 4 ATP?",
+      "risposta_numerica": 32,
+      "tolleranza": 0.01,
+      "suggerimento": "25 + 3 + 4.",
+      "spiegazione": "32 ATP (30 con la navetta glicerolo-fosfato)."
+    },
+    {
+      "domanda": "Quale effetto produce il 2,4-dinitrofenolo (DNP)?",
+      "opzioni": [
+        "blocca il complesso IV come fa il cianuro e ferma i protoni",
+        "aumenta la quantità di ATP prodotta per ogni molecola di ossigeno",
+        "disaccoppia: i protoni rientrano senza ATP sintasi e si produce calore",
+        "inibisce la glicolisi nel citoplasma e impedisce di assumere glucosio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "disaccoppia: i protoni rientrano senza ATP sintasi e si produce calore",
+      "spiegazione": "Per questo causa ipertermia e fu vietato."
+    },
+    {
+      "domanda": "Perché il cianuro è letale anche con cibo e ossigeno disponibili?",
+      "opzioni": [
+        "impedisce all'emoglobina di legare il glucosio nel sangue",
+        "distrugge i mitocondri in pochi secondi, rompendoli",
+        "blocca il complesso IV: gli elettroni non arrivano all'O₂ e l'ATP non si produce",
+        "impedisce al cuore di assorbire il glucosio dal sangue arterioso"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "blocca il complesso IV: gli elettroni non arrivano all'O₂ e l'ATP non si produce",
+      "spiegazione": "La catena si ferma, la cellula resta senza ATP."
+    },
+    {
+      "domanda": "Quanti ATP produce una molecola di palmitato (C₁₆) con 8 · 10 + 7 · 4 − 2?",
+      "risposta_numerica": 106,
+      "tolleranza": 0.01,
+      "suggerimento": "Calcola i tre termini.",
+      "spiegazione": "80 + 28 − 2 = 106."
+    },
+    {
+      "domanda": "Quale ormone favorisce l'ingresso del glucosio nelle cellule dopo un pasto?",
+      "opzioni": [
+        "l'insulina",
+        "il glucagone",
+        "l'adrenalina",
+        "il cortisolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'insulina",
+      "spiegazione": "L'insulina abbassa la glicemia e favorisce l'accumulo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-13a",
+      "type": "problema",
+      "lez": "Z5sc13",
+      "liv": "base",
+      "titolo": "Bilancio dell'ATP",
+      "q": "Si usa P/O = 2,5 per NADH (10 H⁺ pompati) e 1,5 per FADH₂ (6 H⁺). L'ATP sintasi usa 4 H⁺ per ATP.",
+      "dati": [
+        "10 NADH, 2 FADH₂ per glucosio",
+        "4 ATP da substrato (2 + 2)"
+      ],
+      "parti": [
+        {
+          "q": "ATP dai 10 NADH.",
+          "sol": {
+            "v": 25,
+            "tol": 0
+          },
+          "hint": [
+            "10 · 2,5."
+          ],
+          "svolto": [
+            "25 ATP."
+          ]
+        },
+        {
+          "q": "ATP dai 2 FADH₂.",
+          "sol": {
+            "v": 3,
+            "tol": 0
+          },
+          "hint": [
+            "2 · 1,5."
+          ],
+          "svolto": [
+            "3 ATP."
+          ]
+        },
+        {
+          "q": "ATP totali per glucosio, inclusi i 4 da substrato.",
+          "sol": {
+            "v": 32,
+            "tol": 0
+          },
+          "hint": [
+            "25 + 3 + 4."
+          ],
+          "svolto": [
+            "32 ATP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-13b",
+      "type": "completa",
+      "lez": "Z5sc13",
+      "liv": "medio",
+      "titolo": "Veleni e disaccoppianti",
+      "q": "Completa.",
+      "righe": [
+        "Il gradiente di H⁺ attraverso la membrana mitocondriale interna è usato dall'{{s:*ATP sintasi|RNA polimerasi|ribosoma}}.",
+        "Con un disaccoppiante il consumo di O₂ {{s:*aumenta|diminuisce|non cambia}}.",
+        "Con un disaccoppiante la produzione di ATP {{s:aumenta|*diminuisce|non cambia}}.",
+        "L'energia non usata per l'ATP si trasforma in {{s:luce|*calore|zucchero}}."
+      ]
+    },
+    {
+      "id": "esz5sc-13c",
+      "type": "problema",
+      "lez": "Z5sc13",
+      "liv": "verifica",
+      "titolo": "Energia per protone e rendimento dei lipidi",
+      "q": "Il lavoro per far passare 1 mol di H⁺ contro il gradiente è circa 19,3 kJ. L'ATP sintasi usa 4 H⁺ per ATP e in cellula ΔG(ATP) ≈ −50 kJ/mol. Un acido grasso (palmitato, M = 256,4 g/mol) rende 106 ATP; il glucosio (M = 180,16) 30 ATP.",
+      "dati": [
+        "19,3 kJ/mol H⁺",
+        "palmitato: 106 ATP",
+        "glucosio: 30 ATP"
+      ],
+      "parti": [
+        {
+          "q": "Energia fornita dai 4 H⁺ per ATP (kJ/mol).",
+          "sol": {
+            "v": 77.2,
+            "tol": 0.1
+          },
+          "hint": [
+            "4 · 19,3."
+          ],
+          "svolto": [
+            "4 · 19,3 = 77,2 kJ/mol."
+          ]
+        },
+        {
+          "q": "Efficienza del trasferimento (ΔG ATP / energia H⁺) in %.",
+          "sol": {
+            "v": 64.8,
+            "tol": 0.4
+          },
+          "hint": [
+            "50 ÷ 77,2."
+          ],
+          "svolto": [
+            "50 ÷ 77,2 = 0,648: 64,8%."
+          ]
+        },
+        {
+          "q": "Rapporto fra ATP per grammo di palmitato e per grammo di glucosio.",
+          "sol": {
+            "v": 2.48,
+            "tol": 0.03
+          },
+          "hint": [
+            "(106 ÷ 256,4) ÷ (30 ÷ 180,16)."
+          ],
+          "svolto": [
+            "0,4134 ÷ 0,1665 = 2,48."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-13ap",
+      "type": "aperta",
+      "lez": "Z5sc13",
+      "liv": "medio",
+      "titolo": "La chemiosmosi",
+      "q": "Spiega come la catena respiratoria e l'ATP sintasi producono ATP.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "Che cosa fa il passaggio degli elettroni lungo la catena?",
+        "Come viene usato il gradiente di protoni?"
+      ],
+      "modello": "Gli elettroni di NADH e FADH2 passano lungo i complessi della catena respiratoria, nella membrana mitocondriale interna, fino all'ossigeno, che diventa acqua. L'energia rilasciata serve a pompare protoni nello spazio intermembrana, formando un gradiente. I protoni rientrano nella matrice attraverso l'ATP sintasi, che usa questo flusso per formare ATP da ADP e fosfato. La teoria si chiama chemiosmosi ed è dovuta a Mitchell. Con un disaccoppiante i protoni rientrano senza ATP sintasi e l'energia si disperde come calore.",
+      "concetti": [
+        {
+          "k": "ele",
+          "nome": "Trasporto degli elettroni",
+          "sin": [
+            "elettroni",
+            "catena"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pro",
+          "nome": "Pompaggio di protoni e gradiente",
+          "sin": [
+            "protoni",
+            "gradiente"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ats",
+          "nome": "ATP sintasi",
+          "sin": [
+            "atp sintasi",
+            "sintasi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "oss",
+          "nome": "Ossigeno accettore finale",
+          "sin": [
+            "ossigeno",
+            "acqua"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "mit",
+          "nome": "Mitchell/chemiosmosi",
+          "sin": [
+            "mitchell",
+            "chemiosmosi"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

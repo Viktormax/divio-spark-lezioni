@@ -1,0 +1,334 @@
+{
+  "id": "Z5ch09",
+  "titolo": "Isomeria di struttura: stessa formula, molecole diverse",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "C₂H₆O: due atomi di carbonio, sei di idrogeno, uno di ossigeno. Con questa formula esistono un liquido che si trova nel vino e un gas che era usato come propellente. Due sostanze diverse con la stessa formula: come si fa a distinguerle e a contarle?",
+    "goals": [
+      "Definire l'isomeria e distinguere struttura e stereoisomeria",
+      "Riconoscere isomeri di catena, di posizione e di gruppo funzionale",
+      "Scrivere tutti gli isomeri di una formula semplice",
+      "Usare i conteggi noti (alcani, C₄H₁₀O) e collegare struttura e proprietà"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due molecole sono <b>isomeri</b> se hanno la <b>stessa formula molecolare</b> ma proprietà diverse perché gli atomi sono disposti in modo diverso. Due famiglie:<br>• <b>isomeria di struttura</b> (o costituzionale): gli atomi si legano in ordine diverso;<br>• <b>stereoisomeria</b>: stessa sequenza di legami, ma disposizione nello spazio diversa (prossime lezioni).<br>Esempio: C₄H₁₀ ha due isomeri di struttura, il <b>butano</b> (CH₃CH₂CH₂CH₃, bolle a −1 °C) e il <b>2-metilpropano</b> o isobutano (bolle a −12 °C).",
+      "spiegazioni_alternative": [
+        "Con gli stessi mattoncini LEGO si possono costruire modelli diversi: stessa lista di pezzi, forme diverse."
+      ],
+      "esempio_svolto": [
+        "Il butano e il 2-metilpropano hanno lo stesso numero di atomi. Che cosa cambia?",
+        "Entrambi: 4 C e 10 H, massa molare 58 g/mol.",
+        "Butano: catena lineare di 4 C. 2-metilpropano: catena di 3 C con un ramo CH₃ sul C2.",
+        "Le due molecole hanno forme diverse: la ramificata ha meno superficie di contatto e meno forze di London.",
+        "Per questo la seconda bolle più in basso: −12 °C contro −1 °C."
+      ],
+      "prova": {
+        "domanda": "Quale coppia è formata da isomeri?",
+        "opzioni": [
+          "Etano ed etene (stessa catena)",
+          "Metano e metanolo (un C)",
+          "Etanolo e etere dimetilico",
+          "Propano e butano (catene diverse)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Entrambi C₂H₆O. Le altre coppie hanno formule diverse."
+      },
+      "perche": "La formula molecolare dice quali atomi ci sono. La formula di struttura dice come sono legati: è questa a decidere le proprietà."
+    },
+    {
+      "testo": "<b>Isomeria di catena</b>: scheletro lineare o ramificato. Per C₅H₁₂: <b>pentano</b> (bolle a 36 °C), <b>2-metilbutano</b> (28 °C), <b>2,2-dimetilpropano</b> (9,5 °C). Più è ramificata, più è «compatta» e più bassa è la temperatura di ebollizione.<br><b>Isomeria di posizione</b>: stesso scheletro, ma il gruppo (o il legame multiplo) sta in un'altra posizione: 1-propanolo (97 °C) e 2-propanolo (82 °C); 1-butene e 2-butene.<br>Metodo per scrivere tutti gli isomeri di un alcano: parti dalla catena più lunga, poi accorcia di un C alla volta e sposta il ramo in tutte le posizioni non equivalenti.",
+      "esempio_svolto": [
+        "Scrivi i 5 isomeri di C₆H₁₄.",
+        "Catena di 6 C: <b>esano</b>.",
+        "Catena di 5 C con un metile: <b>2-metilpentano</b> e <b>3-metilpentano</b> (il metile sul C4 equivale al C2).",
+        "Catena di 4 C con due metili: <b>2,2-dimetilbutano</b> e <b>2,3-dimetilbutano</b>.",
+        "In tutto sono <b>5</b>. Un metile sul C1 allungherebbe la catena: non vale."
+      ],
+      "prova": {
+        "domanda": "Quanti isomeri di catena ha il pentano C₅H₁₂ (compreso il pentano)?",
+        "opzioni": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Pentano, 2-metilbutano e 2,2-dimetilpropano."
+      },
+      "perche": "Il controllo dei doppioni è la parte difficile: il nome IUPAC corretto (catena più lunga, numeri più bassi) aiuta a vedere quando due disegni sono la stessa molecola."
+    },
+    {
+      "testo": "<b>Isomeria di gruppo funzionale</b>: stessa formula, gruppi diversi.<br>C₂H₆O: <b>etanolo</b> (alcol) e <b>etere dimetilico</b>.<br>C₃H₆O: <b>propanale</b> (aldeide) e <b>propanone</b> (chetone).<br>C₃H₆O₂: <b>acido propanoico</b> (141 °C), <b>etanoato di metile</b> (57 °C) e <b>metanoato di etile</b> (54 °C): acido e due esteri.<br>Le proprietà cambiano molto: l'acido bolle ad alta temperatura, i due esteri sono volatili e profumati.",
+      "esempio_svolto": [
+        "Perché l'acido propanoico bolle a 141 °C e l'etanoato di metile a 57 °C?",
+        "Entrambi: C₃H₆O₂, 74 g/mol.",
+        "L'acido ha un H legato a O: forma legami a idrogeno (dimeri).",
+        "L'estere non ha H su O: solo forze dipolo-dipolo, molto più deboli.",
+        "La differenza di circa 84 °C viene solo dalla struttura."
+      ],
+      "prova": {
+        "domanda": "Che tipo di isomeri sono propanale e propanone?",
+        "opzioni": [
+          "Di gruppo funzionale",
+          "Di catena",
+          "Di posizione del legame multiplo",
+          "Non sono isomeri"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Entrambi C₃H₆O: una è aldeide, l'altra chetone."
+      },
+      "perche": "Quando cambia il gruppo funzionale cambiano le forze intermolecolari, la reattività e a volte l'uso (alimento, solvente, farmaco)."
+    },
+    {
+      "testo": "<b>Quanti sono?</b> Il numero di isomeri cresce in fretta. Alcani C<sub>n</sub>H<sub>2n+2</sub> (isomeri di struttura): n = 4: <b>2</b>; 5: <b>3</b>; 6: <b>5</b>; 7: <b>9</b>; 8: <b>18</b>; 10: <b>75</b>; 20: <b>366 319</b>.<br>Altre formule: C₃H₈O ha <b>3</b> isomeri (2 alcoli, 1 etere). C₄H₁₀O ne ha <b>7</b> (4 alcoli e 3 eteri). C₄H₈ ne ha <b>5</b> di struttura (1-butene, 2-butene, 2-metilpropene, ciclobutano, metilciclopropano).",
+      "esempio_svolto": [
+        "Scrivi i 4 alcoli e i 3 eteri di C₄H₁₀O.",
+        "Alcoli: 1-butanolo, 2-butanolo, 2-metil-1-propanolo, 2-metil-2-propanolo.",
+        "Eteri: metossipropano, 2-metossipropano, etossietano.",
+        "4 + 3 = <b>7</b> isomeri. Massa molare (tutti): 4·12 + 10 + 16 = 74 g/mol.",
+        "Verifica con un programma: si ottiene lo stesso numero."
+      ],
+      "prova": {
+        "domanda": "Quanti isomeri alcolici ha C₄H₁₀O?",
+        "opzioni": [
+          "4",
+          "3",
+          "2",
+          "7"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1-butanolo, 2-butanolo, 2-metil-1-propanolo, 2-metil-2-propanolo. Con i 3 eteri fanno 7."
+      },
+      "perche": "Il numero di isomeri aumenta più che linearmente con il numero di atomi: tra i molti possibili, la natura ne «sceglie» pochi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti isomeri di struttura ha l'alcano C₆H₁₄?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "Parti dall'esano e accorcia la catena.",
+      "spiegazione": "Esano, 2-metilpentano, 3-metilpentano, 2,2-dimetilbutano, 2,3-dimetilbutano."
+    },
+    {
+      "domanda": "Quanti isomeri di struttura ha l'alcano C₇H₁₆?",
+      "risposta_numerica": 9,
+      "tolleranza": 0.1,
+      "suggerimento": "È il numero tra 5 e 18 nella sequenza 1, 1, 1, 2, 3, 5, ...",
+      "spiegazione": "Sono 9."
+    },
+    {
+      "domanda": "Quale affermazione definisce bene due isomeri?",
+      "opzioni": [
+        "Stessa struttura, formula diversa",
+        "Stessa massa molare e stesso punto di ebollizione",
+        "Stessa formula molecolare, struttura diversa",
+        "Stessi gruppi funzionali e stessi atomi di carbonio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Stessa formula molecolare, struttura diversa",
+      "spiegazione": "L'isomeria riguarda la disposizione degli atomi, non la composizione."
+    },
+    {
+      "domanda": "Quale isomero di C₅H₁₂ ha la temperatura di ebollizione più bassa?",
+      "opzioni": [
+        "Pentano",
+        "2,2-dimetilpropano",
+        "2-metilbutano",
+        "Hanno tutti la stessa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "2,2-dimetilpropano",
+      "spiegazione": "È il più compatto: meno superficie di contatto, meno forze di London (9,5 °C)."
+    },
+    {
+      "domanda": "Quanti isomeri ha C₃H₈O (alcoli ed eteri)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "1-propanolo, 2-propanolo e un etere.",
+      "spiegazione": "Due alcoli e un etere: metossietano."
+    },
+    {
+      "domanda": "Calcola la massa molare comune a tutti gli isomeri C₄H₁₀O (C 12, H 1, O 16), in g/mol.",
+      "risposta_numerica": 74,
+      "tolleranza": 0.1,
+      "suggerimento": "4·12 + 10 + 16.",
+      "spiegazione": "48 + 10 + 16 = 74 g/mol. Gli isomeri hanno la stessa massa molare."
+    },
+    {
+      "domanda": "1-propanolo e 2-propanolo sono isomeri di:",
+      "opzioni": [
+        "Catena",
+        "Gruppo funzionale",
+        "Stereoisomeria",
+        "Posizione"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Posizione",
+      "spiegazione": "Lo scheletro è lo stesso, cambia la posizione di –OH."
+    },
+    {
+      "domanda": "Quale coppia NON è formata da isomeri di struttura?",
+      "opzioni": [
+        "Etanolo ed etere dimetilico",
+        "Butano e 2-metilpropano",
+        "Etano (C₂H₆) ed etene (C₂H₄)",
+        "Propanale e propanone"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Etano (C₂H₆) ed etene (C₂H₄)",
+      "spiegazione": "Hanno formule diverse: C₂H₆ e C₂H₄."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-09-b",
+      "type": "problema",
+      "lez": "Z5ch09",
+      "liv": "base",
+      "titolo": "Contare gli isomeri degli alcani",
+      "min": 5,
+      "q": "Gli isomeri di struttura degli alcani crescono in fretta con il numero di carboni.",
+      "parti": [
+        {
+          "q": "Quanti isomeri ha C₄H₁₀?",
+          "sol": {
+            "v": 2
+          },
+          "hint": [
+            "Butano e un altro."
+          ],
+          "svolto": [
+            "Butano e 2-metilpropano."
+          ]
+        },
+        {
+          "q": "Quanti isomeri ha C₅H₁₂?",
+          "sol": {
+            "v": 3
+          },
+          "svolto": [
+            "Pentano, 2-metilbutano, 2,2-dimetilpropano."
+          ]
+        },
+        {
+          "q": "Quanti isomeri ha C₆H₁₄?",
+          "sol": {
+            "v": 5
+          },
+          "errs": [
+            {
+              "v": 4,
+              "msg": "Ne manca uno: due dei cinque hanno due metili (2,2- e 2,3-dimetilbutano)."
+            }
+          ],
+          "svolto": [
+            "Esano, 2-metilpentano, 3-metilpentano, 2,2-dimetilbutano, 2,3-dimetilbutano."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-09-m",
+      "type": "completa",
+      "lez": "Z5ch09",
+      "liv": "medio",
+      "titolo": "Che tipo di isomeria?",
+      "min": 6,
+      "q": "Scegli il tipo di isomeria.",
+      "righe": [
+        "Pentano e 2-metilbutano: isomeria {{s:*di catena|di posizione|di gruppo funzionale}}.",
+        "1-propanolo e 2-propanolo: isomeria {{s:di catena|*di posizione|di gruppo funzionale}}.",
+        "Etanolo ed etere dimetilico: isomeria {{s:di catena|di posizione|*di gruppo funzionale}}.",
+        "Propanale e propanone: isomeria {{s:di catena|di posizione|*di gruppo funzionale}}.",
+        "1-butene e 2-butene: isomeria {{s:di catena|*di posizione|di gruppo funzionale}}."
+      ]
+    },
+    {
+      "id": "esz5ch-09-v",
+      "type": "problema",
+      "lez": "Z5ch09",
+      "liv": "verifica",
+      "titolo": "Gli isomeri di C₄H₁₀O",
+      "min": 8,
+      "q": "La formula C₄H₁₀O corrisponde ad alcoli ed eteri.",
+      "dati": [
+        "C 12; H 1; O 16"
+      ],
+      "parti": [
+        {
+          "q": "Quanti isomeri in tutto?",
+          "sol": {
+            "v": 7
+          },
+          "svolto": [
+            "4 alcoli e 3 eteri."
+          ]
+        },
+        {
+          "q": "Quanti sono alcoli?",
+          "sol": {
+            "v": 4
+          },
+          "hint": [
+            "Posizione di –OH su butano e su 2-metilpropano."
+          ],
+          "svolto": [
+            "1-butanolo, 2-butanolo, 2-metil-1-propanolo, 2-metil-2-propanolo."
+          ]
+        },
+        {
+          "q": "Quanti sono alcoli secondari?",
+          "sol": {
+            "v": 1
+          },
+          "hint": [
+            "Il C con –OH è legato a due altri C."
+          ],
+          "svolto": [
+            "Solo il 2-butanolo."
+          ]
+        },
+        {
+          "q": "Quanti sono alcoli terziari?",
+          "sol": {
+            "v": 1
+          },
+          "svolto": [
+            "Solo il 2-metil-2-propanolo."
+          ]
+        },
+        {
+          "q": "Qual è la massa molare comune?",
+          "sol": {
+            "v": 74,
+            "u": "g/mol"
+          },
+          "svolto": [
+            "48 + 10 + 16 = 74 g/mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-09-o",
+      "type": "ordina",
+      "lez": "Z5ch09",
+      "liv": "medio",
+      "titolo": "Scrivere gli isomeri di C₆H₁₄",
+      "q": "Ordina il metodo per trovare tutti gli isomeri di un alcano.",
+      "items": [
+        "Scrivo la catena più lunga: 6 C (esano)",
+        "Accorcio la catena a 5 C e metto un metile in tutte le posizioni non equivalenti",
+        "Accorcio la catena a 4 C e metto due metili in tutte le posizioni non equivalenti",
+        "Controllo che non ci siano doppioni usando il nome IUPAC",
+        "Conto: 5 isomeri"
+      ],
+      "nota": "Si procede dalla catena più lunga alla più corta, controllando i doppioni.",
+      "min": 4
+    }
+  ]
+}

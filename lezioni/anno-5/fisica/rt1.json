@@ -1,0 +1,128 @@
+{
+  "id": "rt1",
+  "titolo": "Relatività: dai postulati di Einstein alla simultaneità",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Se corri dietro a un raggio di luce, dovresti vederlo fermo. Einstein, a 16 anni, si fece questa domanda; dieci anni dopo la risposta cambiò spazio e tempo.",
+    "goals": [
+      "Enunciare i postulati",
+      "Spiegare perché Galileo non basta",
+      "Descrivere la relatività della simultaneità",
+      "Capire il ruolo di c"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Relatività galileiana</b>: le leggi della meccanica sono uguali in tutti i sistemi inerziali e le velocità si sommano (v' = v − u). Ma le equazioni di Maxwell dicono che la luce va a c in <i>un</i> sistema; con Galileo in un altro andrebbe a c ± u. Michelson-Morley: nessuna differenza. <b>Postulati di Einstein (1905)</b>: (1) le leggi della fisica sono le stesse in tutti i sistemi inerziali; (2) la velocità della luce nel vuoto è la stessa in tutti i sistemi inerziali, indipendente dal moto della sorgente e dell'osservatore.",
+      "spiegazioni_alternative": [
+        "Se c è uguale per tutti, a essere relative devono essere le misure di tempo e lunghezza."
+      ],
+      "esempio_svolto": [
+        "Treno a 0,5c, luce emessa in avanti: Galileo dà 1,5c, la realtà c."
+      ],
+      "prova": {
+        "domanda": "Secondo Einstein la velocità della luce è…",
+        "opzioni": [
+          "la stessa per tutti gli osservatori inerziali",
+          "c + v",
+          "dipende dal mezzo",
+          "infinita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Secondo postulato."
+      },
+      "perche": "Il secondo postulato contraddice l'intuizione: se lanci una palla dal treno la velocità si somma, per la luce no. Per salvare entrambi i postulati bisogna cambiare le idee di spazio e tempo, non la fisica."
+    },
+    {
+      "testo": "<b>Relatività della simultaneità</b>: due eventi simultanei per un osservatore, non lo sono per un altro in moto. <b>Esperimento mentale</b>: un lampo parte dal centro di un vagone in moto verso le due pareti. Per chi è sul vagone raggiunge le due pareti contemporaneamente. Per chi è sul binario la parete posteriore si avvicina alla luce, quella anteriore si allontana: la prima è colpita <i>prima</i>. Non è un'illusione: sono entrambi corretti.",
+      "spiegazioni_alternative": [
+        "Per sapere se due eventi lontani sono simultanei devi scambiare segnali luminosi: serve tempo, che dipende da chi osserva."
+      ],
+      "esempio_svolto": [
+        "Nessun evento \"accade ora\" in modo assoluto: la simultaneità è relativa, ma la causalità (causa prima dell'effetto) è preservata."
+      ],
+      "prova": {
+        "domanda": "Due eventi simultanei per un osservatore…",
+        "opzioni": [
+          "possono non esserlo per un altro in moto",
+          "lo sono per tutti",
+          "non esistono",
+          "dipendono dalla massa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Simultaneità relativa."
+      },
+      "perche": "Se c è la stessa per tutti, \"contemporaneo\" dipende dal sistema. È il primo mattone: da qui si derivano dilatazione e contrazione."
+    },
+    {
+      "testo": "<b>Il ruolo di c</b>: la velocità della luce è un limite invalicabile per masse e informazioni. Le leggi di trasformazione corrette (<b>trasformazioni di Lorentz</b>) hanno il <b>fattore di Lorentz γ = 1/√(1 − v²/c²)</b>. A basse velocità γ ≈ 1 e si ritrova Galileo: la relatività include la meccanica newtoniana come caso limite. <b>Composizione relativistica</b>: u' = (u + v)/(1 + uv/c²) (sommando velocità non si supera mai c).",
+      "spiegazioni_alternative": [
+        "γ vale 1 a v = 0, 1,15 a 0,5c, 2,3 a 0,9c, 7,1 a 0,99c."
+      ],
+      "esempio_svolto": [
+        "u = 0,9c, v = 0,9c",
+        "u' = 1,8c/(1 + 0,81) = <b>0,994c</b>"
+      ],
+      "prova": {
+        "domanda": "A v piccola rispetto a c, γ vale circa…",
+        "opzioni": [
+          "1",
+          "0",
+          "infinito",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Galileo come limite."
+      },
+      "perche": "Il termine uv/c² è piccolissimo nella vita quotidiana (per questo la somma \"galileiana\" ci sembra giusta) ma impedisce di superare c: 0,9c + 0,9c = 0,994c."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "γ per v = 0,6c",
+      "risposta_numerica": 1.25,
+      "tolleranza": 0.01,
+      "suggerimento": "1/√(1−0,36).",
+      "spiegazione": "1,25."
+    },
+    {
+      "domanda": "γ per v = 0,8c",
+      "risposta_numerica": 1.667,
+      "tolleranza": 0.01,
+      "suggerimento": "1/0,6.",
+      "spiegazione": "1,667."
+    },
+    {
+      "domanda": "0,5c + 0,5c relativistica (in c)",
+      "risposta_numerica": 0.8,
+      "tolleranza": 0.01,
+      "suggerimento": "1/(1+0,25).",
+      "spiegazione": "0,8c."
+    },
+    {
+      "domanda": "Il secondo postulato riguarda…",
+      "opzioni": [
+        "la costanza di c nel vuoto",
+        "la massa dei corpi in moto",
+        "la carica degli elettroni",
+        "l'energia dei fotoni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la costanza di c nel vuoto",
+      "spiegazione": "c uguale per tutti."
+    },
+    {
+      "domanda": "Per un osservatore in moto la simultaneità è…",
+      "opzioni": [
+        "diversa",
+        "uguale",
+        "assoluta",
+        "non definita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diversa",
+      "spiegazione": "Relativa."
+    }
+  ]
+}

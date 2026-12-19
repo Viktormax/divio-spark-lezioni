@@ -1,0 +1,440 @@
+{
+  "id": "Z2ch09",
+  "titolo": "Forma delle molecole e forze intermolecolari",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Acqua e metano sono molecole minuscole e hanno una massa simile (18 e 16 u). Eppure il metano bolle a −162 °C e l'acqua a +100 °C. Una differenza di 262 gradi non dipende dalla massa ma dalla forma delle molecole e dalle forze che le tengono insieme.",
+    "goals": [
+      "Prevedere la geometria di una molecola contando le coppie di elettroni",
+      "Stabilire se una molecola è polare",
+      "Distinguere forze di London, dipolo-dipolo e legame a idrogeno",
+      "Collegare forze e punto di ebollizione e solubilità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le coppie di elettroni intorno all'atomo centrale si respingono e si dispongono il più lontano possibile (modello <b>VSEPR</b>). Si contano come un'unica nuvola sia le coppie di legame sia quelle solitarie, e un legame doppio vale come una nuvola. <b>2 nuvole</b>: lineare, 180° (CO₂). <b>3 nuvole</b>: trigonale planare, 120° (BF₃). <b>4 nuvole</b>: tetraedrica, 109,5°. Con coppie solitarie la <b>forma</b> descrive solo gli atomi: NH₃ (3 legami, 1 coppia) è piramidale, circa 107°; H₂O (2 legami, 2 coppie) è angolata, circa 104,5°.",
+      "spiegazioni_alternative": [
+        "Quattro palloncini legati insieme si dispongono ai vertici di un tetraedro. Se togli un palloncino e lo sostituisci con uno più grosso, gli altri si stringono."
+      ],
+      "esempio_svolto": [
+        "Prevedi la forma di CH₄, NH₃ e H₂O.",
+        "Tutte hanno 4 nuvole intorno all'atomo centrale: geometria di base tetraedrica.",
+        "CH₄: 4 legami, 0 coppie → <b>tetraedrica</b>.",
+        "NH₃: 3 legami, 1 coppia → <b>piramidale</b>.",
+        "H₂O: 2 legami, 2 coppie → <b>angolata</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è la forma di CO₂, con 2 nuvole intorno al carbonio?",
+        "opzioni": [
+          "Angolata",
+          "Lineare",
+          "Piramidale",
+          "Tetraedrica"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Due nuvole stanno a 180°. CO₂ è lineare: O=C=O."
+      },
+      "perche": "Le coppie solitarie occupano posto e respingono più dei legami: per questo l'angolo cala da 109,5° a 107° e poi a 104,5°."
+    },
+    {
+      "testo": "Una molecola è <b>polare</b> se ha un estremo più negativo e uno più positivo. Servono due condizioni: legami polari e geometria che non li annulli. CO₂ ha due legami polari, ma sono opposti e si compensano: molecola <b>apolare</b>. H₂O ha legami polari e forma angolata: le polarità si sommano e la molecola è <b>polare</b>. CH₄ e CCl₄ sono simmetrici: apolari. NH₃ e CHCl₃ sono polari.",
+      "esempio_svolto": [
+        "CO₂ e H₂O hanno entrambe legami polari. Perché una è polare e l'altra no?",
+        "CO₂ è lineare: i due dipoli puntano in versi opposti e si annullano.",
+        "H₂O è angolata: i due dipoli formano un angolo e hanno una risultante verso O.",
+        "CO₂ <b>apolare</b>, H₂O <b>polare</b>."
+      ],
+      "prova": {
+        "domanda": "Quale molecola è apolare?",
+        "opzioni": [
+          "NH₃",
+          "H₂O",
+          "HCl",
+          "CCl₄"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "CCl₄ è tetraedrica e simmetrica: i dipoli dei quattro legami si annullano."
+      },
+      "perche": "La polarità di una molecola dipende dalla forma. È una somma di frecce, non solo il valore di ogni freccia."
+    },
+    {
+      "testo": "Tra molecole agiscono forze deboli. Le <b>forze di London</b> ci sono in tutte le molecole e crescono con la dimensione: F₂ bolle a −188 °C, Cl₂ a −34, Br₂ a 59, I₂ a 184 °C. Le forze <b>dipolo-dipolo</b> agiscono tra molecole polari. Il <b>legame a idrogeno</b> è la più forte: avviene quando un H legato a F, O o N attira la coppia solitaria di F, O o N di un'altra molecola. Un legame a idrogeno vale circa 20 kJ/mol, mentre il legame covalente O–H vale circa 463 kJ/mol.",
+      "esempio_svolto": [
+        "Perché il punto di ebollizione cresce da F₂ a I₂?",
+        "Sono tutte apolari, con solo forze di London.",
+        "Da F₂ a I₂ crescono dimensione e numero di elettroni.",
+        "Le nuvole elettroniche sono più facili da deformare: forze di London più forti, serve più energia per separare le molecole."
+      ],
+      "prova": {
+        "domanda": "Quale molecola può formare legami a idrogeno con altre uguali?",
+        "opzioni": [
+          "CH₄",
+          "HCl",
+          "NH₃",
+          "CO₂"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "NH₃ ha H legati a N e una coppia solitaria su N. CH₄ non ha F, O o N."
+      },
+      "perche": "Bollire non rompe i legami dentro la molecola: separa le molecole fra loro. Contano quindi le forze intermolecolari."
+    },
+    {
+      "testo": "Il legame a idrogeno spiega l'anomalia dell'acqua. Idruri del gruppo 16, punto di ebollizione in °C: H₂Te −2, H₂Se −41, H₂S −60, ma <b>H₂O +100</b>. Senza legami a idrogeno l'acqua sarebbe un gas, circa −80 °C. Altri esempi: NH₃ −33 °C contro CH₄ −162 °C, HF +19,5 °C contro HCl −85 °C. Per la stessa ragione l'acqua ha un'alta tensione superficiale e il ghiaccio galleggia: nel ghiaccio i legami a idrogeno formano un reticolo aperto.",
+      "esempio_svolto": [
+        "Metano (16 u) e acqua (18 u) hanno masse simili. Perché i punti di ebollizione sono tanto diversi?",
+        "CH₄ è apolare: solo forze di London deboli. Bolle a −162 °C.",
+        "H₂O è polare e forma legami a idrogeno.",
+        "Servono 262 °C in più (−162 → +100) per separare le molecole d'acqua."
+      ],
+      "prova": {
+        "domanda": "Quale sostanza ha il punto di ebollizione più alto?",
+        "opzioni": [
+          "H₂O",
+          "H₂S",
+          "CH₄",
+          "H₂Se"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo l'acqua forma legami a idrogeno forti: +100 °C. H₂Se −41, H₂S −60, CH₄ −162."
+      },
+      "perche": "Il legame a idrogeno è più debole di un legame covalente ma tiene molto più insieme le molecole di una forza di London."
+    },
+    {
+      "testo": "Regola della solubilità: il <b>simile scioglie il simile</b>. Le sostanze polari e ioniche si sciolgono in solventi polari (acqua). Le sostanze apolari si sciolgono in solventi apolari. Sale e zucchero si sciolgono in acqua, l'olio no: olio e acqua formano due strati. Lo iodio (I₂, apolare) si scioglie male in acqua e bene in esano. Nel sale sciolto le molecole d'acqua circondano gli ioni, con l'estremo negativo vicino ai Na⁺ e quello positivo vicino ai Cl⁻.",
+      "esempio_svolto": [
+        "Perché la benzina non si scioglie in acqua?",
+        "La benzina è fatta di idrocarburi, molecole apolari con sole forze di London.",
+        "L'acqua ha forti legami a idrogeno tra le sue molecole.",
+        "La benzina non può formare legami a idrogeno con l'acqua e rompere i suoi: le due sostanze restano <b>separate</b>."
+      ],
+      "prova": {
+        "domanda": "Quale si scioglie meglio in acqua?",
+        "opzioni": [
+          "Olio",
+          "Cera",
+          "Benzina",
+          "Etanolo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'etanolo ha un gruppo O–H e forma legami a idrogeno con l'acqua. Gli altri sono apolari."
+      },
+      "perche": "Una sostanza si scioglie se le forze tra soluto e solvente sono almeno confrontabili a quelle che si perdono."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale forma ha una molecola con 3 legami e nessuna coppia solitaria sull'atomo centrale?",
+      "opzioni": [
+        "Piramidale a base triangolare",
+        "Trigonale planare",
+        "Lineare, a 180 gradi",
+        "Angolata, a circa 105 gradi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Trigonale planare",
+      "spiegazione": "Tre nuvole sullo stesso piano a 120°, come BF₃."
+    },
+    {
+      "domanda": "Quale forma ha H₂O?",
+      "opzioni": [
+        "Lineare",
+        "Angolata",
+        "Tetraedrica",
+        "Piramidale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Angolata",
+      "spiegazione": "Due legami e due coppie solitarie, circa 104,5°."
+    },
+    {
+      "domanda": "Quale molecola è polare?",
+      "opzioni": [
+        "CH₄",
+        "CO₂",
+        "Cl₂",
+        "NH₃"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "NH₃",
+      "spiegazione": "NH₃ ha legami polari ed è piramidale, quindi non simmetrica."
+    },
+    {
+      "domanda": "Quanti gradi vale all'incirca l'angolo H–C–H in CH₄?",
+      "risposta_numerica": 109.5,
+      "tolleranza": 0.5,
+      "suggerimento": "Geometria tetraedrica.",
+      "spiegazione": "Quattro nuvole uguali: 109,5°."
+    },
+    {
+      "domanda": "Di quanti °C il punto di ebollizione di Br₂ (59) supera quello di Cl₂ (−34)?",
+      "risposta_numerica": 93,
+      "tolleranza": 0.5,
+      "suggerimento": "Sottrai −34 da 59.",
+      "spiegazione": "59 − (−34) = 93 °C."
+    },
+    {
+      "domanda": "Perché I₂ bolle a una temperatura molto più alta di F₂?",
+      "opzioni": [
+        "Le forze di London crescono con la dimensione",
+        "I₂ forma legami a idrogeno con se stesso",
+        "I₂ è una molecola molto polare",
+        "I₂ ha legami interni molto più corti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Le forze di London crescono con la dimensione",
+      "spiegazione": "Sono entrambe apolari: più elettroni, più forti le forze di London."
+    },
+    {
+      "domanda": "Quale condizione serve per un legame a idrogeno?",
+      "opzioni": [
+        "H legato a C",
+        "H legato a un metallo",
+        "H legato a F, O o N",
+        "Due atomi di idrogeno"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "H legato a F, O o N",
+      "spiegazione": "H è fortemente δ+ solo se legato a un atomo molto elettronegativo e piccolo."
+    },
+    {
+      "domanda": "Quale coppia forma una soluzione omogenea?",
+      "opzioni": [
+        "Olio e acqua",
+        "Cera e acqua",
+        "Benzina e acqua",
+        "Sale e acqua"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Sale e acqua",
+      "spiegazione": "Il sale è ionico e si scioglie nel solvente polare. Le altre sostanze sono apolari."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-09-b",
+      "type": "completa",
+      "lez": "Z2ch09",
+      "liv": "base",
+      "titolo": "Forma e polarità",
+      "min": 5,
+      "q": "Scegli.",
+      "righe": [
+        "CH₄ ha forma {{s:lineare|angolata|piramidale|*tetraedrica}}.",
+        "NH₃ ha forma {{s:lineare|angolata|*piramidale|tetraedrica}}.",
+        "H₂O ha forma {{s:lineare|*angolata|piramidale|tetraedrica}}.",
+        "CO₂ è una molecola {{s:*apolare|polare}}."
+      ]
+    },
+    {
+      "id": "esz2ch-09-m",
+      "type": "problema",
+      "lez": "Z2ch09",
+      "liv": "medio",
+      "titolo": "Punti di ebollizione a confronto",
+      "min": 7,
+      "q": "Punti di ebollizione: Cl₂ −34 °C; Br₂ 59 °C; H₂S −60 °C; H₂O 100 °C.",
+      "dati": [
+        "Cl₂ −34 °C",
+        "Br₂ 59 °C",
+        "H₂S −60 °C",
+        "H₂O 100 °C"
+      ],
+      "parti": [
+        {
+          "q": "Di quanti °C bolle più in alto Br₂ rispetto a Cl₂?",
+          "sol": {
+            "v": 93,
+            "u": "°C",
+            "tol": 0.5
+          },
+          "hint": [
+            "59 − (−34)."
+          ],
+          "errs": [
+            {
+              "v": 25,
+              "msg": "Attenzione al segno: Cl₂ bolle a −34 °C, quindi la differenza è 59 + 34."
+            }
+          ]
+        },
+        {
+          "q": "Perché Br₂ bolle più alto?",
+          "kind": "scelta",
+          "o": [
+            "Forma legami a idrogeno",
+            "Forze di London più forti",
+            "È una molecola polare",
+            "Ha legami ionici interni"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Di quanti °C H₂O bolle più in alto di H₂S?",
+          "sol": {
+            "v": 160,
+            "u": "°C",
+            "tol": 0.5
+          },
+          "hint": [
+            "100 − (−60)."
+          ]
+        },
+        {
+          "q": "Quale forza spiega la differenza tra H₂O e H₂S?",
+          "kind": "scelta",
+          "o": [
+            "La forza di London",
+            "Il legame a idrogeno",
+            "Il legame metallico",
+            "Il legame ionico"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-09-o",
+      "type": "ordina",
+      "lez": "Z2ch09",
+      "liv": "medio",
+      "titolo": "Punto di ebollizione crescente",
+      "q": "Ordina dal punto di ebollizione più basso al più alto.",
+      "items": [
+        "CH₄",
+        "NH₃",
+        "HF",
+        "H₂O"
+      ],
+      "nota": "−162 °C, −33 °C, +19,5 °C, +100 °C.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-09-v",
+      "type": "problema",
+      "lez": "Z2ch09",
+      "liv": "verifica",
+      "titolo": "Molecole polari e apolari",
+      "min": 8,
+      "q": "Per ogni molecola indica se è polare o apolare.",
+      "parti": [
+        {
+          "q": "CCl₄ (tetraedrica, quattro legami uguali)",
+          "kind": "scelta",
+          "o": [
+            "Polare",
+            "Apolare"
+          ],
+          "a": 1,
+          "hint": [
+            "La simmetria annulla i dipoli."
+          ]
+        },
+        {
+          "q": "NH₃ (piramidale)",
+          "kind": "scelta",
+          "o": [
+            "Polare",
+            "Apolare"
+          ],
+          "a": 0,
+          "hint": [
+            "Non simmetrica."
+          ]
+        },
+        {
+          "q": "CO₂ (lineare)",
+          "kind": "scelta",
+          "o": [
+            "Polare",
+            "Apolare"
+          ],
+          "a": 1,
+          "hint": [
+            "I due dipoli sono opposti."
+          ]
+        },
+        {
+          "q": "H₂O (angolata)",
+          "kind": "scelta",
+          "o": [
+            "Apolare",
+            "Polare"
+          ],
+          "a": 1,
+          "hint": [
+            "I dipoli non si annullano."
+          ]
+        },
+        {
+          "q": "Quale può formare legami a idrogeno con una molecola uguale?",
+          "kind": "scelta",
+          "o": [
+            "NH₃",
+            "CH₄",
+            "CO₂",
+            "CCl₄"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-09-ap",
+      "type": "aperta",
+      "lez": "Z2ch09",
+      "liv": "medio",
+      "titolo": "L'acqua bolle a 100 °C",
+      "q": "Spiega perché l'acqua, con una massa molare di 18 g/mol, bolle a 100 °C mentre il metano, di 16 g/mol, bolle a −162 °C.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa si separa quando un liquido bolle?",
+        "Che tipo di forze hanno le due molecole?"
+      ],
+      "modello": "Quando un liquido bolle non si rompono i legami dentro le molecole, ma si separano le molecole tra loro. L'acqua forma legami a idrogeno tra le sue molecole, perché ha atomi di idrogeno legati all'ossigeno. Sono forze intermolecolari forti e per vincerle serve molta energia. Il metano è apolare e ha solo deboli forze di London, quindi le sue molecole si separano a temperatura molto bassa.",
+      "concetti": [
+        {
+          "k": "sep",
+          "nome": "Si separano le molecole, non i legami interni",
+          "sin": [
+            "separano le molecole",
+            "forze intermolecolari",
+            "tra le molecole",
+            "tra molecole"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "idr",
+          "nome": "Legami a idrogeno nell'acqua",
+          "sin": [
+            "legami a idrogeno",
+            "legame a idrogeno"
+          ],
+          "peso": 4
+        },
+        {
+          "k": "apo",
+          "nome": "Metano apolare",
+          "sin": [
+            "apolare"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lon",
+          "nome": "Solo forze di London deboli",
+          "sin": [
+            "london",
+            "deboli"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

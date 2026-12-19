@@ -1,0 +1,160 @@
+{
+  "id": "y2geo4",
+  "titolo": "Città e urbanizzazione: come e perché crescono",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Dal 2007 più della metà delle persone al mondo vive in città. Ma che cosa vuol dire «città»? E perché alcune crescono velocissime e altre si svuotano? Qui impari a leggere i dati con il giusto sospetto.",
+    "goals": [
+      "Definire urbanizzazione e area metropolitana",
+      "Spiegare le cause della crescita urbana",
+      "Leggere dati percentuali nel tempo",
+      "Distinguere i problemi delle città del Nord e del Sud del mondo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Urbanizzazione</b> è l'aumento della quota di popolazione che vive in città. La definizione di «città» cambia da paese a paese (in alcuni conta una soglia di abitanti, in altri la funzione amministrativa), per cui i confronti vanno fatti con cautela. L'<b>area metropolitana</b> comprende la città e i comuni vicini fortemente collegati; una <b>megalopoli</b> o <b>megacittà</b> supera i 10 milioni di abitanti (ad esempio Tokyo, Delhi, Shanghai). Secondo le stime ONU (World Urbanization Prospects 2018) la quota urbana mondiale è passata da circa il 30 % nel 1950 a circa il 55 % nel 2018. Osserva il confronto per regione.",
+      "approfondimento": "Casi limite. Una percentuale può salire anche se i residenti rurali aumentano in numero assoluto: conta il rapporto. Un aumento di 20 punti percentuali non è un aumento del 20 %: se si passa dal 30 % al 50 %, la quota cresce di 20 punti ma del 67 % in termini relativi. Errore tipico: confondere «punti percentuali» e «percentuale». Un altro: scambiare «città più grande» con «città più importante» (l'importanza dipende anche da funzioni, servizi, economia).",
+      "spiegazioni_alternative": [
+        "Punti percentuali = differenza tra due percentuali. Variazione relativa = differenza ÷ valore iniziale.",
+        "Megacittà = oltre 10 milioni di abitanti."
+      ],
+      "esempio_svolto": [
+        "Punti o percento?",
+        "Dati: Africa 14 % (1950) e 43 % (2018).",
+        "Differenza = 43 − 14 = 29 punti percentuali.",
+        "Variazione relativa = 29 / 14 ≈ 2,07, cioè la quota è più che triplicata (da 14 a 43 è ×3,07).",
+        "Attenzione: 29 punti non è «+29 %»."
+      ],
+      "prova": {
+        "domanda": "La quota urbana di una regione passa dal 20 % al 50 %. Che cosa è corretto?",
+        "opzioni": [
+          "Raddoppia esattamente il valore",
+          "Resta uguale perché la base cambia",
+          "Aumenta di 30 punti percentuali",
+          "Aumenta esattamente del 30 %"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "50 − 20 = 30 punti percentuali. In termini relativi sarebbe +150 %, ma non «del 30 %»."
+      },
+      "perche": "La percentuale urbana racconta lo stadio di sviluppo: dove era già alta nel 1950 (Europa, Nord America) cresce lentamente; dove era bassa (Asia, Africa) cresce rapidissimamente e crea nuove megacittà.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Perché le città crescono</b>. Fattori di <b>attrazione</b> (pull): lavoro, servizi, scuole, ospedali, reddito più alto. Fattori di <b>espulsione</b> (push): povertà delle campagne, meccanizzazione agricola, guerre, siccità. In Europa l'urbanizzazione accompagnò l'industrializzazione dell'Ottocento; oggi in Asia e Africa avviene molto più in fretta e con redditi più bassi. <b>Problemi</b>: traffico, inquinamento, consumo di suolo, case troppo costose. Nelle città a basso reddito si formano <b>insediamenti informali</b> (baraccopoli) con poche fognature, acqua e sicurezza. <b>Risposte</b>: trasporto pubblico, edilizia popolare, parchi, pianificazione.",
+      "approfondimento": "Casi limite. In alcune regioni, soprattutto in Europa, si osserva anche la <i>contro-urbanizzazione</i> o la <i>suburbanizzazione</i>: persone che si spostano nelle periferie o in piccoli centri, grazie al trasporto privato e al telelavoro. La crescita delle città del Sud del mondo non dipende solo dall'immigrazione dalla campagna: spesso è dovuta al saldo naturale della popolazione già urbana. Errore tipico: considerare ogni baraccopoli come «illegale e sporca»; sono soluzioni abitative precarie di persone che lavorano in città.",
+      "spiegazioni_alternative": [
+        "Push = spinge fuori dalla campagna. Pull = attira in città.",
+        "Urbanizzazione rapida + redditi bassi = difficoltà a costruire servizi."
+      ],
+      "esempio_svolto": [
+        "Spiega una scelta di migrazione",
+        "Una famiglia lascia un villaggio dove il raccolto è peggiorato per la siccità e va in una grande città.",
+        "Fattore push: siccità e perdita di reddito.",
+        "Fattore pull: lavoro e scuole per i figli.",
+        "Esito possibile: insediamento informale ai margini, con lavoro precario."
+      ],
+      "prova": {
+        "domanda": "Quale è un fattore di attrazione verso la città?",
+        "opzioni": [
+          "Guerre nelle aree rurali",
+          "Maggiori opportunità di lavoro e servizi",
+          "Siccità nelle campagne",
+          "Meccanizzazione dell'agricoltura"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono fattori pull le opportunità offerte dalla città; gli altri sono fattori push."
+      },
+      "perche": "Spiegare la crescita urbana con un solo fattore è un errore: le persone si spostano per una combinazione di spinta e attrazione. Così diventa chiaro perché i problemi cambiano da una città all'altra.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La rete urbana</b>. Le città hanno funzioni diverse: residenziali, industriali, commerciali, turistiche, amministrative. Le più grandi organizzano una <b>gerarchia</b>: la metropoli offre servizi rari (università, aeroporti internazionali, sedi di imprese), i centri minori servizi quotidiani. Esistono <b>città globali</b> (come New York, Londra, Tokyo) che comandano i flussi di finanza e informazioni. Nelle <b>città europee</b> il centro storico è spesso denso e compatto, nelle <b>città nordamericane</b> prevalgono quartieri residenziali a bassa densità e il centro degli affari (downtown) con grattacieli. La <b>densità</b> si calcola in abitanti per km²: abitanti / superficie.",
+      "approfondimento": "Casi limite. «Più abitanti» non vuol dire «più denso»: una città molto estesa può avere una densità modesta. La densità media nasconde differenze: il centro può essere densissimo e la periferia vuota. Errore tipico: calcolare la densità con la popolazione dell'area metropolitana e la superficie solo del comune: i due dati vanno riferiti allo stesso territorio.",
+      "spiegazioni_alternative": [
+        "Densità = abitanti ÷ km². Stesso territorio al numeratore e al denominatore.",
+        "Gerarchia urbana: metropoli → capoluoghi → centri minori."
+      ],
+      "esempio_svolto": [
+        "Calcola la densità",
+        "Città A: 600.000 abitanti su 120 km². Città B: 900.000 abitanti su 600 km².",
+        "A: 600.000 / 120 = 5.000 ab/km².",
+        "B: 900.000 / 600 = 1.500 ab/km².",
+        "B è più popolosa ma meno densa."
+      ],
+      "prova": {
+        "domanda": "Una città ha 450.000 abitanti su 150 km². Qual è la densità?",
+        "opzioni": [
+          "3.000 ab/km²",
+          "300 ab/km²",
+          "67.500.000 ab/km²",
+          "0,33 ab/km²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "450.000 / 150 = 3.000 abitanti per km²."
+      },
+      "perche": "La forma di una città si collega a come ci si muove, a quanto consuma e a quali servizi offre. Capire i modelli aiuta a leggere una mappa urbana e a discutere come migliorare una città.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una città ha 800.000 abitanti e un'area di 200 km². Calcola la densità in ab/km².",
+      "risposta_numerica": 4000,
+      "tolleranza": 0,
+      "suggerimento": "Abitanti diviso superficie.",
+      "spiegazione": "800.000 / 200 = 4.000."
+    },
+    {
+      "domanda": "La popolazione mondiale nel 2018 era circa 7,6 miliardi e la quota urbana circa il 55 %. Quante persone vivevano in aree urbane, in miliardi (arrotonda a 1 decimale)?",
+      "risposta_numerica": 4.2,
+      "tolleranza": 0.1,
+      "suggerimento": "7,6 × 0,55.",
+      "spiegazione": "7,6 × 0,55 = 4,18, cioè circa 4,2 miliardi."
+    },
+    {
+      "domanda": "In una regione la quota urbana passa dal 40 % al 60 %. Di quanti punti percentuali è aumentata?",
+      "risposta_numerica": 20,
+      "tolleranza": 0,
+      "suggerimento": "Differenza tra le due percentuali.",
+      "spiegazione": "60 − 40 = 20 punti percentuali."
+    },
+    {
+      "domanda": "Quale frase distingue meglio «area metropolitana» da «comune»?",
+      "opzioni": [
+        "Sono la stessa cosa in tutti i paesi",
+        "Include i comuni vicini fortemente collegati alla città",
+        "È sempre più piccola del comune capoluogo",
+        "Il comune ha sempre più di 10 milioni di abitanti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Include i comuni vicini fortemente collegati alla città",
+      "spiegazione": "I confini amministrativi del comune spesso non coincidono con la città «reale»."
+    },
+    {
+      "domanda": "Quale fra questi è un fattore di espulsione (push)?",
+      "opzioni": [
+        "Le università di grandi dimensioni",
+        "Le linee della metropolitana",
+        "La siccità che distrugge i raccolti",
+        "Gli stipendi più alti in città"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La siccità che distrugge i raccolti",
+      "spiegazione": "Spinge le persone a lasciare le campagne: la siccità è un fattore push."
+    },
+    {
+      "domanda": "Perché non si possono confrontare in modo semplice le percentuali urbane di paesi diversi?",
+      "opzioni": [
+        "Perché ogni paese definisce la «città» con criteri diversi",
+        "Perché i dati ufficiali sono sempre sbagliati",
+        "Perché le città non cambiano nel tempo",
+        "Perché la percentuale non si può calcolare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Perché ogni paese definisce la «città» con criteri diversi",
+      "spiegazione": "Soglie di popolazione e criteri amministrativi differenti rendono i dati non sempre comparabili."
+    }
+  ]
+}

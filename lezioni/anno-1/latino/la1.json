@@ -1,0 +1,142 @@
+{
+  "id": "la1",
+  "titolo": "L'alfabeto e la pronuncia",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il latino non è una lingua \"morta\" come un fossile: è la madre dell'italiano, dello spagnolo, del francese. Imparare a leggerlo bene è il primo passo per capirlo.",
+    "goals": [
+      "Conoscere le lettere dell'alfabeto latino",
+      "Leggere con la pronuncia classica e riconoscere quella ecclesiastica",
+      "Riconoscere dittonghi e gruppi di lettere",
+      "Capire la differenza tra i e j, u e v"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>alfabeto latino</b> classico ha 23 lettere: A B C D E F G H I K L M N O P Q R S T V X Y Z. K, Y, Z sono rare e di origine greca. Mancano J, U (distinta), W: la <b>I</b> vale sia vocale sia consonante (<b>iam</b>, \"ormai\", si legge \"yam\"); la <b>V</b> vale sia consonante [w] sia vocale u (<b>vita</b>, si legge \"uita\"). Nelle edizioni scolastiche si distingue u (vocale) e v (consonante), per comodità.",
+      "spiegazioni_alternative": [
+        "Le lettere dell'italiano che non esistono in latino classico: J, W (K, Y, Z solo nei nomi greci).",
+        "Se vedi \"iam\" leggi \"yam\"; se vedi \"vinum\" leggi \"uìnum\" (quasi \"uìnum\", con la v che suona come una u molto breve)."
+      ],
+      "esempio_svolto": [
+        "Quanti sono i suoni in \"iam\"? i-a-m: la i è consonante, quindi la parola ha una sola sillaba.",
+        "Scrivi \"veni, vidi, vici\": si legge <b>ueni, uidi, uici</b>."
+      ],
+      "prova": {
+        "domanda": "In \"iam\" la i è…",
+        "opzioni": [
+          "consonante [y]",
+          "vocale",
+          "muta",
+          "doppia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Prima di vocale all'inizio di parola vale [y]."
+      },
+      "perche": "I Romani scrivevano tutto in maiuscolo e usavano la stessa lettera per suoni vicini: la distinzione tra i/j e u/v è un'invenzione dei copisti medievali e poi dei tipografi, per aiutare chi legge."
+    },
+    {
+      "testo": "<b>Pronuncia classica</b> (quella usata nell'antica Roma e nelle scuole di molti paesi): <b>c</b> è sempre dura [k]: <b>Cicero</b> → \"Kikero\", <b>Caesar</b> → \"Kàisar\". <b>g</b> è sempre dura [g]: <b>gens</b> → \"gens\", <b>legit</b> → \"legit\". <b>ae</b> = [ai], <b>oe</b> = [oi], <b>au</b> = [au]. <b>qu</b> = [kw]. <b>h</b> è un lieve soffio (muta nel parlato corrente). <b>s</b> è sempre sorda. <b>ti</b> + vocale: [ti] (<b>natio</b> → \"natio\", non \"nazio\"). <b>ch, ph, th</b> = [k, p, t] con soffio (parole greche).",
+      "spiegazioni_alternative": [
+        "Se leggi come l'italiano, Cicero diventa \"Cicerone\": è la pronuncia detta <b>ecclesiastica</b> (c, g dolci davanti a e, i; ae = e; ti = zi). Si usa nella liturgia e in molte scuole italiane. Regola: segui quella del tuo professore, ma sappi riconoscerle entrambe."
+      ],
+      "esempio_svolto": [
+        "Leggi <b>Caesar</b>: classica \"Kàisar\", ecclesiastica \"Cèsar\".",
+        "Leggi <b>gaudium</b>: classica \"gàudium\", ecclesiastica \"gàudium\" (la g qui è dura anche in italiano, davanti ad a)."
+      ],
+      "prova": {
+        "domanda": "Nella pronuncia classica \"Cicero\" si legge…",
+        "opzioni": [
+          "Kikero",
+          "Cicero all'italiana",
+          "Sisero",
+          "Cichero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "c sempre dura."
+      },
+      "perche": "In italiano c e g cambiano suono davanti a e, i (cena, gelato); in latino no: questo è il tratto più evidente. Il motivo è che l'italiano ha ammorbidito questi suoni più tardi: nel latino classico erano duri."
+    },
+    {
+      "testo": "<b>Sillabe e dittonghi</b>. In latino ci sono tante sillabe quante vocali o dittonghi. Dittonghi: <b>ae, au, oe, ei, eu, ui</b> (ae e au sono i più frequenti). <b>Nesso consonantico</b>: <b>qu, gu, su</b> seguito da vocale contano come una sola consonante: aqua = a-qua. <b>Divisione in sillabe</b>: la consonante tra due vocali va con la seconda (<b>ro-sa, ho-mi-nem</b>); due consonanti si dividono (<b>pu-el-la</b>, <b>ter-ra</b>); un gruppo muta + liquida (<b>pr, tr, cl, br</b>) resta unito (<b>pa-tris</b>, <b>a-gri</b>).",
+      "spiegazioni_alternative": [
+        "Conta le vocali e i dittonghi: stesso numero di sillabe. Esempio: \"puella\" ha u-e: dittongo? No: pu-el-la, 3 sillabe (ue qui non è dittongo)."
+      ],
+      "esempio_svolto": [
+        "Dividi <b>agricola</b>: a-gri-co-la (4 sillabe; \"gr\" resta unito).",
+        "Dividi <b>terra</b>: ter-ra (la doppia si divide).",
+        "Dividi <b>aquae</b>: a-quae (2 sillabe, \"ae\" è dittongo)."
+      ],
+      "prova": {
+        "domanda": "Quante sillabe ha \"aqua\"?",
+        "opzioni": [
+          "2 (a-qua)",
+          "3",
+          "4",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "qu conta come una consonante."
+      },
+      "perche": "Dividere in sillabe serve per capire il ritmo, la quantità e l'accento (lezione successiva) e per scandire i versi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Pronuncia classica di \"Caesar\":",
+      "opzioni": [
+        "Kàisar",
+        "Cèsar",
+        "Sàisar",
+        "Cesar con c dolce"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Kàisar",
+      "spiegazione": "c dura, ae = ai."
+    },
+    {
+      "domanda": "Quante sillabe ha \"poeta\" (po-e-ta)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "po-e-ta: oe qui non è dittongo.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "La lettera V in latino rappresenta…",
+      "opzioni": [
+        "consonante [w] o vocale u",
+        "solo la vocale u",
+        "il suono v italiano",
+        "un suono muto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "consonante [w] o vocale u",
+      "spiegazione": "Stessa lettera per due suoni."
+    },
+    {
+      "domanda": "\"Natio\" in pronuncia classica si legge…",
+      "opzioni": [
+        "natio con ti dura",
+        "nazio, come in italiano",
+        "nacio, con c dolce",
+        "nasio, con s sonora"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "natio con ti dura",
+      "spiegazione": "ti = [ti]."
+    },
+    {
+      "domanda": "Quale parola ha il dittongo ae?",
+      "opzioni": [
+        "aquae",
+        "aqua",
+        "villa",
+        "puer"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "aquae",
+      "spiegazione": "aquae."
+    }
+  ]
+}

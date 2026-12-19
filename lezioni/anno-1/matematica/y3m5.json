@@ -1,0 +1,243 @@
+{
+  "id": "y3m5",
+  "titolo": "Numeri reali, irrazionali e approssimazioni",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un quadrato di lato 1 ha una diagonale che nessuna frazione riesce a misurare. I greci rimasero sconvolti: esistono lunghezze che non sono rapporti di interi. Da qui nascono i numeri reali, indispensabili in geometria e in fisica, e con loro il problema pratico di approssimarli.",
+    "goals": [
+      "Distinguere razionali e irrazionali e saper dimostrare che √2 è irrazionale",
+      "Passare dal decimale periodico alla frazione generatrice",
+      "Confrontare e stimare radici quadrate",
+      "Usare approssimazioni per difetto e per eccesso e calcolare errore assoluto e relativo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un numero è <b>razionale</b> se si scrive come frazione p/q (p, q interi, q ≠ 0): il suo sviluppo decimale è <b>finito o periodico</b>. Un numero è <b>irrazionale</b> se il suo sviluppo decimale è infinito e <b>non periodico</b>: √2 = 1,41421356…, π = 3,14159265…. Insieme formano i <b>numeri reali</b> ℝ, che riempiono tutta la retta: a ogni punto corrisponde un numero reale e viceversa. Nella simulazione puoi \"ingrandire\" √2 e vedere i suoi decimali comparire uno dopo l'altro.",
+      "spiegazioni_alternative": [
+        "Un decimale periodico ripete un blocco all'infinito: 0,333… = 1/3. Se non si riesce a trovare nessun blocco che si ripete (come in π), il numero non può essere una frazione."
+      ],
+      "esempio_svolto": [
+        "Dimostra per assurdo che √2 è irrazionale.",
+        "Supponi √2 = p/q con p/q già ridotta ai minimi termini (p e q senza fattori comuni).",
+        "Elevo al quadrato: 2 = p²/q² → p² = 2q². Quindi p² è pari, dunque anche p è pari: p = 2k.",
+        "Sostituisco: 4k² = 2q² → q² = 2k². Allora q² è pari e anche q è pari.",
+        "p e q sono entrambi pari: la frazione non era ridotta. <b>Contraddizione</b>: √2 non è razionale."
+      ],
+      "prova": {
+        "domanda": "Quale di questi numeri è irrazionale?",
+        "opzioni": [
+          "√25",
+          "0,121212… (12 si ripete)",
+          "3,5",
+          "√20"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "20 non è un quadrato perfetto, quindi √20 non è razionale. √25 = 5, 3,5 = 7/2 e 0,1212… = 4/33."
+      },
+      "perche": "L'esistenza dei numeri irrazionali non è un'eccezione rara: ce ne sono \"molti più\" dei razionali. Un lato di quadrato di area 2 ha lunghezza √2: i numeri razionali da soli non bastano a misurare la geometria.",
+      "interattivo": true
+    },
+    {
+      "testo": "Dal decimale periodico alla <b>frazione generatrice</b>. Periodico semplice: periodo al numeratore, tanti 9 al denominatore quanti sono le cifre del periodo: 0,(36) = 36/99 = 4/11. Periodico misto: (numero intero formato da parte non periodica e periodo) − (parte non periodica) al numeratore; al denominatore tanti 9 quanti sono le cifre del periodo, seguiti da tanti 0 quante sono le cifre dell'antiperiodo: 1,2(3) = (123 − 12)/90 = 111/90 = 37/30. Un caso curioso: 0,(9) = 9/9 = 1.",
+      "approfondimento": "0,999… = 1 non è un'approssimazione: sono due scritture dello stesso numero. Infatti 1 − 0,999… = 0,000… e la differenza non può essere un numero positivo, perché ogni numero positivo, per quanto piccolo, è maggiore di 0,000…1 con sufficienti zeri.",
+      "spiegazioni_alternative": [
+        "Metodo del \"moltiplica e sottrai\": x = 0,(27); 100x = 27,(27); 100x − x = 27 → x = 27/99 = 3/11."
+      ],
+      "esempio_svolto": [
+        "Trova la frazione generatrice di 2,1(6).",
+        "Numero intero formato da parte non periodica e periodo: 216. Parte non periodica: 21.",
+        "Numeratore: 216 − 21 = 195. Denominatore: un 9 (una cifra di periodo) e uno 0 (una cifra di antiperiodo): 90.",
+        "195/90 = 13/6 (si semplifica per 15).",
+        "Controllo: 13/6 = 2,1666… ✓. La somma numeratore + denominatore è 19."
+      ],
+      "prova": {
+        "domanda": "La frazione generatrice di 0,(27) ridotta ai minimi termini è…",
+        "opzioni": [
+          "3/11",
+          "27/100",
+          "27/9",
+          "1/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "27/99 si semplifica dividendo per 9: 3/11."
+      },
+      "perche": "La regola nasce da un trucco: se x = 0,(36), allora 100x = 36,(36) e sottraendo 99x = 36. Si moltiplica per una potenza di 10 per \"spostare\" il periodo e si sottrae per far sparire la parte infinita."
+    },
+    {
+      "testo": "<b>Operazioni tra razionali e irrazionali</b>. La somma di un razionale e di un irrazionale è irrazionale (es. 1 + √2). La somma o il prodotto di due irrazionali può invece essere razionale: √2 + (−√2) = 0, √2 · √2 = 2, √2 · √8 = √16 = 4. Perciò l'insieme degli irrazionali non è \"chiuso\" rispetto alle operazioni. Tra due razionali qualsiasi esiste sempre un altro razionale (la media) e anche un irrazionale: i razionali sono <b>densi</b> sulla retta ma la retta ha comunque dei \"buchi\" che i soli razionali non coprono.",
+      "spiegazioni_alternative": [
+        "Test: (√3 + 1)(√3 − 1) = 3 − 1 = 2. Il prodotto di due irrazionali è razionale: prodotto notevole (a + b)(a − b)."
+      ],
+      "esempio_svolto": [
+        "Stabilisci se i seguenti numeri sono razionali: (a) √3·√12, (b) (2 + √5) + (2 − √5), (c) 3√2 + 1.",
+        "(a) √3 · √12 = √36 = 6: razionale.",
+        "(b) 2 + √5 + 2 − √5 = 4: razionale.",
+        "(c) 3√2 è irrazionale (prodotto razionale per irrazionale non nullo) e sommando 1 resta irrazionale: <b>irrazionale</b>."
+      ],
+      "prova": {
+        "domanda": "Quale affermazione è FALSA?",
+        "opzioni": [
+          "Un razionale più un irrazionale è irrazionale",
+          "Tra due razionali c'è sempre un altro razionale",
+          "La somma di due irrazionali è sempre irrazionale",
+          "√2 · √2 è razionale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Controesempio: √2 + (−√2) = 0."
+      },
+      "perche": "Se 1 + √2 fosse razionale, sottraendo 1 si avrebbe √2 razionale, che sappiamo falso: è lo stesso tipo di ragionamento per assurdo. La densità dice che non esiste \"il razionale successivo\" a un altro; ma densità non vuol dire completezza."
+    },
+    {
+      "testo": "<b>Confrontare e stimare radici</b>. Per due numeri positivi a &lt; b equivale a a² &lt; b²: per confrontare si elevano al quadrato. Per stimare √n si cercano i due quadrati perfetti vicini: 12² = 144 &lt; 150 &lt; 169 = 13², quindi 12 &lt; √150 &lt; 13. Tra √20 ≈ 4,47 e √200 ≈ 14,14 ci sono gli interi 5, 6, …, 14: dieci numeri. Per ordinare √5, 2,2 e 9/4: i quadrati sono 5, 4,84 e 5,0625, quindi 2,2 &lt; √5 &lt; 9/4.",
+      "spiegazioni_alternative": [
+        "Se non hai la calcolatrice: per stimare √50 vedi che 7² = 49 e 8² = 64: √50 sta poco sopra 7. Quanto? 7,1² = 50,41: troppo, quindi √50 ≈ 7,07."
+      ],
+      "esempio_svolto": [
+        "Qual è il più grande intero n con n &lt; √150? E quanti interi stanno strettamente tra √20 e √200?",
+        "12² = 144 &lt; 150 e 13² = 169 &gt; 150: √150 sta fra 12 e 13. Il più grande intero minore è <b>12</b>.",
+        "√20 ≈ 4,47 e √200 ≈ 14,14.",
+        "Interi strettamente compresi: 5, 6, …, 14 → <b>10</b>."
+      ],
+      "prova": {
+        "domanda": "Quale disuguaglianza è corretta?",
+        "opzioni": [
+          "√5 < 2,2",
+          "√5 > 2,3",
+          "2,3 < √5 < 2,4",
+          "2,2 < √5 < 2,3"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "2,2² = 4,84 < 5 < 5,29 = 2,3²."
+      },
+      "perche": "Elevare al quadrato conserva l'ordine solo per numeri non negativi: con numeri negativi è falso (−5 &lt; 3 ma 25 &gt; 9). È una verifica da fare sempre prima di usare il trucco dei quadrati."
+    },
+    {
+      "testo": "<b>Approssimazioni</b>. Un numero reale si approssima con razionali: per <b>difetto</b> (≤ del numero, per esempio 1,41 per √2) o per <b>eccesso</b> (≥, 1,42). Il <b>troncamento</b> elimina le cifre oltre la k-esima, l'<b>arrotondamento</b> sceglie l'approssimazione più vicina. L'<b>errore assoluto</b> è |valore vero − approssimato|; l'<b>errore relativo</b> è l'errore assoluto diviso il valore vero, spesso in percentuale. Per π ≈ 3,14: errore assoluto 0,0016, relativo 0,05%. Per 22/7 l'errore assoluto è 0,0013, relativo 0,04%. Per 355/113 l'errore relativo scende sotto 10⁻⁵ %.",
+      "spiegazioni_alternative": [
+        "Regola utile: se sommi o sottrai approssimazioni, si sommano gli errori assoluti; se moltiplichi o dividi, si sommano gli errori relativi."
+      ],
+      "esempio_svolto": [
+        "Calcola errore assoluto e relativo (in %) dell'approssimazione √2 ≈ 1,4, poi dell'area di un quadrato di lato 1,4.",
+        "Errore assoluto: |1,41421… − 1,4| ≈ 0,0142.",
+        "Errore relativo: 0,0142/1,4142 ≈ 0,01005 → circa <b>1,0%</b>.",
+        "Area vera di un quadrato di lato √2 è 2; con lato 1,4 si ha 1,96. Errore relativo: 0,04/2 = <b>2%</b>, il doppio."
+      ],
+      "prova": {
+        "domanda": "Approssimando 5,0 con 4,9, l'errore relativo percentuale è circa…",
+        "opzioni": [
+          "0,1%",
+          "2%",
+          "10%",
+          "4,9%"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Errore assoluto 0,1; relativo 0,1/5,0 = 0,02 = 2%."
+      },
+      "perche": "L'errore relativo è quello che conta: sbagliare di 1 cm su un metro è un errore dell'1%, sbagliare di 1 cm su un chilometro è 10⁻³%. Elevare un'approssimazione al quadrato <b>raddoppia</b> l'errore relativo: da √2 ≈ 1,4 (errore 1%) si ottiene 1,4² = 1,96 contro 2 (errore 2%)."
+    },
+    {
+      "testo": "<b>Il metodo di bisezione</b> per approssimare √7. Si parte da un intervallo [a; b] che contiene la radice (qui [2; 3], perché 2² = 4 &lt; 7 &lt; 9 = 3²) e si prende il punto medio m: se m² &lt; 7 la radice sta in [m; b], altrimenti in [a; m]. A ogni passo l'intervallo si dimezza. Dopo 4 passi la larghezza è 1/16 = 0,0625, dopo 7 passi 1/128 ≈ 0,008. Così si ottengono tante cifre esatte quante ne servono, anche senza calcolatrice. Nelle lezioni di Python lo trasformerai in un programma.",
+      "esempio_svolto": [
+        "Esegui 4 passi di bisezione per √7 nell'intervallo [2; 3].",
+        "m₁ = 2,5: 2,5² = 6,25 &lt; 7 → [2,5; 3].",
+        "m₂ = 2,75: 7,5625 &gt; 7 → [2,5; 2,75].",
+        "m₃ = 2,625: 6,89… &lt; 7 → [2,625; 2,75].",
+        "m₄ = 2,6875: 7,22… &gt; 7 → [2,625; 2,6875]. Larghezza 0,0625: √7 sta tra 2,625 e 2,6875 (valore vero 2,6458…)."
+      ],
+      "prova": {
+        "domanda": "Dopo 5 passi di bisezione partendo da un intervallo largo 1, la larghezza è…",
+        "opzioni": [
+          "1/10",
+          "1/5",
+          "1/32",
+          "1/25"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Si dimezza 5 volte: 1/2⁵ = 1/32."
+      },
+      "perche": "La bisezione è lenta ma sicura: ogni passo garantisce che la radice è dentro l'intervallo e dimezza l'incertezza. È la stessa idea del gioco \"indovina il numero tra 1 e 100\": con ogni domanda si dimezzano le possibilità."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale di questi numeri è irrazionale?",
+      "opzioni": [
+        "√25",
+        "√20",
+        "5/9",
+        "2,(18)"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "√20",
+      "spiegazione": "20 non è un quadrato perfetto; √25 = 5, 5/9 = 0,(5) e 2,(18) = 24/11 sono razionali."
+    },
+    {
+      "domanda": "Frazione generatrice di 2,1(6) ridotta ai minimi termini = a/b. Quanto vale a + b?",
+      "risposta_numerica": 19,
+      "tolleranza": 0.01,
+      "suggerimento": "Numeratore: 216 − 21; denominatore: 90.",
+      "spiegazione": "195/90 = 13/6 → 13 + 6 = 19."
+    },
+    {
+      "domanda": "Approssimi √2 = 1,41421356… con 1,4. Quanto vale l'errore relativo percentuale? (una cifra decimale)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "Errore assoluto = |√2 − 1,4|; poi dividilo per √2 e moltiplica per 100.",
+      "spiegazione": "0,01421/1,41421 ≈ 0,01005 → 1,0%."
+    },
+    {
+      "domanda": "Qual è il più grande intero n tale che n &lt; √150?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "Trova i due quadrati perfetti tra cui sta 150.",
+      "spiegazione": "12² = 144 < 150 < 169 = 13²."
+    },
+    {
+      "domanda": "Quanti numeri interi stanno strettamente tra √20 e √200?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "√20 ≈ 4,47 e √200 ≈ 14,14.",
+      "spiegazione": "Gli interi 5, 6, …, 14 sono dieci."
+    },
+    {
+      "domanda": "Quale affermazione è falsa?",
+      "opzioni": [
+        "La somma di due irrazionali è sempre irrazionale",
+        "Il prodotto di un razionale non nullo per un irrazionale è irrazionale",
+        "0,(9) = 1",
+        "√2 · √2 = 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La somma di due irrazionali è sempre irrazionale",
+      "spiegazione": "Controesempio: √2 + (−√2) = 0."
+    },
+    {
+      "domanda": "Un quadrato ha area 50 cm². Quanto misura il lato, approssimato per eccesso al millimetro (in cm, una cifra decimale)?",
+      "risposta_numerica": 7.1,
+      "tolleranza": 0.01,
+      "suggerimento": "√50 ≈ 7,0710…; per eccesso al mm vuol dire arrotondare verso l'alto.",
+      "spiegazione": "√50 = 7,0710…; per eccesso con un decimale: 7,1."
+    },
+    {
+      "domanda": "Esegui 4 passi di bisezione per √7 partendo da [2; 3] (si scarta metà dell'intervallo a ogni passo). Quanto è largo l'intervallo finale?",
+      "risposta_numerica": 0.0625,
+      "tolleranza": 0.0005,
+      "suggerimento": "A ogni passo la larghezza si dimezza.",
+      "spiegazione": "1/2⁴ = 0,0625."
+    },
+    {
+      "domanda": "Per confrontare √5 e 2,3 conviene…",
+      "opzioni": [
+        "sottrarre 2,3 da √5 senza calcolatrice",
+        "confrontare 5 con 2,3",
+        "elevare solo √5 al quadrato",
+        "elevare entrambi al quadrato (5 e 5,29)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "elevare entrambi al quadrato (5 e 5,29)",
+      "spiegazione": "Entrambi positivi: l'ordine resta lo stesso se si elevano al quadrato. 5 < 5,29 quindi √5 < 2,3."
+    }
+  ]
+}

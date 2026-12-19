@@ -1,0 +1,129 @@
+{
+  "id": "qn2",
+  "titolo": "Effetto fotoelettrico e atomo di Bohr",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Illuminando un metallo con luce ultravioletta escono elettroni, con luce rossa mai, nemmeno con un faro potentissimo. Einstein lo spiega con i fotoni e vince il Nobel. Poi Bohr spiega perché gli atomi emettono righe di colori precisi.",
+    "goals": [
+      "Spiegare l'effetto fotoelettrico",
+      "Usare K = hf − W",
+      "Descrivere i livelli di Bohr",
+      "Calcolare le righe dell'idrogeno"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Effetto fotoelettrico</b> (Hertz 1887, Lenard, Einstein 1905): un fotone cede tutta la sua energia a un solo elettrone del metallo. L'elettrone esce solo se <b>hf ≥ W</b> (lavoro di estrazione del metallo): <b>K_max = hf − W</b>. Esiste una <b>frequenza di soglia f₀ = W/h</b>. Cambia metallo, frequenza e intensità nella simulazione.",
+      "spiegazioni_alternative": [
+        "Intensità = quanti elettroni escono. Frequenza = con quale energia escono.",
+        "Per un'onda classica una luce intensa dovrebbe prima o poi estrarre elettroni: non succede."
+      ],
+      "esempio_svolto": [
+        "Sodio W = 2,3 eV, luce a 400 nm (3,1 eV)",
+        "K_max = 3,1 − 2,3 = <b>0,8 eV</b>",
+        "f₀ = 2,3/4,14×10⁻¹⁵ = 5,6×10¹⁴ Hz (540 nm)."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando l'intensità, l'energia massima degli elettroni…",
+        "opzioni": [
+          "non cambia",
+          "raddoppia",
+          "si dimezza",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dipende da f."
+      },
+      "perche": "Le tre osservazioni inspiegabili con la teoria ondulatoria: (1) sotto f₀ niente emissione, per quanto intensa sia la luce; (2) K_max non dipende dall'intensità; (3) emissione immediata. Con i fotoni tutto torna: un fotone, un elettrone, subito.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Atomo di Bohr (1913)</b>, per l'idrogeno. Postulati: (1) l'elettrone sta in orbite stazionarie senza irraggiare; (2) il momento angolare è quantizzato, <b>L = n·ħ</b> (ħ = h/2π); (3) transitando da un livello all'altro emette o assorbe un fotone <b>hf = E_i − E_f</b>. Energie: <b>E_n = −13,6 eV/n²</b>, raggio <b>r_n = n²·0,053 nm</b>. Livello fondamentale n = 1; energia di ionizzazione 13,6 eV.",
+      "spiegazioni_alternative": [
+        "Energie negative = legato. E = 0 = elettrone libero a riposo.",
+        "Più si sale in n, più i livelli si avvicinano."
+      ],
+      "esempio_svolto": [
+        "Salto n = 3 → n = 2 (serie di Balmer)",
+        "ΔE = 13,6(1/4 − 1/9) = 1,89 eV → λ = 1240/1,89 = <b>656 nm</b> (rosso Hα)"
+      ],
+      "prova": {
+        "domanda": "Il livello fondamentale ha energia…",
+        "opzioni": [
+          "−13,6 eV",
+          "0",
+          "+13,6 eV",
+          "−3,4 eV"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n = 1."
+      },
+      "perche": "Spiega gli spettri a righe (ogni elemento ha righe proprie: la \"impronta digitale\" usata in astronomia) e la stabilità dell'atomo, che per l'elettromagnetismo classico dovrebbe collassare irradiando."
+    },
+    {
+      "testo": "<b>Spettri e limiti</b>. L'<b>emissione</b> di un gas eccitato dà righe luminose; l'<b>assorbimento</b> di luce bianca da un gas dà righe scure alle stesse λ. Serie dell'idrogeno: <b>Lyman</b> (→1, UV), <b>Balmer</b> (→2, visibile), <b>Paschen</b> (→3, IR). Formula di Rydberg: <b>1/λ = R(1/n_f² − 1/n_i²)</b>, R = 1,097×10⁷ m⁻¹. Il modello di Bohr funziona solo per l'idrogeno e va superato dalla meccanica quantistica. Applicazioni: <b>laser</b> (emissione stimolata), spettroscopia, LED, lampade.",
+      "spiegazioni_alternative": [
+        "Ogni elemento ha le sue righe: è la sua impronta digitale."
+      ],
+      "esempio_svolto": [
+        "Balmer n_i = 4 → n_f = 2",
+        "1/λ = 1,097×10⁷(1/4 − 1/16) = 2,06×10⁶ → λ = <b>486 nm</b> (azzurro Hβ)"
+      ],
+      "prova": {
+        "domanda": "La serie di Balmer termina sul livello…",
+        "opzioni": [
+          "n = 2",
+          "n = 1",
+          "n = 3",
+          "n = ∞"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Visibile."
+      },
+      "perche": "Le righe scure nello spettro del Sole (righe di Fraunhofer) mostrano gli elementi presenti nella sua atmosfera. Così Lockyer scoprì l'elio nel Sole prima che sulla Terra."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Zinco W = 4,3 eV, fotone UV 5 eV: K_max (eV)",
+      "risposta_numerica": 0.7,
+      "tolleranza": 0.02,
+      "suggerimento": "hf − W.",
+      "spiegazione": "0,7 eV."
+    },
+    {
+      "domanda": "W = 2,1 eV: f₀ (×10¹⁴ Hz)",
+      "risposta_numerica": 5.07,
+      "tolleranza": 0.1,
+      "suggerimento": "W/h.",
+      "spiegazione": "5,07×10¹⁴."
+    },
+    {
+      "domanda": "Idrogeno n=2: energia (eV)",
+      "risposta_numerica": -3.4,
+      "tolleranza": 0.05,
+      "suggerimento": "−13,6/4.",
+      "spiegazione": "−3,4 eV."
+    },
+    {
+      "domanda": "Salto n=2 → n=1: fotone (eV)",
+      "risposta_numerica": 10.2,
+      "tolleranza": 0.1,
+      "suggerimento": "13,6·3/4.",
+      "spiegazione": "10,2 eV (UV)."
+    },
+    {
+      "domanda": "Luce rossa (1,8 eV) su metallo con W = 2,3 eV: elettroni?",
+      "opzioni": [
+        "nessuno",
+        "pochi",
+        "molti",
+        "dipende dall'intensità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nessuno",
+      "spiegazione": "Sotto soglia."
+    }
+  ]
+}

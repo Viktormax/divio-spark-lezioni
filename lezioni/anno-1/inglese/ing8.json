@@ -1,0 +1,113 @@
+{
+  "id": "ing8",
+  "titolo": "Lessico: famiglia, casa, routine",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Per parlare di te servono parole: famiglia, casa, giornata. Qui le raccogliamo in gruppi e con le frasi tipiche.",
+    "goals": [
+      "Nominare i membri della famiglia",
+      "Descrivere la casa e gli arredi",
+      "Raccontare la routine con verbi di uso comune",
+      "Usare le preposizioni di luogo e di tempo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Famiglia</b>: mother/mum, father/dad, parents, brother, sister, grandmother/grandma, grandfather/grandpa, grandparents, aunt, uncle, cousin, husband, wife, niece, nephew, stepmother. Il genitivo sassone indica il possesso: <b>my sister's room</b>, <b>the boys' room</b>. <b>Casa</b>: kitchen, living room, bedroom, bathroom, hall, garden, balcony; furniture: sofa, armchair, wardrobe, desk, shelf, bed, fridge, cooker. <b>Preposizioni di luogo</b>: in, on, under, next to, between, behind, in front of, opposite. Descrizione: <i>There's a desk next to the window. The wardrobe is opposite the bed.</i>",
+      "spiegazioni_alternative": [
+        "Genitivo: 's (singolare), s' (plurale).",
+        "In = dentro, on = sopra a contatto, under = sotto."
+      ],
+      "esempio_svolto": [
+        "Scrivi",
+        "Descrivi la tua stanza con tre frasi: There is..., There are..., The ... is next to..."
+      ],
+      "prova": {
+        "domanda": "\"La stanza di mia sorella\":",
+        "opzioni": [
+          "my sister's room",
+          "my sisters room",
+          "the room of my sisters'",
+          "my sister room"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Genitivo sassone."
+      },
+      "perche": "Descrivere una stanza è l'esercizio ideale: unisce there is/are, preposizioni e lessico."
+    },
+    {
+      "testo": "<b>Routine</b>: get up, have a shower, brush my teeth, get dressed, have breakfast, go to school, have lunch, do homework, play sport, have dinner, go to bed. <b>Orari</b>: at seven o'clock, at half past seven (7:30), at a quarter past (7:15), at a quarter to (7:45), at noon, at midnight. <b>Preposizioni di tempo</b>: <b>at</b> + ora (at 7), <b>on</b> + giorno/data (on Monday, on 5 May), <b>in</b> + mese, anno, stagione, parte del giorno (in May, in 2025, in the morning; ma at night). Frase tipo: <i>I get up at 7, have breakfast at 7:30 and go to school by bus. On Saturdays I play volleyball.</i>",
+      "spiegazioni_alternative": [
+        "At + ora. On + giorno. In + mese/anno.",
+        "Quarter past = e un quarto. Quarter to = meno un quarto."
+      ],
+      "esempio_svolto": [
+        "Orario",
+        "7:45 = a quarter to eight. 6:30 = half past six."
+      ],
+      "prova": {
+        "domanda": "Quale preposizione?",
+        "opzioni": [
+          "on Friday",
+          "in Friday",
+          "at Friday",
+          "to Friday"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "On + giorno."
+      },
+      "perche": "Con questo lessico si può già raccontare una giornata intera: è la base per la prova orale del primo anno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il fratello di mia madre è mio…",
+      "opzioni": [
+        "uncle",
+        "cousin",
+        "nephew",
+        "grandfather"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uncle",
+      "spiegazione": "Zio."
+    },
+    {
+      "domanda": "The cat is ___ the sofa. (sotto)",
+      "opzioni": [
+        "under",
+        "on",
+        "next",
+        "over to"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "under",
+      "spiegazione": "Under."
+    },
+    {
+      "domanda": "7:15 si dice…",
+      "opzioni": [
+        "a quarter past seven",
+        "a quarter to seven",
+        "half past seven",
+        "seven fifty"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a quarter past seven",
+      "spiegazione": "Quarter past."
+    },
+    {
+      "domanda": "I was born ___ 2010.",
+      "opzioni": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in",
+      "spiegazione": "Anno → in."
+    }
+  ]
+}

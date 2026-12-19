@@ -1,0 +1,376 @@
+{
+  "id": "Z4fi25",
+  "titolo": "Kant: il sonno dogmatico e la rivoluzione copernicana",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "«7 + 5 = 12» è vero per definizione, oppure ci dice qualcosa di nuovo? Kant sostiene che ci dice qualcosa di nuovo e che, allo stesso tempo, lo sappiamo senza bisogno di verificarlo con l'esperienza. Con questa idea, nel 1781, cambia la filosofia.",
+    "goals": [
+      "Formulare le tre domande: che cosa posso sapere, che cosa devo fare, che cosa posso sperare",
+      "Presentare razionalismo ed empirismo come problema",
+      "Distinguere giudizi analitici e sintetici, a priori e a posteriori",
+      "Spiegare i giudizi sintetici a priori",
+      "Spiegare la «rivoluzione copernicana» e la critica come tribunale della ragione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Immanuel Kant</b> (1724-1804) nasce e vive a Königsberg. Le sue tre domande: <b>che cosa posso sapere?</b> (conoscenza), <b>che cosa devo fare?</b> (morale), <b>che cosa mi è lecito sperare?</b> (religione). A ognuna risponde con un'opera: la <i>Critica della ragion pura</i> (1781), la <i>Critica della ragion pratica</i> (1788), la <i>Critica del giudizio</i> (1790).",
+      "spiegazioni_alternative": [
+        "Tre domande, tre Critiche: conoscere (1781), agire (1788), giudicare e sperare (1790)."
+      ],
+      "esempio_svolto": [
+        "Che domanda risolve ogni opera?",
+        "Ragion pura: che cosa posso sapere?",
+        "Ragion pratica: che cosa devo fare?",
+        "Giudizio: che cosa significa dire che qualcosa è bello? Come pensare la finalità della natura?"
+      ],
+      "prova": {
+        "domanda": "Quale opera risponde alla domanda «che cosa devo fare?»",
+        "opzioni": [
+          "Critica della ragion pura",
+          "Critica della ragion pratica",
+          "Critica del giudizio",
+          "Per la pace perpetua"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La seconda Critica (1788) è dedicata alla morale."
+      },
+      "perche": "«Critica» non vuol dire «attacco»: vuol dire esame dei limiti. Kant esamina che cosa la ragione può conoscere, fare e sperare, senza accettare risposte per abitudine.",
+      "interattivo": true
+    },
+    {
+      "testo": "Prima di Kant, due scuole spiegano la conoscenza. I <b>razionalisti</b> (Cartesio, Leibniz) dicono che la ragione basta per conoscere la realtà. Gli <b>empiristi</b> (Locke, Hume) dicono che tutto viene dall'esperienza. Kant ricorda di essere stato svegliato da Hume dal suo <b>«sonno dogmatico»</b>: Hume mostra che la causalità non si ricava dall'esperienza. Allora la scienza di Newton, che usa leggi necessarie, che cosa può garantire?",
+      "spiegazioni_alternative": [
+        "Razionalismo: la ragione conosce da sola. Empirismo: tutto viene dall'esperienza. Kant: servono entrambe."
+      ],
+      "esempio_svolto": [
+        "Il problema in un esempio",
+        "Vedo che il sasso lanciato cade. Dall'esperienza so che è caduto.",
+        "Ma dire «cadrà sempre» richiede più di quanto l'esperienza mostra.",
+        "Kant si chiede: da dove viene la necessità delle leggi di natura?"
+      ],
+      "prova": {
+        "domanda": "Che cosa intende Kant con «sonno dogmatico»?",
+        "opzioni": [
+          "Un periodo di malattia durante la giovinezza",
+          "L'abitudine di leggere solo testi religiosi",
+          "Il rifiuto di ogni scienza della natura",
+          "Fiducia acritica nella ragione, rotta da Hume"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Kant dice che Hume lo ha svegliato dal sonno dogmatico del razionalismo."
+      },
+      "perche": "Il problema è questo: l'esperienza non dà necessità e universalità; la sola ragione non dà contenuto. Kant cerca un modo di tenerle insieme."
+    },
+    {
+      "testo": "Kant classifica i <b>giudizi</b> in due modi. Per il contenuto: <b>analitico</b> (il predicato è già nel soggetto: «i corpi sono estesi») o <b>sintetico</b> (il predicato aggiunge qualcosa: «i corpi sono pesanti»). Per l'origine: <b>a priori</b> (indipendente dall'esperienza, necessario e universale) o <b>a posteriori</b> (dipende dall'esperienza). Gli analitici sono sempre a priori, e gli a posteriori sono sempre sintetici.",
+      "spiegazioni_alternative": [
+        "Analitico = spiega ciò che già c'è nel soggetto. Sintetico = aggiunge. A priori = senza esperienza. A posteriori = con esperienza."
+      ],
+      "esempio_svolto": [
+        "Classifica tre giudizi",
+        "«Il triangolo ha tre lati»: analitico a priori.",
+        "«Oggi piove»: sintetico a posteriori.",
+        "«7 + 5 = 12»: per Kant, sintetico a priori."
+      ],
+      "prova": {
+        "domanda": "Quale giudizio è sintetico a posteriori?",
+        "opzioni": [
+          "Un triangolo ha tre angoli",
+          "Il lago di Garda oggi è calmo",
+          "Un celibe è non sposato",
+          "Un quadrato ha quattro lati"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Dipende dall'osservazione e aggiunge qualcosa al soggetto."
+      },
+      "perche": "I giudizi analitici non ci insegnano nulla di nuovo. I sintetici a posteriori sono nuovi ma non necessari. La domanda decisiva è se esistano giudizi sintetici e insieme a priori."
+    },
+    {
+      "testo": "Esistono giudizi <b>sintetici a priori</b>? Per Kant sì: sono quelli della <b>matematica</b> (7 + 5 = 12), della <b>geometria</b> e della fisica (ogni evento ha una causa). Sono sintetici perché ampliano la conoscenza (nel concetto di 7 e di 5 non c'è già 12), e a priori perché sono necessari e universali. Spiegare come siano possibili è lo scopo della <i>Critica della ragion pura</i>.",
+      "spiegazioni_alternative": [
+        "Sintetico a priori = nuovo e necessario insieme. Esempi: matematica, geometria, causalità."
+      ],
+      "esempio_svolto": [
+        "Perché 7 + 5 = 12 è sintetico?",
+        "Nel concetto di 7 e in quello di 5 non c'è «12».",
+        "Devi sommare, cioè aggiungere unità una a una.",
+        "Eppure il risultato vale sempre e per tutti: è a priori."
+      ],
+      "prova": {
+        "domanda": "Perché «7 + 5 = 12» è sintetico secondo Kant?",
+        "opzioni": [
+          "Il concetto 12 non è contenuto nei concetti di 7 e di 5",
+          "Perché si ricava dall'osservazione di oggetti",
+          "Perché è vero solo in alcuni casi",
+          "Perché dipende dall'opinione di chi calcola"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per giungere a 12 si deve sommare: il predicato aggiunge qualcosa."
+      },
+      "perche": "Se questi giudizi non esistessero, la scienza sarebbe solo un'abitudine. Kant vuole mostrare che hanno un fondamento: le forme con cui il soggetto conosce."
+    },
+    {
+      "testo": "Kant propone la <b>rivoluzione copernicana</b> della filosofia. Copernico spiega i moti del cielo supponendo che a muoversi sia l'osservatore. Kant fa lo stesso con la conoscenza: finora si pensava che il soggetto dovesse <b>adeguarsi agli oggetti</b>; proviamo a supporre che siano gli <b>oggetti ad adeguarsi alle forme del soggetto</b>. Così si spiega perché alcune cose valgano a priori: le abbiamo messe noi nell'esperienza.",
+      "spiegazioni_alternative": [
+        "Prima: il soggetto si adegua all'oggetto. Con Kant: l'oggetto, per essere conosciuto, si adegua alle forme del soggetto."
+      ],
+      "esempio_svolto": [
+        "L'immagine degli occhiali",
+        "Se porti occhiali blu, tutto ti appare blu.",
+        "Il blu non viene dalle cose: viene dagli occhiali.",
+        "Le forme della conoscenza sono come occhiali che non si possono togliere."
+      ],
+      "prova": {
+        "domanda": "Che cosa cambia con la rivoluzione copernicana di Kant?",
+        "opzioni": [
+          "Il Sole prende il posto della Terra al centro del cosmo",
+          "Il soggetto deve imitare in tutto la natura delle cose",
+          "Gli oggetti si regolano sulle forme del soggetto",
+          "La conoscenza nasce solo dall'esperienza dei sensi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il centro non è più l'oggetto ma il soggetto con le sue forme a priori."
+      },
+      "perche": "Non significa che il mondo sia un'invenzione. Significa che possiamo conoscere le cose solo come ci appaiono, attraverso forme che appartengono al soggetto."
+    },
+    {
+      "testo": "La <i>Critica della ragion pura</i> è un <b>tribunale</b>: la ragione si mette sotto processo per capire che cosa può pretendere. Il risultato è un doppio verdetto. Dentro i limiti dell'esperienza la ragione è sovrana: la scienza è possibile. Fuori da quei limiti, per esempio su Dio e sull'anima, non può dare conoscenza. Il libro ha tre parti: <b>Estetica</b> (spazio e tempo), <b>Analitica</b> (categorie), <b>Dialettica</b> (illusioni della ragione).",
+      "spiegazioni_alternative": [
+        "Critica = tribunale della ragione. Verdetto: sì alla scienza, no alla metafisica come conoscenza."
+      ],
+      "esempio_svolto": [
+        "Il verdetto",
+        "La scienza ha il suo oggetto: i fenomeni dell'esperienza.",
+        "La metafisica pretende di conoscere Dio e l'anima: non ha oggetto.",
+        "Resta il dovere morale, di cui parla la seconda Critica."
+      ],
+      "prova": {
+        "domanda": "Qual è il verdetto della Critica della ragion pura?",
+        "opzioni": [
+          "La scienza è impossibile, la metafisica è sicura",
+          "Sono possibili entrambe senza limiti",
+          "La scienza è possibile, la metafisica non è conoscenza",
+          "Non è possibile nessuna conoscenza"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La ragione è sovrana nei limiti dell'esperienza e priva di oggetto fuori da essi."
+      },
+      "perche": "Kant non è uno scettico: salva la scienza. Non è nemmeno un dogmatico: limita la metafisica. Per questo si dice che sta a metà fra razionalismo ed empirismo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quali sono le tre domande di Kant?",
+      "opzioni": [
+        "Che cosa posso sapere, che cosa devo fare, che cosa posso sperare",
+        "Chi sono, da dove vengo, dove vado",
+        "Che cosa è giusto, che cosa è bello, che cosa è vero",
+        "Che cosa esiste, che cosa vale, che cosa dura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Che cosa posso sapere, che cosa devo fare, che cosa posso sperare",
+      "spiegazione": "Sono le domande che organizzano le tre Critiche."
+    },
+    {
+      "domanda": "In che anno uscì la prima edizione della Critica della ragion pura?",
+      "risposta_numerica": 1781,
+      "tolleranza": 0,
+      "suggerimento": "Dopo la guerra d'indipendenza americana e prima della Rivoluzione francese.",
+      "spiegazione": "1781; la seconda edizione è del 1787."
+    },
+    {
+      "domanda": "Quale giudizio è analitico a priori?",
+      "opzioni": [
+        "Questo corpo pesa due chili",
+        "Oggi fa freddo",
+        "Le piante crescono più in fretta d'estate",
+        "Tutti i corpi sono estesi"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Tutti i corpi sono estesi",
+      "spiegazione": "Il concetto di corpo include già l'estensione."
+    },
+    {
+      "domanda": "Perché i giudizi della matematica sono sintetici a priori?",
+      "opzioni": [
+        "Si ricavano dall'osservazione di molti casi",
+        "Aggiungono qualcosa al soggetto e sono necessari",
+        "Spiegano soltanto il significato delle parole",
+        "Dipendono dall'opinione degli studiosi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Aggiungono qualcosa al soggetto e sono necessari",
+      "spiegazione": "Sono nuovi e insieme necessari: per questo hanno bisogno di una spiegazione."
+    },
+    {
+      "domanda": "Quale frase descrive la rivoluzione copernicana di Kant?",
+      "opzioni": [
+        "La Terra gira intorno al Sole",
+        "Le cose sono come appaiono ai sensi",
+        "La ragione non può conoscere nulla",
+        "Gli oggetti si regolano sul soggetto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Gli oggetti si regolano sul soggetto",
+      "spiegazione": "È l'inversione dell'ordine tra soggetto e oggetto."
+    },
+    {
+      "domanda": "Che cosa afferma il verdetto della Critica?",
+      "opzioni": [
+        "La metafisica è l'unica vera scienza",
+        "Scienza legittima, metafisica non conoscenza",
+        "La scienza vale solo come abitudine",
+        "La ragione può conoscere ogni cosa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Scienza legittima, metafisica non conoscenza",
+      "spiegazione": "È il doppio esito: fondare la scienza e limitare la metafisica."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "Kant dice che tutti i giudizi della scienza sono a posteriori",
+        "Kant distingue giudizi analitici e sintetici",
+        "Kant risponde a Hume sul tema della causalità",
+        "Kant chiama «critica» l'esame dei limiti della ragione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Kant dice che tutti i giudizi della scienza sono a posteriori",
+      "spiegazione": "Per Kant la scienza contiene giudizi sintetici a priori."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi25-a",
+      "type": "completa",
+      "lez": "Z4fi25",
+      "liv": "base",
+      "titolo": "Classifica i giudizi",
+      "q": "Per ogni enunciato scegli il tipo di giudizio secondo Kant.",
+      "righe": [
+        "«Tutti i corpi sono estesi»: {{s:*analitico a priori|sintetico a priori|sintetico a posteriori}}.",
+        "«7 + 5 = 12»: {{s:analitico a priori|*sintetico a priori|sintetico a posteriori}}.",
+        "«Oggi il lago è calmo»: {{s:analitico a priori|sintetico a priori|*sintetico a posteriori}}.",
+        "«Ogni evento ha una causa»: {{s:analitico a priori|*sintetico a priori|sintetico a posteriori}}.",
+        "«Un triangolo ha tre lati»: {{s:*analitico a priori|sintetico a priori|sintetico a posteriori}}.",
+        "«L’acqua bolle a 100 gradi al livello del mare»: {{s:analitico a priori|sintetico a priori|*sintetico a posteriori}}.",
+        "«Tutti gli scapoli non sono sposati»: {{s:*analitico a priori|sintetico a priori|sintetico a posteriori}}.",
+        "«La retta è la via più breve fra due punti»: {{s:analitico a priori|*sintetico a priori|sintetico a posteriori}}."
+      ],
+      "hint": [
+        "Analitico: il predicato è già nel soggetto.",
+        "A posteriori: serve l’osservazione."
+      ],
+      "svolto": [
+        "Analitici: corpi estesi, triangolo, scapoli. Sintetici a priori: 7+5, causa, retta. Sintetici a posteriori: lago, acqua."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi25-ap",
+      "type": "aperta",
+      "lez": "Z4fi25",
+      "liv": "medio",
+      "titolo": "La rivoluzione copernicana",
+      "q": "Che cosa significa che Kant compie una «rivoluzione copernicana» in filosofia?",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa si pensava prima?",
+        "Che cosa fa Kant?",
+        "Che cosa sono le forme a priori?"
+      ],
+      "modello": "Prima di Kant si pensava che il soggetto dovesse adeguarsi all’oggetto per conoscerlo. Kant, come Copernico, inverte il punto di vista: sono gli oggetti, in quanto fenomeni, a regolarsi sulle forme a priori del soggetto, cioè spazio, tempo e categorie. Così si spiega perché la scienza abbia leggi necessarie e universali. Il prezzo è che conosciamo solo i fenomeni e non la cosa in sé.",
+      "concetti": [
+        {
+          "k": "sog",
+          "nome": "Il soggetto al centro, l’oggetto si adegua",
+          "sin": [
+            "soggetto",
+            "oggetto si adegua",
+            "si regola"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "for",
+          "nome": "Forme a priori (spazio, tempo, categorie)",
+          "sin": [
+            "forme a priori",
+            "a priori",
+            "spazio e tempo",
+            "categorie"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "fen",
+          "nome": "Conosciamo solo i fenomeni",
+          "sin": [
+            "fenomen"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "cop",
+          "nome": "Il paragone con Copernico",
+          "sin": [
+            "Copernico",
+            "copernicana",
+            "inverte"
+          ],
+          "peso": 1
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene Kant",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Gli oggetti si regolano sul soggetto."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego forme a priori e scienza"
+          ],
+          "desc": "Valuta tu."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Forme a priori, fenomeno."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

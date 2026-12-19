@@ -1,0 +1,426 @@
+{
+  "id": "Z2ch06",
+  "titolo": "Ottetto, ioni e tipi di legame",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il gas nobile elio sta da solo e galleggia nei palloncini. L'ossigeno invece non esiste come atomo isolato: ne trovi sempre due insieme. Quasi tutta la materia è fatta di atomi legati. Perché gli atomi si legano e perché in modi così diversi?",
+    "goals": [
+      "Spiegare perché gli atomi si legano con la regola dell'ottetto",
+      "Disegnare i simboli di Lewis degli elementi dei gruppi principali",
+      "Prevedere la carica dello ione dal gruppo",
+      "Classificare un legame usando la differenza di elettronegatività"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I gas nobili hanno il livello esterno completo: <b>8 elettroni</b> (l'elio 2). Sono stabili e quasi non reagiscono. Gli altri atomi, legandosi, cercano di raggiungere la stessa configurazione: è la <b>regola dell'ottetto</b>. Può farlo in due modi: <b>cedendo o acquistando</b> elettroni (si formano ioni) oppure <b>condividendoli</b> con un altro atomo. Idrogeno e litio puntano al «duetto» dell'elio.",
+      "esempio_svolto": [
+        "Perché due atomi di cloro si legano formando Cl₂?",
+        "Cl ha 7 elettroni di valenza: ne manca uno per l'ottetto.",
+        "Ogni atomo condivide un suo elettrone con l'altro.",
+        "Così ciascuno «vede» 8 elettroni intorno a sé: la molecola Cl₂ è più stabile di due atomi separati."
+      ],
+      "prova": {
+        "domanda": "Perché un atomo di fluoro tende a legarsi?",
+        "opzioni": [
+          "Per completare l'ottetto",
+          "Per perdere protoni",
+          "Perché ha troppi protoni",
+          "Perché ha troppi elettroni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il fluoro ha 7 elettroni di valenza. Con un elettrone in più completa l'ottetto."
+      },
+      "perche": "È una regola pratica, non una legge: ha eccezioni. Funziona bene per i primi tre periodi."
+    },
+    {
+      "testo": "Il <b>simbolo di Lewis</b> è il simbolo dell'elemento circondato da puntini, uno per elettrone di valenza, disposti su quattro lati. Prima un punto per lato, poi si accoppiano. Na ha 1 punto. Mg ha 2. Cl ha 7: tre coppie e un punto solo. Il punto solo è l'elettrone «spaiato» che può formare un legame. Si disegnano solo gli elettroni di valenza.",
+      "esempio_svolto": [
+        "Disegna Lewis di O (Z = 8) e di N (Z = 7).",
+        "O: 6 elettroni di valenza. Quattro lati: 2 coppie e 2 punti singoli.",
+        "N: 5 elettroni di valenza: 1 coppia e 3 punti singoli.",
+        "Il numero di punti singoli dice quanti legami l'atomo fa: O ne fa 2, N ne fa 3."
+      ],
+      "prova": {
+        "domanda": "Quanti punti singoli (non accoppiati) ha il simbolo di Lewis del cloro?",
+        "opzioni": [
+          "7",
+          "3",
+          "0",
+          "1"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Cl ha 7 elettroni: tre coppie e un punto singolo."
+      },
+      "perche": "I puntini singoli sono i posti dove si attaccano altri atomi: O due legami (H₂O), N tre (NH₃), C quattro (CH₄)."
+    },
+    {
+      "testo": "Gli <b>ioni</b> si formano per trasferimento. I metalli perdono gli elettroni di valenza e diventano cationi: gruppo 1 → <b>+1</b>, gruppo 2 → <b>+2</b>, Al (gruppo 13) → <b>+3</b>. I non metalli li acquistano e diventano anioni: gruppo 17 → <b>−1</b>, gruppo 16 → <b>−2</b>, gruppo 15 → <b>−3</b>. Il nome: «sodio» → ione sodio, «cloro» → ione cloruro, «ossigeno» → ione ossido. La carica è 8 meno il numero di elettroni di valenza, per i non metalli.",
+      "esempio_svolto": [
+        "Prevedi la carica degli ioni di Mg, S, Al, Br.",
+        "Mg: gruppo 2 → perde 2 elettroni → <b>Mg²⁺</b>.",
+        "S: gruppo 16, ne ha 6 → ne prende 2 → <b>S²⁻</b>.",
+        "Al: gruppo 13 → <b>Al³⁺</b>.",
+        "Br: gruppo 17 → <b>Br⁻</b>."
+      ],
+      "prova": {
+        "domanda": "Quale ione forma l'azoto, gruppo 15?",
+        "opzioni": [
+          "N³⁺",
+          "N³⁻",
+          "N⁻",
+          "N⁵⁻"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con 5 elettroni di valenza ne acquista 3 e arriva a 8."
+      },
+      "perche": "La carica è quella che dà la configurazione del gas nobile più vicino. Funziona per i gruppi principali; i metalli di transizione hanno spesso più cariche possibili."
+    },
+    {
+      "testo": "Per classificare un legame si guarda la <b>differenza di elettronegatività</b> ΔEN tra i due atomi. Regola indicativa: ΔEN <b>minore di 0,4</b> → covalente apolare; tra <b>0,4 e 1,8</b> → covalente polare; <b>oltre 1,8</b> → ionico. Gli elettroni condivisi si spostano verso l'atomo più elettronegativo (δ−), l'altro resta δ+. Tra due metalli c'è il <b>legame metallico</b>. I limiti non sono netti: i legami passano gradualmente dal covalente allo ionico.",
+      "spiegazioni_alternative": [
+        "Tiro alla fune: due squadre uguali, la fune sta ferma al centro. Una squadra più forte la sposta. Se è molto più forte, se la porta via del tutto."
+      ],
+      "esempio_svolto": [
+        "Classifica i legami in Cl₂, HCl e NaCl.",
+        "Cl–Cl: ΔEN = 0 → covalente apolare.",
+        "H–Cl: 3,16 − 2,20 = 0,96 → covalente <b>polare</b>.",
+        "Na–Cl: 3,16 − 0,93 = 2,23 → <b>ionico</b>."
+      ],
+      "prova": {
+        "domanda": "Che legame c'è tra H (2,20) e O (3,44)?",
+        "opzioni": [
+          "Covalente apolare",
+          "Covalente polare",
+          "Ionico",
+          "Metallico"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ΔEN = 1,24, tra 0,4 e 1,8."
+      },
+      "perche": "Atomi uguali condividono alla pari. Più la differenza cresce, più gli elettroni si spostano, fino al trasferimento completo."
+    },
+    {
+      "testo": "Riassunto: <b>covalente</b> (condivisione) tra non metalli: molecole come H₂O, CO₂, N₂, ma anche cristalli come il diamante. <b>Ionico</b> (trasferimento) tra metallo e non metallo: NaCl, MgO, CaF₂. <b>Metallico</b> tra metalli: elettroni liberi di muoversi. La posizione nella tavola basta di solito per scegliere: due non metalli → covalente; metallo + non metallo → ionico; due metalli → metallico.",
+      "esempio_svolto": [
+        "Che legame prevedi in MgO, CO₂, Cu?",
+        "MgO: metallo (gruppo 2) + non metallo (gruppo 16) → <b>ionico</b> (ΔEN = 2,13).",
+        "CO₂: due non metalli → <b>covalente polare</b> (ΔEN = 0,89).",
+        "Cu: un solo metallo → <b>metallico</b>."
+      ],
+      "prova": {
+        "domanda": "Quale composto è ionico?",
+        "opzioni": [
+          "CH₄",
+          "H₂O",
+          "Cl₂",
+          "CaF₂"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Metallo (Ca) più non metallo (F). Gli altri sono tutti fra non metalli."
+      },
+      "perche": "La tavola dice di che tipo è il legame prima ancora di fare il calcolo. Il calcolo serve per i casi di confine."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti elettroni cerca di avere nel livello esterno un atomo di fluoro per l'ottetto?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "Regola dell'ottetto.",
+      "spiegazione": "8 elettroni, come il neon."
+    },
+    {
+      "domanda": "Quale carica ha lo ione dell'alluminio?",
+      "opzioni": [
+        "3+",
+        "3−",
+        "1+",
+        "2+"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3+",
+      "spiegazione": "Gruppo 13: perde i 3 elettroni di valenza e diventa Al³⁺."
+    },
+    {
+      "domanda": "Quale carica ha lo ione dello zolfo?",
+      "opzioni": [
+        "6−",
+        "2+",
+        "2−",
+        "6+"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2−",
+      "spiegazione": "Gruppo 16: 6 elettroni di valenza, ne prende 2. S²⁻."
+    },
+    {
+      "domanda": "Differenza di elettronegatività tra O (3,44) e Mg (1,31):",
+      "risposta_numerica": 2.13,
+      "tolleranza": 0.02,
+      "suggerimento": "Sottrai.",
+      "spiegazione": "3,44 − 1,31 = 2,13: legame ionico."
+    },
+    {
+      "domanda": "Che legame c'è in N₂?",
+      "opzioni": [
+        "Covalente polare",
+        "Ionico per trasferimento",
+        "Metallico con elettroni liberi",
+        "Covalente apolare"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Covalente apolare",
+      "spiegazione": "Due atomi uguali: ΔEN = 0."
+    },
+    {
+      "domanda": "Che legame c'è tra C (2,55) e O (3,44)?",
+      "opzioni": [
+        "Ionico",
+        "Covalente apolare",
+        "Covalente polare",
+        "Metallico"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Covalente polare",
+      "spiegazione": "ΔEN = 0,89: tra 0,4 e 1,8."
+    },
+    {
+      "domanda": "Quanti punti singoli ha il simbolo di Lewis dell'azoto?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "Cinque elettroni: una coppia e il resto singoli.",
+      "spiegazione": "2 elettroni in coppia, 3 singoli."
+    },
+    {
+      "domanda": "Un composto fra un metallo del gruppo 1 e un alogeno è…",
+      "opzioni": [
+        "covalente apolare",
+        "ionico",
+        "metallico",
+        "un gas nobile"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ionico",
+      "spiegazione": "Per esempio NaCl, KBr: il metallo cede, l'alogeno acquista."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-06-b",
+      "type": "completa",
+      "lez": "Z2ch06",
+      "liv": "base",
+      "titolo": "Che legame è",
+      "min": 6,
+      "q": "Calcola ΔEN (EN: H 2,20; Na 0,93; Cl 3,16) e scegli il tipo di legame.",
+      "righe": [
+        "Cl–Cl: ΔEN = {{n:0~0,01}} → {{s:*covalente apolare|covalente polare|ionico}}.",
+        "H–Cl: ΔEN = {{n:0,96~0,02}} → {{s:covalente apolare|*covalente polare|ionico}}.",
+        "Na–Cl: ΔEN = {{n:2,23~0,02}} → {{s:covalente polare|*ionico|metallico}}."
+      ]
+    },
+    {
+      "id": "esz2ch-06-m",
+      "type": "problema",
+      "lez": "Z2ch06",
+      "liv": "medio",
+      "titolo": "Le cariche degli ioni",
+      "min": 6,
+      "q": "Scrivi la carica dello ione più probabile di ogni elemento, con il segno (per esempio +1 oppure −2).",
+      "parti": [
+        {
+          "q": "Magnesio (gruppo 2).",
+          "sol": {
+            "v": 2
+          },
+          "hint": [
+            "Perde i 2 elettroni di valenza."
+          ]
+        },
+        {
+          "q": "Zolfo (gruppo 16).",
+          "sol": {
+            "v": -2
+          },
+          "hint": [
+            "Ha 6 elettroni di valenza: ne prende 2."
+          ],
+          "errs": [
+            {
+              "v": 2,
+              "msg": "Lo zolfo è un non metallo: prende elettroni e diventa negativo."
+            }
+          ]
+        },
+        {
+          "q": "Alluminio (gruppo 13).",
+          "sol": {
+            "v": 3
+          },
+          "hint": [
+            "Tre elettroni di valenza."
+          ]
+        },
+        {
+          "q": "Bromo (gruppo 17).",
+          "sol": {
+            "v": -1
+          },
+          "hint": [
+            "Gli manca un elettrone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-06-o",
+      "type": "ordina",
+      "lez": "Z2ch06",
+      "liv": "medio",
+      "titolo": "Dal meno al più polare",
+      "q": "Ordina i legami per ΔEN crescente.",
+      "items": [
+        "Cl–Cl",
+        "C–H",
+        "O–H",
+        "Na–Cl"
+      ],
+      "nota": "ΔEN: 0; 0,35; 1,24; 2,23.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-06-v",
+      "type": "problema",
+      "lez": "Z2ch06",
+      "liv": "verifica",
+      "titolo": "Quale legame?",
+      "min": 7,
+      "q": "Per ciascuna sostanza scegli il tipo di legame prevalente.",
+      "parti": [
+        {
+          "q": "CaF₂",
+          "kind": "scelta",
+          "o": [
+            "Covalente",
+            "Ionico",
+            "Metallico"
+          ],
+          "a": 1,
+          "hint": [
+            "Metallo più non metallo."
+          ]
+        },
+        {
+          "q": "CH₄",
+          "kind": "scelta",
+          "o": [
+            "Ionico",
+            "Covalente",
+            "Metallico"
+          ],
+          "a": 1,
+          "hint": [
+            "Due non metalli."
+          ]
+        },
+        {
+          "q": "Rame (Cu)",
+          "kind": "scelta",
+          "o": [
+            "Ionico",
+            "Covalente",
+            "Metallico"
+          ],
+          "a": 2,
+          "hint": [
+            "Un solo metallo."
+          ]
+        },
+        {
+          "q": "ΔEN del legame C–O (C 2,55; O 3,44).",
+          "sol": {
+            "v": 0.89,
+            "tol": 0.02
+          },
+          "hint": [
+            "3,44 − 2,55."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-06-ap",
+      "type": "aperta",
+      "lez": "Z2ch06",
+      "liv": "medio",
+      "titolo": "Come si forma NaCl",
+      "q": "Spiega come si forma il cloruro di sodio a partire dagli atomi di sodio e di cloro.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa fa il sodio? Che cosa fa il cloro?",
+        "Che cosa tiene uniti i due ioni?"
+      ],
+      "modello": "Il sodio ha un solo elettrone di valenza e lo cede, diventando lo ione Na⁺. Il cloro ha sette elettroni di valenza e ne acquista uno, diventando lo ione Cl⁻. In questo modo entrambi raggiungono l'ottetto, con la configurazione di un gas nobile. Gli ioni di carica opposta si attraggono con una forza elettrostatica: è il legame ionico.",
+      "concetti": [
+        {
+          "k": "ced",
+          "nome": "Il sodio cede un elettrone",
+          "sin": [
+            "cede",
+            "perde",
+            "cedere"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "acq",
+          "nome": "Il cloro acquista un elettrone",
+          "sin": [
+            "acquista",
+            "prende",
+            "acquistare",
+            "guadagna"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ion",
+          "nome": "Si formano ioni Na⁺ e Cl⁻",
+          "sin": [
+            "ioni",
+            "ione",
+            "Na+",
+            "Cl-"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "ott",
+          "nome": "Ottetto, configurazione da gas nobile",
+          "sin": [
+            "ottetto",
+            "gas nobile"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "att",
+          "nome": "Attrazione elettrostatica tra cariche opposte",
+          "sin": [
+            "attraggono",
+            "attrazione",
+            "elettrostatic",
+            "cariche opposte"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

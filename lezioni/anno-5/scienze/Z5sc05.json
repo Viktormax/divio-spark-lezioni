@@ -1,0 +1,356 @@
+{
+  "id": "Z5sc05",
+  "titolo": "Ozono e inquinamento dell'aria: dal buco all'accordo di Montreal",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 1985 un gruppo britannico pubblica un dato imprevisto: sopra l'Antartide l'ozono primaverile è crollato. Nel 1987 quasi tutti i Paesi firmano un accordo per eliminare i gas responsabili. Quarant'anni dopo l'ozono si sta riprendendo: è uno dei pochi casi in cui un problema globale è stato affrontato con successo. Non va confuso con il riscaldamento globale.",
+    "goals": [
+      "Descrivere il ciclo dell'ozono stratosferico e la catalisi del cloro",
+      "Spiegare perché il buco è sull'Antartide in primavera",
+      "Distinguere ozono stratosferico e ozono troposferico",
+      "Calcolare il pH della pioggia e collegare gli inquinanti ai loro effetti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>ozono (O₃)</b> si concentra nella stratosfera, fra circa 15 e 35 km. Il ciclo di Chapman: i fotoni UV con lunghezza d'onda inferiore a circa 240 nm rompono O₂ (legame O=O: 498 kJ/mol): O₂ + UV → 2 O. Poi O + O₂ → O₃. L'ozono assorbe a sua volta l'UV (fra circa 200 e 320 nm), si rompe in O₂ + O e il ciclo continua. Il risultato: l'ozono protegge dagli UV-B e UV-C, dannosi per DNA e tessuti. La quantità si misura in <b>unità Dobson (DU)</b>: 100 DU corrispondono a uno strato di 1 mm di ozono puro a pressione e temperatura standard. Il valore normale è circa <b>300 DU</b> (3 mm).",
+      "spiegazioni_alternative": [
+        "O₂ + UV → 2 O; O + O₂ → O₃; O₃ + UV → O₂ + O. 300 DU = 3 mm.",
+        "Ozono: scudo contro gli UV dannosi."
+      ],
+      "esempio_svolto": [
+        "λ = hc/E = 6,626·10⁻³⁴ · 3,00·10⁸ / (498·10³/6,022·10²³) = 240 nm.",
+        "300 DU = 3,00 mm di ozono puro."
+      ],
+      "prova": {
+        "domanda": "Quanto vale lo spessore dello strato di ozono compresso, se la colonna è 300 DU?",
+        "opzioni": [
+          "3 cm",
+          "3 mm",
+          "0,3 mm",
+          "30 m"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "1 DU = 0,01 mm, quindi 300 DU = 3 mm."
+      },
+      "perche": "Il calcolo dell'energia: un fotone a 240 nm porta circa 498 kJ per mole di fotoni, esattamente l'energia che serve a rompere il legame O=O. Ecco perché la soglia è circa 240 nm."
+    },
+    {
+      "testo": "<b>Il buco dell'ozono.</b> Nel 1974 <b>Molina e Rowland</b> propongono che i <b>CFC</b> (clorofluorocarburi, usati in frigoriferi e bombolette) arrivino in stratosfera e rilascino cloro. Nel 1985 <b>Farman, Gardiner e Shanklin</b> (British Antarctic Survey) pubblicano la forte perdita di ozono sull'Antartide. Meccanismo: l'UV rompe il CFC e libera Cl. Poi: <b>Cl + O₃ → ClO + O₂</b> e <b>ClO + O → Cl + O₂</b>. Il Cl torna libero: è un <b>catalizzatore</b>. Netto: O₃ + O → 2 O₂. Un atomo di cloro può distruggere circa 100 000 molecole di O₃ prima di essere rimosso. Sull'Antartide, nell'inverno australe, il <b>vortice polare</b> isola l'aria e le temperature scendono sotto −78 °C: si formano nubi stratosferiche polari, su cui il cloro si attiva. Con il ritorno del Sole, a settembre-ottobre, l'ozono crolla. Si parla di «buco» quando la colonna scende sotto <b>220 DU</b>. Crutzen, Molina e Rowland ricevono il Nobel per la Chimica nel 1995.",
+      "spiegazioni_alternative": [
+        "Cl + O₃ → ClO + O₂; ClO + O → Cl + O₂. Il cloro non si consuma.",
+        "Buco: colonna sotto 220 DU. Ozono normale: 300 DU."
+      ],
+      "esempio_svolto": [
+        "100 000 molecole di O₃ per atomo di Cl: effetto di catalizzatore.",
+        "Soglia: 220/300 = 73% del valore normale."
+      ],
+      "prova": {
+        "domanda": "Perché un solo atomo di cloro può distruggere migliaia di molecole di ozono?",
+        "opzioni": [
+          "perché ogni atomo di cloro contiene molta energia nucleare",
+          "perché si divide in due atomi dopo ogni reazione",
+          "perché l'ozono si disgrega da solo in presenza di cloro",
+          "perché agisce da catalizzatore: dopo ogni ciclo torna libero"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nelle due reazioni il Cl è consumato e poi rigenerato."
+      },
+      "perche": "Il buco dell'ozono NON è la causa principale del riscaldamento globale. I due fenomeni sono distinti; hanno un legame: i CFC sono anche gas serra molto potenti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Montreal e ripresa.</b> Il <b>Protocollo di Montreal</b> (1987, in vigore dal 1989) elimina per fasi i CFC e altre sostanze che riducono l'ozono: oggi circa il <b>99,5%</b> di queste sostanze risulta eliminato (Segretariato dell'Ozono). L'Emendamento di Kigali (2016) riduce gli HFC, gas sostitutivi privi di cloro ma molto potenti come gas serra. Il valutatore scientifico (WMO/UNEP) prevede il ritorno ai valori del 1980: circa 2040 sul resto del mondo, 2045 sull'Artico, <b>circa 2066 sull'Antartide</b> (rapporto 2022); la WMO nel 2026 parla di un ritorno atteso negli anni '60 di questo secolo. I dati annuali oscillano: i buchi del 2024 e 2025 sono stati fra i più piccoli da decenni, quello del 2026 è stato invece il terzo più esteso nella serie CAMS dal 1979 (circa 27,4 milioni di km²), per effetto di un vortice polare forte e di temperature stratosferiche basse. Per la WMO ciò non inverte il recupero di lungo periodo.",
+      "spiegazioni_alternative": [
+        "Montreal 1987 → in vigore 1989 → 99,5% delle sostanze eliminate.",
+        "Ritorno al 1980: Antartide circa 2066 (rapporto 2022)."
+      ],
+      "esempio_svolto": [
+        "Dal 1987 al 2066: 79 anni per chiudere il problema.",
+        "2026: buco di 27,4 milioni di km², circa 8 volte la superficie dell'India (3,3 milioni di km²)."
+      ],
+      "prova": {
+        "domanda": "Il buco dell'ozono 2026 è stato grande. Significa che il Protocollo di Montreal ha fallito?",
+        "opzioni": [
+          "sì: se un anno è peggiore dei precedenti vuol dire che il Protocollo non funziona più",
+          "sì: perché il buco è tornato a livelli peggiori di quelli misurati nel 1980",
+          "no: perché l'estensione del buco non dipende mai dai gas emessi dalle attività umane",
+          "no: la tendenza di lungo periodo resta di recupero, e le oscillazioni annuali dipendono dal vortice polare"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il clima stratosferico di un anno può accentuare o ridurre il buco."
+      },
+      "perche": "Un solo anno non decide una tendenza, nemmeno quando è un anno brutto: ciò che conta è la serie. Vale la regola già vista nella lezione Z5sc04: un anno singolo e una tendenza rispondono a domande diverse."
+    },
+    {
+      "testo": "<b>Aria vicino al suolo.</b> <b>Smog fotochimico</b>: gli ossidi di azoto (NO₂, dal traffico) con la luce si rompono (NO₂ + luce → NO + O) e l'ossigeno atomico forma ozono (O + O₂ → O₃), a livello del suolo dannoso per i polmoni; è più alto d'estate e nelle pianure chiuse. <b>Particolato</b>: PM10 (diametro sotto 10 µm) e PM2.5 (sotto 2,5 µm), 28 volte più piccolo di un capello (circa 70 µm) e capace di penetrare in profondità nei polmoni. Le linee guida OMS 2021 indicano per PM2.5 una media annua di <b>5 µg/m³</b>; il limite europeo storico era di 25 µg/m³, e la nuova direttiva UE 2024/2881 lo porta a 10 µg/m³ dal 2030. <b>Piogge acide</b>: SO₂ + ½ O₂ + H₂O → H₂SO₄ e NO₂ → HNO₃ acidificano l'acqua. La pioggia «pulita» non è neutra: per l'equilibrio con la CO₂ (circa 420 ppm) ha pH ≈ <b>5,6</b>. Sotto questo valore si parla di pioggia acida. Pioggia di pH 4: [H⁺] 40 volte più alta di quella a pH 5,6 (10^1,6 = 40).",
+      "spiegazioni_alternative": [
+        "Smog: NO₂ + luce → NO + O; O + O₂ → O₃. Pioggia pulita pH 5,6.",
+        "PM2.5 < 2,5 µm. Linea guida OMS: 5 µg/m³ annui."
+      ],
+      "esempio_svolto": [
+        "Calcolo del pH: [CO₂] = 3,4·10⁻² · 4,2·10⁻⁴ = 1,43·10⁻⁵ M; [H⁺] = √(4,45·10⁻⁷ · 1,43·10⁻⁵) = 2,5·10⁻⁶; pH 5,6.",
+        "70/2,5 = 28."
+      ],
+      "prova": {
+        "domanda": "Perché la pioggia non inquinata ha pH circa 5,6 e non 7?",
+        "opzioni": [
+          "perché l'azoto dell'aria si trasforma ovunque in acido nitrico dopo ogni temporale",
+          "perché la CO₂ atmosferica si scioglie nell'acqua e forma acido carbonico",
+          "perché la pioggia incontra sempre grandi quantità di polveri di zolfo nell'aria",
+          "perché l'acqua distillata ha per definizione un valore di pH pari a 5,6"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻: acidifica leggermente."
+      },
+      "perche": "Gli inquinanti locali (PM, NOx, SO₂) e i gas serra (CO₂, CH₄) hanno spesso la stessa origine (combustione) ma effetti diversi, per durata e per scala: un'ora o una settimana contro decenni o secoli."
+    },
+    {
+      "testo": "<b>Collegamenti per il colloquio.</b> <b>Fisica</b>: la legge di Stefan-Boltzmann e il corpo nero (radiazione termica) spiegano la temperatura di equilibrio. <b>Matematica</b>: logaritmo del forzante, esponenziali della crescita delle emissioni. <b>Chimica</b>: equilibri CO₂/acido carbonico, pH, catalisi del cloro. <b>Storia</b>: rivoluzione industriale e uso del carbone; conferenze di Rio (1992), Kyoto (1997), Parigi (2015). <b>Filosofia</b>: Hans Jonas, <i>Il principio responsabilità</i> (1979), propone un'etica rivolta alle generazioni future. <b>Educazione civica</b>: dal 2022 l'art. 9 della Costituzione tutela l'ambiente, la biodiversità e gli ecosistemi «anche nell'interesse delle future generazioni». <b>Letteratura</b>: Leopardi, <i>Dialogo della Natura e di un Islandese</i> (1824); Rachel Carson, <i>Silent Spring</i> (1962, inglese). <b>Arte</b>: i cieli dai colori accesi di certi dipinti dell'Ottocento sono stati collegati, in modo discusso, alle eruzioni (l'«anno senza estate», 1816, dopo il Tambora del 1815).",
+      "spiegazioni_alternative": [
+        "Fisica: Stefan-Boltzmann. Chimica: pH e catalisi. Storia: Rio, Kyoto, Parigi.",
+        "Filosofia: Jonas. Cost.: art. 9 (2022). Inglese: Carson."
+      ],
+      "esempio_svolto": [
+        "Domanda possibile: «Come si calcola la temperatura di equilibrio di un pianeta?» (Fisica 5 + Scienze).",
+        "Domanda possibile: «Perché l'ozono si sta riprendendo?» (Chimica + Storia)."
+      ],
+      "prova": {
+        "domanda": "Quale autore propone un'etica della responsabilità verso le generazioni future, utile per discutere di clima?",
+        "opzioni": [
+          "Giacomo Leopardi",
+          "Karl Popper",
+          "Hans Jonas",
+          "Ludwig Wittgenstein"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Jonas, Il principio responsabilità (1979)."
+      },
+      "perche": "Per il colloquio non serve ricordare tutti i numeri: serve saper collegare un dato a una disciplina e dire da dove viene (ad esempio: «il forzante CO₂ è logaritmico, vedi Matematica e Fisica»)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In quale strato dell'atmosfera si trova la maggior parte dell'ozono che ci protegge dagli UV?",
+      "opzioni": [
+        "la stratosfera",
+        "la troposfera",
+        "la termosfera",
+        "la mesosfera"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la stratosfera",
+      "spiegazione": "Lo strato di ozono sta fra circa 15 e 35 km, in stratosfera."
+    },
+    {
+      "domanda": "Una colonna d'ozono vale 150 DU. Qual è lo spessore dello strato compresso, in mm?",
+      "risposta_numerica": 1.5,
+      "tolleranza": 0.1,
+      "suggerimento": "100 DU = 1 mm.",
+      "spiegazione": "150/100 = 1,5 mm."
+    },
+    {
+      "domanda": "Quale coppia di reazioni descrive la catalisi del cloro?",
+      "opzioni": [
+        "Cl + O₂ → ClO₂ e ClO₂ → Cl + O₂ senza coinvolgere l'ozono",
+        "Cl + O₃ → ClO + O₂ e ClO + O → Cl + O₂",
+        "O₃ + CO₂ → O₂ + CO₃ e CO₃ → CO₂ + O",
+        "Cl₂ + O₂ → 2 ClO e 2 ClO → Cl₂ + O₂"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Cl + O₃ → ClO + O₂ e ClO + O → Cl + O₂",
+      "spiegazione": "Il cloro viene consumato nella prima e rigenerato nella seconda: catalizzatore."
+    },
+    {
+      "domanda": "Perché il buco dell'ozono più marcato si forma sopra l'Antartide?",
+      "opzioni": [
+        "perché i CFC si usano soprattutto in Antartide",
+        "perché l'Antartide è la zona del pianeta con meno vapore acqueo",
+        "perché il Sole è sempre assente in primavera",
+        "perché il vortice polare isola l'aria e le nubi polari fredde attivano il cloro"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "perché il vortice polare isola l'aria e le nubi polari fredde attivano il cloro",
+      "spiegazione": "Inverno freddo, vortice stabile, nubi stratosferiche polari: all'arrivo del Sole il cloro attivo distrugge l'ozono."
+    },
+    {
+      "domanda": "Che relazione c'è fra buco dell'ozono e riscaldamento globale?",
+      "opzioni": [
+        "sono fenomeni distinti: il primo riguarda l'UV, il secondo il bilancio di infrarosso",
+        "il buco dell'ozono è la causa principale del riscaldamento globale",
+        "il riscaldamento globale è la causa principale del buco",
+        "sono lo stesso fenomeno con due nomi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sono fenomeni distinti: il primo riguarda l'UV, il secondo il bilancio di infrarosso",
+      "spiegazione": "L'ozono assorbe UV; l'effetto serra riguarda l'infrarosso. Il legame è marginale (CFC sono anche gas serra)."
+    },
+    {
+      "domanda": "Quante volte è più alta la concentrazione di ioni H⁺ in una pioggia a pH 4,6 rispetto a una a pH 5,6?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.5,
+      "suggerimento": "Differenza di 1 unità di pH.",
+      "spiegazione": "Una unità di pH = fattore 10."
+    },
+    {
+      "domanda": "Perché la pioggia «pulita» ha un pH circa 5,6?",
+      "opzioni": [
+        "perché contiene sempre tracce di acido solforico",
+        "perché l'ossigeno la rende leggermente acida",
+        "perché la CO₂ atmosferica si scioglie e forma acido carbonico",
+        "perché la pioggia è formata da acqua distillata"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "perché la CO₂ atmosferica si scioglie e forma acido carbonico",
+      "spiegazione": "L'equilibrio con CO₂ a circa 420 ppm dà pH ≈ 5,6."
+    },
+    {
+      "domanda": "Quale «aggancio» scegli per collegare questo modulo a Filosofia in un colloquio?",
+      "opzioni": [
+        "Hegel e la Fenomenologia dello spirito come storia della coscienza",
+        "Cartesio e il cogito come fondamento della certezza del soggetto",
+        "Hans Jonas e l'etica della responsabilità verso le generazioni future",
+        "Schopenhauer e la volontà di vivere come forza cieca del mondo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Hans Jonas e l'etica della responsabilità verso le generazioni future",
+      "spiegazione": "Jonas costruisce un'etica per le conseguenze a lungo termine della tecnica."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-05a",
+      "type": "problema",
+      "lez": "Z5sc05",
+      "liv": "base",
+      "titolo": "Ozono: unità Dobson e UV",
+      "q": "Lo strato di ozono si misura in unità Dobson (DU): 100 DU corrispondono a 1 mm di ozono puro a 0 °C e 1 atm. Per rompere O₂ servono 498 kJ/mol. Costanti: h = 6,626·10⁻³⁴ J·s, c = 3,00·10⁸ m/s, N_A = 6,022·10²³.",
+      "dati": [
+        "100 DU = 1 mm",
+        "E(O₂) = 498 kJ/mol"
+      ],
+      "parti": [
+        {
+          "q": "Spessore in mm di uno strato di 300 DU.",
+          "sol": {
+            "v": 3,
+            "tol": 0.05
+          },
+          "hint": [
+            "300 ÷ 100."
+          ],
+          "svolto": [
+            "300 DU = 3 mm."
+          ]
+        },
+        {
+          "q": "La «soglia del buco» è 220 DU. Rispetto a 300 DU è il (%):",
+          "sol": {
+            "v": 73.3,
+            "tol": 0.3
+          },
+          "hint": [
+            "220 ÷ 300 · 100."
+          ],
+          "svolto": [
+            "220 ÷ 300 = 0,733: 73,3%."
+          ]
+        },
+        {
+          "q": "Lunghezza d'onda massima (nm) in grado di rompere O₂ (λ = hc/E con E per molecola).",
+          "sol": {
+            "v": 240,
+            "tol": 2
+          },
+          "hint": [
+            "E = 498 000 ÷ 6,022·10²³ = 8,27·10⁻¹⁹ J."
+          ],
+          "svolto": [
+            "λ = 6,626·10⁻³⁴ · 3·10⁸ ÷ 8,27·10⁻¹⁹ = 2,40·10⁻⁷ m = 240 nm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-05b",
+      "type": "ordina",
+      "lez": "Z5sc05",
+      "liv": "medio",
+      "titolo": "Come un atomo di cloro distrugge l'ozono",
+      "q": "Ordina i passaggi del ciclo catalitico semplificato.",
+      "items": [
+        "La radiazione UV spezza un CFC in alta quota e libera un atomo di cloro",
+        "Il cloro reagisce con una molecola di ozono: si formano ClO e O₂",
+        "Il ClO reagisce con un atomo di ossigeno: si formano O₂ e un nuovo atomo di Cl",
+        "L'atomo di Cl è di nuovo libero e può distruggere un'altra molecola di ozono"
+      ],
+      "nota": "Il cloro non viene consumato: è un catalizzatore. Un solo atomo può distruggere decine di migliaia di molecole di ozono."
+    },
+    {
+      "id": "esz5sc-05c",
+      "type": "problema",
+      "lez": "Z5sc05",
+      "liv": "verifica",
+      "titolo": "Perché la pioggia pura è già acida",
+      "q": "L'acqua di pioggia pura è in equilibrio con la CO₂ atmosferica a 420 ppm = 4,2·10⁻⁴ atm. Costante di Henry per la CO₂: 3,4·10⁻² mol/(L·atm). Prima costante di acidità dell'acido carbonico: K₁ = 4,45·10⁻⁷.",
+      "dati": [
+        "kH = 3,4·10⁻² M/atm",
+        "K₁ = 4,45·10⁻⁷",
+        "[H⁺] = √(K₁ · [CO₂])"
+      ],
+      "parti": [
+        {
+          "q": "Concentrazione di CO₂ disciolta, in unità di 10⁻⁵ mol/L.",
+          "sol": {
+            "v": 1.43,
+            "tol": 0.02
+          },
+          "hint": [
+            "3,4·10⁻² · 4,2·10⁻⁴."
+          ],
+          "svolto": [
+            "3,4·10⁻² · 4,2·10⁻⁴ = 1,43·10⁻⁵ M."
+          ]
+        },
+        {
+          "q": "[H⁺] in unità di 10⁻⁶ mol/L.",
+          "sol": {
+            "v": 2.52,
+            "tol": 0.03
+          },
+          "hint": [
+            "√(4,45·10⁻⁷ · 1,43·10⁻⁵)."
+          ],
+          "svolto": [
+            "√(6,36·10⁻¹²) = 2,52·10⁻⁶ M."
+          ]
+        },
+        {
+          "q": "pH (due decimali).",
+          "sol": {
+            "v": 5.6,
+            "tol": 0.02
+          },
+          "hint": [
+            "−log₁₀(2,52·10⁻⁶)."
+          ],
+          "svolto": [
+            "pH = 5,60."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Le «piogge acide» in senso stretto hanno pH…",
+          "o": [
+            "inferiore a circa 5,0-5,6 per presenza di SO₂ e NOₓ",
+            "uguale a 7",
+            "superiore a 8",
+            "uguale a 14"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

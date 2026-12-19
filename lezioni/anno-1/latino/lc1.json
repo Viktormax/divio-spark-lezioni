@@ -1,0 +1,162 @@
+{
+  "id": "lc1",
+  "titolo": "Complementi di luogo",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Dove? Verso dove? Da dove? Per dove? In latino quattro domande diverse, con preposizioni e casi specifici. E per le città c'è una regola a parte.",
+    "goals": [
+      "Distinguere stato, moto a, moto da, moto per",
+      "Usare le preposizioni e i casi",
+      "Applicare le regole delle città",
+      "Tradurre frasi di luogo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Complementi di luogo</b>: <b>stato in luogo</b> (dove?): <b>in + ablativo</b>: <i>in villa</i>. <b>Moto a luogo</b> (verso dove?): <b>in / ad + accusativo</b>: <i>in villam, ad urbem</i>. <b>Moto da luogo</b> (da dove?): <b>ex / de / ab + ablativo</b>: <i>ex villa, ab urbe</i>. <b>Moto per luogo</b> (per dove?): <b>per + accusativo</b>: <i>per silvam</i>. Nota: <b>in</b> con l'accusativo = \"verso\"; con l'ablativo = \"in\".",
+      "spiegazioni_alternative": [
+        "Domanda \"dove?\" → in + abl.; \"verso dove?\" → in/ad + acc.; \"da dove?\" → ex/ab/de + abl.; \"per dove?\" → per + acc."
+      ],
+      "esempio_svolto": [
+        "<b>Pueri in horto ludunt.</b> I ragazzi giocano nel giardino.",
+        "<b>Nautae ad insulam navigant.</b> I marinai navigano verso l'isola.",
+        "<b>Agricola ex agro venit.</b> Il contadino viene dal campo.",
+        "<b>Per silvam ambulamus.</b> Camminiamo attraverso il bosco."
+      ],
+      "prova": {
+        "domanda": "\"In silvam\" risponde a…",
+        "opzioni": [
+          "verso dove?",
+          "dove?",
+          "da dove?",
+          "per dove?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "in + acc."
+      },
+      "perche": "La distinzione tra stato e moto è chiara in latino: la stessa preposizione \"in\" cambia caso (e significato) secondo la domanda. È un criterio molto più sistematico dell'italiano."
+    },
+    {
+      "testo": "<b>Nomi di città e piccole isole</b>. <b>Stato in luogo</b>: <b>locativo</b> (senza preposizione): per la 1ª e 2ª declinazione singolare ha forma uguale al genitivo (<b>Romae</b> a Roma, <b>Corinthi</b> a Corinto), per il plurale uguale all'ablativo (<b>Athenis</b> ad Atene, <b>Cumis</b> a Cuma). <b>Moto a luogo</b>: solo accusativo senza preposizione (<b>Romam</b> a Roma, <b>Athenas</b> ad Atene). <b>Moto da luogo</b>: solo ablativo senza preposizione (<b>Roma</b>, <b>Athenis</b>). <b>Moto per luogo</b>: anche con le città si usa la preposizione: <b>per Romam</b>. Anche <b>domus</b> (casa) e <b>rus</b> (campagna) seguono la regola: <b>domi</b> (a casa), <b>domum</b> (a casa, verso), <b>domo</b> (da casa); <b>ruri</b>, <b>rus</b>, <b>rure</b>.",
+      "spiegazioni_alternative": [
+        "Tre forme per Roma: Romae (a Roma), Romam (verso Roma), Roma (da Roma). Per le città di 3ª declinazione il locativo è in -i o -e (Carthagini / Carthagine)."
+      ],
+      "esempio_svolto": [
+        "<b>Romae vivimus.</b> Viviamo a Roma.",
+        "<b>Cras Romam ibimus.</b> Domani andremo a Roma. (ibimus = futuro di eo)",
+        "<b>Athenis venit.</b> Viene da Atene."
+      ],
+      "prova": {
+        "domanda": "\"A Roma\" (stato in luogo):",
+        "opzioni": [
+          "Romae",
+          "Romam",
+          "Roma",
+          "in Roma"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Locativo."
+      },
+      "perche": "Il locativo è un caso più antico: sopravvive in poche forme fisse. Per questo è facile da dimenticare, ma \"Romae\" (a Roma) si trova continuamente."
+    },
+    {
+      "testo": "<b>Applicazioni</b>. <b>Nauta in navi est.</b> Il marinaio è nella nave. <b>Milites in urbem intrant.</b> I soldati entrano in città. <b>Pueri ex schola in forum currunt.</b> I ragazzi dalla scuola corrono verso il foro. <b>Domi manemus.</b> Restiamo a casa. <b>Ex Italia ad Graeciam navigas.</b> Navighi dall'Italia verso la Grecia. Attenzione: <b>in</b> + acc. può anche voler dire \"contro\" o \"per\" (<b>in hostes</b>, contro i nemici). Per i nomi di paesi e regioni (Italia, Graecia) si usano le preposizioni.",
+      "spiegazioni_alternative": [
+        "Tabella: dove? in+abl. (città: locativo) / verso dove? ad, in+acc. (città: acc.) / da dove? ab, ex, de+abl. (città: abl.) / per dove? per+acc."
+      ],
+      "esempio_svolto": [
+        "<b>Ad urbem veniunt, ex urbe fugiunt.</b> Vengono verso la città, fuggono dalla città."
+      ],
+      "prova": {
+        "domanda": "\"Athenis\" come complemento di luogo può essere…",
+        "opzioni": [
+          "stato in luogo o moto da luogo",
+          "solo moto a luogo",
+          "solo moto per luogo",
+          "un nominativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Locativo e abl. plurali coincidono."
+      },
+      "perche": "Le regole sono nette perché in latino la scelta del caso dipende dall'idea di luogo (fermo, in movimento). Una volta imparate si applicano sempre."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Da Roma\" (moto da luogo, città):",
+      "opzioni": [
+        "Roma",
+        "Romam",
+        "Romae",
+        "ab Romae"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Roma",
+      "spiegazione": "Ablativo."
+    },
+    {
+      "domanda": "\"Verso la selva\":",
+      "opzioni": [
+        "in silvam",
+        "in silva",
+        "ex silva",
+        "per silva"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in silvam",
+      "spiegazione": "in + acc."
+    },
+    {
+      "domanda": "\"Nell'isola\":",
+      "opzioni": [
+        "in insula",
+        "in insulam",
+        "ad insulam",
+        "ex insula"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in insula",
+      "spiegazione": "in + abl."
+    },
+    {
+      "domanda": "\"A casa\" (stato):",
+      "opzioni": [
+        "domi",
+        "domum",
+        "domo",
+        "in domo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "domi",
+      "spiegazione": "Locativo."
+    },
+    {
+      "domanda": "\"Per la via\" (moto per luogo):",
+      "opzioni": [
+        "per viam",
+        "per via",
+        "in via",
+        "in viam"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "per viam",
+      "spiegazione": "per + acc."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esl1-lc1-a",
+      "type": "completa",
+      "lez": "lc1",
+      "liv": "medio",
+      "titolo": "Complementi di luogo",
+      "q": "Scegli il complemento di luogo.",
+      "righe": [
+        "Romae vivo → {{s:*stato in luogo|moto a luogo|moto da luogo}}",
+        "ad insulam navigant → {{s:stato in luogo|*moto a luogo|moto da luogo}}",
+        "ex urbe veniunt → {{s:stato in luogo|moto a luogo|*moto da luogo}}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "id": "Z4m10",
+  "titolo": "Trigonometria applicata: rilievi, navigazione, forze",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Come si misura l'altezza di una torre senza salirci e senza raggiungere la sua base? Servono un goniometro, un metro e due posizioni sul prato.",
+    "goals": [
+      "Usare angoli di elevazione e depressione",
+      "Misurare un'altezza da due punti di osservazione",
+      "Leggere rotte e rilevamenti rispetto al nord",
+      "Scomporre forze con seno e coseno",
+      "Riconoscere il caso ambiguo nei problemi reali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>angolo di elevazione</b> è l'angolo tra l'orizzontale e la visuale verso un punto <b>più in alto</b>. L'<b>angolo di depressione</b> è quello verso un punto <b>più in basso</b>. Il riferimento è sempre l'orizzontale. Nel triangolo rettangolo che ne nasce: <b>h = d·tan α</b>, con d la distanza orizzontale.",
+      "esempio_svolto": [
+        "Distanza 50 m dalla torre, elevazione 32°, occhi a 1,6 m dal suolo.",
+        "Parte sopra gli occhi: 50·tan 32° = 50·0,6249 ≈ 31,24 m.",
+        "Altezza della torre: 31,24 + 1,6 = <b>32,84 m</b>.",
+        "Faro alto 40 m: una barca si vede con depressione di 5°. Distanza = 40/tan 5° ≈ <b>457,2 m</b>."
+      ],
+      "prova": {
+        "domanda": "Dalla cima di una scogliera una barca si vede con depressione di 20°. Dalla barca la cima si vede con elevazione di…",
+        "opzioni": [
+          "70°",
+          "20°",
+          "160°",
+          "40°"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono angoli alterni interni tra due orizzontali parallele: uguali."
+      },
+      "perche": "Chi sta in alto e guarda giù con angolo α e chi sta in basso e guarda su vede la stessa retta: i due angoli sono uguali perché alterni interni tra due orizzontali parallele."
+    },
+    {
+      "testo": "Se la base della torre è irraggiungibile si misura da due punti A e B, sulla stessa retta con la base, a distanza <b>d</b>. Elevazioni: α da A (più lontano) e β da B. Allora <b>h = d / (1/tan α − 1/tan β)</b>. Con i seni: nel triangolo ABT l'angolo in T è β − α, BT = d·sin α / sin(β − α) e h = BT·sin β.",
+      "esempio_svolto": [
+        "Da A la cima si vede con elevazione 30°. Avvicinandosi di 40 m (punto B) l'elevazione è 45°.",
+        "h = 40/(1/tan 30° − 1/tan 45°) = 40/(√3 − 1) = 20(√3 + 1) ≈ <b>54,64 m</b>.",
+        "Con i seni: angolo in T = 45° − 30° = 15°; BT = 40·sin 30°/sin 15° ≈ 77,27 m; h = 77,27·sin 45° ≈ 54,64 m ✓."
+      ],
+      "prova": {
+        "domanda": "Con α = 30°, β = 45° e d = 40 m, quanto misura l'angolo in T nel triangolo ABT?",
+        "opzioni": [
+          "15°",
+          "75°",
+          "45°",
+          "30°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "β è angolo esterno in B: β = α + angolo in T, quindi 45° − 30° = 15°."
+      },
+      "perche": "Sia x la distanza di B dalla base: h = x·tan β = (x + d)·tan α. Si ricava x e poi h. L'angolo in T è β − α perché β è angolo esterno del triangolo ABT."
+    },
+    {
+      "testo": "In navigazione la direzione si misura in gradi <b>da nord, in senso orario</b>: nord 000°, est 090°, sud 180°, ovest 270°. Uno spostamento d con rotta θ ha componenti <b>E = d·sin θ</b> (verso est) e <b>N = d·cos θ</b> (verso nord). È l'opposto dell'angolo matematico, che parte dall'asse x.",
+      "esempio_svolto": [
+        "Una nave parte dal porto: 20 km con rotta 040°, poi 15 km con rotta 110°. Distanza dal porto e rilevamento?",
+        "Primo tratto: E = 20·sin 40° = 12,86; N = 20·cos 40° = 15,32.",
+        "Secondo tratto: E = 15·sin 110° = 14,10; N = 15·cos 110° = −5,13.",
+        "Totale: E = 26,95; N = 10,19. Distanza = √(26,95² + 10,19²) ≈ <b>28,81 km</b>.",
+        "Rilevamento = arctan(26,95/10,19) ≈ <b>069°</b>.",
+        "Controllo con il coseno: l'angolo tra i due tratti è 180° − 70° = 110°, d² = 20² + 15² − 2·20·15·cos 110°, d = 28,81 km ✓."
+      ],
+      "prova": {
+        "domanda": "Una nave segue la rotta 150°. Va verso…",
+        "opzioni": [
+          "nord-est",
+          "sud-ovest",
+          "sud-est",
+          "nord-ovest"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "150° sta tra est (090°) e sud (180°): sud-est."
+      },
+      "perche": "Nel piano cartesiano l'angolo parte dall'est e gira in senso antiorario; sul compasso parte dal nord e gira in senso orario. Per questo seno e coseno si scambiano."
+    },
+    {
+      "testo": "Una forza o una velocità si <b>scompone</b> in due componenti perpendicolari. Se forma l'angolo α con la direzione scelta: componente lungo = <b>F·cos α</b>, componente perpendicolare = <b>F·sin α</b>. Sul piano inclinato di angolo α un peso P ha componente <b>parallela P·sin α</b> e <b>perpendicolare P·cos α</b>. Nella figura l'ipotenusa è F e i cateti sono le componenti.",
+      "esempio_svolto": [
+        "Un carrello è tirato con una forza di 80 N inclinata di 30° sopra l'orizzontale.",
+        "Componente orizzontale: 80·cos 30° ≈ <b>69,28 N</b>.",
+        "Componente verticale: 80·sin 30° = <b>40 N</b>.",
+        "Cassa di 500 N su una rampa a 20°: lungo la rampa 500·sin 20° ≈ <b>171,0 N</b>; perpendicolare 500·cos 20° ≈ <b>469,8 N</b>.",
+        "Controllo: √(171,0² + 469,8²) = 500 ✓."
+      ],
+      "prova": {
+        "domanda": "Un peso di 100 N sta su una rampa inclinata di 30°. Componente lungo la rampa?",
+        "opzioni": [
+          "50 N",
+          "86,6 N",
+          "100 N",
+          "30 N"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "100·sin 30° = 50 N. La componente 86,6 N è quella perpendicolare."
+      },
+      "perche": "L'angolo del piano è lo stesso angolo tra il peso (verticale) e la perpendicolare al piano. Se α = 0 il peso non spinge lungo il piano, se α = 90° spinge con tutto il suo valore.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con due lati e l'angolo opposto a uno di essi (caso <b>LLA</b>) il teorema dei seni può dare <b>due triangoli</b>, perché sin β = sin(180° − β). Con angolo noto A, lato opposto a e altro lato b: se <b>a ≥ b</b> la soluzione è una; se <b>b·sin A &lt; a &lt; b</b> sono due; se a = b·sin A è una (triangolo rettangolo); se a &lt; b·sin A nessuna.",
+      "esempio_svolto": [
+        "Un radar R ha portata 5 km. Una nave parte da N, a 8 km dal radar; la rotta forma 30° con la direzione N→R. Entra nella zona coperta?",
+        "Distanza minima dalla rotta: 8·sin 30° = 4 km &lt; 5 km: sì.",
+        "Triangolo RNP con RN = 8, RP = 5, angolo in N = 30°: sin(P) = 8·sin 30°/5 = 0,8.",
+        "P può valere 53,13° oppure 126,87°: due triangoli, due punti sulla rotta.",
+        "Percorso da N: x = 8·cos 30° ∓ 3, cioè <b>3,93 km</b> (entra) e <b>9,93 km</b> (esce).",
+        "Controllo con il coseno: 25 = 64 + x² − 16x·cos 30°, quindi x² − 13,86x + 39 = 0."
+      ],
+      "prova": {
+        "domanda": "Radar con portata 3 km, nave a 8 km con la stessa rotta a 30°. Che cosa succede?",
+        "opzioni": [
+          "La rotta resta a più di 3 km",
+          "Entra in un solo punto",
+          "Entra in due punti",
+          "Tocca il limite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La distanza minima è 8·sin 30° = 4 km, maggiore di 3 km: non entra mai."
+      },
+      "perche": "Il lato a è come un compasso: da un vertice taglia in due punti il lato opposto all'angolo A se è abbastanza lungo (più dell'altezza b·sin A) ma non troppo (meno di b)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Distanza orizzontale 50 m, elevazione 32°, occhi a 1,6 m. Altezza della torre in metri.",
+      "risposta_numerica": 32.84,
+      "tolleranza": 0.05,
+      "suggerimento": "h = d·tan α più l'altezza degli occhi.",
+      "spiegazione": "50·tan 32° = 31,24; più 1,6 fa 32,84."
+    },
+    {
+      "domanda": "Uno studente calcola la distanza da un faro alto 40 m (depressione 5°) come 40·tan 5° ≈ 3,5 m. Che cosa non torna?",
+      "opzioni": [
+        "Serve 40/tan 5°, non 40·tan 5°",
+        "Serve 40·sin 5°, perché la visuale è obliqua",
+        "Serve 40·cos 5°, perché la distanza è orizzontale",
+        "Va sommata la depressione a 90° prima del calcolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Serve 40/tan 5°, non 40·tan 5°",
+      "spiegazione": "Il faro è alto 40 m e la barca è lontana: l'altezza è il cateto opposto, la distanza l'adiacente, quindi d = h/tan α ≈ 457 m."
+    },
+    {
+      "domanda": "Torre vista da A con elevazione 30° e, dopo 40 m verso di essa, con elevazione 45°. Altezza in metri.",
+      "risposta_numerica": 54.64,
+      "tolleranza": 0.05,
+      "suggerimento": "h = d/(1/tan α − 1/tan β).",
+      "spiegazione": "40/(√3 − 1) = 54,64."
+    },
+    {
+      "domanda": "Il rilevamento 225° indica la direzione…",
+      "opzioni": [
+        "nord-ovest",
+        "sud-ovest",
+        "sud-est",
+        "nord-est"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "sud-ovest",
+      "spiegazione": "225° = 180° + 45°: a metà tra sud (180°) e ovest (270°)."
+    },
+    {
+      "domanda": "Nave: 20 km con rotta 040°, poi 15 km con rotta 110°. Distanza dal porto in km.",
+      "risposta_numerica": 28.81,
+      "tolleranza": 0.03,
+      "suggerimento": "Teorema del coseno con angolo 110° tra i due tratti, oppure somma delle componenti.",
+      "spiegazione": "d = √(20² + 15² + 600·0,342) ≈ 28,81."
+    },
+    {
+      "domanda": "Per la stessa nave, rilevamento del porto verso la nave in gradi (da nord).",
+      "risposta_numerica": 69.3,
+      "tolleranza": 0.5,
+      "suggerimento": "arctan(E/N) con E = 26,95 e N = 10,19.",
+      "spiegazione": "arctan(26,95/10,19) ≈ 69,3°."
+    },
+    {
+      "domanda": "Cassa di 500 N su una rampa a 20°. Componente lungo la rampa in newton.",
+      "risposta_numerica": 171,
+      "tolleranza": 0.2,
+      "suggerimento": "P·sin α.",
+      "spiegazione": "500·sin 20° ≈ 171,0 N."
+    },
+    {
+      "domanda": "Sono noti A = 30°, a = 6 (opposto ad A) e b = 10. Quanti triangoli esistono?",
+      "opzioni": [
+        "Uno",
+        "Nessuno",
+        "Infiniti",
+        "Due"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Due",
+      "spiegazione": "b·sin A = 5 < a = 6 < b = 10: due soluzioni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m2-10a",
+      "type": "problema",
+      "lez": "Z4m10",
+      "mod": "tq",
+      "liv": "base",
+      "titolo": "Campanile e faro",
+      "min": 6,
+      "q": "Da un punto a 60 m dalla base di un campanile la cima si vede con elevazione di 35°. Gli occhi sono a 1,5 m dal suolo.",
+      "dati": [
+        "d = 60 m",
+        "α = 35°"
+      ],
+      "parti": [
+        {
+          "q": "Quanto è alta la cima rispetto agli occhi? (due decimali)",
+          "sol": {
+            "v": 42.01,
+            "u": "m",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Hai la distanza (cateto adiacente) e vuoi il cateto opposto: tangente."
+          ],
+          "errs": [
+            {
+              "v": 34.41,
+              "msg": "Hai usato il seno: con i due cateti serve la tangente."
+            }
+          ],
+          "svolto": [
+            "h = 60·tan 35° = 60·0,7002 ≈ 42,01 m."
+          ]
+        },
+        {
+          "q": "Qual è l’altezza del campanile?",
+          "sol": {
+            "v": 43.51,
+            "u": "m",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Aggiungi l’altezza degli occhi."
+          ],
+          "errs": [
+            {
+              "v": 42.01,
+              "msg": "Manca l’altezza degli occhi (1,5 m)."
+            }
+          ],
+          "svolto": [
+            "42,01 + 1,5 = 43,51 m."
+          ]
+        },
+        {
+          "q": "Dalla cima di un faro alto 50 m una barca si vede con depressione di 4°. A che distanza orizzontale è la barca?",
+          "sol": {
+            "v": 715.1,
+            "u": "m",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "L’altezza è il cateto opposto: la distanza è h/tan α."
+          ],
+          "errs": [
+            {
+              "v": 3.5,
+              "msg": "Hai moltiplicato 50 per tan 4°: la distanza è maggiore di 50 m, quindi si divide."
+            }
+          ],
+          "svolto": [
+            "d = 50/tan 4° = 50/0,06993 ≈ 715,1 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-10b",
+      "type": "ordina",
+      "lez": "Z4m10",
+      "mod": "tq",
+      "liv": "medio",
+      "titolo": "Torre con base irraggiungibile",
+      "q": "Ordina i passaggi per misurare l’altezza di una torre da due punti A e B allineati con la base.",
+      "items": [
+        "Misura la distanza d tra A e B, allineati con la base.",
+        "Misura gli angoli di elevazione α da A e β da B.",
+        "Nel triangolo ABT calcola l’angolo in T: β − α.",
+        "Con il teorema dei seni ricava BT = d·sin α / sin(β − α).",
+        "Nel triangolo rettangolo con la base ricava h = BT·sin β.",
+        "Aggiungi l’altezza degli occhi dell’osservatore."
+      ],
+      "nota": "Il teorema dei seni serve nel triangolo ABT, che non è rettangolo; la tangente o il seno chiudono il calcolo nel triangolo rettangolo."
+    },
+    {
+      "id": "esz4m2-10c",
+      "type": "problema",
+      "lez": "Z4m10",
+      "mod": "tq",
+      "liv": "verifica",
+      "titolo": "Rotta di un’imbarcazione",
+      "min": 10,
+      "q": "Un’imbarcazione parte dal porto: 12 km con rotta 060°, poi 9 km con rotta 150°. Le rotte si misurano da nord in senso orario.",
+      "dati": [
+        "1° tratto: 12 km, 060°",
+        "2° tratto: 9 km, 150°"
+      ],
+      "parti": [
+        {
+          "kind": "vettore",
+          "q": "Scrivi lo spostamento totale come (E; N), in km, con due decimali.",
+          "sol": {
+            "v": [
+              14.89,
+              -1.79
+            ],
+            "tol": 0.03
+          },
+          "hint": [
+            "E = d·sin θ verso est, N = d·cos θ verso nord, per ogni tratto."
+          ],
+          "nota": "Scrivi (E; N).",
+          "svolto": [
+            "1° tratto: E = 12·sin 60° = 10,39; N = 12·cos 60° = 6.",
+            "2° tratto: E = 9·sin 150° = 4,5; N = 9·cos 150° = −7,79.",
+            "Totale (14,89; −1,79)."
+          ]
+        },
+        {
+          "q": "Distanza dal porto.",
+          "sol": {
+            "v": 15,
+            "u": "km",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Teorema di Pitagora sulle componenti, oppure osserva l’angolo tra i due tratti."
+          ],
+          "svolto": [
+            "√(14,89² + 1,79²) ≈ 15 km.",
+            "Controllo: i tratti formano un angolo retto (150° − 60° = 90°), quindi √(12² + 9²) = 15."
+          ]
+        },
+        {
+          "q": "Rilevamento del punto di arrivo visto dal porto, in gradi da nord (un decimale).",
+          "sol": {
+            "v": 96.9,
+            "u": "°",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Il punto è a est e leggermente a sud: l’angolo supera 90°."
+          ],
+          "errs": [
+            {
+              "v": 83.1,
+              "msg": "Hai preso l’angolo con l’est: il rilevamento si misura da nord."
+            }
+          ],
+          "svolto": [
+            "Il rilevamento è 60° + arctan(9/12) = 60° + 36,87° = 96,9°.",
+            "Con le componenti: 90° + arctan(1,79/14,89) = 96,9° ✓."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il triangolo porto, svolta, arrivo è…",
+          "o": [
+            "rettangolo",
+            "isoscele",
+            "acutangolo"
+          ],
+          "a": 0,
+          "hint": [
+            "Confronta 12² + 9² con 15²."
+          ],
+          "svolto": [
+            "12² + 9² = 225 = 15²: triangolo rettangolo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-10d",
+      "type": "aperta",
+      "lez": "Z4m10",
+      "mod": "tq",
+      "liv": "medio",
+      "titolo": "Perché il teorema dei seni dà due triangoli",
+      "q": "Spiega perché, con due lati e l’angolo opposto a uno di essi, il teorema dei seni può dare due triangoli. Fai un esempio numerico.",
+      "parole": [
+        35,
+        110
+      ],
+      "traccia": [
+        "Quale proprietà del seno produce due angoli?",
+        "Quando le soluzioni sono due?"
+      ],
+      "modello": "Il teorema dei seni dà il seno dell’angolo cercato. Il seno ha lo stesso valore per un angolo acuto e per il suo supplementare, cioè per x e per 180° meno x, quindi le soluzioni possono essere due. Succede quando il lato opposto all’angolo noto è più corto dell’altro lato ma più lungo dell’altezza. Esempio: A = 30°, a = 5, b = 8. Si ottiene sin B = 0,8 e B vale 53,13° oppure 126,87°: ci sono due triangoli.",
+      "concetti": [
+        {
+          "k": "sup",
+          "nome": "Angolo supplementare (x e 180° − x)",
+          "sin": [
+            "supplementar",
+            "180",
+            "ottuso+acuto",
+            "acuto+ottuso"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sen",
+          "nome": "Il seno ha lo stesso valore",
+          "sin": [
+            "stesso seno",
+            "stesso valore",
+            "seno uguale",
+            "seni uguali",
+            "sin+uguale"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "alt",
+          "nome": "Condizione sul lato opposto (più corto dell’altro, più lungo dell’altezza)",
+          "sin": [
+            "altezza",
+            "più corto",
+            "piu corto",
+            "b·sin",
+            "b*sin"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "due",
+          "nome": "Due triangoli",
+          "sin": [
+            "due triangoli",
+            "due soluzioni",
+            "due angoli",
+            "due possibili"
+          ],
+          "peso": 2
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-tqv2",
+      "type": "problema",
+      "lez": "Z4m10",
+      "mod": "tq",
+      "liv": "verifica",
+      "titolo": "Radar costiero e caso ambiguo",
+      "min": 12,
+      "q": "Un radar ha portata 6 km. Una nave parte da un punto N a 10 km dal radar R; la sua rotta forma 30° con la direzione N→R. La rotta è rettilinea.",
+      "dati": [
+        "portata 6 km",
+        "RN = 10 km",
+        "angolo in N = 30°"
+      ],
+      "parti": [
+        {
+          "q": "Distanza minima tra il radar e la rotta.",
+          "sol": {
+            "v": 5,
+            "u": "km",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "È l’altezza del triangolo: RN·sin 30°."
+          ],
+          "svolto": [
+            "10·sin 30° = 5 km."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La nave entra nella zona coperta?",
+          "o": [
+            "Sì, in due punti della rotta",
+            "No, resta fuori dalla portata",
+            "Sì, ma in un solo punto"
+          ],
+          "a": 0,
+          "hint": [
+            "Confronta 5 km con 6 km."
+          ],
+          "svolto": [
+            "5 &lt; 6: la rotta taglia il cerchio in due punti (entrata e uscita)."
+          ]
+        },
+        {
+          "q": "Angolo acuto in P, punto sulla rotta a 6 km dal radar (gradi, due decimali).",
+          "sol": {
+            "v": 56.44,
+            "u": "°",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Teorema dei seni: sin P = RN·sin 30°/6."
+          ],
+          "errs": [
+            {
+              "v": 123.56,
+              "msg": "È l’angolo ottuso (180° − 56,44°): qui si chiede quello acuto."
+            }
+          ],
+          "svolto": [
+            "sin P = 5/6 = 0,8333, P ≈ 56,44° (l’altra soluzione è 123,56°)."
+          ]
+        },
+        {
+          "q": "Distanza percorsa da N fino al punto di entrata.",
+          "sol": {
+            "v": 5.34,
+            "u": "km",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Teorema del coseno: 36 = 100 + x² − 20x·cos 30°."
+          ],
+          "svolto": [
+            "x² − 10√3·x + 64 = 0, Δ = 300 − 256 = 44.",
+            "x = (17,32 ∓ 6,63)/2: 5,34 km (entrata) e 11,98 km (uscita)."
+          ]
+        },
+        {
+          "q": "Distanza percorsa da N fino al punto di uscita.",
+          "sol": {
+            "v": 11.98,
+            "u": "km",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "È l’altra radice della stessa equazione."
+          ],
+          "svolto": [
+            "x = (17,32 + 6,63)/2 ≈ 11,98 km."
+          ]
+        }
+      ]
+    }
+  ]
+}

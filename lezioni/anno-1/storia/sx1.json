@@ -1,0 +1,215 @@
+{
+  "id": "sx1",
+  "titolo": "Egitto: il dono del Nilo",
+  "anno": 1,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Un deserto enorme e, in mezzo, una striscia verde larga pochi chilometri. Per gli antichi l'Egitto era un dono del fiume. Sei tu lo storico: scopri come un fiume ha costruito uno Stato.",
+    "goals": [
+      "Spiegare perché il Nilo condiziona l'Egitto",
+      "Descrivere il potere del faraone e la burocrazia degli scribi",
+      "Collocare i regni Antico, Medio e Nuovo",
+      "Capire come si sono decifrati i geroglifici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>Nilo</b> scorre da sud a nord e ogni anno, in estate, <b>straripa</b> e lascia sui campi un limo fertile. Fuori da quella striscia c'è solo deserto. Le piene seguivano un calendario regolare: gli Egiziani impararono a misurare il tempo (calendario di 365 giorni) e a ridisegnare i confini dei campi dopo ogni piena (geometria pratica). Intorno al <b>3100 a.C.</b> l'Alto e il Basso Egitto furono unificati: la tradizione ricorda il re <b>Narmer</b> (o Menes). Da allora per circa 3000 anni, con pause e invasioni, lo Stato egiziano è rimasto riconoscibile. Il deserto proteggeva il paese dalle invasioni, e questo aiuta a spiegare la sua stabilità.",
+      "spiegazioni_alternative": [
+        "Nilo = piena regolare, limo, agricoltura, tempo misurato.",
+        "Unificazione circa 3100 a.C.; 3 regni: Antico, Medio, Nuovo."
+      ],
+      "esempio_svolto": [
+        "Collega causa ed effetto",
+        "Piena regolare → raccolti sicuri → surplus di cibo → si può mantenere chi non coltiva (scribi, sacerdoti, soldati)."
+      ],
+      "prova": {
+        "domanda": "Perché il Nilo è così importante per l'Egitto?",
+        "opzioni": [
+          "Le piene lasciano limo fertile in un paese quasi interamente desertico",
+          "Attraversa un'area ricca di foreste",
+          "Permette di non coltivare",
+          "Separa l'Egitto dal mare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Senza il fiume, il resto è deserto."
+      },
+      "perche": "La geografia non decide tutto, ma spiega molto: una piena regolare, un deserto che isola, un fiume che unisce da nord a sud. Prima di leggere i fatti conviene guardare la carta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>faraone</b> non è un semplice re: è considerato il figlio di un dio, garante dell'ordine del mondo (<i>maat</i>). Possiede in teoria tutta la terra e governa tramite una <b>burocrazia</b> guidata dal visir. Gli <b>scribi</b> (una piccola élite alfabetizzata) registrano raccolti, tasse e lavori. Il popolo è fatto soprattutto da contadini; in certi periodi dell'anno, quando i campi erano allagati, i contadini potevano essere chiamati a lavorare ai grandi cantieri (non erano «schiavi» come nella fantasia: gli archeologi hanno trovato i villaggi degli operai di Giza, con case, cibo e tombe). Tra i faraoni: <b>Akhenaton</b> (circa 1350 a.C.) tentò di imporre un solo dio, il disco solare Aton; dopo la sua morte il culto tradizionale fu ripristinato.",
+      "spiegazioni_alternative": [
+        "Faraone = re e dio, garante della maat (ordine).",
+        "Scribi = burocrazia: senza scrittura non c'è fisco."
+      ],
+      "esempio_svolto": [
+        "Chi governa?",
+        "Faraone → visir → governatori delle province → scribi → contadini che pagano in parte del raccolto."
+      ],
+      "prova": {
+        "domanda": "Che ruolo hanno gli scribi?",
+        "opzioni": [
+          "Registrano raccolti, tasse e lavori per lo Stato",
+          "Comandano l'esercito",
+          "Costruiscono le piramidi",
+          "Sono i sacerdoti del Nilo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una burocrazia scritta è il segno di uno Stato organizzato."
+      },
+      "perche": "Il potere in Egitto si regge su tre cose: l'autorità religiosa del faraone, i granai che nutrono lo Stato e la scrittura che permette di tenere i conti.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>geroglifici</b> sono segni che rappresentano suoni e idee, con cui gli Egiziani scrissero per circa 3500 anni. Dopo il IV secolo d.C. nessuno li sapeva più leggere. La chiave fu trovata nel <b>1799</b> da soldati francesi di Napoleone: la <b>Stele di Rosetta</b> riportava lo stesso decreto del 196 a.C. in <b>tre scritture</b>: geroglifico, demotico e greco. Siccome il greco si leggeva, si poteva confrontare. Nel <b>1822</b> il francese <b>Jean-François Champollion</b> riuscì a decifrare il sistema, capendo che i segni indicano sia suoni sia idee. È un esempio perfetto del lavoro dello storico: una fonte bilingue, un'intuizione, anni di confronti e correzioni.",
+      "spiegazioni_alternative": [
+        "Rosetta: geroglifico + demotico + greco = confronto possibile.",
+        "Champollion: 1822. Rosetta: 1799."
+      ],
+      "esempio_svolto": [
+        "Come funziona il confronto",
+        "Il nome «Tolomeo» si ripete nel testo greco e in un riquadro (cartiglio) del geroglifico: confrontando i segni si ricavano i suoni."
+      ],
+      "prova": {
+        "domanda": "Perché la Stele di Rosetta fu decisiva per decifrare i geroglifici?",
+        "opzioni": [
+          "Riportava lo stesso testo in geroglifico, demotico e greco",
+          "Era scritta solo in geroglifico",
+          "Spiegava come si scrive",
+          "Era la più antica stele egizia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il greco era leggibile."
+      },
+      "perche": "Per i geroglifici ci sono voluti 1500 anni di silenzio e un'intuizione: senza una fonte che li traduce, una scrittura può restare muta.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Intorno a quando furono unificati Alto e Basso Egitto?",
+      "opzioni": [
+        "3100 a.C.",
+        "1500 a.C.",
+        "753 a.C.",
+        "332 a.C."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3100 a.C.",
+      "spiegazione": "Tradizione di Narmer/Menes."
+    },
+    {
+      "domanda": "La Stele di Rosetta fu scoperta nel…",
+      "risposta_numerica": 1799,
+      "tolleranza": 0,
+      "suggerimento": "Spedizione di Napoleone in Egitto.",
+      "spiegazione": "1799."
+    },
+    {
+      "domanda": "Chi decifrò i geroglifici nel 1822?",
+      "opzioni": [
+        "Champollion",
+        "Napoleone",
+        "Erodoto",
+        "Carter"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Champollion",
+      "spiegazione": "Jean-François Champollion."
+    },
+    {
+      "domanda": "Gli operai di Giza erano…",
+      "opzioni": [
+        "lavoratori nutriti e sepolti con onore",
+        "soltanto schiavi stranieri",
+        "prigionieri di guerra",
+        "soldati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lavoratori nutriti e sepolti con onore",
+      "spiegazione": "Lo mostrano gli scavi."
+    },
+    {
+      "domanda": "Che cosa significa maat?",
+      "opzioni": [
+        "l'ordine del mondo garantito dal faraone",
+        "il nome del fiume Nilo e delle sue piene",
+        "il dio sole, signore del cielo",
+        "la tomba del re a forma di piramide"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'ordine del mondo garantito dal faraone",
+      "spiegazione": "Ordine, equilibrio e giustizia."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst1-sx1-ap",
+      "type": "aperta",
+      "lez": "sx1",
+      "liv": "medio",
+      "titolo": "L’Egitto, dono del Nilo",
+      "q": "Perché si dice che l’Egitto è «un dono del Nilo»? Indica almeno due conseguenze per la vita e per l’organizzazione dello Stato.",
+      "parole": [
+        40,
+        110
+      ],
+      "modello": "L’Egitto è in gran parte deserto, ma lungo il Nilo si trova una striscia fertile. Ogni anno il fiume straripava e lasciava un limo ricco di sostanze, che rendeva i campi molto produttivi. Per prevedere le piene gli Egizi osservarono il cielo e crearono un calendario. Gestire canali e raccolti richiedeva una guida centrale: nacque così uno Stato forte, governato dal faraone, con scribi e funzionari che misuravano i campi e registravano i raccolti.",
+      "concetti": [
+        {
+          "k": "des",
+          "nome": "Il deserto intorno",
+          "sin": [
+            "deserto",
+            "desertic"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "pie",
+          "nome": "Le piene periodiche",
+          "sin": [
+            "piene",
+            "straripa",
+            "inondazion",
+            "esonda"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lim",
+          "nome": "Il limo che rende fertile la terra",
+          "sin": [
+            "limo",
+            "fertil"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cal",
+          "nome": "Il calendario / l’osservazione del cielo",
+          "sin": [
+            "calendario",
+            "osserva+cielo",
+            "stagioni"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sta",
+          "nome": "Stato centralizzato: faraone, scribi, funzionari",
+          "sin": [
+            "faraone",
+            "scribi",
+            "funzionari",
+            "Stato forte",
+            "potere centrale",
+            "centralizzat"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

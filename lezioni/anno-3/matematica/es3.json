@@ -1,0 +1,150 @@
+{
+  "id": "es3",
+  "titolo": "Disequazioni esponenziali",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "2ˣ > 8: per quali x l'esponenziale supera 8? Basta guardare il grafico: sopra quel livello. Il verso della disequazione si conserva o si inverte a seconda della base.",
+    "goals": [
+      "Risolvere aᶠ > aᵍ distinguendo a > 1 e a < 1",
+      "Usare la sostituzione t = aˣ",
+      "Leggere la soluzione sul grafico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se la <b>base è maggiore di 1</b> la funzione è crescente: <b>aᶠ &gt; aᵍ ⇔ f &gt; g</b> (il verso resta). Se <b>0 &lt; a &lt; 1</b> è decrescente: il verso si <b>inverte</b>. Prova con base 2 e livello 8, poi con base 0,5.",
+      "spiegazioni_alternative": [
+        "La regola del verso dipende dalla base: se la base è maggiore di 1 la curva sale e il verso resta uguale; se è tra 0 e 1 la curva scende e il verso si inverte. Esempio: 2ˣ > 8 → x > 3; (1/2)ˣ > 1/8 → x < 3."
+      ],
+      "esempio_svolto": [
+        "2ˣ > 8",
+        "8 = 2³ e base 2 > 1: x > 3.",
+        "(1/2)ˣ > 1/4",
+        "1/4 = (1/2)² e base < 1: il verso si inverte, quindi <b>x &lt; 2</b>."
+      ],
+      "prova": {
+        "domanda": "(1/3)ˣ < 1/9 vale per…",
+        "opzioni": [
+          "x > 2",
+          "x < 2",
+          "x > −2",
+          "x < −2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Base minore di 1: il verso si inverte."
+      },
+      "perche": "Una funzione crescente conserva l'ordine: se x sale, sale anche aˣ. Una decrescente lo ribalta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli esponenti possono essere espressioni: basta confrontarli, rispettando il verso. Per esempio 3^(2x − 1) ≤ 27 si riscrive 3^(2x − 1) ≤ 3³: base 3 &gt; 1, quindi 2x − 1 ≤ 3.",
+      "spiegazioni_alternative": [
+        "Riporta tutto alla stessa base e confronta solo gli esponenti. Esempio: 3^(2x−1) ≤ 27 = 3³ diventa 2x − 1 ≤ 3, con base 3 > 1 il verso resta, quindi x ≤ 2."
+      ],
+      "esempio_svolto": [
+        "3^(2x − 1) ≤ 27",
+        "2x − 1 ≤ 3, quindi 2x ≤ 4.",
+        "Soluzione: <b>x ≤ 2</b>."
+      ],
+      "prova": {
+        "domanda": "2^(x + 1) > 16 dà…",
+        "opzioni": [
+          "x > 3",
+          "x > 4",
+          "x < 3",
+          "x > 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x + 1 > 4."
+      },
+      "perche": "È la stessa regola di prima applicata agli esponenti, che ora sono polinomi in x."
+    },
+    {
+      "testo": "Con più termini si usa la <b>sostituzione t = aˣ</b> (con t &gt; 0), si risolve la disequazione in t e si torna a x.",
+      "spiegazioni_alternative": [
+        "Come per le equazioni: poni t = aˣ (con t > 0), risolvi la disequazione in t e poi torna a x con l'esponenziale. Attenzione al verso se la base è minore di 1."
+      ],
+      "esempio_svolto": [
+        "4ˣ − 3·2ˣ + 2 < 0",
+        "t = 2ˣ: t² − 3t + 2 < 0, quindi 1 < t < 2.",
+        "1 < 2ˣ < 2 si scrive 2⁰ < 2ˣ < 2¹.",
+        "Soluzione: <b>0 &lt; x &lt; 1</b>."
+      ],
+      "prova": {
+        "domanda": "Se 1 < t < 2 con t = 2ˣ, allora…",
+        "opzioni": [
+          "0 < x < 1",
+          "1 < x < 2",
+          "−1 < x < 0",
+          "x > 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2⁰ = 1 e 2¹ = 2."
+      },
+      "perche": "Si riporta il problema a una disequazione di secondo grado già nota, e poi si usa la monotonia di aˣ."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2ˣ ≥ 16 per…",
+      "opzioni": [
+        "x ≥ 4",
+        "x ≤ 4",
+        "x ≥ 8",
+        "x ≥ 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≥ 4",
+      "spiegazione": "16 = 2⁴."
+    },
+    {
+      "domanda": "(1/2)ˣ < 1/8 per…",
+      "opzioni": [
+        "x > 3",
+        "x < 3",
+        "x > −3",
+        "x < −3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x > 3",
+      "spiegazione": "Base minore di 1."
+    },
+    {
+      "domanda": "3^(x − 2) < 1 per…",
+      "opzioni": [
+        "x < 2",
+        "x > 2",
+        "x < 0",
+        "x > 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x < 2",
+      "spiegazione": "1 = 3⁰, quindi x − 2 < 0."
+    },
+    {
+      "domanda": "4ˣ − 5·2ˣ + 4 < 0 vale per…",
+      "opzioni": [
+        "0 < x < 2",
+        "x < 0 oppure x > 2",
+        "1 < x < 4",
+        "x < 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 < x < 2",
+      "spiegazione": "1 < t < 4, cioè 0 < x < 2."
+    },
+    {
+      "domanda": "2ˣ > 0 vale per…",
+      "opzioni": [
+        "ogni x",
+        "x > 0",
+        "nessun x",
+        "x > 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ogni x",
+      "spiegazione": "Un'esponenziale è sempre positiva."
+    }
+  ]
+}

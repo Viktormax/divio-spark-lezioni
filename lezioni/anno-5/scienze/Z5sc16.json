@@ -1,0 +1,369 @@
+{
+  "id": "Z5sc16",
+  "titolo": "Specie, speciazione, macroevoluzione ed estinzioni di massa",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Mulo, ligre, ibridi di zebra: alcuni incroci riescono, ma la discendenza è sterile. Dalla barriera riproduttiva nascono le specie. Su tempi lunghissimi, poi, accadono eventi che nessuna popolazione sperimenta in una vita: radiazioni, estinzioni di massa. Come si collegano le due scale?",
+    "goals": [
+      "Confrontare concetti di specie e descrivere le barriere riproduttive",
+      "Distinguere speciazione allopatrica e simpatrica e calcolare corredi cromosomici di poliploidi",
+      "Usare l'orologio molecolare e leggere un albero filogenetico",
+      "Descrivere le cinque grandi estinzioni e confrontare i tassi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Che cos'è una specie?</b> Per il <b>concetto biologico</b> (Mayr, 1942) è un insieme di popolazioni che si incrociano realmente o potenzialmente producendo prole fertile e sono isolate riproduttivamente dalle altre. Non funziona per organismi asessuati, per i fossili e dove c'è ibridazione. Esistono altri concetti: <b>morfologico</b> (forma), <b>filogenetico</b> (un ramo con antenato comune), <b>ecologico</b> (nicchia). L'isolamento riproduttivo ha due tipi di barriere. <b>Prezigotiche</b> (prima della fecondazione): di habitat, di tempo (fioriture o stagioni diverse), comportamentali (canti, danze), meccaniche, gametiche. <b>Postzigotiche</b> (dopo): ibrido non vitale o <b>sterile</b> (il mulo, 63 cromosomi: la meiosi non appaia bene i cromosomi di cavallo, 64, e asino, 62), o fertile ma con prole di minore fitness. Le specie sono spesso «semi-permeabili»: l'ibridazione ha lasciato tracce anche nel genoma umano (Z5sc19).",
+      "spiegazioni_alternative": [
+        "Specie biologica = popolazioni isolate riproduttivamente (Mayr 1942).",
+        "Prezigotiche vs postzigotiche. Mulo: ibrido sterile (63 cromosomi)."
+      ],
+      "esempio_svolto": [
+        "Due specie di rane che si riproducono in stagioni diverse: barriera temporale.",
+        "(64 + 62)/2 = 63 cromosomi nel mulo."
+      ],
+      "prova": {
+        "domanda": "Perché il mulo è sterile?",
+        "opzioni": [
+          "perché i suoi 63 cromosomi non si appaiano bene in meiosi",
+          "perché non produce gameti per nessuna ragione biologica",
+          "perché è troppo grande per riprodursi in natura",
+          "perché ha il DNA mitocondriale di entrambi i genitori"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il numero dispari e la diversità dei cromosomi impediscono una meiosi regolare."
+      },
+      "perche": "La definizione di specie è un'utile semplificazione di un processo continuo: i confini sono netti dove ci sono barriere forti, sfumati dove si è all'inizio della separazione."
+    },
+    {
+      "testo": "<b>Come nascono le specie.</b> <b>Speciazione allopatrica</b>: una barriera geografica (fiume, catena montuosa, mare) separa due popolazioni: ognuna accumula differenze (deriva, selezione, mutazioni); se si rincontrano non si incrociano più. Esempio: i fringuelli di Darwin nelle isole Galápagos. <b>Speciazione simpatrica</b>: nascono nello stesso luogo, per esempio per <b>poliploidia</b> (frequente nelle piante) o per specializzazione ecologica (ciclidi dei laghi africani, centinaia di specie nel lago Vittoria in tempi stimati fra circa 15 000 e 100 000 anni). <b>Poliploidia</b> (cromosomi duplicati): nel 1928 Karpechenko incrociò ravanello (18 cromosomi) e cavolo (18): l'ibrido (18) è sterile, ma raddoppiando i cromosomi si ottiene una pianta con <b>36 cromosomi fertile</b> ma incompatibile con entrambi i genitori: una specie nuova in una generazione. Il <b>grano tenero</b> è un esaploide: farro selvatico AA (14) × <i>Aegilops speltoides</i> BB (14) → AABB (28, grano duro) × <i>Aegilops tauschii</i> DD (14) → AABBDD (<b>42</b>).",
+      "spiegazioni_alternative": [
+        "Allopatrica: barriera geografica. Simpatrica: stesso luogo, per esempio poliploidia.",
+        "Grano tenero: 14 + 14 + 14 = 42."
+      ],
+      "esempio_svolto": [
+        "18 + 18 = 36 cromosomi, fertili dopo raddoppio.",
+        "AA (14) + BB (14) = 28; + DD (14) = 42."
+      ],
+      "prova": {
+        "domanda": "Come si forma una specie per poliploidia?",
+        "opzioni": [
+          "la popolazione si separa per un fiume e accumula differenze",
+          "i maschi scelgono compagne con colori diversi per milioni di anni",
+          "un raddoppio dei cromosomi rende l'ibrido fertile e incompatibile con i genitori",
+          "un virus inserisce nuovi geni nei gameti dei genitori"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il corredo diventa pari, la meiosi funziona e c'è isolamento riproduttivo immediato."
+      },
+      "perche": "La poliploidia è uno dei casi in cui possiamo vedere una nuova specie nascere in laboratorio: il «ravanocavolo» di Karpechenko non ebbe valore agricolo, ma mostrò il principio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Filogenesi e orologio molecolare.</b> Un <b>albero filogenetico</b> rappresenta le relazioni di discendenza. Un <b>clade</b> è un gruppo <b>monofiletico</b>: un antenato e tutti i suoi discendenti. Si ricostruisce con i <b>caratteri derivati condivisi</b> (sinapomorfie) o con le sequenze di DNA, cercando l'albero che richiede meno cambiamenti. L'<b>orologio molecolare</b>: se le mutazioni neutre si accumulano a un tasso <i>r</i> costante, la differenza <i>d</i> fra due specie cresce con il tempo di divergenza <i>T</i>: <b>T = d/(2r)</b>. Il 2 è perché le due linee evolvono per conto proprio. Esempio: d = 0,12 sostituzioni per sito, r = 10⁻⁹ per sito e anno: T = 0,12/(2 · 10⁻⁹) = <b>60 milioni di anni</b>. Uomo-scimpanzé: differenza di circa 1,2% (0,0123) nelle basi confrontabili: T = 0,0123/(2 · 10⁻⁹) ≈ <b>6 milioni di anni</b>, in accordo con le stime paleontologiche (6-8 milioni). Limiti: i tassi variano; l'orologio va <b>calibrato</b> con fossili datati.",
+      "spiegazioni_alternative": [
+        "Clade = antenato + tutti i discendenti. T = d/(2r).",
+        "Orologio molecolare: calibrazione con fossili."
+      ],
+      "esempio_svolto": [
+        "0,0123/(2 · 10⁻⁹) = 6,2·10⁶ anni.",
+        "d = 0,03, r = 10⁻⁹: T = 15 milioni di anni."
+      ],
+      "prova": {
+        "domanda": "Perché nella formula T = d/(2r) compare il 2?",
+        "opzioni": [
+          "perché ogni specie ha due copie di ogni gene",
+          "perché le mutazioni si accumulano in entrambe le linee dopo la separazione",
+          "perché la differenza d si misura in due fasi diverse",
+          "perché il tasso di mutazione è sempre il doppio nelle femmine"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "d è la differenza totale fra i due rami, che crescono entrambi."
+      },
+      "perche": "Due vie indipendenti (DNA e fossili) danno date vicine per la separazione di uomo e scimpanzé: una conferma incrociata, non una stima basata su un solo metodo."
+    },
+    {
+      "testo": "<b>Macroevoluzione.</b> Le <b>radiazioni adattative</b> sono diversificazioni rapide da un antenato comune verso nicchie diverse: fringuelli di Darwin (circa 15 specie), i drepanidini delle Hawaii (decine di specie di uccelli da un solo colonizzatore), i mammiferi dopo la scomparsa dei dinosauri. Il <b>modo</b>: gradualismo (cambiamenti lenti e continui) o <b>equilibri punteggiati</b> (Eldredge e Gould, 1972: lunghi periodi di stasi, con cambiamenti rapidi in tempi geologicamente brevi, intorno alla speciazione). Le due idee non si escludono. <b>Exattamento</b>: un carattere che nasce per una funzione e poi viene usato per un'altra (le piume, forse per l'isolamento termico nei dinosauri, poi per il volo). <b>Evo-devo</b>: piccoli cambiamenti nei <b>geni regolatori dello sviluppo</b> producono grandi differenze di forma. I geni <b>Hox</b> controllano l'asse del corpo: sono presenti in mosche e in mammiferi, quasi con lo stesso ordine (Lewis, Nüsslein-Volhard e Wieschaus, Nobel 1995). La macroevoluzione non richiede meccanismi diversi dalla microevoluzione: è l'accumulo dei cambiamenti su tempi lunghi, con selezione, deriva e eventi catastrofici.",
+      "spiegazioni_alternative": [
+        "Radiazione adattativa: tante specie da un antenato comune.",
+        "Evo-devo: geni Hox e regolatori; poche modifiche, grandi effetti."
+      ],
+      "esempio_svolto": [
+        "Equilibri punteggiati (1972): stasi e cambiamenti rapidi.",
+        "Piume: exattamento."
+      ],
+      "prova": {
+        "domanda": "Che cosa si intende per exattamento?",
+        "opzioni": [
+          "un carattere che sparisce perché non è più utile",
+          "un carattere identico in due specie senza antenato comune",
+          "un carattere che cambia tanto da formare subito una nuova specie",
+          "un carattere nato per una funzione e poi usato per un'altra"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Esempio classico: le piume."
+      },
+      "perche": "L'idea che pochi geni regolatori cambino molto il corpo spiega anche perché la somiglianza del DNA fra specie molto diverse è grande: cambia la regolazione più che le proteine."
+    },
+    {
+      "testo": "<b>Le cinque grandi estinzioni.</b> Stime (percentuale di specie marine scomparse, valori approssimati e discussi): <b>fine Ordoviciano</b> circa 445 milioni di anni fa (~85%, glaciazione), <b>Devoniano superiore</b> circa 372 Ma (~75%), <b>fine Permiano</b> circa 252 Ma (oltre 80%, forse fino al 90-95%; vulcanismo delle Trappole siberiane), <b>fine Triassico</b> circa 201 Ma (~80%, vulcanismo della provincia magmatica dell'Atlantico centrale), <b>fine Cretaceo</b> circa 66 Ma (~76%; impatto di un asteroide a Chicxulub, Messico, cratere di circa 180 km, e vulcanismo del Deccan; prova dell'iridio, Alvarez, 1980). Dopo ognuna, la biodiversità si ricostituisce in qualche milione di anni, con gruppi diversi: scomparsi i dinosauri non aviani, i mammiferi si diversificano. <b>Tassi</b>: l'estinzione di fondo è dell'ordine di 0,1-1 estinzioni per milione di specie e per anno (E/MSY). Con 10 milioni di specie: da 1 a 10 specie all'anno. Alcune stime recenti indicano tassi di 100-1000 volte più alti: 1000-10 000 specie all'anno. Il rapporto IPBES (2019) stima circa <b>1 milione</b> di specie minacciate su circa 8 milioni (12,5%). Si discute se siamo all'inizio di una «sesta estinzione»: il tasso è alto, ma la perdita effettiva finora è inferiore alle cinque grandi.",
+      "spiegazioni_alternative": [
+        "Big Five: 445, 372, 252, 201, 66 Ma. Cause: glaciazione, vulcanismo, impatto.",
+        "Fondo 0,1-1 E/MSY; stime attuali 100-1000 volte più alte."
+      ],
+      "esempio_svolto": [
+        "10⁷ specie · 1/10⁶ = 10 specie all'anno.",
+        "10⁷ · 100/10⁶ = 1000; 10⁷ · 1000/10⁶ = 10 000."
+      ],
+      "prova": {
+        "domanda": "Quale evento è associato alla fine del Cretaceo, 66 milioni di anni fa?",
+        "opzioni": [
+          "una glaciazione globale con livello del mare molto basso",
+          "il vulcanismo delle Trappole siberiane in Asia",
+          "il raffreddamento dovuto all'apertura dell'oceano Atlantico",
+          "l'impatto di un asteroide a Chicxulub e il vulcanismo del Deccan"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Evidenze: iridio, cratere, spherules, Deccan."
+      },
+      "perche": "In Italia e in Sardegna l'IUCN valuta le specie con categorie (minacciata, vulnerabile, in pericolo, in pericolo critico): ci si può informare sulla Lista Rossa italiana. Dati e metodi sono pubblici."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale tipo di barriera è la differenza fra i periodi di fioritura di due piante?",
+      "opzioni": [
+        "una barriera postzigotica di sterilità",
+        "una barriera prezigotica di tempo",
+        "una barriera prezigotica meccanica",
+        "una barriera geografica di montagna"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "una barriera prezigotica di tempo",
+      "spiegazione": "Agisce prima della fecondazione: le piante non si impollinano fra loro."
+    },
+    {
+      "domanda": "Quanti cromosomi ha l'ibrido fra cavallo (64) e asina (62)?",
+      "risposta_numerica": 63,
+      "tolleranza": 0.01,
+      "suggerimento": "Metà da ciascuno.",
+      "spiegazione": "(64 + 62)/2 = 63."
+    },
+    {
+      "domanda": "Quale evento rende fertile l'ibrido ravanello × cavolo di Karpechenko?",
+      "opzioni": [
+        "la scomparsa del DNA mitocondriale dell'ibrido",
+        "l'aumento della temperatura durante lo sviluppo",
+        "il raddoppio dei cromosomi (poliploidia)",
+        "la mutazione di un solo gene dominante"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "il raddoppio dei cromosomi (poliploidia)",
+      "spiegazione": "Il raddoppio permette l'appaiamento dei cromosomi in meiosi."
+    },
+    {
+      "domanda": "Due specie hanno d = 0,06 sostituzioni per sito. Con r = 10⁻⁹ per sito e anno, quanti milioni di anni fa divergono?",
+      "risposta_numerica": 30,
+      "tolleranza": 0.5,
+      "suggerimento": "T = d/(2r).",
+      "spiegazione": "0,06/(2 · 10⁻⁹) = 3·10⁷ anni."
+    },
+    {
+      "domanda": "Che cos'è un gruppo monofiletico?",
+      "opzioni": [
+        "un antenato e tutti i suoi discendenti",
+        "un gruppo di specie con la stessa dimensione",
+        "un gruppo di specie che vivono nello stesso habitat",
+        "un gruppo di specie che ha caratteri simili ma antenati diversi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un antenato e tutti i suoi discendenti",
+      "spiegazione": "Clade."
+    },
+    {
+      "domanda": "Che cosa sostiene la teoria degli equilibri punteggiati?",
+      "opzioni": [
+        "i cambiamenti avvengono sempre con ritmo costante e lento",
+        "lunghi periodi di stasi alternati a cambiamenti rapidi",
+        "le specie non cambiano mai una volta apparse in natura",
+        "la selezione naturale non è mai coinvolta nei cambiamenti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "lunghi periodi di stasi alternati a cambiamenti rapidi",
+      "spiegazione": "Eldredge e Gould, 1972."
+    },
+    {
+      "domanda": "Con 8 milioni di specie e un tasso di fondo di 1 E/MSY, quante estinzioni all'anno? Se il tasso è 100 volte più alto?",
+      "risposta_numerica": 800,
+      "tolleranza": 10,
+      "suggerimento": "Calcola il secondo caso: 8·10⁶ · 100/10⁶.",
+      "spiegazione": "Fondo: 8 specie/anno; con ×100: 800 specie/anno."
+    },
+    {
+      "domanda": "Quale causa è associata alla fine del Permiano (circa 252 Ma)?",
+      "opzioni": [
+        "l'impatto di Chicxulub in Messico",
+        "l'apertura dell'oceano Atlantico meridionale",
+        "la formazione della catena alpina in Europa",
+        "il vulcanismo delle Trappole siberiane"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il vulcanismo delle Trappole siberiane",
+      "spiegazione": "Rilascio di CO₂ e altri gas in grandi quantità."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-16a",
+      "type": "problema",
+      "lez": "Z5sc16",
+      "liv": "base",
+      "titolo": "Cromosomi e poliploidia",
+      "q": "Conteggi di cromosomi in ibridi e poliploidi.",
+      "dati": [
+        "cavallo 64",
+        "asino 62",
+        "farro selvatico AA = 14",
+        "Aegilops speltoides BB = 14",
+        "Aegilops tauschii DD = 14",
+        "ravanello 18, cavolo 18"
+      ],
+      "parti": [
+        {
+          "q": "Cromosomi del mulo (cavallo × asina).",
+          "sol": {
+            "v": 63,
+            "tol": 0
+          },
+          "hint": [
+            "Metà da ciascun genitore."
+          ],
+          "svolto": [
+            "(64 + 62) ÷ 2 = 63."
+          ]
+        },
+        {
+          "q": "Cromosomi del grano duro AABB.",
+          "sol": {
+            "v": 28,
+            "tol": 0
+          },
+          "hint": [
+            "14 + 14."
+          ],
+          "svolto": [
+            "28."
+          ]
+        },
+        {
+          "q": "Cromosomi del grano tenero AABBDD.",
+          "sol": {
+            "v": 42,
+            "tol": 0
+          },
+          "hint": [
+            "28 + 14."
+          ],
+          "svolto": [
+            "42."
+          ]
+        },
+        {
+          "q": "Cromosomi del ibrido fertile ravanello × cavolo dopo raddoppio.",
+          "sol": {
+            "v": 36,
+            "tol": 0
+          },
+          "hint": [
+            "18 + 18."
+          ],
+          "svolto": [
+            "36."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-16b",
+      "type": "ordina",
+      "lez": "Z5sc16",
+      "liv": "medio",
+      "titolo": "Speciazione allopatrica",
+      "q": "Ordina le fasi della speciazione allopatrica.",
+      "items": [
+        "Una popolazione è divisa da una barriera geografica",
+        "Le due popolazioni accumulano mutazioni e subiscono deriva e selezione diverse",
+        "Si formano barriere riproduttive fra le due popolazioni",
+        "Se si incontrano di nuovo non si incrociano più: sono due specie"
+      ],
+      "nota": "La speciazione è un processo graduale: il confine fra «varietà» e «specie» è sfumato."
+    },
+    {
+      "id": "esz5sc-16c",
+      "type": "problema",
+      "lez": "Z5sc16",
+      "liv": "verifica",
+      "titolo": "Orologio molecolare ed estinzioni",
+      "q": "T = d/(2r). Per estinzioni: tasso di fondo 1 E/MSY = 1 estinzione per milione di specie e per anno.",
+      "dati": [
+        "r = 10⁻⁹ per sito e anno",
+        "8 milioni di specie"
+      ],
+      "parti": [
+        {
+          "q": "Tempo di divergenza con d = 0,12 (milioni di anni).",
+          "sol": {
+            "v": 60,
+            "tol": 0.5
+          },
+          "hint": [
+            "0,12 ÷ (2 · 10⁻⁹)."
+          ],
+          "svolto": [
+            "6·10⁷ anni = 60 Ma."
+          ]
+        },
+        {
+          "q": "Tempo di divergenza uomo-scimpanzé con d = 0,0123 (milioni di anni, un decimale).",
+          "sol": {
+            "v": 6.2,
+            "tol": 0.1
+          },
+          "hint": [
+            "0,0123 ÷ (2 · 10⁻⁹)."
+          ],
+          "svolto": [
+            "6,15·10⁶ anni ≈ 6,2 Ma."
+          ]
+        },
+        {
+          "q": "Estinzioni all'anno con 8 milioni di specie e tasso di fondo 1 E/MSY.",
+          "sol": {
+            "v": 8,
+            "tol": 0
+          },
+          "hint": [
+            "8·10⁶ · 1/10⁶."
+          ],
+          "svolto": [
+            "8 specie all'anno."
+          ]
+        },
+        {
+          "q": "Estinzioni all'anno se il tasso è 100 volte più alto.",
+          "sol": {
+            "v": 800,
+            "tol": 0
+          },
+          "hint": [
+            "8 · 100."
+          ],
+          "svolto": [
+            "800 specie all'anno."
+          ]
+        }
+      ]
+    }
+  ]
+}

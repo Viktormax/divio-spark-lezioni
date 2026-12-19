@@ -1,0 +1,117 @@
+{
+  "id": "ch31",
+  "titolo": "Sostanze pure e miscugli",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "L'acqua di mare e l'acqua distillata sembrano simili ma sono molto diverse: una è un miscuglio, l'altra una sostanza pura.",
+    "goals": [
+      "Distinguere sostanze pure e miscugli",
+      "Classificare miscugli omogenei ed eterogenei",
+      "Riconoscere le soluzioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>sostanza pura</b> ha composizione fissa e proprietà definite (punto di fusione, densità). Un <b>miscuglio</b> è formato da due o più sostanze, le cui proporzioni possono variare, e conserva le proprietà dei componenti. Un miscuglio si può separare con metodi <b>fisici</b>; una sostanza pura no.",
+      "spiegazioni_alternative": [
+        "Se cambiando le proporzioni il materiale resta \"sé stesso\" ma con proprietà diverse (acqua più o meno salata), è un miscuglio."
+      ],
+      "prova": {
+        "domanda": "L'aria è…",
+        "opzioni": [
+          "un miscuglio",
+          "una sostanza pura",
+          "un elemento",
+          "un composto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Azoto, ossigeno e altri gas."
+      },
+      "perche": "Acqua distillata, sale da cucina, oro puro: sostanze pure. Aria, acqua di mare, granito: miscugli."
+    },
+    {
+      "testo": "<b>Miscuglio omogeneo</b> (<b>soluzione</b>): aspetto uniforme anche al microscopio, una sola fase (acqua e sale, aria, ottone). <b>Miscuglio eterogeneo</b>: si distinguono componenti diversi, più <b>fasi</b> (acqua e sabbia, granito, nebbia). Nelle soluzioni c'è un <b>solvente</b> (il componente in quantità maggiore) e un <b>soluto</b>. Altri tipi: <b>sospensione</b> (solido in liquido, si deposita), <b>emulsione</b> (due liquidi, olio e aceto), <b>aerosol</b> (solido o liquido in gas).",
+      "spiegazioni_alternative": [
+        "Guardalo ingrandito: se vedi parti diverse, è eterogeneo. Se tutto è uniforme, è omogeneo."
+      ],
+      "prova": {
+        "domanda": "Acqua e sale sciolto formano…",
+        "opzioni": [
+          "una soluzione",
+          "una sospensione",
+          "un'emulsione",
+          "un composto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Miscuglio omogeneo."
+      },
+      "perche": "Il termine \"fase\" indica una porzione di materia con proprietà uniformi: un miscuglio omogeneo ne ha una, uno eterogeneo più di una."
+    },
+    {
+      "testo": "<b>Proprietà</b> dei miscugli: composizione variabile, temperature di passaggio di stato non definite (l'acqua salata bolle sopra 100 °C e la temperatura sale durante l'ebollizione), conservano le caratteristiche dei componenti. Il <b>latte</b> sembra omogeneo ma è un'emulsione: al microscopio si vedono goccioline di grasso.",
+      "prova": {
+        "domanda": "Una sostanza pura ha…",
+        "opzioni": [
+          "punto di fusione definito",
+          "composizione variabile",
+          "più fasi",
+          "punto di fusione variabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Proprietà costanti."
+      },
+      "perche": "\"Sembra omogeneo\" non basta: serve guardare con strumenti adatti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è un miscuglio eterogeneo?",
+      "opzioni": [
+        "acqua e sabbia",
+        "acqua e sale",
+        "aria filtrata",
+        "acqua distillata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "acqua e sabbia",
+      "spiegazione": "Si vedono due fasi."
+    },
+    {
+      "domanda": "In una soluzione il solvente è…",
+      "opzioni": [
+        "il componente in maggiore quantità",
+        "il soluto, cioè ciò che si scioglie",
+        "sempre un gas, come l'aria",
+        "sempre il solido che si scioglie"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il componente in maggiore quantità",
+      "spiegazione": "Convenzione."
+    },
+    {
+      "domanda": "Olio e aceto mescolati formano…",
+      "opzioni": [
+        "un'emulsione",
+        "una soluzione",
+        "un composto",
+        "un gas"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un'emulsione",
+      "spiegazione": "Due liquidi non miscibili."
+    },
+    {
+      "domanda": "Quale è una sostanza pura?",
+      "opzioni": [
+        "acqua distillata",
+        "aria",
+        "acqua di mare",
+        "granito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "acqua distillata",
+      "spiegazione": "Composizione fissa."
+    }
+  ]
+}

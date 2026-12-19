@@ -1,0 +1,127 @@
+{
+  "id": "ing12",
+  "titolo": "Ascolto e lessico: la mia giornata e la mia stanza",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Una giornata si racconta con i verbi della routine e gli orari. La stanza si descrive con there is / there are. Qui ascolti e provi.",
+    "goals": [
+      "Capire un racconto sulla routine con orari",
+      "Descrivere una stanza con there is/are e preposizioni",
+      "Usare gli avverbi di frequenza",
+      "Parlare di una giornata tipo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ascolto: la routine.</b> Leggi le domande: 1) A che ora si sveglia Sam? 2) Come va a scuola? 3) Che cosa fa il pomeriggio? Poi premi il pulsante e ascolta. Gli <b>avverbi di frequenza</b> (<i>always, usually, often, sometimes, never</i>) si mettono <b>prima del verbo principale</b> (<i>I usually get up at seven</i>) ma <b>dopo to be</b> (<i>I am never late</i>).",
+      "spiegazioni_alternative": [
+        "Frequenza prima del verbo, dopo to be.",
+        "Quarter past = e un quarto. Half past = e mezza."
+      ],
+      "esempio_svolto": [
+        "Scrivi",
+        "Raccontami la tua giornata in 5 frasi: I usually..., then I..., at ... I..."
+      ],
+      "prova": {
+        "domanda": "Sam: a che ora si alza di solito?",
+        "opzioni": [
+          "Alle 7:15",
+          "Alle 7:30",
+          "Alle 8:15",
+          "Alle 6:45"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A quarter past seven."
+      },
+      "perche": "Per gli orari ascolta i numeri con attenzione: fifteen/fifty, thirteen/thirty si assomigliano.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Lessico della stanza e delle azioni quotidiane.</b> Arredi: bed, desk, chair, wardrobe, bookcase, shelf, lamp, carpet, curtains. <b>Preposizioni di luogo</b>: <b>in</b> (dentro), <b>on</b> (sopra, a contatto), <b>under</b> (sotto), <b>next to</b> (accanto), <b>between</b> (tra due), <b>in front of</b> (davanti), <b>behind</b> (dietro), <b>opposite</b> (di fronte). <b>There is</b> (singolare) e <b>There are</b> (plurale), negativo: <b>There isn't / There aren't</b>, domanda: <b>Is there...? / Are there...?</b>. <b>Azioni</b>: wake up, get up, have a shower, brush my teeth, get dressed, have breakfast, go to school, do homework, watch TV, go to bed. Per chiedere: <b>What time do you...?</b> Per rispondere: <b>I ... at...</b>.",
+      "spiegazioni_alternative": [
+        "There is + singolare, there are + plurale.",
+        "In front of ≠ behind; next to = accanto."
+      ],
+      "esempio_svolto": [
+        "Descrivi",
+        "In my room there is a bed next to the wall. There are two posters on the wall. The desk is opposite the bed."
+      ],
+      "prova": {
+        "domanda": "«Ci sono due sedie.»",
+        "opzioni": [
+          "There are two chairs.",
+          "There is two chairs.",
+          "There are two chair.",
+          "It are two chairs."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Plurale: there are + chairs."
+      },
+      "perche": "Una stanza descritta bene è l'esercizio perfetto: unisce there is/are, preposizioni e lessico, e si può fare anche da soli, guardando la propria camera.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "I ___ go to bed after eleven.",
+      "opzioni": [
+        "never",
+        "never to",
+        "not never",
+        "neverly"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "never",
+      "spiegazione": "Avverbio prima del verbo."
+    },
+    {
+      "domanda": "She ___ late. (non è mai)",
+      "opzioni": [
+        "is never",
+        "never is",
+        "never be",
+        "is not never"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "is never",
+      "spiegazione": "Dopo to be."
+    },
+    {
+      "domanda": "Half past eight è…",
+      "opzioni": [
+        "8:30",
+        "8:15",
+        "7:30",
+        "8:45"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "8:30",
+      "spiegazione": "Half past."
+    },
+    {
+      "domanda": "«Il letto è accanto alla finestra.»",
+      "opzioni": [
+        "The bed is next to the window.",
+        "The bed is next the window.",
+        "The bed is at the next window.",
+        "The bed next to is window."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "The bed is next to the window.",
+      "spiegazione": "Next to."
+    },
+    {
+      "domanda": "Is there a TV in your room? Risposta negativa corretta:",
+      "opzioni": [
+        "No, there isn't.",
+        "No, it isn't.",
+        "No, there aren't.",
+        "No, not is."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, there isn't.",
+      "spiegazione": "There isn't."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "sx7",
+  "titolo": "Le guerre persiane",
+  "anno": 1,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Il più grande impero del mondo contro poche città greche divise tra loro. David e Golia? Dipende da chi racconta: la nostra fonte principale è un greco.",
+    "goals": [
+      "Ricostruire le tappe delle guerre persiane",
+      "Spiegare il ruolo di Maratona, Termopili e Salamina",
+      "Capire perché le poleis vinsero",
+      "Valutare Erodoto come fonte"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel <b>499 a.C.</b> le città greche dell'Asia Minore (<b>Ionia</b>), sotto il dominio persiano, si ribellano, aiutate da Atene. Il re <b>Dario I</b> reprime la rivolta e decide di punire Atene. Nel <b>490 a.C.</b> una spedizione persiana sbarca a <b>Maratona</b>. Gli Ateniesi guidati da <b>Milziade</b> vincono (la leggenda del messaggero Filippide che corre ad Atene a dare l'annuncio, 42 km, è tarda e dubbia). Nel <b>480 a.C.</b> il figlio di Dario, <b>Serse</b>, invade con un grande esercito e una grande flotta. <b>Leonida</b> con pochi opliti spartani e alleati ritarda l'avanzata alle <b>Termopili</b> e muore; i Persiani bruciano Atene, evacuata prima. Ma la flotta greca, ispirata da <b>Temistocle</b>, vince a <b>Salamina</b> (480) in uno stretto dove i navigli persiani, più numerosi, non riescono a manovrare. Nel <b>479</b> a <b>Platea</b> l'esercito greco sconfigge i Persiani rimasti.",
+      "spiegazioni_alternative": [
+        "490 Maratona (Milziade); 480 Termopili + Salamina (Temistocle); 479 Platea.",
+        "Salamina: vittoria navale in uno stretto."
+      ],
+      "esempio_svolto": [
+        "Terreno e numero",
+        "Persiani più numerosi, ma nello stretto di Salamina le navi non potevano manovrare: conta lo spazio, non solo i numeri."
+      ],
+      "prova": {
+        "domanda": "Chi guidò la flotta greca a Salamina?",
+        "opzioni": [
+          "Temistocle",
+          "Leonida",
+          "Milziade",
+          "Pericle"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "480 a.C."
+      },
+      "perche": "Una piccola polis poteva battere un impero grazie al terreno (stretti, passi), alla flotta e alla motivazione di chi difendeva la propria casa.",
+      "interattivo": true
+    },
+    {
+      "testo": "Dopo la vittoria, le poleis dell'Egeo vogliono continuare la guerra per liberare gli Ioni. Nel <b>478 a.C.</b> nasce la <b>Lega delio-attica</b> con sede a Delo, guidata da Atene: ogni città dà navi o denaro (<i>phoros</i>) per la flotta comune. Col tempo il tesoro di Delo è trasferito ad Atene (454 a.C.) e la Lega diventa di fatto un <b>impero ateniese</b>: le città alleate che vogliono uscire vengono costrette a restare. Sparta, che non ama le guerre lontane, si ritira nel Peloponneso e guarda con sospetto la crescita di Atene. È il seme di una nuova guerra: quella tra Atene e Sparta.",
+      "spiegazioni_alternative": [
+        "Lega delio-attica: 478 a.C., sede a Delo, poi tesoro ad Atene (454).",
+        "Atene = mare e democrazia. Sparta = terra e oligarchia."
+      ],
+      "esempio_svolto": [
+        "Perché conviene?",
+        "Per un'alleata è più comodo pagare Atene che costruire una flotta: ma così dipende da lei."
+      ],
+      "prova": {
+        "domanda": "Come diventò la Lega delio-attica un impero?",
+        "opzioni": [
+          "Atene usò il tributo e impedì agli alleati di uscire",
+          "Sparta la conquistò",
+          "I Persiani la guidarono",
+          "Venne sciolta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Controllo del tesoro e della flotta."
+      },
+      "perche": "Un'alleanza nata per difendersi può trasformarsi in un dominio. Atene passa dal ruolo di liberatrice a quello di potenza che impone le sue condizioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Erodoto</b> di Alicarnasso (circa 484-425 a.C.) scrisse le <b>Storie</b> per raccontare «perché Greci e barbari si fecero la guerra». Cicerone lo chiamerà «padre della storia». Raccoglie testimonianze viaggiando e dice quando riferisce solo ciò che ha sentito dire. Ma la sua è la versione greca (e in gran parte ateniese): i numeri dell'esercito di Serse (oltre un milione di uomini) sono quasi certamente esagerati. Un'altra fonte è la tragedia di <b>Eschilo</b>, <i>I Persiani</i> (472 a.C.): un autore che combatté a Salamina e scrisse l'unica tragedia greca che racconta fatti storici, dal punto di vista dei vinti, con rispetto. Dai Persiani abbiamo poche fonti dirette sulla guerra.",
+      "spiegazioni_alternative": [
+        "Erodoto = Storie, padre della storia; fonte greca, numeri da verificare.",
+        "Eschilo = I Persiani (472 a.C.), testimone di Salamina."
+      ],
+      "esempio_svolto": [
+        "Domande allo storico",
+        "Quanti erano i Persiani? Erodoto dice più di un milione. Un esercito simile non si poteva rifornire: le stime moderne parlano di decine di migliaia."
+      ],
+      "prova": {
+        "domanda": "Perché Erodoto è chiamato «padre della storia»?",
+        "opzioni": [
+          "Raccolse testimonianze e distinse ciò che sapeva da ciò che gli era stato detto",
+          "Fu il primo a scrivere",
+          "Fu un re",
+          "Fu soldato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un metodo di ricerca."
+      },
+      "perche": "Erodoto dichiara già le sue fonti e i suoi dubbi: un'abitudine che ancora oggi distingue una ricerca da una propaganda. Ma resta una voce sola, e di parte.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In che anno a.C. si combatté la battaglia di Maratona?",
+      "risposta_numerica": 490,
+      "tolleranza": 0,
+      "suggerimento": "Dieci anni prima di Salamina.",
+      "spiegazione": "490 a.C."
+    },
+    {
+      "domanda": "Chi guidava gli Ateniesi a Maratona?",
+      "opzioni": [
+        "Milziade",
+        "Temistocle",
+        "Pericle",
+        "Leonida"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Milziade",
+      "spiegazione": "Un generale ateniese."
+    },
+    {
+      "domanda": "Perché Salamina fu decisiva?",
+      "opzioni": [
+        "Nello stretto i Persiani non potevano manovrare",
+        "Gli Spartani guidavano la flotta greca",
+        "I Persiani avevano meno navi dei Greci",
+        "Fu combattuta in mare aperto e senza vincoli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nello stretto i Persiani non potevano manovrare",
+      "spiegazione": "Sfruttò il terreno."
+    },
+    {
+      "domanda": "La Lega delio-attica fu fondata nel…",
+      "opzioni": [
+        "478 a.C.",
+        "431 a.C.",
+        "594 a.C.",
+        "323 a.C."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "478 a.C.",
+      "spiegazione": "Dopo le guerre persiane."
+    },
+    {
+      "domanda": "Perché i numeri di Erodoto sono dubbi?",
+      "opzioni": [
+        "Sono esagerati rispetto ai rifornimenti possibili",
+        "Erodoto non era presente alle battaglie",
+        "Sono troppo piccoli per un grande impero",
+        "Sono corretti perché confermati dai Persiani"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sono esagerati rispetto ai rifornimenti possibili",
+      "spiegazione": "Un milione di uomini è improbabile."
+    }
+  ]
+}

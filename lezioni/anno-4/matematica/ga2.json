@@ -1,0 +1,137 @@
+{
+  "id": "ga2",
+  "titolo": "Vettori nello spazio",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un vettore dice quanto e verso dove: una forza, una velocità, uno spostamento. Nello spazio ha tre componenti. Il prodotto scalare misura quanto due vettori vanno nella stessa direzione, il prodotto vettoriale costruisce la direzione perpendicolare a entrambi.",
+    "goals": [
+      "Calcolare modulo e somma di vettori in 3D",
+      "Usare il prodotto scalare per angoli e perpendicolarità",
+      "Calcolare il prodotto vettoriale e l'area del parallelogramma"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un vettore è <b>v = (a; b; c)</b>. Il <b>modulo</b> è <b>|v| = √(a² + b² + c²)</b> e la somma si fa <b>componente per componente</b>. Moltiplicare per un numero k allunga o accorcia (e inverte se k è negativo).",
+      "spiegazioni_alternative": [
+        "Un vettore nello spazio è una freccia con tre componenti. Si sommano componente per componente. Il modulo è la lunghezza e si calcola con Pitagora a tre dimensioni. Moltiplicare per k allunga (k > 1), accorcia (0 < k < 1) o inverte (k < 0)."
+      ],
+      "esempio_svolto": [
+        "u = (1; 2; 2), v = (3; 0; −1)",
+        "u + v = <b>(4; 2; 1)</b>.",
+        "|u| = √(1 + 4 + 4) = <b>3</b>.",
+        "2u = <b>(2; 4; 4)</b>."
+      ],
+      "prova": {
+        "domanda": "Modulo di (2; 3; 6).",
+        "opzioni": [
+          "7",
+          "11",
+          "√11",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(4 + 9 + 36) = 7."
+      },
+      "perche": "Le componenti sono gli spostamenti lungo i tre assi: sommare spostamenti vuol dire sommare le singole componenti. Il modulo è la distanza dall'origine al punto finale."
+    },
+    {
+      "testo": "Il <b>prodotto scalare</b> è un numero: <b>u · v = a a' + b b' + c c'</b>, ed è anche <b>|u||v| cos θ</b>. Se è <b>zero</b> i vettori sono <b>perpendicolari</b>. Se è positivo l'angolo è acuto, se è negativo ottuso.",
+      "spiegazioni_alternative": [
+        "Il prodotto scalare è un numero che dice quanto due vettori \"vanno nella stessa direzione\": positivo se l'angolo è acuto, zero se sono perpendicolari, negativo se è ottuso. Si calcola moltiplicando le componenti corrispondenti e sommando."
+      ],
+      "esempio_svolto": [
+        "u = (1; 2; 2) e v = (2; 1; −2)",
+        "u · v = 2 + 2 − 4 = <b>0</b>: perpendicolari.",
+        "Altro caso: u = (1; 0; 0), v = (1; 1; 0): u · v = 1, |u| = 1, |v| = √2.",
+        "cos θ = 1/√2 = √2/2 (razionalizzo moltiplicando sopra e sotto per √2), quindi <b>θ = 45°</b>."
+      ],
+      "prova": {
+        "domanda": "u = (1; 1; 1) e v = (1; −1; 0). Sono perpendicolari?",
+        "opzioni": [
+          "Sì, u · v = 0",
+          "No, u · v = 2",
+          "No, u · v = 1",
+          "Non si può dire"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1 − 1 + 0 = 0."
+      },
+      "perche": "Il prodotto scalare misura la proiezione di un vettore sull'altro, per il modulo dell'altro. Quando uno è perpendicolare all'altro, la proiezione è zero."
+    },
+    {
+      "testo": "Il <b>prodotto vettoriale</b> u × v è un vettore <b>perpendicolare a entrambi</b>. Le sue componenti sono <b>(bc' − cb'; ca' − ac'; ab' − ba')</b> e il suo modulo è l'<b>area del parallelogramma</b> costruito su u e v.",
+      "spiegazioni_alternative": [
+        "Il prodotto vettoriale dà un nuovo vettore perpendicolare ai due di partenza (come la direzione di una vite che gira da u verso v). Il suo modulo è l'area del parallelogramma costruito sui due vettori, quindi è zero se sono paralleli."
+      ],
+      "esempio_svolto": [
+        "(1; 2; 3) × (4; 5; 6)",
+        "Prima componente: 2 · 6 − 3 · 5 = −3.",
+        "Seconda: 3 · 4 − 1 · 6 = 6.",
+        "Terza: 1 · 5 − 2 · 4 = −3.",
+        "Risultato: <b>(−3; 6; −3)</b>.",
+        "Controllo: (−3; 6; −3) · (1; 2; 3) = −3 + 12 − 9 = 0. Torna."
+      ],
+      "prova": {
+        "domanda": "(1; 0; 0) × (0; 1; 0) = ?",
+        "opzioni": [
+          "(0; 0; 1)",
+          "(0; 0; 0)",
+          "(1; 1; 0)",
+          "(0; 0; −1)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x × y = z: la regola della mano destra."
+      },
+      "perche": "Cerca la direzione che non è né in u né in v: nello spazio è unica (a meno del verso). Il modulo vale |u||v| sin θ, che è base per altezza del parallelogramma."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Modulo di (1; 4; 8).",
+      "risposta_numerica": 9,
+      "tolleranza": 0.01,
+      "suggerimento": "1 + 16 + 64.",
+      "spiegazione": "√81 = 9."
+    },
+    {
+      "domanda": "(2; 1; 0) · (1; −2; 5) = ?",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "2 − 2 + 0.",
+      "spiegazione": "Zero: i vettori sono perpendicolari."
+    },
+    {
+      "domanda": "Se u · v &gt; 0, l'angolo tra i vettori è…",
+      "opzioni": [
+        "acuto",
+        "ottuso",
+        "retto",
+        "piatto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "acuto",
+      "spiegazione": "Il coseno è positivo."
+    },
+    {
+      "domanda": "(1; 2; 3) × (4; 5; 6) ha prima componente…",
+      "risposta_numerica": -3,
+      "tolleranza": 0.01,
+      "suggerimento": "b c' − c b' = 2 · 6 − 3 · 5.",
+      "spiegazione": "12 − 15 = −3."
+    },
+    {
+      "domanda": "|u × v| è…",
+      "opzioni": [
+        "l'area del parallelogramma su u e v",
+        "il volume del parallelepipedo",
+        "la lunghezza della proiezione",
+        "sempre 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'area del parallelogramma su u e v",
+      "spiegazione": "|u||v| sin θ è base per altezza."
+    }
+  ]
+}

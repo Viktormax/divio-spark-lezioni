@@ -1,0 +1,108 @@
+{
+  "id": "geo1",
+  "titolo": "Coordinate: latitudine e longitudine",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Ogni punto della Terra ha un indirizzo di due numeri. Con latitudine e longitudine puoi trovare Cagliari, una nave in mezzo al mare o un rifugio in montagna.",
+    "goals": [
+      "Distinguere paralleli e meridiani",
+      "Leggere latitudine e longitudine",
+      "Calcolare distanze approssimate",
+      "Capire il fuso orario"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La Terra è quasi una sfera che ruota attorno a un asse: i punti dove l'asse esce sono i <b>poli</b>. I <b>paralleli</b> sono cerchi paralleli all'<b>equatore</b> (il più grande, latitudine 0°). I <b>meridiani</b> sono semicerchi da polo a polo; quello di riferimento è il meridiano di <b>Greenwich</b> (longitudine 0°). <b>Latitudine</b> = distanza angolare dall'equatore, da 0° a 90° Nord o Sud. <b>Longitudine</b> = distanza angolare da Greenwich, da 0° a 180° Est o Ovest. Cagliari è circa a <b>39° N, 9° E</b>. Un grado di latitudine misura circa <b>111 km</b> ovunque; un grado di longitudine è 111 km all'equatore e diminuisce fino a 0 ai poli.",
+      "spiegazioni_alternative": [
+        "Paralleli = orizzontali, latitudine. Meridiani = verticali, longitudine.",
+        "Equatore 0° di latitudine. Greenwich 0° di longitudine."
+      ],
+      "esempio_svolto": [
+        "Distanza in latitudine",
+        "Da 39° N a 41° N: 2° × 111 km ≈ 222 km (in linea verticale)."
+      ],
+      "prova": {
+        "domanda": "Quale linea è lo 0° di latitudine?",
+        "opzioni": [
+          "L'equatore",
+          "Il meridiano di Greenwich",
+          "Il tropico del Cancro",
+          "Il circolo polare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'equatore divide la Terra in emisferi Nord e Sud."
+      },
+      "perche": "Latitudine e longitudine sono angoli: per questo si misurano in gradi, primi e secondi (1° = 60', 1' = 60'')."
+    },
+    {
+      "testo": "<b>Fusi orari.</b> La Terra compie un giro (360°) in 24 ore: ogni ora corrisponde a <b>15°</b> di longitudine. Il globo è diviso in 24 <b>fusi</b> da 15°. Si parte da Greenwich (UTC). L'Italia è nel fuso di +1 (CET) e in estate +2 (ora legale). Andando verso est è più tardi, verso ovest più presto. La <b>linea del cambiamento di data</b> è circa a 180°: passandola verso est si torna indietro di un giorno. Esempio: a Roma sono le 12; a New York (fuso -6 rispetto a Roma, circa) sono le 6.",
+      "spiegazioni_alternative": [
+        "15° = 1 ora. 360°/15° = 24 fusi.",
+        "Est = avanti. Ovest = indietro."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Fuso a 75° O: diviso 15 = 5 ore indietro rispetto a Greenwich."
+      ],
+      "prova": {
+        "domanda": "Quanti gradi di longitudine corrispondono a un'ora?",
+        "opzioni": [
+          "15",
+          "24",
+          "30",
+          "60"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "360/24 = 15."
+      },
+      "perche": "Il Sole sorge prima a est: dove il Sole è già alto è più tardi. L'angolo (15° per ora) spiega tutto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La latitudine si misura da…",
+      "opzioni": [
+        "equatore",
+        "Greenwich",
+        "Polo Nord solo",
+        "tropici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "equatore",
+      "spiegazione": "0° all'equatore."
+    },
+    {
+      "domanda": "Un grado di latitudine misura circa (km):",
+      "risposta_numerica": 111,
+      "tolleranza": 3,
+      "suggerimento": "Circonferenza 40000 km / 360.",
+      "spiegazione": "40.000/360 ≈ 111."
+    },
+    {
+      "domanda": "Se a Greenwich sono le 12, a 30° E sono le…",
+      "opzioni": [
+        "14",
+        "10",
+        "12",
+        "13"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "14",
+      "spiegazione": "30° = 2 ore avanti."
+    },
+    {
+      "domanda": "Il meridiano di riferimento passa per…",
+      "opzioni": [
+        "Greenwich",
+        "Roma",
+        "Parigi",
+        "New York"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Greenwich",
+      "spiegazione": "Convenzione del 1884."
+    }
+  ]
+}

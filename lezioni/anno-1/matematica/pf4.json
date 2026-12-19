@@ -1,0 +1,133 @@
+{
+  "id": "pf4",
+  "titolo": "Leggere i grafici cartesiani",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "In fisica ogni esperimento finisce in un grafico. Chi lo sa leggere vede le leggi: pendenza = velocità, area = spazio percorso, curva = accelerazione.",
+    "goals": [
+      "Leggere e disegnare punti su un grafico",
+      "Calcolare la pendenza di una retta",
+      "Riconoscere i grafici di proporzionalità",
+      "Interpretare area e pendenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>grafico cartesiano</b> ha due assi: x orizzontale (spesso il tempo) e y verticale (la grandezza misurata). Ogni punto (x; y) è una coppia di valori. Il grafico di una <b>proporzionalità diretta</b> è una <b>retta per l'origine</b>; quello di una relazione lineare con valore iniziale è y = m·x + q. La <b>pendenza m = Δy/Δx</b> dice di quanto cresce y per ogni unità di x. Muovi la retta.",
+      "spiegazioni_alternative": [
+        "Per calcolare m scegli due punti lontani: (x₁; y₁), (x₂; y₂), poi m = (y₂ − y₁)/(x₂ − x₁).",
+        "Retta che sale: m > 0. Orizzontale: m = 0. Scende: m < 0."
+      ],
+      "esempio_svolto": [
+        "Una macchina parte da 10 m e dopo 4 s è a 50 m",
+        "m = (50 − 10)/4 = <b>10 m/s</b>",
+        "Equazione: s = 10·t + 10"
+      ],
+      "prova": {
+        "domanda": "Pendenza della retta per (0; 2) e (4; 10):",
+        "opzioni": [
+          "2",
+          "8",
+          "0,5",
+          "12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8/4."
+      },
+      "perche": "La pendenza è il \"tasso di variazione\". Nel grafico spazio-tempo la pendenza è la velocità; nel grafico velocità-tempo l'accelerazione; nel grafico forza-allungamento di una molla la costante elastica.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Altre curve</b>: la proporzionalità inversa è un'<b>iperbole</b> (y = k/x, mai tocca gli assi); la relazione quadratica è una <b>parabola</b> (y = kx²: lo spazio in caduta libera, s = ½gt²). L'<b>area sotto un grafico</b> ha un significato: nel grafico velocità-tempo l'area è lo spazio percorso (v·t). Per riconoscere la legge: se la retta passa per l'origine è diretta; se i punti si allineano mettendo x² sull'asse, è quadratica.",
+      "spiegazioni_alternative": [
+        "Linearizzare: se y = k·x², il grafico di y contro x² è una retta. Si usa per verificare le leggi."
+      ],
+      "esempio_svolto": [
+        "Grafico v-t: 10 m/s costanti per 5 s",
+        "area = 10·5 = <b>50 m</b>",
+        "Da 0 a 10 m/s in 5 s (triangolo): area = ½·5·10 = 25 m."
+      ],
+      "prova": {
+        "domanda": "Nel grafico velocità-tempo l'area rappresenta…",
+        "opzioni": [
+          "lo spazio percorso",
+          "l'accelerazione",
+          "la forza",
+          "il tempo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "v·t."
+      },
+      "perche": "Un'area di un rettangolo base × altezza, con base = tempo e altezza = velocità, è proprio v·t, cioè lo spazio. Questa idea (l'area come somma) tornerà con gli integrali in quinta."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: scegliere scale diverse sugli assi senza accorgersene (una retta può sembrare più ripida); non scrivere le unità di misura sugli assi; unire i punti con una spezzata invece di tracciare la <b>retta di miglior accordo</b> (i dati sperimentali hanno errori, non stanno tutti esattamente sulla retta); leggere la pendenza con punti troppo vicini. Un buon grafico ha: titolo, assi con grandezza e unità, scala regolare, punti ben visibili e linea che segue la tendenza.",
+      "spiegazioni_alternative": [
+        "Controlla sempre: unità sugli assi, scala uniforme, origine visibile."
+      ],
+      "esempio_svolto": [
+        "Dati: (1; 2,1), (2; 3,9), (3; 6,2), (4; 7,8): quasi allineati, pendenza circa 1,9 → y ≈ 1,9x + 0,2."
+      ],
+      "prova": {
+        "domanda": "I punti sperimentali non stanno esattamente su una retta. Si traccia…",
+        "opzioni": [
+          "la retta che passa vicino a tutti",
+          "una spezzata",
+          "una curva qualunque",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Miglior accordo."
+      },
+      "perche": "Un grafico è un argomento visivo: se le scale o le unità sono sbagliate, comunica un messaggio sbagliato. Nella fisica sperimentale la retta di regressione stima la legge nascosta nei dati con errore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Punti (1; 3) e (5; 11): pendenza",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "8/4.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "v = 4 m/s costante per 6 s: area (m)",
+      "risposta_numerica": 24,
+      "tolleranza": 0.1,
+      "suggerimento": "4·6.",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "Da 0 a 12 m/s in 4 s: area del triangolo (m)",
+      "risposta_numerica": 24,
+      "tolleranza": 0.1,
+      "suggerimento": "½·4·12.",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "y = k/x ha come grafico…",
+      "opzioni": [
+        "un'iperbole",
+        "una retta",
+        "una parabola",
+        "un cerchio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un'iperbole",
+      "spiegazione": "Proporzione inversa."
+    },
+    {
+      "domanda": "Una retta per l'origine indica…",
+      "opzioni": [
+        "proporzionalità diretta",
+        "proporzionalità inversa",
+        "proporzionalità quadratica",
+        "grandezza costante"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "proporzionalità diretta",
+      "spiegazione": "y = kx."
+    }
+  ]
+}

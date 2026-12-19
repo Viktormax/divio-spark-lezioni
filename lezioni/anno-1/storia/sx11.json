@@ -1,0 +1,146 @@
+{
+  "id": "sx11",
+  "titolo": "Alessandro in Oriente",
+  "anno": 1,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Re a vent'anni, morto a trentatré, in mezzo ha conquistato un impero che arrivava fino all'India. Ma fu davvero un genio, o la sua macchina da guerra era già pronta?",
+    "goals": [
+      "Seguire le tappe della conquista",
+      "Riconoscere le battaglie principali",
+      "Capire le scelte di Alessandro (anche quella dell'ammutinamento)",
+      "Distinguere realtà e leggenda"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel <b>334 a.C.</b> Alessandro attraversa l'Ellesponto con circa 40 000 uomini. Vince sul fiume <b>Granico</b> (334), poi a <b>Isso</b> (333) contro il re persiano <b>Dario III</b>, che fugge. Conquista la Fenicia (assedio di Tiro, 332) e l'Egitto, dove fonda <b>Alessandria</b> (331). A <b>Gaugamela</b> (331) sconfigge di nuovo Dario; poi occupa Babilonia, Susa e <b>Persepoli</b> (330), la capitale cerimoniale, che viene incendiata. Dario è ucciso dai suoi. Alessandro continua verso est: Battriana, Sogdiana, e nel <b>326</b> vince sull'<b>Idaspe</b> contro il re indiano Poro.",
+      "spiegazioni_alternative": [
+        "334 Granico; 333 Isso; 331 Alessandria e Gaugamela; 330 Persepoli; 326 Idaspe; 323 morte.",
+        "Dario III: ultimo re achemenide."
+      ],
+      "esempio_svolto": [
+        "Distanze",
+        "Da Pella a Idaspe sono circa 5 000 km in linea d'aria: più di 10 anni a piedi con armi e carri."
+      ],
+      "prova": {
+        "domanda": "In quale battaglia Alessandro sconfisse definitivamente Dario III?",
+        "opzioni": [
+          "Gaugamela",
+          "Granico",
+          "Maratona",
+          "Cheronea"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "331 a.C."
+      },
+      "perche": "Alessandro non è solo un genio: eredita un esercito professionale di Filippo. Ma ha il coraggio di rischiare, la rapidità e la capacità di adattarsi a nemici e territori molto diversi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>326</b>, dopo l'Idaspe, i soldati sono esausti: otto anni di marce, monsoni, ferite, nostalgia di casa. Sul fiume Ifasi si <b>rifiutano di proseguire</b>. Alessandro, secondo le fonti, resta tre giorni nella tenda, poi cede e torna indietro. Il ritorno è durissimo: la traversata del deserto della Gedrosia costa molte vite. Nel <b>324</b> a Susa organizza nozze di massa tra suoi ufficiali e donne persiane e sposa lui stesso figlie di re persiani. Vuole una classe dirigente mista. Parte dei Macedoni mugugna. Il <b>323 a.C.</b> muore a Babilonia a 32 anni, forse per febbre, forse per eccessi di vino; la tesi dell'avvelenamento non è provata.",
+      "spiegazioni_alternative": [
+        "326 Ifasi: ammutinamento e ritorno. 324 nozze di Susa. 323 morte a Babilonia.",
+        "Cause della morte: dibattuto, non provato l'avvelenamento."
+      ],
+      "esempio_svolto": [
+        "Mescolanza",
+        "Le nozze di Susa vogliono unire élite macedone e persiana: un'idea nuova di impero."
+      ],
+      "prova": {
+        "domanda": "Dove morì Alessandro?",
+        "opzioni": [
+          "A Babilonia",
+          "In Macedonia",
+          "In India",
+          "Ad Atene"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "323 a.C."
+      },
+      "perche": "Anche un grande comandante dipende dai suoi soldati. La storia non è solo conquiste: è anche limiti, fatica e compromessi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le fonti su Alessandro sono quasi tutte <b>tarde</b>: <b>Arriano</b> (II sec. d.C.) è considerato il più affidabile perché usa autori contemporanei (Tolomeo, Aristobulo), poi <b>Plutarco</b>, <b>Diodoro</b>, <b>Curzio Rufo</b>. Intorno al suo nome si sviluppa il <b>Romanzo di Alessandro</b>, pieno di leggende: Alessandro che scopre la pozione dell'immortalità o scende in fondo al mare. Un caso noto: il nodo di Gordio. Secondo il racconto, chi sciolse il nodo avrebbe dominato l'Asia; Alessandro lo avrebbe tagliato con la spada. Nei racconti antichi le versioni non coincidono.",
+      "spiegazioni_alternative": [
+        "Arriano = fonte principale, usa autori contemporanei. Romanzo = leggenda.",
+        "Monete = fonte materiale."
+      ],
+      "esempio_svolto": [
+        "Leggenda o dato?",
+        "«Alessandro taglia il nodo»: aneddoto con più versioni. «Alessandro vince a Gaugamela nel 331»: fatto confermato da più fonti."
+      ],
+      "prova": {
+        "domanda": "Quale fonte è considerata la più affidabile su Alessandro?",
+        "opzioni": [
+          "Arriano",
+          "Il Romanzo di Alessandro",
+          "Una leggenda orale",
+          "Un film"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Usa autori contemporanei."
+      },
+      "perche": "Per un personaggio così celebre, bisogna separare ciò che sappiamo da ciò che si è raccontato. Sul nodo di Gordio, per esempio, la versione più famosa non è l'unica.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In che anno a.C. Alessandro fondò Alessandria d'Egitto (scrivi solo il numero)?",
+      "risposta_numerica": 331,
+      "tolleranza": 1,
+      "suggerimento": "Anno di Gaugamela.",
+      "spiegazione": "331 a.C."
+    },
+    {
+      "domanda": "Chi era Dario III?",
+      "opzioni": [
+        "L'ultimo re persiano della dinastia achemenide",
+        "Un generale greco di Alessandro Magno",
+        "Un re indiano sconfitto sul fiume Idaspe",
+        "Un faraone d'Egitto della dinastia tolemaica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'ultimo re persiano della dinastia achemenide",
+      "spiegazione": "Sconfitto a Isso e Gaugamela."
+    },
+    {
+      "domanda": "Perché Alessandro tornò indietro dall'India?",
+      "opzioni": [
+        "L'esercito, stremato, si rifiutò di proseguire",
+        "Perse una grande battaglia contro Poro",
+        "Fu catturato da un re indiano nemico",
+        "Cadde gravemente malato a Pella, in patria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'esercito, stremato, si rifiutò di proseguire",
+      "spiegazione": "326 a.C."
+    },
+    {
+      "domanda": "Che cos'è il Romanzo di Alessandro?",
+      "opzioni": [
+        "Una raccolta di racconti leggendari",
+        "Il suo diario personale di campagna",
+        "Una cronaca ufficiale scritta a corte",
+        "Un trattato di arte della guerra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Una raccolta di racconti leggendari",
+      "spiegazione": "Fonte per il mito."
+    },
+    {
+      "domanda": "La causa della morte di Alessandro è…",
+      "opzioni": [
+        "incerta e discussa",
+        "certamente un avvelenamento",
+        "una battaglia",
+        "la vecchiaia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "incerta e discussa",
+      "spiegazione": "Febbre, eccessi o altro: non dimostrato."
+    }
+  ]
+}

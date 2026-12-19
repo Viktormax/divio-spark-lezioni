@@ -1,0 +1,128 @@
+{
+  "id": "og3",
+  "titolo": "Lenti sottili e strumenti ottici",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Occhiali, macchine fotografiche, microscopi: tutto si basa su lenti. Con un'unica equazione (identica a quella degli specchi) si capisce l'immagine di ciascuno.",
+    "goals": [
+      "Distinguere lenti convergenti e divergenti",
+      "Usare 1/f = 1/d + 1/d′",
+      "Costruire l'immagine con i raggi principali",
+      "Capire occhio, occhiale e lente d'ingrandimento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>lente convergente</b> (centro più spesso dei bordi) fa convergere i raggi paralleli nel <b>fuoco</b> a distanza <b>f</b>; la <b>divergente</b> li allarga (f &lt; 0). Equazione delle lenti sottili: <b>1/f = 1/d + 1/d′</b>, ingrandimento <b>m = −d′/d</b>. Raggi principali: parallelo all'asse → passa per il fuoco; per il centro → non devia. Muovi l'oggetto nella simulazione: lontano dalla lente l'immagine è reale e capovolta, dentro il fuoco virtuale e ingrandita.",
+      "spiegazioni_alternative": [
+        "Potenza di una lente P = 1/f in diottrie (f in metri): occhiali da −2 D sono divergenti con f = −50 cm.",
+        "d′ &gt; 0: immagine reale (si può proiettare su uno schermo). d′ &lt; 0: virtuale."
+      ],
+      "esempio_svolto": [
+        "Lente f = 10 cm, oggetto a 15 cm",
+        "1/d′ = 1/10 − 1/15 = 1/30 → d′ = <b>30 cm</b>",
+        "m = −30/15 = <b>−2</b> (capovolta, doppia)."
+      ],
+      "prova": {
+        "domanda": "Un oggetto a 2f da una lente convergente produce immagine…",
+        "opzioni": [
+          "reale, capovolta, uguale",
+          "virtuale",
+          "ingrandita",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "d′ = 2f, m = −1."
+      },
+      "perche": "La lente è formata da due superfici curve: ogni raggio viene rifratto due volte con la legge di Snell e per piccoli angoli i raggi convergono tutti nello stesso punto. Il fuoco dipende dalla curvatura e dall'indice (formula del costruttore di lenti).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Strumenti</b>. <b>Lente d'ingrandimento</b>: oggetto dentro il fuoco, immagine virtuale e ingrandita; ingrandimento angolare ≈ 25 cm/f. <b>Macchina fotografica</b>: obiettivo che forma un'immagine reale capovolta sul sensore. <b>Microscopio</b>: due lenti convergenti (obiettivo + oculare), ingrandimenti che si moltiplicano. <b>Telescopio rifrattore</b>: obiettivo di grande f e oculare di f piccolo, ingrandimento = f_ob/f_oc.",
+      "spiegazioni_alternative": [
+        "Telescopio: più grande è l'obiettivo, più luce raccoglie e più dettagli mostra."
+      ],
+      "esempio_svolto": [
+        "Telescopio con f_ob = 1000 mm e f_oc = 25 mm",
+        "Ingrandimento = 1000/25 = <b>40×</b>"
+      ],
+      "prova": {
+        "domanda": "L'ingrandimento di un telescopio rifrattore è…",
+        "opzioni": [
+          "f_ob/f_oc",
+          "f_oc/f_ob",
+          "f_ob·f_oc",
+          "f_ob + f_oc"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rapporto delle focali."
+      },
+      "perche": "Lo strumento non crea dettagli: aumenta l'angolo sotto cui l'oggetto è visto, quindi più dettagli risolvibili dall'occhio. Il limite finale è la diffrazione (prossimo modulo)."
+    },
+    {
+      "testo": "<b>L'occhio</b>: la cornea e il cristallino formano un'immagine reale e capovolta sulla retina; il cristallino cambia curvatura per mettere a fuoco (accomodazione). <b>Miopia</b>: l'immagine si forma prima della retina; si corregge con lenti <b>divergenti</b>. <b>Ipermetropia</b> (e presbiopia): dopo la retina; lenti <b>convergenti</b>. Il punto prossimo di un occhio normale è a 25 cm. La potenza dell'occhio è circa 60 D.",
+      "spiegazioni_alternative": [
+        "Miopi: vedono bene da vicino, male da lontano. Occhiali con lenti concave (divergenti)."
+      ],
+      "esempio_svolto": [
+        "Un miope ha punto remoto a 50 cm. Lente per correggerlo",
+        "Deve formare immagine virtuale a 50 cm di un oggetto lontano: f = −0,5 m → <b>P = −2 D</b>"
+      ],
+      "prova": {
+        "domanda": "Per correggere la miopia si usano lenti…",
+        "opzioni": [
+          "divergenti",
+          "convergenti",
+          "piane",
+          "polarizzate"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Allontanano il fuoco."
+      },
+      "perche": "Un occhio miope è \"troppo potente\" per la sua lunghezza: serve una lente divergente per ridurre la convergenza totale; l'ipermetrope ha il problema opposto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Lente f = 20 cm, d = 30 cm: d′ (cm)",
+      "risposta_numerica": 60,
+      "tolleranza": 0.5,
+      "suggerimento": "1/f − 1/d.",
+      "spiegazione": "60."
+    },
+    {
+      "domanda": "Stesso caso: ingrandimento m",
+      "risposta_numerica": -2,
+      "tolleranza": 0.05,
+      "suggerimento": "−d′/d.",
+      "spiegazione": "−2."
+    },
+    {
+      "domanda": "Lente f = 50 cm: potenza (D)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "1/f(m).",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Obiettivo f = 800 mm, oculare f = 20 mm: ingrandimento",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "Rapporto.",
+      "spiegazione": "40."
+    },
+    {
+      "domanda": "Oggetto nel fuoco di una convergente:",
+      "opzioni": [
+        "immagine all'infinito",
+        "reale",
+        "virtuale ingrandita vicina",
+        "rimpicciolita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "immagine all'infinito",
+      "spiegazione": "Raggi paralleli."
+    }
+  ]
+}

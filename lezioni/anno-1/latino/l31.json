@@ -1,0 +1,146 @@
+{
+  "id": "l31",
+  "titolo": "Terza declinazione: i nomi imparisillabi",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Re, console, soldato, uomo: la 3ª declinazione è la più numerosa e la più varia, perché il nominativo non rivela il tema. Qui la regola d'oro: si parte dal genitivo.",
+    "goals": [
+      "Ricavare il tema dal genitivo",
+      "Declinare rex, miles, consul",
+      "Riconoscere le trasformazioni del nominativo",
+      "Conoscere le desinenze della 3ª"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>3ª declinazione</b> ha genitivo singolare in <b>-is</b>. Il <b>tema</b> si ricava togliendo -is dal genitivo: <b>rex, regis</b> → tema <b>reg-</b>. Desinenze: <b>sing.</b> -s o nulla (nom.), -is (gen.), -i (dat.), -em (acc.), = nom. (voc.), -e (abl.); <b>plur.</b> -es, -um, -ibus, -es, -es, -ibus. <b>Rex</b>: rex, regis, regi, regem, rex, rege; reges, regum, regibus, reges, reges, regibus. Maschili e femminili hanno le stesse desinenze.",
+      "spiegazioni_alternative": [
+        "Impara a leggere il lemma: <b>consul, consulis</b> (m.) → tema consul-; <b>miles, militis</b> → tema milit-; <b>homo, hominis</b> → tema homin-."
+      ],
+      "esempio_svolto": [
+        "<b>Rex populum regit.</b> Il re governa il popolo.",
+        "<b>Milites consulem laudant.</b> I soldati lodano il console.",
+        "<b>Cum rege pugnamus.</b> Combattiamo con il re."
+      ],
+      "prova": {
+        "domanda": "Genitivo plurale di \"rex\":",
+        "opzioni": [
+          "regum",
+          "regium",
+          "regis",
+          "regibus"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-um."
+      },
+      "perche": "Il nominativo è irregolare perché il tema si fonde con la -s (reg + s = rex): è l'unico caso che si discosta dal tema. Perciò il dizionario dà sempre il nominativo e il genitivo."
+    },
+    {
+      "testo": "<b>Trasformazioni del nominativo</b>. Gutturale + s: <b>c/g + s = x</b>: dux (duc-s), rex (reg-s), lex (leg-s), pax (pac-s), lux (luc-s). Dentale + s cade: <b>miles</b> (milit-), <b>pes</b> (ped-), <b>virtus</b> (virtut-). <b>-o, -inis</b> (homo, hominis), <b>-o, -onis</b> (legio, legionis, ratio, rationis): tema in -n-. <b>-or, -oris</b> (amor, amoris, uxor). Il dizionario dà il genitivo proprio perché il nominativo non basta.",
+      "spiegazioni_alternative": [
+        "Per il lessico, associa a ogni nominativo il genitivo: dux, ducis; pax, pacis; miles, militis; homo, hominis; amor, amoris; pes, pedis; lex, legis."
+      ],
+      "esempio_svolto": [
+        "<b>Dux milites ducit.</b> Il comandante guida i soldati.",
+        "<b>Pax belli finem facit.</b> La pace pone fine alla guerra (finis, finis: fine)."
+      ],
+      "prova": {
+        "domanda": "Il tema di \"miles\" è…",
+        "opzioni": [
+          "milit-",
+          "mil-",
+          "miles-",
+          "milite-"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "militis."
+      },
+      "perche": "Sono mutamenti fonetici regolari: gutturale + s = x, dentale + s = s (la dentale cade). Una volta conosciuti i due schemi, puoi prevedere molti nominativi."
+    },
+    {
+      "testo": "<b>Vocabolario</b>: <b>rex, regis</b> (re), <b>dux, ducis</b> (comandante), <b>miles, militis</b> (soldato), <b>consul, consulis</b> (console), <b>pater, patris</b> (padre), <b>mater, matris</b> (madre), <b>frater, fratris</b> (fratello), <b>homo, hominis</b> (uomo), <b>virtus, virtutis</b> (valore, f.), <b>lex, legis</b> (legge, f.), <b>pax, pacis</b> (pace, f.), <b>lux, lucis</b> (luce, f.), <b>amor, amoris</b> (amore), <b>mos, moris</b> (costume), <b>pes, pedis</b> (piede), <b>eques, equitis</b> (cavaliere). Gli accusativi plurali in -es: <b>patres, matres, fratres</b> (accusativo = nominativo plur.).",
+      "spiegazioni_alternative": [
+        "Se in una frase vedi due parole in -es, una sarà soggetto e l'altra oggetto: controlla il verbo."
+      ],
+      "esempio_svolto": [
+        "<b>Patres filios amant.</b> I padri amano i figli.",
+        "<b>Viri legem servant.</b> Gli uomini rispettano la legge."
+      ],
+      "prova": {
+        "domanda": "\"Patres\" può essere…",
+        "opzioni": [
+          "nominativo o accusativo plurale",
+          "solo nominativo",
+          "solo genitivo",
+          "ablativo singolare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-es."
+      },
+      "perche": "In 3ª declinazione il nominativo plurale e l'accusativo plurale coincidono (-es): il contesto (verbo, preposizioni) dice quale caso sia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Accusativo singolare di \"dux\":",
+      "opzioni": [
+        "ducem",
+        "ducum",
+        "ducis",
+        "duci"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ducem",
+      "spiegazione": "Tema duc-."
+    },
+    {
+      "domanda": "Dativo plurale di \"miles\":",
+      "opzioni": [
+        "militibus",
+        "militis",
+        "milibus",
+        "militum"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "militibus",
+      "spiegazione": "-ibus."
+    },
+    {
+      "domanda": "Ablativo singolare di \"rex\":",
+      "opzioni": [
+        "rege",
+        "regi",
+        "reges",
+        "regem"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "rege",
+      "spiegazione": "-e."
+    },
+    {
+      "domanda": "Genitivo di \"homo\":",
+      "opzioni": [
+        "hominis",
+        "homonis",
+        "homis",
+        "homini"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "hominis",
+      "spiegazione": "Tema homin-."
+    },
+    {
+      "domanda": "Traduci \"Consul legem scribit\".",
+      "opzioni": [
+        "Il console scrive la legge",
+        "La legge scrive il console",
+        "I consoli scrivono la legge",
+        "Il console scrive alla legge"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il console scrive la legge",
+      "spiegazione": "consul nom., legem acc."
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "Z5ch20",
+  "titolo": "Fotosintesi: dalla luce agli zuccheri",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Intorno al 1640 il medico fiammingo Van Helmont piantò un salice di 2,3 kg in un vaso con terra pesata. Dopo cinque anni l'albero pesava circa 77 kg, e la terra aveva perso solo poche decine di grammi. Concluse che l'albero si era fatto con l'acqua. Da dove viene in realtà tutta quella massa?",
+    "goals": [
+      "Scrivere l'equazione della fotosintesi e seguire la massa e gli atomi",
+      "Descrivere le reazioni della fase luminosa e usare E = hc/λ",
+      "Descrivere il ciclo di Calvin e il bilancio in ATP e NADPH",
+      "Collegare fotosintesi, ecosistemi e clima"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>6 CO₂ + 6 H₂O + luce → C₆H₁₂O₆ + 6 O₂</b>. È l'opposto della respirazione: <b>endoergonica</b> (circa +2800 kJ per mole di glucosio), con energia dalla luce. La massa dell'albero viene soprattutto dalla <b>CO₂ dell'aria</b>, non dal suolo. Con isotopi (¹⁸O, Ruben e Kamen, 1941) si è mostrato che l'<b>ossigeno prodotto viene dall'acqua</b>, non dalla CO₂.",
+      "esempio_svolto": [
+        "Controlla la conservazione della massa: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (C 12, H 1, O 16).",
+        "Reagenti: 6 · 44 + 6 · 18 = 264 + 108 = 372 g.",
+        "Prodotti: 180 + 6 · 32 = 180 + 192 = 372 g.",
+        "Le masse coincidono: <b>372 g</b>.",
+        "Per 1 mol di glucosio (180 g) si liberano 192 g di O₂."
+      ],
+      "prova": {
+        "domanda": "Da quale molecola proviene l'ossigeno rilasciato dalla fotosintesi?",
+        "opzioni": [
+          "Anidride carbonica",
+          "Glucosio",
+          "Clorofilla",
+          "Acqua"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'acqua è scissa nella fase luminosa."
+      },
+      "perche": "L'equazione è bilanciata, ma interessante è la massa: 264 g di CO₂ diventano 180 g di zucchero. Il carbonio dell'albero era nell'aria."
+    },
+    {
+      "testo": "<b>Fase luminosa</b> (membrane dei tilacoidi). La <b>clorofilla a</b> assorbe soprattutto nel viola-blu (circa 430 nm) e nel rosso (circa 680 nm): riflette il verde. Due fotosistemi (II con P680 e I con P700) lavorano in serie: l'acqua è scissa (2 H₂O → O₂ + 4 H⁺ + 4 e⁻), gli elettroni passano in una catena che pompa H⁺ e fa produrre ATP (<b>fotofosforilazione</b>), e alla fine riducono NADP⁺ a <b>NADPH</b>.<br>Prodotti: <b>ATP, NADPH, O₂</b>.",
+      "esempio_svolto": [
+        "Calcola l'energia di una mole di fotoni di 680 nm. (h = 6,626·10⁻³⁴ J·s; c = 3,00·10⁸ m/s; N<sub>A</sub> = 6,022·10²³)",
+        "Energia per fotone: E = hc/λ = 6,626·10⁻³⁴ · 3,00·10⁸ / 680·10⁻⁹ = 2,92·10⁻¹⁹ J.",
+        "Per una mole: 2,92·10⁻¹⁹ · 6,022·10²³ = 1,76·10⁵ J.",
+        "Risultato: <b>176 kJ/mol</b> di fotoni.",
+        "Un fotone rosso porta circa 1,8 eV."
+      ],
+      "prova": {
+        "domanda": "Perché le foglie ci sembrano verdi?",
+        "opzioni": [
+          "La clorofilla assorbe il verde",
+          "Il verde è l'unico colore usato",
+          "Assorbe rosso e blu, riflette il verde",
+          "Le foglie contengono molto rame"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "I colori assorbiti sono viola-blu e rosso; il verde è riflesso."
+      },
+      "perche": "Il collegamento con la fisica: l'energia di un fotone dipende solo dalla sua lunghezza d'onda. Fotoni blu hanno più energia dei rossi."
+    },
+    {
+      "testo": "<b>Ciclo di Calvin-Benson</b> (stroma del cloroplasto), non richiede luce direttamente. Tre fasi:<br>1. <b>Fissazione</b>: la CO₂ si lega al ribulosio-1,5-bisfosfato (5 C) con l'enzima <b>RuBisCO</b>: si formano 2 molecole di 3-fosfoglicerato (3 C).<br>2. <b>Riduzione</b>: con ATP e NADPH si forma gliceraldeide-3-fosfato (G3P).<br>3. <b>Rigenerazione</b> del ribulosio-1,5-bisfosfato (consuma ATP).<br>Per fissare <b>1 CO₂</b> servono <b>3 ATP e 2 NADPH</b>.",
+      "esempio_svolto": [
+        "Quanti ATP e NADPH servono per sintetizzare 1 glucosio (6 CO₂)?",
+        "Per ogni CO₂: 3 ATP e 2 NADPH.",
+        "6 CO₂: 6 · 3 = <b>18 ATP</b>.",
+        "6 · 2 = <b>12 NADPH</b>.",
+        "Il ciclo deve girare 6 volte; l'output netto sono 2 G3P, che formano 1 glucosio."
+      ],
+      "prova": {
+        "domanda": "Quale enzima fissa la CO₂ nel ciclo di Calvin?",
+        "opzioni": [
+          "ATP sintasi",
+          "RuBisCO",
+          "Catalasi",
+          "Amilasi"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La ribulosio-1,5-bisfosfato carbossilasi/ossigenasi."
+      },
+      "perche": "Il ciclo è alimentato dai prodotti della fase luminosa: senza luce, ATP e NADPH finiscono e il ciclo si ferma."
+    },
+    {
+      "testo": "<b>Quanta luce serve?</b> Dal conto minimo: per produrre 1 O₂ si trasferiscono 4 elettroni attraverso due fotosistemi: servono almeno <b>8 fotoni per O₂</b>. Per 1 glucosio (6 O₂) servono almeno <b>48 fotoni</b>. L'efficienza reale di conversione dell'energia solare in biomassa nelle colture è molto più bassa, circa 1-2% (valore indicativo). Fattori limitanti: luce, CO₂ (circa 420 ppm nell'atmosfera), temperatura, acqua. Le piante <b>C4</b> (mais, canna da zucchero) e <b>CAM</b> (cactus) hanno adattamenti per limitare la perdita di acqua.",
+      "esempio_svolto": [
+        "Qual è l'efficienza massima teorica, con fotoni di 680 nm (176 kJ/mol) e 48 fotoni per glucosio?",
+        "Energia in ingresso: 48 · 176 = 8448 kJ per mole di glucosio.",
+        "Energia immagazzinata: circa 2800 kJ.",
+        "Efficienza: 2800 / 8448 = 0,331.",
+        "Circa <b>33%</b> a livello molecolare. Nei campi sono molto meno, per tanti motivi."
+      ],
+      "prova": {
+        "domanda": "Quanti fotoni servono come minimo per produrre una molecola di glucosio?",
+        "opzioni": [
+          "48",
+          "6",
+          "8",
+          "12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8 fotoni per O₂ · 6 O₂ = 48."
+      },
+      "perche": "Il rendimento massimo dipende dal numero minimo di fotoni; le perdite (riflessione, calore, fotorespirazione, luce non assorbita) fanno il resto."
+    },
+    {
+      "testo": "<b>Per il colloquio: collegamenti.</b><br>• <b>Fisica</b>: E = hf = hc/λ e l'effetto fotoelettrico.<br>• <b>Educazione civica</b>: foreste, fotosintesi e obiettivi di riduzione della CO₂ (Agenda 2030, obiettivo 13).<br>• <b>Storia</b>: dalla rivoluzione industriale la combustione di carbone e petrolio ha aumentato la CO₂ atmosferica.<br>• <b>Scienze</b>: ciclo del carbonio, produttori e consumatori.<br>• <b>Matematica</b>: stime in ordine di grandezza.",
+      "esempio_svolto": [
+        "Collega fotosintesi e respirazione in tre frasi.",
+        "La fotosintesi trasforma CO₂ e H₂O in zucchero e O₂ usando la luce.",
+        "La respirazione fa l'inverso, e libera l'energia in ATP.",
+        "Insieme, nel ciclo del carbonio, mantengono l'equilibrio di CO₂ e O₂ nell'atmosfera."
+      ],
+      "prova": {
+        "domanda": "Quale collegamento è corretto?",
+        "opzioni": [
+          "Una consuma O₂, l'altra lo produce",
+          "Entrambe producono ossigeno e glucosio",
+          "Entrambe consumano glucosio e ossigeno",
+          "Entrambe avvengono solo nel mitocondrio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I prodotti dell'una sono i reagenti dell'altra."
+      },
+      "perche": "I processi opposti sono collegati da molecole comuni: glucosio, O₂, CO₂, NADH/NADPH e ATP."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti grammi di O₂ si producono quando si sintetizza 1 mol di glucosio (O₂ 32 g/mol)?",
+      "risposta_numerica": 192,
+      "tolleranza": 0.5,
+      "suggerimento": "6 mol di O₂.",
+      "spiegazione": "6 · 32 = 192 g."
+    },
+    {
+      "domanda": "Quanti ATP servono per sintetizzare 1 glucosio nel ciclo di Calvin?",
+      "risposta_numerica": 18,
+      "tolleranza": 0.1,
+      "suggerimento": "3 ATP per CO₂.",
+      "spiegazione": "6 · 3 = 18."
+    },
+    {
+      "domanda": "Quanti NADPH servono per sintetizzare 1 glucosio?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.1,
+      "suggerimento": "2 NADPH per CO₂.",
+      "spiegazione": "6 · 2 = 12."
+    },
+    {
+      "domanda": "Qual è l'energia di una mole di fotoni di 680 nm, in kJ/mol, arrotondata all'intero?",
+      "risposta_numerica": 176,
+      "tolleranza": 2,
+      "suggerimento": "hc/λ · N_A.",
+      "spiegazione": "2,92·10⁻¹⁹ J · 6,022·10²³ = 176 kJ/mol."
+    },
+    {
+      "domanda": "Qual è l'efficienza teorica massima con 48 fotoni da 176 kJ/mol e 2800 kJ immagazzinati? Percentuale intera.",
+      "risposta_numerica": 33,
+      "tolleranza": 1,
+      "suggerimento": "2800 / (48 · 176).",
+      "spiegazione": "2800/8448 = 0,33."
+    },
+    {
+      "domanda": "Dove avviene il ciclo di Calvin?",
+      "opzioni": [
+        "Nei tilacoidi del cloroplasto",
+        "Nel mitocondrio vegetale",
+        "Nello stroma del cloroplasto",
+        "Nel citoplasma della cellula"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Nello stroma del cloroplasto",
+      "spiegazione": "Lo stroma è il fluido che circonda i tilacoidi."
+    },
+    {
+      "domanda": "Quali sono i prodotti della fase luminosa?",
+      "opzioni": [
+        "Glucosio e CO₂",
+        "ATP, NADPH e O₂",
+        "ADP e NADP⁺",
+        "Solo ATP"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ATP, NADPH e O₂",
+      "spiegazione": "L'energia luminosa è convertita in ATP e NADPH; l'acqua produce O₂."
+    },
+    {
+      "domanda": "Che cosa dimostrò l'esperimento di Van Helmont?",
+      "opzioni": [
+        "Che le piante producono ossigeno",
+        "Che la luce è necessaria alla crescita",
+        "Che l'anidride carbonica non esiste",
+        "Che la massa non viene dal suolo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Che la massa non viene dal suolo",
+      "spiegazione": "La terra perse pochissima massa mentre l'albero cresceva molto: la massa veniva da altro (in realtà soprattutto dalla CO₂)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-20-b",
+      "type": "problema",
+      "lez": "Z5ch20",
+      "liv": "base",
+      "titolo": "La massa si conserva",
+      "min": 6,
+      "q": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂. Masse molari: CO₂ 44, H₂O 18, C₆H₁₂O₆ 180, O₂ 32 g/mol.",
+      "parti": [
+        {
+          "q": "Quanti grammi pesano i reagenti, per le quantità della equazione?",
+          "sol": {
+            "v": 372,
+            "u": "g",
+            "tol": 0.5
+          },
+          "hint": [
+            "6·44 + 6·18."
+          ],
+          "svolto": [
+            "264 + 108 = 372 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi pesano i prodotti?",
+          "sol": {
+            "v": 372,
+            "u": "g",
+            "tol": 0.5
+          },
+          "svolto": [
+            "180 + 6·32 = 180 + 192 = 372 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di O₂ si liberano per ogni mole di glucosio?",
+          "sol": {
+            "v": 192,
+            "u": "g",
+            "tol": 0.5
+          },
+          "svolto": [
+            "6 · 32 = 192 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-20-m",
+      "type": "problema",
+      "lez": "Z5ch20",
+      "liv": "medio",
+      "titolo": "Quanta CO₂ serve",
+      "min": 7,
+      "q": "Parti da 1000 g di CO₂ e dall'equazione della fotosintesi (CO₂ 44, glucosio 180, O₂ 32 g/mol).",
+      "parti": [
+        {
+          "q": "Quante moli di CO₂ sono?",
+          "sol": {
+            "v": 22.7,
+            "u": "mol",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "1000 / 44 = 22,7 mol."
+          ]
+        },
+        {
+          "q": "Quante moli di glucosio si formano al massimo?",
+          "sol": {
+            "v": 3.79,
+            "u": "mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "6 CO₂ per 1 glucosio."
+          ],
+          "errs": [
+            {
+              "v": 22.7,
+              "msg": "Servono 6 CO₂ per ogni glucosio: dividi per 6."
+            }
+          ],
+          "svolto": [
+            "22,7 / 6 = 3,79 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di glucosio sono?",
+          "sol": {
+            "v": 682,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "3,79 · 180 = 682 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di O₂ si liberano?",
+          "sol": {
+            "v": 727,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "22,7 · 32 = 727 g (uno per ogni CO₂)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-20-v",
+      "type": "problema",
+      "lez": "Z5ch20",
+      "liv": "verifica",
+      "titolo": "Fotoni ed efficienza",
+      "min": 9,
+      "q": "Costanti: h = 6,626·10⁻³⁴ J·s, c = 3,00·10⁸ m/s, N_A = 6,022·10²³ mol⁻¹. Per formare una molecola di glucosio servono circa 48 fotoni, e 1 mol di glucosio immagazzina circa 2800 kJ.",
+      "parti": [
+        {
+          "q": "Quanti kJ porta una mole di fotoni di 680 nm?",
+          "sol": {
+            "v": 176,
+            "u": "kJ/mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "E = hc/λ; poi · N_A."
+          ],
+          "svolto": [
+            "E = 2,92·10⁻¹⁹ J; per mole 176 kJ."
+          ]
+        },
+        {
+          "q": "Quanti kJ in ingresso per 1 mol di glucosio, con 48 mol di fotoni?",
+          "sol": {
+            "v": 8448,
+            "u": "kJ",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "48 · 176 = 8448 kJ."
+          ]
+        },
+        {
+          "q": "Qual è l'efficienza massima teorica in percentuale?",
+          "sol": {
+            "v": 33,
+            "tol": 1
+          },
+          "svolto": [
+            "2800 / 8448 = 0,33."
+          ]
+        },
+        {
+          "q": "Il ciclo di Calvin per una molecola di glucosio consuma 18 ATP e quante molecole di NADPH?",
+          "sol": {
+            "v": 12
+          },
+          "hint": [
+            "Servono 2 NADPH per ogni CO₂ fissata, e le CO₂ sono 6."
+          ],
+          "svolto": [
+            "6 CO₂ · 2 NADPH = 12 NADPH."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-20-ap",
+      "type": "aperta",
+      "lez": "Z5ch20",
+      "liv": "medio",
+      "titolo": "Fase luminosa e fase oscura",
+      "q": "Spiega come sono collegate le due fasi della fotosintesi, dicendo che cosa produce la prima e che cosa consuma la seconda.",
+      "parole": [
+        50,
+        130
+      ],
+      "traccia": [
+        "Che cosa succede alla luce nei tilacoidi?",
+        "Che cosa fa il ciclo di Calvin con ATP e NADPH?"
+      ],
+      "modello": "Nella fase luminosa, nelle membrane dei tilacoidi, la clorofilla assorbe la luce. L'acqua è scissa, si libera ossigeno, e il flusso di elettroni genera un gradiente di protoni usato dall'ATP sintasi: si producono ATP e NADPH. Nella fase oscura, nello stroma, il ciclo di Calvin usa ATP e NADPH per fissare la CO₂ e costruire zuccheri; l'enzima chiave è la rubisco. Le due fasi sono accoppiate: senza ATP e NADPH il ciclo si ferma, e senza ADP e NADP⁺ la fase luminosa rallenta.",
+      "concetti": [
+        {
+          "k": "lum",
+          "nome": "Fase luminosa: ATP, NADPH e O₂",
+          "sin": [
+            "atp",
+            "nadph",
+            "ossigeno"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "cal",
+          "nome": "Ciclo di Calvin fissa la CO₂",
+          "sin": [
+            "calvin",
+            "fissa",
+            "co₂",
+            "co2",
+            "rubisco"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "luo",
+          "nome": "Tilacoidi e stroma",
+          "sin": [
+            "tilacoid",
+            "stroma"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "acc",
+          "nome": "Le fasi dipendono l'una dall'altra",
+          "sin": [
+            "accoppiat",
+            "dipend",
+            "collegat",
+            "ritorn"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

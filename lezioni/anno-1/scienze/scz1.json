@@ -1,0 +1,146 @@
+{
+  "id": "scz1",
+  "titolo": "Orientarsi con il Sole: altezza, ombre e calendario",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Prima di orologi e GPS, il cielo era il calendario e la bussola. Con un bastone, il Sole e un po' di geometria si legge l'ora, la stagione e la latitudine.",
+    "goals": [
+      "Spiegare perché l'altezza del Sole cambia nell'anno",
+      "Calcolare l'altezza del Sole a mezzogiorno",
+      "Distinguere solstizi ed equinozi",
+      "Orientarsi di giorno e di notte"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'asse terrestre è inclinato di circa <b>23,4°</b> rispetto alla perpendicolare al piano dell'orbita. Per questo, durante l'anno, i raggi del Sole cadono perpendicolari a latitudini diverse. Il punto dove il Sole è allo zenit si sposta tra il <b>Tropico del Cancro</b> (23,4° N, solstizio di giugno, circa 21 giugno) e il <b>Tropico del Capricorno</b> (23,4° S, solstizio di dicembre, circa 21 dicembre). Agli <b>equinozi</b> (circa 21 marzo e 23 settembre) il Sole è allo zenit all'equatore e giorno e notte durano quasi uguale. Questo angolo si chiama <b>declinazione solare</b>. L'<b>altezza del Sole a mezzogiorno</b> in un luogo di latitudine φ è: <b>h = 90° − |φ − δ|</b>.",
+      "spiegazioni_alternative": [
+        "h = 90° − |φ − δ|. δ va da −23,4° a +23,4°.",
+        "Solstizi: giorno più lungo/corto. Equinozi: giorno e notte uguali."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Cagliari φ = 39° N, solstizio d'estate δ = +23,4°: h = 90 − |39 − 23,4| = 74,4°. Solstizio d'inverno δ = −23,4°: h = 90 − 62,4 = 27,6°."
+      ],
+      "prova": {
+        "domanda": "Equinozio di marzo a latitudine 45° N: δ = 0°. Quanto è alto il Sole a mezzogiorno?",
+        "opzioni": [
+          "45°",
+          "90°",
+          "23,4°",
+          "67,4°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "h = 90 − |45 − 0| = 45°."
+      },
+      "perche": "La stagione non dipende dalla distanza dal Sole, ma dall'inclinazione dell'asse: cambia l'angolo con cui i raggi arrivano e la durata del giorno.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Ombre e meridiana.</b> Un bastone (<b>gnomone</b>) conficcato in piano proietta un'ombra. La lunghezza dipende dall'altezza del Sole: <b>L = H / tan(h)</b>. Ogni giorno l'ombra è <b>più corta a mezzogiorno solare</b> e punta verso il <b>Nord</b> (nell'emisfero boreale, fuori dalla fascia tropicale). Segnando l'estremità dell'ombra mattina e pomeriggio e tracciando la linea tra i due punti si trova la direzione <b>Est-Ovest</b>; la perpendicolare dà il Nord-Sud. Per orientarsi di notte, nell'emisfero boreale si cerca la <b>Stella Polare</b>, quasi esattamente sul prolungamento dell'asse terrestre: la sua altezza sull'orizzonte è uguale alla <b>latitudine</b> del luogo. Si trova prolungando di circa 5 volte la distanza tra le due stelle del bordo del Gran Carro.",
+      "spiegazioni_alternative": [
+        "L = H / tan(h). Ombra più corta a mezzogiorno solare.",
+        "Altezza della Polare = latitudine."
+      ],
+      "esempio_svolto": [
+        "Lunghezza dell'ombra",
+        "Bastone di 1 m, Sole a 45°: L = 1 / tan 45° = 1 m. Sole a 30°: L = 1 / 0,577 ≈ 1,73 m."
+      ],
+      "prova": {
+        "domanda": "Quale altezza ha la Stella Polare a 50° N di latitudine?",
+        "opzioni": [
+          "50°",
+          "40°",
+          "90°",
+          "0°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Altezza della Polare = latitudine."
+      },
+      "perche": "La Polare è alta quanto la latitudine: a Cagliari (39° N) la vedi a circa 39° dall'orizzonte; al Polo Nord sopra la testa (90°), all'equatore all'orizzonte (0°).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il calendario.</b> L'anno solare (tropico) dura circa <b>365,2422 giorni</b>. Se usassimo 365 giorni esatti, le stagioni si sposterebbero di circa un giorno ogni quattro anni. Per correggere, Giulio Cesare nel 46 a.C. introdusse l'anno bisestile ogni 4 anni (<b>calendario giuliano</b>), ma così l'anno medio era di 365,25 giorni, un po' troppo lungo: nel 1582 si erano accumulati circa 10 giorni di ritardo. Papa Gregorio XIII riformò: gli anni secolari sono bisestili solo se divisibili per 400 (il 1900 no, il 2000 sì). L'anno medio <b>gregoriano</b> è 365,2425 giorni. L'errore residuo è di circa un giorno ogni 3 000 anni.",
+      "spiegazioni_alternative": [
+        "365,2422 giorni = anno tropico. Bisestile: divisibile per 4; secoli solo se per 400.",
+        "1582: si saltarono 10 giorni."
+      ],
+      "esempio_svolto": [
+        "Bisestili?",
+        "1900: no (secolo non divisibile per 400). 2000: sì. 2024: sì (divisibile per 4). 2100: no."
+      ],
+      "prova": {
+        "domanda": "Il 2100 sarà bisestile?",
+        "opzioni": [
+          "No: è secolare e non divisibile per 400",
+          "Sì: è divisibile per 4",
+          "Sì: è un secolo",
+          "Solo se il Papa lo decide"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Regola gregoriana."
+      },
+      "perche": "Il calendario è una soluzione a un problema astronomico: la Terra non fa un numero intero di giri su se stessa mentre orbita intorno al Sole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa causa le stagioni?",
+      "opzioni": [
+        "L'inclinazione dell'asse terrestre",
+        "La distanza della Terra dal Sole",
+        "La posizione della Luna in cielo",
+        "Le macchie solari sul Sole"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'inclinazione dell'asse terrestre",
+      "spiegazione": "Cambia l'angolo dei raggi e la durata del giorno."
+    },
+    {
+      "domanda": "Altezza del Sole a mezzogiorno all'equinozio a 40° di latitudine (gradi):",
+      "risposta_numerica": 50,
+      "tolleranza": 0,
+      "suggerimento": "90 − |40 − 0|.",
+      "spiegazione": "h = 90 − 40 = 50°."
+    },
+    {
+      "domanda": "Dove si trova il Sole allo zenit al solstizio di giugno?",
+      "opzioni": [
+        "Sul Tropico del Cancro",
+        "All'equatore",
+        "Sul Tropico del Capricorno",
+        "Al Polo Nord"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sul Tropico del Cancro",
+      "spiegazione": "δ = +23,4°."
+    },
+    {
+      "domanda": "L'altezza della Stella Polare corrisponde…",
+      "opzioni": [
+        "alla latitudine del luogo",
+        "alla longitudine del luogo",
+        "all'ora locale di osservazione",
+        "al mese dell'osservazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "alla latitudine del luogo",
+      "spiegazione": "Asse terrestre quasi puntato su di lei."
+    },
+    {
+      "domanda": "Perché il calendario gregoriano corresse quello giuliano?",
+      "opzioni": [
+        "L'anno giuliano era troppo lungo e le stagioni slittavano",
+        "Mancavano alcuni mesi nel calendario antico",
+        "Il Sole cambiava orbita nel corso dei secoli",
+        "Si usavano ancora i numeri romani nei calendari"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'anno giuliano era troppo lungo e le stagioni slittavano",
+      "spiegazione": "10 giorni di ritardo nel 1582."
+    }
+  ]
+}

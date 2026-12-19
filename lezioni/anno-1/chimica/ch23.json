@@ -1,0 +1,124 @@
+{
+  "id": "ch23",
+  "titolo": "Teoria cinetica ed evaporazione",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Perché i panni asciugano anche a 15 °C pur senza bollire? Perché evaporazione ed ebollizione non sono la stessa cosa.",
+    "goals": [
+      "Collegare temperatura ed energia cinetica",
+      "Distinguere evaporazione ed ebollizione",
+      "Capire l'effetto della pressione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Teoria cinetico-molecolare</b>: le particelle sono sempre in movimento; la <b>temperatura</b> è legata all'<b>energia cinetica media</b> delle particelle. Più alta è la temperatura, più velocemente si muovono. Non tutte hanno la stessa energia: c'è una distribuzione, con alcune molto veloci e altre lente.",
+      "spiegazioni_alternative": [
+        "Come in una pista da corsa: la media è moderata, ma qualche corridore è molto veloce. Quelli veloci \"scappano\" dalla superficie."
+      ],
+      "prova": {
+        "domanda": "Aumentando la temperatura, l'energia cinetica media delle particelle…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta uguale",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono più veloci."
+      },
+      "perche": "Spiega perché ogni liquido evapora anche sotto il punto di ebollizione: le particelle più veloci sfuggono."
+    },
+    {
+      "testo": "<b>Evaporazione</b>: avviene solo in <b>superficie</b> e a qualsiasi temperatura; è favorita da calore, superficie ampia, vento. <b>Ebollizione</b>: avviene in <b>tutto il liquido</b> (bolle di vapore) a una temperatura precisa. L'evaporazione <b>raffredda</b>: se ne vanno le particelle più energetiche, e la media dell'energia cala (per questo ci si raffredda sudando).",
+      "spiegazioni_alternative": [
+        "Evaporazione = superficie, lenta, sempre. Ebollizione = tutto il liquido, a una temperatura fissa, con le bolle."
+      ],
+      "prova": {
+        "domanda": "Le bolle in tutto il liquido compaiono durante…",
+        "opzioni": [
+          "l'ebollizione",
+          "l'evaporazione",
+          "la fusione",
+          "la sublimazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il vapore si forma ovunque."
+      },
+      "perche": "Spiega perché sulla pelle bagnata si sente freddo: l'acqua che evapora sottrae energia."
+    },
+    {
+      "testo": "Un liquido bolle quando la sua <b>pressione di vapore</b> uguaglia la pressione esterna. In montagna, con meno pressione, l'acqua bolle a meno di 100 °C (a 3000 m circa 90 °C): cuocere la pasta richiede più tempo. In pentola a pressione succede l'opposto: bolle sopra i 100 °C e la cottura è più rapida.",
+      "spiegazioni_alternative": [
+        "Meno pressione sopra il liquido = è più facile che le particelle sfuggano = bolle prima."
+      ],
+      "prova": {
+        "domanda": "In alta montagna l'acqua bolle…",
+        "opzioni": [
+          "sotto i 100 °C",
+          "sopra i 100 °C",
+          "a 100 °C esatti",
+          "non bolle"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pressione più bassa."
+      },
+      "perche": "Il punto di ebollizione non è fisso: dipende dalla pressione. Quello \"normale\" è misurato a 1 atm."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La temperatura è legata a…",
+      "opzioni": [
+        "l'energia cinetica media delle particelle",
+        "il numero totale di particelle presenti",
+        "la massa totale del campione studiato",
+        "il volume occupato dal campione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'energia cinetica media delle particelle",
+      "spiegazione": "Teoria cinetica."
+    },
+    {
+      "domanda": "L'evaporazione avviene…",
+      "opzioni": [
+        "in superficie, a qualsiasi temperatura",
+        "solo a 100 °C, quando il liquido bolle",
+        "in tutto il volume del liquido, con bolle",
+        "solo se il liquido è nel vuoto totale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in superficie, a qualsiasi temperatura",
+      "spiegazione": "Particelle veloci in superficie."
+    },
+    {
+      "domanda": "Perché sudando ci si raffredda?",
+      "opzioni": [
+        "l'evaporazione sottrae energia alla pelle",
+        "il sudore è già freddo quando esce",
+        "si perde massa corporea con il sudore",
+        "la pelle si asciuga e si scalda"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'evaporazione sottrae energia alla pelle",
+      "spiegazione": "Se ne vanno le particelle più energetiche."
+    },
+    {
+      "domanda": "Pentola a pressione: l'acqua bolle…",
+      "opzioni": [
+        "sopra i 100 °C",
+        "sotto i 100 °C",
+        "a 100 °C",
+        "a 0 °C"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sopra i 100 °C",
+      "spiegazione": "Pressione più alta."
+    }
+  ]
+}

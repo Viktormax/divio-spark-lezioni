@@ -1,0 +1,244 @@
+{
+  "id": "y3m6",
+  "titolo": "Python: variabili, tipi ed espressioni",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un programma è un algoritmo scritto in modo che un computer possa eseguirlo. Python è un linguaggio leggibile, usato nella scuola e nella ricerca. Qui il programma lo fai girare passo per passo e guardi come cambiano le variabili: capire che cosa succede riga per riga è la vera abilità.",
+    "goals": [
+      "Eseguire a mano e con la traccia un programma di poche righe",
+      "Usare variabili, assegnazioni e scambi",
+      "Distinguere int, float, str e usare / // % **",
+      "Leggere dati con input(), convertire i tipi e riconoscere i messaggi di errore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>programma</b> è una sequenza di istruzioni eseguite dall'alto verso il basso. In Python un'istruzione sta di solito su una riga. <b>print()</b> scrive sullo schermo; il testo va tra virgolette; tutto ciò che segue <b>#</b> è un commento, ignorato dal computer. Qui sotto c'è un piccolo programma: premi <b>Passo</b> per eseguire una riga alla volta, guarda la riga evidenziata, le variabili e lo schermo. Puoi anche modificare il programma e rieseguirlo.",
+      "spiegazioni_alternative": [
+        "Pensa a una ricetta: il computer è un cuoco molto preciso e per nulla creativo. Se scrivi \"aggiungi sale\" senza dire quanto, non può proseguire."
+      ],
+      "esempio_svolto": [
+        "Che cosa stampa il programma del simulatore?",
+        "Riga 2: scrive il testo Ciao, Scuola Mirai.",
+        "Riga 3: crea la variabile nome con il testo \"Ada\". Riga 4: print scrive i due elementi separati da uno spazio: Ciao, Ada.",
+        "Riga 5: 3 + 4 * 2 si calcola con la priorità solita: prima 4 · 2 = 8, poi 3 + 8 = <b>11</b>."
+      ],
+      "prova": {
+        "domanda": "Che cosa stampa <code>print(3 + 4 * 2)</code>?",
+        "opzioni": [
+          "11",
+          "14",
+          "24",
+          "9"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La moltiplicazione ha priorità: 4 · 2 = 8 e 3 + 8 = 11."
+      },
+      "perche": "Eseguire passo per passo (la <b>traccia</b>) è il modo in cui si capisce un programma e si trovano gli errori. Il computer non \"capisce\" l'intenzione: fa esattamente ciò che è scritto, nell'ordine in cui è scritto. Se il risultato è sbagliato, di solito il programma ha fatto ciò che gli hai detto, non ciò che volevi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una <b>variabile</b> è un nome che etichetta un valore memorizzato. L'<b>assegnazione</b> <code>x = 5</code> si legge \"metti 5 in x\" e <b>non è un'uguaglianza matematica</b>: prima si calcola il lato destro, poi il risultato si mette nella variabile a sinistra. Quindi <code>x = x + 1</code> è sensata: \"nuovo valore di x = vecchio valore + 1\". Per scambiare due variabili serve una variabile d'appoggio (<code>t = a; a = b; b = t</code>); in Python esiste anche la forma breve <code>a, b = b, a</code>.",
+      "spiegazioni_alternative": [
+        "Immagina scatole con un'etichetta. <code>x = 5</code> mette un 5 nella scatola x. <code>y = x</code> copia il contenuto: ora y ha un altro 5, e se poi cambi x, y non cambia."
+      ],
+      "esempio_svolto": [
+        "Traccia il programma: x = 1; x = x + 1; x = x * 3; print(x).",
+        "Dopo riga 1: x = 1.",
+        "Riga 2: calcolo 1 + 1 = 2 e lo metto in x: x = 2.",
+        "Riga 3: 2 · 3 = 6 → x = 6.",
+        "print(x) scrive <b>6</b>. Prova con il simulatore."
+      ],
+      "prova": {
+        "domanda": "Dopo <code>a = 4</code>, <code>b = a</code>, <code>a = 9</code> quanto vale b?",
+        "opzioni": [
+          "9",
+          "13",
+          "4",
+          "5"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "b ha copiato il valore 4 quando a valeva 4; cambiare a dopo non modifica b."
+      },
+      "perche": "Se scrivessi due assegnazioni <code>a = b</code> e poi <code>b = a</code> perderesti il valore originale di a: il valore sovrascritto non torna. Per questo lo scambio con l'appoggio è un classico: un tavolo con un posto libero per spostare due oggetti.",
+      "interattivo": true
+    },
+    {
+      "testo": "I numeri interi sono di tipo <b>int</b>, quelli con la virgola (che in Python si scrive con il <b>punto</b>) <b>float</b>, il testo <b>str</b>, vero/falso <b>bool</b>. Operatori: <b>+ − *</b>, <b>/</b> (divisione, il risultato è sempre float), <b>//</b> (quoziente intero), <b>%</b> (resto) e <b>**</b> (potenza; <code>^</code> non è la potenza). Valgono sempre le relazioni <code>a = b·(a // b) + a % b</code>. Le priorità sono quelle matematiche; <b>**</b> si calcola prima di * e /, ed è associativa a destra: <code>2 ** 3 ** 2</code> = 2<sup>9</sup> = 512.",
+      "approfondimento": "Il computer memorizza i float in binario, e 0,1 non ha una scrittura finita in binario (come 1/3 non ne ha una finita in decimale). Perciò 0,1 + 0,2 dà 0.30000000000000004. Per confrontare due float conviene verificare che la differenza sia piccola, non che siano uguali.",
+      "spiegazioni_alternative": [
+        "Per ricordare: <code>/</code> dà sempre un decimale (anche 10 / 5 = 2.0), <code>//</code> dà il quoziente senza decimali, <code>%</code> dà ciò che avanza."
+      ],
+      "esempio_svolto": [
+        "Quanto stampa il programma del simulatore, riga per riga?",
+        "17 / 5 = 3.4. 17 // 5 = 3. 17 % 5 = 2. 17 ** 2 = 289.",
+        "type(a / b) è la classe float, perché / dà sempre un decimale.",
+        "b * (a // b) + a % b = 5 · 3 + 2 = <b>17</b>: ritrovo a (verifica della divisione con resto)."
+      ],
+      "prova": {
+        "domanda": "Quanto vale <code>23 % 5</code>?",
+        "opzioni": [
+          "4",
+          "3",
+          "4,6",
+          "18"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "23 = 5 · 4 + 3: il resto è 3."
+      },
+      "perche": "La divisione intera con resto è la stessa che hai imparato alle elementari: 17 diviso 5 dà quoziente 3 e resto 2, e infatti 5·3 + 2 = 17. Per i numeri negativi, Python arrotonda il quoziente verso il basso (−7 // 2 = −4) e il resto ha il segno del divisore (−7 % 3 = 2). I float sono approssimati in memoria: 0,1 + 0,2 non fa esattamente 0,3.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>input()</b> legge dalla tastiera e restituisce sempre <b>testo</b> (str). Per fare calcoli va convertito con <b>int()</b> o <b>float()</b>; per scrivere un numero in mezzo a un testo si usa <b>str()</b> oppure una <b>f-stringa</b>: <code>f\"Area = {area:.1f}\"</code> (la parte <code>:.1f</code> arrotonda a una cifra decimale). Errore tipico: <code>\"3\" + \"4\"</code> dà <code>\"34\"</code> (il testo si incolla), non 7. Nel simulatore i dati in ingresso si scrivono nel campo \"Dati in ingresso\", uno per riga.",
+      "spiegazioni_alternative": [
+        "Se vuoi che un valore si comporti come numero, \"avvolgilo\" in int() o float(). Se vuoi incollarlo a un testo, avvolgilo in str()."
+      ],
+      "esempio_svolto": [
+        "Area del triangolo con base 7 e altezza 5, usando il programma del simulatore.",
+        "Riga 1: float(\"7\") = 7.0 → base. Riga 2: 5.0 → altezza.",
+        "area = 7,0 · 5,0 / 2 = 17.5.",
+        "print(\"Area =\", area) scrive <b>Area = 17.5</b>; la f-stringa con <code>:.1f</code> scrive 17.5 con una cifra decimale."
+      ],
+      "prova": {
+        "domanda": "Dopo <code>n = input()</code> e l'inserimento di 7, il tipo di n è…",
+        "opzioni": [
+          "int",
+          "str",
+          "float",
+          "bool"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "input() restituisce sempre testo; serve int(n) per ottenere il numero."
+      },
+      "perche": "Il computer non sa se \"7\" è un numero o una parola finché non glielo dici. Per questo l'input arriva sempre come testo: la conversione è un passaggio obbligato, e dimenticarla è la causa di molti errori per chi inizia.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dalle formule alle espressioni</b>. In Python il prodotto si scrive sempre con <b>*</b> (2x diventa <code>2 * x</code>), le frazioni algebriche richiedono parentesi (<code>(a + b) / (c * d)</code>), la potenza si fa con <b>**</b>. Funzioni come la radice si trovano nel modulo <b>math</b>: <code>import math</code>, poi <code>math.sqrt(x)</code>, <code>math.pi</code>. Esempio: ipotenusa di un triangolo rettangolo di cateti 3 e 4: <code>math.sqrt(a ** 2 + b ** 2)</code> dà 5.0.",
+      "spiegazioni_alternative": [
+        "Per tradurre una formula, leggila ad alta voce nell'ordine in cui la calcoleresti a mano e scrivi un'operazione per volta, usando le parentesi per i raggruppamenti."
+      ],
+      "esempio_svolto": [
+        "Traduci x = (−b + √(b² − 4ac)) / (2a) con a = 1, b = −3, c = 2 e calcola.",
+        "In Python: <code>x = (-b + math.sqrt(b ** 2 - 4 * a * c)) / (2 * a)</code>.",
+        "b² − 4ac = 9 − 8 = 1 → √1 = 1.0; −b = 3.",
+        "(3 + 1.0)/(2) = <b>2.0</b>: è una soluzione di x² − 3x + 2 = 0."
+      ],
+      "prova": {
+        "domanda": "Quale riga calcola correttamente (3 + 5) diviso (2 · 4)?",
+        "opzioni": [
+          "3 + 5 / 2 * 4",
+          "(3 + 5) / (2 * 4)",
+          "3 + 5 / (2 * 4)",
+          "(3 + 5) / 2 * 4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le parentesi attorno a numeratore e a denominatore sono necessarie."
+      },
+      "perche": "Una riga di codice non ha frazioni \"in alto e in basso\": è una riga sola, e le parentesi decidono che cosa si divide per che cosa. <code>3 + 5 / 2 * 4</code> vale 13.0 (solo 5 si divide per 2), mentre <code>(3 + 5) / (2 * 4)</code> vale 1.0. Metti le parentesi esplicite quando hai dubbi: non costano nulla.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Gli errori</b> sono normali. Python li segnala con un messaggio che dice il tipo e la riga. <b>SyntaxError</b>: la riga è scritta male (parentesi o virgolette non chiuse). <b>NameError</b>: usi una variabile mai creata (spesso un errore di battitura). <b>TypeError</b>: operazione tra tipi incompatibili (<code>5 + \"3\"</code>). <b>ZeroDivisionError</b>: dividi per zero. Leggi il messaggio, guarda la riga indicata, poi controlla la riga precedente. Prova a correggere il programma nel simulatore.",
+      "spiegazioni_alternative": [
+        "Quando non trovi l'errore, stampa i valori delle variabili con print() prima della riga incriminata: è il debug più semplice ed efficace."
+      ],
+      "esempio_svolto": [
+        "Trova l'errore in: x = 5; y = \"3\"; print(x + y). Come lo correggi?",
+        "Il programma si ferma alla riga 3 con un TypeError: non si può sommare un int e una str.",
+        "Se y deve essere il numero 3: scrivi <code>y = 3</code> oppure <code>print(x + int(y))</code> → <b>8</b>.",
+        "Se invece vuoi il testo \"53\": <code>print(str(x) + y)</code>."
+      ],
+      "prova": {
+        "domanda": "Quale errore dà <code>print(10 / 0)</code>?",
+        "opzioni": [
+          "ModuleNotFoundError",
+          "UnboundLocalError",
+          "IndentationError",
+          "ZeroDivisionError"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Dividere per zero non ha senso: Python segnala ZeroDivisionError."
+      },
+      "perche": "Un messaggio di errore è un'informazione preziosa: dice dove il programma si è fermato. L'errore vero può stare un po' prima (una variabile di tipo sbagliato creata alcune righe sopra), per questo si traccia il programma e si controllano i valori.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa stampa questo programma?<br><code>a = 7<br>b = a // 2<br>c = a % 2<br>d = b * 10 + c<br>print(d)</code>",
+      "risposta_numerica": 31,
+      "tolleranza": 0.01,
+      "suggerimento": "Esegui riga per riga: b è il quoziente, c è il resto, d = b·10 + c.",
+      "spiegazione": "7 // 2 = 3, 7 % 2 = 1, d = 3 · 10 + 1 = 31."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>x = 10<br>y = 3<br>x = x - y<br>y = x * y<br>x = x + y<br>print(x)</code>",
+      "risposta_numerica": 28,
+      "tolleranza": 0.01,
+      "suggerimento": "Tieni una tabella con i valori di x e y dopo ogni riga.",
+      "spiegazione": "x = 10 − 3 = 7; y = 7 · 3 = 21; x = 7 + 21 = 28."
+    },
+    {
+      "domanda": "Temperatura corporea 37 °C. Che cosa stampa?<br><code>c = 37<br>f = c * 9 / 5 + 32<br>print(f)</code><br>(scrivi il numero, con il punto o la virgola)",
+      "risposta_numerica": 98.6,
+      "tolleranza": 0.01,
+      "suggerimento": "Prima c * 9, poi / 5, poi + 32.",
+      "spiegazione": "37 · 9 / 5 = 66,6; 66,6 + 32 = 98,6."
+    },
+    {
+      "domanda": "Il tipo del risultato di <code>7 / 2</code> è…",
+      "opzioni": [
+        "int",
+        "str",
+        "float",
+        "bool"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "float",
+      "spiegazione": "La divisione con / dà sempre un float; per il quoziente intero si usa //."
+    },
+    {
+      "domanda": "Quanto stampa <code>print(2 ** 3 ** 2)</code>? (la potenza è associativa a destra)",
+      "risposta_numerica": 512,
+      "tolleranza": 0.01,
+      "suggerimento": "Si calcola prima 3 ** 2.",
+      "spiegazione": "2 ** (3 ** 2) = 2 ** 9 = 512."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>s = '12'<br>print(int(s) * 2 + len(s))</code>",
+      "risposta_numerica": 26,
+      "tolleranza": 0.01,
+      "suggerimento": "int(\"12\") è 12; len(\"12\") conta i caratteri.",
+      "spiegazione": "12 · 2 + 2 = 26."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>a = 2<br>b = 5<br>a = a + b<br>b = a - b<br>a = a - b<br>print(a * 10 + b)</code>",
+      "risposta_numerica": 52,
+      "tolleranza": 0.01,
+      "suggerimento": "Fai una tabella di a e b dopo ogni riga.",
+      "spiegazione": "a = 7; b = 7 − 5 = 2; a = 7 − 2 = 5; 5 · 10 + 2 = 52 (i valori sono scambiati)."
+    },
+    {
+      "domanda": "Che cosa stampa <code>print(\"3\" + \"4\")</code>?",
+      "opzioni": [
+        "34",
+        "7",
+        "\"3\" + \"4\"",
+        "Dà errore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "34",
+      "spiegazione": "Sommando due testi (str) Python li incolla: \"34\"."
+    },
+    {
+      "domanda": "Quanto vale <code>-7 // 2 + 7 % 3</code>?",
+      "risposta_numerica": -3,
+      "tolleranza": 0.01,
+      "suggerimento": "-7 // 2 arrotonda verso il basso.",
+      "spiegazione": "−7 // 2 = −4 e 7 % 3 = 1: somma −3."
+    }
+  ]
+}

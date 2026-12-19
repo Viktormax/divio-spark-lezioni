@@ -1,0 +1,191 @@
+{
+  "id": "y3c4",
+  "titolo": "Leggi ponderali nei problemi: massa, proporzioni e reagente limitante",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Le leggi di Lavoisier, Proust e Dalton non servono solo a essere ripetute: sono strumenti per calcolare quanto prodotto si ottiene, quanto reagente avanza e come si scrive una formula. Qui le usi in problemi con più passaggi.",
+    "goals": [
+      "Applicare la legge di conservazione della massa a reazioni in sistemi chiusi e aperti",
+      "Usare la legge delle proporzioni definite per calcolare masse di reagenti e prodotti",
+      "Riconoscere proporzioni multiple e usarle per risalire alle formule",
+      "Individuare il reagente limitante e calcolare il reagente in eccesso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Lavoisier</b>: in una reazione chimica in un <b>sistema chiuso</b> la massa totale dei reagenti è uguale a quella dei prodotti. 12,0 g di carbonio e 32,0 g di ossigeno danno 44,0 g di diossido di carbonio. Se il sistema è aperto sembra che la massa cambi: un pezzo di legno che brucia perde massa perché la CO₂ e il vapore escono; una paglietta di ferro che si ossida all'aria <b>aumenta</b> perché si lega all'ossigeno. La massa non si perde: va in un posto che non si sta pesando.",
+      "esempio_svolto": [
+        "Magnesio brucia con ossigeno formando ossido: 24,3 g di Mg e 16,0 g di O danno 40,3 g di ossido. Da 10,0 g di Mg quanto ossido si ottiene e quanto ossigeno serve?",
+        "Fattore: 10,0/24,3 = 0,4115.",
+        "Ossigeno: 16,0 · 0,4115 = <b>6,58 g</b>.",
+        "Ossido: 40,3 · 0,4115 = <b>16,6 g</b> (10,0 + 6,58 = 16,58 ✓)."
+      ],
+      "prova": {
+        "domanda": "Una paglietta di ferro si ossida all'aria dentro un contenitore aperto. La massa della paglietta…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "resta uguale",
+          "diventa zero"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il ferro si lega all'ossigeno dell'aria: massa del solido maggiore."
+      },
+      "perche": "Il bilancio di massa è il controllo universale di un calcolo stechiometrico: se la somma dei prodotti non fa la somma dei reagenti consumati, c'è un errore. Vale perché in una reazione cambiano i legami, non il numero e il tipo di atomi."
+    },
+    {
+      "testo": "<b>Proust</b>: in un composto gli elementi si trovano sempre nello stesso rapporto in massa. Acqua: 2,0 g di H ogni 16,0 g di O, rapporto 1 : 8, indipendente dalla provenienza. In 100 g d'acqua: H = 100 · 2/18 = <b>11,1 g</b>; O = 100 · 16/18 = <b>88,9 g</b>. Conseguenza: reagendo in quantità diverse dal rapporto, uno dei reagenti avanza. 10,0 g di H₂ e 10,0 g di O₂ non reagiscono tutti: servono 1,25 g di H₂ per 10,0 g di O₂ (10/8). Si formano 11,25 g di H₂O e restano <b>8,75 g di H₂</b>.",
+      "esempio_svolto": [
+        "10,0 g di idrogeno e 10,0 g di ossigeno reagiscono (H : O = 1 : 8 in massa). Reagente limitante, acqua formata, residuo.",
+        "Ossigeno disponibile 10,0 g: idrogeno necessario = 10,0/8 = 1,25 g (&lt; 10,0 g disponibili).",
+        "Limitante: <b>ossigeno</b>. Acqua: 10,0 + 1,25 = <b>11,25 g</b>.",
+        "Idrogeno avanzato: 10,0 − 1,25 = <b>8,75 g</b>. Totale: 11,25 + 8,75 = 20,0 ✓."
+      ],
+      "prova": {
+        "domanda": "Il reagente limitante è…",
+        "opzioni": [
+          "quello presente in massa minore",
+          "quello con massa molare minore",
+          "il catalizzatore",
+          "quello che si esaurisce per primo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Dipende dal rapporto richiesto, non solo dalla quantità: nell'esempio 10 g H₂ e 10 g O₂, limita O₂."
+      },
+      "perche": "Il reagente che si esaurisce per primo è il <b>reagente limitante</b> e determina la quantità di prodotto. L'altro si dice in eccesso. Un buon controllo: massa di prodotto + massa di reagente avanzato = somma delle masse iniziali."
+    },
+    {
+      "testo": "<b>Dalton: proporzioni multiple</b>. Due elementi possono formare più composti: le masse di uno che si combinano con la stessa massa dell'altro stanno tra loro come <b>numeri interi piccoli</b>. Ossidi dell'azoto: con 14 g di N si combinano 8, 16 e 32 g di O (N₂O, NO, NO₂ e rispettivi rapporti 1 : 2 : 4). Ossidi del carbonio: CO (16 g di O ogni 12 g di C) e CO₂ (32 g): rapporto 1 : 2. È la prova che gli atomi si combinano in numero intero.",
+      "esempio_svolto": [
+        "In due ossidi del ferro 100 g di composto contengono 77,7 g e 70,0 g di ferro. Rapporto delle masse di ossigeno per 1 g di Fe.",
+        "Ossido A: O = 22,3 g → 22,3/77,7 = 0,287 g/g.",
+        "Ossido B: O = 30,0 g → 30,0/70,0 = 0,429 g/g.",
+        "Rapporto: 0,429/0,287 = <b>1,49 ≈ 3/2</b>: i due ossidi sono FeO e Fe₂O₃ (proporzioni multiple semplici)."
+      ],
+      "prova": {
+        "domanda": "La legge delle proporzioni multiple riguarda…",
+        "opzioni": [
+          "lo stesso composto con origini diverse",
+          "composti diversi degli stessi elementi",
+          "la conservazione della massa",
+          "la formazione di soluzioni"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Mette a confronto composti diversi formati dagli stessi elementi."
+      },
+      "perche": "Se le masse non stanno in rapporto semplice, il dato è sbagliato o si ha un altro composto: la legge è un test di coerenza delle formule."
+    },
+    {
+      "testo": "<b>Problema tipo con tre passaggi</b>. Ferro e zolfo formano solfuro di ferro con rapporto in massa Fe : S = 7 : 4 (circa 55,8 : 32,1). Si scaldano 10,0 g di Fe con 10,0 g di S. Passo 1: zolfo necessario per 10,0 g di Fe = 10,0 · 4/7 = 5,71 g, quindi lo zolfo è in eccesso. Passo 2: solfuro formato = 10,0 + 5,71 = <b>15,7 g</b>. Passo 3: zolfo avanzato = 10,0 − 5,71 = <b>4,29 g</b>. Verifica: 15,7 + 4,29 = 20,0 g.",
+      "esempio_svolto": [
+        "Rapporto Fe : S = 7 : 4. 10,0 g di Fe e 10,0 g di S. Prodotto e residuo; ripeti con 10,0 g di Fe e 4,0 g di S.",
+        "S necessario per 10,0 g di Fe: 10,0 · 4/7 = 5,71 g: S in eccesso.",
+        "Prodotto <b>15,7 g</b>; residuo S <b>4,29 g</b>.",
+        "Con 4,0 g di S: Fe necessario 4,0 · 7/4 = 7,0 g: limitante S; prodotto 11,0 g; Fe residuo <b>3,0 g</b>."
+      ],
+      "prova": {
+        "domanda": "10,0 g di Fe e 4,0 g di S (Fe : S = 7 : 4): residuo di ferro…",
+        "opzioni": [
+          "0 g",
+          "6,0 g",
+          "3,0 g",
+          "10,0 g"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "S limita: usa 7,0 g di Fe, restano 3,0 g."
+      },
+      "perche": "Il metodo è sempre: (1) trova il rapporto, (2) calcola quanto serve di un reagente per consumare tutto l'altro, (3) il più scarso limita, (4) calcola prodotto e residuo, (5) verifica il bilancio."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) dire che il reagente in minore massa è il limitante (conta il rapporto); (2) sommare le masse senza considerare che avanza un reagente; (3) applicare Lavoisier a sistemi aperti senza includere i gas; (4) usare le masse come se fossero numeri di particelle; (5) interpretare \"proporzioni multiple\" come una proporzionalità tra composti diversi. Anche se le leggi ponderali non nominano gli atomi, ne sono la prova indiretta: con gli atomi (modello di Dalton) si interpretano tutte e tre.",
+      "esempio_svolto": [
+        "In un sistema chiuso si bruciano 3,0 g di carbonio con 8,0 g di ossigeno e si forma CO₂ (C : O = 3 : 8). Quanto CO₂ si forma? Cosa resta?",
+        "Rapporto 3 : 8: con 3,0 g di C servono esattamente 8,0 g di O.",
+        "Si formano <b>11,0 g di CO₂</b> e non resta nulla: miscela stechiometrica."
+      ],
+      "prova": {
+        "domanda": "Nel sistema chiuso con 3,0 g di C e 10,0 g di O (C : O = 3 : 8) il residuo è…",
+        "opzioni": [
+          "2,0 g di ossigeno",
+          "2,0 g di carbonio",
+          "nessun residuo",
+          "7,0 g di ossigeno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Servono 8,0 g di O: ne avanzano 2,0."
+      },
+      "perche": "Il modello atomico di Dalton spiega le leggi: gli atomi si conservano (Lavoisier); un composto ha sempre gli stessi atomi nello stesso rapporto (Proust); i composti diversi hanno rapporti interi diversi (Dalton)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti g di ossigeno servono per bruciare 10,0 g di magnesio (Mg : O = 24,3 : 16,0)?",
+      "risposta_numerica": 6.58,
+      "tolleranza": 0.02,
+      "suggerimento": "Proporzione 24,3 : 16,0 = 10,0 : x.",
+      "spiegazione": "10 · 16,0/24,3 = 6,58."
+    },
+    {
+      "domanda": "Quanti g di ossido di magnesio si ottengono da 10,0 g di Mg?",
+      "risposta_numerica": 16.6,
+      "tolleranza": 0.1,
+      "suggerimento": "Massa Mg + massa O.",
+      "spiegazione": "10,0 + 6,58 = 16,58."
+    },
+    {
+      "domanda": "Quanti g di idrogeno sono contenuti in 100 g d'acqua (H : O = 1 : 8 in massa)?",
+      "risposta_numerica": 11.1,
+      "tolleranza": 0.1,
+      "suggerimento": "L'idrogeno è 1 parte su 9.",
+      "spiegazione": "100/9 = 11,1."
+    },
+    {
+      "domanda": "10,0 g di H₂ e 10,0 g di O₂ (H : O = 1 : 8). Quanti g di acqua si formano?",
+      "risposta_numerica": 11.25,
+      "tolleranza": 0.05,
+      "suggerimento": "Il limitante è l'ossigeno.",
+      "spiegazione": "10,0 + 1,25 = 11,25."
+    },
+    {
+      "domanda": "Nella stessa reazione, quanti g di H₂ avanzano?",
+      "risposta_numerica": 8.75,
+      "tolleranza": 0.05,
+      "suggerimento": "10,0 − 1,25.",
+      "spiegazione": "8,75."
+    },
+    {
+      "domanda": "Fe : S = 7 : 4. Da 10,0 g di Fe e 10,0 g di S, quanti g di S avanzano?",
+      "risposta_numerica": 4.29,
+      "tolleranza": 0.02,
+      "suggerimento": "S necessario = 10,0 · 4/7.",
+      "spiegazione": "10,0 − 5,71 = 4,29."
+    },
+    {
+      "domanda": "Per 14 g di N le masse di O negli ossidi N₂O, NO e NO₂ sono 8, 16 e 32 g. Il rapporto tra la massa maggiore e la minore è:",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Dividi 32 per 8.",
+      "spiegazione": "32/8 = 4."
+    },
+    {
+      "domanda": "Un fiammifero brucia in un barattolo aperto e la bilancia segna meno. La legge di Lavoisier…",
+      "opzioni": [
+        "non vale per le combustioni",
+        "vale: i gas escono dal sistema",
+        "vale solo per i solidi",
+        "è violata"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "vale: i gas escono dal sistema",
+      "spiegazione": "Il sistema è aperto: la massa dei gas prodotti non è stata pesata."
+    },
+    {
+      "domanda": "3,0 g di C e 10,0 g di O reagiscono per formare CO₂ (C : O = 3 : 8). Massa di CO₂ formata (g):",
+      "risposta_numerica": 11,
+      "tolleranza": 0.05,
+      "suggerimento": "Servono 8,0 g di O; 2,0 g avanzano.",
+      "spiegazione": "3,0 + 8,0 = 11,0."
+    }
+  ]
+}

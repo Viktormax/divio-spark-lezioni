@@ -1,0 +1,368 @@
+{
+  "id": "Z5sb09",
+  "titolo": "Il crollo di Wall Street e la Grande depressione",
+  "anno": 5,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Giovedì 24 ottobre 1929, alla Borsa di New York, in un giorno si vendono quasi 13 milioni di azioni: un record. Martedì 29, 16 milioni. In meno di tre anni il principale indice di Borsa perde quasi il 90% del suo valore. E in quattro anni un americano su quattro in età di lavoro è disoccupato. Come può accadere in un Paese ricco?",
+    "goals": [
+      "Spiegare le cause del crollo del 1929 (speculazione, credito, squilibri)",
+      "Descrivere come la crisi si diffonde dagli Stati Uniti al mondo",
+      "Descrivere il New Deal e le sue misure principali",
+      "Distinguere fatti, stime e interpretazioni economiche"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Negli <b>anni Venti</b> gli Stati Uniti vivono un boom: auto, radio, elettrodomestici, produzione di massa. Ma sotto la crescita ci sono squilibri. Molti salari crescono meno dei profitti; le famiglie comprano a rate; molti piccoli investitori comprano azioni a credito («a margine»), sperando di rivenderle a un prezzo più alto. Confronta le due facce.",
+      "spiegazioni_alternative": [
+        "Anni Venti USA: boom, credito, speculazione. Poi bolla e crollo."
+      ],
+      "esempio_svolto": [
+        "Perché comprare a margine è rischioso",
+        "Se compri azioni per 1.000 dollari con 100 dollari tuoi e 900 prestati, un calo del 10% cancella il tuo capitale (100 dollari) ma tu devi ancora restituire 900."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa comprare azioni «a margine»?",
+        "opzioni": [
+          "Con denaro preso in prestito",
+          "Solo con denaro proprio",
+          "Solo dopo il crollo",
+          "Con l'aiuto dello Stato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Aumenta i guadagni ma anche i rischi."
+      },
+      "perche": "La crisi non nasce da un solo errore. Si somma una bolla speculativa, un sistema bancario fragile (senza assicurazione dei depositi) e una domanda che non cresce quanto l'offerta.",
+      "interattivo": true
+    },
+    {
+      "testo": "La sequenza della crisi. Il picco dell'indice <i>Dow Jones</i> è a <b>381</b> punti il 3 settembre 1929; il minimo, a luglio 1932, è a circa <b>41</b>. In mezzo ci sono il crollo di ottobre, la caduta di migliaia di banche, i dazi del 1930, la crisi bancaria europea del 1931. Segui i mesi.",
+      "spiegazioni_alternative": [
+        "Picco 381 (1929), minimo circa 41 (1932): circa -89%.",
+        "Disoccupazione USA: da circa 3% (1929) a circa 25% (1933)."
+      ],
+      "esempio_svolto": [
+        "Calcola",
+        "Calo dell'indice: (381,17 − 41,22) ÷ 381,17 ≈ 0,892, cioè circa −89%. L'indice tornò al livello del 1929 solo nel 1954, circa 25 anni dopo."
+      ],
+      "prova": {
+        "domanda": "Che cosa accade il 24 e il 29 ottobre 1929?",
+        "opzioni": [
+          "Crollo dei prezzi alla Borsa di New York",
+          "Elezione di Roosevelt alla presidenza degli Stati Uniti",
+          "Inizio della guerra tra Stati Uniti e Giappone",
+          "Firma dei dazi doganali Smoot-Hawley"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono il «giovedì nero» e il «martedì nero»."
+      },
+      "perche": "La crisi è globale perché l'economia è collegata: prestiti americani all'Europa (usati anche per pagare i debiti di guerra), commercio internazionale, cambi legati all'oro. Quando gli Stati Uniti ritirano i prestiti e alzano i dazi, il contagio è rapido.",
+      "interattivo": true
+    },
+    {
+      "testo": "La crisi mette i governi davanti a scelte difficili: lasciare che i mercati si correggano da soli, proteggere l'industria nazionale con i dazi, o intervenire con spesa pubblica e riforme? Il presidente <b>Hoover</b> (1929-1933) esita: interviene poco e nel 1930 firma i dazi. Prova a scegliere tu.",
+      "spiegazioni_alternative": [
+        "Hoover: poco intervento e dazi. Roosevelt: intervento dello Stato."
+      ],
+      "esempio_svolto": [
+        "Una conseguenza",
+        "I dazi americani del 1930 riducono le esportazioni degli altri: tra il 1929 e il 1933 il commercio mondiale scende di circa due terzi in valore e di circa un quarto in volume (stime)."
+      ],
+      "prova": {
+        "domanda": "Quale misura del 1930 aggrava il calo del commercio mondiale?",
+        "opzioni": [
+          "Il New Deal",
+          "Il Piano Marshall",
+          "La Società delle Nazioni",
+          "I dazi Smoot-Hawley"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Furono seguiti da ritorsioni."
+      },
+      "perche": "La storia non offre «esperimenti puliti»: gli economisti ancora discutono quanto abbiano pesato gli errori delle banche centrali (per esempio, una politica monetaria troppo restrittiva) e quanto la mancanza di domanda. Entrambe le spiegazioni mettono in luce parti vere della crisi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il 4 marzo 1933, nel suo primo discorso da presidente, <b>Roosevelt</b> parla a un Paese con migliaia di banche chiuse. Leggi il passo, in parafrasi.",
+      "spiegazioni_alternative": [
+        "Roosevelt 1933: fiducia, azione rapida, regole a banche e Borsa."
+      ],
+      "esempio_svolto": [
+        "Una domanda di metodo",
+        "Per sapere se il New Deal funzionò non basta il discorso: servono dati su occupazione, produzione e investimenti."
+      ],
+      "prova": {
+        "domanda": "Che atteggiamento vuole trasmettere Roosevelt?",
+        "opzioni": [
+          "Fiducia e disponibilità ad agire",
+          "Rassegnazione davanti alla gravità della crisi",
+          "Rinvio di ogni decisione a tempi migliori",
+          "Timore per l'arrivo di una nuova guerra"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il discorso parla alla paura dei cittadini."
+      },
+      "perche": "Un discorso è una fonte: non dice se le misure funzionano, ma mostra l'obiettivo e il modo in cui il presidente parla ai cittadini (radio, voce rassicurante). Le «chiacchierate al caminetto» alla radio diventano uno strumento di governo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>New Deal</b> («nuovo patto») è un insieme di leggi, in due fasi (1933-34 e 1935-36). Interviene su <b>banche</b> (garanzia sui depositi, FDIC), <b>agricoltura</b> (controllo della produzione), <b>lavoro</b> (lavori pubblici, poi la WPA), <b>diritti sociali</b> (<i>Social Security Act</i> 1935: pensioni e sussidi) e <b>sindacati</b> (<i>Wagner Act</i>). La disoccupazione scende dal circa 25% del 1933 a circa il 14% nel 1937, risale nel 1938 e si riduce davvero solo con la guerra. Confronta le due politiche.",
+      "spiegazioni_alternative": [
+        "New Deal: banche, lavoro, agricoltura, previdenza, sindacati. Disoccupazione: da circa 25% (1933) a circa 14% (1937)."
+      ],
+      "esempio_svolto": [
+        "Calcola",
+        "Dal circa 25% al circa 14% la disoccupazione scende di 11 punti percentuali in 4 anni (1933-1937)."
+      ],
+      "prova": {
+        "domanda": "Che cosa garantisce la FDIC, creata nel 1933?",
+        "opzioni": [
+          "I depositi bancari fino a un certo importo",
+          "Il posto di lavoro di ogni operaio dell'industria",
+          "I prezzi dei prodotti agricoli venduti ai mercati",
+          "Il debito pubblico detenuto dalle banche estere"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per evitare le corse agli sportelli."
+      },
+      "perche": "Il New Deal cambia il rapporto fra Stato ed economia: dopo il 1933 si afferma l'idea che lo Stato debba sostenere la domanda e proteggere i più deboli. Il collegamento con la teoria è l'economista Keynes (<i>Teoria generale</i>, 1936).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cos'è il «martedì nero»?",
+      "opzioni": [
+        "Il 29 ottobre 1929, giorno di forte crollo alla Borsa di New York",
+        "La firma da parte del presidente dei dazi doganali Smoot-Hawley",
+        "L'insediamento di Roosevelt alla Casa Bianca nel marzo 1933",
+        "Il fallimento a Vienna della banca austriaca Credit-Anstalt"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il 29 ottobre 1929, giorno di forte crollo alla Borsa di New York",
+      "spiegazione": "Dopo il «giovedì nero» del 24 ottobre."
+    },
+    {
+      "domanda": "Quale fattore NON appartiene alle cause della crisi?",
+      "opzioni": [
+        "La speculazione",
+        "Gli squilibri tra produzione e domanda",
+        "Le banche fragili",
+        "La scoperta dell'America"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La scoperta dell'America",
+      "spiegazione": "È un evento di quattro secoli prima."
+    },
+    {
+      "domanda": "Se l'indice scende da circa 381 a circa 41, di quanto è sceso in percentuale (arrotonda)?",
+      "risposta_numerica": 89,
+      "tolleranza": 1,
+      "suggerimento": "(381 − 41) ÷ 381 × 100",
+      "spiegazione": "(381 − 41) ÷ 381 ≈ 0,892: circa −89%."
+    },
+    {
+      "domanda": "Quale misura del 1930 riduce il commercio mondiale?",
+      "opzioni": [
+        "La garanzia dei depositi",
+        "Il piano Dawes",
+        "I lavori pubblici",
+        "I dazi Smoot-Hawley"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "I dazi Smoot-Hawley",
+      "spiegazione": "Gli altri Paesi risposero con nuovi dazi."
+    },
+    {
+      "domanda": "Perché la crisi si estende all'Europa?",
+      "opzioni": [
+        "Perché le Borse europee chiudono per alcuni mesi",
+        "Per i legami finanziari e commerciali con gli Stati Uniti",
+        "Perché ricominciano le guerre tra gli Stati del continente",
+        "Perché le riserve di oro del continente sono finite"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Per i legami finanziari e commerciali con gli Stati Uniti",
+      "spiegazione": "Prestiti, debiti e commercio internazionale."
+    },
+    {
+      "domanda": "Che cosa prevede il Social Security Act (1935)?",
+      "opzioni": [
+        "Il diritto di voto alle donne",
+        "La nazionalizzazione delle banche",
+        "Il divieto di scioperare",
+        "Pensioni e sussidi di disoccupazione"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Pensioni e sussidi di disoccupazione",
+      "spiegazione": "È l'inizio del sistema di previdenza sociale americano."
+    },
+    {
+      "domanda": "Se la disoccupazione scende da circa 25% (1933) a circa 14% (1937), di quanti punti percentuali scende?",
+      "risposta_numerica": 11,
+      "tolleranza": 0,
+      "suggerimento": "25 − 14",
+      "spiegazione": "25 − 14 = 11 punti percentuali."
+    },
+    {
+      "domanda": "Quale affermazione sul New Deal è una valutazione discussa dagli storici?",
+      "opzioni": [
+        "Roosevelt si insediò nel marzo del 1933",
+        "Fu creata la FDIC per garantire i depositi",
+        "Fu approvato il Wagner Act sul lavoro",
+        "Fu la causa principale della fine della crisi"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Fu la causa principale della fine della crisi",
+      "spiegazione": "Gli storici discutono quanto abbia pesato rispetto alla guerra e ad altri fattori."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sb-z5sb09-a",
+      "type": "ordina",
+      "lez": "Z5sb09",
+      "liv": "base",
+      "titolo": "Dal crollo al New Deal",
+      "q": "Ordina dal più antico al più recente.",
+      "items": [
+        "Crollo della Borsa di New York (ottobre 1929)",
+        "Fallimento della banca austriaca Credit-Anstalt (1931)",
+        "Roosevelt è eletto presidente (novembre 1932)",
+        "Primi cento giorni del New Deal (1933)",
+        "Social Security Act (1935)"
+      ]
+    },
+    {
+      "id": "esz5sb-z5sb09-b",
+      "type": "completa",
+      "lez": "Z5sb09",
+      "liv": "base",
+      "titolo": "La Grande depressione",
+      "q": "Completa le frasi.",
+      "righe": [
+        "Il «giovedì nero» alla Borsa di New York è il {{n:24}} ottobre 1929.",
+        "Il presidente del New Deal è Franklin Delano {{t:Roosevelt}}.",
+        "La FDIC garantisce i {{t:depositi|depositi bancari}}.",
+        "Il New Deal è un programma di {{s:*intervento dello Stato nell’economia|riduzione generale della spesa pubblica|abolizione per legge dei sindacati}}."
+      ]
+    },
+    {
+      "id": "esz5sb-z5sb09-c",
+      "type": "problema",
+      "lez": "Z5sb09",
+      "liv": "medio",
+      "titolo": "Comprare a credito",
+      "q": "Nel 1929 molti compravano azioni a credito. Un investitore compra azioni per 2.000 dollari: 400 sono suoi e 1.600 sono prestati dalla banca.",
+      "dati": [
+        "Valore delle azioni: 2.000 dollari",
+        "Capitale proprio: 400 dollari",
+        "Prestito: 1.600 dollari"
+      ],
+      "parti": [
+        {
+          "q": "Di quale percentuale deve scendere il valore delle azioni perché perda tutto il suo capitale?",
+          "sol": {
+            "v": 20,
+            "u": "%"
+          },
+          "hint": [
+            "Dividi il capitale proprio per il valore delle azioni."
+          ],
+          "svolto": [
+            "400 ÷ 2.000 = 0,2, cioè il 20%."
+          ]
+        },
+        {
+          "q": "Quanto vale il suo capitale se le azioni perdono il 10%?",
+          "sol": {
+            "v": 200
+          },
+          "hint": [
+            "Calcola il 10% di 2.000, poi sottrailo al valore e togli il prestito."
+          ],
+          "svolto": [
+            "Il 10% di 2.000 è 200: le azioni valgono 1.800. Restituito il prestito di 1.600, restano 200 dollari."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sb-z5sb09-ap",
+      "type": "aperta",
+      "lez": "Z5sb09",
+      "liv": "verifica",
+      "titolo": "Perché la crisi diventa mondiale",
+      "q": "Spiega come il crollo della Borsa di New York del 1929 si trasforma in una crisi mondiale.",
+      "parole": [
+        50,
+        130
+      ],
+      "traccia": [
+        "Che cosa accade alla Borsa?",
+        "Perché la crisi colpisce banche e imprese?",
+        "Come si diffonde in Europa?"
+      ],
+      "modello": "Il crollo della Borsa di New York nell’ottobre 1929 distrugge i risparmi di molti investitori che avevano comprato azioni a credito. Le banche falliscono, le imprese chiudono e la disoccupazione sale fino a circa il 25% nel 1933. Gli Stati Uniti richiamano i prestiti concessi all’Europa e alzano i dazi: il commercio mondiale crolla. La Germania, che dipendeva dai capitali americani, è colpita duramente e la crisi si estende a gran parte del mondo.",
+      "concetti": [
+        {
+          "k": "bor",
+          "nome": "Crollo della Borsa e azioni a credito",
+          "sin": [
+            "Borsa",
+            "azioni",
+            "credito"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "ban",
+          "nome": "Fallimenti di banche e imprese",
+          "sin": [
+            "banche",
+            "imprese",
+            "falliment"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "dis",
+          "nome": "Disoccupazione di massa",
+          "sin": [
+            "disoccupazione",
+            "disoccupati"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "cap",
+          "nome": "Ritiro dei prestiti americani e dazi",
+          "sin": [
+            "prestiti",
+            "dazi",
+            "capitali"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ger",
+          "nome": "Colpita soprattutto la Germania",
+          "sin": [
+            "Germania",
+            "Europa"
+          ],
+          "peso": 2
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "crisi+causata dalla guerra mondiale+1929"
+          ],
+          "msg": "La crisi del 1929 non fu causata da una guerra."
+        }
+      ]
+    }
+  ]
+}

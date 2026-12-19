@@ -1,0 +1,333 @@
+{
+  "id": "Z5sc03",
+  "titolo": "Il clima del passato: archivi, cicli astronomici e carbonio",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nessuno ha misurato la temperatura 20 000 anni fa. Eppure sappiamo che era circa 6 °C più fredda di oggi e che la Sardegna era unita alla Corsica. Come si fa a leggere il passato nel ghiaccio, nei sedimenti e nel carbonato dei gusci?",
+    "goals": [
+      "Elencare gli archivi climatici (proxy) e dire che cosa misurano",
+      "Descrivere i cicli di Milankovitch e le loro durate",
+      "Collegare CO₂, temperatura e livello del mare nei cicli glaciali",
+      "Spiegare il paradosso del Sole debole"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>proxy</b> è una grandezza misurabile oggi che dipende dal clima di allora. <b>Anelli degli alberi</b>: ogni anno un anello, più largo negli anni favorevoli (fino a circa 10 000 anni con tronchi sovrapposti). <b>Carote di ghiaccio</b> (Groenlandia, Antartide): la neve si comprime e imprigiona bolle d'aria. Si misura direttamente la CO₂ e il metano. La carota <b>EPICA Dome C</b> (Antartide) arriva a circa <b>800 000 anni</b>. <b>Sedimenti marini</b>: i gusci di foraminiferi contengono ossigeno con due isotopi (¹⁶O e ¹⁸O); il rapporto <b>δ¹⁸O</b> dipende dal ghiaccio presente sulla Terra e dalla temperatura dell'acqua. Altri archivi: coralli, pollini nei laghi, stalagmiti, depositi glaciali.",
+      "spiegazioni_alternative": [
+        "Proxy = misura attuale che dipende dal clima passato.",
+        "Ghiaccio: bolle d'aria. Gusci: rapporto ¹⁸O/¹⁶O. Alberi: anelli."
+      ],
+      "esempio_svolto": [
+        "Anelli: contare e misurare la larghezza di ciascun anello.",
+        "Bolle nel ghiaccio: aria di centinaia di migliaia di anni fa."
+      ],
+      "prova": {
+        "domanda": "Che cosa si può misurare direttamente nelle bolle d'aria di una carota di ghiaccio?",
+        "opzioni": [
+          "la concentrazione di CO₂ e di metano dell'atmosfera di quel tempo",
+          "la quantità di pioggia caduta in quel secolo in Europa",
+          "il numero di eruzioni vulcaniche avvenute nell'anno",
+          "il livello del mare in metri rispetto a oggi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'aria intrappolata è un campione di atmosfera antica: la composizione si misura direttamente."
+      },
+      "perche": "Principio del δ¹⁸O: l'acqua con ¹⁶O evapora più facilmente. In un'era glaciale quell'acqua «leggera» resta bloccata nei ghiacci e il mare resta più ricco di ¹⁸O: i gusci registrano valori più alti."
+    },
+    {
+      "testo": "<b>Cicli di Milankovitch.</b> Tre parametri dell'orbita variano in modo regolare. <b>Eccentricità</b>: la forma dell'orbita passa da quasi circolare a più ellittica, con periodi di circa <b>100 000 e 400 000 anni</b>. <b>Obliquità</b>: l'inclinazione dell'asse oscilla fra 22,1° e 24,5° in circa <b>41 000 anni</b> (oggi 23,4°). <b>Precessione</b>: l'asse descrive un cono in circa 26 000 anni, e con il moto dell'orbita le stagioni cambiano rispetto al perielio con periodi di circa <b>19 000-23 000 anni</b>. Questi cicli non cambiano molto l'energia totale annua, ma cambiano la <b>distribuzione per latitudine e per stagione</b>. Estati fresche alle alte latitudini nord: la neve invernale non si scioglie e le calotte crescono. L'idea (Milankovitch, 1920-1941) fu confermata dalle carote marine (Hays, Imbrie e Shackleton, 1976).",
+      "spiegazioni_alternative": [
+        "Eccentricità ≈ 100 000 e 400 000 anni. Obliquità ≈ 41 000. Precessione ≈ 19 000-23 000.",
+        "Non cambia la media annua, cambia dove e quando arriva il sole."
+      ],
+      "esempio_svolto": [
+        "In 800 000 anni, 8 cicli glaciali di circa 100 000 anni.",
+        "L'obliquità attuale (23,4°) sta diminuendo lentamente."
+      ],
+      "prova": {
+        "domanda": "Che cosa fanno principalmente i cicli di Milankovitch?",
+        "opzioni": [
+          "cambiano di molto l'energia totale emessa dal Sole nel tempo",
+          "cambiano la composizione chimica dell'atmosfera direttamente",
+          "cambiano la velocità con cui ruota il nucleo della Terra",
+          "cambiano come l'energia solare si distribuisce per latitudine e stagione"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La quantità totale varia poco; cambia la distribuzione."
+      },
+      "perche": "Un punto delicato: il ciclo di 100 000 anni dell'ultimo milione di anni è il più forte nei dati ma è il più debole nella forzante. Servono le retroazioni (albedo del ghiaccio, CO₂) per spiegarlo."
+    },
+    {
+      "testo": "<b>Glaciale e interglaciale.</b> Nelle carote EPICA la CO₂ oscilla fra circa <b>180 ppm</b> nei periodi glaciali e circa <b>280 ppm</b> negli interglaciali, in sintonia con la temperatura. Durante l'ultimo massimo glaciale (circa 21 000 anni fa): temperatura media globale circa <b>6 °C</b> più bassa di quella preindustriale (stime recenti: 6,1 ± 0,4 °C), livello del mare più basso di circa <b>120-130 m</b>, grandi calotte sull'America del Nord e sull'Europa settentrionale. La Sardegna era unita alla Corsica in un'unica isola. La concentrazione di CO₂ attuale (circa 424 ppm nel 2024) supera il massimo degli ultimi 800 000 anni (circa 300 ppm). La risalita da 190 a 280 ppm a fine glaciazione richiese circa <b>6000 anni</b>: circa 0,015 ppm/anno. Oggi l'aumento medio è di circa <b>2,6 ppm/anno</b> (2015-2024): circa <b>170 volte più veloce</b>.",
+      "spiegazioni_alternative": [
+        "Glaciale: 180 ppm, −6 °C, −125 m. Interglaciale: 280 ppm.",
+        "Aumento attuale: 2,6 ppm/anno contro 0,015 ppm/anno di fine glaciazione."
+      ],
+      "esempio_svolto": [
+        "(280 − 190)/6000 = 0,015 ppm/anno.",
+        "2,6/0,015 ≈ 170."
+      ],
+      "prova": {
+        "domanda": "Qual è il rapporto fra la velocità attuale di aumento della CO₂ e quella di fine glaciazione?",
+        "opzioni": [
+          "circa uguale: 1 a 1",
+          "circa 170 volte più veloce oggi",
+          "circa 2 volte più veloce oggi",
+          "circa 10 volte più lenta oggi"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "2,6 ppm/anno contro 0,015 ppm/anno: rapporto circa 170."
+      },
+      "perche": "Nei cicli passati la CO₂ ha agito soprattutto come retroazione: l'orbita iniziava il riscaldamento, il mare caldo rilasciava CO₂, l'effetto serra lo amplificava. Oggi la sequenza è un'altra: la CO₂ sale per prima perché la emettiamo noi. Non c'è contraddizione: lo stesso gas può essere causa o effetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il paradosso del Sole giovane.</b> Le stelle come il Sole diventano più luminose con il tempo: 4,5 miliardi di anni fa il Sole emetteva circa il <b>70%</b> dell'energia di oggi. Con questo valore e lo stesso albedo la temperatura di equilibrio sarebbe: 254,6 · 0,7^(1/4) ≈ 233 K, cioè <b>−40 °C</b>. Eppure ci sono tracce di acqua liquida già 4,4 miliardi di anni fa (zirconi) e rocce sedimentarie di 3,8 miliardi di anni. Il paradosso fu notato da Sagan e Mullen (1972). Spiegazioni oggi favorite: più gas serra (CO₂, metano) nell'atmosfera di allora, e un <b>termostato</b> naturale, il ciclo carbonato-silicato (lezione Z5sc23). Altri episodi estremi: le glaciazioni globali (<b>«Terra palla di neve»</b>) del Criogeniano, circa 720-635 milioni di anni fa.",
+      "spiegazioni_alternative": [
+        "Sole giovane = 70% della luminosità. Teq ≈ −40 °C.",
+        "Acqua liquida ≥ 4,4 Ga: serviva più effetto serra."
+      ],
+      "esempio_svolto": [
+        "0,7^(1/4) = 0,915; 254,6 · 0,915 = 233 K = −40 °C.",
+        "Il Sole aumenta di circa l'1% ogni 100 milioni di anni."
+      ],
+      "prova": {
+        "domanda": "Perché il «Sole debole giovane» è un paradosso?",
+        "opzioni": [
+          "il Sole emetteva meno energia, ma sulla Terra c'era già acqua liquida",
+          "il Sole emetteva più energia ma la Terra era ghiacciata",
+          "la Terra non aveva alcuna atmosfera e quindi nessun oceano",
+          "il Sole si è raffreddato e la Terra si è scaldata uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con il 70% di luminosità e atmosfera moderna gli oceani sarebbero ghiacciati; i dati geologici dicono il contrario."
+      },
+      "perche": "Un paradosso scientifico non è un errore, ma un dato che la teoria non ha ancora spiegato del tutto. Il metano e l'idrogeno primitivi sono ancora oggetto di studio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale archivio climatico arriva a circa 800 000 anni di profondità e conserva bolle d'aria antica?",
+      "opzioni": [
+        "gli anelli di crescita degli alberi europei",
+        "le stalattiti delle grotte della Sardegna",
+        "la carota di ghiaccio EPICA Dome C in Antartide",
+        "i pollini nei sedimenti dei laghi alpini"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "la carota di ghiaccio EPICA Dome C in Antartide",
+      "spiegazione": "Gli anelli arrivano a circa 10 000 anni, gli speleotemi non intrappolano aria; il ghiaccio sì."
+    },
+    {
+      "domanda": "Quale ciclo di Milankovitch ha un periodo di circa 41 000 anni?",
+      "opzioni": [
+        "la precessione, cioè la rotazione lenta dell'asse",
+        "l'obliquità, cioè l'inclinazione dell'asse",
+        "l'eccentricità, cioè la forma dell'orbita ellittica",
+        "il ciclo solare di undici anni di attività"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "l'obliquità, cioè l'inclinazione dell'asse",
+      "spiegazione": "L'obliquità oscilla fra 22,1° e 24,5° in circa 41 000 anni."
+    },
+    {
+      "domanda": "CO₂ passata da 190 a 280 ppm in 6000 anni. Quanti ppm/anno in media? Tre decimali.",
+      "risposta_numerica": 0.015,
+      "tolleranza": 0.001,
+      "suggerimento": "(280 − 190)/6000.",
+      "spiegazione": "90/6000 = 0,015 ppm/anno."
+    },
+    {
+      "domanda": "Che cosa cambia principalmente con i cicli di Milankovitch?",
+      "opzioni": [
+        "la potenza totale emessa dal Sole, che varierebbe di molto in poche migliaia di anni",
+        "la quantità di gas serra emessa ogni anno dai vulcani del mondo intero",
+        "la velocità di rotazione della Terra attorno al proprio asse in ogni giorno",
+        "la distribuzione dell'energia solare nelle stagioni e alle diverse latitudini"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la distribuzione dell'energia solare nelle stagioni e alle diverse latitudini",
+      "spiegazione": "L'energia annua totale cambia poco; cambia dove e quando arriva."
+    },
+    {
+      "domanda": "In un periodo glaciale, i gusci dei foraminiferi marini hanno un δ¹⁸O…",
+      "opzioni": [
+        "più basso, perché il mare è più caldo",
+        "uguale, perché il rapporto isotopico non cambia",
+        "più alto, perché i foraminiferi crescono più in fretta",
+        "più alto, perché l'acqua con ¹⁶O è bloccata nei ghiacci"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "più alto, perché l'acqua con ¹⁶O è bloccata nei ghiacci",
+      "spiegazione": "L'acqua leggera (¹⁶O) evapora e resta nei ghiacci: il mare si arricchisce di ¹⁸O."
+    },
+    {
+      "domanda": "Che cosa mostra il confronto fra le carote e le misure attuali di CO₂?",
+      "opzioni": [
+        "che nei cicli passati la CO₂ era sempre oltre 400 ppm",
+        "che i valori di oggi superano il massimo degli ultimi 800 000 anni",
+        "che negli interglaciali la CO₂ non varia mai",
+        "che la CO₂ non ha mai influito sulla temperatura"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "che i valori di oggi superano il massimo degli ultimi 800 000 anni",
+      "spiegazione": "Le carote vanno da 180 a circa 300 ppm; oggi siamo oltre 420 ppm."
+    },
+    {
+      "domanda": "Con la luminosità solare al 70%, albedo 0,30, quanti kelvin vale la temperatura di equilibrio? Arrotonda all'intero.",
+      "risposta_numerica": 233,
+      "tolleranza": 2,
+      "suggerimento": "T = 254,6 · 0,7^(1/4).",
+      "spiegazione": "0,7^(1/4) = 0,915; 254,6 · 0,915 = 233 K."
+    },
+    {
+      "domanda": "Perché i dati sulla CO₂ delle carote non contraddicono il ruolo attuale della CO₂?",
+      "opzioni": [
+        "perché nei cicli passati la CO₂ non influiva sul clima e la sua variazione era solo casuale",
+        "perché oggi la CO₂ in atmosfera proviene soltanto dalle eruzioni dei vulcani più grandi",
+        "perché nei cicli passati la CO₂ amplificava un riscaldamento avviato dall'orbita, oggi è la causa iniziale",
+        "perché le carote di ghiaccio non coprono gli ultimi ottocentomila anni di storia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "perché nei cicli passati la CO₂ amplificava un riscaldamento avviato dall'orbita, oggi è la causa iniziale",
+      "spiegazione": "Lo stesso gas può essere causa o effetto, a seconda di chi avvia il cambiamento."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-03a",
+      "type": "problema",
+      "lez": "Z5sc03",
+      "liv": "base",
+      "titolo": "Rapidità del cambiamento di CO₂",
+      "q": "Nel passaggio da una fase glaciale (190 ppm) a una interglaciale (280 ppm) la CO₂ cresce in circa 6000 anni. Oggi cresce di circa 2,3 ppm all'anno.",
+      "dati": [
+        "190 → 280 ppm in 6000 anni",
+        "oggi: 2,3 ppm/anno"
+      ],
+      "parti": [
+        {
+          "q": "Velocità media di crescita naturale (ppm/anno), con tre decimali.",
+          "sol": {
+            "v": 0.015,
+            "tol": 0.001
+          },
+          "hint": [
+            "Variazione ÷ tempo."
+          ],
+          "svolto": [
+            "(280 − 190) ÷ 6000 = 0,015 ppm/anno."
+          ]
+        },
+        {
+          "q": "Quante volte è più rapida la crescita attuale?",
+          "sol": {
+            "v": 153,
+            "tol": 2
+          },
+          "hint": [
+            "2,3 ÷ 0,015."
+          ],
+          "svolto": [
+            "2,3 ÷ 0,015 = 153,3."
+          ]
+        },
+        {
+          "q": "Quanti anni servirebbero, a 2,3 ppm/anno, per salire di 90 ppm?",
+          "sol": {
+            "v": 39,
+            "tol": 1
+          },
+          "hint": [
+            "90 ÷ 2,3."
+          ],
+          "svolto": [
+            "90 ÷ 2,3 = 39,1 anni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-03b",
+      "type": "completa",
+      "lez": "Z5sc03",
+      "liv": "medio",
+      "titolo": "Proxy e cicli astronomici",
+      "q": "Completa scegliendo dai menu.",
+      "righe": [
+        "Un proxy è una grandezza misurabile oggi che {{s:*dipende dal clima del passato|è stata misurata da un termometro nel passato|non dipende dal clima}}.",
+        "Le bolle d'aria nel ghiaccio conservano {{s:*la composizione dell'atmosfera di allora|la neve di ieri|l'età delle montagne}}.",
+        "Il ciclo di eccentricità dura circa {{s:23 000|41 000|*100 000}} anni.",
+        "Il ciclo di obliquità dura circa {{s:23 000|*41 000|100 000}} anni.",
+        "I cicli di Milankovitch cambiano soprattutto {{s:*la distribuzione della radiazione solare|l'energia totale emessa dal Sole|la composizione dei gas atmosferici}}."
+      ]
+    },
+    {
+      "id": "esz5sc-03c",
+      "type": "problema",
+      "lez": "Z5sc03",
+      "liv": "verifica",
+      "titolo": "Il Sole giovane",
+      "q": "Il Sole giovane aveva una luminosità pari al 70% di quella attuale. Teq attuale con albedo 0,30: 254,6 K. Si ricordi che Teq è proporzionale alla radice quarta del flusso.",
+      "dati": [
+        "L₀ = 0,70 L",
+        "T_attuale = 254,6 K",
+        "T ∝ L^(1/4)"
+      ],
+      "parti": [
+        {
+          "q": "Calcola 0,70^(1/4), con tre decimali.",
+          "sol": {
+            "v": 0.915,
+            "tol": 0.002
+          },
+          "hint": [
+            "Radice quadrata due volte: √0,70 = 0,837."
+          ],
+          "svolto": [
+            "√0,837 = 0,915."
+          ]
+        },
+        {
+          "q": "Temperatura di equilibrio del Sole giovane (K).",
+          "sol": {
+            "v": 232.9,
+            "tol": 0.3
+          },
+          "hint": [
+            "254,6 · 0,915."
+          ],
+          "svolto": [
+            "254,6 · 0,9147 = 232,9 K."
+          ]
+        },
+        {
+          "q": "La stessa temperatura in °C.",
+          "sol": {
+            "v": -40.3,
+            "tol": 0.3
+          },
+          "hint": [
+            "Sottrai 273,15."
+          ],
+          "svolto": [
+            "232,9 − 273,15 = −40,3 °C."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il «paradosso» consiste nel fatto che…",
+          "o": [
+            "con un Sole più debole, la Terra aveva comunque acqua liquida",
+            "con un Sole più debole la Terra era più calda di oggi",
+            "il Sole era più luminoso di oggi",
+            "la Terra era sempre ghiacciata"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

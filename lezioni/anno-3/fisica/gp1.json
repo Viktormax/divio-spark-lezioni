@@ -1,0 +1,127 @@
+{
+  "id": "gp1",
+  "titolo": "Stato di un gas e temperatura",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un gas riempie tutto il recipiente, si comprime, si scalda. Tre variabili descrivono il suo stato: pressione, volume, temperatura. Come sono legate?",
+    "goals": [
+      "Descrivere lo stato con p, V, T",
+      "Enunciare le leggi di Boyle, Charles e Gay-Lussac",
+      "Usare i kelvin",
+      "Leggere i grafici delle trasformazioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Lo <b>stato</b> di un gas è fissato da <b>pressione p</b>, <b>volume V</b> e <b>temperatura T</b> (kelvin!). Tre leggi sperimentali, a quantità di gas costante: <b>Boyle</b> (T costante): <b>p·V = costante</b> (isoterma, iperbole). <b>Gay-Lussac 1</b> (p costante): <b>V/T = costante</b> (isobara). <b>Gay-Lussac 2</b> (V costante): <b>p/T = costante</b> (isocora). Nella simulazione cambia V e T e leggi la pressione.",
+      "spiegazioni_alternative": [
+        "I kelvin sono obbligatori: lo zero della scala è lo zero assoluto, dove la proporzionalità funziona. Con i gradi Celsius si sbaglia.",
+        "Una bottiglia di plastica chiusa in macchina d'estate si gonfia: V/T costante."
+      ],
+      "esempio_svolto": [
+        "Gas a 300 K e 1 atm viene compresso a metà volume a T costante",
+        "p·V = cost → p finale = <b>2 atm</b>"
+      ],
+      "prova": {
+        "domanda": "Isocora: se T raddoppia (in K), la pressione…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "quadruplica",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p/T costante."
+      },
+      "perche": "Raddoppiando la temperatura assoluta, le molecole vanno più veloci e urtano le pareti più forte e più spesso: a V costante p raddoppia. Dimezzando il volume, urtano il doppio delle volte: a T costante p raddoppia.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Un esempio completo</b>: una bombola da 10 L a 20 °C e 150 atm viene scaldata a 80 °C. Pressione finale? Convertire: T₁ = 293 K, T₂ = 353 K. Isocora: p₂ = p₁·T₂/T₁ = 150 · 353/293 ≈ <b>181 atm</b>. Per questo le bombole non vanno lasciate al sole. In generale per variazioni di tutte e tre le variabili: <b>p₁V₁/T₁ = p₂V₂/T₂</b> (legge dei gas combinata).",
+      "spiegazioni_alternative": [
+        "Scrivi sempre prima i dati con le unità, converti T in kelvin, poi sostituisci."
+      ],
+      "esempio_svolto": [
+        "2 L di gas a 1 atm e 300 K vengono portati a 1,5 atm e 450 K. Volume?",
+        "V₂ = V₁·(p₁/p₂)·(T₂/T₁) = 2·(1/1,5)·1,5 = <b>2 L</b>"
+      ],
+      "prova": {
+        "domanda": "La legge combinata è…",
+        "opzioni": [
+          "pV/T = costante",
+          "pV·T = costante",
+          "p/(VT) = costante",
+          "p+V+T = costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Combina le tre."
+      },
+      "perche": "Le tre leggi sono casi particolari di un'unica relazione. Metti a fattor comune la forma p·V/T = costante: è l'equazione di stato nella lezione successiva."
+    },
+    {
+      "testo": "<b>Zero assoluto e scala Kelvin</b>. Estrapolando la retta V(T) a pressione costante fino a V = 0 si trova −273,15 °C per qualsiasi gas: l'<b>zero assoluto</b>. Nessun gas reale ci arriva (condensa prima), ma la scala Kelvin parte da lì. <b>T(K) = t(°C) + 273,15</b>. Al grafico V–T la retta ha pendenza proporzionale a n·R/p. Alle basse temperature i gas reali liquefanno e le leggi diventano inesatte.",
+      "spiegazioni_alternative": [
+        "T in kelvin è proporzionale all'energia cinetica media: 600 K è davvero \"il doppio più caldo\" di 300 K."
+      ],
+      "esempio_svolto": [
+        "Volume di un gas a 0 °C: 1 L. A 273 °C (546 K) con p costante",
+        "V = 1 · 546/273 = <b>2 L</b>"
+      ],
+      "prova": {
+        "domanda": "Una temperatura di 0 K corrisponde a…",
+        "opzioni": [
+          "−273,15 °C",
+          "0 °C",
+          "273 °C",
+          "100 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Zero assoluto."
+      },
+      "perche": "Non è un'ipotesi: è un risultato sperimentale (Charles, Kelvin). La temperatura assoluta ha il significato di energia cinetica media delle molecole: a 0 K sarebbe nulla (in realtà resta l'energia di punto zero quantistica)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Boyle: 4 L a 1 atm compressi a 2 L; p finale (atm)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "pV costante.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Isocora: 1 atm a 300 K, poi 600 K; p finale (atm)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "p/T.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Isobara: 3 L a 300 K, poi 450 K; V (L)",
+      "risposta_numerica": 4.5,
+      "tolleranza": 0.1,
+      "suggerimento": "V/T.",
+      "spiegazione": "4,5."
+    },
+    {
+      "domanda": "27 °C in K:",
+      "risposta_numerica": 300,
+      "tolleranza": 0.5,
+      "suggerimento": "+273.",
+      "spiegazione": "300."
+    },
+    {
+      "domanda": "In un'isoterma il prodotto p·V…",
+      "opzioni": [
+        "è costante",
+        "cresce",
+        "decresce",
+        "si annulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "è costante",
+      "spiegazione": "Boyle."
+    }
+  ]
+}

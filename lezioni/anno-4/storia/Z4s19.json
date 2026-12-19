@@ -1,0 +1,353 @@
+{
+  "id": "Z4s19",
+  "titolo": "Perché in Inghilterra: carbone, cotone, macchine",
+  "anno": 4,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "In una fabbrica di spilli, un operaio solo non ne fa venti al giorno. Dieci operai che si dividono i lavori ne fanno 48.000: è un'osservazione di Adam Smith. La rivoluzione industriale comincia da idee così, applicate a macchine e carbone.",
+    "goals": [
+      "Spiegare i fattori della prima industrializzazione (carbone, capitali, mercati, agricoltura)",
+      "Descrivere macchine e invenzioni (navetta volante, giannetta, macchina a vapore)",
+      "Confrontare la produttività dell'operaio prima e dopo",
+      "Spiegare la divisione del lavoro (Adam Smith, 1776)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo.</b> Nel Settecento la popolazione europea cresce e in Inghilterra l'agricoltura cambia: recinzioni dei campi (<i>enclosures</i>), rotazione di Norfolk, più cibo con meno braccia. La <b>rivoluzione industriale</b> è il passaggio dal lavoro artigianale e agricolo alla produzione con macchine e fabbriche. Comincia in Gran Bretagna dopo il 1750. Perché proprio lì? Gli storici indicano più fattori insieme: <b>carbone</b> abbondante e vicino ai porti e al ferro; <b>capitali</b> dei commerci e delle banche; <b>mercati</b> (colonie, Atlantico, commercio interno senza dogane); <b>agricoltura</b> produttiva; <b>stabilità</b> politica e leggi che proteggono la proprietà.",
+      "spiegazioni_alternative": [
+        "Carbone, capitali, mercati, agricoltura, stabilità."
+      ],
+      "esempio_svolto": [
+        "Collega causa ed effetto",
+        "Agricoltura più produttiva → meno contadini necessari → più persone disponibili per le città e le fabbriche."
+      ],
+      "prova": {
+        "domanda": "Quale di questi NON è un fattore indicato per la nascita dell'industria in Inghilterra?",
+        "opzioni": [
+          "Il carbone abbondante nel sottosuolo",
+          "I capitali accumulati con i commerci",
+          "Un'agricoltura più produttiva",
+          "Il divieto di commerciare con le colonie"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il commercio con le colonie era invece un fattore importante."
+      },
+      "perche": "Nessun fattore da solo basta: la rivoluzione industriale nasce dall'incontro di tutti. Altri Paesi ebbero alcuni di questi fattori, ma non tutti insieme e non nello stesso momento."
+    },
+    {
+      "testo": "Il settore guida è il <b>cotone</b>. Le invenzioni arrivano a catena: <b>1733</b> la <b>navetta volante</b> (John Kay) accelera la tessitura; verso il <b>1764-67</b> la <b>giannetta</b> (<i>spinning jenny</i>, Hargreaves) permette a un filatore di muovere molti fusi (8 nel primo modello); <b>1769</b> il <b>filatoio idraulico</b> (Arkwright); <b>1779</b> la <b>mule</b> (Crompton); <b>1785</b> il <b>telaio meccanico</b> (Cartwright). Il filo costa meno, la stoffa costa meno: il cotone, un tempo prodotto raro, entra nelle case. Il cotone grezzo arriva da fuori, in gran parte dalle piantagioni americane (lezione sul commercio triangolare).",
+      "spiegazioni_alternative": [
+        "Navetta 1733, giannetta 1760-70, filatoio idraulico 1769, mule 1779, telaio 1785."
+      ],
+      "esempio_svolto": [
+        "Calcola un esempio semplificato",
+        "Se un filatore con la ruota a mano muove 1 fuso e con la giannetta ne muove 8, a parità di tempo può produrre fino a 8 volte di più (numeri didattici, la resa reale dipendeva dal modello)."
+      ],
+      "prova": {
+        "domanda": "Che cosa permette la giannetta?",
+        "opzioni": [
+          "Di tessere stoffe senza usare fili",
+          "Di pompare l'acqua dalle miniere",
+          "Di trasportare merci su rotaia",
+          "A un filatore di muovere molti fusi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Aumenta la produttività del filatore."
+      },
+      "perche": "Le invenzioni si chiamano e si completano: una macchina che fila più in fretta richiede telai che tessano più in fretta, e una fonte di energia per muoverli.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>macchina a vapore</b> trasforma il calore in movimento. La prima, di <b>Newcomen</b> (1712), serve a pompare l'acqua dalle miniere di carbone: consuma molto carbone, ma lì il carbone è sul posto. <b>James Watt</b>, con un <b>condensatore separato</b> (brevetto del 1769), consuma molto meno carbone, circa un quarto a parità di lavoro secondo le prove dell'epoca. Dal 1780 circa il vapore muove anche filande e fabbriche, che possono sorgere ovunque ci sia carbone, non solo vicino ai fiumi. Il carbone alimenta anche l'industria del ferro, che dal Settecento si lavora con il coke.",
+      "spiegazioni_alternative": [
+        "Newcomen 1712: pompa. Watt 1769: condensatore separato, meno carbone."
+      ],
+      "esempio_svolto": [
+        "Calcola",
+        "Se Watt consuma un quarto del carbone di Newcomen, per fare lo stesso lavoro usa 25 tonnellate invece di 100."
+      ],
+      "prova": {
+        "domanda": "Qual è il miglioramento principale di Watt?",
+        "opzioni": [
+          "Consuma molto meno carbone",
+          "Funziona senza carbone",
+          "Funziona senza acqua",
+          "Viaggia sulle rotaie"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il condensatore separato."
+      },
+      "perche": "Il vapore rende l'energia indipendente dai fiumi e dal vento. Per la prima volta la produzione non dipende dalla natura ma dal carbone.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'esempio più famoso di <b>divisione del lavoro</b> è di <b>Adam Smith</b>. Nella <i>Ricchezza delle nazioni</i> (1776) descrive la fabbricazione degli spilli. Calcolo: 48.000 spilli diviso 10 operai = 4.800 spilli a testa, contro meno di 20 che farebbe un uomo che li fa tutti da solo. Cioè più di 240 volte tanto. Leggi la parafrasi.",
+      "spiegazioni_alternative": [
+        "48.000 ÷ 10 = 4.800 a testa, contro meno di 20."
+      ],
+      "esempio_svolto": [
+        "Calcola il rapporto",
+        "4.800 ÷ 20 = 240: ogni operaio del gruppo produce almeno 240 volte quello dell'operaio isolato."
+      ],
+      "prova": {
+        "domanda": "Quanti spilli fa in media ogni operaio nell'esempio di Smith (48.000 spilli, 10 operai)?",
+        "opzioni": [
+          "4.800",
+          "480",
+          "48",
+          "480.000"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "48.000 ÷ 10 = 4.800."
+      },
+      "perche": "La divisione del lavoro aumenta la produttività senza macchine: con le macchine l'effetto cresce ancora. Il costo: ogni operaio fa un gesto ripetitivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Che cosa dicono i numeri? Il cotone grezzo importato in Gran Bretagna passa da circa 2,5 milioni di libbre nel 1760 a circa 56 milioni nel 1800 (più di venti volte, stime). La produzione di carbone passa da circa 3 milioni di tonnellate nel 1700 a circa 15 nel 1800. Per studiare questi processi si usano fonti diverse: libri, registri doganali, brevetti. Valuta tre fonti.",
+      "spiegazioni_alternative": [
+        "Cotone importato: da circa 2,5 a circa 56 milioni di libbre (1760-1800)."
+      ],
+      "esempio_svolto": [
+        "Calcola",
+        "56 ÷ 2,5 = 22,4: il cotone importato aumenta più di 22 volte in 40 anni (stime)."
+      ],
+      "prova": {
+        "domanda": "Che cosa dicono i brevetti?",
+        "opzioni": [
+          "Che cosa è stato inventato e da chi",
+          "Quanto costava il pane in città",
+          "Quanti operai lavoravano in fabbrica",
+          "Quante tasse si pagavano allo Stato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non dicono quanto fosse diffusa la macchina."
+      },
+      "perche": "Ogni fonte risponde a una domanda diversa. Per capire una rivoluzione economica servono sia i numeri sia i racconti.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale combinazione di fattori spiega la rivoluzione industriale inglese?",
+      "opzioni": [
+        "Soltanto il clima mite e piovoso dell'isola",
+        "Soltanto le colonie e il loro commercio",
+        "Soltanto i brevetti sulle macchine nuove",
+        "Carbone, capitali, mercati, agricoltura produttiva"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Carbone, capitali, mercati, agricoltura produttiva",
+      "spiegazione": "Contano insieme."
+    },
+    {
+      "domanda": "In quale anno Watt brevetta il condensatore separato?",
+      "risposta_numerica": 1769,
+      "tolleranza": 0,
+      "suggerimento": "Lo stesso anno del filatoio idraulico di Arkwright.",
+      "spiegazione": "Nel 1769."
+    },
+    {
+      "domanda": "Chi inventa la navetta volante (1733)?",
+      "opzioni": [
+        "John Kay",
+        "James Watt",
+        "Richard Arkwright",
+        "Edmund Cartwright"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "John Kay",
+      "spiegazione": "Velocizza la tessitura."
+    },
+    {
+      "domanda": "Nell'esempio di Smith 10 operai fanno 48.000 spilli. Quanti ne fa in media ciascuno?",
+      "risposta_numerica": 4800,
+      "tolleranza": 0,
+      "suggerimento": "48.000 ÷ 10.",
+      "spiegazione": "4.800 spilli."
+    },
+    {
+      "domanda": "Se un operaio isolato fa 20 spilli e uno del gruppo 4.800, quante volte produce di più il secondo?",
+      "risposta_numerica": 240,
+      "tolleranza": 0,
+      "suggerimento": "4.800 ÷ 20.",
+      "spiegazione": "240 volte."
+    },
+    {
+      "domanda": "Perché il vapore cambia le fabbriche?",
+      "opzioni": [
+        "Le rende indipendenti dai fiumi",
+        "Le fa fermare d'inverno",
+        "Elimina il bisogno di carbone",
+        "Le rende più piccole"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Le rende indipendenti dai fiumi",
+      "spiegazione": "Basta il carbone per muoverle."
+    },
+    {
+      "domanda": "Perché il cotone grezzo ha un legame con la tratta atlantica?",
+      "opzioni": [
+        "Veniva dalle campagne dell'Inghilterra stessa",
+        "Veniva in gran parte da piantagioni di schiavi",
+        "Veniva dalle miniere del Galles e della Cornovaglia",
+        "Non veniva importato: era prodotto in Europa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Veniva in gran parte da piantagioni di schiavi",
+      "spiegazione": "Il commercio triangolare riforniva le filande."
+    },
+    {
+      "domanda": "Chi è l'autore della Ricchezza delle nazioni (1776)?",
+      "opzioni": [
+        "Adam Smith",
+        "James Watt",
+        "Karl Marx",
+        "John Locke"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Adam Smith",
+      "spiegazione": "Economista scozzese."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst4-z4s19-a",
+      "type": "ordina",
+      "lez": "Z4s19",
+      "liv": "base",
+      "titolo": "Le macchine del Settecento",
+      "q": "Ordina le invenzioni.",
+      "items": [
+        "Macchina a vapore di Newcomen (1712)",
+        "Giannetta di Hargreaves (1765)",
+        "Macchina di Watt con condensatore separato (1769)",
+        "Telaio meccanico (1785)"
+      ]
+    },
+    {
+      "id": "esst4-z4s19-b",
+      "type": "ordina",
+      "lez": "Z4s19",
+      "liv": "medio",
+      "titolo": "Dal vapore alla ferrovia",
+      "q": "Ordina.",
+      "items": [
+        "Newcomen pompa acqua dalle miniere di carbone (1712)",
+        "Watt brevetta il condensatore separato (1769)",
+        "Il telaio meccanico (1785)",
+        "Si apre la ferrovia Stockton-Darlington (1825)"
+      ]
+    },
+    {
+      "id": "esst4-z4s19-c",
+      "type": "completa",
+      "lez": "Z4s19",
+      "liv": "base",
+      "titolo": "Perché in Inghilterra",
+      "q": "Completa.",
+      "righe": [
+        "In Inghilterra il sottosuolo è ricco di {{t:carbone}}.",
+        "Il primo a pompare acqua dalle miniere fu {{t:Newcomen}}.",
+        "Watt aggiunge il condensatore {{t:separato}} e consuma meno carbone.",
+        "Il cotone grezzo veniva in gran parte da piantagioni che usavano {{t:schiavi}}."
+      ]
+    },
+    {
+      "id": "esst4-z4s19-d",
+      "type": "problema",
+      "lez": "Z4s19",
+      "liv": "medio",
+      "titolo": "La divisione del lavoro",
+      "q": "Nell’esempio di Smith 10 operai che dividono il lavoro fanno 48.000 spilli al giorno; un operaio isolato ne fa circa 20.",
+      "parti": [
+        {
+          "q": "Quanti spilli fa in media ciascun operaio del gruppo?",
+          "sol": {
+            "v": 4800
+          },
+          "svolto": [
+            "48.000 ÷ 10 = 4.800."
+          ]
+        },
+        {
+          "q": "Quante volte produce di più un operaio del gruppo rispetto a uno isolato?",
+          "sol": {
+            "v": 240
+          },
+          "svolto": [
+            "4.800 ÷ 20 = 240."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esst4-z4s19-ap",
+      "type": "aperta",
+      "lez": "Z4s19",
+      "liv": "medio",
+      "titolo": "Perché in Inghilterra",
+      "q": "Spiega perché la rivoluzione industriale comincia in Inghilterra.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa c’è nel sottosuolo?",
+        "Che cosa ha già l’economia inglese?"
+      ],
+      "modello": "La rivoluzione industriale comincia in Inghilterra perché si combinano più fattori: il carbone abbondante, i capitali accumulati con i commerci, i mercati nelle colonie, un’agricoltura più produttiva che libera manodopera e una società aperta alle invenzioni. Le macchine a vapore di Newcomen e Watt usano il carbone e permettono di produrre molto di più.",
+      "concetti": [
+        {
+          "k": "car",
+          "nome": "Carbone abbondante",
+          "sin": [
+            "carbone"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cap",
+          "nome": "Capitali dai commerci",
+          "sin": [
+            "capitali",
+            "commerci",
+            "ricchezza"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mer",
+          "nome": "Mercati e colonie",
+          "sin": [
+            "colonie",
+            "mercati",
+            "mercato"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "agr",
+          "nome": "Agricoltura produttiva",
+          "sin": [
+            "agricoltura",
+            "campagne",
+            "manodopera"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "vap",
+          "nome": "Macchine a vapore",
+          "sin": [
+            "vapore",
+            "Watt",
+            "Newcomen"
+          ],
+          "les": true
+        }
+      ]
+    }
+  ]
+}

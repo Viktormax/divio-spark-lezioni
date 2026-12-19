@@ -1,0 +1,294 @@
+{
+  "id": "z3l23",
+  "titolo": "Il periodo, l’ordine delle parole e lo stile",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Tre autori, tre modi di costruire una frase. Cicerone la allunga e la tiene sospesa, Sallustio la taglia, Cesare la rende limpida. Lo stile si vede nell’ordine delle parole e nel modo di legare le proposizioni.",
+    "goals": [
+      "Descrivere l’ordine non marcato (soggetto, oggetto, verbo)",
+      "Riconoscere l’iperbato e il suo effetto",
+      "Confrontare periodo ciceroniano, brevitas sallustiana e stile di Cesare",
+      "Tradurre rispettando l’enfasi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In latino l’ordine <b>non marcato</b> è <b>soggetto – oggetto – verbo</b> (SOV): il verbo sta di norma <b>alla fine</b>. <i>Caesar Gallos vicit</i> («Cesare vinse i Galli»). I casi dicono chi fa che cosa; l’ordine serve a dare <b>rilievo</b>. <i>Gallos Caesar vicit</i> mette in primo piano i Galli; <i>Vicit Gallos Caesar</i> mette in primo piano l’azione. Il rilievo sta soprattutto in <b>prima</b> e in <b>ultima</b> posizione. Nel kit segui i passi: verbo, soggetto, oggetto. La frase è costruita da noi.",
+      "spiegazioni_alternative": [
+        "Ordine non marcato: soggetto, oggetto, verbo.",
+        "Il rilievo sta all’inizio e alla fine della frase."
+      ],
+      "esempio_svolto": [
+        "Leggere un ordine marcato",
+        "«Gallos Caesar vicit»: l’oggetto viene per primo.",
+        "Rilievo sui Galli: chi è stato vinto.",
+        "Traduzione: sono proprio i Galli che Cesare vinse."
+      ],
+      "prova": {
+        "domanda": "Che cosa mette in rilievo «Gallos Caesar vicit»?",
+        "opzioni": [
+          "I Galli, collocati all’inizio",
+          "Nulla: l’ordine non conta",
+          "Il soggetto, collocato alla fine",
+          "Il verbo, collocato all’inizio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La parola messa all’inizio riceve il rilievo: qui è l’oggetto Gallos."
+      },
+      "perche": "L’ordine marcato non cambia il significato grammaticale. Cambia ciò che il lettore nota per primo: per questo in traduzione si cerca di mantenere l’enfasi.",
+      "interattivo": true
+    },
+    {
+      "testo": "L’<b>iperbato</b> separa due parole che vanno insieme. Caes., <i>BG</i> I,1: <i>Gallia est omnis divisa in partes tres</i>. L’aggettivo <i>omnis</i> concorda con <i>Gallia</i> ma sta dopo <i>est</i>: così «tutta» riceve rilievo, e la frase si apre con l’idea dell’insieme. Una traduzione piatta («La Gallia tutta è divisa…») perde la mossa; puoi scrivere «La Gallia, presa tutta insieme, è divisa in tre parti» (traduzione nostra). Segui l’analisi nel kit.",
+      "spiegazioni_alternative": [
+        "Iperbato = parole concordate ma separate.",
+        "Effetto: enfasi sulla parola spostata."
+      ],
+      "esempio_svolto": [
+        "Riconoscere l’iperbato in BG I,1",
+        "Gallia: nominativo singolare femminile.",
+        "Omnis: nominativo singolare femminile, concorda con Gallia.",
+        "Fra le due c’è est: iperbato."
+      ],
+      "prova": {
+        "domanda": "In «Gallia est omnis divisa» quale parola è messa in rilievo dall’iperbato?",
+        "opzioni": [
+          "Divisa, spostato all’inizio",
+          "Gallia, ripetuta due volte",
+          "Omnis, separata da Gallia",
+          "Est, spostato in fondo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Omnis è separato da Gallia da est: l’idea di «tutta» è in primo piano."
+      },
+      "perche": "Per tradurre un iperbato cerca prima le due parole che concordano (stesso caso, genere e numero), poi rimetti vicino ciò che era separato.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Tre stili</b>. <b>Cicerone</b> costruisce il <b>periodo ampio</b>: molte subordinate, simmetria (<i>concinnitas</i>), il verbo della reggente in fondo. Cat. I,1: <i>Quo usque tandem abutere, Catilina, patientia nostra?</i> <b>Sallustio</b> cerca la <b>brevitas</b> e l’asimmetria: frasi corte, membri di forma diversa. Cat. 5,1: <i>Lucius Catilina… fuit magna vi et animi et corporis, sed ingenio malo pravoque</i> («ebbe grande forza d’animo e di corpo, ma indole cattiva e depravata»). <b>Cesare</b> è <b>lineare</b>: parla in terza persona e sceglie parole chiare. Per Cicerone i <i>Commentarii</i> sono <i>nudi, recti et venusti</i> (Brut. 262): senza ornamenti, diretti, eleganti.",
+      "spiegazioni_alternative": [
+        "Cicerone: concinnitas. Sallustio: brevitas. Cesare: lineare, chiaro.",
+        "Giudizio di Cicerone sui Commentarii: nudi, recti, venusti."
+      ],
+      "esempio_svolto": [
+        "Confrontare tre stili su un tratto",
+        "Tratto: lunghezza del periodo.",
+        "Cicerone: lungo e simmetrico.",
+        "Sallustio: breve e asimmetrico; Cesare: lineare e chiaro."
+      ],
+      "prova": {
+        "domanda": "Quale autore è associato alla concinnitas, cioè alla simmetria dei membri?",
+        "opzioni": [
+          "Sallustio",
+          "Cesare",
+          "Catullo",
+          "Cicerone"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Cicerone cerca periodi ampi, equilibrati e simmetrici."
+      },
+      "perche": "Il confronto serve all’esame: scegli un tratto (lunghezza del periodo, posizione del verbo, simmetria) e confronta i tre autori su quello.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il periodo ciceroniano al microscopio</b>. In Cat. I,1 Cicerone concentra molte domande indirette intorno a un solo verbo: <i>quid superiore nocte egeris, ubi fueris, quos convocaveris, quid consili ceperis, quem nostrum ignorare arbitraris?</i> La reggente, <i>quem nostrum ignorare arbitraris</i>, è in fondo: il lettore aspetta fino alla fine. Il kit la mette in testa per mostrare i livelli: assegna a ogni proposizione l’etichetta giusta, poi controlla. Traduzione: «Che cosa hai fatto la notte scorsa, dove sei stato, chi hai convocato, quale decisione hai preso: chi di noi pensi che non lo sappia?» (ordine adattato).",
+      "spiegazioni_alternative": [
+        "Reggente in fondo: tensione e attesa.",
+        "Subordinate: quattro interrogative indirette al congiuntivo perfetto."
+      ],
+      "esempio_svolto": [
+        "Analizzare un periodo lungo",
+        "Reggente: arbitraris, con l’infinitiva «ignorare».",
+        "Quattro interrogative indirette dipendono da ignorare: quid, ubi, quos, quid.",
+        "Verbi in congiuntivo: egeris, fueris, convocaveris, ceperis."
+      ],
+      "prova": {
+        "domanda": "Dove sta di solito la reggente in un periodo di Cicerone?",
+        "opzioni": [
+          "Al centro, tra due subordinate",
+          "In fondo, dopo le subordinate",
+          "Mai: Cicerone usa solo frasi semplici",
+          "Sempre all’inizio, per chiarezza"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Cicerone spesso rinvia la reggente alla fine: il lettore resta in attesa."
+      },
+      "perche": "Per tradurre un periodo lungo comincia dalla reggente, poi sistema le subordinate in ordine di livello. Mantieni, se puoi, la sospensione finale.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è l’ordine non marcato di una frase latina?",
+      "opzioni": [
+        "Verbo, soggetto, oggetto",
+        "Soggetto, verbo, oggetto",
+        "Soggetto, oggetto, verbo",
+        "Oggetto, verbo, soggetto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Soggetto, oggetto, verbo",
+      "spiegazione": "Il verbo sta di norma in fondo: SOV."
+    },
+    {
+      "domanda": "Che cosa fa l’ordine delle parole in latino?",
+      "opzioni": [
+        "Dà rilievo; la funzione la dicono i casi",
+        "Cambia il tempo del verbo nella frase",
+        "Sostituisce le desinenze con le preposizioni",
+        "Decide chi è il soggetto e chi l’oggetto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Dà rilievo; la funzione la dicono i casi",
+      "spiegazione": "Le desinenze indicano la funzione; l’ordine dà enfasi."
+    },
+    {
+      "domanda": "Che cosa mette in rilievo l’iperbato di «Gallia est omnis divisa»?",
+      "opzioni": [
+        "La preposizione in, con l’accusativo",
+        "L’idea di insieme: omnis",
+        "Il numero tres, alla fine della frase",
+        "Il verbo est, in seconda posizione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "L’idea di insieme: omnis",
+      "spiegazione": "Omnis, separata da Gallia, riceve rilievo."
+    },
+    {
+      "domanda": "Quale parola riassume lo stile di Sallustio?",
+      "opzioni": [
+        "Puritas",
+        "Concinnitas",
+        "Copia",
+        "Brevitas"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Brevitas",
+      "spiegazione": "Sallustio usa frasi brevi e membri asimmetrici."
+    },
+    {
+      "domanda": "Come Cicerone giudica i Commentarii di Cesare?",
+      "opzioni": [
+        "Nudi, recti, venusti",
+        "Oscuri, brevi, arcaici",
+        "Ampi, solenni, oscuri",
+        "Poetici, lenti, ornati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nudi, recti, venusti",
+      "spiegazione": "Brut. 262: senza ornamenti, diretti, eleganti."
+    },
+    {
+      "domanda": "Come si traduce meglio un periodo ciceroniano lungo?",
+      "opzioni": [
+        "Saltando le subordinate",
+        "Partendo dalla reggente",
+        "Partendo dall’ultima subordinata",
+        "Parola per parola dall’inizio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Partendo dalla reggente",
+      "spiegazione": "La reggente è il punto fermo da cui dipendono le altre proposizioni."
+    },
+    {
+      "domanda": "Quante interrogative indirette ci sono nel periodo di Cat. I,1 analizzato nel kit (quid egeris, ubi fueris, …)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Conta le proposizioni con livello 2.",
+      "spiegazione": "Sono quid egeris, ubi fueris, quos convocaveris e quid consili ceperis: quattro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l23-a",
+      "type": "completa",
+      "lez": "z3l23",
+      "liv": "base",
+      "titolo": "Ordine e stile",
+      "q": "Completa.",
+      "righe": [
+        "L’ordine non marcato è soggetto, oggetto, {{t:verbo}}.",
+        "Di norma il verbo sta in {{s:*fondo|apertura|mezzo}} alla frase.",
+        "Cicerone costruisce periodi {{s:*ampi|brevi|spezzati}}.",
+        "La caratteristica di Sallustio è la {{t:brevitas}}.",
+        "Cesare parla di sé in {{s:*terza|prima|seconda}} persona."
+      ],
+      "hint": [
+        "Rileggi la prima e la terza carta."
+      ]
+    },
+    {
+      "id": "esla3-z3l23-o",
+      "type": "ordina",
+      "lez": "z3l23",
+      "liv": "medio",
+      "titolo": "Analizzare un periodo",
+      "q": "Ordina i passi per analizzare un periodo ciceroniano.",
+      "items": [
+        "Leggi fino in fondo e trova il verbo della reggente",
+        "Segna le subordinate e il loro livello",
+        "Riconosci la parola che apre ogni subordinata",
+        "Controlla il modo dei verbi",
+        "Traduci partendo dalla reggente"
+      ],
+      "nota": "Prima la reggente, poi le subordinate, poi la traduzione."
+    },
+    {
+      "id": "esla3-z3l23-p",
+      "type": "problema",
+      "lez": "z3l23",
+      "liv": "verifica",
+      "titolo": "Sall. Cat. 5,4",
+      "q": "Analizza il passo.",
+      "dati": [
+        "Animus audax, subdolus, varius, cuius rei lubet simulator ac dissimulator"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Fra audax, subdolus, varius non ci sono congiunzioni: la figura è…",
+          "o": [
+            "anafora",
+            "chiasmo",
+            "asindeto",
+            "polisindeto"
+          ],
+          "a": 2,
+          "svolto": [
+            "Nessuna congiunzione fra gli aggettivi: asindeto."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il tratto stilistico di Sallustio visibile qui è…",
+          "o": [
+            "periodo ampio con molte subordinate",
+            "brevitas e membri di forma diversa",
+            "ordine non marcato e frasi simmetriche",
+            "ripetizioni solenni di una parola"
+          ],
+          "a": 1,
+          "svolto": [
+            "Elenco asciutto e asimmetrico: brevitas."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Cicerone avrebbe probabilmente scritto lo stesso ritratto…",
+          "o": [
+            "con frasi più corte",
+            "senza alcuna subordinata",
+            "con membri ampi e simmetrici",
+            "con una sola parola"
+          ],
+          "a": 2,
+          "svolto": [
+            "Cicerone preferisce periodi ampi e simmetrici (concinnitas)."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "mw1",
+  "titolo": "Da Faraday a Maxwell: i due campi si generano a vicenda",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Faraday: un campo B che varia crea un campo E. Maxwell intuisce la simmetria: un campo E che varia deve creare un campo B. Se è così, i due possono sostenersi a vicenda nello spazio vuoto: nasce l'onda elettromagnetica.",
+    "goals": [
+      "Spiegare il campo elettrico indotto",
+      "Spiegare la corrente di spostamento",
+      "Capire perché Ampère va corretta",
+      "Cogliere la simmetria dei due campi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per Faraday un flusso magnetico variabile induce una f.e.m., cioè un <b>campo elettrico non conservativo</b> a linee chiuse: <b>∮E·dl = −ΔΦ(B)/Δt</b>. Il campo elettrico indotto esiste anche senza fili: il filo serve solo a rivelarlo. A differenza del campo elettrostatico, la sua circuitazione non è nulla.",
+      "spiegazioni_alternative": [
+        "Campo elettrostatico: nasce dalle cariche, linee aperte. Campo indotto: nasce da B variabile, linee chiuse."
+      ],
+      "esempio_svolto": [
+        "B in una regione circolare di raggio R = 10 cm varia di 0,5 T/s",
+        "A distanza R: E·2πR = 0,5·πR² → E = 0,5·R/2 = <b>0,025 V/m</b>"
+      ],
+      "prova": {
+        "domanda": "Il campo elettrico indotto da B variabile ha linee…",
+        "opzioni": [
+          "chiuse",
+          "aperte",
+          "radiali",
+          "assenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Circuitazione ≠ 0."
+      },
+      "perche": "Se in una regione varia B, nello spazio c'è un campo E \"che gira\" intorno alle linee di B. Questa è la vera legge; la spira rivela solo la forza sugli elettroni."
+    },
+    {
+      "testo": "<b>Il problema di Ampère</b>: ∮B·dl = μ₀·i funziona per correnti stazionarie, ma fallisce per un condensatore in carica. Tra le armature non passa corrente di cariche, eppure la superficie scelta dà risultati diversi a seconda che passi nel filo o nel vuoto tra le armature. Maxwell (1865) aggiunge la <b>corrente di spostamento</b>: <b>i_s = ε₀·ΔΦ(E)/Δt</b>. Un campo E variabile genera un campo magnetico come una corrente. Legge corretta: <b>∮B·dl = μ₀(i + ε₀·ΔΦ(E)/Δt)</b>.",
+      "spiegazioni_alternative": [
+        "Il campo elettrico che varia si comporta come una corrente: crea B.",
+        "Non è un movimento di cariche, è una variazione del campo."
+      ],
+      "esempio_svolto": [
+        "Condensatore con i = 2 A in carica",
+        "Corrente di spostamento tra le armature: <b>2 A</b> (stesso valore, anche se non passa carica)."
+      ],
+      "prova": {
+        "domanda": "La corrente di spostamento è dovuta a…",
+        "opzioni": [
+          "E variabile",
+          "cariche in moto",
+          "B costante",
+          "resistenza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ε₀ΔΦ(E)/Δt."
+      },
+      "perche": "Nel condensatore in carica E tra le armature cresce: ΔΦ(E)/Δt = (1/ε₀)·dQ/dt, quindi ε₀·ΔΦ(E)/Δt = i: la \"corrente di spostamento\" eguaglia esattamente la corrente nel filo, e la contraddizione sparisce."
+    },
+    {
+      "testo": "<b>La simmetria</b>. Faraday: B variabile → E. Maxwell: E variabile → B. Insieme: una perturbazione di E crea B, che varia e crea E, e così via, propagandosi anche nel vuoto. Maxwell calcolò la velocità di questa onda: <b>c = 1/√(ε₀μ₀) ≈ 3×10⁸ m/s</b>. Era la velocità della luce, già misurata: concluse che la luce è un'onda elettromagnetica. Hertz le produsse in laboratorio nel 1887.",
+      "spiegazioni_alternative": [
+        "Elettricità, magnetismo e ottica sono lo stesso fenomeno."
+      ],
+      "esempio_svolto": [
+        "c = 1/√(8,85×10⁻¹²·4π×10⁻⁷) = <b>2,998×10⁸ m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Dalle costanti ε₀ e μ₀ si ottiene…",
+        "opzioni": [
+          "la velocità della luce",
+          "la carica",
+          "la massa",
+          "la temperatura"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "c = 1/√(ε₀μ₀)."
+      },
+      "perche": "Due costanti misurate con condensatori e bobine (ε₀, μ₀) danno una velocità che coincide con quella ottica: non può essere un caso. È una delle grandi unificazioni della fisica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "ε₀·ΔΦ(E)/Δt in un condensatore con i = 0,5 A",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "Uguale alla corrente di carica.",
+      "spiegazione": "0,5 A."
+    },
+    {
+      "domanda": "Velocità della luce in vuoto (×10⁸ m/s)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "1/√ε₀μ₀.",
+      "spiegazione": "3×10⁸."
+    },
+    {
+      "domanda": "Chi dimostrò sperimentalmente le onde e.m.?",
+      "opzioni": [
+        "Hertz",
+        "Newton",
+        "Volta",
+        "Ampère"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Hertz",
+      "spiegazione": "1887."
+    },
+    {
+      "domanda": "La corrente di spostamento esiste dove…",
+      "opzioni": [
+        "E varia nel tempo",
+        "passa carica",
+        "c'è resistenza",
+        "B è costante"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "E varia nel tempo",
+      "spiegazione": "Maxwell."
+    },
+    {
+      "domanda": "Il campo E indotto è…",
+      "opzioni": [
+        "non conservativo",
+        "conservativo",
+        "nullo",
+        "radiale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non conservativo",
+      "spiegazione": "Circuitazione ≠ 0."
+    }
+  ]
+}

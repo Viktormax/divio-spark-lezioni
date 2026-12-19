@@ -1,0 +1,151 @@
+{
+  "id": "asn2",
+  "titolo": "Introduzione alla prospettiva",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Una strada che si restringe, un corridoio che sembra finire in un punto: la prospettiva ricostruisce sul foglio ciò che l'occhio vede. Nasce a Firenze nel Quattrocento.",
+    "goals": [
+      "Spiegare che cos'è la prospettiva e come nasce",
+      "Riconoscere orizzonte, punto di fuga e quadro",
+      "Disegnare un cubo in prospettiva centrale",
+      "Collegare la prospettiva all'arte del Rinascimento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>prospettiva</b> è una proiezione <b>centrale</b>: i raggi partono da un punto (l'<b>occhio</b>, il <b>punto di vista</b>) e attraversano il <b>quadro</b> (il foglio, come una finestra trasparente). Elementi: <b>linea di terra</b> (dove poggia il quadro), <b>linea d'orizzonte</b> (all'altezza dell'occhio), <b>punto di fuga</b> (dove convergono le rette parallele alla direzione di profondità). Regole: 1) la linea d'orizzonte è sempre all'<b>altezza dell'occhio</b>; 2) le rette <b>parallele</b> tra loro nella realtà convergono in un <b>punto di fuga</b>; 3) più un oggetto è <b>lontano</b>, più appare <b>piccolo</b>. Nella <b>prospettiva frontale</b> (centrale) esiste un solo punto di fuga: le facce parallele al quadro sono disegnate in vera forma.",
+      "spiegazioni_alternative": [
+        "Prospettiva = proiezione centrale. Orizzonte = altezza dell'occhio.",
+        "Frontale: un punto di fuga."
+      ],
+      "esempio_svolto": [
+        "Prova",
+        "Porta l'orizzonte sotto la faccia frontale: ora vedi la scatola dall'alto o dal basso? Dal basso: vedi la faccia inferiore."
+      ],
+      "prova": {
+        "domanda": "Dove si trova la linea d'orizzonte?",
+        "opzioni": [
+          "All'altezza dell'occhio dell'osservatore",
+          "Sempre a metà foglio",
+          "Sulla linea di terra",
+          "Sul punto più lontano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Regola base."
+      },
+      "perche": "Spostando l'orizzonte capisci la regola più importante: la linea d'orizzonte è l'altezza dei tuoi occhi. Se sei più in alto vedi la faccia superiore di una scatola; più in basso, quella inferiore.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Come costruire un cubo in prospettiva centrale.</b> 1) Disegna la <b>linea d'orizzonte</b> e scegli il <b>punto di fuga</b> (PF) su di essa. 2) Disegna la <b>faccia frontale</b> (un quadrato in vera forma). 3) Dai quattro vertici traccia le rette che vanno al PF (sono gli spigoli di profondità). 4) Scegli la profondità: traccia un quadrato più piccolo, parallelo al primo, che tocchi le quattro rette. 5) Ripassa gli spigoli visibili: la faccia che vedi dipende dalla posizione del PF e dell'orizzonte. La faccia che vedi dipende dal PF: se è a destra del cubo vedi la faccia <b>sinistra</b> (le linee fuggono verso destra, e il fianco sinistro si scopre); se è a sinistra vedi quella destra. Controlla con il simulatore: sposta il PF e osserva quale faccia compare.",
+      "spiegazioni_alternative": [
+        "PF a destra → si vede la faccia sinistra. PF a sinistra → si vede la faccia destra.",
+        "Il quadrato posteriore è più piccolo del frontale."
+      ],
+      "esempio_svolto": [
+        "Costruisci",
+        "Orizzonte a 60 (sopra il cubo): vedi la faccia superiore. Orizzonte a 160 (dentro il cubo): vedi solo le facce laterali."
+      ],
+      "prova": {
+        "domanda": "In prospettiva centrale, quale faccia è disegnata in vera forma?",
+        "opzioni": [
+          "Quella parallela al quadro (frontale)",
+          "Quella superiore",
+          "Nessuna",
+          "Quella laterale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le facce parallele al quadro non si deformano."
+      },
+      "perche": "Il cubo è la base di ogni costruzione prospettica: case, strade, stanze si disegnano come cubi o parallelepipedi.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Prospettiva e Rinascimento.</b> Intorno al <b>1420</b> l'architetto fiorentino <b>Filippo Brunelleschi</b> compie esperimenti pubblici con il Battistero e Palazzo Vecchio, che mostrano come rappresentare in modo corretto lo spazio. Nel <b>1435</b> <b>Leon Battista Alberti</b> scrive <i>De pictura</i>, il primo trattato sulla prospettiva: il quadro è una «finestra aperta» sul mondo. <b>Masaccio</b> applica la regola nella <i>Trinità</i> (Santa Maria Novella, 1425-1427 circa): una cappella costruita con una volta a botte, la cui profondità sembra aprirsi nel muro. Nella <i>Scuola di Atene</i> di <b>Raffaello</b> (1509-1511) le linee architettoniche convergono verso il centro, tra i due filosofi principali. La prospettiva trasformò l'arte europea per oltre quattro secoli, finché le avanguardie del Novecento (come il Cubismo) la misero in discussione. Va ricordato che altre culture (come l'arte cinese o islamica) usavano sistemi diversi di rappresentazione dello spazio.",
+      "spiegazioni_alternative": [
+        "Brunelleschi 1420; Alberti De pictura 1435; Masaccio Trinità 1425-27; Raffaello Scuola di Atene 1509-11.",
+        "Quadro = finestra aperta (Alberti)."
+      ],
+      "esempio_svolto": [
+        "Osserva",
+        "Cerca nelle immagini della Scuola di Atene le linee del pavimento e delle volte: convergono in un punto al centro del dipinto."
+      ],
+      "prova": {
+        "domanda": "Chi scrisse il primo trattato sulla prospettiva (De pictura)?",
+        "opzioni": [
+          "Leon Battista Alberti",
+          "Leonardo",
+          "Raffaello",
+          "Giotto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1435."
+      },
+      "perche": "La prospettiva unisce arte e matematica: il Rinascimento considera il pittore uno studioso, non solo un artigiano.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La linea d'orizzonte corrisponde…",
+      "opzioni": [
+        "all'altezza dell'occhio",
+        "al bordo del foglio",
+        "alla base del quadro",
+        "al punto più lontano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "all'altezza dell'occhio",
+      "spiegazione": "Regola fondamentale."
+    },
+    {
+      "domanda": "Nella prospettiva centrale quanti punti di fuga ci sono?",
+      "opzioni": [
+        "Uno",
+        "Due",
+        "Tre",
+        "Nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Uno",
+      "spiegazione": "Per le rette di profondità."
+    },
+    {
+      "domanda": "Se ti avvicini a un oggetto, sul quadro appare…",
+      "opzioni": [
+        "più grande",
+        "più piccolo",
+        "uguale",
+        "deformato in curve"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "più grande",
+      "spiegazione": "Più lontano = più piccolo."
+    },
+    {
+      "domanda": "Chi dipinse la Trinità con una cappella in prospettiva?",
+      "opzioni": [
+        "Masaccio",
+        "Giotto",
+        "Botticelli",
+        "Michelangelo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Masaccio",
+      "spiegazione": "Santa Maria Novella."
+    },
+    {
+      "domanda": "Che cosa distingue la prospettiva dall'assonometria?",
+      "opzioni": [
+        "Le parallele convergono in un punto di fuga",
+        "Usa solo il compasso e mai la squadra",
+        "Non ha misure, ma solo schizzi a mano",
+        "È sempre disegnata a colori sul foglio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Le parallele convergono in un punto di fuga",
+      "spiegazione": "Proiezione centrale e non parallela."
+    }
+  ]
+}

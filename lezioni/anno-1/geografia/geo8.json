@@ -1,0 +1,150 @@
+{
+  "id": "geo8",
+  "titolo": "Leggere un climogramma",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Una sola figura riassume il clima di una città: barre per la pioggia, una linea per la temperatura. Imparare a leggerla significa riconoscere un clima a colpo d'occhio.",
+    "goals": [
+      "Leggere temperature e precipitazioni mensili",
+      "Calcolare medie, totali ed escursione termica",
+      "Riconoscere i climi principali dal grafico",
+      "Confrontare località diverse"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>climogramma</b> (o diagramma climatico) ha i <b>mesi</b> sull'asse orizzontale, a sinistra le <b>temperature</b> (linea) e le <b>precipitazioni</b> (barre). Da qui si ricavano: <b>temperatura media annua</b> (media dei 12 mesi), <b>precipitazioni totali</b> (somma dei 12 mesi), <b>escursione termica annua</b> (mese più caldo − mese più freddo), il <b>regime delle piogge</b> (dove sono concentrate). Nel simulatore scegli le quattro località e osserva come cambiano i numeri: clima mediterraneo (Cagliari), subpolare (Reykjavik), equatoriale (Manaus), desertico (Il Cairo).",
+      "spiegazioni_alternative": [
+        "Media annua = somma/12. Escursione = max − min.",
+        "Barre = piogge; linea = temperature."
+      ],
+      "esempio_svolto": [
+        "Prova",
+        "Cagliari: media circa 18 °C, 370 mm, estati aride: mediterraneo. Manaus: 27 °C quasi costanti, oltre 2 000 mm: equatoriale."
+      ],
+      "prova": {
+        "domanda": "Quale località ha la minore escursione termica annua?",
+        "opzioni": [
+          "Manaus",
+          "Reykjavik",
+          "Il Cairo",
+          "Cagliari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Vicina all'equatore: temperature quasi costanti."
+      },
+      "perche": "Tre numeri bastano a orientarsi: temperatura media, precipitazioni totali, escursione. Dalla loro combinazione si deduce la fascia climatica.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Riconoscere il clima.</b> <b>Equatoriale</b>: temperature alte (circa 25-28 °C) quasi costanti, piogge abbondanti (oltre 2 000 mm) tutto l'anno. <b>Tropicale</b>: caldo tutto l'anno, con stagione secca e stagione delle piogge (monsoni). <b>Desertico</b>: precipitazioni inferiori a 250 mm, forte escursione giornaliera. <b>Mediterraneo</b>: estate calda e secca, inverno mite e piovoso (400-800 mm). <b>Temperato</b> (Europa centrale): quattro stagioni, piogge distribuite. <b>Subpolare/polare</b>: inverni lunghi e freddi, estati brevi, temperature medie sotto 10 °C nei mesi più caldi. <b>Montano</b>: fa più freddo salendo di quota (circa −0,6 °C ogni 100 m). Il clima di una località dipende dai <b>fattori</b>: latitudine, altitudine, distanza dal mare, correnti, rilievi.",
+      "spiegazioni_alternative": [
+        "Equatoriale: 25-28 °C, pioggia tutto l'anno. Mediterraneo: estate secca.",
+        "Quota: −0,6 °C ogni 100 m."
+      ],
+      "esempio_svolto": [
+        "Quota",
+        "Una località a 1 500 m ha circa 9 °C in meno di una località sul mare alla stessa latitudine (1 500 / 100 × 0,6)."
+      ],
+      "prova": {
+        "domanda": "Quale clima ha estate calda e secca e inverno mite e piovoso?",
+        "opzioni": [
+          "Mediterraneo",
+          "Equatoriale",
+          "Polare",
+          "Desertico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Come in Sardegna."
+      },
+      "perche": "Il Cairo e Manaus sono entrambe vicine al Tropico o all'equatore, ma il primo è desertico e il secondo piovoso: la latitudine non basta, contano correnti, venti e posizione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Clima e cambiamento climatico.</b> Il clima si studia con medie di almeno 30 anni. Negli ultimi decenni la temperatura media globale è aumentata di circa <b>1,1-1,2 °C</b> rispetto all'età preindustriale, soprattutto per l'aumento di gas serra (anidride carbonica, metano) dovuto a combustibili fossili, deforestazione e agricoltura. Gli effetti: ghiacciai che si ritirano, livello dei mari che sale, ondate di calore e fenomeni estremi più frequenti. Per l'Italia e la Sardegna: estati più calde e più lunghe, più siccità e incendi, piogge più concentrate. Un climogramma può mostrare il cambiamento confrontando due periodi (per esempio 1961-1990 e 1991-2020). Attenzione a non confondere tempo e clima: una giornata fredda non smentisce il riscaldamento, come una giornata di sole non lo prova.",
+      "spiegazioni_alternative": [
+        "Clima = media su 30 anni. Tempo = situazione di oggi.",
+        "+1,1-1,2 °C rispetto all'età preindustriale."
+      ],
+      "esempio_svolto": [
+        "Tempo o clima?",
+        "«Oggi è freddo»: tempo. «A Cagliari in luglio fa in media 26 °C»: clima."
+      ],
+      "prova": {
+        "domanda": "Qual è la differenza fra tempo e clima?",
+        "opzioni": [
+          "Il clima è la media su molti anni; il tempo è la situazione di un momento",
+          "Sono la stessa cosa",
+          "Il tempo riguarda l'estate, il clima l'inverno",
+          "Il clima cambia ogni giorno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Serve almeno una trentina d'anni."
+      },
+      "perche": "La differenza tra tempo e clima è la prima cosa da sapere per capire le notizie: il clima è una statistica su molti anni.",
+      "interattivo": true
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si calcola l'escursione termica annua?",
+      "opzioni": [
+        "Mese più caldo − mese più freddo",
+        "Somma delle temperature",
+        "Media delle piogge",
+        "Temperatura massima + minima"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Mese più caldo − mese più freddo",
+      "spiegazione": "Differenza tra estremi."
+    },
+    {
+      "domanda": "Estate secca e inverno piovoso: che clima è?",
+      "opzioni": [
+        "Mediterraneo",
+        "Equatoriale",
+        "Polare",
+        "Desertico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Mediterraneo",
+      "spiegazione": "Tipico del bacino mediterraneo."
+    },
+    {
+      "domanda": "Di quanto cala circa la temperatura ogni 100 m di quota (°C, scrivi 0,6)?",
+      "risposta_numerica": 0.6,
+      "tolleranza": 0.1,
+      "suggerimento": "Circa mezzo grado.",
+      "spiegazione": "Circa −0,6 °C ogni 100 m."
+    },
+    {
+      "domanda": "I gas serra principali sono…",
+      "opzioni": [
+        "anidride carbonica e metano",
+        "ossigeno e azoto molecolare",
+        "elio e idrogeno gassosi",
+        "argon e neon nell'aria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "anidride carbonica e metano",
+      "spiegazione": "Trattengono il calore."
+    },
+    {
+      "domanda": "Un'ondata di freddo di una settimana prova che il clima non si scalda?",
+      "opzioni": [
+        "No: è tempo, il clima si misura su decenni",
+        "Sì, prova che non c'è alcun riscaldamento",
+        "Dipende dal mese in cui avviene",
+        "Solo se accade proprio in Italia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No: è tempo, il clima si misura su decenni",
+      "spiegazione": "Differenza tempo/clima."
+    }
+  ]
+}

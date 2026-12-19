@@ -1,0 +1,138 @@
+{
+  "id": "sv1",
+  "titolo": "Che cosa distingue un essere vivente",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un seme, un batterio, un cane, un fungo: sono vivi. Una roccia, un'auto, un virus (!): no, o non del tutto. Come lo decidiamo? Con alcune caratteristiche comuni.",
+    "goals": [
+      "Elencare le caratteristiche dei viventi",
+      "Distinguere autotrofi ed eterotrofi",
+      "Capire omeostasi e riproduzione",
+      "Discutere il caso dei virus"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>essere vivente</b> è un sistema che: (1) è fatto di <b>cellule</b> (almeno una); (2) ha un <b>metabolismo</b>: ricava energia e materia dall'ambiente e le trasforma; (3) mantiene l'<b>omeostasi</b> (condizioni interne stabili: temperatura, pH, acqua); (4) <b>cresce</b> e si sviluppa; (5) <b>si riproduce</b> trasmettendo l'informazione genetica (DNA); (6) <b>risponde agli stimoli</b>; (7) <b>si evolve</b> nel tempo come popolazione. Nessuna caratteristica da sola basta: servono tutte.",
+      "spiegazioni_alternative": [
+        "Metabolismo = tutte le reazioni chimiche della cellula. Omeostasi = mantenere l'equilibrio interno, come il termostato di casa."
+      ],
+      "esempio_svolto": [
+        "Temperatura del corpo umano: circa 37 °C; se sale a 39 °C sudiamo per raffreddare. È <b>omeostasi</b>."
+      ],
+      "prova": {
+        "domanda": "Mantenere stabili le condizioni interne si chiama…",
+        "opzioni": [
+          "omeostasi",
+          "metabolismo",
+          "riproduzione",
+          "evoluzione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Equilibrio interno."
+      },
+      "perche": "Il fuoco cresce e consuma energia, ma non ha cellule né informazione genetica: non è vivo. Un mulo non si riproduce, ma è vivo: la riproduzione vale per la specie, non per ogni individuo."
+    },
+    {
+      "testo": "<b>Come si nutrono</b>. Gli <b>autotrofi</b> producono da soli la materia organica da sostanze inorganiche: piante, alghe, alcuni batteri, con la <b>fotosintesi</b> (luce → energia chimica: CO₂ + H₂O → glucosio + O₂) o la chemiosintesi. Gli <b>eterotrofi</b> usano materia organica già pronta: animali (consumatori), funghi e batteri (decompositori). L'energia entra negli ecosistemi dal Sole, attraverso gli autotrofi, e passa agli eterotrofi. Tutti, per ricavare energia, fanno la <b>respirazione cellulare</b>: glucosio + O₂ → CO₂ + H₂O + energia.",
+      "spiegazioni_alternative": [
+        "Auto = da sé, etero = da altri, trofo = nutrimento."
+      ],
+      "esempio_svolto": [
+        "Una quercia è autotrofa, il cinghiale che mangia ghiande è eterotrofo (consumatore), il fungo che decompone la lettiera è eterotrofo (decompositore)."
+      ],
+      "prova": {
+        "domanda": "Gli autotrofi producono materia organica con…",
+        "opzioni": [
+          "la fotosintesi",
+          "la digestione",
+          "la caccia",
+          "la respirazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Luce + CO₂ + acqua."
+      },
+      "perche": "Gli autotrofi sono la base delle catene alimentari: senza di loro non ci sarebbe materia organica. Fotosintesi e respirazione sono quasi opposte: una \"carica\", l'altra \"scarica\" la batteria chimica."
+    },
+    {
+      "testo": "<b>Procarioti ed eucarioti, e il caso dei virus</b>. I <b>procarioti</b> (batteri, archei) hanno cellule senza nucleo: il DNA è libero nel citoplasma. Gli <b>eucarioti</b> (protisti, funghi, piante, animali) hanno cellule con nucleo e organuli. I <b>virus</b> sono particelle di materiale genetico dentro un involucro proteico: non hanno cellule, non fanno metabolismo, si riproducono solo dentro una cellula ospite. Per questo molti biologi li considerano al limite tra vivente e non vivente. Gli antibiotici funzionano sui batteri, non sui virus.",
+      "spiegazioni_alternative": [
+        "Nucleo vero = eucariote. Nessun nucleo = procariote.",
+        "Antibiotico contro l'influenza? Inutile: l'influenza è un virus."
+      ],
+      "esempio_svolto": [
+        "Dimensioni: batterio circa 1-5 µm; virus 20-300 nm (100 volte più piccolo, invisibile al microscopio ottico)."
+      ],
+      "prova": {
+        "domanda": "I batteri sono…",
+        "opzioni": [
+          "procarioti",
+          "eucarioti",
+          "virus",
+          "animali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Senza nucleo."
+      },
+      "perche": "Il virus è un \"parassita genetico\": porta le istruzioni, ma deve usare la macchina di una cellula per copiarsi. Senza ospite è inerte, come un file senza computer."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale non è una caratteristica dei viventi?",
+      "opzioni": [
+        "essere fatto di metallo",
+        "avere metabolismo",
+        "riprodursi",
+        "omeostasi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "essere fatto di metallo",
+      "spiegazione": "Non c'entra."
+    },
+    {
+      "domanda": "Una pianta è…",
+      "opzioni": [
+        "autotrofa",
+        "eterotrofa",
+        "decompositrice",
+        "parassita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "autotrofa",
+      "spiegazione": "Fotosintesi."
+    },
+    {
+      "domanda": "Quali organismi hanno cellule in cui il DNA non è racchiuso in un nucleo delimitato da membrana?",
+      "opzioni": [
+        "I procarioti",
+        "Gli eucarioti",
+        "Solo le piante",
+        "Solo gli animali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I procarioti",
+      "spiegazione": "Batteri e archei sono procarioti. (Alcune cellule eucariotiche mature, come i globuli rossi dei mammiferi, perdono il nucleo, ma lo hanno avuto.)"
+    },
+    {
+      "domanda": "Il virus si riproduce…",
+      "opzioni": [
+        "solo dentro una cellula ospite",
+        "da solo, nell'acqua o nell'aria",
+        "per gemmazione, come i lieviti",
+        "con la fotosintesi clorofilliana"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "solo dentro una cellula ospite",
+      "spiegazione": "Parassita."
+    },
+    {
+      "domanda": "Un batterio di 2 µm in nm",
+      "risposta_numerica": 2000,
+      "tolleranza": 1,
+      "suggerimento": "1 µm = 1000 nm.",
+      "spiegazione": "2000."
+    }
+  ]
+}

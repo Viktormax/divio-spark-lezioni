@@ -1,0 +1,133 @@
+{
+  "id": "pp2",
+  "titolo": "Trasformazioni termodinamiche",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il gas può cambiare in quattro modi caratteristici: a T costante, a p costante, a V costante, senza scambiare calore. Per ciascuno il primo principio assume una forma semplice.",
+    "goals": [
+      "Descrivere isoterma, isobara, isocora, adiabatica",
+      "Calcolare Q, L e ΔU per ciascuna",
+      "Leggerle nel piano p–V",
+      "Usare i calori specifici molari"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Isocora</b> (V costante): L = 0 → <b>Q = ΔU = n·c_V·ΔT</b>. Tutto il calore va in energia interna. <b>Isobara</b> (p costante): L = p·ΔV = n·R·ΔT; Q = n·c_p·ΔT, con <b>c_p = c_V + R</b> (relazione di Mayer). <b>Isoterma</b> (T costante): ΔU = 0 → <b>Q = L = n·R·T·ln(V₂/V₁)</b>. <b>Adiabatica</b> (Q = 0): ΔU = −L; vale <b>p·V^γ = costante</b>, con γ = c_p/c_V (1,67 monoatomico, 1,4 biatomico). Confronta le quattro nella simulazione.",
+      "spiegazioni_alternative": [
+        "Tabella da ricordare: isocora L=0; isoterma ΔU=0; adiabatica Q=0; isobara L=pΔV.",
+        "Nel piano p–V l'adiabatica è più ripida dell'isoterma."
+      ],
+      "esempio_svolto": [
+        "1 mol di gas monoatomico, isocora da 300 a 400 K",
+        "Q = ΔU = 1,5·8,314·100 ≈ <b>1247 J</b>",
+        "Isobara: Q = 2,5·8,314·100 ≈ 2078 J (ne servono di più)."
+      ],
+      "prova": {
+        "domanda": "In un'espansione adiabatica la temperatura…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "resta uguale",
+          "è indefinita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔU = −L."
+      },
+      "perche": "In isobara parte del calore va in lavoro, quindi serve più calore per lo stesso ΔT: c_p &gt; c_V. In adiabatica il gas che si espande non può prendere calore, quindi usa la sua energia interna: si raffredda. È ciò che fa un deodorante spray: la bombola si raffredda mentre spruzza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Calcolare L nei quattro casi</b>: isocora L = 0; isobara L = p·ΔV; isoterma L = nRT·ln(V₂/V₁); adiabatica L = −ΔU = n·c_V·(T₁ − T₂) = (p₁V₁ − p₂V₂)/(γ − 1). Esempio isoterma: 1 mol a 300 K che raddoppia il volume: L = 8,314·300·ln 2 ≈ <b>1729 J</b>, che è anche il calore assorbito.",
+      "spiegazioni_alternative": [
+        "ln 2 ≈ 0,693: ti serve spesso."
+      ],
+      "esempio_svolto": [
+        "2 mol a 400 K, volume ×3 (isoterma)",
+        "L = 2·8,314·400·ln3 ≈ <b>7307 J</b>"
+      ],
+      "prova": {
+        "domanda": "Nell'isoterma, Q =",
+        "opzioni": [
+          "L",
+          "ΔU",
+          "0",
+          "−L"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔU = 0."
+      },
+      "perche": "L'area sotto l'isoterma richiede l'integrale della curva iperbolica p = nRT/V; per questo compare il logaritmo naturale. Se ΔU = 0, Q = L: il gas trasforma in lavoro tutto il calore assorbito (ma non può farlo ciclicamente: secondo principio!)."
+    },
+    {
+      "testo": "<b>Relazione di Mayer e γ</b>. Per un gas perfetto <b>c_p − c_V = R</b>. Monoatomico: c_V = (3/2)R, c_p = (5/2)R, γ = 5/3 ≈ 1,67. Biatomico: c_V = (5/2)R, c_p = (7/2)R, γ = 7/5 = 1,4. Perché in isobara serve più calore: il gas deve anche fare lavoro. Il valore di γ si misura dalla velocità del suono nel gas.",
+      "spiegazioni_alternative": [
+        "c_p è sempre maggiore di c_V di esattamente R."
+      ],
+      "esempio_svolto": [
+        "3 mol di gas biatomico riscaldate di 20 K a p costante",
+        "Q = 3·3,5·8,314·20 ≈ <b>1746 J</b>"
+      ],
+      "prova": {
+        "domanda": "c_p − c_V =",
+        "opzioni": [
+          "R",
+          "0",
+          "γ",
+          "R/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Mayer."
+      },
+      "perche": "R rappresenta il lavoro per mole e kelvin che il gas compie espandendosi a p costante: n·R·ΔT = p·ΔV."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "1 mol monoatomico, isocora ΔT = 100 K: Q (J)",
+      "risposta_numerica": 1247,
+      "tolleranza": 5,
+      "suggerimento": "1,5RΔT.",
+      "spiegazione": "1247."
+    },
+    {
+      "domanda": "1 mol, isoterma 300 K, volume ×2: L (J)",
+      "risposta_numerica": 1729,
+      "tolleranza": 10,
+      "suggerimento": "RT ln2.",
+      "spiegazione": "1729."
+    },
+    {
+      "domanda": "In un'adiabatica Q =",
+      "opzioni": [
+        "0",
+        "L",
+        "ΔU",
+        "−L"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "Definizione."
+    },
+    {
+      "domanda": "Gas biatomico: γ",
+      "risposta_numerica": 1.4,
+      "tolleranza": 0.02,
+      "suggerimento": "7/5.",
+      "spiegazione": "1,4."
+    },
+    {
+      "domanda": "Isocora: il lavoro vale…",
+      "opzioni": [
+        "0",
+        "pΔV",
+        "Q",
+        "ΔU"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "ΔV = 0."
+    }
+  ]
+}

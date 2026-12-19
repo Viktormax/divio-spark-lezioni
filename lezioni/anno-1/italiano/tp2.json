@@ -1,0 +1,226 @@
+{
+  "id": "tp2",
+  "titolo": "Leggere e parafrasare una poesia: figure del significato",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "\"Il cuore è un oceano\": ovviamente non lo è, ma capisci subito. La poesia usa le parole in modo diverso dal solito. Imparare a decifrare le figure è come avere la chiave di un codice.",
+    "goals": [
+      "Riconoscere similitudine, metafora, personificazione",
+      "Distinguere senso letterale e figurato",
+      "Fare la parafrasi di una strofa",
+      "Individuare il tema"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Similitudine</b>: confronto con \"come\", \"simile a\", \"sembra\" (<b>\"sei bella come il sole\"</b>). <b>Metafora</b>: identificazione senza \"come\" (<b>\"sei il mio sole\"</b>). <b>Personificazione</b>: attribuire qualità umane a cose, animali, idee (\"il vento sussurra\"). <b>Similitudine e metafora</b> collegano due elementi (<b>termine reale</b> e <b>termine figurato</b>) per far vedere meglio l'uno attraverso l'altro. Altre figure: <b>sinestesia</b> (unione di sensi: \"voce calda\", \"colore squillante\"), <b>iperbole</b> (esagerazione), <b>ossimoro</b> (due contrari uniti: \"silenzio assordante\").",
+      "spiegazioni_alternative": [
+        "C'è \"come\"? Similitudine. Non c'è e A = B? Metafora.",
+        "Una cosa che fa azioni umane? Personificazione."
+      ],
+      "esempio_svolto": [
+        "\"La luna ci guardava\" → personificazione.",
+        "\"Una voce vellutata\" → sinestesia (tatto + udito).",
+        "\"Ho un milione di cose da fare\" → iperbole."
+      ],
+      "prova": {
+        "domanda": "\"Il suo sguardo era un coltello\" è…",
+        "opzioni": [
+          "una metafora",
+          "una similitudine",
+          "un'allitterazione",
+          "un'onomatopea"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Manca \"come\"."
+      },
+      "perche": "Il linguaggio figurato trasmette in un'immagine ciò che con una descrizione richiederebbe righe: \"il tempo è un fiume\" dice scorrere, irreversibilità, inevitabilità in una sola riga."
+    },
+    {
+      "testo": "<b>Parafrasi e comprensione</b>. Parafrasare = riscrivere il testo in prosa semplice, parola per parola nel significato, senza cambiare il contenuto. Passi: (1) leggi tutto il testo più volte; (2) cerca le parole difficili; (3) riordina la frase nel suo ordine normale (soggetto, verbo, complementi); (4) sostituisci le figure con il senso letterale, se serve; (5) non aggiungere opinioni. Poi trova il <b>tema</b> (di che cosa parla davvero) e il <b>tono</b> (nostalgico, ironico, gioioso).",
+      "spiegazioni_alternative": [
+        "Parafrasare non significa riassumere: devi conservare tutte le informazioni, solo con altre parole e ordine."
+      ],
+      "esempio_svolto": [
+        "\"Di sera il cielo piange silenzioso\" → \"Di sera il cielo si copre di nubi e piove piano, senza rumore.\" (metafora: cielo che piange = pioggia)."
+      ],
+      "prova": {
+        "domanda": "La parafrasi serve a…",
+        "opzioni": [
+          "riscrivere il testo in modo chiaro conservando il contenuto",
+          "riassumere in una riga",
+          "giudicare la poesia",
+          "cambiare la storia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stesso contenuto."
+      },
+      "perche": "La poesia spesso cambia l'ordine delle parole (iperbato) per ragioni di ritmo o di rima: la parafrasi riporta l'ordine naturale e rende evidente cosa viene detto prima di capire come."
+    },
+    {
+      "testo": "<b>Leggere una poesia: metodo in 5 domande</b>. 1) <b>Chi parla</b>? (io lirico, un personaggio) 2) <b>A chi</b>? (a un tu, a un lettore, alla natura) 3) <b>Di che cosa parla</b>? (tema) 4) <b>Come</b>? (figure di suono e di significato, ritmo) 5) <b>Perché lo dice così</b>? (effetto, emozione). Un'ottima abitudine: leggi ad alta voce, perché l'orecchio coglie ritmo e suoni che gli occhi trascurano. Sottolinea le parole-chiave e annota a margine le figure.",
+      "spiegazioni_alternative": [
+        "Se un verso ti sembra oscuro, leggilo dopo averlo parafrasato: spesso la chiave è un ordine diverso delle parole."
+      ],
+      "esempio_svolto": [
+        "Pagella di una poesia: io lirico → tema: nostalgia dell'infanzia → figure: metafora \"il tempo è un fiume\" + anafora \"ricordo\" → effetto: malinconia."
+      ],
+      "prova": {
+        "domanda": "\"Io lirico\" è…",
+        "opzioni": [
+          "la voce che parla nella poesia",
+          "l'autore reale",
+          "un personaggio storico",
+          "il titolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Chi dice \"io\"."
+      },
+      "perche": "Analizzare non uccide l'emozione: la rende più consapevole. Capire come l'autore ottiene un effetto ti permette di rifarlo nei tuoi testi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Veloce come il vento\" è…",
+      "opzioni": [
+        "una similitudine",
+        "una metafora",
+        "un ossimoro",
+        "un'anafora"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una similitudine",
+      "spiegazione": "C'è \"come\"."
+    },
+    {
+      "domanda": "\"Silenzio assordante\" è…",
+      "opzioni": [
+        "un ossimoro",
+        "una similitudine",
+        "un'allitterazione",
+        "un enjambement"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un ossimoro",
+      "spiegazione": "Due contrari."
+    },
+    {
+      "domanda": "\"La vita è un viaggio\" è…",
+      "opzioni": [
+        "una metafora",
+        "una similitudine",
+        "una rima",
+        "un'iperbole"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una metafora",
+      "spiegazione": "A = B."
+    },
+    {
+      "domanda": "\"Il vento canta\" è…",
+      "opzioni": [
+        "una personificazione",
+        "una sinestesia",
+        "una similitudine",
+        "un'onomatopea"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una personificazione",
+      "spiegazione": "Cose che cantano."
+    },
+    {
+      "domanda": "La parafrasi deve…",
+      "opzioni": [
+        "conservare tutto il contenuto",
+        "essere più breve",
+        "contenere un giudizio",
+        "cambiare ordine ai fatti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "conservare tutto il contenuto",
+      "spiegazione": "Stesso contenuto."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-tp2-ap",
+      "type": "aperta",
+      "lez": "tp2",
+      "liv": "verifica",
+      "titolo": "Parafrasi e figure di una poesia",
+      "q": "Leggi questi versi e fanne la parafrasi in prosa. Poi indica una similitudine e una personificazione.<br><br><i>La sera scende piano sui tetti<br>e il giorno si spoglia della luce;<br>nel silenzio delle strade vuote<br>una finestra resta accesa, come un pensiero.</i>",
+      "parole": [
+        30,
+        90
+      ],
+      "modello": "La sera arriva lentamente sulle case e il giorno perde a poco a poco la luce. Le strade sono vuote e silenziose, e una sola finestra rimane illuminata. La similitudine è «come un pensiero», perché la finestra accesa è paragonata a un pensiero. C’è una personificazione in «il giorno si spoglia», perché il giorno compie un’azione umana.",
+      "concetti": [
+        {
+          "k": "ser",
+          "nome": "La sera arriva lentamente sui tetti",
+          "sin": [
+            "sera+lentamente",
+            "sera+piano",
+            "sera arriva",
+            "sera scende",
+            "tramonta"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "luc",
+          "nome": "Il giorno perde la luce",
+          "sin": [
+            "perde la luce",
+            "luce+svanisc",
+            "buio",
+            "giorno+luce"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "str",
+          "nome": "Strade vuote e silenziose",
+          "sin": [
+            "strade+vuote",
+            "silenzio",
+            "silenziose"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "fin",
+          "nome": "Una finestra resta accesa",
+          "sin": [
+            "finestra+accesa",
+            "finestra+illuminata",
+            "finestra+luce"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sim",
+          "nome": "Similitudine «come un pensiero»",
+          "sin": [
+            "similitudine",
+            "come un pensiero"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "per",
+          "nome": "Personificazione «il giorno si spoglia»",
+          "sin": [
+            "personificazione",
+            "giorno si spoglia",
+            "si spoglia"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

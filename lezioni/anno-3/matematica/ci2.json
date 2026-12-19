@@ -1,0 +1,141 @@
+{
+  "id": "ci2",
+  "titolo": "Retta e circonferenza",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una retta può tagliare una circonferenza in due punti, sfiorarla in uno o passare lontano. Per sapere in quale caso siamo, ci sono due strade: la distanza o l'algebra.",
+    "goals": [
+      "Confrontare la distanza centro-retta con il raggio",
+      "Risolvere il sistema retta-circonferenza",
+      "Riconoscere secante, tangente, esterna"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Sia d la <b>distanza dal centro alla retta</b>. Se <b>d &lt; r</b> la retta è <b>secante</b> (2 punti), se <b>d = r</b> è <b>tangente</b> (1 punto), se <b>d &gt; r</b> è <b>esterna</b> (nessuno). Per la retta ax + by + c = 0 e il centro (h; k): <b>d = |ah + bk + c| / √(a² + b²)</b>. Muovi la retta.",
+      "spiegazioni_alternative": [
+        "Calcola la distanza d dal centro alla retta e confrontala con r: se d è minore la retta \"entra\" nel cerchio (due punti), se è uguale lo sfiora (un punto), se è maggiore resta fuori. La formula di d è la stessa che hai usato per il punto-retta."
+      ],
+      "esempio_svolto": [
+        "x² + y² = 25 e y = x + 1, cioè x − y + 1 = 0",
+        "d = |0 − 0 + 1|/√2 = 1/√2 ≈ 0,71.",
+        "0,71 < 5: la retta è <b>secante</b>."
+      ],
+      "prova": {
+        "domanda": "Se d = 4 e r = 3, la retta è…",
+        "opzioni": [
+          "esterna",
+          "secante",
+          "tangente",
+          "coincidente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "d > r."
+      },
+      "perche": "La distanza è il segmento perpendicolare dal centro alla retta. Confrontarlo con il raggio dice se la retta \"entra\" nel cerchio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo algebrico</b>: si mette a sistema la retta con la circonferenza, si sostituisce y e si studia il <b>Δ</b> dell'equazione di secondo grado risultante: Δ &gt; 0 due punti, Δ = 0 tangente, Δ &lt; 0 esterna.",
+      "spiegazioni_alternative": [
+        "Metti a sistema retta e circonferenza, sostituisci y e ottieni un'equazione di secondo grado in x. Le sue soluzioni sono le ascisse dei punti comuni: Δ > 0 due punti, Δ = 0 uno solo (tangente), Δ < 0 nessuno."
+      ],
+      "esempio_svolto": [
+        "{ x² + y² = 25 ; y = x + 1 }",
+        "Sostituisco: x² + (x + 1)² = 25, quindi 2x² + 2x − 24 = 0, cioè x² + x − 12 = 0.",
+        "Δ = 1 + 48 = 49 > 0: x = 3 oppure x = −4.",
+        "Punti: <b>(3; 4)</b> e <b>(−4; −3)</b>.",
+        "Controllo: 9 + 16 = 25 e 16 + 9 = 25."
+      ],
+      "prova": {
+        "domanda": "Se dopo la sostituzione si ottiene Δ = 0, la retta è…",
+        "opzioni": [
+          "tangente",
+          "secante",
+          "esterna",
+          "perpendicolare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un solo punto in comune."
+      },
+      "perche": "Le soluzioni del sistema sono i punti in comune. Un'equazione di secondo grado ha 2, 1 o 0 soluzioni: proprio i tre casi geometrici."
+    },
+    {
+      "testo": "<b>Condizione di tangenza</b>: per trovare le rette di un dato tipo tangenti a una circonferenza, imponi d = r (oppure Δ = 0). Esempio: per quali q la retta y = x + q è tangente a x² + y² = 25?",
+      "approfondimento": "Con il metodo algebrico: x² + (x + q)² = 25 dà 2x² + 2qx + q² − 25 = 0. Δ/4 = q² − 2(q² − 25) = 50 − q². Δ = 0 se q² = 50, cioè q = ±5√2. Stesso risultato.",
+      "spiegazioni_alternative": [
+        "Per far diventare tangente una retta con parametro, imponi che la distanza dal centro sia uguale al raggio (oppure Δ = 0). Per y = x + q e x² + y² = 25: la distanza da (0;0) è |q|/√2 = 5, quindi q = ±5√2."
+      ],
+      "esempio_svolto": [
+        "Retta x − y + q = 0 e circonferenza x² + y² = 25",
+        "d = |q|/√2 = 5.",
+        "|q| = 5√2, quindi <b>q = ±5√2</b>."
+      ],
+      "prova": {
+        "domanda": "La retta y = 3 è tangente a x² + y² = 9?",
+        "opzioni": [
+          "Sì, nel punto (0; 3)",
+          "No, è secante",
+          "No, è esterna",
+          "Sì, nel punto (3; 0)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La distanza dal centro è 3 = r."
+      },
+      "perche": "Il parametro q sposta la retta restando parallela. Ci sono due posizioni in cui la retta sfiora il cerchio: una da un lato e una dall'altro."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "d = 2 e r = 2: la retta è…",
+      "opzioni": [
+        "tangente",
+        "secante",
+        "esterna",
+        "impossibile"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tangente",
+      "spiegazione": "d = r."
+    },
+    {
+      "domanda": "Distanza di (0; 0) dalla retta 3x + 4y − 10 = 0",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "|−10|/√(9 + 16).",
+      "spiegazione": "10/5 = 2."
+    },
+    {
+      "domanda": "x² + y² = 25 e y = 0: quanti punti in comune?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "L'asse x passa per il centro.",
+      "spiegazione": "(5; 0) e (−5; 0)."
+    },
+    {
+      "domanda": "x² + y² = 4 e x = 3: la retta è…",
+      "opzioni": [
+        "esterna",
+        "secante",
+        "tangente",
+        "non esiste"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "esterna",
+      "spiegazione": "d = 3 > 2."
+    },
+    {
+      "domanda": "Se il sistema retta-circonferenza ha Δ < 0…",
+      "opzioni": [
+        "la retta è esterna",
+        "la retta è tangente",
+        "la retta è secante",
+        "il sistema è indeterminato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la retta è esterna",
+      "spiegazione": "Nessun punto in comune."
+    }
+  ]
+}

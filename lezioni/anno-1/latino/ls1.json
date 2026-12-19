@@ -1,0 +1,155 @@
+{
+  "id": "ls1",
+  "titolo": "Il verbo sum",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "\"Essere\" è il verbo più usato in qualunque lingua, e in latino è irregolare: va imparato a memoria. In compenso è la chiave per capire la frase nominale.",
+    "goals": [
+      "Coniugare sum al presente",
+      "Riconoscere il predicato nominale",
+      "Capire perché il soggetto può mancare",
+      "Conoscere l'infinito esse"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Presente di sum</b> (infinito <b>esse</b>): <b>sum</b> (io sono), <b>es</b> (tu sei), <b>est</b> (egli è), <b>sumus</b> (noi siamo), <b>estis</b> (voi siete), <b>sunt</b> (essi sono). L'enunciato è <b>sum, es, fui, —, esse</b>: le forme \"fui\" (perfetto) le vedrai più avanti.",
+      "spiegazioni_alternative": [
+        "Associa: sum ≈ \"sono\", es ≈ \"sei\", est ≈ \"è\", sumus ≈ \"siamo\", estis ≈ \"siete\", sunt ≈ \"sono\". Sono quasi uguali all'italiano."
+      ],
+      "esempio_svolto": [
+        "<b>Ego sum puer.</b> Io sono un ragazzo.",
+        "<b>Vos estis amici.</b> Voi siete amici."
+      ],
+      "prova": {
+        "domanda": "\"Sumus\" significa…",
+        "opzioni": [
+          "siamo",
+          "sono (io)",
+          "siete",
+          "sono (essi)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1ª plurale."
+      },
+      "perche": "È irregolare perché è la fusione di radici diverse (es-, fu-), come in italiano \"sono, sei, fui, essere\". Per questo non segue nessuna coniugazione."
+    },
+    {
+      "testo": "<b>Il pronome soggetto</b> in latino è di norma omesso: la desinenza del verbo già indica la persona. <b>Sum agricola</b> = \"(io) sono un contadino\". I pronomi <b>ego, tu, nos, vos</b> si usano solo per dare <b>enfasi</b> o contrasto: <b>Ego sum agricola, tu es nauta</b> (Io sono contadino, tu sei marinaio). Per la 3ª persona il soggetto è di solito un nome: <b>Marcus est agricola</b>. Anche l'<b>ordine</b> è di solito soggetto + complemento + verbo, ma <b>est</b> si trova spesso anche al centro o all'inizio.",
+      "spiegazioni_alternative": [
+        "Quando traduci, aggiungi il pronome italiano solo se serve alla comprensione."
+      ],
+      "esempio_svolto": [
+        "<b>Estis amici.</b> (Voi) siete amici.",
+        "<b>Sunt in horto.</b> (Essi) sono nel giardino."
+      ],
+      "prova": {
+        "domanda": "\"Es discipulus\" si traduce…",
+        "opzioni": [
+          "Sei uno scolaro",
+          "Sono uno scolaro",
+          "È uno scolaro",
+          "Siete scolari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "es = tu sei."
+      },
+      "perche": "In italiano accade lo stesso: \"Sono stanco\" senza \"io\". Il latino lo fa sempre, perché le desinenze sono più chiare."
+    },
+    {
+      "testo": "<b>Predicato nominale e verbale</b>. Con <b>sum</b> il nome o l'aggettivo che completa il verbo (<b>parte nominale</b>) è in <b>nominativo</b> e concorda col soggetto: <b>Roma est urbs magna</b> (Roma è una grande città); <b>Pueri sunt boni</b> (I ragazzi sono buoni). Quando sum è seguito da un complemento di luogo, vuol dire \"<b>esserci / trovarsi</b>\": <b>Servus in villa est</b> (Il servo è nella villa). Attenzione: <b>\"est\"</b> può essere \"è\" o \"c'è\" a seconda del contesto.",
+      "spiegazioni_alternative": [
+        "Se dopo est trovi un nome in accusativo, probabilmente non è la parte nominale: controlla se c'è un altro verbo."
+      ],
+      "esempio_svolto": [
+        "<b>Marcus agricola est.</b> Marco è un contadino.",
+        "<b>Puellae in horto sunt.</b> Le ragazze sono nel giardino."
+      ],
+      "prova": {
+        "domanda": "In \"Gaius nauta est\", \"nauta\" è…",
+        "opzioni": [
+          "nominativo (parte nominale)",
+          "accusativo",
+          "ablativo",
+          "dativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dopo sum, nominativo."
+      },
+      "perche": "Il verbo \"essere\" non ha oggetto, quindi non vuole l'accusativo: dopo sum il nome resta nominativo. È una regola semplice che evita un errore molto frequente."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Estis\" significa:",
+      "opzioni": [
+        "voi siete",
+        "tu sei",
+        "noi siamo",
+        "essi sono"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "voi siete",
+      "spiegazione": "2ª plur."
+    },
+    {
+      "domanda": "Traduci \"Sunt in silva.\"",
+      "opzioni": [
+        "(Essi) sono nel bosco",
+        "(Egli) è nel bosco",
+        "(Noi) siamo nel bosco",
+        "(Voi) siete nel bosco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(Essi) sono nel bosco",
+      "spiegazione": "sunt = 3ª plur."
+    },
+    {
+      "domanda": "Il pronome \"ego\" in latino si usa…",
+      "opzioni": [
+        "per dare enfasi",
+        "sempre",
+        "mai",
+        "solo al plurale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "per dare enfasi",
+      "spiegazione": "Di norma omesso."
+    },
+    {
+      "domanda": "Quante forme diverse ha il presente di sum?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.05,
+      "suggerimento": "Tre persone, due numeri.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Dopo \"sum\" il nome della parte nominale è in…",
+      "opzioni": [
+        "nominativo",
+        "accusativo",
+        "genitivo",
+        "dativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nominativo",
+      "spiegazione": "Nominativo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esl1-ls1-a",
+      "type": "completa",
+      "lez": "ls1",
+      "liv": "base",
+      "titolo": "Il verbo sum",
+      "q": "Completa il presente di «sum».",
+      "righe": [
+        "sum, es, {{t:est}}, sumus, estis, {{t:sunt}}",
+        "«Tu sei» in latino: {{t:es}}",
+        "«Essi sono» in latino: {{t:sunt}}"
+      ]
+    }
+  ]
+}

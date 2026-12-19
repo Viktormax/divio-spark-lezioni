@@ -1,0 +1,159 @@
+{
+  "id": "y2geo7",
+  "titolo": "Risorse energetiche, emissioni e sviluppo sostenibile",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "L'energia che accende la tua luce ha un'impronta diversa a seconda di come è prodotta. Il confronto non è un'opinione: si calcola. E conoscere i numeri ti permette di giudicare le notizie.",
+    "goals": [
+      "Distinguere risorse rinnovabili e non rinnovabili",
+      "Confrontare le emissioni delle fonti con i dati del ciclo di vita",
+      "Calcolare le emissioni di un consumo domestico",
+      "Spiegare lo sviluppo sostenibile e l'Agenda 2030"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le risorse <b>non rinnovabili</b> si esauriscono su tempi umani: petrolio, carbone, gas naturale (fonti <b>fossili</b>), uranio. Le <b>rinnovabili</b> si rigenerano: sole, vento, acqua (idroelettrico), calore della terra (geotermia), biomasse (se gestite in modo sostenibile). Le fonti fossili forniscono ancora circa quattro quinti dell'energia primaria mondiale. Bruciare carbone, petrolio e gas libera <b>anidride carbonica</b> (CO₂), che trattiene il calore nell'atmosfera (<b>effetto serra</b>) e contribuisce al riscaldamento globale. Il <b>nucleare</b> non è rinnovabile (usa uranio) ma ha basse emissioni di CO₂; pone però il problema delle scorie e della sicurezza.",
+      "approfondimento": "Casi limite. «Pulito» e «rinnovabile» non sono sinonimi. La biomassa emette CO₂ quando brucia, ma si considera compensata se le piante ricrescono. L'idroelettrico ha impatti sugli ecosistemi fluviali e sulla sedimentazione. Gli impianti eolici e solari dipendono dalle condizioni meteorologiche: serve accumulo o fonti complementari. Errore tipico: confondere la CO₂ (gas serra) con l'inquinamento locale (polveri, ossidi di azoto), che sono fenomeni diversi.",
+      "spiegazioni_alternative": [
+        "Fossili: carbone, petrolio, gas → emettono CO₂ quando bruciano.",
+        "Rinnovabili: sole, vento, acqua, geotermia, biomasse."
+      ],
+      "esempio_svolto": [
+        "Classifica la fonte",
+        "1) Pannello fotovoltaico: rinnovabile (sole). 2) Centrale a gas: fossile, non rinnovabile. 3) Centrale nucleare: non rinnovabile ma a basse emissioni di CO₂.",
+        "Una domanda per ogni fonte: si rigenera? Emette CO₂ mentre produce energia?"
+      ],
+      "prova": {
+        "domanda": "Quale fonte è rinnovabile?",
+        "opzioni": [
+          "L'energia del vento",
+          "Il carbone",
+          "Il gas naturale",
+          "L'uranio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il vento si rigenera di continuo; le altre sono risorse che si esauriscono."
+      },
+      "perche": "Distinguere queste categorie serve a ragionare su due problemi diversi: quanto durano le risorse e quanto inquinano. Una fonte può essere rinnovabile e avere impatti, o essere non rinnovabile e emettere poco CO₂.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per confrontare le fonti si usano le <b>emissioni del ciclo di vita</b>: includono costruzione dell'impianto, combustibile e funzionamento, in grammi di CO₂ equivalente per kWh. Valori mediani (IPCC): <b>carbone circa 820</b>, <b>gas naturale circa 490</b>, <b>fotovoltaico circa 48</b>, <b>idroelettrico circa 24</b>, <b>nucleare circa 12</b>, <b>eolico circa 11</b>. Se una famiglia consuma circa 2.700 kWh all'anno, le emissioni sono: <b>kg = g/kWh × kWh / 1.000</b>. Cambia il consumo e la fonte nel simulatore.",
+      "approfondimento": "Casi limite. I valori sono mediane: variano con la tecnologia e il luogo (un pannello prodotto con energia da carbone ha più emissioni incorporate). Non comprendono altri impatti (uso del suolo, rifiuti, incidenti). Il fotovoltaico di grandi impianti ha valori leggermente diversi da quello sui tetti. L'«equivalente» indica che si sommano altri gas serra (metano) convertiti in CO₂. Errore tipico: confrontare g/kWh con kg/kWh senza convertire: 820 g sono 0,82 kg.",
+      "spiegazioni_alternative": [
+        "kg di CO₂ = (g/kWh × kWh) ÷ 1.000.",
+        "Per confrontare due fonti: dividi i g/kWh e trovi quante volte emette di più una dell'altra."
+      ],
+      "esempio_svolto": [
+        "Calcola e confronta",
+        "Consumo: 3.000 kWh. Gas: 490 g/kWh. Eolico: 11 g/kWh.",
+        "Gas: 490 × 3.000 / 1.000 = 1.470 kg.",
+        "Eolico: 11 × 3.000 / 1.000 = 33 kg.",
+        "Il gas emette 490 / 11 ≈ 44,5 volte più dell'eolico."
+      ],
+      "prova": {
+        "domanda": "Un consumo di 2.000 kWh prodotto con gas (490 g/kWh) emette quanti kg di CO₂ equivalente?",
+        "opzioni": [
+          "98 kg",
+          "9.800 kg",
+          "490 kg",
+          "980 kg"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "490 × 2.000 / 1.000 = 980 kg."
+      },
+      "perche": "Il confronto quantitativo dice che le differenze sono di ordini di grandezza: il carbone emette decine di volte più di eolico, nucleare e idroelettrico. Per questo il mix di fonti conta più di piccoli risparmi domestici.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Sviluppo sostenibile</b>: secondo il rapporto Brundtland (1987) è lo sviluppo che soddisfa i bisogni del presente senza compromettere la possibilità delle generazioni future di soddisfare i propri. Ha tre dimensioni collegate: <b>ambientale</b>, <b>economica</b>, <b>sociale</b>. L'<b>Agenda 2030</b> dell'ONU (approvata nel 2015) fissa 17 Obiettivi di sviluppo sostenibile (SDGs), come eliminare la povertà, garantire istruzione di qualità, energia pulita e accessibile, agire per il clima. Le scelte sull'energia incidono su più obiettivi insieme: salute (aria pulita), economia (costi), ambiente (clima).",
+      "approfondimento": "Casi limite. Gli obiettivi dell'Agenda 2030 hanno scadenza 2030 e molti sono in ritardo; i dati di avanzamento cambiano ogni anno. Il concetto di sostenibilità è discusso: alcuni sostengono che serva ridurre i consumi, altri puntano sulla tecnologia. Errore tipico: ridurre la sostenibilità al solo ambiente.",
+      "spiegazioni_alternative": [
+        "Tre pilastri: ambiente, economia, società.",
+        "Agenda 2030: 17 obiettivi, approvata dalle Nazioni Unite nel 2015."
+      ],
+      "esempio_svolto": [
+        "Valuta una proposta",
+        "Proposta: chiudere una centrale a carbone e sostituirla con fonti rinnovabili.",
+        "Ambiente: meno emissioni.",
+        "Economia: costi di investimento, nuovi posti nelle rinnovabili.",
+        "Società: i lavoratori della centrale vanno riqualificati.",
+        "Una buona proposta considera tutte e tre le dimensioni."
+      ],
+      "prova": {
+        "domanda": "Quale frase descrive meglio lo sviluppo sostenibile?",
+        "opzioni": [
+          "Fermare ogni attività economica per proteggere la natura",
+          "Occuparsi soltanto di produrre energia pulita",
+          "Soddisfare i bisogni di oggi senza compromettere il futuro",
+          "Crescere il più possibile ignorando i limiti ambientali"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È la definizione del rapporto Brundtland del 1987."
+      },
+      "perche": "Parlare di sostenibilità è parlare di compromessi: una scelta può migliorare un aspetto e peggiorarne un altro. Capire le tre dimensioni aiuta a valutare le proposte con criterio, senza slogan.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una famiglia consuma 2.700 kWh in un anno con elettricità prodotta con gas (490 g/kWh). Quanti kg di CO₂ equivalente emette, arrotondando all'unità?",
+      "risposta_numerica": 1323,
+      "tolleranza": 1,
+      "suggerimento": "490 × 2.700 / 1.000.",
+      "spiegazione": "490 × 2.700 = 1.323.000 g = 1.323 kg."
+    },
+    {
+      "domanda": "Con la stessa famiglia passando dal gas all'eolico (11 g/kWh), quanti kg di CO₂ equivalente si risparmiano in un anno?",
+      "risposta_numerica": 1293,
+      "tolleranza": 1,
+      "suggerimento": "Differenza tra 490 e 11 g/kWh, per 2.700 kWh.",
+      "spiegazione": "(490 − 11) × 2.700 / 1.000 = 1.293,3 kg."
+    },
+    {
+      "domanda": "Quante volte emette di più il carbone (820 g/kWh) rispetto al nucleare (12 g/kWh)? (Arrotonda all'unità)",
+      "risposta_numerica": 68,
+      "tolleranza": 1,
+      "suggerimento": "820 / 12.",
+      "spiegazione": "820 / 12 ≈ 68,3."
+    },
+    {
+      "domanda": "Quale affermazione è corretta?",
+      "opzioni": [
+        "Il gas naturale è considerato una fonte rinnovabile",
+        "Il carbone emette meno CO₂ dell'eolico",
+        "Una fonte non rinnovabile può avere basse emissioni di CO₂",
+        "Tutte le fonti rinnovabili hanno impatto ambientale zero"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Una fonte non rinnovabile può avere basse emissioni di CO₂",
+      "spiegazione": "Il nucleare è un esempio: non è rinnovabile ma ha emissioni basse."
+    },
+    {
+      "domanda": "Perché i valori di g/kWh sono detti «del ciclo di vita»?",
+      "opzioni": [
+        "Considerano solo l'estrazione del combustibile",
+        "Riguardano solo i rifiuti finali",
+        "Includono costruzione, combustibile e funzionamento dell'impianto",
+        "Riguardano solo il consumo dell'impianto in un giorno"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Includono costruzione, combustibile e funzionamento dell'impianto",
+      "spiegazione": "Il ciclo di vita copre l'intera filiera, non solo il momento in cui l'energia viene prodotta."
+    },
+    {
+      "domanda": "Quale non è una dimensione dello sviluppo sostenibile?",
+      "opzioni": [
+        "Economica",
+        "Sociale",
+        "Militare",
+        "Ambientale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Militare",
+      "spiegazione": "Le dimensioni sono ambientale, economica e sociale."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "dy1",
+  "titolo": "Primo e secondo principio della dinamica",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché un pallone smette di rotolare? Per secoli si è risposto \"perché il suo stato naturale è la quiete\". Galileo e Newton hanno ribaltato questa idea: è l'attrito a fermarlo, non la natura delle cose.",
+    "goals": [
+      "Enunciare il principio di inerzia",
+      "Applicare F = m·a",
+      "Distinguere massa e forza",
+      "Risolvere problemi con più forze"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Primo principio (inerzia)</b>: se la risultante delle forze su un corpo è nulla, il corpo resta fermo o si muove di <b>moto rettilineo uniforme</b>. Non serve una forza per <i>mantenere</i> un moto: serve per <i>cambiarlo</i>. La tendenza a conservare lo stato di moto si chiama <b>inerzia</b>, e la sua misura è la <b>massa</b>. I principi valgono nei sistemi <b>inerziali</b> (fermi o a velocità costante).",
+      "spiegazioni_alternative": [
+        "In autobus che frena bruscamente vai avanti: non è una forza che ti spinge, è il tuo corpo che mantiene la velocità.",
+        "Più massa = più inerzia = più difficile cambiare il moto."
+      ],
+      "esempio_svolto": [
+        "Una navicella nello spazio profondo spegne i motori",
+        "Nessuna forza risultante → continua a velocità costante, in linea retta, senza consumare carburante."
+      ],
+      "prova": {
+        "domanda": "Un corpo ha accelerazione nulla. Allora la risultante delle forze è…",
+        "opzioni": [
+          "nulla",
+          "diretta come la velocità",
+          "uguale al peso",
+          "costante e non nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Primo principio."
+      },
+      "perche": "Su una superficie sempre più liscia un oggetto va sempre più lontano: Galileo immaginò il caso limite (nessun attrito) e concluse che continuerebbe per sempre. L'esperienza quotidiana inganna perché l'attrito c'è quasi sempre."
+    },
+    {
+      "testo": "<b>Secondo principio</b>: la risultante delle forze applicate a un corpo di massa m produce un'accelerazione proporzionale alla forza, e inversamente proporzionale alla massa: <b>F = m·a</b> (vettoriale: a ha la direzione e il verso di F). Unità: 1 N = 1 kg·m/s², la forza che dà 1 m/s² a 1 kg. In un problema: 1) forze sul corpo, 2) somma vettoriale, 3) dividi per la massa.",
+      "spiegazioni_alternative": [
+        "F = m·a si può leggere così: \"per dare accelerazione a a una massa m, mi serve questa forza\". Stessa forza, massa doppia → accelerazione metà.",
+        "Attenzione: m·a non è una forza, è il <i>risultato</i> della risultante delle forze."
+      ],
+      "esempio_svolto": [
+        "Spingi un carrello da 20 kg con 50 N, attrito 10 N",
+        "Risultante: 50 − 10 = 40 N",
+        "a = 40/20 = <b>2 m/s²</b>"
+      ],
+      "prova": {
+        "domanda": "Stessa forza su una massa doppia: l'accelerazione…",
+        "opzioni": [
+          "si dimezza",
+          "raddoppia",
+          "resta uguale",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = F/m."
+      },
+      "perche": "Si scopre sperimentalmente: raddoppiando la forza raddoppia a; raddoppiando la massa a si dimezza. È la proporzionalità diretta e inversa che hai visto: a ∝ F e a ∝ 1/m. Il peso P = m·g è un caso: l'accelerazione di caduta libera è g perché F = m g."
+    },
+    {
+      "testo": "<b>Perché i corpi cadono con la stessa accelerazione?</b> Sul corpo agisce solo il peso P = m·g. Per F = m·a: m·g = m·a → <b>a = g</b>, <b>indipendente dalla massa</b>. Il peso è proporzionale alla massa, quindi la massa si semplifica. Una piuma e un martello cadono insieme solo senza aria: gli astronauti dell'Apollo 15 lo verificarono sulla Luna. Con l'aria entra la resistenza (dipende dalla forma e dalla velocità).",
+      "spiegazioni_alternative": [
+        "Più massa significa più attrazione e più difficoltà ad accelerare: i due effetti si annullano."
+      ],
+      "esempio_svolto": [
+        "Sasso da 1 kg e da 10 kg: forza 9,8 N e 98 N",
+        "Accelerazioni: 9,8/1 = 9,8 e 98/10 = <b>9,8 m/s²</b> entrambe."
+      ],
+      "prova": {
+        "domanda": "Senza aria, un corpo di massa doppia cade con accelerazione…",
+        "opzioni": [
+          "uguale",
+          "doppia",
+          "metà",
+          "quadrupla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = g."
+      },
+      "perche": "Un corpo pesante è tirato con più forza ma ha anche più inerzia: i due effetti si compensano esattamente. Questa coincidenza tra massa gravitazionale e inerziale è uno dei misteri che Einstein spiegherà con la relatività generale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "F = 30 N su m = 6 kg: accelerazione (m/s²)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "F/m.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Quale forza serve per dare 3 m/s² a 8 kg? (N)",
+      "risposta_numerica": 24,
+      "tolleranza": 0.2,
+      "suggerimento": "m·a.",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "Spinta 60 N, attrito 20 N, m = 10 kg: a (m/s²)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "(60−20)/10.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "Un corpo si muove a velocità costante in linea retta. La risultante è…",
+      "opzioni": [
+        "nulla",
+        "costante",
+        "uguale al peso",
+        "dipende dalla massa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nulla",
+      "spiegazione": "Primo principio."
+    },
+    {
+      "domanda": "Senza aria, un sasso da 1 kg e uno da 5 kg cadono…",
+      "opzioni": [
+        "insieme",
+        "il pesante prima",
+        "il leggero prima",
+        "dipende dall'altezza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "insieme",
+      "spiegazione": "a = g."
+    }
+  ]
+}

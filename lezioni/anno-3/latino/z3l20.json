@@ -1,0 +1,319 @@
+{
+  "id": "z3l20",
+  "titolo": "L’esametro dattilico",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un verso di 17 sillabe al massimo: sei piedi, quattro tempi ciascuno, e un respiro a metà. È il verso dell’epica e del poema di Lucrezio. Si legge ad alta voce battendo il ritmo.",
+    "goals": [
+      "Descrivere lo schema dell’esametro: sei piedi, dattili e spondei",
+      "Riconoscere la cesura pentemimera",
+      "Scandire Lucr. I,1 e Aen. I,1",
+      "Leggere il verso ritmicamente"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L’<b>esametro dattilico</b> ha <b>sei piedi</b>. I primi <b>quattro</b> sono dattili (– ∪ ∪) o spondei (– –). Il <b>quinto</b> è quasi sempre un dattilo. Il <b>sesto</b> ha due sillabe: lunga e una sillaba finale libera (– ×). Ogni piede vale 4 tempi: il verso fa <b>24 tempi</b>. Può avere da <b>12 a 17 sillabe</b>: 12 con cinque spondei più il sesto piede, 17 con cinque dattili più il sesto. È il metro dell’epica (Ennio, Lucrezio, Virgilio) e della satira.",
+      "spiegazioni_alternative": [
+        "6 piedi, 24 tempi, da 12 a 17 sillabe.",
+        "Piede 5: dattilo; piede 6: – ×."
+      ],
+      "esempio_svolto": [
+        "Contare le sillabe del verso più lungo",
+        "Cinque dattili: 5 × 3 = 15 sillabe.",
+        "Sesto piede: 2 sillabe.",
+        "Totale: 15 + 2 = 17 sillabe."
+      ],
+      "prova": {
+        "domanda": "Quanti tempi vale un esametro completo?",
+        "opzioni": [
+          "Diciassette",
+          "Ventiquattro",
+          "Dodici",
+          "Venti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sei piedi da 4 tempi: 6 × 4 = 24."
+      },
+      "perche": "Si dice «dattilico» perché il piede che dà il carattere al verso è il dattilo, dal greco «dito»: una lunga e due brevi, come le falangi del dito.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La cesura</b> è la fine di una parola dentro un piede: crea una pausa. La più frequente è la <b>pentemimera</b>: cade dopo la <b>prima sillaba del terzo piede</b> (il «quinto mezzo piede»). In <i>Arma virumque canō | Trōiae quī prīmus ab ōrīs</i> la pausa cade dopo <i>canō</i>, che è proprio la sillaba lunga del terzo piede. Segna le sillabe di Aen. I,1: prima le lunghe e le brevi, poi lo strumento <b>Cesura</b> dopo la sillaba giusta (traduzione: «Canto le armi e l’uomo che per primo, dalle coste di Troia»).",
+      "spiegazioni_alternative": [
+        "Pentemimera: dopo la prima sillaba (lunga) del 3° piede.",
+        "È la cesura più frequente negli esametri."
+      ],
+      "esempio_svolto": [
+        "Trovare la pentemimera in Aen. I,1",
+        "Piedi: Ar-ma-vi | rum-que-ca | nō Trō | iae quī | prī-mus-ab | ō rīs.",
+        "Terzo piede: nō Trō. La prima sillaba è nō.",
+        "La parola canō finisce lì: cesura dopo nō."
+      ],
+      "prova": {
+        "domanda": "Dove cade la cesura pentemimera?",
+        "opzioni": [
+          "Dopo la prima sillaba del terzo piede",
+          "Dopo l’ultima sillaba del verso",
+          "Alla fine del primo piede",
+          "Fra il quinto e il sesto piede"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La pentemimera divide il verso dopo cinque mezzi piedi, cioè dopo la lunga del 3° piede."
+      },
+      "perche": "La cesura non è un segno di punteggiatura: è un punto in cui il lettore può prendere fiato. Nel verso Aen. I,1 coincide con la fine del primo emistichio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Lucr. I,1</b>: <i>Aeneadum genetrix, hominum dīvomque voluptās</i> («Discendenza di Enea, piacere degli uomini e degli dèi», cioè Venere). Segui i tre problemi del verso. <b>Aeneadum</b>: <i>Ae-</i> è un dittongo (lunga), <i>-ne-</i> e <i>-a-</i> sono brevi, <i>-dum</i> è lunga per posizione (m + g della parola dopo). <b>Cesura</b>: dopo <i>genetrix</i>, prima sillaba del 3° piede. <b>Schema</b>: quattro dattili e due spondei (il 4° e il 6° piede).",
+      "spiegazioni_alternative": [
+        "Lucrezio: 4 dattili e 2 spondei.",
+        "Aeneadum: Ae- lunga; -ne- e -a- brevi."
+      ],
+      "esempio_svolto": [
+        "Dividere in piedi Lucr. I,1",
+        "1° Ae-ne-a (dattilo), 2° dum-ge-ne (dattilo), 3° trix-ho-mi (dattilo).",
+        "4° num-dī (spondeo), 5° vom-que-vo (dattilo).",
+        "6° lup-tās (spondeo, con l’ultima sillaba convenzionale)."
+      ],
+      "prova": {
+        "domanda": "Quanti dattili ha Lucr. I,1?",
+        "opzioni": [
+          "Tre",
+          "Due",
+          "Cinque",
+          "Quattro"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I piedi 1, 2, 3 e 5 sono dattili; il 4° e il 6° sono spondei."
+      },
+      "perche": "Il dubbio frequente in Aeneadum è la quantità di ne e a: ricorda che sono brevi, mentre Ae- è lunga per il dittongo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Leggere il verso ritmicamente</b>. Dopo la scansione si legge dando un colpo alla <b>prima sillaba di ogni piede</b> (la lunga): sono <b>sei battute</b>. Il colpo ritmico (<i>ictus</i>) non coincide sempre con l’accento della parola: in <i>Arma virumque canō</i> cadono colpi su <i>Ar</i>, <i>rum</i> e <i>nō</i>. Verso la fine l’ictus e l’accento delle parole di solito coincidono. Nel kit non si può ascoltare il suono: batti il ritmo con la mano mentre leggi la scansione.",
+      "spiegazioni_alternative": [
+        "Un colpo per piede, sei in tutto.",
+        "L’ictus è il colpo del verso; l’accento è quello della parola."
+      ],
+      "esempio_svolto": [
+        "Battere il ritmo di Lucr. I,1",
+        "Sei colpi: Ae, dum, trix, num, vom, lup.",
+        "Nei dattili le due brevi sono veloci (ne-a, ge-ne, ho-mi).",
+        "Negli spondei le due sillabe sono lente (dī, tās)."
+      ],
+      "prova": {
+        "domanda": "Quanti colpi (battute) ha la lettura ritmica dell’esametro?",
+        "opzioni": [
+          "Dodici, uno per sillaba",
+          "Sei, uno per ogni piede",
+          "Tre, uno ogni due piedi",
+          "Ventiquattro, uno per tempo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L’ictus cade sulla prima sillaba di ognuno dei sei piedi."
+      },
+      "perche": "Non serve leggere veloce. Ogni piede dura quattro tempi: un dattilo si legge più rapido nelle due brevi, lo spondeo più lento."
+    },
+    {
+      "testo": "<b>Tre esametri a confronto</b>: il kit ha Ennio, Aen. I,1 e Lucr. I,1. Conta i dattili. <b>Ennio</b>, <i>Mōribus antīquīs rēs stat Rōmāna virīsque</i> (Ann. 500 Vahlen), ha <b>due dattili</b> e quattro spondei: ritmo lento, solenne. <b>Virgilio</b> ha tre dattili, <b>Lucrezio</b> quattro. Più dattili significano più sillabe brevi e un verso più fluido; più spondei, un verso più lento. Nessuno dei due ritmi è migliore: è una scelta del poeta (le traduzioni sono nostre).",
+      "spiegazioni_alternative": [
+        "Ennio: 2 dattili. Virgilio: 3. Lucrezio: 4.",
+        "Il ritmo cambia con il numero dei dattili."
+      ],
+      "esempio_svolto": [
+        "Confrontare Ennio e Lucrezio",
+        "Ennio: dattili nei piedi 1 e 5, quindi 2.",
+        "Lucrezio: dattili nei piedi 1, 2, 3 e 5, quindi 4.",
+        "Differenza: 2 dattili in più per Lucrezio, verso più rapido."
+      ],
+      "prova": {
+        "domanda": "Quale dei tre versi ha il ritmo più lento, con meno dattili?",
+        "opzioni": [
+          "Tutti e tre hanno lo stesso numero",
+          "Quello di Lucrezio, con quattro dattili",
+          "Quello di Ennio, con due dattili",
+          "Quello di Virgilio, con cinque dattili"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Ennio ha solo due dattili e quattro spondei: è il più lento dei tre."
+      },
+      "perche": "Quando conti i dattili, ricorda che sono i piedi con tre sillabe (– ∪ ∪). Gli spondei ne hanno due.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Da quanti piedi è formato l’esametro?",
+      "opzioni": [
+        "Sei",
+        "Quattro",
+        "Cinque",
+        "Sette"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sei",
+      "spiegazione": "Il nome lo dice: «esa-» è sei piedi."
+    },
+    {
+      "domanda": "Come può essere un piede dei primi quattro?",
+      "opzioni": [
+        "Solo spondeo",
+        "Giambo o trocheo",
+        "Solo dattilo",
+        "Dattilo o spondeo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Dattilo o spondeo",
+      "spiegazione": "Nei piedi 1-4 dattilo e spondeo si alternano."
+    },
+    {
+      "domanda": "Che cos’è la cesura pentemimera?",
+      "opzioni": [
+        "Elisione nel quinto piede",
+        "Pausa dopo l’ultimo piede",
+        "Fine di parola dopo la lunga del 3° piede",
+        "Fine di parola all’inizio del verso"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Fine di parola dopo la lunga del 3° piede",
+      "spiegazione": "Divide il verso dopo cinque mezzi piedi."
+    },
+    {
+      "domanda": "Quale metro ha Lucr. I,1 «Aeneadum genetrix…»?",
+      "opzioni": [
+        "Senario giambico",
+        "Esametro dattilico",
+        "Endecasillabo falecio",
+        "Pentametro"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Esametro dattilico",
+      "spiegazione": "Lucrezio scrive il De rerum natura in esametri."
+    },
+    {
+      "domanda": "Come si dice il colpo ritmico di ogni piede?",
+      "opzioni": [
+        "Cesura",
+        "Dieresi",
+        "Elisione",
+        "Ictus"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ictus",
+      "spiegazione": "L’ictus cade sulla prima sillaba di ogni piede."
+    },
+    {
+      "domanda": "Quante sillabe può avere al massimo un esametro?",
+      "opzioni": [
+        "Diciassette",
+        "Ventiquattro",
+        "Quindici",
+        "Venti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Diciassette",
+      "spiegazione": "Cinque dattili (15 sillabe) più due del sesto piede: 17."
+    },
+    {
+      "domanda": "Quanti spondei ha Ennio, «Mōribus antīquīs rēs stat Rōmāna virīsque»? Conta i piedi di due sillabe.",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "I piedi 2, 3, 4 e 6 hanno due sillabe.",
+      "spiegazione": "Piedi 1 e 5 sono dattili; 2, 3, 4 e 6 sono spondei: quattro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l20-a",
+      "type": "completa",
+      "lez": "z3l20",
+      "liv": "base",
+      "titolo": "Lo schema dell’esametro",
+      "q": "Completa.",
+      "righe": [
+        "L’esametro ha {{n:6}} piedi.",
+        "Il dattilo è formato da una lunga e {{n:2}} brevi.",
+        "Lo spondeo è formato da {{n:2}} sillabe lunghe.",
+        "Il verso completo vale {{n:24}} tempi.",
+        "La cesura più frequente è la {{s:*pentemimera|eftemimera|dieresi finale}}."
+      ],
+      "hint": [
+        "Rileggi la prima carta."
+      ]
+    },
+    {
+      "id": "esla3-z3l20-p",
+      "type": "problema",
+      "lez": "z3l20",
+      "liv": "medio",
+      "titolo": "Analisi di Lucr. I,1",
+      "q": "Analizza il verso.",
+      "dati": [
+        "Aeneadum genetrix, hominum dīvomque voluptās"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Dove cade la cesura pentemimera?",
+          "o": [
+            "dopo voluptās",
+            "dopo Aeneadum",
+            "dopo genetrix",
+            "dopo hominum"
+          ],
+          "a": 2,
+          "svolto": [
+            "Genetrix chiude la prima sillaba del 3° piede, la sillaba lunga trix."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quanti dattili contiene?",
+          "o": [
+            "2",
+            "5",
+            "4",
+            "3"
+          ],
+          "a": 2,
+          "svolto": [
+            "I piedi 1, 2, 3 e 5 sono dattili."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La prima sillaba di Aeneadum è…",
+          "o": [
+            "breve per muta cum liquida",
+            "lunga per il dittongo ae",
+            "lunga per due consonanti",
+            "breve perché elisa"
+          ],
+          "a": 1,
+          "svolto": [
+            "Ae è un dittongo: lunga per natura."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l20-o",
+      "type": "ordina",
+      "lez": "z3l20",
+      "liv": "verifica",
+      "titolo": "Passi della scansione",
+      "q": "Ordina i passi per segnare un esametro.",
+      "items": [
+        "Cerca le elisioni nel verso",
+        "Dividi le parole in sillabe",
+        "Segna le lunghe per natura",
+        "Segna le lunghe per posizione",
+        "Controlla che i tempi siano 24"
+      ],
+      "nota": "Elisioni, sillabe, natura, posizione, controllo finale."
+    }
+  ]
+}

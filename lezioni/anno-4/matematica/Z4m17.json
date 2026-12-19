@@ -1,0 +1,449 @@
+{
+  "id": "Z4m17",
+  "titolo": "Solidi di rotazione di figure piane",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il tornio fa girare un pezzo di legno e lo scalpello lo trasforma in una trottola. Una figura piana che ruota attorno a una retta disegna un solido.",
+    "goals": [
+      "Riconoscere il solido generato da una figura piana",
+      "Calcolare volume e superficie per scomposizione",
+      "Usare Pappo-Guldino come verifica",
+      "Risolvere un problema di massimo senza derivate"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una figura piana che <b>ruota di un giro</b> attorno a una retta del suo piano (l'<b>asse</b>) genera un <b>solido di rotazione</b>. Rettangolo attorno a un lato: <b>cilindro</b>. Triangolo rettangolo attorno a un cateto: <b>cono</b>. Semicerchio attorno al diametro: <b>sfera</b>. Trapezio rettangolo attorno al lato perpendicolare alle basi: <b>tronco di cono</b>. Triangolo rettangolo attorno all'ipotenusa: <b>due coni</b> uniti per la base.",
+      "esempio_svolto": [
+        "Rettangolo 2 × 5 che ruota attorno al lato di 5.",
+        "Il lato di 5 è l'asse (h = 5), il lato di 2 è il raggio.",
+        "Cilindro con r = 2, h = 5: V = π·4·5 = <b>20π</b>.",
+        "Superficie totale = 2π·2·(2 + 5) = <b>28π</b>."
+      ],
+      "prova": {
+        "domanda": "Un semicerchio ruota attorno al suo diametro. Che solido nasce?",
+        "opzioni": [
+          "Una sfera",
+          "Un cono",
+          "Un cilindro",
+          "Un tronco di cono"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ogni punto dell'arco disegna una circonferenza: tutte insieme formano la superficie sferica."
+      },
+      "perche": "Ogni punto della figura disegna una circonferenza centrata sull'asse. La distanza dall'asse è il raggio di quella circonferenza. Se c'è uno spazio tra la figura e l'asse, il solido ha un foro.",
+      "interattivo": true
+    },
+    {
+      "testo": "Stesso triangolo, assi diversi, solidi diversi. Triangolo rettangolo di cateti 3 e 4 e ipotenusa 5. <b>Attorno al cateto 4</b>: cono con r = 3, h = 4. <b>Attorno al cateto 3</b>: cono con r = 4, h = 3. <b>Attorno all'ipotenusa</b>: due coni con la base in comune, di raggio uguale all'altezza relativa all'ipotenusa, 3·4/5 = 2,4.",
+      "esempio_svolto": [
+        "Cateto 4 come asse: V = ⅓π·3²·4 = <b>12π</b>; S = π·3·(3 + 5) = <b>24π</b>.",
+        "Cateto 3 come asse: V = ⅓π·4²·3 = <b>16π</b>; S = π·4·(4 + 5) = <b>36π</b>.",
+        "Ipotenusa come asse: r = 12/5, V = ⅓π·(144/25)·5 = <b>48π/5 = 9,6π</b>.",
+        "Superficie: π·2,4·(3 + 4) = <b>16,8π</b>."
+      ],
+      "prova": {
+        "domanda": "Il triangolo 3-4-5 ruota attorno al cateto 3. Volume?",
+        "opzioni": [
+          "12π",
+          "15π",
+          "16π",
+          "36π"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Cono con r = 4 e h = 3: ⅓π·16·3 = 16π."
+      },
+      "perche": "I due coni hanno altezze 9/5 e 16/5, che sommate danno 5. Hanno lo stesso raggio, quindi V = ⅓π·r²·(h₁ + h₂) = ⅓π·r²·5. Le superfici laterali usano i cateti come apoteme (3 e 4).",
+      "interattivo": true
+    },
+    {
+      "testo": "Per le figure composte si usano somme e differenze di solidi. Trapezio rettangolo con basi 6 e 3 e altezza 4, che ruota attorno al lato perpendicolare alle basi: nasce un <b>tronco di cono</b> con r₁ = 6, r₂ = 3, h = 4. Si può vedere come <b>differenza</b> di due coni: il triangolo grande (cateti 6 e 8) meno il triangolo piccolo (cateti 3 e 4).",
+      "esempio_svolto": [
+        "Con la formula del tronco: V = π·4/3·(36 + 9 + 18) = <b>84π</b>.",
+        "Come differenza: cono grande ⅓π·36·8 = 96π, cono piccolo ⅓π·9·4 = 12π; 96π − 12π = <b>84π</b> ✓.",
+        "Superficie: base grande 36π, base piccola 9π, laterale π·(6 + 3)·5 = 45π.",
+        "Totale = <b>90π</b>."
+      ],
+      "prova": {
+        "domanda": "Trapezio rettangolo con basi 6 e 3 e altezza 4, ruotato attorno al lato perpendicolare alle basi. Volume?",
+        "opzioni": [
+          "72π",
+          "84π",
+          "108π",
+          "36π"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Tronco di cono: π·4/3·(36 + 9 + 18) = 84π."
+      },
+      "perche": "Il lato obliquo del trapezio misura √(4² + 3²) = 5: è l'apotema del tronco. La superficie totale somma le due basi circolari e la parte laterale."
+    },
+    {
+      "testo": "<b>Teorema di Pappo-Guldino</b>. Una figura piana di area A che ruota attorno a un asse del suo piano che non la attraversa genera un solido di volume <b>V = 2π·d·A</b>, con d la distanza del <b>baricentro</b> dall'asse. La superficie vale <b>S = 2π·d′·L</b>, con L la lunghezza del contorno e d′ la distanza del baricentro del contorno. Esempio: il <b>toro</b> (ciambella), cerchio di raggio r con il centro a distanza R dall'asse: V = 2π·R·πr² = <b>2π²Rr²</b>, S = 2πR·2πr = <b>4π²Rr</b>.",
+      "esempio_svolto": [
+        "Toro con R = 5 cm e r = 1 cm.",
+        "A = π·1² = π; d = 5.",
+        "V = 2π·5·π = <b>10π² ≈ 98,70 cm³</b>.",
+        "S = 2π·5·(2π·1) = <b>20π² ≈ 197,39 cm²</b>.",
+        "Verifica sul cono: triangolo 3-4-5 attorno al cateto 4. Il baricentro dista r/3 = 1 dall'asse, A = 6: V = 2π·1·6 = <b>12π</b> ✓."
+      ],
+      "prova": {
+        "domanda": "Una figura di area 10 ha il baricentro a distanza 2 dall'asse. Volume del solido di rotazione?",
+        "opzioni": [
+          "40π",
+          "20π",
+          "10π",
+          "80π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "V = 2π·d·A = 2π·2·10 = 40π."
+      },
+      "perche": "Il baricentro percorre una circonferenza di lunghezza 2πd: il volume è come quello di un prisma con base A e altezza uguale a quel percorso. È una verifica rapida di un volume calcolato per scomposizione."
+    },
+    {
+      "testo": "Problema tipico: tra i rettangoli di <b>perimetro 24 cm</b> ruotati attorno a un lato, quale genera il cilindro di volume massimo? Se un lato è x (raggio) e l'altro 12 − x (altezza): <b>V = π·x²·(12 − x)</b>. Tabella di x²(12 − x): x = 6: 216; x = 7: 245; <b>x = 8: 256</b>; x = 9: 243. Il massimo è per <b>x = 8</b>: r = 8, h = 4, V = 256π ≈ 804,2 cm³.",
+      "esempio_svolto": [
+        "Controllo con x = 8: r = 8, h = 4, V = π·64·4 = <b>256π ≈ 804,25 cm³</b>.",
+        "Con x = 7,5: π·56,25·4,5 = 253,125π, minore ✓.",
+        "Con il prodotto: 4·(4·4·4) = 256 ✓."
+      ],
+      "prova": {
+        "domanda": "Per quale valore intero di x il volume π·x²·(12 − x) è maggiore?",
+        "opzioni": [
+          "x = 6",
+          "x = 9",
+          "x = 10",
+          "x = 8"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "x = 8 dà 256π; x = 6 dà 216π, x = 9 dà 243π, x = 10 dà 200π."
+      },
+      "perche": "La tabella indica dove cercare, ma non dimostra che 8 sia il massimo esatto. Senza derivate: x²(12 − x) = 4·(x/2)·(x/2)·(12 − x). I tre fattori hanno somma costante, 12, e il loro prodotto è massimo quando sono uguali: x/2 = 12 − x, cioè x = 8."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il triangolo 3-4-5 ruota attorno al cateto 3. Volume in unità di π.",
+      "risposta_numerica": 16,
+      "tolleranza": 0.01,
+      "suggerimento": "Cono con r = 4 e h = 3.",
+      "spiegazione": "⅓·16·3 = 16."
+    },
+    {
+      "domanda": "Il triangolo 3-4-5 ruota attorno all'ipotenusa. Volume in unità di π.",
+      "risposta_numerica": 9.6,
+      "tolleranza": 0.01,
+      "suggerimento": "Il raggio è l'altezza sull'ipotenusa; i due coni hanno altezze che sommano 5.",
+      "spiegazione": "r = 2,4: ⅓·5,76·5 = 9,6."
+    },
+    {
+      "domanda": "Anna calcola il volume generato dal triangolo 3-4-5 attorno all'ipotenusa come ⅓π·3²·5 = 15π. Perché non va?",
+      "opzioni": [
+        "Il volume va diviso per 2",
+        "Il raggio è 2,4, non 3",
+        "Il raggio deve essere 4",
+        "Serve la formula del cilindro"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il raggio è 2,4, non 3",
+      "spiegazione": "Il cateto 3 non è perpendicolare all'asse. Il raggio comune dei due coni è 12/5 = 2,4."
+    },
+    {
+      "domanda": "Trapezio rettangolo con basi 6 e 3 e altezza 4 ruotato attorno al lato perpendicolare alle basi. Volume in unità di π.",
+      "risposta_numerica": 84,
+      "tolleranza": 0.01,
+      "suggerimento": "Tronco di cono con r₁ = 6, r₂ = 3, h = 4.",
+      "spiegazione": "π·4/3·63 = 84π."
+    },
+    {
+      "domanda": "Toro con R = 5 cm e r = 1 cm. Volume in cm³ (due decimali).",
+      "risposta_numerica": 98.7,
+      "tolleranza": 0.05,
+      "suggerimento": "V = 2π²·R·r².",
+      "spiegazione": "2π²·5 = 10π² ≈ 98,70."
+    },
+    {
+      "domanda": "Quale figura piana genera un cilindro se ruota attorno a un suo lato?",
+      "opzioni": [
+        "Un triangolo rettangolo",
+        "Un semicerchio",
+        "Un rettangolo",
+        "Un trapezio isoscele"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un rettangolo",
+      "spiegazione": "Il lato parallelo all'asse diventa l'altezza, quello perpendicolare il raggio."
+    },
+    {
+      "domanda": "Rettangolo di perimetro 24 ruotato attorno a un lato: volume massimo del cilindro in unità di π.",
+      "risposta_numerica": 256,
+      "tolleranza": 0.01,
+      "suggerimento": "V = π·x²·(12 − x), con x = 8.",
+      "spiegazione": "64·4 = 256."
+    },
+    {
+      "domanda": "Nella formula V = 2π·d·A, d è la distanza dall'asse…",
+      "opzioni": [
+        "del baricentro della figura",
+        "del vertice più lontano",
+        "del lato più lungo",
+        "del centro del cerchio circoscritto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "del baricentro della figura",
+      "spiegazione": "È la distanza del baricentro: il baricentro percorre 2πd nel giro completo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m2-17a",
+      "type": "completa",
+      "lez": "Z4m17",
+      "mod": "gs",
+      "liv": "base",
+      "titolo": "Quale solido nasce?",
+      "q": "Scegli il solido generato dalla rotazione completa.",
+      "righe": [
+        "Rettangolo attorno a un suo lato: {{s:un cono pieno|*un cilindro|una sfera piena}}",
+        "Triangolo rettangolo attorno a un cateto: {{s:un cilindro pieno|*un cono|una sfera piena}}",
+        "Semicerchio attorno al diametro: {{s:un cono pieno|un cilindro pieno|*una sfera}}",
+        "Trapezio rettangolo attorno al lato perpendicolare alle basi: {{s:un cilindro pieno|un cono intero|*un tronco di cono}}",
+        "Triangolo rettangolo attorno all’ipotenusa: {{s:un solo cono aperto|*due coni uniti per la base|un cilindro con due coni}}"
+      ]
+    },
+    {
+      "id": "esz4m2-17b",
+      "type": "problema",
+      "lez": "Z4m17",
+      "mod": "gs",
+      "liv": "medio",
+      "titolo": "Triangolo rettangolo con tre assi",
+      "min": 9,
+      "q": "Un triangolo rettangolo ha cateti di 6 cm e 8 cm e ipotenusa di 10 cm. Ruota di un giro attorno a ciascun lato.",
+      "dati": [
+        "cateti 6 cm e 8 cm",
+        "ipotenusa 10 cm"
+      ],
+      "parti": [
+        {
+          "q": "Volume del solido generato attorno al cateto di 8 cm (cm³, due decimali).",
+          "sol": {
+            "v": 301.59,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Cono con r = 6 e h = 8."
+          ],
+          "svolto": [
+            "⅓π·36·8 = 96π ≈ 301,59 cm³."
+          ]
+        },
+        {
+          "q": "Volume attorno al cateto di 6 cm (cm³).",
+          "sol": {
+            "v": 402.12,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Cono con r = 8 e h = 6."
+          ],
+          "svolto": [
+            "⅓π·64·6 = 128π ≈ 402,12 cm³."
+          ]
+        },
+        {
+          "q": "Volume attorno all’ipotenusa (cm³).",
+          "sol": {
+            "v": 241.27,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Il raggio è l’altezza sull’ipotenusa: 6·8/10 = 4,8. Due coni con altezze che sommano 10."
+          ],
+          "errs": [
+            {
+              "v": 376.99,
+              "msg": "Hai usato il cateto 6 come raggio: il raggio è l’altezza sull’ipotenusa, 4,8 cm."
+            }
+          ],
+          "svolto": [
+            "V = ⅓π·4,8²·10 = 76,8π ≈ 241,27 cm³."
+          ]
+        },
+        {
+          "q": "Superficie laterale del solido generato attorno all’ipotenusa (cm²).",
+          "sol": {
+            "v": 211.12,
+            "u": "cm^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Le apoteme dei due coni sono i cateti 6 e 8."
+          ],
+          "svolto": [
+            "π·4,8·(6 + 8) = 67,2π ≈ 211,12 cm²."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-17c",
+      "type": "problema",
+      "lez": "Z4m17",
+      "mod": "gs",
+      "liv": "verifica",
+      "titolo": "Trapezio rettangolo e Pappo-Guldino",
+      "min": 11,
+      "q": "Un trapezio rettangolo ha basi di 8 cm e 4 cm e altezza di 3 cm. Ruota di un giro attorno al lato perpendicolare alle basi.",
+      "dati": [
+        "B = 8 cm",
+        "b = 4 cm",
+        "h = 3 cm"
+      ],
+      "parti": [
+        {
+          "q": "Apotema del tronco di cono generato.",
+          "sol": {
+            "v": 5,
+            "u": "cm"
+          },
+          "hint": [
+            "Il lato obliquo: √(3² + (8 − 4)²)."
+          ],
+          "svolto": [
+            "a = √(9 + 16) = 5 cm."
+          ]
+        },
+        {
+          "q": "Volume (cm³, due decimali).",
+          "sol": {
+            "v": 351.86,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "V = πh/3·(r₁² + r₂² + r₁r₂)."
+          ],
+          "svolto": [
+            "π·3/3·(64 + 16 + 32) = 112π ≈ 351,86 cm³."
+          ]
+        },
+        {
+          "q": "Superficie totale (cm²).",
+          "sol": {
+            "v": 439.82,
+            "u": "cm^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Due basi circolari più π(r₁ + r₂)·a."
+          ],
+          "svolto": [
+            "π·64 + π·16 + π·12·5 = 140π ≈ 439,82 cm²."
+          ]
+        },
+        {
+          "q": "Con Pappo-Guldino ricava la distanza del baricentro del trapezio dall’asse (cm, due decimali).",
+          "sol": {
+            "v": 3.11,
+            "u": "cm",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Area del trapezio = (8 + 4)/2·3 = 18; V = 2π·d·A."
+          ],
+          "errs": [
+            {
+              "v": 6,
+              "msg": "Hai preso la semisomma delle basi: la distanza del baricentro si ricava da V = 2π·d·A."
+            }
+          ],
+          "svolto": [
+            "d = V/(2π·A) = 112π/(36π) = 28/9 ≈ 3,11 cm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-gsv2",
+      "type": "problema",
+      "lez": "Z4m17",
+      "mod": "gs",
+      "liv": "verifica",
+      "titolo": "Anello a forma di toro",
+      "min": 11,
+      "q": "Un anello è un toro ottenuto facendo ruotare un cerchio di raggio r = 1,5 cm con il centro a distanza R = 6 cm dall’asse.",
+      "dati": [
+        "R = 6 cm",
+        "r = 1,5 cm"
+      ],
+      "parti": [
+        {
+          "q": "Area del cerchio che ruota (cm², due decimali).",
+          "sol": {
+            "v": 7.07,
+            "u": "cm^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "A = πr²."
+          ],
+          "svolto": [
+            "π·2,25 ≈ 7,07 cm²."
+          ]
+        },
+        {
+          "q": "Volume del toro con Pappo-Guldino (cm³, due decimali).",
+          "sol": {
+            "v": 266.48,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "V = 2π·R·A: il baricentro è il centro del cerchio."
+          ],
+          "errs": [
+            {
+              "v": 37.7,
+              "msg": "Hai dimenticato il fattore A: V = 2π·d·A, non solo 2π·d."
+            }
+          ],
+          "svolto": [
+            "V = 2π·6·2,25π = 27π² ≈ 266,48 cm³."
+          ]
+        },
+        {
+          "q": "Superficie del toro (cm², due decimali).",
+          "sol": {
+            "v": 355.3,
+            "u": "cm^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "S = 2πR·(2πr)."
+          ],
+          "svolto": [
+            "S = 4π²·6·1,5 = 36π² ≈ 355,31 cm²."
+          ]
+        },
+        {
+          "q": "Un cilindro di raggio 3 cm è equivalente all’anello. Quanto è alto (cm, due decimali)?",
+          "sol": {
+            "v": 9.42,
+            "u": "cm",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Uguaglia 27π² con π·9·h."
+          ],
+          "svolto": [
+            "h = 27π²/(9π) = 3π ≈ 9,42 cm."
+          ]
+        }
+      ]
+    }
+  ]
+}

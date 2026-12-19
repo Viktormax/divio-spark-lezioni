@@ -1,0 +1,116 @@
+{
+  "id": "ig2",
+  "titolo": "Integrale definito e area",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "L'area sotto una curva si può approssimare con tanti rettangoli sottili. Più sono sottili, più l'approssimazione migliora. Il limite di questa somma è l'integrale definito.",
+    "goals": [
+      "Capire l'integrale come limite di somme",
+      "Interpretarlo come area con segno",
+      "Conoscere le proprietà"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>integrale definito</b> ∫ₐᵇ f(x) dx è il limite delle somme dei rettangoli di base (b − a)/n e altezza f(x), per n → ∞. Se f ≥ 0 è l'<b>area</b> sotto il grafico tra a e b. Aumenta il numero di rettangoli e guarda l'errore ridursi.",
+      "spiegazioni_alternative": [
+        "L'integrale definito è l'area sotto il grafico. La calcoli approssimando con tanti rettangolini sottili e sommandoli: più sono sottili, più il risultato si avvicina all'area vera."
+      ],
+      "esempio_svolto": [
+        "∫₀² x² dx con 4 rettangoli (altezza al centro)",
+        "Basi 0,5; altezze f(0,25), f(0,75), f(1,25), f(1,75).",
+        "Somma ≈ 2,625. Valore esatto: 8/3 ≈ 2,667."
+      ],
+      "prova": {
+        "domanda": "Con più rettangoli la somma si avvicina all'area…",
+        "opzioni": [
+          "esatta",
+          "di un cerchio",
+          "di un triangolo",
+          "di 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il limite è l'integrale."
+      },
+      "perche": "Un rettangolo ha area base per altezza. Una curva si ricostruisce con infiniti rettangoli infinitamente sottili: è il metodo di Riemann.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Area con segno</b>: dove f &lt; 0 il contributo è negativo. L'integrale dà quindi la differenza tra area sopra e sotto l'asse x. Per l'area geometrica si integra |f| (spezzando agli zeri).",
+      "spiegazioni_alternative": [
+        "Quando il grafico sta sotto l'asse x l'integrale conta negativo. Se vuoi l'area geometrica, spezza l'integrale ai punti in cui il grafico taglia l'asse e prendi i valori assoluti."
+      ],
+      "prova": {
+        "domanda": "∫₀^(2π) sin x dx =",
+        "opzioni": [
+          "0",
+          "2",
+          "4",
+          "−2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le due aree si compensano."
+      },
+      "perche": "Tra 0 e 2π il seno ha un'area positiva e una uguale e negativa: l'integrale totale è 0.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Proprietà</b>: ∫ₐᵃ f = 0; ∫ₐᵇ f = −∫ᵦᵃ f; additività: ∫ₐᵇ f + ∫ᵇᶜ f = ∫ₐᶜ f; linearità. Valore medio di f su [a, b]: (1/(b − a))·∫ₐᵇ f.",
+      "spiegazioni_alternative": [
+        "Integrare da a ad a dà 0 (nessuna larghezza). Scambiare gli estremi cambia il segno. Si può spezzare a metà: ∫ da a a c = ∫ da a a b + ∫ da b a c. Il valore medio è l'area diviso la larghezza."
+      ],
+      "esempio_svolto": [
+        "Valore medio di f(x) = x su [0, 4]",
+        "(1/4)·∫₀⁴ x dx = (1/4) · 8 = <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "∫₁³ f + ∫₃⁵ f =",
+        "opzioni": [
+          "∫₁⁵ f",
+          "∫₁³ f",
+          "0",
+          "∫₃⁵ f"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Additività."
+      },
+      "perche": "Sono le stesse regole che usi per le aree: spezzare una figura in due parti e sommare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Area sotto f(x) = 3 tra 0 e 5.",
+      "risposta_numerica": 15,
+      "tolleranza": 0.01,
+      "suggerimento": "Rettangolo 5 × 3.",
+      "spiegazione": "15."
+    },
+    {
+      "domanda": "Area sotto f(x) = x tra 0 e 4.",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "Triangolo di base 4 e altezza 4.",
+      "spiegazione": "8."
+    },
+    {
+      "domanda": "∫ₐᵃ f(x) dx =",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "Base nulla.",
+      "spiegazione": "0."
+    },
+    {
+      "domanda": "f &lt; 0 su [a, b]: l'integrale è…",
+      "opzioni": [
+        "negativo",
+        "positivo",
+        "nullo",
+        "infinito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "negativo",
+      "spiegazione": "Area con segno."
+    }
+  ]
+}

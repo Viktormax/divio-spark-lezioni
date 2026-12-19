@@ -1,0 +1,130 @@
+{
+  "id": "gr2",
+  "titolo": "Legge di gravitazione universale",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La stessa forza che fa cadere una mela tiene la Luna in orbita. Newton fu il primo a pensarlo, e a verificarlo con un conto.",
+    "goals": [
+      "Enunciare la legge di gravitazione",
+      "Calcolare la forza tra due masse",
+      "Ricavare g sulla superficie terrestre",
+      "Calcolare velocità e periodo di un satellite"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Legge di gravitazione universale</b>: due masse si attraggono con una forza <b>F = G·m₁·m₂/r²</b>, diretta lungo la congiungente, con <b>G = 6,67 × 10⁻¹¹ N·m²/kg²</b>. Dipende dal prodotto delle masse e dall'<b>inverso del quadrato della distanza</b>. Raddoppiando la distanza la forza diventa 1/4. È sempre attrattiva e di raggio d'azione infinito.",
+      "spiegazioni_alternative": [
+        "Il terzo principio vale: la Terra attrae la mela con la stessa forza con cui la mela attrae la Terra, ma l'accelerazione della mela è enormemente maggiore perché la sua massa è piccola."
+      ],
+      "esempio_svolto": [
+        "Terra (6×10²⁴ kg) e Luna (7,35×10²² kg), distanza 3,84×10⁸ m",
+        "F = 6,67×10⁻¹¹ · 6×10²⁴ · 7,35×10²² / (3,84×10⁸)² ≈ <b>2,0×10²⁰ N</b>"
+      ],
+      "prova": {
+        "domanda": "Se la distanza triplica, la forza gravitazionale…",
+        "opzioni": [
+          "diventa 1/9",
+          "diventa 1/3",
+          "diventa 3 volte",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1/r²."
+      },
+      "perche": "G è piccolissima: due persone di 70 kg a 1 m si attraggono con ~3×10⁻⁷ N. La gravità si nota solo con masse enormi come i pianeti. Il dipendere da 1/r² è lo stesso comportamento di un flusso che si diluisce su una sfera (area 4πr²)."
+    },
+    {
+      "testo": "<b>Da dove viene g?</b> Sulla superficie terrestre il peso è la forza gravitazionale: <b>m·g = G·M_T·m/R_T²</b>, da cui <b>g = G·M_T/R_T²</b> ≈ 9,8 m/s². La massa si semplifica: tutti i corpi cadono con lo stesso g. A quota h dalla superficie: g(h) = G·M_T/(R_T + h)², più piccolo: a 400 km (ISS) g è ancora 8,7 m/s². Gli astronauti sono \"senza peso\" non perché la gravità sia assente, ma perché sono in caduta libera continua.",
+      "spiegazioni_alternative": [
+        "La ISS non è fuori dalla gravità: è alla stessa quota di un viaggio in treno rispetto al raggio terrestre (400 km su 6400). Cade, ma \"manca\" sempre la Terra perché va di lato molto veloce."
+      ],
+      "esempio_svolto": [
+        "g sulla Luna: M = 7,35×10²² kg, R = 1,74×10⁶ m",
+        "g = 6,67×10⁻¹¹·7,35×10²²/(1,74×10⁶)² ≈ <b>1,62 m/s²</b>"
+      ],
+      "prova": {
+        "domanda": "Gli astronauti sulla ISS fluttuano perché…",
+        "opzioni": [
+          "sono in caduta libera",
+          "non c'è gravità",
+          "sono sopra l'atmosfera",
+          "la Terra non li attrae"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La gravità c'è ancora, ~90%."
+      },
+      "perche": "Con questa formula si può \"pesare la Terra\": noti g, R_T e G (misurata da Cavendish) si ricava M_T ≈ 6×10²⁴ kg. Su un altro pianeta g = G·M/R² cambia: Luna 1,6, Marte 3,7, Giove 24,8 m/s²."
+    },
+    {
+      "testo": "<b>Satelliti in orbita circolare</b>. La forza gravitazionale fa da forza centripeta: <b>G·M·m/r² = m·v²/r</b> → <b>v = √(G·M/r)</b>. Il periodo: <b>T = 2πr/v = 2π·√(r³/(G·M))</b> (la terza legge di Keplero!). Più il satellite è lontano, più lento va. L'orbita <b>geostazionaria</b> ha T = 24 h: a r ≈ 42 200 km dal centro (36 000 km di quota), il satellite resta fermo sopra un punto dell'equatore.",
+      "spiegazioni_alternative": [
+        "Per la ISS (r ≈ 6780 km): v ≈ 7,7 km/s, giro in ~92 min: 16 albe al giorno."
+      ],
+      "esempio_svolto": [
+        "Velocità orbitale a 400 km di quota",
+        "r = 6,77×10⁶ m; v = √(6,67×10⁻¹¹·6×10²⁴/6,77×10⁶) ≈ <b>7,7 km/s</b>"
+      ],
+      "prova": {
+        "domanda": "Più alta è l'orbita, la velocità del satellite…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "non cambia",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "v = √(GM/r)."
+      },
+      "perche": "Newton immaginò un cannone sulla cima di un monte: sparando sempre più forte, il proiettile cade sempre più lontano; a una certa velocità la curva della traiettoria segue la curvatura della Terra e il proiettile non tocca mai terra. Un'orbita è una caduta senza fine."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Se la distanza raddoppia, F diventa 1/…",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Inverso del quadrato.",
+      "spiegazione": "1/4."
+    },
+    {
+      "domanda": "g su un pianeta con M = 8×10²³ kg e R = 3×10⁶ m (G=6,67×10⁻¹¹): g (m/s²)",
+      "risposta_numerica": 5.9,
+      "tolleranza": 0.2,
+      "suggerimento": "GM/R².",
+      "spiegazione": "≈ 5,9."
+    },
+    {
+      "domanda": "Se la massa di uno dei due corpi raddoppia, F…",
+      "opzioni": [
+        "raddoppia",
+        "quadruplica",
+        "si dimezza",
+        "resta uguale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "raddoppia",
+      "spiegazione": "F ∝ m₁m₂."
+    },
+    {
+      "domanda": "Satellite a r = 4×10⁷ m intorno alla Terra (GM = 4×10¹⁴): v (km/s)",
+      "risposta_numerica": 3.16,
+      "tolleranza": 0.1,
+      "suggerimento": "√(GM/r).",
+      "spiegazione": "√(10⁷) ≈ 3,16 km/s."
+    },
+    {
+      "domanda": "Un satellite geostazionario ha periodo…",
+      "opzioni": [
+        "circa 24 h, il giorno siderale",
+        "circa 90 min, come la ISS",
+        "circa 1 anno, come la Terra",
+        "circa 12 h, come il GPS"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "circa 24 h, il giorno siderale",
+      "spiegazione": "Uguale alla rotazione terrestre: 23 h 56 min (giorno siderale), arrotondato a 24 h."
+    }
+  ]
+}

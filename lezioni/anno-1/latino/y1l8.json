@@ -1,0 +1,174 @@
+{
+  "id": "y1l8",
+  "titolo": "I dimostrativi: hic, ille, is, idem, ipse",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Hic, ille, is: tre modi per dire «questo» o «quello», e il latino sceglie secondo dove si trova la cosa rispetto a chi parla. Poi idem («lo stesso») e ipse («in persona»).",
+    "goals": [
+      "Distinguere hic, iste, ille per la posizione",
+      "Usare is, ea, id come pronome di 3ª persona",
+      "Tradurre idem e ipse",
+      "Riconoscere forme ambigue (haec, ei, eorum)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>dimostrativi</b> indicano qualcosa nello spazio, nel tempo o nel discorso. <b>Hic, haec, hoc</b> («questo»): vicino a chi parla. <b>Iste, ista, istud</b> («codesto»): vicino a chi ascolta, spesso con tono spregiativo. <b>Ille, illa, illud</b> («quello»): lontano da entrambi; può significare «quel famoso». I tre si declinano in modo irregolare ma regolare tra loro: genitivo singolare <b>-ius</b> (huius, illius), dativo singolare <b>-i</b> (illi, isti; hic ha huic). I plurali sono <b>-i, -ae, -a</b> (illi, illae, illa), con genitivo <b>-orum, -arum, -orum</b> e dativo e ablativo <b>-is</b>. <b>Hic</b> ha particolarità: <b>haec</b> è nominativo singolare femminile oppure nominativo e accusativo plurale neutro (<i>haec urbs</i> «questa città», <i>haec</i> «queste cose»); <b>hoc</b> è nominativo e accusativo neutro singolare e anche ablativo m. e n. (<i>hoc</i> «questo»; <i>hoc anno</i>, «quest'anno»).",
+      "approfondimento": "Quando hic e ille compaiono insieme valgono «questo (più vicino)... quello (più lontano)». Per indicare due persone già nominate in un testo, <i>hic</i> indica la più recente (<i>quest'ultimo</i>) e <i>ille</i> la più lontana (<i>il primo</i>): <i>Brutus et Cassius... hic... ille...</i>. Questo uso dà un criterio per tradurre quando manca un riferimento spaziale.",
+      "spiegazioni_alternative": [
+        "hic = questo (vicino a me); iste = codesto (vicino a te); ille = quello (lontano).",
+        "Genitivo sing.: huius, istius, illius. Dativo sing.: huic, isti, illi."
+      ],
+      "esempio_svolto": [
+        "Tradurre Hos libros lego, illos non lego",
+        "hos libros: accusativo plurale maschile di hic, «questi libri». illos: «quelli».",
+        "lego, non lego: presente di lego, «leggo, non leggo».",
+        "Traduzione: «Leggo questi libri, quelli non li leggo.»"
+      ],
+      "prova": {
+        "domanda": "Quale forma significa «di questa»? (dimostrativo hic, haec, hoc)",
+        "opzioni": [
+          "harum, genitivo plurale",
+          "huic, dativo singolare",
+          "hac, ablativo singolare",
+          "huius, genitivo singolare"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il genitivo singolare è huius per tutti i generi: «di questo, di questa». Huic è dativo, hac ablativo, harum genitivo plurale."
+      },
+      "perche": "Perché tre dimostrativi? Il latino divide lo spazio in persone: <b>hic</b> è la sfera di «io», <b>iste</b> quella di «tu», <b>ille</b> quella di «lui». L'italiano ha solo «questo» e «quello», e può avere «codesto» (toscano). Traduci hic con «questo», ille con «quello»; iste con «codesto» o «quel...», spesso con un tono negativo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Is, ea, id</b> è il dimostrativo più debole: è usato come <b>pronome personale di 3ª persona</b> («egli, ella, esso», «lo, la, gli, le»), come aggettivo («tale, quel») e come <b>antecedente del relativo</b> (<i>is qui</i>, «colui che»). Forme: sing. <b>is, ea, id; eius; ei; eum, eam, id; eo, ea, eo</b>; plur. <b>ei, eae, ea; eorum, earum, eorum; eis; eos, eas, ea; eis</b>. I genitivi <b>eius</b>, <b>eorum</b>, <b>earum</b> sostituiscono il possessivo quando il possessore <b>non</b> è il soggetto: <i>Puer eius librum legit</i> («il libro di lui»). Per il possessivo che torna sul soggetto si usa <i>suus</i>. Esempio: <b>Caesar Gallos vicit; eos in Italiam duxit.</b> («Cesare vinse i Galli; li condusse in Italia.») <i>eos</i> riprende <i>Gallos</i> ed è accusativo plurale maschile.",
+      "approfondimento": "Una trappola frequente: <b>ea</b> è nominativo singolare femminile («lei») oppure nominativo e accusativo plurale neutro («quelle cose»); <b>ei</b> è dativo singolare («a lui, a lei») oppure nominativo plurale maschile (spesso scritto <i>ii</i>, «essi»). Il testo e il verbo risolvono il dubbio; se il verbo è plurale e non c'è altro soggetto, è plurale.",
+      "spiegazioni_alternative": [
+        "is, ea, id = pronome di 3ª persona (lui, lei, esso).",
+        "eius, eorum, earum = «di lui, di loro» (possessore diverso dal soggetto)."
+      ],
+      "esempio_svolto": [
+        "Tradurre Eum vidi",
+        "eum: accusativo singolare maschile di is, «lui, lo». vidi: perfetto di video, 1ª sing., «ho visto».",
+        "Soggetto: «io», implicito.",
+        "Traduzione: «L'ho visto.»"
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Ei librum dedi»?",
+        "opzioni": [
+          "A lui diedi un libro",
+          "Essi diedero un libro",
+          "Lui mi diede un libro",
+          "Diedi il suo libro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ei è dativo singolare («a lui»), dedi è perfetto 1ª singolare. Se fosse nominativo plurale servirebbe un verbo alla 3ª plurale."
+      },
+      "perche": "Il latino non ha un pronome di 3ª persona proprio perché usa un dimostrativo debole. In traduzione is, ea, id è «lui, lei», «lo, la» o «quello» a seconda della posizione: se è soggetto o oggetto di un verbo è un pronome; se accompagna un nome è un aggettivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Idem, eadem, idem</b> significa «lo stesso»: è <b>is</b> con il suffisso <b>-dem</b>, con piccole modifiche di pronuncia (<i>eum+dem = eundem</i>, <i>eorum+dem = eorundem</i>). Forme principali: <b>idem, eadem, idem; eiusdem; eidem; eundem, eandem, idem; eodem, eadem, eodem</b>. <b>Ipse, ipsa, ipsum</b> significa «stesso, in persona, proprio» e <b>rafforza</b> un nome o un pronome: <i>Caesar ipse venit</i> («Cesare in persona venne»); <i>Ipsa urbs</i> («la città stessa»). Si declina come <i>ille</i> (genitivo <b>ipsius</b>, dativo <b>ipsi</b>), ma il neutro singolare è <b>ipsum</b> (non ipsud) e il nominativo maschile è <b>ipse</b>. Attenzione: <b>ipse non è un riflessivo</b>. <i>Caesar se laudat</i> = «Cesare loda se stesso»; <i>Caesar ipse venit</i> = «Cesare in persona viene». Il riflessivo è <i>se</i>, ipse enfatizza.",
+      "approfondimento": "Una costruzione tipica con idem è <i>idem qui</i> («lo stesso che»): <i>Eundem amicum, quem tu amas</i>. Nei testi di prima versione ricorre soprattutto come aggettivo: <i>eadem via</i> («la stessa strada»). Ipse è invece quasi sempre vicino al nome che rafforza: <i>ipse dixit</i> («lo ha detto lui stesso», «l'ha detto proprio lui»): è una formula usata in italiano per un'affermazione d'autorità.",
+      "spiegazioni_alternative": [
+        "idem = lo stesso (identità). ipse = in persona, proprio (enfasi).",
+        "ipse non è il riflessivo: Caesar ipse venit ≠ Caesar se laudat."
+      ],
+      "esempio_svolto": [
+        "Tradurre Eadem urbs ipsa mihi placet",
+        "eadem urbs: nom. sing. f., «la stessa città» (eadem concorda con urbs).",
+        "ipsa: rafforza urbs, «proprio la città». mihi: dativo di ego (placet regge il dativo).",
+        "Traduzione: «La città stessa mi piace» o «Mi piace proprio la stessa città» (secondo il contesto)."
+      ],
+      "prova": {
+        "domanda": "«Caesar ipse venit» significa:",
+        "opzioni": [
+          "Cesare viene da solo",
+          "Cesare in persona viene",
+          "Cesare loda se stesso",
+          "Cesare viene con la stessa persona"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ipse rafforza il soggetto: «proprio Cesare». Il riflessivo si farebbe con se."
+      },
+      "perche": "Idem e ipse sono due aggiunte semantiche ai dimostrativi: «lo stesso» (identità) e «in persona» (enfasi). Sono molto frequenti nei testi di storia e di oratoria. Per tradurre, scegli il significato in base al nome a cui sono legati: se confronti due cose, probabilmente è idem; se rafforzi un nome, ipse.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale dimostrativo indica ciò che è vicino a chi ascolta?",
+      "opzioni": [
+        "hic, haec, hoc",
+        "ille, illa, illud",
+        "iste, ista, istud",
+        "is, ea, id"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "iste, ista, istud",
+      "spiegazione": "Iste indica ciò che è vicino a chi ascolta (la seconda persona), spesso con tono sprezzante. Hic indica chi parla, ille la lontananza."
+    },
+    {
+      "domanda": "In «Haec urbs magna est», che forma è «haec»?",
+      "opzioni": [
+        "Ablativo singolare femminile",
+        "Nominativo plurale neutro",
+        "Accusativo plurale neutro",
+        "Nominativo singolare femminile"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Nominativo singolare femminile",
+      "spiegazione": "Haec accompagna urbs (singolare femminile). Come pronome neutro plurale significherebbe «queste cose»."
+    },
+    {
+      "domanda": "Traduci «Puer eius librum legit».",
+      "opzioni": [
+        "Il ragazzo legge il libro di lui",
+        "Il ragazzo legge il proprio libro",
+        "Il ragazzo legge il suo libro come lui",
+        "Il ragazzo legge un libro, lui stesso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il ragazzo legge il libro di lui",
+      "spiegazione": "eius (di lui) indica un possessore diverso dal soggetto: «il libro di lui». Il riflessivo sarebbe suum librum."
+    },
+    {
+      "domanda": "Come si traduce «Caesar Gallos vicit; eos in Italiam duxit»?",
+      "opzioni": [
+        "Cesare vinse i Galli; essi condussero in Italia",
+        "Cesare vinse i Galli; li condusse in Italia",
+        "Cesare vinse i Galli; lo condusse in Italia",
+        "Cesare vince i Galli e li conduce in Italia"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Cesare vinse i Galli; li condusse in Italia",
+      "spiegazione": "eos è accusativo plurale maschile e riprende Gallos. Il verbo duxit ha soggetto Caesar. Le altre errano in funzione del pronome o nel tempo."
+    },
+    {
+      "domanda": "Qual è l'accusativo singolare maschile di «idem, eadem, idem»?",
+      "opzioni": [
+        "idem, come il nominativo",
+        "eumdem, senza assimilazione",
+        "eundem, da eum + dem",
+        "eandem, il femminile"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "eundem, da eum + dem",
+      "spiegazione": "Eum + dem diventa eundem (m davanti a d si assimila in n). Eandem è il femminile."
+    },
+    {
+      "domanda": "Quante forme distinte di genitivo (singolare e plurale, tutti i generi) ha «is, ea, id»? (Elenca: eius, eorum, earum.)",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Il genitivo singolare è uguale per i tre generi; il plurale ha forme maschile/neutra e femminile.",
+      "spiegazione": "Tre forme: eius (singolare, tutti i generi), eorum (plurale m. e n.), earum (plurale f.)."
+    },
+    {
+      "domanda": "Nella frase «Ipsa urbs idem consilium cepit», quanti dimostrativi/pronomi rafforzativi compaiono (ipsa, idem)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Ipsa rafforza urbs; idem accompagna consilium.",
+      "spiegazione": "ipsa e idem: 2. La frase si traduce «La città stessa prese la stessa decisione»."
+    }
+  ]
+}

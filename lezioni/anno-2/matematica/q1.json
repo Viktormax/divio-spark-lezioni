@@ -1,0 +1,140 @@
+{
+  "id": "q1",
+  "titolo": "Cos'è una radice",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se un quadrato ha area 49, quanto è lungo il lato? La radice quadrata risponde a questa domanda: è l'operazione che \"torna indietro\" dal quadrato. La incontri in Pitagora, nelle distanze e nei valori di seno e coseno.",
+    "goals": [
+      "Dire cosa significa √a e quando esiste",
+      "Stimare una radice non esatta",
+      "Trovare la condizione di esistenza di una radice con una x"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>√a</b> è il numero <b>non negativo</b> che elevato al quadrato dà a. Per esempio √49 = 7, perché 7² = 49.",
+      "approfondimento": "La radice quadrata di un numero negativo non esiste tra i numeri reali, perché nessun quadrato è negativo. Per superare questo limite sono stati inventati i numeri complessi, che incontrerai in quarta.",
+      "spiegazioni_alternative": [
+        "Pensa al lato di un quadrato: area 49 → lato 7. L'area è il quadrato, il lato è la radice."
+      ],
+      "prova": {
+        "domanda": "√81 =",
+        "opzioni": [
+          "9",
+          "−9",
+          "40,5",
+          "8,1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9² = 81."
+      },
+      "perche": "Perché non negativo? Anche (−7)² = 49, ma la radice è definita con una sola risposta: quella positiva. Nelle equazioni x² = 49 invece le soluzioni sono due: x = ±7."
+    },
+    {
+      "testo": "Alcune radici sono interi: i <b>quadrati perfetti</b> 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144. Le altre sono numeri irrazionali: √2 ≈ 1,414, √3 ≈ 1,732, √5 ≈ 2,236. Si stimano tra due quadrati perfetti vicini.",
+      "spiegazioni_alternative": [
+        "Metti il numero tra due quadrati perfetti: la sua radice è tra le loro radici."
+      ],
+      "esempio_svolto": [
+        "Stimare √30",
+        "Trova i quadrati perfetti vicini: 25 e 36.",
+        "Quindi √30 sta tra √25 = 5 e √36 = 6.",
+        "30 è più vicino a 25 che a 36: circa <b>5,5</b> (in realtà 5,477)."
+      ],
+      "prova": {
+        "domanda": "√30 sta tra…",
+        "opzioni": [
+          "4 e 5",
+          "5 e 6",
+          "6 e 7",
+          "3 e 4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "25 < 30 < 36."
+      },
+      "perche": "Se un numero non è un quadrato perfetto, la sua radice non è una frazione: ha infinite cifre decimali senza periodo. Per questo la scriviamo con il simbolo di radice per essere precisi."
+    },
+    {
+      "testo": "<b>√a esiste</b> (nei numeri reali) solo se <b>a ≥ 0</b>. Se sotto radice c'è un'espressione con x, devi imporre che sia maggiore o uguale a zero. Per √(x − 3) serve x − 3 ≥ 0, cioè x ≥ 3.",
+      "spiegazioni_alternative": [
+        "Chiediti: \"il numero sotto la radice può essere negativo?\". Se sì per certi valori di x, quelli x vanno esclusi."
+      ],
+      "esempio_svolto": [
+        "Per quali x esiste √(2x − 4)?",
+        "Imponi 2x − 4 ≥ 0.",
+        "Porta il 4 a destra: 2x ≥ 4.",
+        "Dividi per 2: <b>x ≥ 2</b>."
+      ],
+      "prova": {
+        "domanda": "Per quali x esiste √(x − 3)?",
+        "opzioni": [
+          "x ≥ 3",
+          "x ≤ 3",
+          "x > 0",
+          "x ≠ 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Serve x − 3 ≥ 0."
+      },
+      "perche": "Sotto radice un numero negativo non è ammesso. Imporre la condizione ti dice per quali x l'espressione ha senso: è il primo passo quando studi una funzione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "√144 =",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "Quale numero al quadrato dà 144?",
+      "spiegazione": "12² = 144."
+    },
+    {
+      "domanda": "√a esiste nei numeri reali se…",
+      "opzioni": [
+        "a ≥ 0",
+        "a > 5",
+        "a è intero",
+        "sempre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a ≥ 0",
+      "spiegazione": "Nessun quadrato è negativo."
+    },
+    {
+      "domanda": "√2 è…",
+      "opzioni": [
+        "razionale",
+        "irrazionale",
+        "intero",
+        "negativo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "irrazionale",
+      "spiegazione": "Ha infinite cifre decimali senza periodo."
+    },
+    {
+      "domanda": "Tra quali interi sta √30?",
+      "opzioni": [
+        "4 e 5",
+        "5 e 6",
+        "6 e 7",
+        "3 e 4"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "5 e 6",
+      "spiegazione": "25 < 30 < 36."
+    },
+    {
+      "domanda": "Per √(x − 3) deve essere…",
+      "opzioni": [
+        "x ≥ 3",
+        "x ≤ 3",
+        "x > 0",
+        "x ≠ 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≥ 3",
+      "spiegazione": "x − 3 ≥ 0."
+    }
+  ]
+}

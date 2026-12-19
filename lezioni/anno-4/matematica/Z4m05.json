@@ -1,0 +1,513 @@
+{
+  "id": "Z4m05",
+  "titolo": "Composizioni con le funzioni inverse ed equazioni",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Sulla calcolatrice calcoli sin 150° = 0,5 e poi sin⁻¹ 0,5 = 30°. Hai fatto andata e ritorno e non sei tornato a casa. Perché arcsin(sin 150°) restituisce 30° e non 150°? La risposta sta nell'intervallo in cui l'arcoseno sceglie.",
+    "goals": [
+      "Distinguere sin(arcsin x) = x da arcsin(sin x), che non sempre vale x",
+      "Calcolare arcsin(sin 150°) = 30° e casi simili",
+      "Usare identità come arcsin x + arccos x = π/2",
+      "Risolvere equazioni con arcsin, arccos e arctan"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due composizioni, due risultati. <b>sin(arcsin x) = x</b> per ogni x in [−1; 1]: parti da un numero, trovi l'angolo, ne fai il seno e torni al numero. <b>arcsin(sin x) = x</b> solo se x sta in [−π/2; π/2]. Altrimenti l'arcoseno restituisce l'angolo dell'intervallo con lo stesso seno. Nel disegno P (30°) e Q (150°) hanno la stessa altezza: arcsin(sin 150°) risponde con P.",
+      "approfondimento": "Con l'arcocoseno l'intervallo è [0; π]: arccos(cos(−π/3)) = π/3. Con l'arcotangente è (−π/2; π/2): arctan(tan(3π/4)) = −π/4.",
+      "esempio_svolto": [
+        "Calcolare arcsin(sin 150°) e arcsin(sin 7π/6)",
+        "sin 150° = 1/2. L'angolo di [−90°; 90°] con seno 1/2 è 30°: arcsin(sin 150°) = <b>30°</b>.",
+        "sin(7π/6) = −1/2. L'angolo di [−π/2; π/2] con seno −1/2 è −π/6.",
+        "arcsin(sin 7π/6) = <b>−π/6</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale arcsin(sin(5π/6))?",
+        "opzioni": [
+          "5π/6",
+          "−π/6",
+          "π/6",
+          "π/3"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "sin(5π/6) = 1/2 e l'angolo di [−π/2; π/2] con seno 1/2 è π/6."
+      },
+      "perche": "Metodo: calcola il valore, poi cerca l'angolo nell'intervallo giusto (arcsin: [−π/2; π/2], arccos: [0; π], arctan: (−π/2; π/2)).",
+      "interattivo": true
+    },
+    {
+      "testo": "Si possono comporre funzioni diverse: <b>cos(arcsin x) = √(1 − x²)</b>. Se y = arcsin x, allora sin y = x e y sta in [−π/2; π/2], dove il coseno non è negativo: quindi cos y = +√(1 − x²). Allo stesso modo <b>sin(arccos x) = √(1 − x²)</b>, perché y sta in [0; π] e il seno non è negativo. Per la tangente disegna un triangolo rettangolo.",
+      "esempio_svolto": [
+        "Calcolare cos(arcsin(3/5)) e sin(arctan 2)",
+        "Sia y = arcsin(3/5): sin y = 3/5, y nel primo quadrante.",
+        "cos y = √(1 − 9/25) = √(16/25) = <b>4/5</b>.",
+        "Sia z = arctan 2: tan z = 2/1. Triangolo con cateti 2 e 1, ipotenusa √5.",
+        "sin z = 2/√5 = <b>2√5/5</b> ≈ 0,894."
+      ],
+      "prova": {
+        "domanda": "Quanto vale tan(arcsin(3/5))?",
+        "opzioni": [
+          "4/3",
+          "3/5",
+          "3/4",
+          "4/5"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Triangolo 3-4-5: tan = cateto opposto/adiacente = 3/4."
+      },
+      "perche": "Per le composizioni con funzioni diverse dai un nome all'angolo e disegna il triangolo: non serve calcolare l'angolo."
+    },
+    {
+      "testo": "Vale <b>arcsin x + arccos x = π/2</b> per ogni x in [−1; 1]. Ragione: sin(π/2 − arccos x) = cos(arccos x) = x e π/2 − arccos x sta in [−π/2; π/2], quindi è proprio arcsin x. Per la tangente: <b>arctan x + arctan(1/x) = π/2</b> se x è positivo (e −π/2 se è negativo).",
+      "esempio_svolto": [
+        "Se arcsin x = π/5, quanto vale arccos x? E quanto fa arctan 3 + arctan(1/3)?",
+        "arccos x = π/2 − π/5 = <b>3π/10</b>.",
+        "arctan 3 ≈ 1,2490 e arctan(1/3) ≈ 0,3217.",
+        "La somma è 1,5708 ≈ <b>π/2</b>, come previsto: 3 è positivo."
+      ],
+      "prova": {
+        "domanda": "arcsin(1/3) + arccos(1/3) vale…",
+        "opzioni": [
+          "π",
+          "1",
+          "π/2",
+          "π/3"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "arcsin x + arccos x = π/2 per ogni x in [−1; 1]."
+      },
+      "perche": "Per x positivo i due angoli sono i due angoli acuti dello stesso triangolo rettangolo: la loro somma è π/2."
+    },
+    {
+      "testo": "Un'equazione con le inverse si risolve in tre mosse: 1) isola la funzione inversa; 2) controlla che il valore a destra stia nell'immagine (altrimenti non ci sono soluzioni); 3) applica la funzione diretta ai due membri e controlla il dominio.",
+      "spiegazioni_alternative": [
+        "arcsin x = 5π/6: l'arcoseno arriva al massimo a π/2 ≈ 1,57 e 5π/6 ≈ 2,62, quindi nessuna soluzione. Applicando il seno troveresti x = 1/2, ma arcsin(1/2) = π/6, non 5π/6."
+      ],
+      "esempio_svolto": [
+        "Risolvere arccos(x − 1) = 2π/3",
+        "2π/3 sta in [0; π]: è ammesso.",
+        "Applico il coseno: x − 1 = cos(2π/3) = −1/2.",
+        "x = <b>1/2</b>.",
+        "Controllo: x − 1 = −1/2 sta in [−1; 1] ✓."
+      ],
+      "prova": {
+        "domanda": "L'equazione arcsin x = 5π/6 ha soluzioni?",
+        "opzioni": [
+          "Sì: x = 1/2, perché sin(5π/6) = 1/2",
+          "Sì: x = −1/2, perché sin(−5π/6) = −1/2",
+          "No: 5π/6 supera il massimo π/2",
+          "Sì: x = 5/6, perché 5π/6 diviso π"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'immagine dell'arcoseno è [−π/2; π/2]: 5π/6 è fuori e non c'è nessun x."
+      },
+      "perche": "Applicare la funzione diretta può far comparire valori che non sono soluzioni: il controllo sull'immagine evita l'errore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale arcsin(sin(2π/3))? Tre decimali, in radianti.",
+      "risposta_numerica": 1.047,
+      "tolleranza": 0.002,
+      "suggerimento": "sin(2π/3) = √3/2.",
+      "spiegazione": "arcsin(√3/2) = π/3 ≈ 1,047, non 2π/3."
+    },
+    {
+      "domanda": "Per quali x vale arccos(cos x) = x?",
+      "opzioni": [
+        "x in [−π/2; π/2]",
+        "per ogni x reale",
+        "x in [0; π]",
+        "x in [0; 2π]"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "x in [0; π]",
+      "spiegazione": "L'immagine dell'arcocoseno è [0; π]: solo lì l'andata e ritorno ridà x."
+    },
+    {
+      "domanda": "Calcola cos(arcsin(5/13)). Tre decimali.",
+      "risposta_numerica": 0.923,
+      "tolleranza": 0.002,
+      "suggerimento": "cos = √(1 − sin²).",
+      "spiegazione": "√(1 − 25/169) = 12/13 ≈ 0,923."
+    },
+    {
+      "domanda": "Se arccos x = π/5, quanto vale arcsin x?",
+      "opzioni": [
+        "π/5",
+        "3π/10",
+        "7π/10",
+        "−π/5"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "3π/10",
+      "spiegazione": "arcsin x = π/2 − arccos x = π/2 − π/5 = 3π/10."
+    },
+    {
+      "domanda": "Luca scrive arccos(cos(5π/4)) = 5π/4 «perché arccos e cos si annullano». Qual è il risultato corretto?",
+      "opzioni": [
+        "−3π/4",
+        "−π/4",
+        "π/4",
+        "3π/4"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "3π/4",
+      "spiegazione": "cos(5π/4) = −√2/2 e arccos(−√2/2) = 3π/4, l'angolo di [0; π] con quel coseno."
+    },
+    {
+      "domanda": "Risolvi arctan(2x − 1) = π/4.",
+      "opzioni": [
+        "x = 1",
+        "x = 1/2",
+        "x = 0",
+        "x = 3/4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = 1",
+      "spiegazione": "2x − 1 = tan(π/4) = 1, quindi x = 1."
+    },
+    {
+      "domanda": "Quale equazione non ha soluzioni?",
+      "opzioni": [
+        "arcsin x = −π/3",
+        "arctan x = π/3",
+        "arccos x = −π/3",
+        "arccos x = π/3"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "arccos x = −π/3",
+      "spiegazione": "L'arcocoseno non è mai negativo: la sua immagine è [0; π]."
+    },
+    {
+      "domanda": "arcsin x = arccos x ha come soluzione…",
+      "opzioni": [
+        "x = 1/2",
+        "x = √2/2",
+        "x = 1",
+        "x = 0"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "x = √2/2",
+      "spiegazione": "Con arcsin x + arccos x = π/2 ciascuno vale π/4, e sin(π/4) = √2/2."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m1-05-b",
+      "type": "espressione",
+      "lez": "Z4m05",
+      "liv": "base",
+      "titolo": "Coseno di un arcoseno",
+      "q": "Calcola. Una riga per passaggio, fino a un numero.",
+      "start": "cos(arcsin(3/5))",
+      "forma": [
+        "numero"
+      ],
+      "min": 2,
+      "hint": [
+        "Se y = arcsin(3/5), allora sin y = 3/5.",
+        "cos y = √(1 − sin²y), perché y sta in [−π/2; π/2]."
+      ],
+      "svolto": [
+        {
+          "e": "sqrt(1-(3/5)^2)",
+          "c": "cos = √(1 − sin²), segno positivo"
+        },
+        {
+          "e": "sqrt(16/25)",
+          "c": "1 − 9/25 = 16/25"
+        },
+        {
+          "e": "4/5",
+          "c": "radice"
+        }
+      ],
+      "errs": [
+        {
+          "e": "-4/5",
+          "msg": "Sull’immagine dell’arcoseno [−π/2; π/2] il coseno non è mai negativo."
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-05-m",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "Z4m05",
+      "liv": "medio",
+      "titolo": "Equazione con l’arcocoseno",
+      "q": "Risolvi in ℝ: arccos(x − 1) = 2π/3. Controlla il dominio.",
+      "eq": "arccos(x-1)=2*pi/3",
+      "sol": [
+        "1/2"
+      ],
+      "hint": [
+        "2π/3 sta in [0; π]: c’è una soluzione.",
+        "Applica il coseno ai due membri."
+      ],
+      "svolto": [
+        "Coseno ai due membri: x − 1 = cos(2π/3) = −1/2.",
+        "x = 1/2.",
+        "Controllo: x − 1 = −1/2 sta in [−1; 1] ✓."
+      ]
+    },
+    {
+      "id": "esz4m1-05-v",
+      "type": "aperta",
+      "lez": "Z4m05",
+      "liv": "verifica",
+      "titolo": "Perché arcsin(sin x) non vale sempre x",
+      "q": "Spiega perché arcsin(sin x) = x vale solo per alcuni x. Usa l’esempio x = 150°: quale valore restituisce l’arcoseno e perché?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "In quale intervallo sceglie l’arcoseno?",
+        "Quanto vale sin 150°?"
+      ],
+      "modello": "Il seno non è iniettivo: lo stesso valore è assunto da infiniti angoli. Per definire l’arcoseno si restringe il seno all’intervallo [−π/2; π/2], e l’arcoseno restituisce sempre un angolo di questo intervallo. Quindi arcsin(sin x) = x solo se x sta già in [−π/2; π/2]. Per x = 150° si ha sin 150° = 1/2, e l’angolo dell’intervallo con seno 1/2 è 30°: arcsin(sin 150°) = 30°, non 150°.",
+      "concetti": [
+        {
+          "k": "ini",
+          "nome": "Il seno non è iniettivo (infiniti angoli con lo stesso seno)",
+          "sin": [
+            "non iniettiv",
+            "infiniti angoli",
+            "più angoli",
+            "stesso seno",
+            "stesso valore"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "res",
+          "nome": "Restrizione a [−π/2; π/2]",
+          "sin": [
+            "restring",
+            "restrizione",
+            "intervallo",
+            "[−π/2",
+            "π/2"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sol",
+          "nome": "Vale solo se x sta nell’intervallo",
+          "sin": [
+            "solo se",
+            "soltanto se",
+            "solo per",
+            "solo quando"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio: 150° dà 30°",
+          "sin": [
+            "30°",
+            "π/6",
+            "30 gradi"
+          ],
+          "peso": 2
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-inv-x1",
+      "type": "problema",
+      "lez": "Z4m05",
+      "liv": "verifica",
+      "titolo": "Esame del modulo: valori e domini",
+      "min": 10,
+      "q": "Funzioni inverse: valori notevoli e identità.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Qual è l’immagine di arccos?",
+          "o": [
+            "[0; π]",
+            "[−π/2; π/2]",
+            "(−π/2; π/2)",
+            "[0; 2π]"
+          ],
+          "a": 0,
+          "svolto": [
+            "Il coseno si restringe a [0; π]."
+          ]
+        },
+        {
+          "q": "arcsin(−1/2), in radianti, tre decimali.",
+          "sol": {
+            "v": -0.5236,
+            "u": "rad",
+            "tolRel": 0.003
+          },
+          "svolto": [
+            "−π/6 ≈ −0,524."
+          ]
+        },
+        {
+          "q": "arccos(−√3/2), in radianti, tre decimali.",
+          "sol": {
+            "v": 2.618,
+            "u": "rad",
+            "tolRel": 0.003
+          },
+          "errs": [
+            {
+              "v": -0.5236,
+              "msg": "L’arcocoseno non è mai negativo: π − π/6 = 5π/6."
+            }
+          ],
+          "svolto": [
+            "π − π/6 = 5π/6 ≈ 2,618."
+          ]
+        },
+        {
+          "q": "arctan(−√3), in radianti, tre decimali.",
+          "sol": {
+            "v": -1.0472,
+            "u": "rad",
+            "tolRel": 0.003
+          },
+          "svolto": [
+            "−π/3 ≈ −1,047."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi cos(arcsin x) come espressione in x.",
+          "sol": {
+            "f": "sqrt(1-x^2)"
+          },
+          "hint": [
+            "cos y = √(1 − sin²y) con y in [−π/2; π/2]."
+          ],
+          "svolto": [
+            "cos(arcsin x) = √(1 − x²)."
+          ]
+        },
+        {
+          "q": "arcsin 0,6 in gradi, un decimale.",
+          "sol": {
+            "v": 36.9,
+            "u": "°",
+            "tolRel": 0.003
+          },
+          "svolto": [
+            "arcsin 0,6 ≈ 36,87°."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-inv-x2",
+      "type": "problema",
+      "lez": "Z4m05",
+      "liv": "verifica",
+      "titolo": "Esame del modulo: composizioni",
+      "min": 10,
+      "q": "Calcola in radianti, con tre decimali.",
+      "parti": [
+        {
+          "q": "arcsin(sin(4π/3))",
+          "sol": {
+            "v": -1.0472,
+            "tolRel": 0.003
+          },
+          "errs": [
+            {
+              "v": 4.18879,
+              "msg": "Il risultato deve stare in [−π/2; π/2]."
+            }
+          ],
+          "hint": [
+            "sin(4π/3) = −√3/2."
+          ],
+          "svolto": [
+            "arcsin(−√3/2) = −π/3 ≈ −1,047."
+          ]
+        },
+        {
+          "q": "arccos(cos(5π/4))",
+          "sol": {
+            "v": 2.3562,
+            "tolRel": 0.003
+          },
+          "errs": [
+            {
+              "v": 3.92699,
+              "msg": "Il risultato deve stare in [0; π]."
+            }
+          ],
+          "hint": [
+            "cos(5π/4) = −√2/2."
+          ],
+          "svolto": [
+            "arccos(−√2/2) = 3π/4 ≈ 2,356."
+          ]
+        },
+        {
+          "q": "arctan(tan(5π/6))",
+          "sol": {
+            "v": -0.5236,
+            "tolRel": 0.003
+          },
+          "hint": [
+            "tan(5π/6) = −√3/3."
+          ],
+          "svolto": [
+            "arctan(−√3/3) = −π/6 ≈ −0,524."
+          ]
+        },
+        {
+          "q": "sin(arccos(−5/13))",
+          "sol": {
+            "v": 0.9231,
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Il seno di un angolo in [0; π] non è negativo."
+          ],
+          "errs": [
+            {
+              "v": -0.9231,
+              "msg": "arccos è in [0; π]: il seno non è negativo."
+            }
+          ],
+          "svolto": [
+            "√(1 − 25/169) = 12/13 ≈ 0,923."
+          ]
+        },
+        {
+          "q": "arcsin(1/3) + arccos(1/3)",
+          "sol": {
+            "v": 1.5708,
+            "tolRel": 0.003
+          },
+          "svolto": [
+            "π/2 ≈ 1,571."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "L’equazione arcsin x = 5π/6 ha soluzioni?",
+          "o": [
+            "Sì: x = 1/2, perché sin(5π/6) = 1/2",
+            "No: 5π/6 supera il massimo π/2",
+            "Sì: x = −1/2, perché sin(−5π/6) = −1/2"
+          ],
+          "a": 1,
+          "svolto": [
+            "L’immagine di arcsin è [−π/2; π/2]."
+          ]
+        }
+      ]
+    }
+  ]
+}

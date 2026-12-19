@@ -1,0 +1,127 @@
+{
+  "id": "pe3",
+  "titolo": "Condensatori",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il flash di una fotocamera accumula energia lentamente e la rilascia in un lampo: è un condensatore. Dentro ci sono due armature vicine e un campo uniforme.",
+    "goals": [
+      "Definire la capacità",
+      "Calcolare C di un condensatore piano",
+      "Combinare condensatori in serie e parallelo",
+      "Calcolare l'energia immagazzinata"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>condensatore</b> è una coppia di conduttori (armature) con cariche +Q e −Q. La <b>capacità</b> è <b>C = Q/ΔV</b> (farad, F = C/V). Per armature piane di area S a distanza d: <b>C = ε₀·S/d</b> (nel vuoto; con un dielettrico C = ε_r·ε₀·S/d). Il campo interno è uniforme: E = ΔV/d = σ/ε₀. Più S è grande e d piccola, maggiore la capacità.",
+      "spiegazioni_alternative": [
+        "C dice quanta carica serve per avere 1 V: grande C = \"serbatoio capiente\".",
+        "1 F è enorme: si usano µF, nF, pF."
+      ],
+      "esempio_svolto": [
+        "S = 100 cm², d = 1 mm, vuoto",
+        "C = 8,85×10⁻¹²·0,01/0,001 = <b>88,5 pF</b>"
+      ],
+      "prova": {
+        "domanda": "Dimezzando la distanza tra le armature, C…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "C ∝ 1/d."
+      },
+      "perche": "ΔV = E·d = (Q/(ε₀S))·d, quindi Q/ΔV = ε₀S/d: dipende solo dalla geometria, non da Q o ΔV. Il dielettrico riduce il campo (le sue molecole si polarizzano), quindi per lo stesso Q il ΔV scende e C cresce."
+    },
+    {
+      "testo": "<b>Collegamenti</b>. <b>Parallelo</b>: stesso ΔV, le cariche si sommano → <b>C_eq = C₁ + C₂ + ...</b>. <b>Serie</b>: stessa carica, i ΔV si sommano → <b>1/C_eq = 1/C₁ + 1/C₂ + ...</b> (C_eq minore del minore). Attenzione: è l'opposto delle resistenze!",
+      "spiegazioni_alternative": [
+        "Parallelo: capacità si sommano. Serie: si sommano gli inversi. Il contrario delle resistenze."
+      ],
+      "esempio_svolto": [
+        "C₁ = 6 µF, C₂ = 3 µF",
+        "Parallelo: 9 µF. Serie: 6·3/9 = <b>2 µF</b>."
+      ],
+      "prova": {
+        "domanda": "In parallelo la capacità equivalente è…",
+        "opzioni": [
+          "la somma",
+          "minore del minimo",
+          "la media",
+          "il prodotto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Σ C."
+      },
+      "perche": "In parallelo è come aumentare l'area delle armature (C ∝ S). In serie è come aumentare la distanza (C ∝ 1/d)."
+    },
+    {
+      "testo": "<b>Energia nel condensatore</b>: caricarlo richiede lavoro, immagazzinato come energia nel campo: <b>U = ½·C·ΔV² = ½·Q·ΔV = Q²/(2C)</b>. Densità di energia nel campo: <b>u = ½·ε₀E²</b> (J/m³): l'energia sta nello spazio dove c'è il campo. Applicazioni: flash, defibrillatori, filtri, memorie, supercondensatori.",
+      "spiegazioni_alternative": [
+        "Il ½ c'è perché la ddp cresce durante la carica: in media è metà del valore finale."
+      ],
+      "esempio_svolto": [
+        "C = 100 µF a 300 V",
+        "U = ½·10⁻⁴·9×10⁴ = <b>4,5 J</b>",
+        "Rilasciati in 1 ms: 4,5 kW di potenza media."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando ΔV, l'energia immagazzinata…",
+        "opzioni": [
+          "quadruplica",
+          "raddoppia",
+          "si dimezza",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "U ∝ ΔV²."
+      },
+      "perche": "Per portare dq contro ΔV serve dW = ΔV dq = (q/C) dq: sommando da 0 a Q si ottiene Q²/2C. Il fattore ½ viene dal fatto che ΔV cresce man mano che carichi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "C = 10 µF a 20 V: Q (µC)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "CΔV.",
+      "spiegazione": "200 µC."
+    },
+    {
+      "domanda": "C = 4 µF e 12 µF in parallelo (µF)",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma.",
+      "spiegazione": "16."
+    },
+    {
+      "domanda": "C = 4 µF e 12 µF in serie (µF)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "4·12/16.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "C = 50 µF a 100 V: U (J)",
+      "risposta_numerica": 0.25,
+      "tolleranza": 0.01,
+      "suggerimento": "½CV².",
+      "spiegazione": "0,25 J."
+    },
+    {
+      "domanda": "Un dielettrico inserito a Q costante, ΔV…",
+      "opzioni": [
+        "diminuisce",
+        "aumenta",
+        "resta",
+        "si annulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diminuisce",
+      "spiegazione": "E si riduce."
+    }
+  ]
+}

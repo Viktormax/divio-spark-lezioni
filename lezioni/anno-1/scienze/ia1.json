@@ -1,0 +1,140 @@
+{
+  "id": "ia1",
+  "titolo": "L'acqua sulla Terra: idrosfera e ciclo dell'acqua",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "La Terra è il \"pianeta blu\", eppure l'acqua che possiamo bere direttamente è pochissima. Dove si trova, e come si rinnova?",
+    "goals": [
+      "Descrivere la distribuzione dell'acqua",
+      "Spiegare il ciclo dell'acqua",
+      "Collegare le proprietà dell'acqua alla vita",
+      "Distinguere acque marine e continentali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>idrosfera</b> è l'insieme di tutte le acque della Terra: oceani, mari, laghi, fiumi, falde, ghiacciai, vapore. Gli oceani coprono circa il <b>71%</b> della superficie. Circa il <b>97%</b> dell'acqua è <b>salata</b>; solo circa il <b>3%</b> è <b>dolce</b>. Di quest'acqua dolce circa il <b>69%</b> è <b>ghiaccio</b> (calotte e ghiacciai), circa il <b>30%</b> è sotterranea (<b>falde</b>) e circa l'<b>1%</b> è superficiale (laghi, fiumi, umidità del suolo). L'acqua marina contiene in media circa <b>35 g di sali per litro</b> (salinità 35‰), soprattutto cloruro di sodio.",
+      "spiegazioni_alternative": [
+        "Se tutta l'acqua della Terra stesse in 100 litri, l'acqua di fiumi e laghi sarebbe meno di due cucchiai."
+      ],
+      "esempio_svolto": [
+        "Quanta acqua è ghiaccio dolce?",
+        "Dolce 3% del totale; ghiaccio 69% del dolce → 0,03 · 0,69 ≈ <b>2,1%</b> del totale."
+      ],
+      "prova": {
+        "domanda": "Quanta parte dell'acqua terrestre è dolce, circa?",
+        "opzioni": [
+          "3%",
+          "30%",
+          "50%",
+          "97%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il resto è salata, soprattutto negli oceani."
+      },
+      "perche": "Per questo l'acqua dolce facilmente utilizzabile è una frazione minuscola del totale, ed è una risorsa da usare e proteggere."
+    },
+    {
+      "testo": "Il <b>ciclo dell'acqua</b> è il continuo passaggio dell'acqua tra oceani, atmosfera e terre emerse, alimentato dall'energia del Sole. <b>Evaporazione</b> (dagli oceani, dai laghi) e <b>traspirazione</b> delle piante portano vapore in atmosfera; salendo il vapore si raffredda e <b>condensa</b> in goccioline: le <b>nuvole</b>. Seguono le <b>precipitazioni</b> (pioggia, neve, grandine). L'acqua caduta <b>scorre</b> in superficie (ruscellamento, fiumi) o si <b>infiltra</b> nel suolo e alimenta le falde, e infine torna al mare. Un fiume nasce da una <b>sorgente</b>; il suo <b>bacino idrografico</b> è il territorio da cui raccoglie l'acqua.",
+      "spiegazioni_alternative": [
+        "Evaporazione → condensazione → precipitazione → ruscellamento/infiltrazione → mare, e si ricomincia."
+      ],
+      "esempio_svolto": [
+        "Dal mare a una sorgente",
+        "Il mare evapora, il vapore condensa sopra i monti, la neve si scioglie, l'acqua si infiltra e riemerge in una sorgente."
+      ],
+      "prova": {
+        "domanda": "Il passaggio da vapore a goccioline liquide è…",
+        "opzioni": [
+          "la condensazione",
+          "l'evaporazione",
+          "l'infiltrazione",
+          "la fusione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Così si formano le nuvole."
+      },
+      "perche": "Il ciclo \"ricicla\" l'acqua da miliardi di anni: l'acqua che bevi è passata più volte dallo stato liquido a quello di vapore. Il Sole è il motore, la gravità la fa tornare giù."
+    },
+    {
+      "testo": "L'acqua ha proprietà particolari che la rendono adatta alla vita. È un ottimo <b>solvente</b>: scioglie sali e molte sostanze, e nelle cellule trasporta ciò che serve. Ha un <b>calore specifico elevato</b> (circa 4186 J/(kg·K)): scalda e raffredda lentamente, quindi i mari attenuano gli sbalzi di temperatura e il clima costiero è più mite. Ha la <b>densità massima a circa 4 °C</b>: il ghiaccio (meno denso) <b>galleggia</b>, quindi i laghi gelano dall'alto e sotto resta acqua liquida dove la vita sopravvive. Queste proprietà derivano dalla molecola polare H₂O e dai <b>legami a idrogeno</b>.",
+      "spiegazioni_alternative": [
+        "Calore specifico alto = ci vuole molta energia per cambiare la temperatura. Per questo la sabbia scotta e il mare no."
+      ],
+      "esempio_svolto": [
+        "Sabbia e mare",
+        "A parità di sole, la sabbia (calore specifico circa 800 J/(kg·K)) si scalda circa 5 volte più dell'acqua (4186 J/(kg·K)), perché 4186/800 ≈ 5,2."
+      ],
+      "prova": {
+        "domanda": "Il ghiaccio galleggia sull'acqua liquida perché è…",
+        "opzioni": [
+          "meno denso",
+          "più denso",
+          "più freddo soltanto",
+          "più pesante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il ghiaccio ha densità minore dell'acqua liquida."
+      },
+      "perche": "Se il ghiaccio affondasse, i laghi gelerebbero dal fondo verso l'alto e la vita acquatica ne risentirebbe. È un'anomalia dell'acqua, e per noi un enorme vantaggio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Circa quanta parte della superficie terrestre è coperta dagli oceani?",
+      "opzioni": [
+        "71%",
+        "30%",
+        "50%",
+        "97%"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "71%",
+      "spiegazione": "Circa sette decimi."
+    },
+    {
+      "domanda": "Dove si trova la maggior parte dell'acqua dolce?",
+      "opzioni": [
+        "Nei ghiacciai e nelle calotte",
+        "Nei fiumi di tutto il mondo",
+        "Nei laghi e nelle paludi",
+        "Nelle nuvole e nel vapore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nei ghiacciai e nelle calotte",
+      "spiegazione": "Circa il 69% dell'acqua dolce è ghiaccio."
+    },
+    {
+      "domanda": "Quale fenomeno trasforma il vapore in goccioline e forma le nuvole?",
+      "opzioni": [
+        "Condensazione",
+        "Evaporazione",
+        "Fusione",
+        "Ruscellamento"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Condensazione",
+      "spiegazione": "Il vapore, raffreddandosi, passa allo stato liquido."
+    },
+    {
+      "domanda": "Perché i mari rendono il clima costiero più mite?",
+      "opzioni": [
+        "Hanno un calore specifico elevato",
+        "Sono sempre più caldi della terra",
+        "Sono salati e quindi più densi",
+        "Sono profondi e pieni di correnti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Hanno un calore specifico elevato",
+      "spiegazione": "Cambiano temperatura lentamente."
+    },
+    {
+      "domanda": "Supponi che l'acqua dolce sia il 3% del totale e che il 70% di essa sia ghiaccio. Quale percentuale dell'acqua totale è ghiaccio?",
+      "risposta_numerica": 2.1,
+      "tolleranza": 0.05,
+      "suggerimento": "0,03 · 0,70, poi esprimi in percentuale.",
+      "spiegazione": "0,03 · 0,70 = 0,021 = 2,1%."
+    }
+  ]
+}

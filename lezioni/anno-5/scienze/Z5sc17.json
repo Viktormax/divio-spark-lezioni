@@ -1,0 +1,342 @@
+{
+  "id": "Z5sc17",
+  "titolo": "L'origine della vita: chimica prebiotica, mondo a RNA, LUCA",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 1871 Darwin scrive in una lettera a un amico un'ipotesi: la vita potrebbe essere nata in «una piccola pozza calda» ricca di sali di ammonio e di fosforo. Centocinquant'anni dopo non abbiamo ancora la risposta, ma sappiamo come mettere alla prova le idee. È un campo aperto, e distinguere ciò che si sa da ciò che si ipotizza fa parte della lezione.",
+    "goals": [
+      "Collocare l'origine della vita nella storia della Terra e dire che cosa si sa",
+      "Descrivere gli esperimenti di chimica prebiotica e i loro limiti",
+      "Spiegare il mondo a RNA, i ribozimi e perché il problema probabilistico è mal posto",
+      "Descrivere LUCA e le prove di una origine comune"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Il quadro.</b> La Terra si formò circa <b>4,54 miliardi di anni</b> fa (Patterson, 1956, dagli isotopi del piombo nei meteoriti). Cristalli di zircone dei Jack Hills (Australia) di 4,4 miliardi di anni indicano che c'era già acqua liquida. Prime tracce di vita: stromatoliti (strutture create da comunità microbiche) di circa <b>3,5 miliardi di anni</b> in Australia; alcuni studi indicano segnali di carbonio biologico in rocce di 3,7 miliardi di anni o più, ma sono contestati. Quindi la vita comparve in meno di circa 1 miliardo di anni (4540 − 3500 = 1040 milioni, il 23% della storia della Terra). L'ipotesi di Oparin (1924) e Haldane (1929): in un'atmosfera priva di ossigeno, l'energia (fulmini, UV, calore) produsse molecole organiche che si accumularono nel «brodo primordiale». <b>Lettura</b> (Darwin a Hooker, 1° febbraio 1871, testo di pubblico dominio): «<i>some warm little pond</i>» è il luogo in cui immagina che un composto proteico possa formarsi, per poi essere subito consumato dagli organismi già presenti: oggi non si forma nuova vita proprio perché la vita già c'è.",
+      "spiegazioni_alternative": [
+        "Terra 4,54 Ga; acqua 4,4 Ga; tracce di vita almeno 3,5 Ga.",
+        "Oparin-Haldane: brodo primordiale."
+      ],
+      "esempio_svolto": [
+        "Dalla formazione alle tracce di vita: circa 1 miliardo di anni.",
+        "4540 − 3500 = 1040 milioni di anni."
+      ],
+      "prova": {
+        "domanda": "Perché oggi non si forma nuova vita nel «brodo»?",
+        "opzioni": [
+          "perché le molecole organiche verrebbero subito consumate dalla vita già presente",
+          "perché è stato dimostrato che la vita arriva solo dall'esterno",
+          "perché oggi manca del tutto l'acqua liquida sulla Terra",
+          "perché ci sono ormai troppo pochi fulmini in atmosfera"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Osservazione di Darwin: la vita attuale mangerebbe i composti prima che si organizzino."
+      },
+      "perche": "La data delle prime tracce dipende da che cosa si accetta come prova: una stromatolite può essere biologica o un deposito chimico. La discussione sui dati è scienza normale."
+    },
+    {
+      "testo": "<b>Chimica prebiotica.</b> Nel 1952-53 <b>Stanley Miller</b>, studente di Harold Urey a Chicago, fece circolare vapore acqueo, metano, ammoniaca e idrogeno in un apparecchio con scariche elettriche (fulmini simulati): dopo una settimana l'acqua conteneva <b>amminoacidi</b> (glicina, alanina e altri). Una nuova analisi di campioni conservati (2008) ne ha trovati più di 20. <b>Limite</b>: si pensa oggi che l'atmosfera primitiva fosse meno ricca di metano e ammoniaca (più CO₂ e N₂); ma si ottengono molecole organiche anche in condizioni vulcaniche e idrotermali. Un'altra fonte: i meteoriti. Il meteorite di <b>Murchison</b> (Australia, 1969) contiene più di 70 amminoacidi. I campioni degli asteroidi <b>Ryugu</b> (JAXA, riportati nel 2020) e <b>Bennu</b> (NASA, riportati nel 2023) contengono amminoacidi e, per Bennu, anche le basi azotate dell'RNA e del DNA (risultati 2023-2025, da verificare sulle fonti). <b>Che cosa dimostrano</b>: che i mattoni di base si formano facilmente. <b>Che cosa non dimostrano</b>: come si siano assemblati in sistemi capaci di replicarsi.",
+      "spiegazioni_alternative": [
+        "Miller 1952-53: scariche + gas → amminoacidi. Murchison: 70+ amminoacidi.",
+        "Fatto: i monomeri si formano facilmente. Aperto: l'assemblaggio."
+      ],
+      "esempio_svolto": [
+        "Miller: H₂O, CH₄, NH₃, H₂ + scariche.",
+        "Campioni di Bennu e Ryugu: amminoacidi."
+      ],
+      "prova": {
+        "domanda": "Che cosa mostrò l'esperimento di Miller?",
+        "opzioni": [
+          "che si può creare una cellula funzionante da gas e scariche",
+          "che la vita sulla Terra è arrivata da un'altra parte dello spazio",
+          "che in condizioni simulate si formano amminoacidi da molecole semplici",
+          "che l'atmosfera primitiva aveva sicuramente molto ossigeno"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Mostra la sintesi abiotica di mattoni, non la nascita della vita."
+      },
+      "perche": "Un esperimento che riesce non prova che la storia sia andata così, ma mostra che un passaggio è fattibile. Ogni tappa va dimostrata, e molte non lo sono ancora."
+    },
+    {
+      "testo": "<b>Da molecole a protocellule.</b> Servono tre cose: un <b>compartimento</b> (membrana), un <b>metabolismo</b> (reazioni che trasformano l'energia) e una <b>informazione ereditaria</b> (replicazione). Gli <b>acidi grassi</b> in acqua formano spontaneamente vescicole simili a membrane (esperimenti di Szostak e altri): le <b>protocellule</b>. Le argille possono concentrare e catalizzare. Le <b>sorgenti idrotermali alcaline</b> (come la «Città perduta», <i>Lost City</i>, scoperta nel 2000 nell'Atlantico) hanno un gradiente naturale di protoni attraverso pareti minerali sottili: ricorda la chemiosmosi (Z5sc13); sono un candidato per un'origine dell'energia della vita (Russell, Martin). Due scuole: <b>«metabolismo prima»</b> (reti di reazioni autocatalitiche che nascono su minerali) e <b>«replicazione prima»</b> (molecole che si copiano); un'ipotesi intermedia ammette che siano nate insieme in compartimenti.",
+      "spiegazioni_alternative": [
+        "Compartimento + metabolismo + informazione.",
+        "Acidi grassi → vescicole. Sorgenti alcaline: gradiente di protoni."
+      ],
+      "esempio_svolto": [
+        "Lost City, Atlantico, scoperta nel 2000.",
+        "Vescicole di acidi grassi: si formano spontaneamente in acqua."
+      ],
+      "prova": {
+        "domanda": "Perché le sorgenti idrotermali alcaline interessano nello studio dell'origine della vita?",
+        "opzioni": [
+          "perché contengono già batteri fossili di 4 miliardi di anni",
+          "perché sono ricche di ossigeno puro e di luce solare diretta",
+          "perché hanno un gradiente naturale di protoni, come nella chemiosmosi",
+          "perché hanno temperature costanti intorno a 0 °C all'anno"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il gradiente di pH attraverso pareti minerali può guidare reazioni."
+      },
+      "perche": "Un'origine della vita ha bisogno di energia, di compartimentazione e di ereditarietà: ogni scenario deve spiegare tutte e tre. È un problema aperto, non una questione di fede o di opinione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il mondo a RNA.</b> Il problema dell'«uovo e della gallina»: il DNA serve per costruire le proteine, e le proteine servono per copiare il DNA. L'<b>RNA</b> può fare entrambe le cose: <b>conserva informazione</b> (sequenza) e può <b>catalizzare</b> reazioni. Nel 1982-83 Cech e Altman scoprono i <b>ribozimi</b> (Nobel 1989). Il <b>ribosoma</b> è in sostanza un ribozima: l'attività che forma i legami peptidici è dell'RNA ribosomiale (Steitz, Yonath, Ramakrishnan, Nobel 2009). Walter Gilbert nel 1986 parla di «mondo a RNA». In laboratorio, RNA selezionati per evoluzione in provetta (SELEX) catalizzano reazioni, e alcuni ribozimi copiano brevi tratti di RNA. <b>Un errore frequente sulla probabilità</b>: una sequenza specifica di 20 nucleotidi ha 4²⁰ = 1,1·10¹² possibilità, una di 30 nucleotidi 1,2·10¹⁸. Ma <b>non serve una sola sequenza</b>: molte funzionano, e una <b>selezione ripetuta</b> accumula i risultati utili. In 1 mL di soluzione con 10¹⁴ molecole casuali di 20 nucleotidi ci sono già tutte le possibili sequenze di 20 basi, in media circa 90 volte ciascuna (10¹⁴/1,1·10¹²).",
+      "spiegazioni_alternative": [
+        "RNA = informazione + catalisi. Ribozimi (1982-83), ribosoma = ribozima.",
+        "4²⁰ = 1,1·10¹²; 10¹⁴ molecole coprono tutto 90 volte."
+      ],
+      "esempio_svolto": [
+        "4³⁰ = 1,15·10¹⁸.",
+        "10¹⁴/1,1·10¹² = 91."
+      ],
+      "prova": {
+        "domanda": "Perché l'RNA è un buon candidato come primo sistema ereditario?",
+        "opzioni": [
+          "perché può sia conservare informazione sia catalizzare reazioni",
+          "perché è più stabile del DNA e non si degrada mai",
+          "perché usa solo due basi e quindi è più semplice di tutto",
+          "perché non richiede acqua per funzionare in natura"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Prima il ribozima, poi proteine e DNA: ipotesi."
+      },
+      "perche": "Se una sequenza utile deve comparire da sola e tutta insieme, la probabilità è infima; ma non è così che funziona l'evoluzione: ogni passaggio che funziona un poco meglio viene copiato più spesso. Il calcolo giusto è sulla popolazione e sul tempo."
+    },
+    {
+      "testo": "<b>LUCA.</b> Tutti i viventi condividono: DNA e RNA come informazione, lo stesso codice genetico (quasi universale), i ribosomi, l'ATP, gli amminoacidi di tipo L e gli zuccheri di tipo D (omochiralità), la membrana a doppio strato. La spiegazione più semplice è un <b>ultimo antenato comune universale (LUCA)</b>. Carl Woese (1977), confrontando l'RNA ribosomiale, distinse tre domini: Bacteria, Archaea, Eukarya. Le stime recenti per LUCA (circa 4,2 miliardi di anni fa) e per la sua dotazione genetica (qualche migliaio di geni) sono molto <b>discusse</b>. LUCA non fu «la prima cellula» ma una popolazione di cellule già complessa, vissuta in comunità, probabilmente anaerobia. <b>Che cosa si sa e che cosa no.</b> Si sa: i viventi hanno un'origine comune; i mattoni si formano facilmente; i ribozimi esistono. Non si sa: dove, quando e in che sequenza. Come in ogni scienza aperta, si procede per ipotesi controllabili. <b>Aggancio</b>: Lucrezio (<i>De rerum natura</i>, libro V) immagina che la Terra, giovane e fertile, abbia generato i primi viventi.",
+      "spiegazioni_alternative": [
+        "Prove di origine comune: codice, ribosomi, ATP, L-amminoacidi.",
+        "Tre domini (Woese 1977). LUCA: stime, non fatti."
+      ],
+      "esempio_svolto": [
+        "Il codice genetico: 64 codoni per 20 amminoacidi in quasi tutti i viventi.",
+        "LUCA circa 4,2 Ga: stima molto discussa."
+      ],
+      "prova": {
+        "domanda": "Che cosa è LUCA?",
+        "opzioni": [
+          "la prima cellula comparsa sulla Terra in assoluto",
+          "il primo organismo pluricellulare comparso sulla Terra",
+          "un virus da cui derivano tutti i batteri",
+          "l'ultimo antenato comune di tutti i viventi attuali"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "LUCA è un antenato comune, non necessariamente la prima forma di vita."
+      },
+      "perche": "«Quasi universale» perché il codice ha rare varianti (alcuni mitocondri, alcuni microrganismi): sono prove ulteriori di evoluzione, non eccezioni che la negano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti anni ha la Terra, secondo le datazioni radiometriche dei meteoriti?",
+      "opzioni": [
+        "circa 454 milioni di anni",
+        "circa 4,54 miliardi di anni",
+        "circa 14 miliardi di anni",
+        "circa 6000 anni"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "circa 4,54 miliardi di anni",
+      "spiegazione": "Patterson, 1956, e le datazioni successive."
+    },
+    {
+      "domanda": "Che cosa produsse l'esperimento di Miller-Urey?",
+      "opzioni": [
+        "amminoacidi come la glicina e l'alanina",
+        "cellule capaci di riprodursi per divisione",
+        "molecole di DNA di lunghezza arbitraria",
+        "ATP in quantità industriali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "amminoacidi come la glicina e l'alanina",
+      "spiegazione": "Prove che i mattoni si possono formare in modo abiotico."
+    },
+    {
+      "domanda": "Dalla formazione della Terra (4540 Ma) alle prime tracce di vita (3500 Ma): quanti milioni di anni?",
+      "risposta_numerica": 1040,
+      "tolleranza": 5,
+      "suggerimento": "Sottrazione.",
+      "spiegazione": "4540 − 3500 = 1040 milioni di anni."
+    },
+    {
+      "domanda": "Che cosa sono i ribozimi?",
+      "opzioni": [
+        "enzimi proteici che costruiscono i ribosomi",
+        "ribosomi privi di RNA e formati solo da proteine",
+        "molecole di RNA con attività catalitica",
+        "proteine che copiano l'RNA in DNA"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "molecole di RNA con attività catalitica",
+      "spiegazione": "Cech e Altman, Nobel 1989."
+    },
+    {
+      "domanda": "In una provetta con 10¹⁴ molecole casuali di 20 nucleotidi, quante volte, in media, è rappresentata ogni sequenza? (4²⁰ = 1,1·10¹²)",
+      "risposta_numerica": 91,
+      "tolleranza": 3,
+      "suggerimento": "10¹⁴/4²⁰.",
+      "spiegazione": "10¹⁴/1,1·10¹² = 91."
+    },
+    {
+      "domanda": "Perché calcolare la probabilità di formare «una sequenza specifica per caso» non descrive bene l'origine della vita?",
+      "opzioni": [
+        "perché il calcolo della probabilità non vale per le molecole",
+        "perché molte sequenze funzionano e la selezione accumula i passi utili",
+        "perché in natura le sequenze di RNA sono sempre già ordinate",
+        "perché le molecole si formano con probabilità pari a 1"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "perché molte sequenze funzionano e la selezione accumula i passi utili",
+      "spiegazione": "Non si cerca una sola sequenza e non si procede in un solo passo."
+    },
+    {
+      "domanda": "Quale prova indica un'origine comune di tutti i viventi?",
+      "opzioni": [
+        "la presenza dell'ossigeno nell'atmosfera di ogni pianeta",
+        "la somiglianza della forma esterna di tutti gli organismi",
+        "la presenza della clorofilla in tutte le cellule viventi",
+        "un codice genetico quasi universale e ribosomi con struttura simile"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un codice genetico quasi universale e ribosomi con struttura simile",
+      "spiegazione": "Il codice e il ribosoma si ritrovano in tutti i domini."
+    },
+    {
+      "domanda": "Che cosa dice la tua lettura di Darwin sulla «piccola pozza calda»?",
+      "opzioni": [
+        "che la vita nasce ancora oggi da pozze calde, ogni giorno",
+        "che le molecole organiche non possono formarsi da sole",
+        "che le pozze calde sono l'unico luogo possibile per la vita",
+        "un'ipotesi: il composto sarebbe subito consumato dai viventi presenti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un'ipotesi: il composto sarebbe subito consumato dai viventi presenti",
+      "spiegazione": "Lettera a Hooker (1871)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-17a",
+      "type": "problema",
+      "lez": "Z5sc17",
+      "liv": "base",
+      "titolo": "Tempi e probabilità dell'origine della vita",
+      "q": "La Terra si è formata 4540 Ma fa; le prime tracce sicure di vita hanno 3500 Ma.",
+      "dati": [
+        "4540 Ma",
+        "3500 Ma",
+        "4²⁰ = 1,0995·10¹²"
+      ],
+      "parti": [
+        {
+          "q": "Milioni di anni fra formazione e prime tracce di vita.",
+          "sol": {
+            "v": 1040,
+            "tol": 0
+          },
+          "hint": [
+            "Sottrai."
+          ],
+          "svolto": [
+            "4540 − 3500 = 1040 Ma."
+          ]
+        },
+        {
+          "q": "Percentuale di storia della Terra occupata da questo intervallo.",
+          "sol": {
+            "v": 22.9,
+            "tol": 0.2
+          },
+          "hint": [
+            "1040 ÷ 4540."
+          ],
+          "svolto": [
+            "1040 ÷ 4540 = 0,229: 22,9%."
+          ]
+        },
+        {
+          "q": "Quante volte è rappresentata in media ogni sequenza di 20 nucleotidi in 10¹⁴ molecole casuali?",
+          "sol": {
+            "v": 91,
+            "tol": 1
+          },
+          "hint": [
+            "10¹⁴ ÷ 1,0995·10¹²."
+          ],
+          "svolto": [
+            "10¹⁴ ÷ 1,0995·10¹² = 91."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-17b",
+      "type": "completa",
+      "lez": "Z5sc17",
+      "liv": "medio",
+      "titolo": "Che cosa sappiamo, che cosa no",
+      "q": "Completa.",
+      "righe": [
+        "Miller (1952-53) ottenne da gas e scariche elettriche {{s:*amminoacidi|cellule vive|DNA completo}}.",
+        "Il meteorite di {{s:*Murchison|Tunguska|Chicxulub}} contiene più di 70 amminoacidi.",
+        "I ribozimi sono {{s:*RNA con attività catalitica|proteine che copiano il DNA|lipidi di membrana}}.",
+        "LUCA è {{s:*l'ultimo antenato comune dei viventi attuali|la prima cellula in assoluto}}."
+      ]
+    },
+    {
+      "id": "esz5sc-17c",
+      "type": "problema",
+      "lez": "Z5sc17",
+      "liv": "verifica",
+      "titolo": "La probabilità di una sequenza di 30 nucleotidi",
+      "q": "Una sequenza specifica di 30 nucleotidi ha 4³⁰ possibilità. Una provetta contiene 10¹⁴ molecole casuali di 30 nucleotidi.",
+      "dati": [
+        "4³⁰ = 1,153·10¹⁸",
+        "10¹⁴ molecole"
+      ],
+      "parti": [
+        {
+          "q": "Quante sequenze diverse? Dai il risultato in unità di 10¹⁸, due decimali.",
+          "sol": {
+            "v": 1.15,
+            "tol": 0.01
+          },
+          "hint": [
+            "4³⁰."
+          ],
+          "svolto": [
+            "4³⁰ = 1,15·10¹⁸."
+          ]
+        },
+        {
+          "q": "Quante molecole per sequenza, in unità di 10⁻⁵ (10¹⁴ ÷ 4³⁰).",
+          "sol": {
+            "v": 8.7,
+            "tol": 0.1
+          },
+          "hint": [
+            "10¹⁴ ÷ 1,153·10¹⁸."
+          ],
+          "svolto": [
+            "8,67·10⁻⁵: una libreria non basta a coprire tutte le sequenze."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Perché questo non esclude un'origine per processi naturali?",
+          "o": [
+            "molte sequenze funzionano e la selezione ripetuta accumula i passi utili",
+            "perché le sequenze sono sempre identiche",
+            "perché il calcolo è sbagliato per definizione",
+            "perché 4³⁰ è un numero piccolo"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

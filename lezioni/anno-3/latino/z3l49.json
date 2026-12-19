@@ -1,0 +1,644 @@
+{
+  "id": "z3l49",
+  "titolo": "Versione: Cicerone, Cat. I,1-2",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Le prime parole di un'orazione che ha fatto la storia. In tre frasi trovi un deponente, tre interrogative indirette, un accusativo + infinito e le figure con cui Cicerone colpisce il pubblico.",
+    "goals": [
+      "Tradurre tre frasi con aiuto lessicale graduato",
+      "Riconoscere l'anafora e le interrogative retoriche",
+      "Riconoscere il congiuntivo nelle interrogative indirette",
+      "Spiegare l'effetto sul pubblico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Secondo la tradizione, l'<b>8 novembre del 63 a.C.</b> il console <b>Cicerone</b> convoca il Senato in un tempio sul Palatino. Catilina, che ha organizzato una congiura, è presente. Cicerone lo attacca in pubblico con una raffica di domande: è l'inizio della <b>Prima Catilinaria</b>. Il brano ha <b>tre frasi</b> (la terza è adattata da §1-2). Costrutti nuovi: <b>1. I deponenti</b> (<i>abutor</i>, <i>arbitror</i>): forma passiva, senso attivo. <b>2. Le interrogative indirette</b>: parola interrogativa + congiuntivo. <b>3. L'accusativo + infinito</b> (<i>quem nostrum ignorare</i>). Quando traduci, ricorda che Cicerone parla a un'assemblea e vuole colpire.",
+      "spiegazioni_alternative": [
+        "Deponente: forma passiva, senso attivo.",
+        "Interrogativa indiretta: parola interrogativa + congiuntivo."
+      ],
+      "esempio_svolto": [
+        "Leggere un'orazione",
+        "1. Chi parla? Il console, in Senato.",
+        "2. A chi? A Catilina, presente.",
+        "3. Con che scopo? Smascherarlo e convincere i senatori."
+      ],
+      "prova": {
+        "domanda": "Che cosa sono le domande iniziali dell'orazione?",
+        "opzioni": [
+          "Domande ipotetiche: dipendono da un se",
+          "Domande retoriche: non attendono una risposta",
+          "Domande scolastiche: aspettano la risposta di Catilina",
+          "Domande indirette: dipendono da un verbo reggente"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono interrogative dirette retoriche: servono a colpire e a convincere, non a ottenere informazioni."
+      },
+      "perche": "Le domande retoriche non vogliono una risposta: servono a mettere l'avversario in difficoltà davanti agli ascoltatori."
+    },
+    {
+      "testo": "<b>Frase 1 di 3.</b> «<i>Quo usque tandem abutere, Catilina, patientia nostra?</i>» Il verbo ha la forma di un imperativo, ma la frase è una domanda.",
+      "spiegazioni_alternative": [
+        "Abutor, utor, fruor + ablativo.",
+        "Vocativo = chi ascolta; verbo alla 2ª persona."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un deponente con l'ablativo",
+        "Cerca il verbo: <i>abutere</i>, 2ª singolare, deponente.",
+        "Cerca il caso: <i>patientia nostra</i>, ablativo retto da abutor.",
+        "Traduci con «abusare di»."
+      ],
+      "prova": {
+        "domanda": "Che caso regge il verbo «abutor»?",
+        "opzioni": [
+          "Il genitivo: abutere patientiae",
+          "L'ablativo: abutere patientia",
+          "Il dativo: abutere patientiae",
+          "L'accusativo: abutere patientiam"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Abutor, come utor, regge l'ablativo."
+      },
+      "perche": "<b>Abutor</b> è un <b>deponente</b>: forma passiva, senso attivo. Come <i>utor</i>, regge l'<b>ablativo</b>: <i>abutere patientia</i>, «abusare della pazienza». La forma <i>abutere</i> è l'indicativo presente 2ª singolare (-ris abbreviato in -re); la stessa forma è anche l'imperativo, ma <i>quo usque</i> apre una domanda e vuole l'indicativo. <i>Catilina</i> è un vocativo: il verbo è alla 2ª persona, perché si parla a lui.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Frase 2 di 3.</b> «<i>Quem ad finem sese effrenata iactabit audacia?</i>» L'ultima parola è il soggetto. Che caso ha?",
+      "spiegazioni_alternative": [
+        "Il soggetto può stare in fondo alla frase.",
+        "Participio perfetto passivo usato come aggettivo."
+      ],
+      "esempio_svolto": [
+        "Trovare il soggetto",
+        "Cerca il verbo: <i>iactabit</i>, 3ª singolare, futuro.",
+        "Cerca un nominativo: <i>audacia</i>.",
+        "Aggiungi il participio che lo accompagna: <i>effrenata</i>, «sfrenata»."
+      ],
+      "prova": {
+        "domanda": "Che funzione ha «audacia» nella frase?",
+        "opzioni": [
+          "Complemento di modo all'ablativo",
+          "Complemento d'oggetto di iactabit",
+          "Vocativo, come Catilina",
+          "Soggetto di iactabit, al nominativo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il verbo è alla 3ª persona e l'oggetto è sese: il soggetto è audacia."
+      },
+      "perche": "La frase ha un solo verbo, <i>iactabit</i>, e il soggetto sta in fondo: <i>audacia</i> è al <b>nominativo</b> (non all'ablativo, perché il verbo ha bisogno di un soggetto). <i>Effrenata</i> è un <b>participio perfetto passivo</b> usato come aggettivo: concorda con <i>audacia</i> e significa «sfrenata», cioè «senza freno». <i>Sese</i> è il riflessivo <i>se</i> rafforzato.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Frase 3 di 3.</b> «<i>Quid proxima nocte egeris, ubi fueris, quos convocaveris, quem nostrum ignorare arbitraris?</i>» La frase è lunga, ma ha un solo verbo principale: trovalo.",
+      "spiegazioni_alternative": [
+        "Interrogativa indiretta = parola interrogativa + congiuntivo.",
+        "Nostrum = genitivo partitivo: «di noi»."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un'interrogativa indiretta",
+        "Cerca una parola interrogativa e un verbo al congiuntivo: <i>quid ... egeris</i>.",
+        "Il verbo dipende da un altro verbo (<i>ignorare</i>).",
+        "Traduci con l'indicativo italiano: «che cosa hai fatto»."
+      ],
+      "prova": {
+        "domanda": "Perché «egeris» è al congiuntivo?",
+        "opzioni": [
+          "Perché è un'interrogativa indiretta",
+          "Perché esprime un desiderio di Cicerone",
+          "Perché è un ordine rivolto a Catilina",
+          "Perché dipende da una finale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dopo un verbo come ignorare, una domanda indiretta vuole il congiuntivo in latino."
+      },
+      "perche": "<b>Arbitraris</b> è il verbo reggente. Da lui dipende un'<b>infinitiva</b>: <i>quem nostrum ignorare</i>, «che chi di noi ignori». A sua volta <i>ignorare</i> ha tre <b>interrogative indirette</b> (<i>quid egeris, ubi fueris, quos convocaveris</i>): in latino il verbo va al <b>congiuntivo</b>, qui il <b>perfetto</b> perché la domanda riguarda il passato. In italiano si usa l'indicativo: «che cosa hai fatto». <i>Nostrum</i> è il <b>genitivo partitivo</b> di <i>nos</i>: «di noi».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>L'effetto sul pubblico.</b> Le prime tre domande hanno la stessa funzione e quasi lo stesso significato (<i>Quo usque tandem ... Quam diu etiam ... Quem ad finem ...</i>): il ritmo è crescente e il tono è di accusa. Cicerone usa <i>nostra</i> e <i>nos</i>: parla a nome di tutti, e Catilina resta solo. Poi, con <i>nihil ... nihil ...</i>, ripete la stessa parola all'inizio di più frasi: è un'<b>anafora</b>. Il §2 si apre con la formula famosa <i>O tempora, o mores!</i> e prosegue: <i>Senatus haec intellegit, consul videt; hic tamen vivit.</i> «Il Senato lo sa, il console lo vede; eppure costui vive.»",
+      "spiegazioni_alternative": [
+        "Domanda retorica = affermazione travestita da domanda.",
+        "Anafora = ripetizione della stessa parola a inizio di frasi."
+      ],
+      "esempio_svolto": [
+        "Riconoscere gli effetti",
+        "Tre domande di seguito creano un crescendo.",
+        "Nostra e nos: Cicerone parla a nome del Senato.",
+        "Nihil ... nihil ...: anafora."
+      ],
+      "prova": {
+        "domanda": "Quale figura è la ripetizione di «nihil» all'inizio di più frasi?",
+        "opzioni": [
+          "Chiasmo, per l'incrocio dei termini",
+          "Anafora, per la parola ripetuta in apertura",
+          "Asindeto, per l'assenza di congiunzioni",
+          "Ossimoro, per l'unione di opposti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Una stessa parola ripetuta all'inizio di frasi o di versi è un'anafora."
+      },
+      "perche": "Nelle orazioni l'ordine delle parole e la ripetizione contano quanto il significato: sono strumenti per persuadere.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase è una corretta traduzione di «Quid egeris scio»?",
+      "opzioni": [
+        "So che cosa hai fatto",
+        "So che cosa fai",
+        "Saprò che cosa avrai fatto",
+        "So che cosa ho fatto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "So che cosa hai fatto",
+      "spiegazione": "Interrogativa indiretta con il congiuntivo perfetto: il verbo è alla 2ª persona e al passato, quindi «che cosa hai fatto»."
+    },
+    {
+      "domanda": "Perché «egeris, fueris, convocaveris» sono congiuntivi?",
+      "opzioni": [
+        "Perché sono la protasi di un periodo ipotetico",
+        "Perché dipendono da un imperativo",
+        "Perché sono interrogative indirette",
+        "Perché sono finali: «affinché tu faccia»"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Perché sono interrogative indirette",
+      "spiegazione": "Una domanda indiretta in latino ha il verbo al congiuntivo."
+    },
+    {
+      "domanda": "Quale effetto ha l'uso di «nostra» e «nos» nelle prime domande?",
+      "opzioni": [
+        "Cicerone cita un detto popolare conosciuto",
+        "Cicerone parla di sé con un tono modesto",
+        "Cicerone chiede un parere ai singoli senatori",
+        "Cicerone parla per tutto il Senato e isola Catilina"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cicerone parla per tutto il Senato e isola Catilina",
+      "spiegazione": "Il plurale include tutti i presenti: Catilina appare isolato."
+    },
+    {
+      "domanda": "Quale funzione ha «nostrum» in «quem nostrum ignorare arbitraris»?",
+      "opzioni": [
+        "Ablativo di nos: «da noi»",
+        "Dativo di vantaggio: «per noi»",
+        "Genitivo partitivo di nos: «di noi»",
+        "Aggettivo possessivo che concorda con quem"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Genitivo partitivo di nos: «di noi»",
+      "spiegazione": "Quem nostrum = chi di noi: nostrum è la forma partitiva di nos."
+    },
+    {
+      "domanda": "Che cosa indica «tandem» in «Quo usque tandem»?",
+      "opzioni": [
+        "L'impazienza di chi parla: «dunque, mai»",
+        "Il luogo: «fino a quel punto»",
+        "Il tempo: «alla fine di un lungo periodo»",
+        "La causa: «poiché è così»"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'impazienza di chi parla: «dunque, mai»",
+      "spiegazione": "Tandem rafforza la domanda e dà un tono di insofferenza."
+    },
+    {
+      "domanda": "Quale verbo regge l'accusativo + infinito nella frase 3?",
+      "opzioni": [
+        "Convocaveris, congiuntivo",
+        "Ignorare, infinito",
+        "Egeris, congiuntivo",
+        "Arbitraris, deponente: «pensi»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Arbitraris, deponente: «pensi»",
+      "spiegazione": "Arbitraris è il reggente; quem nostrum ignorare è l'infinitiva."
+    },
+    {
+      "domanda": "Quante interrogative indirette ci sono in «Quid proxima nocte egeris, ubi fueris, quos convocaveris, quem nostrum ignorare arbitraris»?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Conta le parole interrogative con un congiuntivo perfetto.",
+      "spiegazione": "Sono tre: quid egeris, ubi fueris, quos convocaveris. Quem nostrum ignorare arbitraris è una domanda diretta con un'infinitiva."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l49-c1",
+      "type": "completa",
+      "lez": "z3l49",
+      "liv": "base",
+      "titolo": "Traduci: frase 1",
+      "q": "Completa la traduzione. Frase latina: <i>Quo usque tandem abutere, Catilina, patientia nostra?</i>",
+      "righe": [
+        "{{r:Fino a quando|Sino a quando|Fin quando}} {{r:dunque|mai|ancora}}, Catilina, {{r:abuserai|abusi|continuerai ad abusare}} della nostra {{r:pazienza|sopportazione|tolleranza}}?"
+      ],
+      "hint": [
+        "Quo usque: «fino a quando».",
+        "Abutere: «abuserai» o «abusi»."
+      ],
+      "svolto": [
+        "abutere: deponente, 2ª singolare.",
+        "patientia nostra: ablativo retto da abutere.",
+        "Catilina: vocativo."
+      ]
+    },
+    {
+      "id": "esla3-z3l49-p1",
+      "type": "problema",
+      "lez": "z3l49",
+      "liv": "medio",
+      "titolo": "Analisi: frase 1",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Quo usque tandem abutere, Catilina, patientia nostra?</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "In questa frase «abutere» è:",
+          "o": [
+            "infinito presente passivo: «essere abusato»",
+            "imperativo presente, 2ª singolare: un ordine",
+            "futuro, 3ª singolare: «abuserà»",
+            "indicativo presente, 2ª singolare di un deponente"
+          ],
+          "a": 3,
+          "svolto": [
+            "La forma coincide con l'imperativo, ma la frase è una domanda con quo usque: indicativo."
+          ],
+          "hint": [
+            "Che cosa vuole una domanda con quo usque?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Patientia nostra» è:",
+          "o": [
+            "ablativo, retto da abutere",
+            "nominativo, soggetto di abutere",
+            "vocativo, come Catilina",
+            "accusativo, oggetto di abutere"
+          ],
+          "a": 0,
+          "svolto": [
+            "I deponenti come abutor reggono l'ablativo."
+          ],
+          "hint": [
+            "Che caso regge abutor?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Catilina» è:",
+          "o": [
+            "ablativo: complemento di compagnia",
+            "vocativo: il verbo è alla 2ª persona",
+            "accusativo: oggetto di abutere",
+            "nominativo: soggetto di abutere in 3ª persona"
+          ],
+          "a": 1,
+          "svolto": [
+            "Abutere è alla 2ª persona: Catilina è il destinatario del discorso."
+          ],
+          "hint": [
+            "Con che persona va abutere?"
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l49-o1",
+      "type": "ordina",
+      "lez": "z3l49",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 1",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Quo usque tandem abutere, Catilina, patientia nostra?</i>",
+      "items": [
+        "Fino a quando dunque,",
+        "Catilina,",
+        "abuserai",
+        "della nostra pazienza?"
+      ],
+      "nota": "Il vocativo sta dentro la domanda."
+    },
+    {
+      "id": "esla3-z3l49-c2",
+      "type": "completa",
+      "lez": "z3l49",
+      "liv": "medio",
+      "titolo": "Traduci: frase 2",
+      "q": "Completa la traduzione. Frase latina: <i>Quem ad finem sese effrenata iactabit audacia?</i>",
+      "righe": [
+        "{{r:Fino a che punto|Fin dove|Fino a dove|Fino a quale limite}} {{r:si scatenerà|si spingerà|si getterà|imperverserà|si sfogherà}} la tua sfrenata {{r:audacia|temerarietà|temerità|sfrontatezza|insolenza}}?"
+      ],
+      "hint": [
+        "Quem ad finem: «fino a che punto».",
+        "Il soggetto è l'ultima parola."
+      ],
+      "svolto": [
+        "sese iactabit: «si scatenerà».",
+        "effrenata audacia: «sfrenata audacia»."
+      ]
+    },
+    {
+      "id": "esla3-z3l49-p2",
+      "type": "problema",
+      "lez": "z3l49",
+      "liv": "verifica",
+      "titolo": "Analisi: frase 2",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Quem ad finem sese effrenata iactabit audacia?</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Iactabit» è:",
+          "o": [
+            "perfetto indicativo, 3ª singolare: «si gettò»",
+            "futuro semplice indicativo, 3ª singolare",
+            "presente indicativo, 3ª singolare: «si getta»",
+            "congiuntivo imperfetto, 3ª singolare"
+          ],
+          "a": 1,
+          "svolto": [
+            "Tema iacta- + -bit: segno del futuro della 1ª coniugazione."
+          ],
+          "hint": [
+            "Cerca -bi- tra tema e desinenza."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Audacia» è:",
+          "o": [
+            "vocativo singolare, come Catilina",
+            "ablativo singolare, di modo: «con audacia»",
+            "accusativo plurale, oggetto di iactabit",
+            "nominativo singolare, soggetto di iactabit"
+          ],
+          "a": 3,
+          "svolto": [
+            "Il verbo è alla 3ª persona singolare e ha già l'oggetto sese: il soggetto è audacia."
+          ],
+          "hint": [
+            "Chi si scatenerà?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Effrenata» è:",
+          "o": [
+            "participio presente attivo: «sfrenando»",
+            "indicativo perfetto di effreno: «sfrenò»",
+            "participio perfetto passivo, usato come aggettivo",
+            "gerundio: «per sfrenare»"
+          ],
+          "a": 2,
+          "svolto": [
+            "Il suffisso -ata con la concordanza è del participio perfetto passivo."
+          ],
+          "hint": [
+            "Concorda con audacia?"
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l49-o2",
+      "type": "ordina",
+      "lez": "z3l49",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 2",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Quem ad finem sese effrenata iactabit audacia?</i>",
+      "items": [
+        "Fino a che punto",
+        "si scatenerà",
+        "la tua",
+        "sfrenata audacia?"
+      ],
+      "nota": "L'italiano mette il verbo prima del soggetto."
+    },
+    {
+      "id": "esla3-z3l49-c3",
+      "type": "completa",
+      "lez": "z3l49",
+      "liv": "verifica",
+      "titolo": "Traduci: frase 3",
+      "q": "Completa la traduzione. Frase latina: <i>Quid proxima nocte egeris, ubi fueris, quos convocaveris, quem nostrum ignorare arbitraris?</i>",
+      "righe": [
+        "{{r:Chi di noi|Quale di noi|Chi tra noi}} {{r:pensi|credi|ritieni}} che ignori che cosa hai {{r:fatto|compiuto}} la notte scorsa, dove sei stato, chi hai convocato?"
+      ],
+      "hint": [
+        "Arbitraris: «pensi, credi».",
+        "Quid egeris: «che cosa hai fatto».",
+        "Quem nostrum: «chi di noi»."
+      ],
+      "svolto": [
+        "arbitraris: deponente, 2ª singolare.",
+        "quem nostrum ignorare: accusativo + infinito.",
+        "egeris, fueris, convocaveris: congiuntivi perfetti."
+      ]
+    },
+    {
+      "id": "esla3-z3l49-p3",
+      "type": "problema",
+      "lez": "z3l49",
+      "liv": "verifica",
+      "titolo": "Analisi: frase 3",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Quid proxima nocte egeris, ubi fueris, quos convocaveris, quem nostrum ignorare arbitraris?</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Egeris, fueris, convocaveris» sono:",
+          "o": [
+            "indicativi perfetti, 2ª singolare: egisti, fuisti",
+            "imperfetti congiuntivi, 2ª singolare: ageres",
+            "congiuntivi perfetti, 2ª singolare: interrogative indirette",
+            "participi futuri: «che faranno»"
+          ],
+          "a": 2,
+          "svolto": [
+            "Il tema del perfetto più -eris, in una domanda indiretta, è un congiuntivo perfetto."
+          ],
+          "hint": [
+            "Che modo vuole l'interrogativa indiretta?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Quem nostrum ignorare arbitraris» è:",
+          "o": [
+            "un accusativo + infinito retto da arbitraris",
+            "una relativa con il congiuntivo",
+            "una finale con quem e il congiuntivo",
+            "un'interrogativa diretta con l'infinito storico"
+          ],
+          "a": 0,
+          "svolto": [
+            "Quem è il soggetto in accusativo di ignorare; arbitraris reggente."
+          ],
+          "hint": [
+            "Che verbo regge l'infinito?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Nostrum» è:",
+          "o": [
+            "ablativo di nos: «da noi»",
+            "aggettivo possessivo, accusativo singolare: «nostro»",
+            "genitivo singolare di noster: «del nostro»",
+            "genitivo partitivo di nos: «di noi»"
+          ],
+          "a": 3,
+          "svolto": [
+            "Quem nostrum significa «chi di noi»: nostrum è la forma partitiva di nos."
+          ],
+          "hint": [
+            "Che cosa significa «chi di noi»?"
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l49-o3",
+      "type": "ordina",
+      "lez": "z3l49",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 3",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Quid proxima nocte egeris, ubi fueris, quos convocaveris, quem nostrum ignorare arbitraris?</i>",
+      "items": [
+        "Chi di noi",
+        "pensi che ignori",
+        "che cosa hai fatto la notte scorsa,",
+        "dove sei stato, chi hai convocato?"
+      ],
+      "nota": "Il verbo reggente viene prima delle interrogative."
+    },
+    {
+      "id": "esla3-z3l49-ap",
+      "type": "aperta",
+      "lez": "z3l49",
+      "liv": "medio",
+      "titolo": "Come colpisce Cicerone",
+      "q": "Come cerca Cicerone, nelle prime parole della Prima Catilinaria, di colpire Catilina e di convincere il Senato? Cita almeno una figura retorica e una parola latina.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "Cicerone comincia con tre domande retoriche di seguito: «Quo usque tandem abutere...?». Non aspetta una risposta: vuole mostrare a tutti che la pazienza è finita e che Catilina è colpevole. Con «nostra» e «nos» parla a nome del Senato e isola Catilina. Poi ripete «nihil» all'inizio di più frasi: è un'anafora, che crea un ritmo incalzante e accumula le prove. Il pubblico capisce che i piani di Catilina sono già noti.",
+      "concetti": [
+        {
+          "k": "dom",
+          "nome": "Domande retoriche di seguito",
+          "sin": [
+            "domande retoriche",
+            "domanda retorica",
+            "interrogazion*",
+            "interrogativ*",
+            "tre domande",
+            "serie di domande",
+            "domande di seguito"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "anf",
+          "nome": "Ripetizione (anafora di nihil)",
+          "sin": [
+            "anafora",
+            "ripet*",
+            "nihil"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "nom",
+          "nome": "Parla a nome del Senato e isola Catilina",
+          "sin": [
+            "senato",
+            "nostra",
+            "nos",
+            "a nome di tutti",
+            "isola*"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "acc",
+          "nome": "Tono di accusa",
+          "sin": [
+            "accus*",
+            "attacc*",
+            "pazienza",
+            "colpevol*",
+            "piani"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini retorici e parole latine",
+          "sin": [
+            "anafora",
+            "tricolon",
+            "quo usque",
+            "tandem",
+            "abutere",
+            "nihil",
+            "nostra"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Che effetto hanno le domande?",
+        "Che cosa ripete Cicerone con nihil?",
+        "Chi sono «noi» in nostra e nos?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: figure retoriche ed effetto",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: figure retoriche e parole latine",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio dal testo latino citato e spiegato",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

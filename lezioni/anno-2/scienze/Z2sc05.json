@@ -1,0 +1,330 @@
+{
+  "id": "Z2sc05",
+  "titolo": "Dentro la cellula: scala, organuli, rapporto superficie/volume",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Perché una cellula non diventa grande come una palla da tennis? Non è una regola scritta: è geometria. Più una cellula cresce, più fatica a farsi arrivare il cibo e a liberarsi dei rifiuti.",
+    "goals": [
+      "Calcolare ingrandimento e dimensioni reali al microscopio",
+      "Spiegare perché le cellule sono piccole con il rapporto S/V",
+      "Descrivere il percorso di una proteina da produrre ed esportare",
+      "Spiegare l'origine di mitocondri e cloroplasti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le cellule misurano in <b>micrometri</b> (1 µm = 0,001 mm). Un batterio: circa 1-5 µm. Una cellula animale: 10-30 µm. Il <b>microscopio ottico</b> ingrandisce fino a circa 1000 volte e distingue dettagli di circa 0,2 µm; il <b>microscopio elettronico</b> arriva a dettagli di pochi nanometri o meno, e mostra gli organuli. <b>Ingrandimento totale = ingrandimento obiettivo × ingrandimento oculare</b>. Dimensione reale = dimensione dell'immagine ÷ ingrandimento.",
+      "spiegazioni_alternative": [
+        "Ingrandimento = obiettivo × oculare. Reale = immagine ÷ ingrandimento.",
+        "1 mm = 1000 µm."
+      ],
+      "esempio_svolto": [
+        "Obiettivo 40×, oculare 10×: 400×.",
+        "Immagine di una cellula: 2 mm. Reale: 2 mm ÷ 400 = 0,005 mm = 5 µm."
+      ],
+      "prova": {
+        "domanda": "Una cellula appare larga 3 mm con un ingrandimento totale di 600×. Quanto è larga in realtà?",
+        "opzioni": [
+          "50 µm",
+          "5 µm",
+          "1800 µm",
+          "0,5 µm"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "3 mm ÷ 600 = 0,005 mm = 5 µm."
+      },
+      "perche": "Per questo i virus, grandi circa 100 nm, non si vedono con il microscopio ottico, mentre i batteri sì.",
+      "interattivo": true
+    },
+    {
+      "testo": "Perché le cellule sono piccole? Prendi una cellula a forma di cubo di lato L. <b>Superficie</b> = 6L². <b>Volume</b> = L³. Il rapporto <b>S/V = 6/L</b>. Con L = 1 µm: S/V = 6. Con L = 10 µm: 0,6. Con L = 100 µm: 0,06. Il lato cresce 10 volte, il rapporto diminuisce di 10. Gli scambi con l'ambiente avvengono attraverso la superficie, ma il fabbisogno cresce con il volume. Una cellula grande ha poca superficie per ciò che serve a tutto il suo volume.",
+      "spiegazioni_alternative": [
+        "S/V = 6/L: diminuisce quando cresce il lato.",
+        "Più piccola, più superficie in rapporto al volume."
+      ],
+      "esempio_svolto": [
+        "L = 2 µm: S = 24 µm², V = 8 µm³, S/V = 3.",
+        "L = 20 µm: S = 2400 µm², V = 8000 µm³, S/V = 0,3."
+      ],
+      "prova": {
+        "domanda": "Una cellula cubica raddoppia il lato. Il rapporto S/V diventa…",
+        "opzioni": [
+          "il doppio",
+          "un quarto",
+          "invariato",
+          "la metà"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "S/V = 6/L: con L doppio il rapporto si dimezza."
+      },
+      "perche": "Ci sono soluzioni: cellule allungate o appiattite, membrane ripiegate (le microvilli dell'intestino) e organismi pluricellulari con molte piccole cellule invece di una enorme."
+    },
+    {
+      "testo": "Il <b>nucleo</b> contiene il DNA. Il <b>reticolo endoplasmatico rugoso</b> è coperto di <b>ribosomi</b>, che costruiscono le proteine; il <b>liscio</b> produce lipidi e disintossica. Poi le proteine finiscono nell'<b>apparato di Golgi</b>, che le modifica, le smista e le impacchetta in vescicole. Esempio: una proteina da esportare (un ormone come l'insulina). Via: ribosoma sul reticolo rugoso → vescicola → Golgi → vescicola → <b>membrana</b> → esterno (<b>esocitosi</b>). I <b>lisosomi</b> contengono enzimi che demoliscono ciò che serve smaltire.",
+      "spiegazioni_alternative": [
+        "Via della proteina: ribosoma, reticolo rugoso, Golgi, membrana.",
+        "Lisosomi: demolizione."
+      ],
+      "esempio_svolto": [
+        "Dove si costruisce la proteina? Sul ribosoma.",
+        "Dove viene smistata? Nell'apparato di Golgi."
+      ],
+      "prova": {
+        "domanda": "Quale ordine descrive la via di una proteina destinata all'esterno?",
+        "opzioni": [
+          "Golgi → reticolo rugoso → lisosoma",
+          "membrana → Golgi → reticolo liscio",
+          "mitocondrio → nucleo → membrana",
+          "reticolo rugoso → Golgi → membrana"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La proteina si forma sul reticolo rugoso, passa al Golgi e infine viene esportata."
+      },
+      "perche": "Gli organuli sono compartimenti: ognuno mantiene condizioni adatte alla sua reazione, come i reparti di una fabbrica."
+    },
+    {
+      "testo": "<b>Mitocondri</b> e <b>cloroplasti</b> hanno caratteristiche strane per organuli: una <b>doppia membrana</b>, un proprio <b>DNA circolare</b>, ribosomi simili a quelli dei batteri, e si dividono da soli. Nel 1967 la biologa <b>Lynn Margulis</b> ripropose e sviluppò la <b>teoria endosimbiontica</b>: furono batteri inglobati da un'antica cellula, che diventarono parte di essa. I mitocondri discenderebbero da batteri che usano ossigeno, i cloroplasti da cianobatteri che fanno fotosintesi. Oggi è la spiegazione scientifica accettata, sostenuta anche dalle analisi del DNA.",
+      "spiegazioni_alternative": [
+        "Mitocondri e cloroplasti: doppia membrana, DNA proprio, discendenti di batteri.",
+        "Teoria endosimbiontica: Margulis, 1967."
+      ],
+      "esempio_svolto": [
+        "Prove: DNA circolare come nei batteri, ribosomi di tipo batterico, divisione indipendente.",
+        "Per questo hanno doppia membrana: una propria, una della vescicola che li ha inglobati."
+      ],
+      "prova": {
+        "domanda": "Quale caratteristica dei mitocondri sostiene la teoria endosimbiontica?",
+        "opzioni": [
+          "contengono clorofilla",
+          "hanno un proprio DNA circolare",
+          "sono privi di membrana",
+          "producono proteine senza ribosomi"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Un DNA circolare come quello dei batteri è una traccia dell'origine batterica."
+      },
+      "perche": "L'idea non era nuova: era stata proposta all'inizio del Novecento, per esempio dal botanico russo Konstantin Mereschkowski nel 1905. Margulis la sostenne con prove di biologia cellulare e molecolare in un periodo in cui molti non la accettavano."
+    },
+    {
+      "testo": "Cellula <b>vegetale</b> e <b>animale</b>. Le piante hanno <b>parete cellulare</b> di cellulosa, <b>cloroplasti</b> e un grande <b>vacuolo centrale</b> che mantiene la pressione (turgore). Le animali hanno <b>centrioli</b> e <b>lisosomi</b> più evidenti, e possono cambiare forma. Hanno in comune: nucleo, mitocondri, reticolo, Golgi, ribosomi, membrana.",
+      "spiegazioni_alternative": [
+        "Solo le piante: parete, cloroplasti, vacuolo grande.",
+        "In comune: nucleo, mitocondri, membrana."
+      ],
+      "esempio_svolto": [
+        "Una cellula senza parete e senza cloroplasti: animale.",
+        "Una cellula con cloroplasti ha anche mitocondri."
+      ],
+      "prova": {
+        "domanda": "Quale organulo si trova sia nelle cellule vegetali sia in quelle animali?",
+        "opzioni": [
+          "cloroplasto",
+          "parete cellulare",
+          "mitocondrio",
+          "vacuolo centrale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "I mitocondri sono in tutti gli eucarioti, perché tutti respirano."
+      },
+      "perche": "Un errore frequente: «le piante non respirano perché fanno fotosintesi». Respirano giorno e notte, con mitocondri come noi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Obiettivo 40× e oculare 10×. Qual è l'ingrandimento totale?",
+      "risposta_numerica": 400,
+      "tolleranza": 1,
+      "suggerimento": "Moltiplica.",
+      "spiegazione": "40 × 10 = 400×."
+    },
+    {
+      "domanda": "Una cellula appare larga 6 mm con ingrandimento 400×. Quanto è larga in realtà? (µm)",
+      "risposta_numerica": 15,
+      "tolleranza": 0.2,
+      "suggerimento": "Prima in mm, poi converti in µm.",
+      "spiegazione": "6 ÷ 400 = 0,015 mm = 15 µm."
+    },
+    {
+      "domanda": "Una cellula cubica ha lato 5 µm. Quanto vale S/V? (S/V = 6/L, in 1/µm)",
+      "risposta_numerica": 1.2,
+      "tolleranza": 0.02,
+      "suggerimento": "Applica 6 diviso il lato.",
+      "spiegazione": "6 ÷ 5 = 1,2."
+    },
+    {
+      "domanda": "Perché una cellula molto grande è svantaggiata?",
+      "opzioni": [
+        "ha poca superficie rispetto al volume",
+        "ha troppa superficie rispetto al volume",
+        "non può contenere un nucleo sufficiente",
+        "non può produrre energia da sola"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ha poca superficie rispetto al volume",
+      "spiegazione": "Il rapporto S/V scende e gli scambi non bastano al volume."
+    },
+    {
+      "domanda": "Un organulo ha doppia membrana, DNA proprio e ribosomi simili a quelli batterici. Quale?",
+      "opzioni": [
+        "apparato di Golgi",
+        "mitocondrio",
+        "lisosoma",
+        "reticolo liscio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "mitocondrio",
+      "spiegazione": "Mitocondri e cloroplasti discendono da batteri, secondo la teoria endosimbiontica."
+    },
+    {
+      "domanda": "Quale è il primo organulo nella via di una proteina da esportare?",
+      "opzioni": [
+        "apparato di Golgi",
+        "membrana plasmatica esterna",
+        "lisosoma digestivo",
+        "ribosoma sul reticolo rugoso"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "ribosoma sul reticolo rugoso",
+      "spiegazione": "La proteina si costruisce sul ribosoma, poi passa al Golgi e all'esterno."
+    },
+    {
+      "domanda": "Quale struttura NON è presente in una cellula animale?",
+      "opzioni": [
+        "parete cellulare di cellulosa",
+        "membrana plasmatica fosfolipidica",
+        "nucleo con il DNA",
+        "mitocondri con DNA proprio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "parete cellulare di cellulosa",
+      "spiegazione": "La parete di cellulosa è tipica delle piante."
+    },
+    {
+      "domanda": "Quale strumento mostra la struttura interna di un mitocondrio?",
+      "opzioni": [
+        "microscopio ottico a 400×",
+        "lente d'ingrandimento",
+        "microscopio elettronico",
+        "occhio nudo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "microscopio elettronico",
+      "spiegazione": "Servono dettagli di pochi nanometri: li dà solo il microscopio elettronico."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-05a",
+      "type": "problema",
+      "lez": "Z2sc05",
+      "liv": "base",
+      "titolo": "Al microscopio ottico",
+      "q": "Oculare 10×, obiettivo 20×. Una cellula appare larga 4 mm.",
+      "dati": [
+        "oculare 10×",
+        "obiettivo 20×",
+        "immagine: 4 mm"
+      ],
+      "parti": [
+        {
+          "q": "Ingrandimento totale.",
+          "sol": {
+            "v": 200,
+            "tol": 1
+          },
+          "hint": [
+            "Moltiplica."
+          ],
+          "svolto": [
+            "10 · 20 = 200×."
+          ]
+        },
+        {
+          "q": "Larghezza reale in µm.",
+          "sol": {
+            "v": 20,
+            "tol": 0.5
+          },
+          "hint": [
+            "Dividi per l'ingrandimento, poi converti."
+          ],
+          "svolto": [
+            "4 mm ÷ 200 = 0,02 mm = 20 µm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-05b",
+      "type": "problema",
+      "lez": "Z2sc05",
+      "liv": "medio",
+      "titolo": "Piccole cellule, tanta superficie",
+      "q": "Una cellula cubica ha lato L. Superficie S = 6L², volume V = L³.",
+      "dati": [
+        "S = 6L²",
+        "V = L³"
+      ],
+      "parti": [
+        {
+          "q": "Rapporto S/V se L = 2 µm.",
+          "sol": {
+            "v": 3,
+            "tol": 0.05
+          },
+          "hint": [
+            "S = 24, V = 8."
+          ],
+          "svolto": [
+            "S = 24 µm², V = 8 µm³: S/V = 3."
+          ]
+        },
+        {
+          "q": "Rapporto S/V se L = 8 µm.",
+          "sol": {
+            "v": 0.75,
+            "tol": 0.02
+          },
+          "hint": [
+            "S = 384, V = 512."
+          ],
+          "svolto": [
+            "384 ÷ 512 = 0,75."
+          ]
+        },
+        {
+          "q": "Di quante volte diminuisce S/V quando il lato passa da 2 a 8 µm?",
+          "sol": {
+            "v": 4,
+            "tol": 0.05
+          },
+          "hint": [
+            "Dividi i due rapporti."
+          ],
+          "svolto": [
+            "3 ÷ 0,75 = 4. Lato ×4, rapporto ÷4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-05c",
+      "type": "ordina",
+      "lez": "Z2sc05",
+      "liv": "verifica",
+      "titolo": "La via di una proteina esportata",
+      "q": "Ordina le tappe di una proteina che deve uscire dalla cellula.",
+      "items": [
+        "Il ribosoma sul reticolo rugoso costruisce la proteina",
+        "La proteina entra nel reticolo ed è chiusa in una vescicola",
+        "La vescicola arriva all'apparato di Golgi",
+        "Nel Golgi la proteina è modificata e smistata",
+        "Una nuova vescicola parte dal Golgi",
+        "La vescicola si fonde con la membrana e rilascia la proteina fuori"
+      ],
+      "nota": "Ribosoma, reticolo rugoso, Golgi, membrana: è la via della secrezione."
+    }
+  ]
+}

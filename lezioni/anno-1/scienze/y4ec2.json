@@ -1,0 +1,178 @@
+{
+  "id": "y4ec2",
+  "titolo": "Popolazioni, cicli della materia e biomi",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Una coppia di conigli, in condizioni ideali, in pochi anni potrebbe diventare milioni. Non succede perché cibo, spazio e predatori mettono un limite. Capire come crescono le popolazioni e come la materia circola è la base per gestire un territorio.",
+    "goals": [
+      "Descrivere crescita esponenziale e logistica e calcolare la variazione di una popolazione",
+      "Descrivere i cicli del carbonio e dell'azoto e l'eutrofizzazione",
+      "Riconoscere i principali biomi a partire da temperatura e precipitazioni",
+      "Distinguere successione primaria e secondaria"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>popolazione</b> cambia per quattro fattori: <b>natalità</b> (N) e <b>immigrazione</b> (I) la fanno crescere; <b>mortalità</b> (M) ed <b>emigrazione</b> (E) la fanno diminuire: ΔN = (N + I) − (M + E). La <b>densità</b> è il numero di individui per unità di superficie. Se le risorse sono illimitate la crescita è <b>esponenziale</b>: a ogni generazione la popolazione si moltiplica per (1 + r), quindi N(t) = N₀ (1 + r)ᵗ; la curva sale sempre più ripida (curva a J). I batteri che si raddoppiano ogni 20 minuti, in 3 ore (9 raddoppi) passano da 1 a 2⁹ = 512. Ma le risorse sono limitate: l'ambiente può sostenere al massimo un certo numero di individui, la <b>capacità portante K</b>. Nella crescita <b>logistica</b> il tasso per individuo diminuisce man mano che N si avvicina a K: curva a S, con crescita massima per N = K/2. I fattori che limitano le popolazioni sono <b>densità-dipendenti</b> (competizione, predazione, malattie: agiscono di più quando la popolazione è fitta) o <b>densità-indipendenti</b> (incendi, gelate, alluvioni). Strategie: specie «r» (molti piccoli, poca cura, ambienti instabili: insetti, topi) e specie «K» (pochi piccoli con grande cura parentale, ambienti stabili: elefanti, balene).",
+      "spiegazioni_alternative": [
+        "Esponenziale: N₀(1 + r)ᵗ. Logistica: tasso per individuo che cala al crescere di N.",
+        "Crescita massima quando N = K/2."
+      ],
+      "esempio_svolto": [
+        "Quanti individui?",
+        "Popolazione di 800: nascono 96, muoiono 56, arrivano 10, partono 30. ΔN = (96 + 10) − (56 + 30) = 106 − 86 = +20. Nuova popolazione: 820."
+      ],
+      "prova": {
+        "domanda": "Nella crescita logistica il tasso di crescita per individuo diminuisce perché",
+        "opzioni": [
+          "gli individui diventano sterili per natura",
+          "il tempo rallenta",
+          "le risorse limitate aumentano la competizione",
+          "aumenta la mortalità solo per gli adulti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Man mano che N si avvicina a K ogni individuo dispone di meno risorse."
+      },
+      "perche": "Se r è alto e N è piccola, la logistica e l'esponenziale sono quasi uguali; poi si separano. La differenza mostra che i limiti ambientali contano molto quando la popolazione è numerosa.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La materia circola.</b> Gli atomi non si creano e non si perdono: passano fra <b>serbatoi</b> (atmosfera, oceani, suolo, organismi, rocce) con <b>flussi</b> misurabili. <b>Ciclo del carbonio</b>: le piante, le alghe e i cianobatteri trasformano la CO₂ in sostanza organica con la fotosintesi (6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂); la <b>respirazione</b>, la <b>decomposizione</b> e la <b>combustione</b> la riportano in atmosfera; gli oceani assorbono CO₂; con i gusci si forma calcare (CaCO₃); i combustibili fossili sono carbonio di organismi sepolti per milioni di anni. Bruciandoli si rimette in circolo in poco tempo ciò che era stato accumulato in tempi lunghi: circa 10 miliardi di tonnellate di carbonio all'anno (10 GtC), di cui oceani e vegetazione assorbono circa la metà, il resto resta in atmosfera. Un ppm di CO₂ atmosferica corrisponde a circa 2,1 GtC. <b>Ciclo dell'azoto</b>: l'azoto è il 78% dell'aria (N₂) ma piante e animali non possono usarlo direttamente. <b>Azotofissazione</b>: batteri (<i>Rhizobium</i> nei noduli delle leguminose, cianobatteri) trasformano N₂ in ammoniaca. <b>Ammonificazione</b>: i decompositori liberano ammonio da materia morta. <b>Nitrificazione</b>: batteri trasformano ammonio in nitriti e nitrati, assimilabili dalle piante. <b>Denitrificazione</b>: altri batteri riportano nitrati a N₂. I fertilizzanti sintetici (processo Haber-Bosch) hanno più che raddoppiato l'azoto reattivo che entra negli ecosistemi terrestri. L'eccesso di <b>nitrati e fosfati</b> dilavato nei fiumi e nei laghi provoca <b>eutrofizzazione</b>: crescita eccessiva di alghe, loro decomposizione che consuma ossigeno e morie di pesci. Il <b>fosforo</b>, invece, non ha una fase gassosa importante: circola da rocce a suolo e acque.",
+      "spiegazioni_alternative": [
+        "Carbonio: fotosintesi toglie CO₂, respirazione/combustione la rimettono.",
+        "Azoto: fissazione → nitrificazione → assimilazione → decomposizione → denitrificazione."
+      ],
+      "esempio_svolto": [
+        "Bilancio del carbonio",
+        "Emissioni 10 GtC/anno; oceani assorbono 3; vegetazione e suoli 3. Restano 10 − 6 = 4 GtC in atmosfera. 4 / 2,1 ≈ 1,9 ppm in più ogni anno: in 10 anni, circa 19 ppm."
+      ],
+      "prova": {
+        "domanda": "Quale processo trasforma l'azoto atmosferico in una forma utilizzabile dalle piante?",
+        "opzioni": [
+          "La fotosintesi clorofilliana",
+          "L'azotofissazione batterica",
+          "La denitrificazione",
+          "L'evaporazione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La fissazione trasforma N₂ in ammoniaca; la denitrificazione fa il contrario."
+      },
+      "perche": "Un ciclo ha serbatoi e flussi: per capirlo si fa un bilancio. Se i flussi in entrata superano quelli in uscita, il serbatoio cresce, come un conto corrente."
+    },
+    {
+      "testo": "<b>Biomi</b> sono grandi ecosistemi terrestri riconoscibili dalla vegetazione dominante, che dipende soprattutto da <b>temperatura</b> e <b>precipitazioni</b> (e dalla loro stagionalità). <b>Tundra</b>: freddo estremo, suolo ghiacciato (permafrost), muschi e licheni. <b>Taiga</b>: foreste di conifere, inverni lunghi. <b>Foresta temperata</b> (querce, faggi): estati miti, alberi che perdono le foglie. <b>Prateria</b>: poche piogge, erbe. <b>Deserto</b>: meno di 250 mm di pioggia all'anno. <b>Savana</b>: caldo, stagione secca e stagione piovosa, erbe con alberi sparsi. <b>Foresta pluviale tropicale</b>: caldo e molta pioggia tutto l'anno, la massima biodiversità del pianeta. In <b>Sardegna</b> domina la <b>macchia mediterranea</b>: estati calde e secche, inverni miti e piovosi. Le piante (leccio, lentisco, mirto, corbezzolo) hanno foglie piccole, spesse e lucide (<b>sclerofille</b>) che riducono la perdita di acqua, e molte rigenerano dopo il fuoco. Nel simulatore cerca dove cade ogni bioma. <b>Successione ecologica</b>: la comunità di un luogo cambia nel tempo fino a una condizione stabile detta <b>climax</b>. <b>Primaria</b>: parte da un substrato privo di suolo (roccia nuda, colata di lava); i primi organismi sono licheni e muschi (specie <b>pioniere</b>), che formano il suolo. <b>Secondaria</b>: parte da un suolo già esistente, dopo un incendio o un campo abbandonato; è molto più rapida (decenni, non secoli).",
+      "spiegazioni_alternative": [
+        "Più calore e più pioggia: più vegetazione. Poca acqua: deserto.",
+        "Primaria: da roccia nuda. Secondaria: da un suolo preesistente."
+      ],
+      "esempio_svolto": [
+        "Scegli il bioma",
+        "T media 26 °C e 600 mm di pioggia all'anno con stagione secca lunga: caldo con piogge moderate, savana."
+      ],
+      "prova": {
+        "domanda": "Un campo agricolo abbandonato che in pochi decenni si ricopre di arbusti e poi di bosco è un esempio di",
+        "opzioni": [
+          "successione primaria",
+          "climax",
+          "fissazione dell'azoto",
+          "successione secondaria"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il suolo esisteva già: la successione è più rapida della primaria."
+      },
+      "perche": "La stessa pioggia può dare un bosco o un deserto a seconda della temperatura e di come è distribuita nell'anno. Per questo i biomi si leggono con almeno due dati.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una coltura di batteri raddoppia ogni 20 minuti. Partendo da 1 cellula, quante cellule ci sono dopo 3 ore, senza limiti di risorse?",
+      "risposta_numerica": 512,
+      "tolleranza": 0,
+      "suggerimento": "In 3 ore ci sono 9 periodi di 20 minuti.",
+      "spiegazione": "2⁹ = 512."
+    },
+    {
+      "domanda": "Una popolazione di 800 individui in un anno ha 96 nascite, 56 morti, 10 immigrati e 30 emigrati. Quanti individui ci sono alla fine dell'anno?",
+      "risposta_numerica": 820,
+      "tolleranza": 0,
+      "suggerimento": "ΔN = (nascite + immigrati) − (morti + emigrati).",
+      "spiegazione": "ΔN = 106 − 86 = +20; 800 + 20 = 820."
+    },
+    {
+      "domanda": "In un ecosistema la capacità portante per una specie è K = 1000 individui. Per quale numero di individui la crescita logistica è massima?",
+      "risposta_numerica": 500,
+      "tolleranza": 0,
+      "suggerimento": "Si ha il massimo quando la popolazione è a metà di K.",
+      "spiegazione": "Nella logistica la crescita è massima per N = K/2 = 500."
+    },
+    {
+      "domanda": "Le emissioni di carbonio sono 10 GtC/anno; gli oceani ne assorbono 3 e vegetazione e suoli altri 3. Se 1 ppm di CO₂ corrisponde a 2,1 GtC, di quanti ppm aumenta la CO₂ atmosferica in un anno?",
+      "risposta_numerica": 1.9,
+      "tolleranza": 0.05,
+      "suggerimento": "Prima il carbonio che resta in atmosfera, poi dividi per 2,1.",
+      "spiegazione": "10 − 6 = 4 GtC; 4 / 2,1 ≈ 1,9 ppm."
+    },
+    {
+      "domanda": "Un lago riceve molti nitrati e fosfati da campi concimati. La sequenza che porta alla moria di pesci è",
+      "opzioni": [
+        "più nutrienti, meno alghe, più ossigeno",
+        "meno nutrienti, più pesci, più alghe",
+        "più nutrienti, alghe, consumo di ossigeno",
+        "più ossigeno, più alghe, meno decompositori"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "più nutrienti, alghe, consumo di ossigeno",
+      "spiegazione": "È l'eutrofizzazione: le alghe in eccesso muoiono e i batteri che le decompongono consumano l'ossigeno disciolto."
+    },
+    {
+      "domanda": "Le foglie piccole, spesse e lucide del leccio sono un adattamento a",
+      "opzioni": [
+        "estati calde e secche",
+        "inverni con molta neve",
+        "scarsa luce nel sottobosco",
+        "terreni molto acquitrinosi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "estati calde e secche",
+      "spiegazione": "Riducono la perdita d'acqua per traspirazione: tipico della macchia mediterranea."
+    },
+    {
+      "domanda": "Un luogo ha temperatura media annua di 25 °C e 3000 mm di pioggia all'anno, ben distribuiti. Il bioma più probabile è",
+      "opzioni": [
+        "la taiga di conifere",
+        "la savana con stagione secca",
+        "la tundra con permafrost",
+        "la foresta pluviale tropicale"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la foresta pluviale tropicale",
+      "spiegazione": "Molto caldo e molta acqua tutto l'anno: foresta pluviale tropicale."
+    },
+    {
+      "domanda": "Un fattore che limita una popolazione solo quando essa è molto numerosa, come la diffusione di una malattia, è",
+      "opzioni": [
+        "densità-indipendente",
+        "densità-dipendente",
+        "abiotico per definizione",
+        "un fattore produttore"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "densità-dipendente",
+      "spiegazione": "Le malattie si diffondono meglio se gli individui sono fitti."
+    },
+    {
+      "domanda": "Una colata di lava si raffredda formando roccia nuda. Il primo passo della successione è",
+      "opzioni": [
+        "la crescita di una foresta di querce",
+        "l'arrivo di licheni e muschi",
+        "l'arrivo dei grandi erbivori",
+        "la formazione di un climax"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "l'arrivo di licheni e muschi",
+      "spiegazione": "Su roccia nuda iniziano le specie pioniere, che producono suolo; il climax è la fine del processo."
+    }
+  ]
+}

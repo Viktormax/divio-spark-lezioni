@@ -1,0 +1,139 @@
+{
+  "id": "tp1",
+  "titolo": "Versi, strofe, rime e suoni",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "La poesia si riconosce a colpo d'occhio: righe corte, andare a capo. Ma ciò che la distingue davvero è il suono: ritmo, rime, ripetizioni.",
+    "goals": [
+      "Distinguere verso, strofa e rima",
+      "Riconoscere i tipi di rima",
+      "Contare le sillabe di un verso",
+      "Riconoscere allitterazione e onomatopea"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un componimento poetico è fatto di <b>versi</b> (ogni \"riga\"), raggruppati in <b>strofe</b>. La <b>rima</b> è l'uguaglianza di suono dalla vocale accentata in poi (amore / cuore). Schemi: <b>baciata</b> AABB, <b>alternata</b> ABAB, <b>incrociata</b> ABBA, <b>incatenata</b> ABA BCB. Rima <b>perfetta</b> se uguale in tutti i suoni, <b>assonanza</b> se coincidono solo le vocali (cuore / sole), <b>consonanza</b> se coincidono solo le consonanti (sale / sole). Si sceglie la lettera per ogni suono finale e si legge lo schema.",
+      "spiegazioni_alternative": [
+        "Per trovare la rima guarda gli ultimi suoni dopo l'accento: \"ma-re / a-ma-re\" rimano? Sì: -are.",
+        "Dai a ogni suono finale una lettera: A, B, C... e scrivi lo schema."
+      ],
+      "esempio_svolto": [
+        "Quattro versi finali: casa / vento / rasa / lento",
+        "Schema <b>ABAB</b> (alternata): casa-rasa, vento-lento."
+      ],
+      "prova": {
+        "domanda": "Lo schema AABB è…",
+        "opzioni": [
+          "baciato",
+          "alternato",
+          "incrociato",
+          "incatenato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le rime sono vicine a coppie."
+      },
+      "perche": "La rima crea un'attesa sonora e lega i versi: è un modo di fissare la memoria (per questo le filastrocche si ricordano). Non è obbligatoria: molta poesia moderna è senza rime, in \"versi liberi\"."
+    },
+    {
+      "testo": "<b>Il verso e le sillabe</b>. I versi si classificano dal numero di sillabe: <b>quinario</b> (5), <b>senario</b> (6), <b>settenario</b> (7), <b>ottonario</b> (8), <b>novenario</b> (9), <b>decasillabo</b> (10), <b>endecasillabo</b> (11, il verso più nobile dell'italiano: Dante, Petrarca, Leopardi). Si contano le sillabe <b>metriche</b>, non quelle grammaticali. Regola pratica: si conta fino all'ultima sillaba accentata e si aggiunge 1.",
+      "spiegazioni_alternative": [
+        "Prova battendo le mani sulle sillabe. L'endecasillabo ha di solito un accento sulla sesta o quarta sillaba e uno sulla decima."
+      ],
+      "esempio_svolto": [
+        "\"Nel mezzo del cammin di nostra vita\" è un endecasillabo: Nel-mez-zo-del-cam-min-di-no-stra-vi-ta = <b>11 sillabe</b>."
+      ],
+      "prova": {
+        "domanda": "Un verso di 7 sillabe si chiama…",
+        "opzioni": [
+          "settenario",
+          "senario",
+          "ottonario",
+          "decasillabo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sette."
+      },
+      "perche": "Le sillabe sono la \"misura\" del ritmo. L'ultima accentata più 1 serve perché in italiano le parole sdrucciole (accento sulla terzultima) si accorciano, quelle tronche si allungano, per arrivare allo stesso numero."
+    },
+    {
+      "testo": "<b>Figure del suono</b>. <b>Allitterazione</b>: ripetizione di un suono o di una lettera (\"Sul ponte di Bassano\", \"su per le scale sale\"). <b>Onomatopea</b>: parola che imita un suono (<b>din don</b>, <b>tic tac</b>, <b>sibilare</b>, <b>gorgoglio</b>). <b>Anafora</b>: ripetizione della stessa parola all'inizio di versi o frasi. <b>Enjambement</b>: la frase continua oltre la fine del verso, creando una pausa e dando risalto alle parole. Il suono comunica sensazioni: la <b>s</b> suggerisce silenzio, la <b>r</b> forza o rombo.",
+      "spiegazioni_alternative": [
+        "Allitterazione = stessi suoni. Onomatopea = imitazione di un rumore. Anafora = stessa parola all'inizio."
+      ],
+      "esempio_svolto": [
+        "\"Il tuono rombò: boom, boom, nella valle\" → onomatopea (boom) e allitterazione (r, m)."
+      ],
+      "prova": {
+        "domanda": "\"Tic tac, tic tac\" è…",
+        "opzioni": [
+          "un'onomatopea",
+          "un'anafora",
+          "un enjambement",
+          "una similitudine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Imita il rumore dell'orologio."
+      },
+      "perche": "In poesia suono e significato sono un'unità: una ripetizione di \"s\" può farti sentire il fruscio del vento. Riconoscere le figure serve a capire come il testo agisce su di te."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Rime: fiore / mare / amore / amare: schema",
+      "opzioni": [
+        "ABAB",
+        "AABB",
+        "ABBA",
+        "ABCB"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ABAB",
+      "spiegazione": "fiore-amore (-ore) e mare-amare (-are) si alternano: ABAB."
+    },
+    {
+      "domanda": "Verso di 11 sillabe:",
+      "opzioni": [
+        "endecasillabo",
+        "decasillabo",
+        "novenario",
+        "dodecasillabo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "endecasillabo",
+      "spiegazione": "Undici."
+    },
+    {
+      "domanda": "\"Su per le scale sale\" contiene…",
+      "opzioni": [
+        "allitterazione",
+        "anafora",
+        "rima baciata",
+        "similitudine"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "allitterazione",
+      "spiegazione": "Ripete s."
+    },
+    {
+      "domanda": "Quante sillabe ha \"pomodoro\" (po-mo-do-ro)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Conta.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "L'enjambement è…",
+      "opzioni": [
+        "la frase che continua nel verso seguente",
+        "la rima fra due versi consecutivi",
+        "la ripetizione di una parola all'inizio dei versi",
+        "un suono che imita un rumore (onomatopea)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la frase che continua nel verso seguente",
+      "spiegazione": "Spezza il verso."
+    }
+  ]
+}

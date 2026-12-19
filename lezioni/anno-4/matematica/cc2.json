@@ -1,0 +1,122 @@
+{
+  "id": "cc2",
+  "titolo": "Disposizioni",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "In una gara con 8 atleti, in quanti modi si assegnano oro, argento e bronzo? L'ordine conta: oro a Luca e argento a Marco è diverso da oro a Marco e argento a Luca. Sono le disposizioni.",
+    "goals": [
+      "Distinguere disposizioni semplici e con ripetizione",
+      "Usare D(n, k) = n!/(n − k)!",
+      "Riconoscere quando conta l'ordine"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Disposizioni semplici</b> D(n, k): scegli k elementi tra n distinti, <b>l'ordine conta</b>, nessuna ripetizione. <b>D(n, k) = n · (n − 1) · … · (n − k + 1) = n!/(n − k)!</b>. Un podio con 8 atleti: 8 · 7 · 6 = 336.",
+      "spiegazioni_alternative": [
+        "Hai 8 atleti e il podio ha 3 posti: 8 scelte per l'oro, 7 per l'argento, 6 per il bronzo. L'ordine conta (oro è diverso da bronzo) e nessuno può vincere due medaglie: 8·7·6 = 336."
+      ],
+      "esempio_svolto": [
+        "Quante parole di 3 lettere distinte con 5 lettere?",
+        "D(5, 3) = 5 · 4 · 3 = <b>60</b>."
+      ],
+      "prova": {
+        "domanda": "D(6, 2) = ?",
+        "opzioni": [
+          "30",
+          "12",
+          "15",
+          "36"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6 · 5 = 30."
+      },
+      "perche": "Primo posto: n scelte. Secondo: n − 1, perché uno è già preso. Continui per k posti: il prodotto ti dà il totale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Disposizioni con ripetizione</b>: gli elementi possono ripetersi, l'ordine conta: <b>nᵏ</b>. Un PIN di 4 cifre: 10⁴ = 10 000. Attiva la ripetizione e confronta.",
+      "spiegazioni_alternative": [
+        "Se puoi riusare lo stesso elemento, ogni posto ha sempre n scelte. In un PIN di 4 cifre ogni cifra ha 10 possibilità: 10·10·10·10 = 10⁴."
+      ],
+      "esempio_svolto": [
+        "Sequenze di 3 lanci di una moneta (testa/croce)",
+        "Ogni lancio ha 2 esiti, per 3 lanci: 2³ = <b>8</b>."
+      ],
+      "prova": {
+        "domanda": "PIN di 3 cifre (da 0 a 9). Quanti?",
+        "opzioni": [
+          "1000",
+          "720",
+          "30",
+          "100"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10³ = 1000."
+      },
+      "perche": "Ogni posto ha sempre n scelte, perché puoi riusare gli elementi: n · n · … · n, k volte.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come capire se conta l'ordine? Chiediti: <b>scambiare due elementi cambia il risultato?</b> Se sì (podio, password, numero di telefono) sono disposizioni. Se no (squadra, mano di carte) sono combinazioni, nella prossima lezione.",
+      "spiegazioni_alternative": [
+        "La password \"ABC\" è diversa da \"CBA\": ordine importante. La squadra {Anna, Luca} è uguale a {Luca, Anna}: ordine irrilevante."
+      ],
+      "prova": {
+        "domanda": "Scegliere un presidente e un vicepresidente tra 6 persone: conta l'ordine?",
+        "opzioni": [
+          "Sì: disposizioni, 6 · 5 = 30",
+          "No: sono 15",
+          "Sì: sono 36",
+          "No: sono 6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Presidente e vice sono ruoli diversi."
+      },
+      "perche": "L'ordine conta quando i posti hanno ruoli diversi (1°, 2°, 3°). Non conta quando interessa solo \"chi c'è\"."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "D(5, 2) = ?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "5 · 4.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Password di 3 cifre (0-9) con ripetizione: quante?",
+      "risposta_numerica": 1000,
+      "tolleranza": 0.01,
+      "suggerimento": "10³.",
+      "spiegazione": "1000."
+    },
+    {
+      "domanda": "Podio con 10 atleti: quanti podi possibili?",
+      "risposta_numerica": 720,
+      "tolleranza": 0.01,
+      "suggerimento": "10 · 9 · 8.",
+      "spiegazione": "720."
+    },
+    {
+      "domanda": "Quale caso NON dipende dall'ordine?",
+      "opzioni": [
+        "Scegliere 3 amici per una gita",
+        "Digitare un PIN di quattro cifre",
+        "Assegnare i posti sul podio",
+        "Comporre una targa di automobile"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Scegliere 3 amici per una gita",
+      "spiegazione": "Conta solo chi viene."
+    },
+    {
+      "domanda": "D(7, 3) = ?",
+      "risposta_numerica": 210,
+      "tolleranza": 0.01,
+      "suggerimento": "7 · 6 · 5.",
+      "spiegazione": "210."
+    }
+  ]
+}

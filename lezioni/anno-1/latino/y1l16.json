@@ -1,0 +1,174 @@
+{
+  "id": "y1l16",
+  "titolo": "Versione guidata: Orazio Coclite",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un brano di cinque frasi, adattato dalla tradizione che Tito Livio racconta nel secondo libro della sua storia. Lo traduci una frase alla volta, con il metodo e un aiuto lessicale che puoi accendere solo quando serve.",
+    "goals": [
+      "Tradurre un breve testo continuo, frase per frase",
+      "Gestire forme ambigue come defendit",
+      "Riconoscere il predicativo del soggetto (solus) e il riflessivo (se)",
+      "Rileggere l'insieme e controllare tempi e ruoli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il testo (adattamento semplificato della tradizione di Livio, II, 10; i fatti sono ambientati nel 508 a.C., all'inizio della Repubblica). <b>1. Porsenna, rex Etruscorum, Romam oppugnavit. 2. Horatius Cocles solus pontem defendit. 3. Interea Romani pontem post eum deleverunt. 4. Horatius se in Tiberim iecit et ad ripam natavit. 5. Romani eum laudaverunt et ei statuam dederunt.</b> Prima di tradurre, leggi tutto il brano e annota i verbi: sono tutti al <b>perfetto</b>, perché è un racconto di fatti conclusi. Comincia dalla frase 1: <i>Porsenna</i> è soggetto; <i>rex Etruscorum</i> è <b>apposizione</b> di Porsenna (stesso caso, spiega il nome, si può togliere); <i>Romam</i> è accusativo di <i>Roma</i>, oggetto; <i>oppugnavit</i> è perfetto di oppugno (oppugnavi), «assalì». Per la frase 2, <i>solus</i> è nominativo singolare maschile e concorda con <i>Horatius</i>: è un <b>predicativo del soggetto</b> («da solo»); <i>defendit</i> è <b>perfetto</b> di defendo, ma la forma è identica al presente: nel racconto passato è perfetto.",
+      "approfondimento": "Una nota sul testo: nella versione di Livio Orazio difende il ponte con altri due compagni, che poi si ritirano, e solo alla fine resta da solo. Qui il testo è semplificato: <i>solus</i> riassume l'ultima fase. L'adattamento è utile come esercizio, non come fonte storica. La tradizione tra storia e leggenda è discussa dagli storici.",
+      "spiegazioni_alternative": [
+        "Leggi tutto il brano. Poi verbi → soggetti → oggetti → complementi, frase per frase.",
+        "defendit = presente o perfetto: decide il contesto."
+      ],
+      "esempio_svolto": [
+        "Tradurre la frase 2",
+        "Verbo: defendit (perfetto, per contesto). Soggetto: Horatius Cocles.",
+        "solus: predicativo del soggetto («da solo»). pontem: oggetto.",
+        "Traduzione: «Orazio Coclite difese il ponte da solo.»"
+      ],
+      "prova": {
+        "domanda": "Il verbo «defendit» nella frase 2 è:",
+        "opzioni": [
+          "Imperfetto: indica un'azione ripetuta",
+          "Presente: -it è la desinenza del presente, come in regit",
+          "Futuro: la 3ª coniugazione ha -it",
+          "Perfetto: il contesto è un racconto al passato"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "defendo, defendis, defendi: il presente 3ª singolare e il perfetto 3ª singolare sono entrambi defendit. Il racconto è al perfetto (oppugnavit, deleverunt...)."
+      },
+      "perche": "Leggere prima tutto il brano fa capire il tempo del racconto e le persone coinvolte. Così, quando incontri una forma ambigua come <i>defendit</i>, il contesto decide: tutti gli altri verbi sono perfetti, quindi anche questo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Frase 3: <b>Interea Romani pontem post eum deleverunt.</b> <i>Interea</i> è un avverbio («intanto»); <i>Romani</i> soggetto; <i>pontem</i> oggetto; <i>post eum</i> è <b>post + accusativo</b>, «dietro di lui, alle sue spalle» (<i>eum</i> è accusativo di <i>is</i>); <i>deleverunt</i> perfetto di deleo (delevi), «distrussero». Frase 4: <b>Horatius se in Tiberim iecit et ad ripam natavit.</b> <i>se</i> è il <b>riflessivo</b> accusativo, riferito al soggetto Horatius; <i>in Tiberim</i> è <b>in + accusativo</b> (moto a luogo; <i>Tiberim</i> è accusativo singolare di Tiberis, -is); <i>iecit</i> è perfetto di iacio (ieci), 3ª singolare; <i>et</i> coordina; <i>ad ripam</i> è moto a luogo; <i>natavit</i> è perfetto di nato (natavi). Traduzione: «Orazio si gettò nel Tevere e raggiunse la riva a nuoto.» Nota che <i>iecit</i> ha l'allungamento della vocale (iacio → ieci) e che <i>se iecit</i> vuol dire «si gettò»: il riflessivo dà il senso dell'italiano.",
+      "approfondimento": "L'italiano preferisce «raggiunse la riva a nuoto» a «nuotò verso la riva»: è una scelta di traduzione che non cambia le funzioni (<i>ad ripam</i> resta moto a luogo). Una buona versione non è letterale, ma rispetta soggetti, oggetti, tempi e complementi.",
+      "spiegazioni_alternative": [
+        "se iecit = si gettò. in Tiberim = nel Tevere. ad ripam natavit = nuotò verso la riva.",
+        "post + accusativo = dietro, dopo."
+      ],
+      "esempio_svolto": [
+        "Tradurre la frase 3",
+        "Verbo: deleverunt, perfetto di deleo (delevi), «distrussero». Soggetto: Romani.",
+        "Oggetto: pontem. post eum = «alle sue spalle» (riferito a Orazio).",
+        "Traduzione: «Intanto i Romani distrussero il ponte alle sue spalle.»"
+      ],
+      "prova": {
+        "domanda": "In «Horatius se in Tiberim iecit» la parola «se» è:",
+        "opzioni": [
+          "Accusativo riflessivo: oggetto riferito a Horatius",
+          "Nominativo plurale: soggetto di iecit e natavit",
+          "Dativo riflessivo: complemento di termine di iecit",
+          "Congiunzione ipotetica: «se» di una condizione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "se è il riflessivo di 3ª persona: Orazio gettò se stesso, cioè «si gettò». Non è la congiunzione italiana «se»."
+      },
+      "perche": "Questa frase mette insieme tre punti di grammatica: un perfetto con allungamento (iecit), un riflessivo (se) e due complementi di moto con l'accusativo. Se uno non lo conosci, torna alla lezione corrispondente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Frase 5: <b>Romani eum laudaverunt et ei statuam dederunt.</b> <i>Romani</i> soggetto di entrambi i verbi; <i>eum</i> accusativo singolare di <i>is</i>: oggetto di <i>laudaverunt</i>, «lo»; <i>ei</i> è <b>dativo singolare</b> di is: complemento di termine di <i>dederunt</i>, «gli»; <i>statuam</i> accusativo singolare di statua, -ae: oggetto di dederunt; <i>dederunt</i> è perfetto di do (dedi, raddoppiamento). Traduzione: «I Romani lo lodarono e gli diedero una statua.» Ora la <b>rilettura globale</b>: «Porsenna, re degli Etruschi, assalì Roma. Orazio Coclite difese il ponte da solo. Intanto i Romani distrussero il ponte alle sue spalle. Orazio si gettò nel Tevere e raggiunse la riva a nuoto. I Romani lo lodarono e gli diedero una statua.» Controlla: tutti i verbi sono al passato remoto; i soggetti sono chiari; i riferimenti (lo, gli, alle sue spalle) tornano sempre a Orazio. Il testo ha senso.",
+      "approfondimento": "Nei testi delle versioni, i pronomi di terza persona (<i>is</i>) rimandano quasi sempre al nome nominato prima: <i>eum</i> (Orazio), <i>ei</i> (Orazio). Se il riferimento è ambiguo, spesso il maschile singolare vuol dire l'ultimo soggetto maschile singolare già nominato.",
+      "spiegazioni_alternative": [
+        "Rilettura: tempi, soggetti, riferimenti dei pronomi, senso complessivo.",
+        "ei = dativo singolare «gli» (se il verbo ha già soggetto), oppure nominativo plurale «essi»."
+      ],
+      "esempio_svolto": [
+        "Tradurre tutto il brano",
+        "1. Porsenna, re degli Etruschi, assalì Roma. 2. Orazio Coclite difese il ponte da solo.",
+        "3. Intanto i Romani distrussero il ponte alle sue spalle. 4. Orazio si gettò nel Tevere e raggiunse la riva a nuoto.",
+        "5. I Romani lo lodarono e gli diedero una statua."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Romani eum laudaverunt et ei statuam dederunt»?",
+        "opzioni": [
+          "Lo lodarono i Romani e diedero loro una statua",
+          "I Romani lo lodarono e gli diedero una statua",
+          "I Romani lo lodano e gli danno una statua",
+          "Egli lodò i Romani e diede loro una statua"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "eum è oggetto, ei è dativo singolare, dederunt è perfetto di do. Le altre scambiano i ruoli (loro) o usano il presente."
+      },
+      "perche": "La rilettura finale è un controllo che si può fare su qualsiasi versione. Se un pronome non ha un riferimento chiaro, hai sbagliato un caso. Se due soggetti sembrano scambiati, hai confuso nominativo e accusativo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il verbo «defendit» nella frase 2 è presente o perfetto, e perché?",
+      "opzioni": [
+        "Futuro: la 3ª coniugazione forma il futuro con -it",
+        "Presente: -it è la desinenza del presente, come in regit",
+        "Perfetto: il brano è al passato e la forma coincide col presente",
+        "Perfetto: perché -it è la desinenza dell'imperfetto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Perfetto: il brano è al passato e la forma coincide col presente",
+      "spiegazione": "Nella 3ª coniugazione con tema in -d il presente e il perfetto 3ª singolare coincidono (defendit). Il contesto narrativo decide."
+    },
+    {
+      "domanda": "Che funzione ha «solus» in «Horatius Cocles solus pontem defendit»?",
+      "opzioni": [
+        "Attributo di pontem",
+        "Complemento oggetto",
+        "Parte nominale del predicato",
+        "Predicativo del soggetto: «da solo»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Predicativo del soggetto: «da solo»",
+      "spiegazione": "solus è nominativo singolare maschile e concorda con Horatius; il verbo non è sum, quindi è predicativo del soggetto («da solo»)."
+    },
+    {
+      "domanda": "Traduci «Interea Romani pontem post eum deleverunt».",
+      "opzioni": [
+        "Intanto i Romani distrussero il ponte alle sue spalle",
+        "Dopo di lui i Romani distruggeranno il ponte",
+        "Intanto il ponte distrusse i Romani dietro di lui",
+        "Intanto i Romani distruggono il suo ponte"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Intanto i Romani distrussero il ponte alle sue spalle",
+      "spiegazione": "post eum = «dietro di lui, alle sue spalle» (post + accusativo); deleverunt è perfetto; Romani è soggetto, pontem oggetto."
+    },
+    {
+      "domanda": "Perché «ei» in «ei statuam dederunt» non è un nominativo plurale?",
+      "opzioni": [
+        "Perché ei è una forma sempre e soltanto singolare",
+        "Il soggetto è già Romani: ei è un dativo singolare",
+        "Perché statuam richiede un nominativo plurale",
+        "Perché ei è un ablativo singolare di is"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il soggetto è già Romani: ei è un dativo singolare",
+      "spiegazione": "Ei è omografo: dativo singolare e nominativo plurale. Il soggetto è Romani (nominativo plurale), quindi ei è il dativo del termine."
+    },
+    {
+      "domanda": "Quanti perfetti ci sono nelle cinque frasi del brano? (oppugnavit, defendit, deleverunt, iecit, natavit, laudaverunt, dederunt)",
+      "risposta_numerica": 7,
+      "tolleranza": 0,
+      "suggerimento": "Conta tutti i verbi di modo finito: sono tutti al perfetto.",
+      "spiegazione": "Sette perfetti: oppugnavit, defendit, deleverunt, iecit, natavit, laudaverunt, dederunt."
+    },
+    {
+      "domanda": "Quante parole all'accusativo (con o senza preposizione) ci sono nelle frasi 1, 2 e 3? (Considera eum in «post eum».)",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Romam, pontem, pontem, eum.",
+      "spiegazione": "Romam (1), pontem (2), pontem (3) e eum (dopo post, 3): 4 accusativi."
+    },
+    {
+      "domanda": "Quale traduzione della frase 4 è corretta: «Horatius se in Tiberim iecit et ad ripam natavit»?",
+      "opzioni": [
+        "Orazio si getta nel Tevere e nuota alla riva",
+        "Orazio gettò il Tevere nella riva e nuotò",
+        "Orazio si gettò nel Tevere e raggiunse la riva a nuoto",
+        "Il Tevere gettò Orazio sulla riva a nuoto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Orazio si gettò nel Tevere e raggiunse la riva a nuoto",
+      "spiegazione": "se iecit = «si gettò»; in Tiberim e ad ripam sono moti a luogo. Le altre sbagliano i ruoli o usano il presente."
+    }
+  ]
+}

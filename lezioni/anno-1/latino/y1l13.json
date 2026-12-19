@@ -1,0 +1,162 @@
+{
+  "id": "y1l13",
+  "titolo": "Altri complementi (1): argomento, materia, qualità, origine, età",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Hai già incontrato luogo, mezzo, compagnia, modo, causa, agente, tempo, termine e specificazione. Altri complementi usano gli stessi casi e le stesse preposizioni con significati diversi: la parola chiave è sempre quella da cui dipendono.",
+    "goals": [
+      "Riconoscere argomento (de), materia (ex), origine e provenienza",
+      "Distinguere qualità (nome) da modo (verbo)",
+      "Tradurre «si chiama» con nomen est e l'età con annos natus",
+      "Usare l'ablativo di limitazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Argomento</b>: <b>de + ablativo</b>, risponde a «su che cosa?». <i>Cicero de amicitia librum scripsit</i>: «Cicerone scrisse un libro sull'amicizia.» Attenzione: <i>de</i> vuol dire anche «da» (moto da luogo: <i>de monte descendit</i>, «scende dal monte»); decide il verbo e il nome. <b>Materia</b>: <b>ex + ablativo</b> oppure ablativo semplice, risponde a «di che cosa?». <i>Statua ex auro facta est</i>: «La statua fu fatta d'oro.» <b>Qualità</b>: <b>ablativo</b> o <b>genitivo</b> di un nome accompagnato da un aggettivo, riferiti a un nome: <i>vir magna virtute</i> o <i>vir magnae virtutis</i>, «un uomo di grande coraggio». Il nome in ablativo o genitivo senza aggettivo non indica la qualità: l'<b>aggettivo è obbligatorio</b>. Il complemento di <b>modo</b> ha la stessa forma ma dipende da un verbo: <i>magna virtute pugnavit</i>, «combatté con grande coraggio». Regola pratica: se l'espressione si riferisce a un <b>nome</b> è qualità; se si riferisce a un <b>verbo</b> è modo.",
+      "approfondimento": "La stessa preposizione ha valori diversi anche in italiano: «da» è agente, provenienza, causa. Imparare l'abitudine di chiedersi «da che cosa dipende questo complemento?» vale più di una lista di funzioni. Il titolo <i>De bello Gallico</i> di Cesare significa «Sulla guerra gallica»: de + ablativo, argomento.",
+      "spiegazioni_alternative": [
+        "de + abl. = argomento (su). ex + abl. = materia (di).",
+        "Qualità = abl. o gen. + aggettivo, dipende da un nome. Modo = abl. + aggettivo, dipende da un verbo."
+      ],
+      "esempio_svolto": [
+        "Distinguere due frasi con magna virtute",
+        "<i>Vir magna virtute fuit.</i> magna virtute dipende da <i>vir</i>: qualità. «Fu un uomo di grande coraggio.»",
+        "<i>Magna virtute pugnavit.</i> magna virtute dipende da <i>pugnavit</i>: modo. «Combatté con grande coraggio.»",
+        "Stessa espressione, due funzioni: cambia la parola da cui dipende."
+      ],
+      "prova": {
+        "domanda": "In «Cicero de amicitia scripsit» che funzione ha «de amicitia»?",
+        "opzioni": [
+          "Argomento: «sull'amicizia»",
+          "Provenienza: «dall'amicizia»",
+          "Specificazione: «dell'amicizia»",
+          "Materia: «d'amicizia»"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "de + ablativo con un verbo di dire o scrivere indica l'argomento. La provenienza richiederebbe un verbo di moto, la materia un nome concreto."
+      },
+      "perche": "Latino e italiano usano preposizioni diverse per le stesse relazioni. L'italiano dice «su» per l'argomento, «di» per la materia; il latino usa de ed ex con l'ablativo. Quando una preposizione ha più valori (de = su, da), il verbo e il nome sono la guida.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Denominazione</b>: si esprime con <b>nomen est</b> + dativo di possesso + nome in <b>nominativo</b> (o dativo): <b>Puero nomen est Marcus</b>, «Il ragazzo si chiama Marco» (alla lettera «al ragazzo è nome Marco»). Soggetto della frase è <i>nomen</i>; <i>puero</i> è dativo di possesso; <i>Marcus</i> è in apposizione a <i>nomen</i>. Si trova anche <i>nomen Marco est</i> (con dativo). <b>Origine</b> e <b>provenienza</b>: l'origine di una persona si esprime con il participio <b>natus</b> («nato») e l'ablativo, spesso con <b>ex</b>: <i>natus ex nobili familia</i>, «nato da una nobile famiglia»; la provenienza è un moto da luogo con <b>ab, ex, de</b>: <i>ex Gallia venit</i> («viene dalla Gallia»). La <b>stirpe</b> si dice con ablativo senza preposizione: <i>nobili genere natus</i> («di nobile stirpe»). Per le <b>città</b> vale la regola del moto da luogo senza preposizione (<i>Roma venit</i>, «viene da Roma»; <i>domo</i>).",
+      "approfondimento": "Nei testi si trova anche il verbo <i>appello</i> («chiamo») e <i>vocor</i> («sono chiamato»): <i>Roma appellata est</i>. Con questi verbi il nome è un predicativo dell'oggetto o del soggetto (lo vedrai nella lezione successiva). La costruzione <i>nomen est</i> è quella standard per i nomi propri.",
+      "spiegazioni_alternative": [
+        "Denominazione: mihi nomen est Marcus = mi chiamo Marco (dativo di possesso).",
+        "Origine: natus + ablativo (ex). Provenienza: ab / ex / de + ablativo."
+      ],
+      "esempio_svolto": [
+        "Tradurre Urbi nomen est Roma",
+        "urbi: dativo singolare di urbs, «alla città» (dativo di possesso). nomen: soggetto. Roma: nominativo (il nome).",
+        "Letteralmente: «alla città è nome Roma».",
+        "Traduzione: «La città si chiama Roma.»"
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Puero nomen est Marcus»?",
+        "opzioni": [
+          "Il ragazzo chiama Marco",
+          "Il ragazzo si chiama Marco",
+          "Marco dà un nome al ragazzo",
+          "Il ragazzo avrà il nome Marco"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "nomen est + dativo di possesso = «si chiama». Le altre ignorano il dativo di possesso o cambiano il tempo (est è presente)."
+      },
+      "perche": "La costruzione latina è un dativo di possesso: «a me è il nome Marco» invece di «io mi chiamo». Il dativo di possesso (che hai già visto) è la chiave: <i>mihi est</i> = «ho», <i>mihi nomen est</i> = «mi chiamo».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Limitazione</b>: <b>ablativo</b> senza preposizione che indica <b>rispetto a che cosa</b> vale un'affermazione. <i>Puer ingenio omnes superat</i>: «Il ragazzo supera tutti per ingegno.» <i>Pedibus aeger est</i>: «È malato ai piedi.» In italiano si traduce con «per, in, quanto a». <b>Età</b>: si esprime con <b>annos natus</b> + numero: <b>decem annos natus</b> («nato da dieci anni», cioè «di dieci anni, che ha dieci anni»). <i>Puer decem annos natus est</i>: «Il ragazzo ha dieci anni.» <b>Natus</b> è il participio perfetto di <i>nascor</i> («nascere»). Esempio: <b>Puer decem annos natus in ludum venit.</b> «Il ragazzo, di dieci anni, venne a scuola.» <i>decem annos natus</i> forma un gruppo di significato unico, in accusativo plurale perché misura il tempo trascorso. L'ablativo di limitazione, l'ablativo di modo e di mezzo sono in apparenza uguali: controlla il significato: «per quanto riguarda» (limitazione), «in che modo» (modo), «con quale strumento» (mezzo).",
+      "approfondimento": "Nelle liste di complementi dei manuali, la distinzione tra mezzo, causa, modo e limitazione è spesso più sfumata di quanto sembri: <i>Pedibus aeger est</i> può essere «malato per i piedi» (causa) o «ai piedi» (limitazione). Se il testo è ambiguo, controlla il resto della frase e il senso complessivo.",
+      "spiegazioni_alternative": [
+        "Limitazione: ablativo senza preposizione = «per, quanto a». Età: annos natus + numero.",
+        "Ablativo senza preposizione: prova mezzo, modo, limitazione, causa, tempo."
+      ],
+      "esempio_svolto": [
+        "Calcolare un'età",
+        "<i>Puer decem annos natus est, frater duodecim annos natus est.</i>",
+        "decem = 10, duodecim = 12.",
+        "Il fratello ha 12 − 10 = 2 anni più del ragazzo."
+      ],
+      "prova": {
+        "domanda": "«Puer ingenio omnes superat» significa:",
+        "opzioni": [
+          "Il ragazzo supererà tutti per ingegno",
+          "Tutti superano il ragazzo per ingegno",
+          "Il ragazzo supera tutti per ingegno",
+          "Il ragazzo supera se stesso per ingegno"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "ingenio è ablativo di limitazione («per ingegno»). Il verbo superat è presente, il soggetto è puer."
+      },
+      "perche": "L'ablativo ha in latino molti usi perché ha assorbito tre casi più antichi (ablativo, strumentale, locativo). Le funzioni che lui esprime (mezzo, modo, limitazione, qualità, tempo) hanno in comune un'idea di «circostanza». Quando incontri un ablativo senza preposizione, passa in rassegna: mezzo? modo? limitazione? causa? tempo?",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale funzione ha «ex auro» in «Statua ex auro facta est»?",
+      "opzioni": [
+        "Provenienza: la statua viene dall'oro",
+        "Argomento: la statua parla dell'oro",
+        "Agente: l'oro ha fatto la statua",
+        "Materia: la statua è fatta d'oro"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Materia: la statua è fatta d'oro",
+      "spiegazione": "ex + ablativo di un nome che indica una sostanza = materia. L'agente richiederebbe a/ab e una persona."
+    },
+    {
+      "domanda": "Traduci «Statua ex auro facta est».",
+      "opzioni": [
+        "La statua fu fatta d'oro",
+        "La statua fece dell'oro",
+        "L'oro fu fatto con una statua",
+        "La statua sarà fatta d'oro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La statua fu fatta d'oro",
+      "spiegazione": "facta est è un perfetto passivo (facta concorda con statua). ex auro è la materia. Le altre cambiano voce, ruoli o tempo."
+    },
+    {
+      "domanda": "Confronta «Vir magna virtute fuit» e «Magna virtute pugnavit». Che funzione ha «magna virtute» nella prima e nella seconda frase?",
+      "opzioni": [
+        "Modo nella prima, qualità nella seconda",
+        "Qualità nella prima, modo nella seconda",
+        "Qualità in entrambe",
+        "Mezzo in entrambe"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Qualità nella prima, modo nella seconda",
+      "spiegazione": "Nella prima dipende dal nome vir (qualità), nella seconda dal verbo pugnavit (modo)."
+    },
+    {
+      "domanda": "Come si traduce «Urbi nomen est Roma»?",
+      "opzioni": [
+        "Roma dà un nome alla città",
+        "La città chiama Roma",
+        "La città si chiama Roma",
+        "Il nome della città sarà Roma"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La città si chiama Roma",
+      "spiegazione": "nomen est + dativo di possesso (urbi) + nome in nominativo: «si chiama». Le altre ignorano il dativo di possesso o cambiano il tempo (est è presente)."
+    },
+    {
+      "domanda": "«Puer decem annos natus est, frater duodecim annos natus est.» Quanti anni in più ha il fratello?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "decem = 10, duodecim = 12.",
+      "spiegazione": "12 − 10 = 2 anni."
+    },
+    {
+      "domanda": "In quante delle espressioni «statua ex marmore», «liber de bello», «puer decem annos natus», «vir magna virtute» compare un ablativo preceduto da preposizione?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Controlla ex marmore e de bello.",
+      "spiegazione": "Due: ex marmore (ex + abl.) e de bello (de + abl.). Nelle altre due c'è un ablativo senza preposizione (magna virtute) o un accusativo (annos)."
+    }
+  ]
+}

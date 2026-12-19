@@ -1,0 +1,331 @@
+{
+  "id": "Z2in11",
+  "titolo": "La passiva con altri tempi, modali e domande",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "«Your parcel will be delivered tomorrow.» «The match has been cancelled.» «The form must be signed.» Le notizie, gli avvisi e i regolamenti usano la passiva con tempi diversi. Qui impari ad aggiungere un pezzo alla struttura base, senza ripartire da zero.",
+    "goals": [
+      "Formare la passiva con present perfect, will e modali",
+      "Capire la formula: be cambia, il participio resta",
+      "Fare domande e negative in passiva",
+      "Riconoscere la passiva in avvisi e notizie"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La passiva ha sempre un pezzo fisso: il <b>participio passato</b>. Il pezzo che cambia è <b>be</b>. Present perfect: <b>has/have been + participio</b>. <i>The match has been cancelled.</i> Futuro: <b>will be + participio</b>. <i>The parcel will be delivered tomorrow.</i> Modali: <b>modale + be + participio</b>. <i>The form must be signed.</i>",
+      "esempio_svolto": [
+        "Costruisci la frase",
+        "Attiva: «The company will send the invoice tomorrow.»",
+        "Oggetto → soggetto: the invoice.",
+        "Futuro passivo: will be sent.",
+        "Frase: The invoice will be sent tomorrow."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "The photos are been uploaded.",
+          "The photos has been upload.",
+          "The photos have been uploaded.",
+          "The photos have uploaded."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Have been + participio."
+      },
+      "perche": "Il trucco: parti dalla frase passiva al presente (<i>is made</i>), poi cambia solo be. <i>is made → has been made → will be made → must be made.</i> Il participio <i>made</i> resta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Tabella dei tempi</b>. Present simple: <i>is made</i>. Past simple: <i>was made</i>. Present perfect: <i>has been made</i>. Will: <i>will be made</i>. Modale: <i>can be made, must be made, should be made</i>. Presente continuo: <i>is being made</i>. Si usa per cose in corso: <i>The road is being repaired.</i>",
+      "esempio_svolto": [
+        "Riconosci il tempo",
+        "Frase: «The airport has been closed.»",
+        "Has been + participio: present perfect passivo.",
+        "Se diventa passato: The airport was closed.",
+        "Se diventa futuro: The airport will be closed."
+      ],
+      "prova": {
+        "domanda": "Quale frase è un futuro passivo?",
+        "opzioni": [
+          "The results were announced on Friday.",
+          "The results have been announced on Friday.",
+          "The results will be announced on Friday.",
+          "The results are announced on Friday."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Will be + participio."
+      },
+      "perche": "In italiano «è stato costruito», «sarà costruito» e «può essere costruito» cambiano il verbo essere. In inglese avviene lo stesso: be si adatta, il participio no.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Negative e domande</b>. Negativa: l'ausiliare prende <i>not</i>: <i>The report hasn't been finished. It won't be repaired. It can't be done.</i> Domanda: si inverte il primo ausiliare: <i>Has the report been finished? Will it be repaired? Can it be done?</i> Domande con wh-: <i>When will it be delivered? Where was it made? Who was it written by?</i>",
+      "esempio_svolto": [
+        "Fai la domanda",
+        "Frase: «The car has been repaired.»",
+        "Primo ausiliare: has. Lo porti davanti al soggetto.",
+        "Domanda: Has the car been repaired?",
+        "Risposta breve: Yes, it has. / No, it hasn't."
+      ],
+      "prova": {
+        "domanda": "Quale domanda è corretta?",
+        "opzioni": [
+          "Will be the letter sent today?",
+          "Will the letter sent today?",
+          "Does the letter will be sent today?",
+          "Will the letter be sent today?"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Will + soggetto + be + participio."
+      },
+      "perche": "Come in tutte le domande inglesi, il primo ausiliare passa davanti al soggetto. Il resto della frase si legge uguale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dove si trova la passiva</b>. Nei <b>cartelli</b>: <i>Smoking is not allowed.</i> Nelle <b>notizie</b>: <i>Three people have been rescued.</i> Nei <b>regolamenti</b>: <i>Phones must be switched off.</i> Nelle <b>istruzioni</b>: <i>The mixture should be stirred.</i> In tutti i casi chi agisce non è interessante, oppure è sconosciuto.",
+      "esempio_svolto": [
+        "Riscrivi un avviso",
+        "Avviso attivo: «You must show your ticket.»",
+        "Passiva più impersonale: Tickets must be shown.",
+        "Sul cartello: Tickets must be shown on entry.",
+        "Si nota: nessun «you», tono ufficiale."
+      ],
+      "prova": {
+        "domanda": "Quale frase è passiva?",
+        "opzioni": [
+          "Phones must be switched off.",
+          "You must switch off phones.",
+          "Please switch off your phone.",
+          "The teacher switches off phones."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Must be + participio: passiva con modale."
+      },
+      "perche": "In un titolo di giornale la passiva si accorcia: <i>Man arrested</i>, <i>Bridge closed</i>. Hanno tolto be per risparmiare spazio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errori da evitare</b>. 1) <i>It will be delivery</i> è sbagliato: serve il participio <i>delivered</i>. 2) <i>Have been</i> con soggetto singolare: <i>The letter have been sent</i> è sbagliato, serve <i>has been</i>. 3) <i>The cake can made</i>: manca be, serve <i>can be made</i>. 4) Dopo il modale il verbo be resta alla forma base: <i>must be</i>, non <i>must is</i>.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «The homework have been finish.»",
+        "Due errori: have → has, finish → finished.",
+        "Frase corretta: The homework has been finished.",
+        "Controllo: soggetto singolare = has been."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "The tickets can being bought online.",
+          "The tickets can be bought online.",
+          "The tickets can bought online.",
+          "The tickets can be buy online."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Modale + be + participio."
+      },
+      "perche": "Se ti blocchi, torna a questa formula: soggetto + (ausiliare) + be al tempo giusto + participio. Poi controlla l'accordo con il soggetto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Completa: «The new library ___ next month.»",
+      "opzioni": [
+        "is opening to",
+        "will be opened",
+        "will opened",
+        "will be open"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "will be opened",
+      "spiegazione": "Futuro passivo: will be + participio."
+    },
+    {
+      "domanda": "Completa: «The windows ___ cleaned yet.»",
+      "opzioni": [
+        "hasn't been",
+        "aren't been",
+        "didn't been",
+        "haven't been"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "haven't been",
+      "spiegazione": "Present perfect passivo con soggetto plurale: haven't been."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Homework must be do before six.",
+        "Homework must done before six.",
+        "Homework must is done before six.",
+        "Homework must be done before six."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Homework must be done before six.",
+      "spiegazione": "Modale + be + participio."
+    },
+    {
+      "domanda": "Quale domanda è corretta?",
+      "opzioni": [
+        "Has the parcel been delivered?",
+        "Has been the parcel delivered?",
+        "Is the parcel been delivered?",
+        "Did the parcel been delivered?"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Has the parcel been delivered?",
+      "spiegazione": "Has + soggetto + been + participio."
+    },
+    {
+      "domanda": "Quale frase indica un'azione in corso?",
+      "opzioni": [
+        "The road was repaired.",
+        "The road is being repaired.",
+        "The road has been repaired.",
+        "The road will be repaired."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "The road is being repaired.",
+      "spiegazione": "Is being + participio: passiva del presente continuo."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "The e-mail has been send.",
+        "The e-mail has been sent.",
+        "The e-mail was sent.",
+        "The e-mail will be sent."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "The e-mail has been send.",
+      "spiegazione": "Il participio di send è sent."
+    },
+    {
+      "domanda": "Come si dice in inglese: «Le porte vanno chiuse alle otto»?",
+      "opzioni": [
+        "The doors must be close at eight.",
+        "The doors are must closed at eight.",
+        "The doors must be closed at eight.",
+        "The doors must close at eight to."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "The doors must be closed at eight.",
+      "spiegazione": "Obbligo in passiva: must be + participio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in11-a",
+      "type": "completa",
+      "lez": "Z2in11",
+      "liv": "base",
+      "titolo": "Altri tempi in passiva",
+      "q": "Completa con la forma passiva giusta.",
+      "lingua": "en",
+      "righe": [
+        "The match {{t:has been|’s been|'s been}} cancelled.",
+        "The parcel {{t:will be}} delivered tomorrow.",
+        "The form {{t:must be}} signed.",
+        "The windows {{t:have been|’ve been|'ve been}} cleaned."
+      ],
+      "hint": [
+        "Present perfect: has/have been. Futuro: will be. Modale: must be."
+      ],
+      "svolto": [
+        "Present perfect singolare: has been.",
+        "Futuro: will be.",
+        "Modale: must be.",
+        "Present perfect plurale: have been."
+      ]
+    },
+    {
+      "id": "esz2in11-b",
+      "type": "problema",
+      "lez": "Z2in11",
+      "liv": "medio",
+      "titolo": "Domande e negative",
+      "q": "Scegli la forma corretta.",
+      "lingua": "en",
+      "min": 6,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale domanda è corretta?",
+          "o": [
+            "Has the parcel been delivered?",
+            "Has been the parcel delivered?",
+            "Is the parcel been delivered?",
+            "Did the parcel been delivered?"
+          ],
+          "a": 0,
+          "svolto": [
+            "Has + soggetto + been + participio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è negativa e corretta?",
+          "o": [
+            "The report isn't been finished.",
+            "The report hasn't be finished.",
+            "The report hasn't been finished.",
+            "The report hasn't finished."
+          ],
+          "a": 2,
+          "svolto": [
+            "Hasn't been + participio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase indica un lavoro in corso?",
+          "o": [
+            "The road has been repaired.",
+            "The road will be repaired.",
+            "The road was repaired.",
+            "The road is being repaired."
+          ],
+          "a": 3,
+          "svolto": [
+            "Is being + participio."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa: «The photos can ___ downloaded here.» (una parola)",
+          "sol": [
+            "be"
+          ],
+          "svolto": [
+            "Modale + be + participio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in11-c",
+      "type": "completa",
+      "lez": "Z2in11",
+      "liv": "verifica",
+      "titolo": "Riscrivi in passiva",
+      "q": "Riscrivi la frase in passiva (scrivi solo la parte mancante).",
+      "lingua": "en",
+      "righe": [
+        "They will open the new library next month. → The new library {{t:will be opened}} next month.",
+        "Someone has broken the window. → The window {{t:has been broken}} .",
+        "You must show your ticket. → Your ticket {{t:must be shown}} .",
+        "They are repairing the bridge. → The bridge {{t:is being repaired}} ."
+      ],
+      "hint": [
+        "L'oggetto diventa soggetto. Cambia be, il participio resta."
+      ],
+      "svolto": [
+        "Will be + opened.",
+        "Has been + broken.",
+        "Must be + shown.",
+        "Is being + repaired."
+      ]
+    }
+  ]
+}

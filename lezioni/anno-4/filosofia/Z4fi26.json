@@ -1,0 +1,274 @@
+{
+  "id": "Z4fi26",
+  "titolo": "Estetica trascendentale: spazio e tempo",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Puoi immaginare un oggetto che non sia in nessun luogo? E puoi immaginare lo spazio senza oggetti dentro? Kant parte da queste due prove di immaginazione per sostenere che lo spazio non è una cosa del mondo, ma un modo in cui noi ci rappresentiamo le cose.",
+    "goals": [
+      "Distinguere materia e forma della conoscenza",
+      "Spiegare le intuizioni pure",
+      "Spiegare perché lo spazio è una forma e non un oggetto",
+      "Definire fenomeno",
+      "Collegare a geometria e, con cautela, a relatività"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La conoscenza ha due componenti. La <b>materia</b> è ciò che arriva dai sensi: colori, suoni, pressioni (le <b>sensazioni</b>). La <b>forma</b> è il modo in cui le ordiniamo, e la mettiamo noi. Le forme della sensibilità sono due: <b>spazio</b> e <b>tempo</b>. Sono <b>intuizioni pure</b>: «intuizioni» perché immediate, «pure» perché non vengono dall'esperienza. L'<b>Estetica trascendentale</b> studia queste forme (da «aisthesis», sensazione).",
+      "spiegazioni_alternative": [
+        "Materia = sensazioni (dai sensi). Forma = spazio e tempo (dal soggetto)."
+      ],
+      "esempio_svolto": [
+        "Materia e forma",
+        "Senti un suono e vedi una luce: sono materia.",
+        "Li collochi uno dopo l'altro e in punti diversi: è la forma.",
+        "Senza forma le sensazioni sarebbero un insieme confuso."
+      ],
+      "prova": {
+        "domanda": "Che cos'è la «forma» della conoscenza sensibile?",
+        "opzioni": [
+          "Il contenuto delle sensazioni, come i colori",
+          "La figura geometrica degli oggetti",
+          "Il modo in cui il soggetto ordina le sensazioni",
+          "Il nome che si dà agli oggetti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La forma ordina la materia: la mette il soggetto."
+      },
+      "perche": "Kant non dice che spazio e tempo siano illusioni: dice che sono condizioni per avere esperienza. Ciò che incontriamo, lo incontriamo sempre in uno spazio e in un tempo."
+    },
+    {
+      "testo": "Perché lo spazio è una forma e non un oggetto? Kant dà due argomenti. Primo: per percepire due cose <b>fuori di me e l'una accanto all'altra</b> devo già avere la rappresentazione dello spazio; quindi non può derivare dall'esperienza. Secondo: posso pensare lo spazio vuoto, ma non posso pensare gli oggetti senza spazio. Leggi il passo (parafrasi).",
+      "spiegazioni_alternative": [
+        "Lo spazio non si ricava dagli oggetti: si presuppone. Si può pensare vuoto, ma non si pensano oggetti senza spazio."
+      ],
+      "esempio_svolto": [
+        "Prova mentale",
+        "Immagina una stanza vuota: lo spazio c'è, gli oggetti no.",
+        "Prova a immaginare una sedia che non sia in nessun luogo: non ci riesci.",
+        "Quindi lo spazio viene prima degli oggetti, nel nostro modo di rappresentare."
+      ],
+      "prova": {
+        "domanda": "Quale operazione mentale mostra che lo spazio precede gli oggetti?",
+        "opzioni": [
+          "Posso pensare oggetti senza spazio, non lo spazio vuoto",
+          "Non posso pensare né lo spazio né gli oggetti",
+          "Posso pensare lo spazio vuoto, non oggetti senza spazio",
+          "Posso pensare entrambi senza difficoltà"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È l'argomento kantiano dell'asimmetria."
+      },
+      "perche": "Newton pensava lo spazio come un contenitore reale e assoluto; Leibniz come un insieme di relazioni fra cose. Kant sceglie una terza via: lo spazio è la forma della nostra sensibilità.",
+      "interattivo": true
+    },
+    {
+      "testo": "Anche il <b>tempo</b> è una forma, ma interna: ordina i nostri stati in successione («prima» e «dopo»). Il tempo è la condizione di ogni esperienza, perché ogni rappresentazione, anche delle cose spaziali, è per noi un evento nel tempo. Ciò che conosciamo, sempre dentro spazio e tempo, è il <b>fenomeno</b>: la cosa come ci appare. Come sarebbe senza queste forme (la <b>cosa in sé</b>) non lo sappiamo. Prova il kit: togli le forme e osserva che cosa resta da conoscere.",
+      "spiegazioni_alternative": [
+        "Fenomeno = la cosa come appare a noi, in spazio e tempo. Cosa in sé = la cosa a prescindere da noi: non conoscibile."
+      ],
+      "esempio_svolto": [
+        "Con e senza forme",
+        "Con spazio e tempo: vedi una palla che rotola da un punto all'altro.",
+        "Senza spazio: non hai più «punti».",
+        "Senza tempo: non hai più «prima» e «dopo»: restano impressioni senza ordine."
+      ],
+      "prova": {
+        "domanda": "Che cos'è il fenomeno per Kant?",
+        "opzioni": [
+          "La cosa come esiste a prescindere da noi",
+          "La cosa come ci appare, in spazio e tempo",
+          "Un'illusione dei sensi priva di valore",
+          "Un evento straordinario e raro"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il fenomeno è l'oggetto dell'esperienza possibile."
+      },
+      "perche": "Il kit mostra l'idea in modo semplice: con spazio, tempo e categorie un oggetto è conoscibile; togliendole, restano solo impressioni sparse. La cosa in sé resta comunque non conoscibile.",
+      "interattivo": true
+    },
+    {
+      "testo": "Spazio e tempo sono <b>empiricamente reali</b> e <b>trascendentalmente ideali</b>. Reali per l'esperienza: nel mondo dei fenomeni le distanze si misurano e le durate si contano, e la fisica funziona. Ideali in senso trascendentale: non appartengono alle cose in sé, ma al nostro modo di riceverle. Kant chiama questa posizione <b>idealismo trascendentale</b> e la distingue dall'idealismo di chi dubita che esistano le cose esterne.",
+      "spiegazioni_alternative": [
+        "Realtà empirica: spazio e tempo valgono per ogni esperienza. Idealità trascendentale: non sono proprietà delle cose in sé."
+      ],
+      "esempio_svolto": [
+        "Due livelli",
+        "Livello dell'esperienza: la distanza fra Roma e Milano è di circa 480 km, un fatto oggettivo.",
+        "Livello trascendentale: la distanza esiste perché noi ordiniamo i fenomeni nello spazio.",
+        "I due livelli non si contraddicono."
+      ],
+      "prova": {
+        "domanda": "Che cosa vuol dire che lo spazio è «trascendentalmente ideale»?",
+        "opzioni": [
+          "Non si può misurare nell'esperienza",
+          "È soltanto un'illusione dei sensi",
+          "Esiste solo nella fantasia dei poeti",
+          "Non appartiene alle cose in sé"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È ideale come forma del soggetto, ma reale per l'esperienza."
+      },
+      "perche": "La formula tiene insieme due cose che sembrano opposte: la validità piena della scienza e il limite della conoscenza. La scienza dice il vero sui fenomeni; non dice come sono le cose a prescindere da noi."
+    },
+    {
+      "testo": "Perché la <b>geometria</b> è sintetica a priori? Perché si basa sull'intuizione pura dello spazio: dimostrare che la somma degli angoli di un triangolo è 180° richiede di costruire una figura nell'intuizione. Kant pensava alla geometria di Euclide. Dopo di lui (Lobačevskij, Bolyai, Riemann, nell'Ottocento) nascono geometrie non euclidee, e la relatività di Einstein (1905, 1915) descrive uno spazio-tempo curvo. Come cambia l'idea di Kant?",
+      "spiegazioni_alternative": [
+        "Kant pensava a Euclide come a una geometria necessaria. Oggi sappiamo che ce ne sono altre. Il dibattito resta aperto."
+      ],
+      "esempio_svolto": [
+        "Che cosa resta di Kant?",
+        "Le geometrie non euclidee sono possibili sul piano logico.",
+        "Ma noi ci rappresentiamo lo spazio che vediamo in modo euclideo.",
+        "Per alcuni questo conferma che lo spazio è una forma del nostro modo di vedere."
+      ],
+      "prova": {
+        "domanda": "Che cosa è cambiato dopo Kant nella geometria?",
+        "opzioni": [
+          "Si è dimostrato che Euclide aveva torto",
+          "Sono state costruite geometrie non euclidee",
+          "La geometria è stata abbandonata",
+          "Si è provato che lo spazio non esiste"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le nuove geometrie hanno aperto un dibattito sul valore a priori di Euclide."
+      },
+      "perche": "È un punto discusso. Alcuni dicono che le scoperte novecentesche ridimensionano Kant. Altri, che resta valida l'idea che la conoscenza dipenda dalle forme del soggetto. Non c'è una risposta unica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quali sono le due forme della sensibilità?",
+      "opzioni": [
+        "Spazio e tempo",
+        "Causa ed effetto",
+        "Materia e forma",
+        "Mente e corpo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Spazio e tempo",
+      "spiegazione": "Sono le intuizioni pure dell'Estetica trascendentale."
+    },
+    {
+      "domanda": "Che cos'è la «materia» della conoscenza?",
+      "opzioni": [
+        "Le categorie dell'intelletto",
+        "Lo spazio e il tempo",
+        "Le sensazioni che arrivano dai sensi",
+        "Le idee innate"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Le sensazioni che arrivano dai sensi",
+      "spiegazione": "La materia viene dall'esperienza, la forma dal soggetto."
+    },
+    {
+      "domanda": "Perché lo spazio non può derivare dall'esperienza, secondo Kant?",
+      "opzioni": [
+        "Perché nessuno lo ha mai misurato",
+        "Perché varia da persona a persona",
+        "L'esperienza esterna lo presuppone",
+        "Perché non esiste in nessun senso"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L'esperienza esterna lo presuppone",
+      "spiegazione": "Per situare una cosa fuori di me, devo già avere lo spazio."
+    },
+    {
+      "domanda": "Chi direbbe: «Lo spazio è un contenitore reale e assoluto, indipendente da noi»?",
+      "opzioni": [
+        "Newton",
+        "Kant",
+        "Leibniz",
+        "Hume"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Newton",
+      "spiegazione": "È la concezione newtoniana dello spazio assoluto."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "Per Kant la cosa in sé non è conoscibile",
+        "Per Kant il fenomeno è la cosa come ci appare",
+        "Per Kant spazio e tempo sono forme della sensibilità",
+        "Per Kant spazio e tempo sono concetti ricavati dall'esperienza"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Per Kant spazio e tempo sono concetti ricavati dall'esperienza",
+      "spiegazione": "Per Kant sono forme a priori, non concetti empirici."
+    },
+    {
+      "domanda": "Una persona dice: «Se togliamo spazio e tempo, ci resta una conoscenza più pura delle cose». Che cosa direbbe Kant?",
+      "opzioni": [
+        "Ha ragione: conosceremmo meglio le cose in sé",
+        "Senza forme restano solo impressioni confuse",
+        "Non succederebbe nulla di rilevante",
+        "Si conoscerebbe solo il tempo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Senza forme restano solo impressioni confuse",
+      "spiegazione": "Senza forme non c'è esperienza ordinata."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi26-a",
+      "type": "problema",
+      "lez": "Z4fi26",
+      "liv": "base",
+      "titolo": "Fenomeno o noumeno",
+      "q": "Per ogni caso scegli: fenomeno, noumeno o cosa in sé.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "La mela come la vedo, nello spazio e nel tempo.",
+          "o": [
+            "fenomeno",
+            "cosa in sé",
+            "concetto limite"
+          ],
+          "a": 0,
+          "hint": [
+            "È ciò che ci appare."
+          ],
+          "svolto": [
+            "Fenomeno: la mela come ci appare."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La mela come sarebbe a prescindere da ogni nostra conoscenza.",
+          "o": [
+            "fenomeno",
+            "cosa in sé",
+            "sensazione"
+          ],
+          "a": 1,
+          "hint": [
+            "Non possiamo conoscerla."
+          ],
+          "svolto": [
+            "Cosa in sé: inconoscibile."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa possiamo conoscere secondo Kant?",
+          "o": [
+            "i fenomeni",
+            "le cose in sé",
+            "Dio e l’anima"
+          ],
+          "a": 0,
+          "hint": [
+            "La scienza vale per i fenomeni."
+          ],
+          "svolto": [
+            "I fenomeni."
+          ]
+        }
+      ]
+    }
+  ]
+}

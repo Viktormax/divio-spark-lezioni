@@ -1,0 +1,495 @@
+{
+  "id": "Z4s07",
+  "titolo": "Dal cielo di Tolomeo al Sole di Copernico: il caso Galileo",
+  "anno": 4,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "22 giugno 1633: un uomo di sessantanove anni, in ginocchio davanti ai cardinali, dice di rinnegare ciò che ha visto con il suo telescopio. È storia, non leggenda. La frase «eppur si muove», invece, è un'altra storia.",
+    "goals": [
+      "Descrivere il sistema geocentrico e quello eliocentrico (Copernico 1543, Keplero)",
+      "Ricostruire le scoperte di Galileo (1609-10) e il suo scontro con la Chiesa",
+      "Distinguere Bruno (1600) e Galileo (1633) come due casi diversi",
+      "Usare le fonti del processo (lettera a Cristina, abiura)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<i>Richiamo dal 3° anno: l'Umanesimo e il Rinascimento hanno riportato l'attenzione su osservazione, misura e testi antichi.</i> Per quasi duemila anni si credette al <b>sistema geocentrico</b> di Tolomeo (II secolo d.C.): la Terra è ferma al centro e intorno ruotano la Luna, il Sole e i pianeti. Si accordava con l'esperienza (non sentiamo la Terra muoversi) e con la fisica di Aristotele. Nel <b>1543</b> il canonico polacco <b>Niccolò Copernico</b> pubblica <i>Le rivoluzioni delle sfere celesti</i>: il Sole è al centro, la Terra è un pianeta come gli altri e gira intorno al Sole e su sé stessa. È il <b>sistema eliocentrico</b>. Una prefazione, non scritta da Copernico, lo presenta come semplice ipotesi di calcolo. All'inizio la teoria circola fra pochi esperti. <i>Pagine schematiche: i fatti sono molti di più.</i>",
+      "spiegazioni_alternative": [
+        "Tolomeo: Terra al centro. Copernico (1543): Sole al centro."
+      ],
+      "esempio_svolto": [
+        "Che cosa cambia con Copernico?",
+        "Prima: il Sole gira intorno alla Terra.",
+        "Dopo: la Terra gira intorno al Sole.",
+        "La spiegazione dei moti dei pianeti diventa più semplice."
+      ],
+      "prova": {
+        "domanda": "In quale anno Copernico pubblica la teoria eliocentrica?",
+        "opzioni": [
+          "1492",
+          "1633",
+          "1687",
+          "1543"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il libro esce nel 1543, l'anno della sua morte."
+      },
+      "perche": "Copernico cambia il centro del mondo, ma non è ancora una prova: servono osservazioni nuove.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tycho Brahe (1546-1601) misura le posizioni dei pianeti con precisione mai raggiunta. Il suo assistente <b>Giovanni Keplero</b> (1571-1630), studiando quei dati, scopre che i pianeti non girano in cerchi ma in <b>ellissi</b>, con il Sole in un fuoco (1609), e che la velocità cambia (leggi di Keplero). Prova a cambiare l'eccentricità: con 0 l'orbita è un cerchio. Le leggi si studiano in Fisica; qui contano per la storia: i dati precisi mettono in crisi il vecchio modello.",
+      "spiegazioni_alternative": [
+        "Brahe: osservazioni precise. Keplero: ellissi (1609)."
+      ],
+      "esempio_svolto": [
+        "Perché le ellissi sono importanti?",
+        "Per secoli si pensò che i cieli dovessero muoversi in cerchi perfetti.",
+        "Keplero mostra che i dati richiedono ellissi.",
+        "Il dato conta più dell'idea di perfezione."
+      ],
+      "prova": {
+        "domanda": "Che forma ha l'orbita dei pianeti secondo Keplero?",
+        "opzioni": [
+          "Quadrata, con il Sole ai quattro angoli",
+          "Ellittica, con il Sole in un fuoco",
+          "A spirale, con un moto sempre più largo",
+          "Circolare e perfetta, con la Terra al centro"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È la sua prima legge."
+      },
+      "perche": "La nuova astronomia nasce dall'incontro fra osservazioni accurate e matematica. Non basta una nuova idea: servono misure.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel 1608 in Olanda si inventa il cannocchiale. Nel <b>1609</b> <b>Galileo Galilei</b> (1564-1642), professore a Padova, ne costruisce uno più potente e lo punta verso il cielo. Nel <b>marzo 1610</b> pubblica a Venezia il <i>Sidereus Nuncius</i> (Messaggero delle stelle): sulla Luna ci sono montagne e crateri, la Via Lattea è fatta di stelle, intorno a Giove girano quattro «lune». Poi osserva le fasi di Venere (1610) e le macchie solari. Ne conclude che il cielo non è perfetto e che non tutti i corpi girano intorno alla Terra. Dedica le lune di Giove ai Medici e diventa filosofo e matematico del granduca di Toscana.",
+      "spiegazioni_alternative": [
+        "1609 cannocchiale. 1610 lune di Giove. Fasi di Venere: Venere non gira intorno alla Terra."
+      ],
+      "esempio_svolto": [
+        "Perché le lune di Giove sono importanti?",
+        "Secondo Tolomeo tutto gira intorno alla Terra.",
+        "Quattro corpi girano intorno a Giove.",
+        "Quindi non tutto gira intorno alla Terra."
+      ],
+      "prova": {
+        "domanda": "Che cosa scopre Galileo con il cannocchiale nel 1610?",
+        "opzioni": [
+          "Un nuovo continente dall'altra parte dell'oceano",
+          "Quattro lune intorno a Giove e crateri sulla Luna",
+          "L'orbita ellittica dei pianeti intorno al Sole",
+          "Che la Terra è piatta e ferma nello spazio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono le scoperte del Sidereus Nuncius."
+      },
+      "perche": "Le scoperte di Galileo non dimostrano da sole che la Terra si muova, ma mostrano che il vecchio cosmo non regge.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>1600</b> il frate domenicano <b>Giordano Bruno</b> è bruciato a Roma, in Campo de' Fiori. Nel <b>1633</b> Galileo abiura. Sono due casi diversi. Bruno era un filosofo, accusato di eresie teologiche (Trinità, natura di Cristo, anima, mondi infiniti). Galileo era un uomo di scienza e credente, accusato di aver difeso il copernicanesimo contro il divieto del 1616. Non fu un conflitto fra «scienza» e «fede» in astratto: furono processi di un tribunale della Chiesa in un'epoca di Controriforma, quando ogni novità sulla Bibbia era sospetta.",
+      "spiegazioni_alternative": [
+        "Bruno: 1600, eresie teologiche, rogo. Galileo: 1633, copernicanesimo, abiura."
+      ],
+      "esempio_svolto": [
+        "A chi si riferisce?",
+        "«Fu condannato a morte il 17 febbraio 1600.»",
+        "Si riferisce a <b>Bruno</b>, non a Galileo."
+      ],
+      "prova": {
+        "domanda": "Qual è una differenza fra Bruno e Galileo?",
+        "opzioni": [
+          "Bruno abiurò e fu graziato, Galileo fu bruciato",
+          "Nessuna: furono processati per lo stesso motivo",
+          "Galileo era un frate domenicano, Bruno un matematico",
+          "Bruno fu bruciato; Galileo abiurò e fu messo agli arresti"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Furono casi molto diversi."
+      },
+      "perche": "Mettere Bruno e Galileo nello stesso quadro è comodo ma fuorviante: le accuse, le persone e gli esiti furono diversi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>1615</b> Galileo scrive una lettera a <b>Cristina di Lorena</b>, madre del granduca, per difendersi dall'accusa che la teoria di Copernico contraddica la Bibbia. Il testo circolò in copie; fu stampato nel 1636. Leggi il brano e usa la lettura guidata.",
+      "spiegazioni_alternative": [
+        "1615: Lettera a Cristina. Natura e Bibbia, entrambe da Dio, non si contraddicono."
+      ],
+      "esempio_svolto": [
+        "Come riassumere un argomento",
+        "Tesi: la scienza studia come va il cielo.",
+        "Motivo: la Bibbia insegna come si va in cielo.",
+        "Conseguenza: per la fisica servono dimostrazioni."
+      ],
+      "prova": {
+        "domanda": "Qual è l'argomento centrale della lettera a Cristina?",
+        "opzioni": [
+          "La Chiesa deve chiudere tutte le università",
+          "Dio non esiste e la scienza lo dimostra",
+          "La Bibbia serve alla salvezza; la fisica, alle prove",
+          "Copernico aveva torto e la Terra sta ferma"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Distingue lo scopo della Bibbia da quello della scienza."
+      },
+      "perche": "Galileo non attacca la fede: dice che per conoscere la natura servono osservazioni e dimostrazioni. È un'idea importante per la storia del pensiero.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>1616</b> la Chiesa dichiara contraria alla Scrittura la tesi che la Terra si muova e sospende il libro di Copernico finché non sia corretto; il cardinale Bellarmino avverte Galileo di non sostenerla. Nel <b>1632</b> Galileo pubblica il <i>Dialogo sopra i due massimi sistemi</i>, in cui tre personaggi discutono i due sistemi. Il Sant'Uffizio lo processa. Il <b>22 giugno 1633</b> Galileo abiura nel convento di Santa Maria sopra Minerva. È condannato al carcere formale, mutato in arresti domiciliari: muore l'8 gennaio 1642 ad Arcetri. Nel 1992 il papa Giovanni Paolo II riconobbe che ci furono errori. Leggi il brano e il riquadro di avvertimento.",
+      "spiegazioni_alternative": [
+        "1616: avvertimento. 1632: Dialogo. 22 giugno 1633: abiura. 1642: morte."
+      ],
+      "esempio_svolto": [
+        "Fatto o leggenda?",
+        "22 giugno 1633: abiura → documentato.",
+        "«E pur si muove»: nessun documento del tempo → leggenda.",
+        "Si usa solo come «si racconta che»."
+      ],
+      "prova": {
+        "domanda": "Come va trattata la frase «E pur si muove»?",
+        "opzioni": [
+          "Come testo ufficiale dell'abiura del 1633",
+          "Come leggenda: nessun documento del tempo la riporta",
+          "Come frase pronunciata da Giordano Bruno",
+          "Come citazione certa dagli atti del processo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Compare per la prima volta nel 1757."
+      },
+      "perche": "Il processo è un fatto storico documentato. La frase «E pur si muove» è una leggenda: distinguere i fatti documentati dalle leggende è un compito dello storico.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In che anno Copernico pubblica la sua teoria?",
+      "risposta_numerica": 1543,
+      "tolleranza": 0,
+      "suggerimento": "Anno della morte di Copernico.",
+      "spiegazione": "1543."
+    },
+    {
+      "domanda": "In che anno Galileo abiura?",
+      "risposta_numerica": 1633,
+      "tolleranza": 0,
+      "suggerimento": "22 giugno.",
+      "spiegazione": "1633."
+    },
+    {
+      "domanda": "Che cosa afferma il sistema geocentrico?",
+      "opzioni": [
+        "Le stelle ruotano intorno al Sole",
+        "La Terra è ferma al centro dell'universo",
+        "La Terra gira intorno al pianeta Giove",
+        "Il Sole è fermo al centro dell'universo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "La Terra è ferma al centro dell'universo",
+      "spiegazione": "È il sistema di Tolomeo."
+    },
+    {
+      "domanda": "Quale scoperta con il cannocchiale mette in crisi il vecchio sistema?",
+      "opzioni": [
+        "La forma della Terra",
+        "La scoperta dell'America",
+        "Le ellissi",
+        "Le lune di Giove"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Le lune di Giove",
+      "spiegazione": "Non tutti i corpi girano intorno alla Terra."
+    },
+    {
+      "domanda": "Chi fu bruciato a Roma nel 1600?",
+      "opzioni": [
+        "Giordano Bruno",
+        "Galileo Galilei",
+        "Niccolò Copernico",
+        "Giovanni Keplero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Giordano Bruno",
+      "spiegazione": "Per eresie teologiche, non solo per l'astronomia."
+    },
+    {
+      "domanda": "Qual è un'accusa del processo a Galileo (1633)?",
+      "opzioni": [
+        "Aver inventato da solo una nuova eresia",
+        "Aver negato pubblicamente l'esistenza di Dio",
+        "Aver difeso Copernico nel Dialogo contro il divieto",
+        "Aver rubato un manoscritto dalla biblioteca vaticana"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Aver difeso Copernico nel Dialogo contro il divieto",
+      "spiegazione": "L'accusa riguarda il copernicanesimo e il divieto."
+    },
+    {
+      "domanda": "«E pur si muove» è...",
+      "opzioni": [
+        "Il titolo di un libro pubblicato da Copernico",
+        "La frase finale del testo dell'abiura",
+        "Una frase attribuita a Galileo dal 1757, senza prove",
+        "Una frase pronunciata da Bruno sul rogo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Una frase attribuita a Galileo dal 1757, senza prove",
+      "spiegazione": "Nessun documento del tempo la riporta."
+    },
+    {
+      "domanda": "Quanti anni passano fra il Sidereus Nuncius (1610) e l'abiura (1633)?",
+      "risposta_numerica": 23,
+      "tolleranza": 0,
+      "suggerimento": "1633 − 1610.",
+      "spiegazione": "23 anni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst4-z4s07-a",
+      "type": "ordina",
+      "lez": "Z4s07",
+      "liv": "base",
+      "titolo": "Dalla teoria di Copernico ai Principia",
+      "q": "Ordina dal più antico al più recente.",
+      "items": [
+        "Copernico pubblica il sistema eliocentrico",
+        "Keplero scopre le orbite ellittiche",
+        "Galileo annuncia le lune di Giove",
+        "Galileo abiura",
+        "Newton pubblica i Principia"
+      ],
+      "nota": "1543, 1609, 1610, 1633, 1687."
+    },
+    {
+      "id": "esst4-z4s07-b",
+      "type": "ordina",
+      "lez": "Z4s07",
+      "liv": "medio",
+      "titolo": "Il caso Galileo",
+      "q": "Ordina gli eventi del caso Galileo.",
+      "items": [
+        "Lettera a Cristina di Lorena",
+        "La Chiesa sospende il libro di Copernico e avverte Galileo",
+        "Pubblicazione del Dialogo sopra i due massimi sistemi",
+        "Abiura di Galileo",
+        "Morte di Galileo ad Arcetri"
+      ],
+      "nota": "1615, 1616, 1632, 1633, 1642."
+    },
+    {
+      "id": "esst4-z4s07-c",
+      "type": "completa",
+      "lez": "Z4s07",
+      "liv": "base",
+      "titolo": "Termini e date",
+      "q": "Completa.",
+      "righe": [
+        "Nel sistema {{t:eliocentrico}} il Sole è al centro.",
+        "Nel sistema {{t:geocentrico}} la Terra è al centro.",
+        "Copernico pubblica la sua teoria nel {{n:1543}}.",
+        "Galileo osserva quattro lune intorno a {{t:Giove}}.",
+        "Con il {{t:cannocchiale|telescopio}} Galileo osserva i crateri sulla Luna."
+      ]
+    },
+    {
+      "id": "esst4-z4s07-d",
+      "type": "completa",
+      "lez": "Z4s07",
+      "liv": "medio",
+      "titolo": "Bruno e Galileo",
+      "q": "Completa.",
+      "righe": [
+        "Giordano Bruno fu bruciato a Roma nel {{n:1600}}.",
+        "Galileo abiurò il {{n:22}} giugno 1633.",
+        "Galileo scrisse il {{t:Dialogo}} sopra i due massimi sistemi.",
+        "La frase «E pur si muove» è una {{s:citazione documentata|norma giuridica|*leggenda}}.",
+        "Bruno fu accusato soprattutto di eresie {{s:*teologiche|astronomiche|fiscali}}."
+      ]
+    },
+    {
+      "id": "esst4-z4s07-f",
+      "type": "problema",
+      "lez": "Z4s07",
+      "liv": "medio",
+      "titolo": "L’abiura di Galileo",
+      "q": "Leggi la parafrasi e rispondi.",
+      "min": 8,
+      "dati": [
+        "Fonte (parafrasi): il 22 giugno 1633, in ginocchio davanti ai cardinali del Sant’Uffizio, Galileo legge una formula preparata dal tribunale. Rinnega l’idea che la Terra si muova e promette di denunciare chi sia sospetto di eresia."
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Chi ha scritto la formula?",
+          "o": [
+            "Galileo",
+            "Copernico",
+            "Il granduca di Toscana",
+            "Il tribunale"
+          ],
+          "a": 3
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa il brano NON dice?",
+          "o": [
+            "«E pur si muove»",
+            "Che Galileo si inginocchia",
+            "Che il luogo è davanti ai cardinali",
+            "Che la data è il 22 giugno 1633"
+          ],
+          "a": 0
+        },
+        {
+          "kind": "testo",
+          "q": "Come si chiama l’atto con cui Galileo rinnega le sue idee? (una parola)",
+          "sol": [
+            "abiura"
+          ],
+          "hint": [
+            "Comincia con la lettera A."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esst4-z4s07-ap",
+      "type": "aperta",
+      "lez": "Z4s07",
+      "liv": "medio",
+      "titolo": "Perché Galileo viene condannato?",
+      "q": "Perché Galileo viene condannato nel 1633?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che teoria sosteneva?",
+        "Che divieto c’era dal 1616?",
+        "In che clima si colloca il processo?"
+      ],
+      "modello": "Galileo sostiene la teoria di Copernico, secondo cui la Terra gira intorno al Sole. Nel 1616 la Chiesa aveva dichiarato questa teoria contraria alla Scrittura e lo aveva avvertito di non difenderla. Nel 1632 pubblica il Dialogo, che sembra favorire Copernico, e il tribunale dell’Inquisizione lo processa. Siamo nel clima della Controriforma. Nel 1633 Galileo abiura.",
+      "concetti": [
+        {
+          "k": "cop",
+          "nome": "Teoria di Copernico",
+          "sin": [
+            "copernic",
+            "la Terra gira",
+            "eliocentric"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "bib",
+          "nome": "Bibbia e scienza",
+          "sin": [
+            "bibbia",
+            "scrittura"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "inq",
+          "nome": "Inquisizione",
+          "sin": [
+            "inquisizione",
+            "sant’uffizio",
+            "tribunale"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "con",
+          "nome": "Controriforma",
+          "sin": [
+            "controriforma",
+            "1616",
+            "divieto"
+          ],
+          "peso": 2
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Galileo+condannato a morte"
+          ],
+          "msg": "Galileo non fu condannato a morte: abiurò e passò gli ultimi anni agli arresti domiciliari."
+        }
+      ]
+    },
+    {
+      "id": "esst4-z4s07-bp",
+      "type": "aperta",
+      "lez": "Z4s07",
+      "liv": "verifica",
+      "titolo": "Bruno e Galileo: due casi diversi",
+      "q": "Spiega perché Bruno e Galileo non vanno messi nello stesso quadro.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Di che cosa erano accusati?",
+        "Come finiscono i due processi?"
+      ],
+      "modello": "Giordano Bruno era un frate e filosofo, accusato di eresie teologiche e bruciato a Roma nel 1600. Galileo era uno scienziato credente, processato nel 1633 per aver difeso la teoria di Copernico contro il divieto del 1616. Galileo abiurò e finì agli arresti domiciliari. I due processi hanno accuse, protagonisti ed esiti diversi.",
+      "concetti": [
+        {
+          "k": "bru",
+          "nome": "Bruno e il rogo del 1600",
+          "sin": [
+            "bruno",
+            "1600",
+            "rogo",
+            "bruciato"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "gal",
+          "nome": "Galileo e l’abiura",
+          "sin": [
+            "galileo",
+            "abiur",
+            "1633"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "acc",
+          "nome": "Accuse diverse",
+          "sin": [
+            "eresie",
+            "teologic",
+            "copernic",
+            "divieto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "esi",
+          "nome": "Esiti diversi",
+          "sin": [
+            "arresti domiciliari",
+            "esito",
+            "esiti"
+          ],
+          "peso": 2
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Galileo+fu condannato al rogo"
+          ],
+          "msg": "Galileo non fu bruciato: fu Bruno."
+        }
+      ]
+    }
+  ]
+}

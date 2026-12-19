@@ -1,0 +1,108 @@
+{
+  "id": "geo4",
+  "titolo": "Biomi e ambienti naturali",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Clima e vegetazione vanno insieme: dal deserto alla taiga, ogni ambiente ha piante, animali e problemi suoi.",
+    "goals": [
+      "Descrivere i principali biomi",
+      "Collegare bioma e clima",
+      "Conoscere i rischi ambientali",
+      "Capire il ruolo della biodiversità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>bioma</b> è un grande ambiente definito da clima e vegetazione. <b>Foresta pluviale</b> (equatore): piogge tutto l'anno, temperature costanti, massima biodiversità. <b>Savana</b> (tropici con stagione secca): erba e alberi sparsi, grandi erbivori. <b>Deserto</b>: meno di 250 mm di pioggia l'anno; grande escursione termica giorno-notte. <b>Steppa e prateria</b>: clima continentale, erba. <b>Macchia mediterranea</b> (Sardegna): lentisco, mirto, leccio, adattati alla siccità estiva. <b>Foresta temperata</b>: querce, faggi; perde le foglie. <b>Taiga</b>: conifere, inverni lunghissimi. <b>Tundra</b>: suolo ghiacciato (permafrost), muschi. <b>Alta montagna</b>: la vegetazione cambia con la quota.",
+      "spiegazioni_alternative": [
+        "Deserto: < 250 mm/anno.",
+        "Tundra: permafrost. Taiga: conifere."
+      ],
+      "esempio_svolto": [
+        "Abbina",
+        "Lentisco e mirto → macchia mediterranea. Muschi e licheni → tundra. Conifere → taiga."
+      ],
+      "prova": {
+        "domanda": "Quale bioma ha la maggiore biodiversità?",
+        "opzioni": [
+          "Foresta pluviale",
+          "Tundra",
+          "Deserto",
+          "Taiga"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Caldo e umido tutto l'anno."
+      },
+      "perche": "Il bioma dice come vivono le specie e quanto un ambiente è fragile: una foresta pluviale tagliata si rigenera molto lentamente perché i suoi suoli sono poveri."
+    },
+    {
+      "testo": "<b>Rischi e cambiamenti.</b> <b>Deforestazione</b>: l'Amazzonia perde foreste per allevamento e agricoltura. <b>Desertificazione</b>: degrado di terre aride (Sahel, ma anche parti della Sardegna e della Sicilia). <b>Effetto serra</b>: i gas (CO₂, metano) trattengono il calore; è naturale e necessario (senza, la Terra avrebbe circa -18 °C di media), ma l'aumento dovuto alle attività umane (combustibili fossili) riscalda il pianeta: circa +1,1 °C rispetto all'epoca preindustriale. Conseguenze: ghiacciai che si ritirano, mari che salgono, eventi estremi più frequenti. Risposte: ridurre le emissioni, energie rinnovabili, tutela delle foreste e del suolo.",
+      "spiegazioni_alternative": [
+        "Effetto serra naturale = vita. Effetto serra aumentato = riscaldamento.",
+        "Fatti, previsioni e scelte sono cose diverse."
+      ],
+      "esempio_svolto": [
+        "Distingui",
+        "\"La temperatura media è salita di circa 1 °C\": fatto misurato. \"Nel 2100 sarà +3\": scenario. \"Chiudiamo le centrali a carbone\": scelta politica."
+      ],
+      "prova": {
+        "domanda": "L'effetto serra naturale è…",
+        "opzioni": [
+          "necessario alla vita",
+          "un'invenzione",
+          "inesistente",
+          "dannoso sempre"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Senza, la Terra sarebbe ghiacciata."
+      },
+      "perche": "Per decidere serve distinguere fatti (temperatura, livello dei mari) da previsioni (scenari) e da scelte politiche (come ridurre le emissioni)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La macchia mediterranea è adattata a…",
+      "opzioni": [
+        "siccità estiva",
+        "gelo",
+        "piogge continue",
+        "ombra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "siccità estiva",
+      "spiegazione": "Foglie coriacee."
+    },
+    {
+      "domanda": "Deserto: pioggia annua inferiore a (mm):",
+      "risposta_numerica": 250,
+      "tolleranza": 0,
+      "suggerimento": "Convenzione.",
+      "spiegazione": "250 mm."
+    },
+    {
+      "domanda": "La tundra ha…",
+      "opzioni": [
+        "permafrost",
+        "palme",
+        "savana",
+        "mangrovie"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "permafrost",
+      "spiegazione": "Suolo gelato."
+    },
+    {
+      "domanda": "La desertificazione è…",
+      "opzioni": [
+        "degrado di terre aride",
+        "un deserto che si sposta",
+        "la fine dei fiumi",
+        "un fenomeno solo africano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "degrado di terre aride",
+      "spiegazione": "Anche in aree mediterranee."
+    }
+  ]
+}

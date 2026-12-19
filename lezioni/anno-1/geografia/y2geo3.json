@@ -1,0 +1,160 @@
+{
+  "id": "y2geo3",
+  "titolo": "Mari, coste e livello del mare",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "L'Italia ha circa 7.500 km di coste e il Mediterraneo non è un «mare calmo»: ha maree piccole, ma correnti, salinità e profondità che incidono sul clima, sulla pesca e sul rischio per le città costiere.",
+    "goals": [
+      "Distinguere coste alte e basse e come si formano",
+      "Descrivere salinità, correnti e maree",
+      "Spiegare l'effetto dell'innalzamento del livello del mare",
+      "Calcolare l'arretramento di una costa bassa"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le <b>coste alte</b> sono rocciose, con falesie e scogliere: si formano dove il mare erode rilievi che arrivano al mare (Liguria, gran parte della Sardegna, Calabria tirrenica). Le <b>coste basse</b> sono sabbiose o ghiaiose, con spiagge, lagune e delta (Adriatico settentrionale, Versilia): si formano dove i fiumi e le correnti depositano materiali. I mari sono profondi: il Mediterraneo supera i 5.000 m nel punto più profondo (mare Ionio), ma l'Adriatico del Nord è basso (fondali di poche decine di metri). Le coste si trasformano continuamente: erosione, deposito, innalzamento del mare, interventi dell'uomo.",
+      "approfondimento": "Casi limite. Una costa può essere alta ma con piccole spiagge incastonate (calette). Un fiordo è una valle scavata da un ghiacciaio e poi invasa dal mare: è una costa alta, non bassa. Le lagune (come Venezia) sono tratti di mare separati dal mare aperto da cordoni sabbiosi (lidi). Errore tipico: dire che «coste alte» significhi che il mare è profondo: indica che la terra è alta, il fondale vicino di solito lo è ma non è automatico.",
+      "spiegazioni_alternative": [
+        "Coste alte → erosione. Coste basse → deposito.",
+        "Il Mediterraneo è un mare chiuso e ha poche maree."
+      ],
+      "esempio_svolto": [
+        "Classifica le coste",
+        "Costa A: falesia di roccia, calette, fondali profondi vicino a riva.",
+        "Costa B: spiaggia lunga, sabbia fine, poca profondità.",
+        "A = costa alta. B = costa bassa.",
+        "Rischio di A: crolli; di B: allagamenti."
+      ],
+      "prova": {
+        "domanda": "Una laguna con lidi sabbiosi e fondali bassi è tipica di…",
+        "opzioni": [
+          "una falesia",
+          "una costa bassa",
+          "una costa alta",
+          "un fiordo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sabbie e fondali bassi sono caratteristiche delle coste basse."
+      },
+      "perche": "Il tipo di costa decide dove si costruisce un porto, dove si fa turismo balneare e quali rischi corre un territorio. Le coste basse sono le più abitate e anche le più vulnerabili.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Salinità</b>: i mari hanno in media 35 g di sale per litro (35 ‰). Il Mediterraneo è più salato (circa 38 ‰) perché l'evaporazione supera gli apporti dei fiumi e della pioggia; il mar Baltico è molto meno salato perché riceve molta acqua dolce. <b>Maree</b>: variazioni del livello dovute all'attrazione di Luna e Sole. Sull'Atlantico sono ampie (alcuni metri, in Normandia oltre 10 m), nel Mediterraneo piccole (pochi decimetri, a Venezia l'acqua alta può superare il metro, per l'effetto combinato di marea, vento e pressione). <b>Correnti</b>: grandi flussi d'acqua; la Corrente del Golfo porta acqua calda dal Golfo del Messico verso l'Europa nord-occidentale e rende il clima più mite di quanto indichi la latitudine.",
+      "approfondimento": "Casi limite. Venezia ha «acqua alta» non solo per la marea astronomica, ma per vento e pressione (sirocco) e per la subsidenza (l'abbassamento del suolo). Un valore di salinità può variare di molto vicino alle foci. Errore tipico: pensare che le maree siano dovute al vento o alle correnti; sono dovute all'attrazione gravitazionale della Luna e del Sole (le maree sono più forti quando Terra, Luna e Sole sono allineati).",
+      "spiegazioni_alternative": [
+        "Maree = Luna e Sole. Correnti = vento, temperatura e salinità. Onde = vento.",
+        "Mari chiusi → evaporazione alta, salinità maggiore."
+      ],
+      "esempio_svolto": [
+        "Ragiona sulla salinità",
+        "Il Mediterraneo perde molta acqua per evaporazione e riceve poche piogge e pochi grandi fiumi (rispetto a un oceano).",
+        "L'acqua evapora ma il sale resta.",
+        "Perciò la concentrazione di sale aumenta.",
+        "Effetto: Mediterraneo più salato dell'Atlantico."
+      ],
+      "prova": {
+        "domanda": "Perché la Corrente del Golfo rende mite il clima dell'Europa nord-occidentale?",
+        "opzioni": [
+          "Perché aumenta di molto l'ampiezza delle maree",
+          "Perché rende il mare meno salato",
+          "Perché porta acqua calda dalle basse latitudini",
+          "Perché porta ghiaccio e acqua fredda dall'Artico"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Trasporta calore verso nord e riscalda l'aria sopra l'Atlantico settentrionale."
+      },
+      "perche": "Questi fenomeni spiegano perché le coste atlantiche hanno porti con chiuse o moli speciali, perché il Mediterraneo è più caldo e salato, perché in Norvegia i porti non ghiacciano nonostante la latitudine.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il livello del mare</b> sta salendo: negli ultimi decenni circa 3-4 mm all'anno in media globale (ghiacciai e calotte che fondono, acqua che si dilata scaldandosi). Sembra poco, ma su una <b>costa bassa</b> l'effetto orizzontale è grande. Con una pendenza uniforme: <b>arretramento = innalzamento / pendenza</b>. Se la pendenza è del 2 % (2 m di salita ogni 100 m) e il mare sale di 0,5 m, la riva si sposta di 0,5 / 0,02 = 25 m. Con una pendenza dell'1 % l'arretramento è 50 m. Prova con il simulatore.",
+      "approfondimento": "Casi limite. Il modello assume una costa uniforme e senza altre variazioni: in realtà conta la subsidenza (il suolo che si abbassa: in alcune aree del delta del Po è stato di diversi mm all'anno), la forza delle onde, la presenza di dune e dighe. Le proiezioni dell'innalzamento al 2100 dipendono dalle emissioni (da circa mezzo metro a oltre un metro); sono stime con incertezza. Errore tipico: dividere per la pendenza espressa in percentuale senza convertirla in numero decimale (2 % = 0,02).",
+      "spiegazioni_alternative": [
+        "Arretramento = innalzamento ÷ (pendenza/100).",
+        "Pendenza dimezzata → arretramento raddoppiato."
+      ],
+      "esempio_svolto": [
+        "Calcola l'arretramento",
+        "Spiaggia con pendenza 1 % (0,01). Il mare sale di 0,3 m.",
+        "Arretramento = 0,3 / 0,01 = 30 m.",
+        "Se la pendenza fosse 5 % (0,05): 0,3 / 0,05 = 6 m.",
+        "Conclusione: la costa più piatta arretra cinque volte di più."
+      ],
+      "prova": {
+        "domanda": "Il mare sale di 0,4 m su una spiaggia con pendenza del 2 %. Di quanto arretra la riva?",
+        "opzioni": [
+          "200 m",
+          "20 m",
+          "0,8 m",
+          "8 m"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "0,4 / 0,02 = 20 m."
+      },
+      "perche": "Una piccola variazione verticale causa una grande variazione orizzontale dove la costa è piatta. Per questo le pianure costiere (delta del Po, Bangladesh, isole del Pacifico) sono tra le zone più esposte.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il mare sale di 0,6 m su una costa con pendenza dell'1,5 %. Di quanti metri arretra la riva (modello a pendenza costante)?",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "Pendenza 1,5 % = 0,015; dividi 0,6 per 0,015.",
+      "spiegazione": "0,6 / 0,015 = 40 m."
+    },
+    {
+      "domanda": "Un tratto di costa ha pendenza del 4 %. Quanto dovrebbe salire il mare perché la riva si sposti di 30 m?",
+      "risposta_numerica": 1.2,
+      "tolleranza": 0.02,
+      "suggerimento": "Innalzamento = arretramento × pendenza decimale.",
+      "spiegazione": "30 × 0,04 = 1,2 m."
+    },
+    {
+      "domanda": "Se il mare sale di 3,5 mm all'anno, di quanti centimetri sale in 40 anni (con ritmo costante)?",
+      "risposta_numerica": 14,
+      "tolleranza": 0.1,
+      "suggerimento": "3,5 × 40 = 140 mm; 10 mm = 1 cm.",
+      "spiegazione": "3,5 mm × 40 = 140 mm = 14 cm."
+    },
+    {
+      "domanda": "Perché il Mediterraneo è più salato dell'Atlantico?",
+      "opzioni": [
+        "Ha una temperatura sempre più bassa",
+        "L'evaporazione supera gli apporti d'acqua dolce",
+        "Riceve più fiumi e più piogge dell'Atlantico",
+        "Ha maree molto più grandi dell'Atlantico"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "L'evaporazione supera gli apporti d'acqua dolce",
+      "spiegazione": "Nel Mediterraneo evaporano grandi quantità d'acqua e il sale resta: la concentrazione aumenta."
+    },
+    {
+      "domanda": "Quale caratteristica indica una costa bassa?",
+      "opzioni": [
+        "Calette rocciose",
+        "Fondali profondi a pochi metri dalla riva",
+        "Spiagge, lagune e fondali poco profondi",
+        "Falesie e scogliere"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Spiagge, lagune e fondali poco profondi",
+      "spiegazione": "Sono tratti tipici di coste con deposito di sedimenti."
+    },
+    {
+      "domanda": "Le maree sono causate principalmente da…",
+      "opzioni": [
+        "le piogge dei mesi invernali",
+        "le correnti oceaniche profonde",
+        "l'attrazione della Luna e del Sole",
+        "il vento che soffia con regolarità"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "l'attrazione della Luna e del Sole",
+      "spiegazione": "L'attrazione gravitazionale di Luna e Sole produce le maree; il vento causa le onde."
+    }
+  ]
+}

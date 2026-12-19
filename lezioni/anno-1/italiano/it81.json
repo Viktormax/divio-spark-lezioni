@@ -1,0 +1,231 @@
+{
+  "id": "it81",
+  "titolo": "Il riassunto",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Riassumere è la competenza che serve in ogni materia: ridurre un testo senza perdere l'essenziale, con parole proprie.",
+    "goals": [
+      "Individuare idee principali",
+      "Applicare il metodo in quattro passi",
+      "Evitare gli errori tipici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Metodo del riassunto</b>. 1) Leggi tutto il testo una volta. 2) Dividi in <b>sequenze</b> e dai a ciascuna un titolo breve. 3) Sottolinea le <b>informazioni essenziali</b> (chi, che cosa, quando, dove, perché). 4) Riscrivi con parole tue, in terza persona, al presente o al passato coerente, senza dettagli secondari né commenti personali. Di solito un riassunto è un terzo o un quarto dell'originale.",
+      "spiegazioni_alternative": [
+        "Prova la regola delle \"5 W\": chi? che cosa? dove? quando? perché? Se la risposta a ciascuna è nel tuo riassunto, è completo."
+      ],
+      "esempio_svolto": [
+        "Riduci a una frase",
+        "\"Ieri, nel pomeriggio, nel parco vicino a casa, Marco ha trovato un cane smarrito e lo ha portato al canile.\"",
+        "<b>Marco ha trovato un cane smarrito e lo ha portato al canile.</b>"
+      ],
+      "prova": {
+        "domanda": "Un riassunto deve contenere…",
+        "opzioni": [
+          "le informazioni essenziali con parole proprie",
+          "tutte le frasi principali copiate",
+          "opinioni personali",
+          "solo il titolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sintesi fedele."
+      },
+      "perche": "Se copi le frasi non hai capito: riscrivere con parole tue dimostra che hai compreso."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: copiare intere frasi; aggiungere giudizi (\"secondo me\"); mettere dettagli minori e dimenticare un passaggio importante; cambiare l'ordine dei fatti senza motivo; dimenticare i <b>connettivi</b> (poi, quindi, tuttavia). Controlla alla fine: si capisce anche senza avere il testo originale?",
+      "spiegazioni_alternative": [
+        "Prova a leggere il riassunto a un amico che non conosce il testo. Se capisce, funziona."
+      ],
+      "prova": {
+        "domanda": "Quale frase NON va in un riassunto?",
+        "opzioni": [
+          "Secondo me il libro è noioso",
+          "Marco parte per Roma",
+          "Poi incontra Luca",
+          "Alla fine torna a casa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I giudizi personali non vanno."
+      },
+      "perche": "Un buon riassunto è autonomo: chi lo legge deve poter capire la storia anche senza aver letto l'originale."
+    },
+    {
+      "testo": "<b>Riassumere una poesia o un testo epico</b>: segui l'ordine degli episodi e usa il presente storico. Per un testo letterario antico conserva i <b>nomi propri</b> e le tappe principali. Esempio sull'Odissea: \"Ulisse, dopo dieci anni di viaggio, torna a Itaca, si fa riconoscere da Penelope e sconfigge i Proci.\"",
+      "prova": {
+        "domanda": "Quale tempo si usa spesso per riassumere un racconto?",
+        "opzioni": [
+          "presente storico",
+          "futuro anteriore",
+          "congiuntivo",
+          "condizionale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rende immediata la sintesi."
+      },
+      "perche": "Nel riassunto di un poema il lessico si semplifica, ma la sequenza degli eventi resta quella dell'opera."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto è lungo, di norma, un riassunto?",
+      "opzioni": [
+        "circa un terzo del testo",
+        "lungo quanto il testo originale",
+        "il doppio del testo originale",
+        "una sola parola chiave"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "circa un terzo del testo",
+      "spiegazione": "Sintesi ridotta."
+    },
+    {
+      "domanda": "Prima di riassumere bisogna…",
+      "opzioni": [
+        "dividere in sequenze",
+        "imparare a memoria",
+        "tradurre",
+        "copiare i titoli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dividere in sequenze",
+      "spiegazione": "Metodo."
+    },
+    {
+      "domanda": "Le \"5 W\" servono a…",
+      "opzioni": [
+        "individuare le informazioni essenziali",
+        "correggere gli errori di ortografia",
+        "contare le parole di ogni riga",
+        "scegliere un titolo accattivante"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "individuare le informazioni essenziali",
+      "spiegazione": "Chi, che cosa, dove, quando, perché."
+    },
+    {
+      "domanda": "In un riassunto si evitano…",
+      "opzioni": [
+        "i giudizi personali",
+        "tutti i nomi propri",
+        "tutti i verbi coniugati",
+        "tutti i connettivi logici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i giudizi personali",
+      "spiegazione": "Si resta fedeli al testo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-it81-a",
+      "type": "aperta",
+      "lez": "it81",
+      "liv": "medio",
+      "titolo": "Riassumi un brano",
+      "q": "Leggi il brano e scrivine un riassunto di circa 20-35 parole, con parole tue.<br><br><i>Marta si svegliò prima dell’alba. Dalla finestra della cucina vedeva il mare ancora grigio e le barche ferme nel porto. Suo nonno, pescatore da una vita, non sarebbe uscito: il vento da ovest era troppo forte. Marta preparò il caffè per lui e rimase in silenzio ad ascoltare le onde. Capì che il nonno, quel giorno, non aveva paura del mare: aspettava soltanto il momento giusto. Quando il vento calò, lo vide sorridere e prendere le reti.</i>",
+      "parole": [
+        18,
+        38
+      ],
+      "traccia": [
+        "Chi sono i personaggi?",
+        "Che cosa impedisce di uscire in mare?",
+        "Che cosa capisce Marta?"
+      ],
+      "modello": "Marta e suo nonno, pescatore, restano a terra all’alba perché il vento è troppo forte. Marta capisce che il nonno non ha paura del mare, ma aspetta il momento giusto. Quando il vento cala, il nonno prende le reti ed esce.",
+      "griglia": [
+        {
+          "k": "fed",
+          "nome": "Fedeltà al testo: le informazioni principali ci sono",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Personaggi, ostacolo, ciò che Marta capisce, finale."
+        },
+        {
+          "k": "sin",
+          "nome": "Sintesi: lunghezza adeguata, niente dettagli inutili",
+          "peso": 2,
+          "auto": "lunghezza",
+          "liv": [
+            "Troppo lungo o troppo scarno",
+            "Quasi giusto",
+            "Breve e completo"
+          ],
+          "desc": "Un riassunto non contiene esempi né frasi copiate."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie: non hai ricopiato il testo",
+          "peso": 2,
+          "liv": [
+            "Frasi copiate quasi per intero",
+            "Alcune parti copiate",
+            "Tutto con parole tue"
+          ],
+          "desc": "Valuta tu: confronta con il brano."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "per",
+          "nome": "Marta e il nonno pescatore",
+          "sin": [
+            "Marta+nonno",
+            "nonno+pescatore"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ven",
+          "nome": "Il vento forte impedisce di uscire",
+          "sin": [
+            "vento+forte",
+            "vento+troppo",
+            "vento+impedisce",
+            "vento+non"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cap",
+          "nome": "Marta capisce: non è paura ma attesa del momento giusto",
+          "sin": [
+            "momento giusto",
+            "non ha paura",
+            "non aveva paura",
+            "aspetta",
+            "attesa",
+            "pazienza",
+            "prudenza"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fin",
+          "nome": "Quando il vento cala, il nonno esce",
+          "sin": [
+            "vento cala",
+            "vento calò",
+            "vento diminu",
+            "prende le reti",
+            "prese le reti",
+            "esce",
+            "uscì",
+            "esce in mare"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

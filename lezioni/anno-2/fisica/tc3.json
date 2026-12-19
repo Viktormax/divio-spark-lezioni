@@ -1,0 +1,143 @@
+{
+  "id": "tc3",
+  "titolo": "Passaggi di stato e propagazione del calore",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il ghiaccio fonde a 0 °C e resta a 0 °C finché non è tutto sciolto, anche se continui a scaldarlo. Dove va il calore? E come arriva dal Sole alla Terra attraverso il vuoto?",
+    "goals": [
+      "Descrivere i passaggi di stato",
+      "Calcolare il calore latente",
+      "Leggere una curva di riscaldamento",
+      "Distinguere conduzione, convezione, irraggiamento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Passaggi di stato</b>: fusione e solidificazione, vaporizzazione (ebollizione, evaporazione) e condensazione, sublimazione e brinamento. Durante il cambiamento di stato la <b>temperatura resta costante</b>: il calore serve a rompere i legami tra le molecole. Il calore necessario è <b>Q = m·L</b>, con <b>L</b> il <b>calore latente</b>: fusione dell'acqua 334 kJ/kg, vaporizzazione 2260 kJ/kg. Muovi il calore fornito nella simulazione e leggi la fase.",
+      "spiegazioni_alternative": [
+        "Tratti inclinati: la temperatura cambia (si usa Q = mcΔT). Tratti piatti: lo stato cambia (si usa Q = mL).",
+        "La pendenza dei tratti inclinati dipende dal calore specifico di ogni fase."
+      ],
+      "esempio_svolto": [
+        "Fondere 0,5 kg di ghiaccio già a 0 °C",
+        "Q = 0,5 · 334 = <b>167 kJ</b>",
+        "Vaporizzare 0,5 kg d'acqua a 100 °C: 1130 kJ."
+      ],
+      "prova": {
+        "domanda": "Durante la fusione del ghiaccio la temperatura…",
+        "opzioni": [
+          "resta a 0 °C",
+          "aumenta",
+          "diminuisce",
+          "oscilla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il calore rompe i legami."
+      },
+      "perche": "Vaporizzare costa molto più che fondere perché bisogna separare del tutto le molecole. Per questo il sudore raffredda: evaporando sottrae calore alla pelle. E perché un'ustione da vapore è peggiore di una da acqua bollente: il vapore cede 2260 kJ/kg condensando.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Curva di riscaldamento</b>. Per portare 1 kg di ghiaccio da −20 °C a vapore a 120 °C servono 5 fasi: 1) ghiaccio che si scalda (m·c_g·ΔT = 42 kJ); 2) fusione (334 kJ); 3) acqua che si scalda 0→100 (419 kJ); 4) ebollizione (2260 kJ); 5) vapore che si scalda (c ≈ 2000 J/(kg·K), 40 kJ). La somma è circa 3095 kJ; il 73% serve per vaporizzare.",
+      "spiegazioni_alternative": [
+        "Non scordare nessuna fase: ogni tratto è un conto separato. Ricordati di scrivere i passaggi."
+      ],
+      "esempio_svolto": [
+        "Quanto calore per portare 0,2 kg di ghiaccio a −10 °C fino ad acqua a 20 °C?",
+        "1) 0,2·2100·10 = 4200 J",
+        "2) 0,2·334000 = 66 800 J",
+        "3) 0,2·4186·20 = 16 744 J",
+        "Totale ≈ <b>87,7 kJ</b>"
+      ],
+      "prova": {
+        "domanda": "Nel viaggio da ghiaccio a vapore, la fase più costosa in energia è…",
+        "opzioni": [
+          "vaporizzazione",
+          "fusione",
+          "riscaldamento dell'acqua",
+          "riscaldamento del ghiaccio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L = 2260 kJ/kg."
+      },
+      "perche": "Mostra quanto sono \"grandi\" i calori latenti rispetto a quelli sensibili. Una pentola d'acqua che bolle assorbe energia per ore senza cambiare temperatura."
+    },
+    {
+      "testo": "<b>Propagazione del calore</b>. <b>Conduzione</b>: nei solidi, per urti tra particelle vicine; flusso Φ = λ·S·ΔT/d (dipende dal materiale, dalla sezione S, dal salto di temperatura e dallo spessore d). <b>Convezione</b>: nei fluidi, con moti di materia (aria calda sale, acqua che bolle). <b>Irraggiamento</b>: tramite onde elettromagnetiche, anche nel vuoto: così arriva il calore del Sole. Ogni corpo irradia con potenza ∝ T⁴ (Stefan-Boltzmann).",
+      "spiegazioni_alternative": [
+        "Toccando un metallo e un legno alla stessa temperatura, il metallo sembra più freddo: perché porta via calore più in fretta dalla mano."
+      ],
+      "esempio_svolto": [
+        "Tre modi per scaldarsi accanto al camino",
+        "Irraggiamento (la fiamma)",
+        "Convezione (l'aria calda)",
+        "Conduzione (il mattone caldo toccato)"
+      ],
+      "prova": {
+        "domanda": "Il calore del Sole arriva alla Terra per…",
+        "opzioni": [
+          "irraggiamento",
+          "conduzione",
+          "convezione",
+          "diffusione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nel vuoto."
+      },
+      "perche": "I metalli conducono bene (λ alto) perché hanno elettroni liberi; l'aria e il polistirolo isolano (λ basso): per questo i doppi vetri hanno un'intercapedine. Il thermos usa il vuoto contro conduzione/convezione e pareti argentate contro l'irraggiamento."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Fondere 2 kg di ghiaccio a 0 °C (L = 334 kJ/kg): Q (kJ)",
+      "risposta_numerica": 668,
+      "tolleranza": 1,
+      "suggerimento": "mL.",
+      "spiegazione": "668."
+    },
+    {
+      "domanda": "Vaporizzare 0,1 kg d'acqua a 100 °C (L = 2260 kJ/kg): Q (kJ)",
+      "risposta_numerica": 226,
+      "tolleranza": 1,
+      "suggerimento": "mL.",
+      "spiegazione": "226."
+    },
+    {
+      "domanda": "Durante l'ebollizione la temperatura dell'acqua…",
+      "opzioni": [
+        "resta a 100 °C",
+        "aumenta",
+        "diminuisce",
+        "dipende dal fuoco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "resta a 100 °C",
+      "spiegazione": "Calore latente."
+    },
+    {
+      "domanda": "La convezione avviene…",
+      "opzioni": [
+        "nei fluidi",
+        "nei solidi",
+        "nel vuoto",
+        "solo nei metalli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nei fluidi",
+      "spiegazione": "Moto di materia."
+    },
+    {
+      "domanda": "Il thermos usa il vuoto contro…",
+      "opzioni": [
+        "conduzione e convezione",
+        "l'irraggiamento solo",
+        "la fusione",
+        "l'evaporazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "conduzione e convezione",
+      "spiegazione": "Serve materia per trasmettere."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "dy3",
+  "titolo": "Piano inclinato e attrito in dinamica",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Nel primo anno il corpo sul piano inclinato stava fermo. Adesso scivola: con il secondo principio possiamo calcolare quanto accelera, con o senza attrito.",
+    "goals": [
+      "Scrivere F = m·a lungo e perpendicolarmente al piano",
+      "Calcolare l'accelerazione di discesa",
+      "Includere l'attrito dinamico",
+      "Trovare velocità e tempo alla fine del piano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Discesa senza attrito</b>. Lungo il piano agisce solo P∥ = m·g·sinθ; perpendicolarmente N = m·g·cosθ bilancia P⊥. Quindi <b>a = g·sinθ</b>, indipendente dalla massa. Con θ = 30° a = g/2 ≈ 4,9 m/s². Il moto lungo il piano è uniformemente accelerato: v = a·t, s = ½·a·t², v² = 2·a·s. Galileo usava piani inclinati proprio per rallentare la caduta.",
+      "spiegazioni_alternative": [
+        "Controllo: θ = 0° → a = 0; θ = 90° → a = g."
+      ],
+      "esempio_svolto": [
+        "Piano di 5 m inclinato di 30° (liscio, g = 10)",
+        "a = 10 · ½ = 5 m/s²",
+        "v² = 2 · 5 · 5 = 50 → <b>v ≈ 7,1 m/s</b> in fondo."
+      ],
+      "prova": {
+        "domanda": "L'accelerazione su un piano liscio inclinato dipende da…",
+        "opzioni": [
+          "l'angolo",
+          "la massa",
+          "la massa e l'angolo",
+          "l'area"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = g sinθ."
+      },
+      "perche": "Il piano \"diluisce\" la gravità: con θ piccolo l'accelerazione è piccola e si misura con strumenti rozzi. A 90° il piano è una parete verticale e a = g.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Discesa con attrito dinamico</b>. La forza di attrito è f = μd·N = μd·m·g·cosθ, opposta al moto. Lungo il piano: m·a = m·g·sinθ − μd·m·g·cosθ, quindi <b>a = g·(sinθ − μd·cosθ)</b>. Se il termine è negativo il corpo non parte (o, se già in moto, rallenta). Il corpo parte solo se tanθ &gt; μs.",
+      "spiegazioni_alternative": [
+        "Verifica: μd = 0 ritrova a = g sinθ.",
+        "Se tanθ = μd, a = 0: scivola a velocità costante."
+      ],
+      "esempio_svolto": [
+        "θ = 30°, μd = 0,2 (g = 10)",
+        "a = 10(0,5 − 0,2·0,866) = 10·0,327 ≈ <b>3,3 m/s²</b>"
+      ],
+      "prova": {
+        "domanda": "Se tanθ = μd, la discesa avviene…",
+        "opzioni": [
+          "a velocità costante",
+          "con accelerazione g",
+          "non avviene",
+          "con a = g sinθ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = 0."
+      },
+      "perche": "La massa si semplifica di nuovo: tutto scala con m. Quindi la discesa non dipende dalla massa neppure con attrito, solo da angolo e materiali."
+    },
+    {
+      "testo": "<b>Corpo che sale e poi ridiscende</b>. Quando il corpo sale lungo il piano, l'attrito dinamico è <b>rivolto verso il basso</b> e si somma alla componente del peso: <b>a_salita = −g·(sinθ + μd·cosθ)</b> (decelerazione). In discesa l'attrito punta verso l'alto: la decelerazione è minore. Per questo il tempo di discesa è maggiore di quello di salita, e il corpo torna più lento del lancio.",
+      "spiegazioni_alternative": [
+        "Metti sempre il verso dell'attrito opposto alla <b>velocità</b>, non al \"basso\" del piano."
+      ],
+      "esempio_svolto": [
+        "Lancio in salita a 6 m/s su θ = 30°, μd = 0,2 (g = 10)",
+        "a = −10(0,5 + 0,173) = −6,73 m/s²",
+        "Distanza di arresto = v²/(2|a|) = 36/13,5 ≈ <b>2,7 m</b>"
+      ],
+      "prova": {
+        "domanda": "In salita l'attrito è diretto…",
+        "opzioni": [
+          "verso il basso lungo il piano",
+          "verso l'alto lungo il piano",
+          "perpendicolare",
+          "nullo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si oppone al moto."
+      },
+      "perche": "L'attrito si oppone sempre al <b>moto</b>, quindi cambia verso quando il corpo inverte il moto. Con il conto di energia: il lavoro dell'attrito è dissipato in calore, quindi l'energia al ritorno è minore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "θ = 30°, piano liscio, g = 10: a (m/s²)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "g·sinθ.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Partendo da fermo con a = 5 m/s², dopo 2 s: velocità (m/s)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "a·t.",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "θ = 30°, μd = 0,3, g = 10: a (m/s²)",
+      "risposta_numerica": 2.4,
+      "tolleranza": 0.1,
+      "suggerimento": "g(sin−μcos).",
+      "spiegazione": "10(0,5 − 0,26) = 2,4."
+    },
+    {
+      "domanda": "Su un piano liscio, due corpi di massa diversa scivolano…",
+      "opzioni": [
+        "con la stessa accelerazione",
+        "il più pesante accelera di più",
+        "il più leggero accelera di più",
+        "non scivolano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "con la stessa accelerazione",
+      "spiegazione": "a = g sinθ."
+    },
+    {
+      "domanda": "Piano 4 m, a = 2 m/s² da fermo: velocità in fondo (m/s)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "√(2as).",
+      "spiegazione": "√16."
+    }
+  ]
+}

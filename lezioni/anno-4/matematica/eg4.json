@@ -1,0 +1,174 @@
+{
+  "id": "eg4",
+  "titolo": "Equazioni lineari in seno e coseno",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "a sin x + b cos x = c: seno e coseno insieme, di primo grado. Una strada passa dalla tangente, l'altra dall'angolo aggiunto, e dietro c'è un'idea bella: sommare due onde dà ancora un'onda.",
+    "goals": [
+      "Risolvere a sin x + b cos x = 0 con la tangente",
+      "Usare il metodo dell'angolo aggiunto",
+      "Capire quando l'equazione ha soluzioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Omogenea</b>: a sin x + b cos x = 0, termine noto zero. Se a ≠ 0, cos x = 0 non può essere soluzione (darebbe a sin x = 0 con sin x = ±1). Quindi dividi per cos x e ottieni <b>a tan x + b = 0</b>, cioè <b>tan x = −b/a</b>.",
+      "spiegazioni_alternative": [
+        "Se a sin x + b cos x = 0, il coseno non può essere zero (altrimenti anche il seno dovrebbe esserlo, ma insieme non sono mai entrambi zero). Quindi puoi dividere per cos x senza perdere soluzioni e ottenere a tan x = −b."
+      ],
+      "esempio_svolto": [
+        "sin x − √3 cos x = 0",
+        "cos x = 0 non è soluzione. Divido per cos x: tan x − √3 = 0.",
+        "tan x = √3 → <b>x = π/3 + kπ</b>.",
+        "Controllo: sin(π/3) − √3 cos(π/3) = √3/2 − √3/2 = 0 ✓."
+      ],
+      "prova": {
+        "domanda": "sin x + cos x = 0: x = ?",
+        "opzioni": [
+          "−π/4 + kπ",
+          "π/4 + kπ",
+          "π/2 + kπ",
+          "kπ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tan x = −1, quindi x = −π/4 + kπ."
+      },
+      "perche": "Dividere per cos x trasforma due funzioni in una sola: la tangente."
+    },
+    {
+      "testo": "<b>Angolo aggiunto</b> per a sin x + b cos x = c: scrivi il lato sinistro come <b>R sin(x + φ)</b>, con <b>R = √(a² + b²)</b> e φ tale che cos φ = a/R e sin φ = b/R. Poi dividi per R e risolvi sin(x + φ) = c/R.",
+      "approfondimento": "Esiste un terzo metodo: le formule parametriche con t = tan(x/2), che portano tutto a un'equazione algebrica. È più lungo ma funziona sempre.",
+      "spiegazioni_alternative": [
+        "Il trucco è trasformare due onde (seno e coseno) in una sola, più alta: R sin(x + φ). R è la lunghezza del segmento che unisce l'origine al punto (a, b), cioè √(a² + b²). Dopo, l'equazione diventa una semplice sin = numero."
+      ],
+      "esempio_svolto": [
+        "√3 sin x + cos x = 1",
+        "R = √(3 + 1) = 2, cos φ = √3/2 e sin φ = 1/2: φ = π/6.",
+        "Equazione: 2 sin(x + π/6) = 1 → sin(x + π/6) = 1/2.",
+        "x + π/6 = π/6 + 2kπ → <b>x = 2kπ</b>.",
+        "x + π/6 = 5π/6 + 2kπ → <b>x = 2π/3 + 2kπ</b>.",
+        "Controllo con x = 2π/3: √3 · √3/2 − 1/2 = 1 ✓."
+      ],
+      "prova": {
+        "domanda": "Per sin x + cos x, quanto vale R?",
+        "opzioni": [
+          "√2",
+          "2",
+          "1",
+          "√3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "R = √(1 + 1) = √2."
+      },
+      "perche": "R sin(x + φ) = R sin x cos φ + R cos x sin φ. Confrontando con a sin x + b cos x: a = R cos φ e b = R sin φ."
+    },
+    {
+      "testo": "L'angolo aggiunto dice anche <b>quando c'è soluzione</b>: R sin(x + φ) sta tra −R e R. Quindi a sin x + b cos x = c ha soluzioni solo se <b>|c| ≤ √(a² + b²)</b>.",
+      "spiegazioni_alternative": [
+        "Un'onda singola R sin(x + φ) oscilla tra −R e R, non esce mai da lì. Se il numero c che vuoi ottenere è fuori da questo intervallo, nessun x funziona. Esempio: 3 sin x + 4 cos x = 6 non ha soluzioni, perché R = 5."
+      ],
+      "esempio_svolto": [
+        "sin x + cos x = 2",
+        "R = √2 ≈ 1,41 e 2 > √2.",
+        "<b>Nessuna soluzione</b>."
+      ],
+      "prova": {
+        "domanda": "3 sin x + 4 cos x = 6 ha soluzioni?",
+        "opzioni": [
+          "No, perché R = 5 e 6 > 5",
+          "Sì, perché 6 > 5",
+          "Sì, una sola",
+          "Sì, infinite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "R = √(9 + 16) = 5 e |6| > 5: nessuna soluzione."
+      },
+      "perche": "È il limite di qualsiasi onda: non può superare la sua ampiezza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "sin x − cos x = 0 con 0 ≤ x ≤ π. La soluzione è…",
+      "opzioni": [
+        "π/4",
+        "3π/4",
+        "π/4 e 3π/4",
+        "Nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/4",
+      "spiegazione": "tan x = 1 → x = π/4 + kπ, e in [0, π] c'è solo π/4."
+    },
+    {
+      "domanda": "R per 3 sin x + 4 cos x",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "R = √(a² + b²).",
+      "spiegazione": "√(9 + 16) = 5."
+    },
+    {
+      "domanda": "sin x + cos x = 2 ha soluzioni?",
+      "opzioni": [
+        "No, perché 2 > √2",
+        "Sì, due",
+        "Sì, una",
+        "Sì, infinite"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, perché 2 > √2",
+      "spiegazione": "R = √2 e |2| > √2."
+    },
+    {
+      "domanda": "sin x + √3 cos x = 0: x = ?",
+      "opzioni": [
+        "2π/3 + kπ",
+        "π/3 + kπ",
+        "π/6 + kπ",
+        "5π/6 + kπ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2π/3 + kπ",
+      "spiegazione": "tan x = −√3 → x = −π/3 + kπ = 2π/3 + kπ."
+    },
+    {
+      "domanda": "Soluzioni di sin x + cos x = 1 con 0 ≤ x < 2π?",
+      "opzioni": [
+        "0 e π/2",
+        "π/4 e 3π/4",
+        "0 e π",
+        "π/2 e π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 e π/2",
+      "spiegazione": "√2 sin(x + π/4) = 1 → sin(x + π/4) = √2/2 → x = 0 oppure x = π/2."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-eg4-a",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "eg4",
+      "liv": "verifica",
+      "titolo": "Equazione lineare in seno e coseno",
+      "q": "Risolvi nell’intervallo [0; 2π).",
+      "eq": "sin(x)+cos(x)=1",
+      "int": [
+        "0",
+        "2*pi"
+      ],
+      "intTxt": "[0; 2π)",
+      "sol": [
+        "0",
+        "pi/2"
+      ],
+      "hint": [
+        "Puoi elevare al quadrato (poi verifica le soluzioni) oppure usare il metodo dell’angolo aggiunto."
+      ],
+      "svolto": [
+        "Elevando al quadrato: 1 + 2 sin x cos x = 1, quindi sin x cos x = 0, cioè sin x = 0 o cos x = 0. Tra x = 0, π, π/2, 3π/2 vanno bene solo 0 e π/2 (si verifica per sostituzione)."
+      ]
+    }
+  ]
+}

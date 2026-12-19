@@ -1,0 +1,134 @@
+{
+  "id": "mw3",
+  "titolo": "Onde elettromagnetiche e spettro",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Radio, microonde, luce, raggi X: sono la stessa onda con lunghezze d'onda diverse. Il tuo telefono, il forno, il medico e il sole lavorano tutti con Maxwell.",
+    "goals": [
+      "Collegare f, λ e c",
+      "Descrivere lo spettro e.m.",
+      "Calcolare l'intensità e l'energia dell'onda",
+      "Spiegare pressione di radiazione e antenne"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Tutte le onde e.m. vanno a <b>c = λ·f</b> nel vuoto. Lo <b>spettro</b>, per λ decrescente: <b>onde radio</b> (m-km), <b>microonde</b> (mm-cm: forno, radar, Wi-Fi 12 cm), <b>infrarosso</b> (calore), <b>visibile</b> (400-700 nm), <b>ultravioletto</b> (abbronzatura), <b>raggi X</b> (nm-pm: radiografie), <b>raggi γ</b> (nuclei). Il visibile è una piccolissima banda.",
+      "spiegazioni_alternative": [
+        "Alta frequenza = piccola λ = più energia per fotone (vedi quantistica).",
+        "UV, X e γ sono ionizzanti: possono rompere molecole e DNA."
+      ],
+      "esempio_svolto": [
+        "Wi-Fi a 2,4 GHz",
+        "λ = 3×10⁸/2,4×10⁹ = <b>12,5 cm</b>",
+        "Radio FM a 100 MHz: 3 m."
+      ],
+      "prova": {
+        "domanda": "Quale ha frequenza maggiore?",
+        "opzioni": [
+          "raggi X",
+          "microonde",
+          "radio FM",
+          "infrarosso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "λ minore."
+      },
+      "perche": "Non c'è differenza di natura, solo di frequenza: le onde radio e i raggi γ sono lo stesso fenomeno. La frequenza determina come interagiscono con la materia (assorbite, riflesse, ionizzanti)."
+    },
+    {
+      "testo": "<b>Intensità e densità di energia</b>: l'onda trasporta energia. <b>u = ε₀E²</b> (metà elettrica, metà magnetica). <b>Intensità</b> (potenza per area): <b>I = ½·c·ε₀·E₀²</b>. Per una sorgente puntiforme di potenza P: <b>I = P/(4πr²)</b>. Il Sole sulla Terra dà circa <b>1361 W/m²</b> (costante solare), cioè E₀ ≈ 1000 V/m. <b>Pressione di radiazione</b>: p = I/c (assorbimento): minuscola, ma spiega le code delle comete e le vele solari.",
+      "spiegazioni_alternative": [
+        "I cala come 1/r²: dimezzare la distanza quadruplica l'intensità."
+      ],
+      "esempio_svolto": [
+        "Lampada 100 W, r = 2 m (sorgente puntiforme)",
+        "I = 100/(4π·4) = <b>2 W/m²</b>",
+        "E₀ = √(2I/(cε₀)) ≈ 39 V/m."
+      ],
+      "prova": {
+        "domanda": "L'intensità di una sorgente puntiforme dipende da…",
+        "opzioni": [
+          "1/r²",
+          "1/r",
+          "r",
+          "non cambia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4πr²."
+      },
+      "perche": "Il campo contiene energia: u = ½ε₀E² + B²/2μ₀, uguali nell'onda. Spostandosi a c, il flusso di energia è u·c; la media dà il fattore ½."
+    },
+    {
+      "testo": "<b>Produzione e rivelazione</b>. Cariche accelerate emettono onde e.m.: un'<b>antenna</b> è un conduttore in cui la corrente oscilla a frequenza f. L'antenna ricevente ha lunghezza ~λ/2 o λ/4 per entrare in risonanza. Il segnale è modulato in <b>ampiezza (AM)</b> o <b>frequenza (FM)</b>. Applicazioni: radar (eco), GPS, telecomunicazioni, termografia (IR), risonanza (radio+B), radiografie (X).",
+      "spiegazioni_alternative": [
+        "Carica che oscilla = onda alla stessa frequenza."
+      ],
+      "esempio_svolto": [
+        "Antenna a λ/2 per FM a 100 MHz",
+        "λ = 3 m → lunghezza <b>1,5 m</b>",
+        "Radar: eco in 200 µs → distanza = c·t/2 = 30 km."
+      ],
+      "prova": {
+        "domanda": "Un'onda e.m. è emessa da cariche…",
+        "opzioni": [
+          "accelerate",
+          "ferme",
+          "a velocità costante",
+          "neutre"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Serve accelerazione."
+      },
+      "perche": "Una carica ferma o a velocità costante non irradia: serve accelerazione. È per questo che gli elettroni nell'antenna, oscillando, emettono. Nell'atomo classico gli elettroni orbitando dovrebbero irradiare e cadere nel nucleo: problema che porta alla fisica quantistica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f = 6×10¹⁴ Hz: λ (nm)",
+      "risposta_numerica": 500,
+      "tolleranza": 2,
+      "suggerimento": "c/f.",
+      "spiegazione": "500 nm."
+    },
+    {
+      "domanda": "Radar: eco dopo 400 µs, distanza (km)",
+      "risposta_numerica": 60,
+      "tolleranza": 0.5,
+      "suggerimento": "ct/2.",
+      "spiegazione": "60 km."
+    },
+    {
+      "domanda": "P = 400 W, r = 4 m: I (W/m²)",
+      "risposta_numerica": 1.99,
+      "tolleranza": 0.05,
+      "suggerimento": "P/4πr².",
+      "spiegazione": "≈2 W/m²."
+    },
+    {
+      "domanda": "Quale è ionizzante?",
+      "opzioni": [
+        "raggi X",
+        "Wi-Fi",
+        "radio",
+        "infrarosso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "raggi X",
+      "spiegazione": "Alta energia."
+    },
+    {
+      "domanda": "Distanza dimezzata: I…",
+      "opzioni": [
+        "quadruplica",
+        "raddoppia",
+        "si dimezza",
+        "resta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quadruplica",
+      "spiegazione": "1/r²."
+    }
+  ]
+}

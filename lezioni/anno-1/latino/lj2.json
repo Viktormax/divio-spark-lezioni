@@ -1,0 +1,145 @@
+{
+  "id": "lj2",
+  "titolo": "Aggettivi in -er: pulcher, niger, miser",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Come i nomi puer e ager, anche alcuni aggettivi escono in -er al maschile: il dizionario ti dice se la e cade.",
+    "goals": [
+      "Declinare pulcher, pulchra, pulchrum",
+      "Declinare niger, nigra, nigrum",
+      "Riconoscere miser e liber",
+      "Scegliere il modello giusto dal genitivo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli aggettivi maschili in <b>-er</b>: <b>pulcher, pulchra, pulchrum</b> (bello): il tema è pulchr-, la e cade: pulcher, pulchri, pulchro, pulchrum, pulcher, pulchro. Femminile <b>pulchra</b> (1ª decl.), neutro <b>pulchrum</b>. <b>niger, nigra, nigrum</b> (nero) e <b>sacer, sacra, sacrum</b> (sacro): anche qui la e cade. <b>miser, misera, miserum</b> (infelice) e <b>liber, libera, liberum</b> (libero): la e resta: miser, miseri, misero...",
+      "spiegazioni_alternative": [
+        "Se il femminile è -ra preceduto da consonante (pulchra): la e cade. Se è -era (misera): la e resta."
+      ],
+      "esempio_svolto": [
+        "<b>Villa pulchra</b>, <b>agri pulchri</b>, <b>templum pulchrum</b>: la bella villa, i bei campi, il bel tempio.",
+        "<b>Pueri miseri</b>: i ragazzi infelici."
+      ],
+      "prova": {
+        "domanda": "Genitivo di \"niger\":",
+        "opzioni": [
+          "nigri",
+          "niqueri",
+          "nigeri",
+          "nigrae"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La e cade."
+      },
+      "perche": "Il maschile in -er è il tema nudo: il femminile (pulchra, misera) ti rivela se la e è parte del tema. Il dizionario scrive pulcher, pulchra, pulchrum: guarda il femminile."
+    },
+    {
+      "testo": "<b>Tabella pulcher / miser</b>. Sing. m.: pulcher, pulchri, pulchro, pulchrum, pulcher, pulchro; miser, miseri, misero, miserum, miser, misero. Femminile e neutro seguono bona e bonum con i rispettivi temi. Plur.: pulchri, pulchrorum, pulchris, pulchros / miseri, miserorum... Altri: <b>aeger, aegra, aegrum</b> (malato), <b>noster, nostra, nostrum</b> (nostro), <b>vester, vestra, vestrum</b> (vostro), <b>tener, tenera, tenerum</b> (tenero), <b>asper, aspera, asperum</b> (aspro). Vocativo singolare m.: coincide col nominativo (pulcher!, miser!).",
+      "spiegazioni_alternative": [
+        "Per i nomi (puer, ager) e gli aggettivi (miser, pulcher) la regola è la stessa."
+      ],
+      "esempio_svolto": [
+        "<b>Puer pulcher</b> / <b>puella pulchra</b> / <b>donum pulchrum</b>.",
+        "<b>Magister noster</b>: il nostro maestro; <b>magistri nostri</b>: dei nostri maestri."
+      ],
+      "prova": {
+        "domanda": "Il femminile di \"aeger\" è…",
+        "opzioni": [
+          "aegra",
+          "aegera",
+          "aegrae",
+          "aegrus"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La e cade."
+      },
+      "perche": "Anche gli aggettivi mantengono la logica dei nomi in -er: con pochi modelli puoi declinarne decine."
+    },
+    {
+      "testo": "<b>Tradurre frasi con aggettivi</b>. <b>Pueri miseri agros pulchros spectant.</b> pueri miseri (nom. plur.) soggetto; agros pulchros (acc. plur. m.) oggetto: I ragazzi infelici guardano i bei campi. <b>Aegrum puerum magister monet.</b> aegrum puerum acc.; magister nom.: Il maestro ammonisce il ragazzo malato. Sbagliare caso o genere dell'aggettivo porta a una frase senza senso: un controllo di concordanza è sempre utile.",
+      "spiegazioni_alternative": [
+        "Usa l'aggettivo come \"indizio\": sul nome ambiguo (rosae) un aggettivo come bonae conferma f."
+      ],
+      "esempio_svolto": [
+        "<b>Nostri nautae</b> (nom. plur.): i nostri marinai.",
+        "<b>Libera patria</b>: la patria libera."
+      ],
+      "prova": {
+        "domanda": "Accusativo plurale di \"magister noster\":",
+        "opzioni": [
+          "magistros nostros",
+          "magistri nostri",
+          "magistrum nostrum",
+          "magistrorum nostrorum"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "m. acc. plur."
+      },
+      "perche": "L'aggettivo ti aiuta a identificare il caso del nome: se bonos accompagna un nome, quello è accusativo plurale m."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Accusativo singolare di \"puer pulcher\":",
+      "opzioni": [
+        "puerum pulchrum",
+        "puerum pulcherum",
+        "puero pulchro",
+        "pueri pulchri"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "puerum pulchrum",
+      "spiegazione": "La e cade."
+    },
+    {
+      "domanda": "Femminile di \"miser\":",
+      "opzioni": [
+        "misera",
+        "misra",
+        "miserae",
+        "miserus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "misera",
+      "spiegazione": "La e resta."
+    },
+    {
+      "domanda": "Genitivo plurale di \"magister noster\":",
+      "opzioni": [
+        "magistrorum nostrorum",
+        "magistri nostri",
+        "magistros nostros",
+        "magistris nostris"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "magistrorum nostrorum",
+      "spiegazione": "-orum."
+    },
+    {
+      "domanda": "Nominativo plurale m. di \"pulcher\":",
+      "opzioni": [
+        "pulchri",
+        "pulcheri",
+        "pulchrae",
+        "pulchra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pulchri",
+      "spiegazione": "Tema pulchr-."
+    },
+    {
+      "domanda": "\"Aegra puella\" è…",
+      "opzioni": [
+        "la ragazza malata (nom.)",
+        "il ragazzo malato",
+        "le ragazze malate",
+        "i ragazzi malati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la ragazza malata (nom.)",
+      "spiegazione": "f. sing. nom."
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "sc3",
+  "titolo": "Scomposizione completa e MCD di polinomi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Ora metti insieme tutto: raccoglimenti, prodotti notevoli, Ruffini. Si parte sempre dal più semplice, e si prosegue finché ogni fattore è irriducibile. Con le scomposizioni calcoli anche MCD e mcm di polinomi.",
+    "goals": [
+      "Scegliere la strategia nell'ordine giusto",
+      "Usare Ruffini per scomporre un polinomio di terzo grado",
+      "Calcolare MCD e mcm di polinomi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ordine delle strategie</b>: 1) raccoglimento totale, 2) a seconda del numero di termini: due termini → differenza di quadrati, tre termini → quadrato di binomio o trinomio speciale, quattro o più → raccoglimento parziale o Ruffini. 3) Controlla se i fattori trovati si scompongono ancora.",
+      "spiegazioni_alternative": [
+        "Segui un ordine: prima il raccoglimento totale; poi guarda quanti termini ci sono e scegli il metodo; infine controlla se i fattori trovati si possono ancora scomporre. Esempio: 2x³ − 8x = 2x(x² − 4) = 2x(x − 2)(x + 2)."
+      ],
+      "esempio_svolto": [
+        "2x³ − 8x",
+        "Raccolgo 2x: 2x(x² − 4).",
+        "In parentesi c'è una differenza di quadrati: x² − 4 = (x + 2)(x − 2).",
+        "<b>2x(x + 2)(x − 2)</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo per scomporre 3x³ − 12x?",
+        "opzioni": [
+          "Raccogliere 3x",
+          "Differenza di quadrati subito",
+          "Ruffini",
+          "Elevare al quadrato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il raccoglimento totale va sempre per primo."
+      },
+      "perche": "Il raccoglimento totale va fatto per primo perché semplifica i numeri. Poi il numero di termini indica la tecnica più probabile."
+    },
+    {
+      "testo": "<b>Ruffini per la scomposizione</b>: per un polinomio di grado 3 o più, cerca una radice tra i divisori del termine noto. Se P(a) = 0, dividi per (x − a) con Ruffini e scrivi P = (x − a) · Q.",
+      "spiegazioni_alternative": [
+        "Per polinomi di terzo grado o più, prova valori dei divisori del termine noto (±1, ±2, ...) finché ne trovi uno che annulla il polinomio. Quello è la radice a: dividi per (x − a) con Ruffini e scomponi il quoziente."
+      ],
+      "esempio_svolto": [
+        "x³ − 6x² + 11x − 6",
+        "Provo i divisori di 6: P(1) = 1 − 6 + 11 − 6 = 0. Radice 1.",
+        "Ruffini per (x − 1): quoziente x² − 5x + 6.",
+        "x² − 5x + 6 = (x − 2)(x − 3).",
+        "<b>(x − 1)(x − 2)(x − 3)</b>."
+      ],
+      "prova": {
+        "domanda": "Quali numeri provi come radici di x³ + 2x² − 5x − 6?",
+        "opzioni": [
+          "I divisori di 6",
+          "I divisori di 2",
+          "Solo 1",
+          "Tutti i numeri"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le radici intere dividono il termine noto, −6."
+      },
+      "perche": "Per il teorema di Ruffini, se P(a) = 0 allora (x − a) è un fattore. Le radici intere, se ci sono, dividono il termine noto."
+    },
+    {
+      "testo": "Per <b>MCD</b> e <b>mcm</b> di polinomi: scomponi ognuno. Il <b>MCD</b> è il prodotto dei fattori comuni con esponente minimo, il <b>mcm</b> il prodotto di tutti i fattori con esponente massimo. Come per i numeri.",
+      "spiegazioni_alternative": [
+        "Il procedimento è lo stesso dei numeri: scomponi tutto. Per il MCD prendi i fattori comuni con l'esponente più basso; per il mcm tutti i fattori con l'esponente più alto. Esempio: x² − 1 e x² − x: MCD = x − 1, mcm = x(x − 1)(x + 1)."
+      ],
+      "esempio_svolto": [
+        "MCD e mcm di x² − 1 e x² + 2x + 1",
+        "x² − 1 = (x − 1)(x + 1) e x² + 2x + 1 = (x + 1)².",
+        "MCD = <b>x + 1</b>.",
+        "mcm = <b>(x − 1)(x + 1)²</b>."
+      ],
+      "prova": {
+        "domanda": "MCD di x² − 4 e x − 2?",
+        "opzioni": [
+          "x − 2",
+          "x + 2",
+          "x² − 4",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x² − 4 = (x − 2)(x + 2)."
+      },
+      "perche": "È lo stesso metodo dei fattori primi: qui i \"primi\" sono i polinomi irriducibili."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Scomponi x³ − x.",
+      "opzioni": [
+        "x(x + 1)(x − 1)",
+        "x²(x + 1)(x − 1)",
+        "(x − 1)³",
+        "x(x² + 1)(x − 1)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x(x + 1)(x − 1)",
+      "spiegazione": "x(x² − 1)."
+    },
+    {
+      "domanda": "x³ − 8: provando x = 2 si ottiene P(2) = …",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "8 − 8.",
+      "spiegazione": "0: x − 2 è fattore."
+    },
+    {
+      "domanda": "mcm di x e x² − x?",
+      "opzioni": [
+        "x(x − 1)",
+        "x²(x − 1)",
+        "x² − 1",
+        "(x − 1)²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x(x − 1)",
+      "spiegazione": "x² − x = x(x − 1) contiene già x."
+    },
+    {
+      "domanda": "2x² − 18 si scompone come…",
+      "opzioni": [
+        "2(x + 3)(x − 3)",
+        "(2x + 3)(x − 3)",
+        "2(x − 3)²",
+        "(x + 9)(2x − 2)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2(x + 3)(x − 3)",
+      "spiegazione": "Raccolgo 2 e poi differenza di quadrati."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-sc3-a",
+      "type": "espressione",
+      "lez": "sc3",
+      "liv": "medio",
+      "titolo": "Scomposizione completa",
+      "q": "Scomponi completamente.",
+      "start": "x^3-4x",
+      "forma": "scomposta",
+      "hint": [
+        "Prima il raccoglimento totale, poi guarda cosa resta."
+      ],
+      "svolto": [
+        {
+          "e": "x(x^2-4)",
+          "c": "raccolgo x"
+        },
+        {
+          "e": "x(x-2)(x+2)",
+          "c": "x² − 4 è una differenza di quadrati"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "x(x^2-4)",
+          "msg": "Il fattore x²−4 si può ancora scomporre: è una differenza di quadrati."
+        }
+      ]
+    },
+    {
+      "id": "esm1-sc3-b",
+      "type": "espressione",
+      "lez": "sc3",
+      "liv": "verifica",
+      "titolo": "Scomposizione in due passaggi",
+      "q": "Scomponi completamente.",
+      "start": "2x^2-8x+6",
+      "forma": "scomposta",
+      "hint": [
+        "Raccogli il 2, poi cerca due numeri con somma −4 e prodotto 3."
+      ],
+      "svolto": [
+        {
+          "e": "2(x^2-4x+3)",
+          "c": "raccolgo 2"
+        },
+        {
+          "e": "2(x-1)(x-3)",
+          "c": "cerco due numeri con somma −4 e prodotto 3: −1 e −3"
+        }
+      ],
+      "min": 1
+    },
+    {
+      "id": "esm1-sc3-c",
+      "type": "espressione",
+      "lez": "sc3",
+      "liv": "verifica",
+      "titolo": "Quarta potenza",
+      "q": "Scomponi completamente in fattori irriducibili.",
+      "start": "x^4-16",
+      "forma": "scomposta",
+      "hint": [
+        "x⁴ = (x²)² e 16 = 4²: differenza di quadrati. Poi guarda se un fattore si scompone ancora."
+      ],
+      "svolto": [
+        {
+          "e": "(x^2-4)(x^2+4)",
+          "c": "differenza di quadrati"
+        },
+        {
+          "e": "(x-2)(x+2)(x^2+4)",
+          "c": "x² − 4 si scompone ancora; x² + 4 no"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "(x^2-4)(x^2+4)",
+          "msg": "x²−4 si può ancora scomporre. Il fattore x²+4, invece, è irriducibile."
+        }
+      ]
+    }
+  ]
+}

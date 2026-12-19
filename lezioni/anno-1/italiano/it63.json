@@ -1,0 +1,129 @@
+{
+  "id": "it63",
+  "titolo": "Gli strumenti dell’epica",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Il verso, gli epiteti, le similitudini: i poemi omerici hanno uno stile riconoscibile. Imparare a riconoscerlo serve anche per leggere Virgilio e Dante.",
+    "goals": [
+      "Riconoscere epiteti e formule",
+      "Distinguere similitudine e metafora",
+      "Capire il ruolo degli dei"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Epiteto</b>: un aggettivo o una breve espressione fissa che accompagna un nome (<b>Achille piè veloce</b>, <b>Ulisse dal multiforme ingegno</b>, <b>Atena dagli occhi lucenti</b>). Le <b>formule</b> sono frasi ripetute uguali in situazioni simili (l'aurora \"dalle dita di rosa\"). Aiutavano a memorizzare e creavano un ritmo.",
+      "spiegazioni_alternative": [
+        "Come un soprannome fisso: \"il Magnifico\", \"il Grande\". Lo stesso accade con gli eroi omerici."
+      ],
+      "prova": {
+        "domanda": "\"Achille piè veloce\" è un…",
+        "opzioni": [
+          "epiteto",
+          "paragone",
+          "proverbio",
+          "verso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Aggettivo fisso."
+      },
+      "perche": "Per noi la ripetizione può sembrare monotona, ma per chi ascoltava era un modo di riconoscere subito il personaggio."
+    },
+    {
+      "testo": "La <b>similitudine</b> paragona due cose con \"come\", \"simile a\", \"quale\". Nell'epica si espande in <b>similitudini ampie</b> che interrompono l'azione e la illuminano con immagini della vita quotidiana: un guerriero che cade è come un albero abbattuto, una folla che avanza è come uno sciame d'api. La <b>metafora</b> invece sostituisce un termine con un altro senza \"come\": \"è un leone\".",
+      "spiegazioni_alternative": [
+        "Similitudine = \"A è come B\". Metafora = \"A è B\". Con il come c'è sempre la similitudine."
+      ],
+      "esempio_svolto": [
+        "Riconosci la figura",
+        "\"È forte come un leone.\" → <b>similitudine</b>",
+        "\"È un leone.\" → <b>metafora</b>"
+      ],
+      "prova": {
+        "domanda": "\"Ha una voce d'oro\" è…",
+        "opzioni": [
+          "una metafora",
+          "una similitudine",
+          "un epiteto",
+          "una formula"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nessun \"come\"."
+      },
+      "perche": "Le similitudini portano nel poema il mondo di tutti i giorni: campi, animali, fiumi. Per questo il poema sembra vicino a chi lo ascolta."
+    },
+    {
+      "testo": "<b>Gli dei</b> intervengono nelle vicende degli uomini: proteggono o ostacolano gli eroi (Atena aiuta Ulisse, Poseidone lo ostacola). Il fenomeno si chiama <b>meraviglioso</b> o <b>macchina divina</b>. L'<b>esametro</b> è il verso dell'epica greca e latina: sei piedi, un ritmo lento e solenne. In italiano si traduce in versi più liberi, perché la metrica antica si basa su sillabe lunghe e brevi.",
+      "spiegazioni_alternative": [
+        "Se un fatto sembra impossibile da spiegare con la logica, nell'epica la spiegazione è un intervento divino."
+      ],
+      "prova": {
+        "domanda": "L'esametro è…",
+        "opzioni": [
+          "il verso dell'epica antica",
+          "un tipo di divinità",
+          "una figura retorica",
+          "un epiteto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sei piedi."
+      },
+      "perche": "Gli dei greci sono potenti ma simili agli uomini: litigano, amano, si vendicano. Il destino (moira) però vale più di loro."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è un epiteto omerico?",
+      "opzioni": [
+        "Ulisse dal multiforme ingegno",
+        "Ulisse è come un leone",
+        "Ulisse è un leone",
+        "Ulisse partì"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ulisse dal multiforme ingegno",
+      "spiegazione": "Qualifica fissa."
+    },
+    {
+      "domanda": "\"Corre come il vento\" è…",
+      "opzioni": [
+        "una similitudine",
+        "una metafora",
+        "un epiteto",
+        "un esametro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una similitudine",
+      "spiegazione": "C'è \"come\"."
+    },
+    {
+      "domanda": "Perché le similitudini epiche portano scene quotidiane?",
+      "opzioni": [
+        "avvicinano l'azione a chi ascolta",
+        "allungano senza motivo",
+        "sostituiscono gli dei",
+        "servono per la metrica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "avvicinano l'azione a chi ascolta",
+      "spiegazione": "Rendono vivida la scena."
+    },
+    {
+      "domanda": "La \"macchina divina\" è…",
+      "opzioni": [
+        "l'intervento degli dei nella storia",
+        "una nave magica che porta gli eroi",
+        "un tipo di verso usato nell'epica",
+        "un'invenzione moderna del teatro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'intervento degli dei nella storia",
+      "spiegazione": "Meraviglioso."
+    }
+  ]
+}

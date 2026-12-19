@@ -1,0 +1,118 @@
+{
+  "id": "cl2",
+  "titolo": "Angoli alla circonferenza",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un angolo che ha il vertice sulla circonferenza è sempre la metà dell'angolo al centro che insiste sullo stesso arco. È il teorema più usato della geometria del cerchio.",
+    "goals": [
+      "Distinguere angolo al centro e angolo alla circonferenza",
+      "Applicare il teorema",
+      "Usare l'angolo in una semicirconferenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Teorema</b>: l'angolo alla circonferenza è la <b>metà</b> dell'angolo al centro che insiste sullo stesso arco. Muovi l'arco e guarda i due angoli.",
+      "spiegazioni_alternative": [
+        "L'angolo alla circonferenza è sempre la metà dell'angolo al centro che guarda lo stesso arco. Esempio: angolo al centro 80° → angolo alla circonferenza 40°."
+      ],
+      "esempio_svolto": [
+        "Angolo al centro di 100°",
+        "Angolo alla circonferenza sullo stesso arco: <b>50°</b>."
+      ],
+      "prova": {
+        "domanda": "Angolo al centro 140°: angolo alla circonferenza?",
+        "opzioni": [
+          "70°",
+          "140°",
+          "280°",
+          "35°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Metà."
+      },
+      "perche": "Si dimostra con il triangolo isoscele OAB (due raggi): l'angolo esterno è la somma dei due interni non adiacenti, cioè il doppio di uno di essi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tutti gli angoli alla circonferenza che insistono sullo <b>stesso arco</b> sono uguali. Se l'arco è una <b>semicirconferenza</b>, l'angolo è <b>retto</b>: un triangolo inscritto con un lato diametro è rettangolo.",
+      "spiegazioni_alternative": [
+        "Tutti gli angoli alla circonferenza che guardano lo stesso arco sono uguali. Se l'arco è mezza circonferenza l'angolo vale 90°: ecco perché un triangolo inscritto che ha un lato come diametro è rettangolo."
+      ],
+      "esempio_svolto": [
+        "Triangolo ABC inscritto, con AB diametro",
+        "L'angolo in C insiste su una semicirconferenza: <b>90°</b>."
+      ],
+      "prova": {
+        "domanda": "Un triangolo inscritto con un lato diametro è…",
+        "opzioni": [
+          "rettangolo",
+          "equilatero",
+          "isoscele",
+          "ottusangolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Angolo di 90° opposto al diametro."
+      },
+      "perche": "Semicirconferenza = angolo al centro di 180°; la metà è 90°."
+    },
+    {
+      "testo": "<b>Quadrilatero inscritto</b>: gli angoli opposti sono <b>supplementari</b> (sommano 180°). Vale anche il contrario: se gli angoli opposti sono supplementari, il quadrilatero si può inscrivere in una circonferenza.",
+      "spiegazioni_alternative": [
+        "In un quadrilatero inscritto in una circonferenza gli angoli opposti sono supplementari (sommano 180°). Se trovi un quadrilatero con angoli opposti che sommano 180°, puoi inscriverlo in un cerchio."
+      ],
+      "esempio_svolto": [
+        "ABCD inscritto con angolo A = 80°",
+        "Angolo C = 180° − 80° = <b>100°</b>."
+      ],
+      "prova": {
+        "domanda": "Un rettangolo si può inscrivere in una circonferenza?",
+        "opzioni": [
+          "Sì, angoli opposti di 90°+90°",
+          "No",
+          "Solo un quadrato",
+          "Solo se è rombo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "90 + 90 = 180."
+      },
+      "perche": "Gli angoli opposti insistono su due archi che insieme formano l'intera circonferenza: i due angoli al centro sommano 360°, le metà 180°."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Angolo al centro 80°: angolo alla circonferenza?",
+      "risposta_numerica": 40,
+      "tolleranza": 0.01,
+      "suggerimento": "Metà.",
+      "spiegazione": "40°."
+    },
+    {
+      "domanda": "Angolo alla circonferenza su una semicirconferenza?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.01,
+      "suggerimento": "Metà di 180°.",
+      "spiegazione": "90°."
+    },
+    {
+      "domanda": "Quadrilatero inscritto con angolo B = 110°: angolo D?",
+      "risposta_numerica": 70,
+      "tolleranza": 0.01,
+      "suggerimento": "180° − 110°.",
+      "spiegazione": "70°."
+    },
+    {
+      "domanda": "Angoli alla circonferenza sullo stesso arco sono…",
+      "opzioni": [
+        "uguali",
+        "supplementari",
+        "diversi",
+        "metà dell'arco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uguali",
+      "spiegazione": "Tutti metà dello stesso angolo al centro."
+    }
+  ]
+}

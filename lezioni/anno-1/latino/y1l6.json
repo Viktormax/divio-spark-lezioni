@@ -1,0 +1,174 @@
+{
+  "id": "y1l6",
+  "titolo": "Aggettivi della seconda classe",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Finora gli aggettivi avevano tre uscite come bonus, bona, bonum. Ma «forte» in italiano non cambia tra maschile e femminile, e anche in latino fortis non cambia. Questi aggettivi seguono la terza declinazione.",
+    "goals": [
+      "Riconoscere aggettivi a tre, due e una uscita",
+      "Declinare fortis, forte e acer, acris, acre",
+      "Ricordare ablativo in -i, genitivo plurale in -ium e neutro plurale in -ia",
+      "Concordare l'aggettivo con nomi di qualsiasi declinazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli aggettivi della <b>seconda classe</b> si declinano come i nomi della <b>terza declinazione</b>. Si dividono in tre gruppi. <b>Tre uscite</b> (una per genere): <b>acer, acris, acre</b> («aspro, acuto»); <b>celer, celeris, celere</b> («veloce»). <b>Due uscite</b> (maschile e femminile uguali, neutro diverso): <b>fortis, forte</b> («forte»), <b>omnis, omne</b> («ogni, tutto»), <b>brevis, breve</b>, <b>facilis, facile</b>. <b>Una uscita</b> (uguale ai tre generi al nominativo): <b>ingens, ingentis</b> («enorme»), <b>prudens, prudentis</b> («saggio»), <b>felix, felicis</b> («felice»). Per questi ultimi il dizionario dà anche il genitivo, perché il tema non si vede dal nominativo. Tre differenze rispetto ai nomi di 3ª da non dimenticare: l'<b>ablativo singolare</b> è in <b>-i</b> (forti), il <b>genitivo plurale</b> in <b>-ium</b> (fortium), il <b>neutro plurale</b> in <b>-ia</b> (fortia).",
+      "approfondimento": "Alcuni aggettivi a una uscita con tema in consonante hanno l'ablativo in <b>-e</b> e il genitivo plurale in <b>-um</b>: <b>vetus, veteris</b> («vecchio»), <b>pauper, pauperis</b> («povero»), <b>dives, divitis</b> («ricco»). Sono eccezioni da ricordare insieme all'enunciato. Gli aggettivi come <i>ingens</i> o <i>prudens</i> (participi in -ns) hanno ablativo in -i quando sono veri aggettivi e in -e quando sono usati come participi: distinzione che incontrerai con i participi.",
+      "spiegazioni_alternative": [
+        "Seconda classe = terza declinazione. Ablativo -i, genitivo plurale -ium, neutro plurale -ia.",
+        "Tre uscite: acer, acris, acre. Due: fortis, forte. Una: ingens, ingentis."
+      ],
+      "esempio_svolto": [
+        "Declinare fortis al dativo e all'ablativo",
+        "Dativo singolare: <b>forti</b> (tutti i generi).",
+        "Ablativo singolare: <b>forti</b> (non forte).",
+        "Dativo e ablativo plurale: <b>fortibus</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è l'ablativo singolare di «fortis, forte» concordato con «miles»?",
+        "opzioni": [
+          "milite forte: l'ablativo ha sempre -e come il nome",
+          "milite forti: -i è l'ablativo degli aggettivi di 2ª classe",
+          "milite fortis: l'aggettivo resta uguale al nominativo",
+          "milite forto: segue la declinazione di bonus"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il nome miles ha ablativo milite, l'aggettivo ha -i: forti. Le altre forme sono errori tipici: -e per analogia con il nome, nessun cambiamento, declinazione sbagliata."
+      },
+      "perche": "Perché ablativo in -i e genitivo plurale in -ium? Perché questi aggettivi hanno un tema in <b>-i</b> (fort<b>i</b>-): la vocale finale compare dove la desinenza comincia con vocale o consonante specifiche. Avevi già visto lo stesso fenomeno nei nomi con tema in -i. Per l'esercizio ti basta ricordare la regola: aggettivo = ablativo in -i.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'aggettivo concorda con il nome in <b>genere, numero e caso</b>, ma non nella <b>declinazione</b>. Può quindi avere desinenze diverse dal nome: <i>miles fortis</i> (miles di 3ª, fortis di 3ª, ma diversi nell'ablativo: <i>milite forti</i>), <i>puella fortis</i> (puella di 1ª, fortis di 3ª), <i>puer acer</i> (puer di 2ª, acer di 3ª). Un errore tipico è scegliere le desinenze del nome: <b>«puella fortae»</b> è sbagliato, perché fortis non ha -ae. Guarda una frase: <b>Cives fortes urbem magnam defenderunt.</b> <i>cives</i> (nom. pl.) con <i>fortes</i> (nom. pl. maschile di fortis); <i>urbem</i> (acc. sing. f.) con <i>magnam</i> (acc. sing. f. di magnus, 1ª classe); <i>defenderunt</i> perfetto di defendo (defendi). L'aggettivo può essere <b>attributo</b> (<i>urbs magna</i>) o parte del predicato con <i>sum</i> (<i>urbs magna est</i>): in questo caso è la <b>parte nominale del predicato</b>, insieme a sum.",
+      "approfondimento": "Una conseguenza: aggettivi di 2ª classe e nomi di 3ª hanno spesso desinenze identiche e talvolta l'ambiguità è reale. <i>Omnes cives</i> può essere nominativo o accusativo plurale: serve il verbo. Il genere neutro plurale in -ia (<i>omnia</i>) si presta a un uso particolare: <i>omnia</i> senza nome significa «tutto», «tutte le cose».",
+      "spiegazioni_alternative": [
+        "Concordanza: genere, numero, caso. Non la declinazione.",
+        "Aggettivo + sum = parte nominale del predicato (urbs magna est)."
+      ],
+      "esempio_svolto": [
+        "Tradurre Puella fortis patriam amat",
+        "puella: soggetto (nom. sing. f.), fortis: attributo (nom. sing. f.).",
+        "patriam: acc. sing. di patria, -ae (oggetto). amat: presente.",
+        "Traduzione: «La ragazza coraggiosa ama la patria.»"
+      ],
+      "prova": {
+        "domanda": "Qual è la forma corretta di «forte» concordata con «puellae» (dativo plurale)?",
+        "opzioni": [
+          "fortae, come puellae",
+          "fortis, uguale al singolare",
+          "fortibus, dativo plurale di fortis",
+          "fortes, accusativo plurale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il dativo plurale degli aggettivi di 2ª classe è -ibus per tutti i generi: puellis fortibus."
+      },
+      "perche": "La concordanza non guarda la declinazione perché ogni parola ha il proprio paradigma: ciò che si deve accordare sono le <b>caratteristiche grammaticali</b> (genere, numero, caso), non la forma delle desinenze. Se sai cercare l'enunciato, sai anche quali forme esistono.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>neutri</b> hanno una particolarità: nominativo, accusativo e vocativo sono uguali, e al plurale terminano in <b>-ia</b>: <b>omnia, fortia, brevia</b>. Non confondere <b>-es</b> (maschile e femminile) con <b>-ia</b> (neutro): <i>omnes homines</i> («tutti gli uomini»), <i>omnia flumina</i> («tutti i fiumi»). L'aggettivo neutro plurale senza nome vale «tutte le cose» (<i>omnia</i>), «cose [forti]» (<i>fortia</i>). L'aggettivo si trova anche con <b>sum</b>: <b>Omnia clara sunt</b>. Qui <i>omnia</i> (soggetto neutro) e <i>clara</i> (parte nominale del predicato, concorda con omnia) formano la frase «Tutte le cose sono chiare». Per i verbi diversi da sum, l'aggettivo che completa il verbo si chiama <b>predicativo</b>: <i>Milites laeti redierunt</i> («I soldati tornarono lieti»). Differenza: con sum l'aggettivo fa parte del predicato (<b>parte nominale del predicato</b>); con un altro verbo (come redierunt) il verbo è già completo e l'aggettivo lo precisa (predicativo del soggetto).",
+      "approfondimento": "In molti libri di testo il termine «predicativo» è usato anche con sum. In questo corso usiamo <b>parte nominale del predicato</b> quando c'è sum e <b>predicativo</b> con gli altri verbi, come negli altri moduli del corso. Se il tuo manuale usa un'altra etichetta, controlla che il significato sia lo stesso.",
+      "spiegazioni_alternative": [
+        "sum + aggettivo = parte nominale del predicato (urbs magna est).",
+        "Altro verbo + aggettivo = predicativo del soggetto (milites laeti redierunt)."
+      ],
+      "esempio_svolto": [
+        "Classificare l'aggettivo in due frasi",
+        "<i>Milites fortes sunt.</i> fortes completa sum: parte nominale del predicato.",
+        "<i>Milites fortes pugnaverunt.</i> fortes è attributo di milites o predicativo («combatterono da forti»), e pugnaverunt è già completo.",
+        "Con sum non esiste frase completa senza l'aggettivo: «I soldati sono» non dice nulla."
+      ],
+      "prova": {
+        "domanda": "In «Milites laeti redierunt» l'aggettivo «laeti» è:",
+        "opzioni": [
+          "complemento di modo, perché è un aggettivo",
+          "parte nominale del predicato, perché concorda",
+          "complemento oggetto, perché è al plurale",
+          "predicativo del soggetto, perché il verbo non è sum"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Redierunt è un verbo pieno: laeti aggiunge «in che stato». Con sum sarebbe parte nominale del predicato."
+      },
+      "perche": "Questa distinzione fra parte nominale e predicativo non serve solo a dare un nome: ti dice come tradurre. Con sum l'aggettivo si lega al verbo con «è» («è chiaro»); con un altro verbo l'aggettivo aggiunge un'informazione («tornarono lieti»).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale aggettivo è di seconda classe?",
+      "opzioni": [
+        "fortis, perché il genitivo è -is",
+        "pulcher, perché ha il nominativo in -er",
+        "bonus, perché ha tre uscite -us, -a, -um",
+        "miser, perché ha due consonanti finali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "fortis, perché il genitivo è -is",
+      "spiegazione": "Fortis, forte si declina come la 3ª. Bonus e pulcher/miser sono di 1ª classe (anche se pulcher e miser terminano in -er)."
+    },
+    {
+      "domanda": "Come si dice «con un soldato veloce» (miles, militis, m.; celer, celeris, celere)?",
+      "opzioni": [
+        "milite celere, con -e sul nome e sull'aggettivo",
+        "milite celeri, con -e sul nome e -i sull'aggettivo",
+        "militi celeri, con -i sul nome e sull'aggettivo",
+        "milite celer, con l'aggettivo al nominativo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "milite celeri, con -e sul nome e -i sull'aggettivo",
+      "spiegazione": "miles è di 3ª e ha l'ablativo in -e (milite); celer è di 2ª classe e ha l'ablativo in -i (celeri). Militi è il dativo, celer il nominativo."
+    },
+    {
+      "domanda": "Traduci «Omnia flumina magna sunt».",
+      "opzioni": [
+        "I grandi fiumi sono di tutti",
+        "Tutti i fiumi grandi sono",
+        "Tutti i fiumi sono grandi",
+        "Il fiume è grande ovunque"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Tutti i fiumi sono grandi",
+      "spiegazione": "omnia flumina (neutro plurale), magna (parte nominale del predicato, neutro plurale), sunt. «Tutti i fiumi sono grandi»."
+    },
+    {
+      "domanda": "Qual è il nominativo plurale neutro di «fortis, forte»?",
+      "opzioni": [
+        "fortes, come il maschile",
+        "forta, come bona",
+        "fortium, genitivo plurale",
+        "fortia, con -ia"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "fortia, con -ia",
+      "spiegazione": "Il neutro plurale degli aggettivi di 2ª classe è -ia: fortia. Forta sarebbe una forma di 1ª classe."
+    },
+    {
+      "domanda": "Quante forme diverse ha «fortis, forte» in tutti i casi (singolare e plurale, tutti i generi, vocativo incluso)? (fortis, forte, forti, fortem, fortes, fortia, fortium, fortibus)",
+      "risposta_numerica": 8,
+      "tolleranza": 0,
+      "suggerimento": "Conta una sola volta le forme uguali: la lista fra parentesi ti dice quali sono.",
+      "spiegazione": "Sono 8 forme: fortis, forte, forti, fortem, fortes, fortia, fortium, fortibus."
+    },
+    {
+      "domanda": "In «Omnes cives fortes in urbe magna manserunt» quanti aggettivi appartengono alla seconda classe?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Controlla ciascun aggettivo: omnes, fortes, magna.",
+      "spiegazione": "omnes e fortes sono di 2ª classe; magna (magnus) è di 1ª. Totale: 2."
+    },
+    {
+      "domanda": "In quale frase l'aggettivo è parte nominale del predicato?",
+      "opzioni": [
+        "Pueri laeti sunt",
+        "Pueri laeti redierunt",
+        "Pueros laetos vocavit",
+        "Pueri laetorum amici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Pueri laeti sunt",
+      "spiegazione": "Solo con sum l'aggettivo completa il verbo come parte nominale del predicato. In «redierunt» laeti è predicativo del soggetto, in «laetos vocavit» laetos è attributo (o predicativo) dell'oggetto, in «laetorum amici» è genitivo."
+    }
+  ]
+}

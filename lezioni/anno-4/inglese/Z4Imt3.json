@@ -1,0 +1,480 @@
+{
+  "id": "Z4Imt3",
+  "titolo": "Simulazione guidata e piano di ripasso",
+  "anno": 4,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Sabato mattina, una prova intera: più di tre ore di lavoro in totale, nessun aiuto, un cronometro. Alla fine il punteggio conta meno di una cosa sola: sapere dove hai perso i punti.",
+    "goals": [
+      "Svolgere una simulazione completa",
+      "Calcolare il punteggio indicativo",
+      "Individuare i punti deboli",
+      "Scegliere il ripasso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una simulazione utile ha tre condizioni: <b>tempo reale</b> (un cronometro per ogni prova), <b>nessun aiuto</b> (niente dizionario né traduttore) e <b>un posto tranquillo</b>. Non serve farla tutta in un giorno: Reading and Use of English (75 minuti) in un giorno, Writing (80 minuti) e Listening (circa 40) in un altro, Speaking registrato in un terzo.",
+      "esempio_svolto": [
+        "Un calendario possibile",
+        "Giorno 1: Reading and Use of English, 75 minuti.",
+        "Giorno 2: Writing (80 minuti) e Listening (circa 40).",
+        "Giorno 3: Speaking registrato (14 minuti) e riascolto.",
+        "Giorno 4: correzione e calcolo del punteggio."
+      ],
+      "prova": {
+        "domanda": "Quale condizione rende inutile una simulazione?",
+        "opzioni": [
+          "Fare le prove in giorni diversi",
+          "Usare il dizionario durante la prova",
+          "Fare la prova al mattino presto",
+          "Usare un cronometro per ogni parte"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con un aiuto, il punteggio non è più confrontabile con l'esame."
+      },
+      "perche": "Se fermi il cronometro per cercare una parola, il punteggio non dice più niente: misura te con l'aiuto del dizionario, non te all'esame."
+    },
+    {
+      "testo": "I punti grezzi di Reading and Use of English sono <b>70</b>: Parts 1-3 valgono 24 (8 + 8 + 8, un punto ciascuna), Part 4 fino a 12 (6 domande da 2 punti), Parts 5 e 6 valgono 12 ciascuna (6 domande da 2), Part 7 vale 10. Totale: 24 + 12 + 12 + 12 + 10 = 70. Per Listening le 30 domande valgono un punto ciascuna. La conversione alla scala Cambridge è ufficiale solo per le prove vere: qui stimi con la percentuale (indicativamente, intorno al 60% per il grado C).",
+      "esempio_svolto": [
+        "Calcola il punteggio",
+        "Parts 1-3: 18 su 24.",
+        "Part 4: 7 su 12.",
+        "Parts 5-6: 15 su 24.",
+        "Part 7: 7 su 10.",
+        "Totale: 18 + 7 + 15 + 7 = 47 su 70, cioè 67%."
+      ],
+      "prova": {
+        "domanda": "Sommi 18 + 7 + 15 + 7 punti su 70. Quale percentuale ottieni (arrotondata)?",
+        "opzioni": [
+          "57%",
+          "77%",
+          "47%",
+          "67%"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "47 : 70 ≈ 0,67."
+      },
+      "perche": "Una stima onesta vale più di un voto gonfiato: usa la percentuale come un'indicazione, non come una promessa."
+    },
+    {
+      "testo": "Dopo la prova calcola, per ogni parte, i <b>punti persi</b>. Ordina le parti per punti persi, non per percentuale: un errore in Part 4 costa fino a 2 punti, uno in Part 7 ne costa 1. Esempio: Part 4 6/12 (persi 6) e Part 2 5/8 (persi 3): si comincia da Part 4.",
+      "esempio_svolto": [
+        "Quale parte ripassare per prima?",
+        "Part 1: 7/8, persi 1.",
+        "Part 2: 4/8, persi 4.",
+        "Part 4: 6/12, persi 6.",
+        "Part 7: 6/10, persi 4.",
+        "Ordine: Part 4 (6), poi Part 2 e Part 7 (4 ciascuna), infine Part 1 (1)."
+      ],
+      "prova": {
+        "domanda": "Part 3: 5/8. Part 4: 8/12. Part 6: 7/12. Dove hai perso più punti?",
+        "opzioni": [
+          "Part 3, 3 punti",
+          "Part 4, 4 punti",
+          "Nessuna: perdi sempre gli stessi punti",
+          "Part 6, 5 punti"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Persi: Part 3: 3, Part 4: 4, Part 6: 5."
+      },
+      "perche": "Ripassare dove si perdono più punti rende di più che ripassare dove ci si sente peggio."
+    },
+    {
+      "testo": "Dai punti persi scegli il ripasso. In <b>Parts 1-3</b> ripassa lessico, collocazioni e grammatica. In <b>Part 4</b> ripassa le strutture: wish, condizionali, passivo, discorso indiretto, gerundio e infinito. In <b>Parts 5-7</b> esercita la lettura veloce. In <b>Writing</b> controlla i quattro criteri (contenuto, efficacia comunicativa, organizzazione, lingua). In <b>Listening</b> riascolta e leggi la trascrizione. Una sola cosa per sessione, venti minuti, poi il ripasso a intervalli.",
+      "esempio_svolto": [
+        "Un piano per tre settimane",
+        "Settimana 1: Part 4, tre sessioni da 20 minuti.",
+        "Settimana 2: Part 2 e Part 7, due sessioni ciascuna.",
+        "Settimana 3: nuova simulazione e confronto dei punti persi.",
+        "I punti persi devono scendere nelle parti ripassate."
+      ],
+      "prova": {
+        "domanda": "Hai perso più punti in Part 4 che altrove. Che cosa ripassi per prima?",
+        "opzioni": [
+          "Wish, condizionali, passivo e discorso indiretto",
+          "Il lessico dei viaggi e della tecnologia",
+          "La pronuncia e l'intonazione delle frasi",
+          "La lettura veloce di testi molto lunghi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Part 4 mette alla prova soprattutto le strutture grammaticali."
+      },
+      "perche": "Un piano piccolo e preciso si segue; un piano enorme si abbandona dopo due giorni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti punti grezzi vale Part 4 (6 domande, fino a 2 punti ciascuna)?",
+      "opzioni": [
+        "8",
+        "10",
+        "12",
+        "6"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "12",
+      "spiegazione": "6 × 2 = 12."
+    },
+    {
+      "domanda": "Quanto valgono insieme Parts 1-3 di Reading and Use of English?",
+      "opzioni": [
+        "24",
+        "16",
+        "21",
+        "30"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "24",
+      "spiegazione": "8 + 8 + 8 = 24."
+    },
+    {
+      "domanda": "Hai ottenuto 42 su 70 in Reading and Use of English. Quale percentuale?",
+      "opzioni": [
+        "70%",
+        "50%",
+        "60%",
+        "42%"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "60%",
+      "spiegazione": "42 : 70 = 0,6."
+    },
+    {
+      "domanda": "Quale scelta non rispetta una simulazione d'esame?",
+      "opzioni": [
+        "Lavorare in un luogo tranquillo",
+        "Ascoltare ogni registrazione due volte",
+        "Fermare il cronometro per cercare una parola",
+        "Usare un cronometro per ogni prova"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Fermare il cronometro per cercare una parola",
+      "spiegazione": "Il tempo deve scorrere come all'esame."
+    },
+    {
+      "domanda": "Part 2: 6/8. Part 4: 6/12. Part 7: 7/10. Da quale cominci il ripasso?",
+      "opzioni": [
+        "Part 4",
+        "Part 2",
+        "Part 7",
+        "Nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Part 4",
+      "spiegazione": "Persi: Part 2: 2, Part 4: 6, Part 7: 3."
+    },
+    {
+      "domanda": "In che ordine conviene mettere le parti da ripassare?",
+      "opzioni": [
+        "Per punti persi, dal più alto",
+        "Per percentuale, dalla più alta",
+        "Per numero, dalla prima",
+        "Dalla parte più breve"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Per punti persi, dal più alto",
+      "spiegazione": "Contano i punti persi, non la percentuale."
+    },
+    {
+      "domanda": "Hai perso 3 punti in Part 2 e 5 in Part 4. Quanti punti hai perso in totale nelle due parti?",
+      "opzioni": [
+        "15",
+        "5",
+        "8",
+        "2"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "8",
+      "spiegazione": "3 + 5 = 8."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen4a-Z4Imt3-a",
+      "type": "problema",
+      "lez": "Z4Imt3",
+      "liv": "verifica",
+      "titolo": "Il punteggio di una simulazione",
+      "q": "Risultati di una simulazione di Reading and Use of English (70 punti totali).",
+      "dati": [
+        "Parts 1-3: 20 su 24",
+        "Part 4: 7 su 12",
+        "Parts 5-6: 14 su 24",
+        "Part 7: 8 su 10"
+      ],
+      "min": 6,
+      "parti": [
+        {
+          "kind": "num",
+          "q": "Qual è il punteggio totale su 70?",
+          "sol": {
+            "v": 49
+          },
+          "hint": [
+            "Somma i quattro punteggi."
+          ],
+          "svolto": [
+            "20 + 7 + 14 + 8 = 49."
+          ]
+        },
+        {
+          "kind": "num",
+          "q": "Qual è la percentuale (numero intero)?",
+          "sol": {
+            "v": 70,
+            "tol": 1
+          },
+          "svolto": [
+            "49 : 70 = 0,70, cioè 70%."
+          ]
+        },
+        {
+          "kind": "num",
+          "q": "Quanti punti hai perso in Part 4?",
+          "sol": {
+            "v": 5
+          },
+          "svolto": [
+            "12 − 7 = 5."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Da quale parte inizi il ripasso (più punti persi)?",
+          "o": [
+            "Parts 5-6",
+            "Part 4",
+            "Parts 1-3",
+            "Part 7"
+          ],
+          "a": 0,
+          "svolto": [
+            "Persi: Parts 1-3: 4; Part 4: 5; Parts 5-6: 10; Part 7: 2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esen4a-Z4Imt3-b",
+      "type": "completa",
+      "lez": "Z4Imt3",
+      "liv": "verifica",
+      "titolo": "Mini-simulazione: Part 1",
+      "q": "Scegli la parola giusta per ogni spazio (come in Part 1 di Reading and Use of English).",
+      "lingua": "en",
+      "min": 3,
+      "righe": [
+        "Last summer my family went to Scotland. We {{s:made|did|*took|put}} a lot of photos of the mountains.",
+        "The weather was {{s:*unusually|hardly|barely|nearly}} warm for September.",
+        "We soon {{s:*got|made|took|turned}} used to the early sunsets.",
+        "It was hard to {{s:*say|tell|speak|talk}} goodbye to the village."
+      ],
+      "hint": [
+        "Pensa alle collocazioni: take photos, get used to, say goodbye."
+      ],
+      "svolto": [
+        "take photos.",
+        "unusually warm.",
+        "get used to.",
+        "say goodbye."
+      ]
+    },
+    {
+      "id": "esen4a-Z4Imt3-c",
+      "type": "completa",
+      "lez": "Z4Imt3",
+      "liv": "verifica",
+      "titolo": "Mini-simulazione: Part 2",
+      "q": "Scrivi una sola parola in ogni spazio (come in Part 2).",
+      "lingua": "en",
+      "min": 3,
+      "righe": [
+        "I’d like to thank you {{t:for}} your help.",
+        "If I {{t:had}} known about the party, I would have come.",
+        "There is {{t:no|little}} point in waiting any longer.",
+        "This is the best film I have {{t:ever}} seen."
+      ],
+      "hint": [
+        "Pensa alle strutture: thank you for, terzo condizionale, there is no point, superlativo + ever."
+      ],
+      "svolto": [
+        "thank you for.",
+        "past perfect nell’if-clause.",
+        "there is no point.",
+        "the best … I have ever seen."
+      ]
+    },
+    {
+      "id": "esen4a-Z4Imt3-d",
+      "type": "completa",
+      "lez": "Z4Imt3",
+      "liv": "verifica",
+      "titolo": "Mini-simulazione: Part 4",
+      "q": "Completa la seconda frase con da due a cinque parole, compresa la parola data in maiuscolo.",
+      "lingua": "en",
+      "min": 5,
+      "righe": [
+        "I haven’t seen Tom since Monday. (LAST)",
+        "The {{t:last time I saw}} Tom was on Monday.",
+        "She regrets not studying more. (WISHES)",
+        "She {{t:wishes she had studied}} more.",
+        "It’s a pity I can’t swim. (COULD)",
+        "I wish I {{t:could swim}}.",
+        "You should tidy your room now. (TIME)",
+        "It’s {{t:time you tidied|high time you tidied|time you tidied up}} your room."
+      ],
+      "hint": [
+        "Usa la struttura giusta: it’s time + past simple, wish + past perfect, wish + could."
+      ],
+      "svolto": [
+        "The last time I saw Tom was on Monday.",
+        "She wishes she had studied more.",
+        "I wish I could swim.",
+        "It’s time you tidied your room."
+      ]
+    },
+    {
+      "id": "esen4a-Z4Imt3-ap",
+      "type": "aperta",
+      "lez": "Z4Imt3",
+      "liv": "medio",
+      "titolo": "Writing Part 1: essay",
+      "q": "Write an essay (140-190 words). Some people think students should have longer school holidays. Write about: 1) rest, 2) learning, 3) your own idea.",
+      "lingua": "en",
+      "parole": [
+        140,
+        190
+      ],
+      "traccia": [
+        "Introduction, two or three paragraphs, conclusion.",
+        "Give your opinion and support it with reasons."
+      ],
+      "modello": "Many students feel tired by the end of the school year, so some people say that holidays should be longer. In my opinion, this is only partly a good idea.\n\nFirst of all, rest is important. After months of lessons and exams, young people need time to relax, sleep well and do things they enjoy. A longer break would help them feel more energetic when school starts again.\n\nOn the other hand, learning can suffer. If students stay away from school for too long, they forget much of what they have studied, and teachers have to repeat old topics in September. This takes time away from new lessons.\n\nA better solution, in my view, would be to keep the holidays as they are but give students more short breaks during the year. They could also read, travel or take part in projects in the summer, so that free time is useful as well as relaxing.\n\nIn conclusion, rest matters, but learning matters too, and a balance between the two seems the best choice.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: both ideas and your own",
+          "peso": 3,
+          "auto": "concetti",
+          "desc": "Rest, learning and a third idea of your own."
+        },
+        {
+          "k": "com",
+          "nome": "Communicative achievement: opinion and reader",
+          "peso": 2,
+          "liv": [
+            "Unclear opinion",
+            "Opinion present but weak",
+            "Clear opinion, convincing reasons"
+          ],
+          "desc": "Valuta tu: si capisce che cosa pensi e perché."
+        },
+        {
+          "k": "org",
+          "nome": "Organisation: paragraphs and linking words",
+          "peso": 1,
+          "liv": [
+            "No clear structure",
+            "Some structure",
+            "Clear paragraphs and connectors"
+          ],
+          "desc": "Introduzione, paragrafi, conclusione, connettori."
+        },
+        {
+          "k": "lan",
+          "nome": "Language: range and accuracy",
+          "peso": 3,
+          "liv": [
+            "Many mistakes",
+            "Some mistakes",
+            "Few mistakes, varied structures"
+          ],
+          "desc": "Valuta tu: grammatica, lessico, ortografia."
+        },
+        {
+          "k": "len",
+          "nome": "Length: 140-190 words",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        }
+      ],
+      "concetti": [
+        {
+          "k": "res",
+          "nome": "Rest and relaxing",
+          "sin": [
+            "rest",
+            "relax",
+            "tired",
+            "sleep",
+            "energetic",
+            "break"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lea",
+          "nome": "Learning and school",
+          "sin": [
+            "learning",
+            "learn",
+            "study",
+            "studied",
+            "lessons",
+            "teachers",
+            "forget"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "own",
+          "nome": "Your own idea",
+          "sin": [
+            "solution",
+            "idea",
+            "better",
+            "instead",
+            "projects",
+            "travel",
+            "read"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "opi",
+          "nome": "Opinion phrases",
+          "sin": [
+            "in my opinion",
+            "in my view",
+            "i think",
+            "i believe",
+            "i agree"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "con",
+          "nome": "Linking words",
+          "sin": [
+            "however",
+            "on the other hand",
+            "first of all",
+            "in conclusion",
+            "also",
+            "because"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

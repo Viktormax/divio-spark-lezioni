@@ -1,0 +1,454 @@
+{
+  "id": "z3l11",
+  "titolo": "La consecutio temporum",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Perché il congiuntivo cambia tempo se cambia il tempo della reggente?",
+    "goals": [
+      "Distinguere tempi principali e storici",
+      "Riconoscere contemporaneità, anteriorità, posteriorità",
+      "Scegliere il tempo del congiuntivo con uno schema",
+      "Usare -urus sim / -urus essem"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Tempi principali e tempi storici.</b> La <i>consecutio temporum</i> (la «sequenza dei tempi») dice quale tempo del congiuntivo usare nella subordinata: dipende dal tempo della reggente. I tempi <b>principali</b> parlano del presente e del futuro: presente, futuro, futuro anteriore, perfetto «logico» (con valore di passato prossimo, <i>rogavi</i> «ho chiesto»), imperativo. I tempi <b>storici</b> raccontano il passato: imperfetto, perfetto storico (passato remoto, <i>rogavi</i> «chiesi»), piuccheperfetto. Il perfetto latino ha due valori e conta come principale o storico secondo il senso.",
+      "spiegazioni_alternative": [
+        "Principali: presente, futuro, futuro anteriore, perfetto logico.",
+        "Storici: imperfetto, perfetto storico, piuccheperfetto."
+      ],
+      "esempio_svolto": [
+        "Classificare i tempi",
+        "Rogo, rogabo: principali.",
+        "Rogabam, rogavi (passato remoto): storici.",
+        "Rogavi «ho chiesto»: principale."
+      ],
+      "prova": {
+        "domanda": "Quale tempo è principale?",
+        "opzioni": [
+          "imperfetto",
+          "futuro anteriore",
+          "perfetto storico",
+          "piuccheperfetto"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il futuro anteriore è un tempo principale; gli altri sono storici."
+      },
+      "perche": "Il presente storico (che racconta il passato al presente) può essere trattato come tempo storico o principale: nei testi si incontrano tutte e due le scelte.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I tre rapporti.</b> Il fatto della subordinata può essere <b>contemporaneo</b> (avviene nello stesso tempo della reggente), <b>anteriore</b> (avviene prima) o <b>posteriore</b> (avviene dopo). <i>Chiedo che cosa fai</i> (contemporaneo); <i>chiedo che cosa hai fatto</i> (anteriore); <i>chiedo che cosa farai</i> (posteriore). Per scegliere il tempo del congiuntivo bisogna conoscere due dati: il tipo di reggente (principale o storica) e il rapporto. Usa il kit: scegli la reggente e il rapporto, guarda il congiuntivo.",
+      "spiegazioni_alternative": [
+        "Tre rapporti: contemporaneo, anteriore, posteriore.",
+        "Servono due dati: reggente e rapporto."
+      ],
+      "esempio_svolto": [
+        "Capire il rapporto",
+        "Contemporaneità: stesso momento.",
+        "Anteriorità: prima del verbo reggente.",
+        "Posteriorità: dopo del verbo reggente."
+      ],
+      "prova": {
+        "domanda": "In «Rogo quid egeris» il rapporto temporale è:",
+        "opzioni": [
+          "anteriorità",
+          "posteriorità",
+          "nessuno",
+          "contemporaneità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Egeris (perfetto) indica un fatto precedente al presente rogo."
+      },
+      "perche": "Un esempio italiano aiuta: «Chiese che cosa avessi fatto» è anteriore; «Chiese che cosa facessi» è contemporaneo; «Chiese che cosa avrei fatto» è posteriore.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Lo schema.</b> Dopo un tempo <b>principale</b>: contemporaneità <b>presente</b>, anteriorità <b>perfetto</b>, posteriorità <b>participio futuro + sim</b>. Dopo un tempo <b>storico</b>: contemporaneità <b>imperfetto</b>, anteriorità <b>piuccheperfetto</b>, posteriorità <b>participio futuro + essem</b>. Esempio: <i>Rogavit quid fecissem</i>, «Chiese che cosa avessi fatto». Il participio futuro (<i>-urus</i>) concorda con il soggetto: <i>quid facturus sis</i>, <i>quid facturi sint</i>.",
+      "spiegazioni_alternative": [
+        "Principale: pres., perf., -urus sim.",
+        "Storica: imperf., pqp, -urus essem."
+      ],
+      "esempio_svolto": [
+        "Usare lo schema",
+        "Reggente storica: rogavit.",
+        "Rapporto: anteriorità, il fatto è precedente.",
+        "Congiuntivo: piuccheperfetto, fecisset."
+      ],
+      "prova": {
+        "domanda": "Dopo una reggente storica, l'anteriorità richiede:",
+        "opzioni": [
+          "il piuccheperfetto congiuntivo",
+          "il participio futuro con sim",
+          "l'imperfetto congiuntivo",
+          "il perfetto congiuntivo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nella serie storica l'anteriorità si esprime con il piuccheperfetto."
+      },
+      "perche": "Memorizza lo schema come una tabella a sei caselle: due righe (principale, storica) e tre colonne (contemporaneo, anteriore, posteriore).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Perfetto logico, perfetto storico, presente storico.</b> Lo stesso perfetto <i>rogavi</i> può voler dire «ho chiesto» (perfetto logico: serie principale) o «chiesi» (perfetto storico: serie storica). Il senso decide. <i>Scripsi ut sciat</i>: «ho scritto perché sappia» (logico, ut sciat al presente). <i>Scripsi ut sciret</i>: «scrissi perché sapesse» (storico, ut sciret all'imperfetto). Il <b>presente storico</b> (<i>Caesar pervenit et rogat quid agant</i>) può essere trattato come principale o come storico: nei testi trovi entrambe le scelte, e si guarda il contesto.",
+      "spiegazioni_alternative": [
+        "Perfetto logico = principale; perfetto storico = storico.",
+        "Presente storico: dipende dal contesto."
+      ],
+      "esempio_svolto": [
+        "Perfetto: logico o storico?",
+        "Scripsi «ho scritto»: ut sciat.",
+        "Scripsi «scrissi»: ut sciret.",
+        "Il traduttore decide con il senso."
+      ],
+      "prova": {
+        "domanda": "Qual è la forma corretta? «Scripsi (scrissi) ut ... »",
+        "opzioni": [
+          "scisset",
+          "sciat",
+          "sciret",
+          "sciverit"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Con un perfetto storico la finale va all'imperfetto: sciret. Sciat sarebbe dopo un perfetto logico."
+      },
+      "perche": "Nei testi ci sono eccezioni (per esempio nelle consecutive): al liceo si impara prima la regola semplice.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Posteriorità e verifica.</b> La posteriorità nelle interrogative e nelle completive si esprime con il <b>participio futuro</b> + sim/essem: <i>Quaero quid acturus sis</i> («chiedo che cosa farai»); <i>Quaesivi quid acturus esses</i> («chiesi che cosa avresti fatto»). Per verificare un periodo: 1) tempo della reggente (principale o storico); 2) rapporto (contemporaneo, anteriore, posteriore); 3) tempo del congiuntivo dallo schema. Prova con <i>Rogavit quid fecissem</i>: reggente storica, anteriorità, piuccheperfetto.",
+      "spiegazioni_alternative": [
+        "Posteriorità: -urus sim / -urus essem.",
+        "Verifica in tre passi: reggente, rapporto, schema."
+      ],
+      "esempio_svolto": [
+        "Verificare un periodo",
+        "Rogavit: storico.",
+        "Fecissem: piuccheperfetto, anteriorità.",
+        "Traduzione: «Chiese che cosa avessi fatto»."
+      ],
+      "prova": {
+        "domanda": "Come si dice «Chiesi che cosa avresti fatto»?",
+        "opzioni": [
+          "Quaesivi quid acturus esses",
+          "Quaesivi quid acturus sis",
+          "Quaesivi quid faceres",
+          "Quaesivi quid fecisses"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Reggente storica e posteriorità: participio futuro + essem."
+      },
+      "perche": "Le finali sono un caso particolare: sono sempre posteriori, ma hanno solo presente e imperfetto. Le consecutive seguono il senso.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale tempo è principale?",
+      "opzioni": [
+        "imperfetto",
+        "perfetto storico",
+        "futuro anteriore",
+        "piuccheperfetto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "futuro anteriore",
+      "spiegazione": "Il futuro anteriore è principale; imperfetto, piuccheperfetto e perfetto storico sono storici."
+    },
+    {
+      "domanda": "Dopo una reggente storica, l'anteriorità richiede:",
+      "opzioni": [
+        "imperfetto congiuntivo",
+        "participio futuro + sim",
+        "piuccheperfetto congiuntivo",
+        "perfetto congiuntivo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "piuccheperfetto congiuntivo",
+      "spiegazione": "Nella serie storica l'anteriorità è espressa dal piuccheperfetto."
+    },
+    {
+      "domanda": "Qual è la forma giusta? «Quaero quid ... » (chiedo che cosa farai)",
+      "opzioni": [
+        "fecissetis",
+        "faciat",
+        "facturus sis",
+        "fecerit"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "facturus sis",
+      "spiegazione": "Posteriorità dopo un tempo principale: participio futuro + sim."
+    },
+    {
+      "domanda": "Come si traduce «Quaesivit quis venisset»?",
+      "opzioni": [
+        "Chiede chi sia venuto",
+        "Chiese chi fosse venuto",
+        "Chiese chi sarebbe venuto",
+        "Chiese chi venisse"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Chiese chi fosse venuto",
+      "spiegazione": "Reggente storica e piuccheperfetto congiuntivo: anteriorità."
+    },
+    {
+      "domanda": "Quale frase rispetta la consecutio?",
+      "opzioni": [
+        "Rogavit cur venissem.",
+        "Rogavit cur veniam.",
+        "Rogat cur venissem.",
+        "Rogavit cur venerim."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Rogavit cur venissem.",
+      "spiegazione": "Reggente storica e fatto anteriore: piuccheperfetto. Le altre mescolano serie principale e storica."
+    },
+    {
+      "domanda": "Con il perfetto logico («ho scritto») la consecutio è:",
+      "opzioni": [
+        "principale",
+        "storica",
+        "mista",
+        "secondaria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "principale",
+      "spiegazione": "Il perfetto con valore di presente conta come tempo principale."
+    },
+    {
+      "domanda": "Quanti di questi tempi sono principali: presente, futuro, perfetto logico, imperfetto, piuccheperfetto, futuro anteriore?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Escludi imperfetto e piuccheperfetto.",
+      "spiegazione": "Sono principali presente, futuro, perfetto logico e futuro anteriore: quattro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l11-a",
+      "type": "ordina",
+      "lez": "z3l11",
+      "liv": "base",
+      "titolo": "Il metodo della consecutio",
+      "q": "Metti in ordine i passi per scegliere il tempo del congiuntivo.",
+      "items": [
+        "Trova il verbo reggente e il suo tempo",
+        "Decidi se è un tempo principale o storico",
+        "Decidi il rapporto: contemporaneo, anteriore o posteriore",
+        "Leggi nello schema il tempo del congiuntivo",
+        "Forma e traduci il verbo"
+      ],
+      "nota": "Prima si guarda la reggente, poi il rapporto, poi lo schema."
+    },
+    {
+      "id": "esla3-z3l11-b",
+      "type": "completa",
+      "lez": "z3l11",
+      "liv": "medio",
+      "titolo": "Scrivi i congiuntivi",
+      "q": "Scrivi la forma del congiuntivo che segue lo schema.",
+      "righe": [
+        "Quaero quid {{t:agas}} (contemporaneità, ago, 2ª singolare)",
+        "Quaero quid {{t:egeris}} (anteriorità, ago, 2ª singolare)",
+        "Quaesivi quid {{t:ageres}} (contemporaneità, serie storica)",
+        "Quaesivi quid {{t:egisses}} (anteriorità, serie storica)",
+        "Quaero quid {{t:acturus sis}} (posteriorità, ago, 2ª singolare)"
+      ],
+      "hint": [
+        "Principale: presente, perfetto, -urus sim.",
+        "Storica: imperfetto, piuccheperfetto, -urus essem."
+      ],
+      "svolto": [
+        "Presente: agas.",
+        "Perfetto: egeris.",
+        "Imperfetto: ageres.",
+        "Piuccheperfetto: egisses.",
+        "Participio futuro + sis: acturus sis."
+      ]
+    },
+    {
+      "id": "esla3-z3l11-c",
+      "type": "problema",
+      "lez": "z3l11",
+      "liv": "verifica",
+      "titolo": "Una consecutio completa",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Rogavit quid fecissem.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Il tempo della reggente «rogavit» è:",
+          "o": [
+            "un perfetto logico: serie principale",
+            "un imperfetto: serie principale",
+            "un presente storico: serie principale",
+            "un perfetto storico: serie storica"
+          ],
+          "a": 3,
+          "svolto": [
+            "Rogavit racconta un fatto passato: «chiese»."
+          ],
+          "hint": [
+            "Che cosa dice il senso?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Fecissem» è:",
+          "o": [
+            "perfetto congiuntivo di facio, 1ª singolare",
+            "piuccheperfetto congiuntivo di facio, 1ª singolare",
+            "imperfetto congiuntivo di facio, 1ª singolare",
+            "piuccheperfetto indicativo di facio"
+          ],
+          "a": 1,
+          "svolto": [
+            "Fecisse + m dà fecissem."
+          ],
+          "hint": [
+            "Segno -isse-."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Chiese che cosa avrei fatto",
+            "Chiese che cosa facessi",
+            "Chiese che cosa avessi fatto",
+            "Chiede che cosa abbia fatto"
+          ],
+          "a": 2,
+          "svolto": [
+            "Anteriorità nella serie storica: trapassato italiano."
+          ],
+          "hint": [
+            "Il fatto è precedente."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l11-ap",
+      "type": "aperta",
+      "lez": "z3l11",
+      "liv": "medio",
+      "titolo": "Il tempo del congiuntivo",
+      "q": "Spiega con un esempio come cambia il tempo del congiuntivo in una subordinata se il verbo reggente è al presente o al perfetto storico.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "Se il verbo reggente è un tempo principale, come il presente, nella subordinata c'è il presente per la contemporaneità e il perfetto per l'anteriorità: <i>Quaero quid agas</i>, «chiedo che cosa fai»; <i>Quaero quid egeris</i>, «chiedo che cosa hai fatto». Se è un tempo storico, come il perfetto storico, c'è l'imperfetto per la contemporaneità e il piuccheperfetto per l'anteriorità: <i>Quaesivi quid ageres</i>, «chiesi che cosa facevi». Quindi il tempo della subordinata dipende dal tempo della reggente, cioè dalla consecutio temporum.",
+      "concetti": [
+        {
+          "k": "pri",
+          "nome": "Tempo principale: presente e perfetto",
+          "sin": [
+            "principale",
+            "presente",
+            "perfetto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sto",
+          "nome": "Tempo storico: imperfetto e piuccheperfetto",
+          "sin": [
+            "storico",
+            "imperfetto",
+            "piuccheperfetto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "rel",
+          "nome": "Contemporaneità e anteriorità",
+          "sin": [
+            "contemporane*",
+            "anterior*"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ex",
+          "nome": "Esempio latino con traduzione",
+          "sin": [
+            "quaero quid",
+            "quaesivi",
+            "chiedo che cosa",
+            "chiesi che cosa",
+            "agas",
+            "egeris"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "con",
+          "nome": "Il tempo dipende dalla reggente (consecutio)",
+          "sin": [
+            "dipende",
+            "reggente",
+            "consecutio"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini: consecutio temporum, tempi principali e storici",
+          "sin": [
+            "consecutio",
+            "tempi principali",
+            "tempo principale",
+            "tempo storico",
+            "tempi storici"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Che tempo ha la reggente?",
+        "Quale rapporto c'è?",
+        "Quale congiuntivo ne segue?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: serie principale e storica, rapporti",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: consecutio, principale, storico",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio latino con traduzione",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "mp2",
+  "titolo": "Moto del proiettile",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un pallone calciato, una freccia, un getto d'acqua: seguono tutti una parabola. È la sovrapposizione di due moti semplici che già conosci: uno uniforme in orizzontale, uno accelerato in verticale.",
+    "goals": [
+      "Scomporre il lancio in due moti",
+      "Calcolare tempo di volo, gittata e quota massima",
+      "Spiegare perché 45° è l'angolo ottimale",
+      "Risolvere il lancio orizzontale da una quota"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un proiettile lanciato con velocità <b>v₀</b> e angolo <b>α</b>: in orizzontale non ci sono forze (si trascura l'aria) e il moto è <b>uniforme</b>, <b>x = v₀cosα·t</b>. In verticale c'è la gravità, quindi il moto è <b>uniformemente accelerato</b> con a = −g: <b>y = v₀sinα·t − ½·g·t²</b>. Eliminando t si ottiene una <b>parabola</b>. Prova a variare angolo e velocità: osserva che la freccia orizzontale (vₓ) non cambia mai, quella verticale (v_y) sì.",
+      "spiegazioni_alternative": [
+        "Se lasci cadere una pallina e ne spari un'altra orizzontalmente alla stessa altezza, toccano terra nello stesso istante (la componente verticale è identica).",
+        "Orizzontale: velocità costante (come un'auto in autostrada). Verticale: come un sasso lasciato cadere."
+      ],
+      "esempio_svolto": [
+        "Lancio da terra a 20 m/s con α = 30° (g = 10)",
+        "v₀ₓ = 20 cos30° ≈ 17,3 m/s; v₀ᵧ = 20 sin30° = 10 m/s",
+        "Dopo 1 s: x ≈ 17,3 m; y = 10 − 5 = 5 m."
+      ],
+      "prova": {
+        "domanda": "In un lancio parabolico la componente orizzontale della velocità…",
+        "opzioni": [
+          "è costante",
+          "aumenta",
+          "diminuisce",
+          "si inverte"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nessuna forza orizzontale."
+      },
+      "perche": "La parabola non è un'ipotesi: nasce dalla somma di x ∝ t e y ∝ t². Galileo la ricavò proprio così. L'indipendenza dei moti è il cuore del ragionamento.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Tempo di volo, quota massima, gittata</b> (lancio da terra). Il corpo sale finché vᵧ = 0: <b>t_salita = v₀sinα/g</b>; il volo dura il doppio: <b>t_volo = 2v₀sinα/g</b>. La quota massima: <b>h_max = v₀²sin²α/(2g)</b>. La gittata: <b>R = vₓ·t_volo = v₀²·sin2α/g</b>. R è massima per <b>sin2α = 1</b>, cioè <b>α = 45°</b>; angoli complementari (30° e 60°) danno la stessa gittata.",
+      "spiegazioni_alternative": [
+        "Usa la simulazione: muovi l'angolo con v₀ fisso. Trova il massimo della gittata e verifica che sia a 45°.",
+        "Controllo: α = 90° dà R = 0 (si lancia in verticale e ricade sul posto)."
+      ],
+      "esempio_svolto": [
+        "v₀ = 20 m/s, α = 45°, g = 10",
+        "R = 400 · 1/10 = <b>40 m</b>",
+        "h_max = 400 · 0,5/20 = <b>10 m</b>",
+        "t_volo = 2 · 20 · 0,707/10 ≈ <b>2,83 s</b>"
+      ],
+      "prova": {
+        "domanda": "Quale angolo dà la gittata massima (da terra, senza aria)?",
+        "opzioni": [
+          "45°",
+          "30°",
+          "60°",
+          "90°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin2α = 1."
+      },
+      "perche": "La gittata dipende da v₀² (raddoppiando la velocità diventa 4 volte più grande). L'angolo ottimale è un compromesso: poco angolo = vola poco tempo; troppo angolo = sale molto ma va poco avanti."
+    },
+    {
+      "testo": "<b>Lancio orizzontale da una quota h</b>. Un oggetto parte con velocità v₀ orizzontale da altezza h (una palla da una scogliera). Verticale: caduta libera, <b>t = √(2h/g)</b>, indipendente da v₀. Orizzontale: <b>x = v₀·t</b>. Alla fine la velocità ha due componenti: vₓ = v₀ e vᵧ = g·t; il modulo è √(vₓ² + vᵧ²). Nella simulazione metti α = 0° e altezza non nulla.",
+      "spiegazioni_alternative": [
+        "Prima trova il tempo (solo dalla verticale), poi usalo per la distanza (orizzontale). Sempre in questo ordine."
+      ],
+      "esempio_svolto": [
+        "h = 45 m, v₀ = 12 m/s (g = 10)",
+        "t = √(90/10) = <b>3 s</b>",
+        "x = 12 · 3 = <b>36 m</b>",
+        "vᵧ = 30 m/s → v = √(144 + 900) ≈ 32,3 m/s"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando v₀ orizzontale, il tempo di caduta…",
+        "opzioni": [
+          "resta uguale",
+          "raddoppia",
+          "si dimezza",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "t = √(2h/g)."
+      },
+      "perche": "Il tempo di caduta è lo stesso di un corpo lasciato cadere da fermo: la velocità orizzontale influenza solo quanto lontano arrivi. Per questo un oggetto lanciato forte e uno lasciato cadere toccano il suolo insieme.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "v₀ = 10 m/s, α = 45°, g = 10: gittata (m)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.2,
+      "suggerimento": "v₀²sin2α/g.",
+      "spiegazione": "100/10."
+    },
+    {
+      "domanda": "Quota massima con v₀ = 20 m/s verticale, g = 10 (m)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "v₀²/2g.",
+      "spiegazione": "400/20."
+    },
+    {
+      "domanda": "Lancio orizzontale da h = 20 m (g = 10): tempo di caduta (s)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "√(2h/g).",
+      "spiegazione": "√4."
+    },
+    {
+      "domanda": "Stessa gittata con α = 30° e …",
+      "opzioni": [
+        "60°",
+        "45°",
+        "15°",
+        "90°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "60°",
+      "spiegazione": "Angoli complementari."
+    },
+    {
+      "domanda": "Con aria trascurabile, nel punto più alto della traiettoria la velocità è…",
+      "opzioni": [
+        "orizzontale e non nulla",
+        "nulla, perché il corpo si ferma",
+        "verticale, rivolta verso l'alto",
+        "massima, perché è il punto più alto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "orizzontale e non nulla",
+      "spiegazione": "Rimane vₓ."
+    }
+  ]
+}

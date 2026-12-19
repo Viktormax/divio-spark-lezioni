@@ -1,0 +1,243 @@
+{
+  "id": "y3m2",
+  "titolo": "Funzioni: dominio, grafico, zeri e segno",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il prezzo di un biglietto dipende dalla distanza, la temperatura dall'ora, lo spazio di frenata dalla velocità. Una funzione è la regola che dice, per ogni valore di partenza, un solo valore d'arrivo: è lo strumento con cui matematica e fisica descrivono come una grandezza dipende da un'altra.",
+    "goals": [
+      "Definire una funzione e distinguerla da una relazione qualsiasi",
+      "Trovare il dominio di una funzione numerica data da una formula",
+      "Calcolare zeri e studiare il segno",
+      "Riconoscere funzioni crescenti, pari e dispari, e calcolare un'inversa"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>funzione</b> da A a B è una relazione in cui <b>ogni elemento di A ha una e una sola immagine in B</b>. Si scrive f: A → B oppure y = f(x). A è il <b>dominio</b>, B il <b>codominio</b>, e l'<b>immagine</b> è l'insieme dei valori che f assume davvero (può essere più piccola di B). Non è funzione se un elemento di A ha due frecce (ambiguo) o nessuna (non definito). Cambia relazione nella simulazione e leggi se è funzione, iniettiva o suriettiva.",
+      "spiegazioni_alternative": [
+        "Test del grafico: una curva è il grafico di una funzione se ogni retta verticale la incontra al più una volta. Un cerchio non passa il test: sopra e sotto ci sono due y per la stessa x.",
+        "Funzione = macchinetta: metti un x, esce un solo y. Se per lo stesso x possono uscire due cose diverse, non è una funzione."
+      ],
+      "esempio_svolto": [
+        "f(x) = 3x − 2 da R a R. Calcola f(4), f(−1) e l'x tale che f(x) = 7.",
+        "f(4) = 3·4 − 2 = <b>10</b>.",
+        "f(−1) = 3·(−1) − 2 = <b>−5</b>.",
+        "f(x) = 7 → 3x − 2 = 7 → 3x = 9 → <b>x = 3</b>.",
+        "Controllo: f(3) = 9 − 2 = 7 ✓."
+      ],
+      "prova": {
+        "domanda": "Quale delle seguenti NON è una funzione da A = {1; 2; 3} a B = {a; b}?",
+        "opzioni": [
+          "1 → a, 2 → a, 3 → a",
+          "1 → b, 2 → a, 3 → b",
+          "1 → a, 1 → b, 3 → a",
+          "1 → b, 2 → b, 3 → b"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il numero 1 ha due immagini (a e b) e il 2 non ne ha nessuna: non è una funzione."
+      },
+      "perche": "La parola chiave è \"una e una sola\": una funzione è una regola deterministica, la stessa x dà sempre lo stesso y. Per questo un \"termometro\" è una funzione del tempo, ma \"il cognome\" non è una funzione del nome (due Marco possono avere cognomi diversi).",
+      "interattivo": true
+    },
+    {
+      "testo": "Una <b>funzione numerica</b> ha dominio e codominio numerici ed è data da una formula. Se il dominio non è indicato si prende il <b>dominio naturale</b>: tutti i valori per cui la formula ha senso. Due restrizioni: il <b>denominatore non può essere 0</b> e il <b>radicando di una radice quadrata deve essere ≥ 0</b>. Esempi: f(x) = 1/(x − 3) ha dominio x ≠ 3; g(x) = √(2x − 6) ha dominio 2x − 6 ≥ 0, cioè x ≥ 3; h(x) = √(x + 1)/(x − 2) richiede <b>due condizioni insieme</b>: x ≥ −1 e x ≠ 2.",
+      "spiegazioni_alternative": [
+        "Domandati \"dove la formula si rompe?\" e togli quei punti. La formula si rompe dove un denominatore vale 0 o dove una radice quadrata ha dentro un numero negativo.",
+        "Per le condizioni multiple disegna la retta dei numeri: segna con un tratto le zone permesse da ogni condizione e tieni quelle in comune."
+      ],
+      "esempio_svolto": [
+        "Trova il dominio di f(x) = √(x − 5)/(x − 7).",
+        "Radicando: x − 5 ≥ 0 → x ≥ 5.",
+        "Denominatore: x − 7 ≠ 0 → x ≠ 7.",
+        "Parte comune: x ≥ 5 senza il punto 7: <b>[5; 7) ∪ (7; +∞)</b>.",
+        "Prova: f(5) = 0/(−2) = 0 esiste; f(7) darebbe 0 al denominatore, quindi è escluso."
+      ],
+      "prova": {
+        "domanda": "Il dominio di g(x) = √(3x − 12) è…",
+        "opzioni": [
+          "x ≥ 4",
+          "x ≤ 4",
+          "x ≥ 12",
+          "x ≠ 4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3x − 12 ≥ 0 → 3x ≥ 12 → x ≥ 4."
+      },
+      "perche": "Queste condizioni non sono una regola da imparare a memoria: nascono da operazioni impossibili. Dividere per zero non ha significato e nei numeri reali nessun numero elevato al quadrato dà un negativo. Quando le condizioni sono più di una vanno messe <b>a sistema</b>: il dominio è la parte comune.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli <b>zeri</b> di f sono i valori x del dominio per cui f(x) = 0: sul grafico sono le intersezioni con l'asse x. Il <b>segno</b> dice dove f(x) &gt; 0 (grafico sopra l'asse x) e dove f(x) &lt; 0 (sotto). Si studia con il metodo delle disequazioni: segno di numeratore e denominatore, poi tabella dei segni. L'intersezione con l'asse y è il punto (0; f(0)), se 0 è nel dominio.",
+      "esempio_svolto": [
+        "Studia zeri e segno di f(x) = (2x − 6)(x + 1)/(x − 4).",
+        "Dominio: x ≠ 4. Zeri del numeratore: x = 3 e x = −1 (entrambi nel dominio).",
+        "Segno dei fattori: 2x − 6 &gt; 0 per x &gt; 3; x + 1 &gt; 0 per x &gt; −1; x − 4 &gt; 0 per x &gt; 4.",
+        "Tabella: x &lt; −1: (−)(−)/(−) = −; −1 &lt; x &lt; 3: (−)(+)/(−) = +; 3 &lt; x &lt; 4: (+)(+)/(−) = −; x &gt; 4: +.",
+        "<b>f &gt; 0</b> per −1 &lt; x &lt; 3 oppure x &gt; 4; <b>f &lt; 0</b> per x &lt; −1 oppure 3 &lt; x &lt; 4."
+      ],
+      "prova": {
+        "domanda": "La funzione f(x) = 2x − 6 è positiva quando…",
+        "opzioni": [
+          "x < 3",
+          "x > 3",
+          "x > −3",
+          "x > 6"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "2x − 6 > 0 → x > 3."
+      },
+      "perche": "Gli zeri sono i punti in cui il segno può cambiare, ma non è obbligatorio: x² ha uno zero in 0 e non cambia segno. Per questo si controlla sempre il segno anche prima e dopo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Crescente</b> su un intervallo: se x₁ &lt; x₂ allora f(x₁) &lt; f(x₂) (il grafico sale). <b>Decrescente</b>: se x₁ &lt; x₂ allora f(x₁) &gt; f(x₂). Una funzione è <b>pari</b> se f(−x) = f(x) per ogni x del dominio (grafico simmetrico rispetto all'asse y: x², |x|); è <b>dispari</b> se f(−x) = −f(x) (simmetrico rispetto all'origine: x³, 1/x). Il dominio deve essere simmetrico rispetto a 0, altrimenti non ha senso chiederselo.",
+      "spiegazioni_alternative": [
+        "Per verificare la parità sostituisci −x al posto di x e confronta: se ottieni la stessa espressione è pari; se ottieni la stessa con segno cambiato è dispari; altrimenti nessuna delle due."
+      ],
+      "esempio_svolto": [
+        "Stabilisci la parità di f(x) = x⁴ − 3x² e di g(x) = x³ + x, poi di h(x) = x² + x.",
+        "f(−x) = (−x)⁴ − 3(−x)² = x⁴ − 3x² = f(x): <b>pari</b>.",
+        "g(−x) = (−x)³ + (−x) = −x³ − x = −(x³ + x) = −g(x): <b>dispari</b>.",
+        "h(−x) = x² − x: non coincide con h(x) = x² + x né con −h(x) = −x² − x. Basta un controesempio: h(1) = 2, h(−1) = 0. <b>Né pari né dispari</b>."
+      ],
+      "prova": {
+        "domanda": "Quale funzione è dispari?",
+        "opzioni": [
+          "f(x) = x²",
+          "f(x) = |x|",
+          "f(x) = x² + 1",
+          "f(x) = x³"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "(−x)³ = −x³: cambia segno. Le altre sono pari."
+      },
+      "perche": "Pari e dispari permettono di dimezzare il lavoro: se so com'è il grafico per x ≥ 0, il resto si ottiene per simmetria. La crescenza non è una proprietà globale: x² è decrescente per x ≤ 0 e crescente per x ≥ 0.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una funzione è <b>iniettiva</b> se punti diversi del dominio hanno immagini diverse; <b>suriettiva</b> se ogni elemento del codominio è immagine di qualcuno; <b>biiettiva</b> se è entrambe. Una funzione biiettiva è <b>invertibile</b>: la funzione inversa f⁻¹ rimette indietro ogni y al suo x. Il grafico di f⁻¹ è il simmetrico di quello di f rispetto alla retta y = x. Per trovarla: scrivi y = f(x), ricava x in funzione di y, poi scambia i nomi delle variabili.",
+      "esempio_svolto": [
+        "Trova l'inversa di f(x) = (2x − 1)/5 e calcola f⁻¹(3).",
+        "y = (2x − 1)/5 → 5y = 2x − 1 → 2x = 5y + 1 → x = (5y + 1)/2.",
+        "Scambio i nomi: <b>f⁻¹(x) = (5x + 1)/2</b>.",
+        "f⁻¹(3) = (15 + 1)/2 = <b>8</b>.",
+        "Controllo: f(8) = (16 − 1)/5 = 3 ✓."
+      ],
+      "prova": {
+        "domanda": "La funzione f(x) = x² da R a R è…",
+        "opzioni": [
+          "non iniettiva e non suriettiva",
+          "iniettiva e suriettiva",
+          "iniettiva ma non suriettiva",
+          "suriettiva ma non iniettiva"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f(2) = f(−2): non iniettiva. Non assume mai valori negativi: non suriettiva su R."
+      },
+      "perche": "Se f non è iniettiva (es. x² con f(2) = f(−2) = 4) non si può tornare indietro in modo unico, perché da 4 non si sa se si veniva da 2 o da −2. Restringendo il dominio a x ≥ 0 la funzione diventa iniettiva e l'inversa è la radice quadrata."
+    },
+    {
+      "testo": "Molte funzioni reali sono <b>definite a tratti</b>: la formula cambia a seconda dell'intervallo. Esempi: le tariffe a scaglioni, i parcheggi \"a ora iniziata\", il valore assoluto. Per calcolare f(x) devi prima capire in quale tratto cade x. Parcheggio a 2 € per ogni ora <b>o frazione di ora</b>: il costo è una funzione \"a scalini\": 20 minuti e 60 minuti costano 2 €, 61 minuti costano 4 €.",
+      "esempio_svolto": [
+        "Tariffa: 3 € fissi + 1,20 €/km fino a 10 km; oltre i 10 km, 0,90 €/km solo per i km in più. Costo di 18 km.",
+        "Primi 10 km: 3 + 1,20 · 10 = 15 €.",
+        "Chilometri oltre i 10: 18 − 10 = 8, costo 0,90 · 8 = 7,20 €.",
+        "Totale: 15 + 7,20 = <b>22,20 €</b>.",
+        "La funzione è f(x) = 3 + 1,2x per 0 ≤ x ≤ 10 e f(x) = 15 + 0,9(x − 10) per x &gt; 10: nel punto 10 i due tratti valgono 15, quindi non ci sono salti."
+      ],
+      "prova": {
+        "domanda": "Parcheggio: 2 € per ogni ora o frazione. Quanto si paga per 2 ore e 5 minuti?",
+        "opzioni": [
+          "4 €",
+          "4,20 €",
+          "2,10 €",
+          "6 €"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "2 ore e 5 minuti vuol dire che inizia la terza ora: 3 · 2 = 6 €."
+      },
+      "perche": "Il grafico a scalini ha salti: non lo si può disegnare senza staccare la penna. Il valore esatto nel punto del salto dipende da quale intervallo include l'estremo: leggi sempre se si dice \"fino a\" (incluso) o \"oltre\" (escluso)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il dominio di f(x) = √(x − 2)/(x − 6) è…",
+      "opzioni": [
+        "x ≥ 2 e x ≤ 6",
+        "x ≠ 2 e x ≠ 6",
+        "x ≥ 2, x ≠ 6",
+        "x ≥ 6 e x ≠ 2"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "x ≥ 2, x ≠ 6",
+      "spiegazione": "Serve x − 2 ≥ 0 (radicando) e x ≠ 6 (denominatore)."
+    },
+    {
+      "domanda": "f(x) = (3x − 1)/(x + 2). Calcola f(2) (usa 2 decimali).",
+      "risposta_numerica": 1.25,
+      "tolleranza": 0.01,
+      "suggerimento": "Sostituisci x = 2 in numeratore e denominatore.",
+      "spiegazione": "(6 − 1)/(2 + 2) = 5/4 = 1,25."
+    },
+    {
+      "domanda": "Quanti zeri ha la funzione f(x) = (x − 1)(x + 4)(x² + 9)/(x + 4)? Conta gli x del dominio con f(x) = 0.",
+      "risposta_numerica": 1,
+      "tolleranza": 0.1,
+      "suggerimento": "Prima trova il dominio: x = −4 è escluso. x² + 9 non si annulla mai.",
+      "spiegazione": "Zeri del numeratore: x = 1, x = −4 (escluso dal dominio), x² + 9 = 0 impossibile. Resta solo x = 1."
+    },
+    {
+      "domanda": "f(x) = (2x − 1)/5. Calcola f⁻¹(3), cioè l'x tale che f(x) = 3.",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "Risolvi (2x − 1)/5 = 3.",
+      "spiegazione": "2x − 1 = 15 → x = 8."
+    },
+    {
+      "domanda": "Qual è il più piccolo numero intero del dominio di g(x) = √(3x − 10)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Imponi 3x − 10 ≥ 0 e confronta con 10/3 ≈ 3,33.",
+      "spiegazione": "x ≥ 10/3 ≈ 3,33: il primo intero è 4."
+    },
+    {
+      "domanda": "Quale funzione è pari?",
+      "opzioni": [
+        "f(x) = x³ + x",
+        "f(x) = x⁴ − 3x²",
+        "f(x) = x² + x",
+        "f(x) = x³ − 1"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "f(x) = x⁴ − 3x²",
+      "spiegazione": "f(−x) = x⁴ − 3x² = f(x). Le altre non sono simmetriche rispetto all'asse y."
+    },
+    {
+      "domanda": "Tariffa: 3 € fissi + 1,20 €/km fino a 10 km, poi 0,90 €/km solo per i chilometri oltre i 10. Costo (in euro) di un viaggio di 24 km.",
+      "risposta_numerica": 27.6,
+      "tolleranza": 0.01,
+      "suggerimento": "Dividi il tragitto in due tratti con tariffe diverse.",
+      "spiegazione": "Primi 10 km: 3 + 12 = 15 €. Altri 14 km: 0,90 · 14 = 12,60 €. Totale 27,60 €."
+    },
+    {
+      "domanda": "Quale grafico NON può essere il grafico di una funzione y = f(x)?",
+      "opzioni": [
+        "una circonferenza",
+        "una retta obliqua",
+        "una parabola con asse verticale",
+        "una retta orizzontale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una circonferenza",
+      "spiegazione": "Una retta verticale incontra la circonferenza in due punti: a una x corrispondono due y."
+    },
+    {
+      "domanda": "Un parcheggio costa 1,50 € per ogni ora o frazione, con massimo giornaliero di 9 €. Quanti euro si pagano per 5 ore e 10 minuti?",
+      "risposta_numerica": 9,
+      "tolleranza": 0.01,
+      "suggerimento": "Calcola il costo senza massimale e poi confrontalo con il tetto.",
+      "spiegazione": "Ore iniziate: 6 → 6 · 1,50 = 9 €, che coincide con il massimo giornaliero."
+    }
+  ]
+}

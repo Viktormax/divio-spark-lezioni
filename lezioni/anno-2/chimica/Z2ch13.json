@@ -1,0 +1,437 @@
+{
+  "id": "Z2ch13",
+  "titolo": "Che cos'è una reazione chimica",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Metti il bicarbonato nell'aceto: schiuma, si sente un sibilo, la bevanda diventa fredda. Una candela brucia e sparisce, ma la sua massa non è sparita. Dove va? Una reazione chimica non crea e non distrugge atomi: li riorganizza. L'equazione chimica è il modo di scriverlo.",
+    "goals": [
+      "Descrivere una reazione come rottura e formazione di legami",
+      "Scrivere un'equazione con formule, stati fisici e condizioni",
+      "Contare gli atomi usando coefficienti, pedici e parentesi",
+      "Leggere i coefficienti in molecole, moli e masse"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In una <b>reazione chimica</b> le sostanze di partenza (<b>reagenti</b>) si trasformano in sostanze diverse (<b>prodotti</b>). I legami dei reagenti si rompono e se ne formano di nuovi. Gli atomi sono gli stessi, cambia il loro modo di legarsi. Segnali tipici: sviluppo di gas, formazione di un solido (<b>precipitato</b>), cambio di colore, variazione di temperatura, luce. Sono indizi, non prove: anche l'acqua che bolle fa bolle, ma è un cambiamento fisico.",
+      "esempio_svolto": [
+        "Si scalda zucchero in una pentola: diventa bruno e scuro e si sente un odore di caramello. È una reazione?",
+        "Il colore e l'odore sono cambiati: ci sono sostanze nuove.",
+        "Non si può tornare allo zucchero scaldando di nuovo o raffreddando.",
+        "Sì: è una <b>trasformazione chimica</b> (la caramellizzazione)."
+      ],
+      "prova": {
+        "domanda": "Quale è un indizio di reazione chimica?",
+        "opzioni": [
+          "Un cubetto di ghiaccio fonde in un bicchiere",
+          "Il sale si scioglie in un bicchiere d'acqua",
+          "L'alcol evapora da una superficie calda",
+          "Si forma un solido da due soluzioni limpide"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Due liquidi limpidi che danno un precipitato producono una sostanza nuova. Gli altri sono cambiamenti fisici."
+      },
+      "perche": "La prova vera è che compaiono sostanze con proprietà diverse da quelle iniziali. Il solo cambio di stato non basta."
+    },
+    {
+      "testo": "L'<b>equazione chimica</b> scrive la reazione con le formule. A sinistra i reagenti, a destra i prodotti, in mezzo una freccia. Si indica lo stato fisico: <b>(s)</b> solido, <b>(l)</b> liquido, <b>(g)</b> gas, <b>(aq)</b> sciolto in acqua. Esempio a parole: metano più ossigeno dà diossido di carbonio più acqua. Con le formule: CH₄(g) + O₂(g) → CO₂(g) + H₂O(l). Sopra la freccia si scrivono le condizioni, per esempio Δ (calore) o il nome di un catalizzatore. Il simbolo ⇄ indica una reazione che va nei due versi.",
+      "esempio_svolto": [
+        "Traduci in equazione: il ferro solido reagisce con l'acido cloridrico in acqua e dà cloruro di ferro(II) sciolto e idrogeno gassoso.",
+        "Reagenti: Fe(s) e HCl(aq).",
+        "Prodotti: FeCl₂(aq) e H₂(g).",
+        "<b>Fe(s) + HCl(aq) → FeCl₂(aq) + H₂(g)</b>, per ora non bilanciata."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa (aq) dopo una formula?",
+        "opzioni": [
+          "Allo stato gassoso",
+          "Allo stato solido",
+          "Sciolta in acqua",
+          "Liquida e pura"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "aq viene da «aqua»: soluzione acquosa. g indica un gas, s un solido, l un liquido."
+      },
+      "perche": "L'equazione è un linguaggio: le formule dicono che cosa c'è, le lettere tra parentesi in che stato, la freccia verso dove va."
+    },
+    {
+      "testo": "In una reazione gli atomi si conservano, quindi si devono <b>contare</b>. Il <b>coefficiente</b> (davanti alla formula) moltiplica tutto. Il <b>pedice</b> (in basso) moltiplica l'atomo che lo precede. Le parentesi con un pedice moltiplicano tutto ciò che contengono. 3 Ca(OH)₂ contiene 3 Ca, 6 O e 6 H. 2 Al₂(SO₄)₃ contiene 4 Al, 6 S e 24 O. Per contare: coefficiente · pedice · pedice delle parentesi.",
+      "esempio_svolto": [
+        "Conta gli atomi in 2 Al₂(SO₄)₃.",
+        "Al: pedice 2, coefficiente 2: 2 · 2 = <b>4</b>.",
+        "S: 1 · 3 (parentesi) · 2 = <b>6</b>.",
+        "O: 4 · 3 · 2 = <b>24</b>.",
+        "Totale atomi: 4 + 6 + 24 = 34."
+      ],
+      "prova": {
+        "domanda": "Quanti atomi di idrogeno ci sono in 3 Ca(OH)₂?",
+        "opzioni": [
+          "3",
+          "6",
+          "2",
+          "9"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "3 · (1 · 2) = 6: ci sono 3 unità, ognuna con due gruppi OH."
+      },
+      "perche": "Il numero di atomi di ogni elemento deve essere uguale a sinistra e a destra. Contare bene è metà del bilanciamento."
+    },
+    {
+      "testo": "Per bilanciare si cambiano solo i <b>coefficienti</b>, mai i pedici. Cambiare un pedice cambia la sostanza: H₂O è acqua, H₂O₂ è acqua ossigenata, un'altra sostanza. Controllo: CH₄ + O₂ → CO₂ + H₂O. C: 1 e 1. H: 4 contro 2. O: 2 contro 3. Non bilanciata. La forma bilanciata è CH₄ + 2 O₂ → CO₂ + 2 H₂O: C 1 = 1, H 4 = 4, O 4 = 2 + 2 = 4.",
+      "esempio_svolto": [
+        "Perché non si può bilanciare H₂ + O₂ → H₂O scrivendo H₂O₂?",
+        "Con H₂O₂ gli atomi si pareggiano: 2 H e 2 O.",
+        "Ma H₂O₂ è un'altra sostanza, l'acqua ossigenata.",
+        "Si cambiano i coefficienti: <b>2 H₂ + O₂ → 2 H₂O</b>. H 4 = 4, O 2 = 2."
+      ],
+      "prova": {
+        "domanda": "Per bilanciare un'equazione si possono modificare…",
+        "opzioni": [
+          "i coefficienti",
+          "i pedici",
+          "entrambi",
+          "i simboli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I pedici sono parte della formula della sostanza e non si toccano."
+      },
+      "perche": "Il coefficiente cambia la quantità di una sostanza. Il pedice cambia la sostanza stessa."
+    },
+    {
+      "testo": "I coefficienti si leggono in tre modi. <b>Particelle</b>: 2 H₂ + O₂ → 2 H₂O dice che 2 molecole di H₂ e 1 di O₂ danno 2 di H₂O. <b>Moli</b>: 2 mol di H₂ e 1 mol di O₂ danno 2 mol di H₂O. <b>Masse</b>: ognuna in grammi con la massa molare. Mai i coefficienti come masse. Qui: 2 · 2,0 = 4,0 g di H₂, 32,0 g di O₂ e 2 · 18,0 = 36,0 g di H₂O. Infatti 4,0 + 32,0 = 36,0: vale la legge di Lavoisier.",
+      "spiegazioni_alternative": [
+        "Come una ricetta: i coefficienti sono le quantità in «porzioni», non i grammi."
+      ],
+      "esempio_svolto": [
+        "Verifica la conservazione della massa in CH₄ + 2 O₂ → CO₂ + 2 H₂O, con 1 mol di CH₄.",
+        "Reagenti: CH₄ 16,0 g + 2 · 32,0 g = 80,0 g.",
+        "Prodotti: CO₂ 44,0 g + 2 · 18,0 g = 80,0 g.",
+        "I due totali sono uguali: la massa si conserva.",
+        "Le moli, invece, non si conservano sempre: in N₂ + 3 H₂ → 2 NH₃ da 4 mol di reagenti si ottengono 2 mol di prodotto."
+      ],
+      "prova": {
+        "domanda": "In 2 H₂ + O₂ → 2 H₂O, quante moli di acqua si formano da 1 mol di O₂?",
+        "opzioni": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il coefficiente dell'acqua è 2 e quello di O₂ è 1: 1 mol di O₂ dà 2 mol di H₂O."
+      },
+      "perche": "Si conservano gli atomi e quindi la massa. Il numero di molecole o di moli può cambiare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale NON è un indizio affidabile di reazione chimica da solo?",
+      "opzioni": [
+        "Si forma un precipitato",
+        "Cambia il colore e si libera calore",
+        "Si formano bolle quando l'acqua bolle",
+        "Compare una nuova sostanza gassosa"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Si formano bolle quando l'acqua bolle",
+      "spiegazione": "Bollire è un cambio di stato. Le bolle sono vapore acqueo, non una sostanza nuova."
+    },
+    {
+      "domanda": "Quanti atomi di ossigeno ci sono in 3 H₂SO₄?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.1,
+      "suggerimento": "3 · 4.",
+      "spiegazione": "Ogni molecola ha 4 O: 3 · 4 = 12."
+    },
+    {
+      "domanda": "Quanti atomi di idrogeno ci sono in 2 (NH₄)₂SO₄?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "2 · 2 · 4.",
+      "spiegazione": "Coefficiente 2, pedice 2 sulla parentesi, 4 H per NH₄: 2 · 2 · 4 = 16."
+    },
+    {
+      "domanda": "Qual è lo stato fisico indicato da (l)?",
+      "opzioni": [
+        "Solido",
+        "Liquido",
+        "Gassoso",
+        "Sciolto in acqua"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Liquido",
+      "spiegazione": "l sta per liquido. aq per sciolto in acqua."
+    },
+    {
+      "domanda": "Che cosa si può cambiare per bilanciare?",
+      "opzioni": [
+        "Solo i pedici",
+        "I simboli degli elementi",
+        "Lo stato fisico",
+        "Solo i coefficienti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Solo i coefficienti",
+      "spiegazione": "Cambiare un pedice significa scrivere un'altra sostanza."
+    },
+    {
+      "domanda": "Massa dei prodotti, in g, se 4,0 g di H₂ reagiscono con 32,0 g di O₂ (2 H₂ + O₂ → 2 H₂O):",
+      "risposta_numerica": 36,
+      "tolleranza": 0.5,
+      "suggerimento": "Legge di Lavoisier.",
+      "spiegazione": "Si forma una massa uguale alla somma: 4,0 + 32,0 = 36,0 g."
+    },
+    {
+      "domanda": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Quante moli di acqua da 3 mol di CH₄?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "Rapporto 1 : 2.",
+      "spiegazione": "Ogni mole di metano dà 2 mol di acqua: 3 · 2 = 6."
+    },
+    {
+      "domanda": "Nell'equazione N₂ + 3 H₂ → 2 NH₃, il coefficiente 3 significa…",
+      "opzioni": [
+        "3 atomi di idrogeno in una molecola",
+        "3 grammi di H₂",
+        "3 molecole (o moli) di H₂",
+        "3 atomi di azoto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "3 molecole (o moli) di H₂",
+      "spiegazione": "Il coefficiente conta molecole o moli, non atomi nella formula e non grammi."
+    },
+    {
+      "domanda": "Quale equazione è già bilanciata?",
+      "opzioni": [
+        "2 H₂ + O₂ → 2 H₂O",
+        "H₂ + O₂ → H₂O",
+        "H₂ + O₂ → 2 H₂O",
+        "2 H₂ + 2 O₂ → 2 H₂O"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 H₂ + O₂ → 2 H₂O",
+      "spiegazione": "H: 4 = 4. O: 2 = 2. Nelle altre il numero di atomi di O non coincide."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-13-b",
+      "type": "problema",
+      "lez": "Z2ch13",
+      "liv": "base",
+      "titolo": "Contare gli atomi",
+      "min": 6,
+      "q": "Conta gli atomi indicati.",
+      "parti": [
+        {
+          "q": "Atomi di O in 3 Ca(OH)₂",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "Coefficiente 3, pedice 2 sulla parentesi."
+          ],
+          "errs": [
+            {
+              "v": 2,
+              "msg": "Il coefficiente 3 moltiplica tutta la formula: 3 · 2 = 6."
+            }
+          ]
+        },
+        {
+          "q": "Atomi di H in 3 Ca(OH)₂",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "Come per O: un H in ogni gruppo OH."
+          ]
+        },
+        {
+          "q": "Atomi di O in 2 Al₂(SO₄)₃",
+          "sol": {
+            "v": 24
+          },
+          "hint": [
+            "4 · 3 · 2."
+          ]
+        },
+        {
+          "q": "Atomi di H in 2 (NH₄)₂SO₄",
+          "sol": {
+            "v": 16
+          },
+          "hint": [
+            "4 · 2 · 2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-13-m",
+      "type": "completa",
+      "lez": "Z2ch13",
+      "liv": "medio",
+      "titolo": "Leggere i coefficienti",
+      "min": 6,
+      "q": "Completa con l'equazione 2 H₂ + O₂ → 2 H₂O (H 1,0; O 16,0).",
+      "righe": [
+        "3 mol di O₂ danno {{n:6}} mol di H₂O.",
+        "Servono {{n:4}} mol di H₂ per 2 mol di O₂.",
+        "4,0 g di H₂ e 32,0 g di O₂ danno {{n:36}} g di H₂O.",
+        "In 1 mol di H₂O ci sono {{n:2}} mol di atomi di idrogeno."
+      ]
+    },
+    {
+      "id": "esz2ch-13-v",
+      "type": "problema",
+      "lez": "Z2ch13",
+      "liv": "verifica",
+      "titolo": "Combustione del metano",
+      "min": 9,
+      "q": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Si bruciano 32,0 g di metano. Masse molari: CH₄ 16,0; O₂ 32,0; CO₂ 44,0; H₂O 18,0.",
+      "dati": [
+        "M(CH₄) = 16,0 g/mol",
+        "M(O₂) = 32,0 g/mol",
+        "M(CO₂) = 44,0 g/mol",
+        "M(H₂O) = 18,0 g/mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di metano sono?",
+          "sol": {
+            "v": 2,
+            "u": "mol",
+            "tol": 0.02
+          },
+          "hint": [
+            "n = m/M."
+          ]
+        },
+        {
+          "q": "Quante moli di O₂ servono?",
+          "sol": {
+            "v": 4,
+            "u": "mol",
+            "tol": 0.04
+          },
+          "hint": [
+            "Rapporto 1 : 2."
+          ]
+        },
+        {
+          "q": "Quanti grammi di CO₂ si formano?",
+          "sol": {
+            "v": 88,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "2,0 mol di CO₂."
+          ]
+        },
+        {
+          "q": "Quanti grammi di H₂O si formano?",
+          "sol": {
+            "v": 72,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "4,0 mol di H₂O."
+          ]
+        },
+        {
+          "q": "Quanti grammi di O₂ sono stati consumati?",
+          "sol": {
+            "v": 128,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "4,0 mol · 32,0 g/mol, oppure Lavoisier: 88 + 72 − 32."
+          ],
+          "svolto": [
+            "128 g. Controllo: 32 + 128 = 160 = 88 + 72."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-13-o",
+      "type": "ordina",
+      "lez": "Z2ch13",
+      "liv": "base",
+      "titolo": "Scrivere un'equazione",
+      "q": "Ordina i passaggi per scrivere un'equazione chimica.",
+      "items": [
+        "Scrivi a parole reagenti e prodotti",
+        "Scrivi le formule corrette di ogni sostanza",
+        "Metti la freccia tra reagenti e prodotti",
+        "Aggiungi gli stati fisici (s), (l), (g), (aq)",
+        "Conta gli atomi e bilancia con i coefficienti"
+      ],
+      "nota": "I pedici non si toccano mai: si cambiano solo i coefficienti.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-13-ap",
+      "type": "aperta",
+      "lez": "Z2ch13",
+      "liv": "medio",
+      "titolo": "Coefficienti e pedici",
+      "q": "Uno studente bilancia H₂ + O₂ → H₂O scrivendo H₂O₂ al posto di H₂O. Spiega perché non va bene e come si bilancia davvero.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa cambia se modifichi un pedice?",
+        "Quali numeri si possono cambiare?"
+      ],
+      "modello": "Cambiando il pedice si cambia la sostanza: H₂O₂ non è acqua ma acqua ossigenata, un'altra sostanza. I pedici fanno parte della formula e non si toccano. Per bilanciare si cambiano solo i coefficienti, che indicano le quantità. Si scrive 2 H₂ + O₂ → 2 H₂O: a sinistra ci sono 4 atomi di idrogeno e 2 di ossigeno, e lo stesso a destra.",
+      "concetti": [
+        {
+          "k": "ped",
+          "nome": "Cambiare il pedice cambia la sostanza",
+          "sin": [
+            "cambia la sostanza",
+            "altra sostanza",
+            "sostanza diversa",
+            "sostanza"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "oss",
+          "nome": "H₂O₂ è acqua ossigenata",
+          "sin": [
+            "acqua ossigenata",
+            "h2o2",
+            "H₂O₂"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "coe",
+          "nome": "Si cambiano i coefficienti",
+          "sin": [
+            "coefficient"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "eq",
+          "nome": "2 H₂ + O₂ → 2 H₂O",
+          "sin": [
+            "2 h2",
+            "2 H₂",
+            "4 atomi"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

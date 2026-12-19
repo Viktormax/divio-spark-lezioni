@@ -1,0 +1,448 @@
+{
+  "id": "Z5fb02",
+  "titolo": "Mill, Spencer e Darwin: dal metodo all'evoluzione",
+  "anno": 5,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Londra, estate 1854: il colera uccide centinaia di persone in pochi giorni nel quartiere di Soho. Il medico John Snow segna i casi su una mappa e scopre che i malati abitano intorno a una sola pompa dell'acqua. Fa togliere la maniglia. Come si ragiona da scienziati quando non si può vedere la causa? È il tema di John Stuart Mill.",
+    "goals": [
+      "Spiegare l'induzione e i metodi di Mill",
+      "Descrivere il principio del danno nel «Sulla libertà»",
+      "Presentare l'evoluzionismo di Spencer",
+      "Distinguere la teoria di Darwin dal darwinismo sociale",
+      "Collegare il positivismo a Zola e Verga (cenni)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>John Stuart Mill</b> (1806-1873) è un filosofo inglese, empirista come Locke e Hume (Z4). Nel <i>Sistema di logica</i> (1843) sostiene che ogni conoscenza nasce dall'esperienza e si estende con l'<b>induzione</b>: da casi osservati a una regola generale. Propone alcuni metodi per trovare la causa di un fenomeno. Con il <b>metodo di concordanza</b> si cerca ciò che è presente in tutti i casi in cui l'effetto compare. Con il <b>metodo di differenza</b> si confronta un caso con l'effetto e uno senza, che differiscono in un solo fattore.",
+      "spiegazioni_alternative": [
+        "Induzione = dai casi alla regola. Concordanza = cerco ciò che c'è sempre. Differenza = cambio un solo fattore.",
+        "Il caso Snow: il fattore comune ai malati è l'acqua di una pompa."
+      ],
+      "esempio_svolto": [
+        "Il metodo di differenza",
+        "Due gruppi vivono nello stesso quartiere: bevono da pozzi diversi.",
+        "Il gruppo che beve dalla pompa si ammala, l'altro no.",
+        "L'unica differenza importante è la pompa: Snow la indica come causa e toglie la maniglia."
+      ],
+      "prova": {
+        "domanda": "In che cosa consiste il metodo di differenza?",
+        "opzioni": [
+          "Confrontare due casi uguali tranne che per un solo fattore",
+          "Cercare ciò che è comune a tutti i casi osservati",
+          "Dedurre i fatti da un principio evidente",
+          "Accettare ciò che dice l'autorità più esperta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Se cambia solo un fattore e cambia l'effetto, quel fattore è probabilmente la causa."
+      },
+      "perche": "I metodi di Mill sono la forma ordinata di un ragionamento che usiamo ogni giorno: «che cosa è cambiato quando è comparso il problema?». Sono più forti della semplice abitudine, ma non danno certezze assolute."
+    },
+    {
+      "testo": "Mill è anche un grande pensatore politico. In <i>Sulla libertà</i> (1859) formula il <b>principio del danno</b>: il potere può limitare la libertà di una persona solo per impedirle di fare del male agli altri; non per il suo bene, né perché la maggioranza disapprova. Difende la libertà di pensiero e di discussione: anche un'opinione sbagliata va ascoltata, perché mette alla prova le idee giuste. Nel 1869, con <i>L'asservimento delle donne</i>, chiede parità giuridica e il voto per le donne. Il suo utilitarismo (felicità del maggior numero) distingue però i piaceri per qualità.",
+      "spiegazioni_alternative": [
+        "Principio del danno: libertà finché non si danneggia nessuno.",
+        "Mill chiede anche il voto alle donne: raro per l'epoca."
+      ],
+      "esempio_svolto": [
+        "Si applica il principio?",
+        "Una persona sceglie un lavoro rischioso per sé: non c'è danno agli altri.",
+        "Una persona guida ubriaca: c'è rischio per gli altri.",
+        "Nel primo caso non si può impedire per principio, nel secondo sì."
+      ],
+      "prova": {
+        "domanda": "Che cosa afferma il principio del danno?",
+        "opzioni": [
+          "La libertà deve essere sempre limitata dalla morale comune",
+          "Ogni persona ha il dovere di aiutare gli altri a vivere bene",
+          "Il potere può limitare la libertà solo per impedire danni agli altri",
+          "Lo Stato sa meglio dei cittadini che cosa è bene per loro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il bene del singolo non basta a giustificare una costrizione."
+      },
+      "perche": "Mill estende la tolleranza di Locke (Z4) a ogni opinione e stile di vita. Il suo principio resta una base del liberalismo, anche se discusso: che cosa conta come «danno»?",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Herbert Spencer</b> (1820-1903) costruisce una filosofia dell'<b>evoluzione</b> valida per tutto: stelle, viventi, società. Nei <i>Primi principi</i> (1862) l'evoluzione è il passaggio dal semplice all'articolato, dall'omogeneo all'eterogeneo. Dopo aver letto Darwin conia la formula «<b>sopravvivenza del più adatto</b>» (1864). Per lui la società è come un organismo e lo Stato deve intervenire il meno possibile. Distingue un campo conoscibile e uno <b>Inconoscibile</b>, dove stanno gli ultimi perché.",
+      "spiegazioni_alternative": [
+        "Evoluzione per Spencer = da una massa uniforme a un insieme di parti diverse, che cooperano.",
+        "Società = organismo. Lo Stato dovrebbe fare poco."
+      ],
+      "esempio_svolto": [
+        "Dall'omogeneo all'eterogeneo",
+        "Un villaggio primitivo: tutti fanno quasi gli stessi lavori.",
+        "Una città moderna: mestieri molto diversi, ma tutti dipendenti l'uno dall'altro.",
+        "Per Spencer questa è evoluzione sociale."
+      ],
+      "prova": {
+        "domanda": "Chi conia la formula «sopravvivenza del più adatto»?",
+        "opzioni": [
+          "Darwin, nel 1859",
+          "Comte, nel 1830",
+          "Mill, nel 1843",
+          "Spencer, nel 1864"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Darwin la adotterà solo più tardi, in edizioni successive dell'Origine delle specie."
+      },
+      "perche": "Spencer è il filosofo del positivismo evoluzionista. Il suo ottimismo (il progresso è una legge) e il suo liberismo estremo avranno molte conseguenze, anche discutibili."
+    },
+    {
+      "testo": "Il <b>24 novembre 1859</b> esce <i>L'origine delle specie</i> di <b>Charles Darwin</b>. L'idea: gli individui variano, nascono più figli di quanti ne sopravvivano, e sopravvivono più spesso quelli con caratteri utili nel loro ambiente. È la <b>selezione naturale</b>. Non è una scala verso un fine: l'evoluzione non ha direzione né «razze superiori». Il <b>darwinismo sociale</b>, invece, usa la teoria per giustificare disuguaglianza, colonialismo e eugenetica: scientificamente scorretto e moralmente discutibile.",
+      "approfondimento": "L'eugenetica (termine di Francis Galton, 1883) nasce in questo clima e sarà usata in molti Paesi nel Novecento con conseguenze gravissime. Il tema richiede rispetto e fonti: in storia lo si ritrova nelle politiche razziali.",
+      "spiegazioni_alternative": [
+        "Darwin: spiega l'evoluzione. Darwinismo sociale: usa l'evoluzione per giustificare chi comanda.",
+        "Dal «com'è» non segue automaticamente il «come deve essere»."
+      ],
+      "esempio_svolto": [
+        "Scienza o ideologia?",
+        "«Gli individui con caratteri utili sopravvivono più spesso»: è una tesi scientifica.",
+        "«I poveri sono più deboli e quindi non vanno aiutati»: è un giudizio morale, non biologico.",
+        "Il secondo uso della biologia è il darwinismo sociale."
+      ],
+      "prova": {
+        "domanda": "Quale frase appartiene al darwinismo sociale?",
+        "opzioni": [
+          "Gli individui di una specie differiscono fra loro",
+          "I poveri sono meno adatti e lo Stato non deve aiutarli",
+          "I viventi si adattano all'ambiente in lunghi tempi",
+          "Gli organismi con caratteri utili lasciano più discendenti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Trasforma una descrizione biologica in una regola morale e politica."
+      },
+      "perche": "Descrivere un fenomeno non significa dire che sia giusto: la selezione naturale spiega come cambiano i viventi, non come dovremmo comportarci. Contro il darwinismo sociale Kropotkin (1902) mostrerà quanto conti la cooperazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il positivismo entra anche nella letteratura. <b>Émile Zola</b> scrive <i>Il romanzo sperimentale</i> (1880): il romanziere osserva la società come lo scienziato osserva un esperimento (il modello è Claude Bernard, medico, 1865). In Italia <b>Giovanni Verga</b> pubblica <i>I Malavoglia</i> (1881), con la regola dell'impersonalità. Nel campo filosofico e scientifico il positivismo italiano ha figure come <b>Roberto Ardigò</b> e, in criminologia, <b>Cesare Lombroso</b> (<i>L'uomo delinquente</i>, 1876): la sua teoria del criminale nato oggi è respinta.",
+      "spiegazioni_alternative": [
+        "Naturalismo = il romanzo come laboratorio sociale. Verismo = la versione italiana.",
+        "Lombroso: pensava che il criminale si riconoscesse dal corpo. Oggi si sa che non è vero."
+      ],
+      "esempio_svolto": [
+        "Dallo scienziato al romanziere",
+        "Lo scienziato osserva, annota, non giudica.",
+        "Zola e Verga fanno lo stesso con i personaggi: l'autore non commenta.",
+        "Si chiama impersonalità e si ritrova in Italiano e nelle opere del verismo."
+      ],
+      "prova": {
+        "domanda": "Quale scrittore italiano è legato all'impersonalità e al verismo?",
+        "opzioni": [
+          "Gabriele D'Annunzio",
+          "Italo Svevo",
+          "Alessandro Manzoni",
+          "Giovanni Verga"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Verga porta in Italia il metodo del naturalismo francese."
+      },
+      "perche": "Il positivismo è un clima culturale: nei romanzi del naturalismo, in medicina, in sociologia, in politica. Gli errori di Lombroso mostrano che anche una teoria «scientifica» può essere sbagliata e socialmente pericolosa."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il caso della pompa di Soho (1854) è un esempio di quale metodo di Mill?",
+      "opzioni": [
+        "Deduzione da un principio assoluto",
+        "Metodo di differenza",
+        "Intuizione dell'essenza",
+        "Argomento di autorità"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Metodo di differenza",
+      "spiegazione": "Si confrontano casi che differiscono per un solo fattore: l'acqua della pompa."
+    },
+    {
+      "domanda": "Qual è il principio del danno di Mill?",
+      "opzioni": [
+        "Si limita la libertà di una persona solo per evitare danni agli altri",
+        "Il governo può imporre ciò che ritiene buono per tutti",
+        "La maggioranza decide sempre che cosa è lecito fare",
+        "Ogni libertà personale va sacrificata alla sicurezza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Si limita la libertà di una persona solo per evitare danni agli altri",
+      "spiegazione": "Il bene personale o l'opinione della maggioranza non bastano."
+    },
+    {
+      "domanda": "Che cosa significa che Spencer vede l'evoluzione come passaggio dall'omogeneo all'eterogeneo?",
+      "opzioni": [
+        "Dal complesso e vario al semplice e uguale",
+        "Dalle forme viventi a quelle non viventi",
+        "Dal semplice e uniforme al complesso e differenziato",
+        "Dalla libertà dell'individuo all'obbedienza"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Dal semplice e uniforme al complesso e differenziato",
+      "spiegazione": "Cresce la differenziazione delle parti, in un organismo come in una società."
+    },
+    {
+      "domanda": "Qual è la differenza fondamentale fra Darwin e il darwinismo sociale?",
+      "opzioni": [
+        "Darwin difende le disuguaglianze, il darwinismo sociale le critica",
+        "Sono due nomi della stessa teoria scientifica",
+        "Darwin descrive l'evoluzione, l'altro la usa per giustificare disuguaglianze",
+        "Il darwinismo sociale è la teoria originale di Darwin"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Darwin descrive l'evoluzione, l'altro la usa per giustificare disuguaglianze",
+      "spiegazione": "Uno è una teoria scientifica, l'altro un'ideologia che sfrutta il suo prestigio."
+    },
+    {
+      "domanda": "Un giornale scrive: «Chi è povero lo è per natura, quindi è giusto lasciarlo solo». Che cosa si può rispondere in modo critico?",
+      "opzioni": [
+        "Passa dalla descrizione alla norma: la biologia non dice che cosa sia giusto",
+        "Ha ragione, perché la scienza dimostra la giustizia sociale",
+        "Ha ragione, perché Darwin lo scrive nell'Origine delle specie",
+        "È una tesi di Mill sul principio del danno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Passa dalla descrizione alla norma: la biologia non dice che cosa sia giusto",
+      "spiegazione": "È il tipico errore del darwinismo sociale: dal «com'è» al «come deve essere»."
+    },
+    {
+      "domanda": "Dall'uscita dell'Origine delle specie (1859) a quella dei Malavoglia (1881) passano…",
+      "risposta_numerica": 22,
+      "tolleranza": 0,
+      "suggerimento": "1881 meno 1859.",
+      "spiegazione": "1881 - 1859 = 22 anni."
+    },
+    {
+      "domanda": "Quale autore usa il romanzo come «esperimento» sociale?",
+      "opzioni": [
+        "Mill",
+        "Spencer",
+        "Kant",
+        "Zola"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Zola",
+      "spiegazione": "Con il Romanzo sperimentale (1880) Zola traduce il metodo scientifico in letteratura."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5fb-02-a",
+      "type": "problema",
+      "lez": "Z5fb02",
+      "liv": "base",
+      "titolo": "Chi ha detto che cosa",
+      "q": "Collega ogni idea all’autore.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Il potere può limitare la libertà solo per impedire danni agli altri.",
+          "o": [
+            "Mill",
+            "Spencer",
+            "Comte"
+          ],
+          "a": 0,
+          "hint": [
+            "È il principio del danno."
+          ],
+          "svolto": [
+            "Mill, Sulla libertà (1859)."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La formula «sopravvivenza del più adatto».",
+          "o": [
+            "Darwin",
+            "Spencer",
+            "Mill"
+          ],
+          "a": 1,
+          "hint": [
+            "La conia nel 1864, leggendo Darwin."
+          ],
+          "svolto": [
+            "Spencer, nel 1864."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il romanzo come esperimento: «Il romanzo sperimentale».",
+          "o": [
+            "Giovanni Verga",
+            "Auguste Comte",
+            "Émile Zola"
+          ],
+          "a": 2,
+          "hint": [
+            "Il titolo è del 1880."
+          ],
+          "svolto": [
+            "Zola, 1880."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5fb-02-b",
+      "type": "problema",
+      "lez": "Z5fb02",
+      "liv": "medio",
+      "titolo": "Quanti anni passano",
+      "q": "Usa le date: <i>Corso</i> 1830, <i>Origine delle specie</i> 1859, <i>Sulla libertà</i> 1859, <i>I Malavoglia</i> 1881.",
+      "dati": [
+        "Corso di Comte: 1830",
+        "Origine delle specie e Sulla libertà: 1859",
+        "I Malavoglia: 1881"
+      ],
+      "parti": [
+        {
+          "q": "Quanti anni passano dall’inizio del Corso di Comte all’Origine delle specie?",
+          "sol": {
+            "v": 29,
+            "tol": 0
+          },
+          "hint": [
+            "Sottrai 1830 da 1859."
+          ],
+          "errs": [
+            {
+              "v": 22,
+              "msg": "22 è la distanza fra il 1859 e il 1881: qui si parte dal 1830."
+            }
+          ],
+          "svolto": [
+            "1859 - 1830 = 29 anni."
+          ]
+        },
+        {
+          "q": "Quanti anni passano dall’Origine delle specie ai Malavoglia?",
+          "sol": {
+            "v": 22,
+            "tol": 0
+          },
+          "hint": [
+            "Sottrai 1859 da 1881."
+          ],
+          "svolto": [
+            "1881 - 1859 = 22 anni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5fb-02-ap",
+      "type": "aperta",
+      "lez": "Z5fb02",
+      "liv": "medio",
+      "titolo": "Analisi del testo: il principio del danno",
+      "q": "<b>Analisi del testo</b> (parafrasi di Mill, <i>Sulla libertà</i>, 1859). «Il solo scopo per cui si può esercitare un potere su un membro di una società civile, contro la sua volontà, è impedire un danno agli altri. Il bene dell’individuo, fisico o morale, non è una ragione sufficiente.» Spiega il principio e discutine un caso.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "Che cosa può limitare la libertà?",
+        "Che cosa non basta?",
+        "Fai un esempio."
+      ],
+      "modello": "Mill dice che la libertà di una persona può essere limitata solo per impedire un danno agli altri. Il bene della persona stessa non è una ragione sufficiente: lo Stato non può costringere qualcuno per il suo bene. È il principio del danno. Per esempio, vietare di guidare ubriachi è giustificato perché si rischia di fare male ad altre persone, mentre obbligare qualcuno a seguire uno stile di vita che non danneggia nessuno non lo sarebbe. Il principio difende la libertà di pensiero e di scelta.",
+      "concetti": [
+        {
+          "k": "dan",
+          "nome": "Il danno agli altri come unico limite",
+          "sin": [
+            "danno",
+            "danni",
+            "fare male agli altri"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ben",
+          "nome": "Il bene personale non basta",
+          "sin": [
+            "bene della persona",
+            "bene personale",
+            "per il suo bene",
+            "paternalismo"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lib",
+          "nome": "Libertà individuale",
+          "sin": [
+            "libertà",
+            "scelta"
+          ],
+          "les": true,
+          "peso": 2
+        },
+        {
+          "k": "es",
+          "nome": "Un esempio",
+          "sin": [
+            "per esempio",
+            "ad esempio",
+            "guidare"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pri",
+          "nome": "Principio del danno",
+          "sin": [
+            "principio del danno"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: spieghi il principio",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "I concetti attesi sono presenti."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: scegli un esempio coerente",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego le ragioni con chiarezza"
+          ],
+          "desc": "Valuta tu: la catena delle ragioni è completa?"
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Principio del danno, libertà."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

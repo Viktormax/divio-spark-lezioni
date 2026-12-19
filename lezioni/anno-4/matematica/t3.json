@@ -1,0 +1,173 @@
+{
+  "id": "t3",
+  "titolo": "La tangente",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una strada ripida e una dolce hanno pendenze diverse, e sui cartelli stradali trovi scritto \"pendenza 10%\". La tangente è esattamente questo: la pendenza di una direzione rispetto all'orizzontale.",
+    "goals": [
+      "Capire la tangente come pendenza",
+      "Calcolare tan α partendo da seno e coseno",
+      "Spiegare perché tan 90° non esiste"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La tangente si definisce come <b>tan α = sin α / cos α</b>: quanto sali diviso quanto avanzi. Se avanzi poco e sali molto, il numero è grande.",
+      "approfondimento": "In geometria analitica il coefficiente angolare m di una retta è proprio m = tan α, dove α è l'angolo con l'asse x. Ritornerà con le rette e con le derivate.",
+      "spiegazioni_alternative": [
+        "Una rampa che sale 1 metro ogni metro avanzato ha pendenza 1 (45°). Se sale 2 metri ogni metro avanzato, la pendenza è 2."
+      ],
+      "prova": {
+        "domanda": "Una rampa sale 3 m ogni 4 m avanzati. Quanto vale la tangente dell'angolo?",
+        "opzioni": [
+          "3/4",
+          "4/3",
+          "3/5",
+          "4/5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tan = salita / avanzamento = 3/4."
+      },
+      "perche": "Perché serve un terzo numero? Perché la pendenza è l'informazione più usata in pratica: tetti, rampe, strade, direzione di una forza. Con un solo numero descrivi quanto è inclinata una direzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Sul cerchio la tangente si vede. Traccia la retta verticale x = 1. Prolunga il raggio fino a incontrarla: l'altezza del punto d'incontro è <b>tan α</b> (segmento viola).",
+      "approfondimento": "Il nome viene da qui: la retta x = 1 è tangente alla circonferenza nel punto (1, 0). La tangente trigonometrica è un segmento su quella retta tangente.",
+      "spiegazioni_alternative": [
+        "Immagina un faro in O: il raggio di luce colpisce un muro verticale a distanza 1. L'altezza del punto illuminato è la tangente."
+      ],
+      "perche": "Funziona perché il triangolo piccolo (con vertice in P) e quello grande (con il segmento viola) sono simili. Nel grande la base vale 1, quindi l'altezza è direttamente sin α / cos α.",
+      "interattivo": true
+    },
+    {
+      "testo": "Cosa succede vicino a 90°? Il raggio è quasi verticale e incontra il muro sempre più in alto: la tangente cresce senza limite. A 90° il raggio è parallelo al muro e non lo incontra mai: <b>tan 90° non esiste</b>.",
+      "approfondimento": "Lo stesso accade a 270°. Nel grafico di tan x vedrai delle rette verticali dette asintoti proprio in quei punti.",
+      "spiegazioni_alternative": [
+        "È come la pendenza di un muro verticale: non è un numero, è \"infinita\"."
+      ],
+      "prova": {
+        "domanda": "Quanto vale tan 135°?",
+        "opzioni": [
+          "1",
+          "−1",
+          "0",
+          "non esiste"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "sin 135° = √2/2 e cos 135° = −√2/2: il rapporto è −1."
+      },
+      "perche": "In algebra: cos 90° = 0 e non si divide per zero. In geometria: due rette parallele non si incontrano. Sono la stessa cosa vista in due modi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale tan 45°?",
+      "opzioni": [
+        "0",
+        "1",
+        "√3",
+        "non esiste"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "A 45° seno e coseno sono uguali, quindi il rapporto è 1."
+    },
+    {
+      "domanda": "Quanto vale tan 0°?",
+      "opzioni": [
+        "0",
+        "1",
+        "−1",
+        "non esiste"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "sin 0° = 0 e cos 0° = 1, quindi 0/1 = 0."
+    },
+    {
+      "domanda": "Perché tan 90° non esiste?",
+      "opzioni": [
+        "Perché sin 90° è 0 e il rapporto si annulla",
+        "Perché cos 90° è 0 e non si divide per zero",
+        "Perché 90° è un angolo troppo grande per la tangente",
+        "Perché il punto P non esiste sul cerchio a 90°"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché cos 90° è 0 e non si divide per zero",
+      "spiegazione": "tan = sin/cos e a 90° il denominatore è zero."
+    },
+    {
+      "domanda": "Nel secondo quadrante la tangente è…",
+      "opzioni": [
+        "positiva",
+        "negativa",
+        "zero",
+        "sempre 1"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "negativa",
+      "spiegazione": "Seno positivo diviso coseno negativo dà un numero negativo."
+    },
+    {
+      "domanda": "Se sin α = 0,6 e cos α = 0,8, quanto vale tan α?",
+      "risposta_numerica": 0.75,
+      "tolleranza": 0.01,
+      "suggerimento": "Dividi 0,6 per 0,8.",
+      "spiegazione": "0,6 ÷ 0,8 = 0,75."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-t3-a",
+      "type": "problema",
+      "lez": "t3",
+      "liv": "medio",
+      "titolo": "L’altezza di un edificio",
+      "q": "Da un punto a 40 m dalla base di un edificio, la cima è vista con un angolo di elevazione di 35°. L’occhio è a livello del suolo.",
+      "dati": [
+        "distanza d = 40 m",
+        "angolo α = 35°",
+        "tan 35° ≈ 0,7002"
+      ],
+      "incognite": "altezza h",
+      "parti": [
+        {
+          "q": "Scrivi l’altezza h in funzione di d e di α (usa tan e «a» per α).",
+          "kind": "formula",
+          "sol": {
+            "f": "d*tan(a)"
+          },
+          "hint": [
+            "Il cateto opposto è h, quello adiacente è d: tan α = h / d."
+          ],
+          "svolto": [
+            "tan α = h/d, quindi h = d · tan α."
+          ]
+        },
+        {
+          "q": "Calcola h.",
+          "sol": {
+            "v": 28,
+            "u": "m",
+            "tolRel": 0.006
+          },
+          "hint": [
+            "40 · 0,7002."
+          ],
+          "errs": [
+            {
+              "v": 22.9,
+              "msg": "Hai usato il seno invece della tangente: i cateti noti sono d e h."
+            }
+          ],
+          "svolto": [
+            "h = 40 · 0,7002 ≈ 28,0 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "ga1",
+  "titolo": "Coordinate e distanze nello spazio",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il piano ha due assi, lo spazio ne ha tre. Con tre coordinate puoi dire dove sta un drone, un punto di una stanza o un atomo in una molecola. Tutto quello che sai del piano cartesiano ha una versione in 3D.",
+    "goals": [
+      "Collocare un punto con (x; y; z)",
+      "Calcolare la distanza tra due punti e il punto medio",
+      "Trovare simmetrici rispetto a piani, assi e origine"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nello spazio ci sono tre assi perpendicolari: <b>x, y, z</b>. Un punto è una terna <b>(x; y; z)</b>. I tre <b>piani coordinati</b> sono xy (z = 0), xz (y = 0) e yz (x = 0). Gli assi dividono lo spazio in <b>8 ottanti</b>.",
+      "spiegazioni_alternative": [
+        "Il piano ha due assi, lo spazio ne ha tre: larghezza, profondità e altezza. Un punto è una terna di numeri. Il piano xy è il \"pavimento\" (z = 0), gli altri due sono pareti. I tre piani dividono lo spazio in 8 zone, gli ottanti."
+      ],
+      "prova": {
+        "domanda": "Un punto sta sul piano xy. Quale coordinata vale 0?",
+        "opzioni": [
+          "z",
+          "x",
+          "y",
+          "Nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il piano xy ha equazione z = 0."
+      },
+      "perche": "Nel piano due numeri fissano un punto; nello spazio ce ne vogliono tre: avanti-indietro, destra-sinistra, su-giù. Ogni coordinata uguale a zero ti mette su un piano coordinato."
+    },
+    {
+      "testo": "La <b>distanza</b> tra A(x₁; y₁; z₁) e B(x₂; y₂; z₂) è <b>AB = √[(x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²]</b>. È Pitagora applicato due volte. Il <b>punto medio</b> ha come coordinate le medie delle coordinate.",
+      "spiegazioni_alternative": [
+        "La distanza è Pitagora in tre dimensioni: calcoli le differenze lungo x, y, z, le elevi al quadrato, le sommi e fai la radice. Il punto medio ha come coordinate le medie delle coordinate. Esempio: A(1;2;3), B(3;4;5): distanza √12 = 2√3, punto medio (2;3;4)."
+      ],
+      "esempio_svolto": [
+        "Distanza tra A(1; 2; 3) e B(4; 6; 15)",
+        "Differenze: 3, 4, 12.",
+        "AB = √(9 + 16 + 144) = √169 = <b>13</b>.",
+        "Punto medio: <b>(2,5; 4; 9)</b>."
+      ],
+      "prova": {
+        "domanda": "Distanza tra O(0; 0; 0) e P(2; 3; 6).",
+        "opzioni": [
+          "7",
+          "11",
+          "√11",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(4 + 9 + 36) = √49 = 7."
+      },
+      "perche": "Prima trovi la diagonale nel piano xy con Pitagora, poi usi quella e la differenza di quota per un secondo Pitagora. Ne esce la somma dei tre quadrati."
+    },
+    {
+      "testo": "<b>Simmetrici</b> di P(x; y; z): rispetto al piano xy cambia segno <b>z</b>; rispetto all'asse x cambiano segno <b>y e z</b>; rispetto all'origine cambiano segno <b>tutte e tre</b>.",
+      "spiegazioni_alternative": [
+        "Il simmetrico rispetto a un piano coordinato cambia segno alla coordinata \"perpendicolare\" a quel piano (z per il piano xy). Rispetto a un asse cambiano segno le altre due. Rispetto all'origine cambiano segno tutte e tre."
+      ],
+      "prova": {
+        "domanda": "Simmetrico di P(2; −1; 5) rispetto all'asse y?",
+        "opzioni": [
+          "(−2; −1; −5)",
+          "(2; 1; 5)",
+          "(−2; 1; −5)",
+          "(2; −1; −5)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rispetto all'asse y restano le y e cambiano segno x e z."
+      },
+      "perche": "Un piano ribalta la coordinata perpendicolare a lui. Un asse ribalta le due coordinate che non gli appartengono. L'origine ribalta tutto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Distanza tra A(0; 0; 0) e B(1; 2; 2).",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "√(1 + 4 + 4).",
+      "spiegazione": "√9 = 3."
+    },
+    {
+      "domanda": "Punto medio tra A(2; 0; 4) e B(6; 4; 0).",
+      "opzioni": [
+        "(4; 2; 2)",
+        "(4; 4; 4)",
+        "(8; 4; 4)",
+        "(2; 2; 2)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(4; 2; 2)",
+      "spiegazione": "Medie coordinata per coordinata."
+    },
+    {
+      "domanda": "Quanti ottanti ci sono nello spazio?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "2 · 2 · 2.",
+      "spiegazione": "Ogni coordinata ha due segni possibili."
+    },
+    {
+      "domanda": "Quale equazione ha il piano xz?",
+      "opzioni": [
+        "y = 0",
+        "x = 0",
+        "z = 0",
+        "x + z = 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = 0",
+      "spiegazione": "Sul piano xz la coordinata y è nulla."
+    },
+    {
+      "domanda": "Simmetrico di P(1; 2; 3) rispetto al piano xz.",
+      "opzioni": [
+        "(1; −2; 3)",
+        "(−1; 2; 3)",
+        "(1; 2; −3)",
+        "(−1; −2; −3)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(1; −2; 3)",
+      "spiegazione": "Cambia solo la coordinata perpendicolare al piano: y."
+    }
+  ]
+}

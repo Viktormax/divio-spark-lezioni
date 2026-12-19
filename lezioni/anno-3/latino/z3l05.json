@@ -1,0 +1,346 @@
+{
+  "id": "z3l05",
+  "titolo": "Le proposizioni consecutive",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Tanto freddo che...»: l'effetto, non lo scopo.",
+    "goals": [
+      "Riconoscere i correlativi (ita, tam, adeo, tantus, talis, tot)",
+      "Distinguere ut non consecutivo da ne finale",
+      "Tradurre con «tanto... che»",
+      "Riconoscere la relativa consecutiva"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una proposizione <b>consecutiva</b> dice l'<b>effetto</b>, non lo scopo. Nella reggente c'è quasi sempre un <b>correlativo</b>: <i>ita, sic, tam, adeo</i> («così, tanto»), <i>tantus</i> («tanto grande»), <i>talis</i> («tale»), <i>tot</i> («tanti»). Poi viene <b>ut</b> + congiuntivo. <i>Tam fortis est ut omnes eum timeant</i>: «È tanto forte che tutti lo temono». L'italiano usa «tanto... che» con l'<b>indicativo</b>, non con il congiuntivo.",
+      "spiegazioni_alternative": [
+        "Consecutiva = correlativo + ut + congiuntivo.",
+        "Italiano: «tanto... che» + indicativo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la consecutiva",
+        "Correlativo: tam, davanti a fortis.",
+        "Ut + congiuntivo: ut timeant.",
+        "«È tanto forte che lo temono»."
+      ],
+      "prova": {
+        "domanda": "Quale parola nella reggente annuncia una consecutiva?",
+        "opzioni": [
+          "tantus",
+          "quod",
+          "dum",
+          "antequam"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tantus («tanto grande») è un correlativo: prepara un ut consecutivo. Le altre sono congiunzioni."
+      },
+      "perche": "Il correlativo è il segnale più affidabile. Se nella reggente vedi tam, ita, tantus, talis, tot o adeo, cerca subito un ut.",
+      "interattivo": true
+    },
+    {
+      "testo": "La consecutiva <b>negativa</b> si fa con <b>ut non</b>, mai con ne: <i>Tanta erat nebula ut nihil viderent</i>, «C'era tanta nebbia che non vedevano nulla». Si usano <i>ut nemo, ut nihil, ut numquam</i> («che nessuno, nulla, mai»): <i>Ita vixit ut numquam fleret</i>. Nella reggente il correlativo può reggere un nome: <i>tantus, talis, tot</i> concordano con il nome: <i>tanta nebula</i>, <i>tot milites</i> («tanti soldati»).",
+      "spiegazioni_alternative": [
+        "Consecutiva negativa: ut non, ut nemo, ut nihil, ut numquam.",
+        "Il correlativo concorda con il nome (tanta nebula)."
+      ],
+      "esempio_svolto": [
+        "Negare l'effetto",
+        "Tanta erat nebula: correlativo tanta.",
+        "Ut nihil viderent: ut + nihil, effetto negativo.",
+        "«Tanta nebbia che non vedevano nulla»."
+      ],
+      "prova": {
+        "domanda": "Come si nega una consecutiva?",
+        "opzioni": [
+          "Con non quod",
+          "Con ne",
+          "Con ut non",
+          "Con nec"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La consecutiva negativa è ut non. Ne è la negazione della finale."
+      },
+      "perche": "Per ricordarlo: la finale vuole ne (scopo negato), la consecutiva vuole ut non (effetto negato). Due negazioni diverse per due funzioni diverse."
+    },
+    {
+      "testo": "<b>Ne finale o ut non consecutivo?</b> Per decidere basta una domanda: la frase dice lo <b>scopo</b> o l'<b>effetto</b>? Se puoi tradurre con «perché, affinché» è una finale; se puoi tradurre con «tanto... che» è una consecutiva. Nella reggente della consecutiva c'è un correlativo; in quella della finale non c'è. Confronta: <i>Fugit ne capiatur</i> («Fugge per non essere preso») e <i>Tam celer est ut effugiat</i> («È tanto veloce che sfugge»).",
+      "spiegazioni_alternative": [
+        "Scopo → finale → ne.",
+        "Effetto → consecutiva → ut non."
+      ],
+      "esempio_svolto": [
+        "Un test in tre mosse",
+        "1) Cerca il correlativo: tam, ita, tantus.",
+        "2) Guarda la negazione: ne oppure ut non.",
+        "3) Prova «affinché» e «tanto che»."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene una consecutiva?",
+        "opzioni": [
+          "Rogo vos ut dormiatis.",
+          "Dormit ut quiescat.",
+          "Tam fessus erat ut dormiret.",
+          "Timeo ne dormiat."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Tam fessus è un correlativo con ut: è una consecutiva. Le altre sono finale, volitiva e timore."
+      },
+      "perche": "Ricorda: ut non mai nella finale, ne mai nella consecutiva. Quando il tempo del verbo non aiuta, guarda la negazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Relativa consecutiva.</b> Il congiuntivo dopo un pronome relativo può avere valore consecutivo, cioè «tale che». Si trova dopo <i>est qui, sunt qui</i> («c'è chi, ci sono persone che»), <i>nemo est qui</i> («non c'è nessuno che»), <i>quis est qui?</i> e dopo <i>dignus, indignus, aptus, idoneus</i>. Esempi: <i>Nemo est qui hoc nesciat</i>: «Non c'è nessuno che non lo sappia»; <i>Dignus est qui laudetur</i>: «È degno di essere lodato»; <i>Sunt qui dicant</i>: «Ci sono persone che dicono».",
+      "spiegazioni_alternative": [
+        "Est qui, nemo est qui, dignus qui + congiuntivo.",
+        "Valore: «tale che»."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la relativa consecutiva",
+        "Nemo est qui: il blocco che annuncia il congiuntivo.",
+        "Hoc nesciat: congiuntivo presente.",
+        "«Non c'è nessuno che non lo sappia»."
+      ],
+      "prova": {
+        "domanda": "«Dignus est qui laudetur» si traduce:",
+        "opzioni": [
+          "È tanto degno che loda",
+          "È degno perché lodi",
+          "È degno di essere lodato",
+          "È degno e viene lodato"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dignus qui + congiuntivo equivale a «tale da»: è degno di essere lodato."
+      },
+      "perche": "Queste espressioni vanno imparate come blocchi. Quando vedi <i>nemo est qui</i>, <i>dignus qui</i>, <i>sunt qui</i> aspettati il congiuntivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I tempi della consecutiva.</b> Il congiuntivo della consecutiva segue il senso più che la consecutio rigida. Dopo una reggente storica di solito si usa l'<b>imperfetto</b> per un effetto che dura: <i>Tanta erat nebula ut nihil viderent</i>. Si può usare anche il <b>perfetto</b> congiuntivo per un effetto puntuale e compiuto. Dopo una reggente principale: presente. Il piuccheperfetto è raro. Una buona regola pratica nei testi: ut + imperfetto dopo storico; ut + presente dopo principale.",
+      "spiegazioni_alternative": [
+        "Dopo storico: imperfetto (o perfetto per un effetto puntuale).",
+        "Dopo principale: presente."
+      ],
+      "esempio_svolto": [
+        "Tradurre una consecutiva",
+        "Reggente storica: erat.",
+        "Consecutiva: ut ... viderent, imperfetto.",
+        "Traduzione: «che non vedevano»."
+      ],
+      "prova": {
+        "domanda": "Quale tempo ha di solito una consecutiva dopo «Tanta erat nebula»?",
+        "opzioni": [
+          "Presente congiuntivo",
+          "Imperfetto congiuntivo",
+          "Futuro indicativo",
+          "Piuccheperfetto congiuntivo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Erat è un tempo storico e l'effetto è in corso: imperfetto congiuntivo."
+      },
+      "perche": "La grammatica latina ammette sfumature; in classe basta riconoscere il tempo e tradurlo con l'indicativo italiano dopo «che»."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase contiene una consecutiva?",
+      "opzioni": [
+        "Dormit ut quiescat.",
+        "Tam fessus erat ut dormiret.",
+        "Timeo ne dormiat.",
+        "Rogo vos ut dormiatis."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Tam fessus erat ut dormiret.",
+      "spiegazione": "Il correlativo tam e ut + congiuntivo sono le tracce della consecutiva."
+    },
+    {
+      "domanda": "Come si nega una consecutiva?",
+      "opzioni": [
+        "ne",
+        "ut non",
+        "quin",
+        "non quod"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ut non",
+      "spiegazione": "La negazione della consecutiva è ut non. Ne è della finale."
+    },
+    {
+      "domanda": "Come si traduce «Tanta erat nebula ut nihil viderent»?",
+      "opzioni": [
+        "C'era tanta nebbia che non vedevano nulla",
+        "C'era nebbia perché nessuno vedesse",
+        "C'era tanta nebbia per non vedere nulla",
+        "C'era nebbia affinché non vedessero nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "C'era tanta nebbia che non vedevano nulla",
+      "spiegazione": "Tanta... ut è una consecutiva: «tanto... che» più l'indicativo."
+    },
+    {
+      "domanda": "Quale correlativo significa «tanti» (numero)?",
+      "opzioni": [
+        "tantus",
+        "talis",
+        "adeo",
+        "tot"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "tot",
+      "spiegazione": "Tot indica numero («tanti»); tantus la grandezza, talis la qualità, adeo l'intensità."
+    },
+    {
+      "domanda": "In «Dignus est qui laudetur», «qui laudetur» è:",
+      "opzioni": [
+        "una relativa propria: «che viene lodato»",
+        "una relativa finale: «per lodare»",
+        "una relativa consecutiva: «tale da essere lodato»",
+        "una causale: «perché è lodato»"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "una relativa consecutiva: «tale da essere lodato»",
+      "spiegazione": "Dignus qui + congiuntivo è un costrutto consecutivo: «degno di»."
+    },
+    {
+      "domanda": "Completa: «Tam celer est ... nemo eum capiat».",
+      "opzioni": [
+        "cum",
+        "ut",
+        "quod",
+        "ne"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ut",
+      "spiegazione": "Con il correlativo tam la consecutiva si fa con ut (ut nemo, «che nessuno»). Ne sarebbe una finale."
+    },
+    {
+      "domanda": "Quante di queste sono consecutive? 1) Veni ut te viderem. 2) Tam laetus erat ut cantaret. 3) Ita vixit ut omnes eum amarent. 4) Timeo ne veniat. 5) Tanta fuit pugna ut multi caderent.",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Cerca il correlativo (tam, ita, tanta) più ut.",
+      "spiegazione": "Sono consecutive la 2, la 3 e la 5. La 1 è finale, la 4 una completiva di timore."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l05-a",
+      "type": "completa",
+      "lez": "z3l05",
+      "liv": "base",
+      "titolo": "Traduci le consecutive",
+      "q": "Completa le traduzioni.",
+      "righe": [
+        "<i>Tam fortis est ut omnes eum timeant.</i> «È {{r:tanto|così}} forte che tutti lo {{r:temono}}.»",
+        "<i>Tanta erat nebula ut nihil viderent.</i> «C'era {{r:tanta|così tanta}} nebbia che non {{r:vedevano}} nulla.»",
+        "Per negare una consecutiva si usa {{s:ne|*ut non|quod non}}.",
+        "Il correlativo che significa «tanti» è {{t:tot}}.",
+        "<i>Dignus est qui laudetur.</i> «È {{r:degno}} di essere {{r:lodato}}.»"
+      ],
+      "hint": [
+        "Tam, ita, tantus annunciano ut.",
+        "L'italiano dopo «che» usa l'indicativo."
+      ],
+      "svolto": [
+        "Tam... ut: «tanto... che».",
+        "Tanta... ut nihil: «tanta... che non... nulla».",
+        "Consecutiva negativa: ut non.",
+        "Tot = tanti.",
+        "Dignus qui + congiuntivo: «degno di»."
+      ]
+    },
+    {
+      "id": "esla3-z3l05-b",
+      "type": "completa",
+      "lez": "z3l05",
+      "liv": "medio",
+      "titolo": "Finale o consecutiva?",
+      "q": "Scegli il tipo di proposizione.",
+      "righe": [
+        "<i>Fugit ne capiatur.</i> {{s:*finale|consecutiva|volitiva}}",
+        "<i>Tam celer est ut effugiat.</i> {{s:finale|*consecutiva|completiva}}",
+        "<i>Rogat ut effugiat.</i> {{s:finale|consecutiva|*volitiva}}",
+        "<i>Venit ut videat.</i> {{s:*finale|consecutiva|volitiva}}",
+        "<i>Ita pugnavit ut vinceret.</i> {{s:finale|*consecutiva|completiva}}"
+      ],
+      "hint": [
+        "Cerca un correlativo.",
+        "Se c'è ne, è una finale (o volitiva).",
+        "Un verbo di richiesta dà una volitiva."
+      ],
+      "svolto": [
+        "Ne: scopo negato.",
+        "Tam... ut: effetto.",
+        "Rogat: verbo di richiesta.",
+        "Ut senza correlativo, scopo.",
+        "Ita... ut: effetto."
+      ]
+    },
+    {
+      "id": "esla3-z3l05-c",
+      "type": "problema",
+      "lez": "z3l05",
+      "liv": "verifica",
+      "titolo": "Relativa consecutiva",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Nemo est qui hoc nesciat.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Qui hoc nesciat» è:",
+          "o": [
+            "una causale",
+            "una relativa propria",
+            "una relativa consecutiva",
+            "una finale"
+          ],
+          "a": 2,
+          "svolto": [
+            "Nemo est qui + congiuntivo: «tale che»."
+          ],
+          "hint": [
+            "Il congiuntivo dopo nemo est qui."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Nesciat» è:",
+          "o": [
+            "indicativo presente di nescio, 3ª singolare",
+            "congiuntivo imperfetto di nescio",
+            "futuro di nescio, 3ª singolare",
+            "congiuntivo presente di nescio, 3ª singolare"
+          ],
+          "a": 3,
+          "svolto": [
+            "Nesci-a-t: -a- della 4ª coniugazione."
+          ],
+          "hint": [
+            "La vocale prima di -t."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Nessuno è tanto che non lo sappia",
+            "Nessuno è qui per non saperlo",
+            "Non c'è nessuno che non lo sappia",
+            "Nessuno sa che non lo sa"
+          ],
+          "a": 2,
+          "svolto": [
+            "Nemo est qui + cong. = «non c'è nessuno che»."
+          ],
+          "hint": [
+            "La doppia negazione italiana."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

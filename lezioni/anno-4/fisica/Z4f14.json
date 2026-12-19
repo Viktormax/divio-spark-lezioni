@@ -1,0 +1,562 @@
+{
+  "id": "Z4f14",
+  "titolo": "Generatori reali, potenza massima e ponte di Wheatstone",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Quando avvii l'auto, i fari si abbassano per un istante. La batteria è sempre la stessa, ma mentre il motorino di avviamento assorbe molta corrente la tensione ai suoi morsetti cala. Il motivo è dentro la batteria.",
+    "goals": [
+      "Usare V = ε − r·i",
+      "Calcolare la potenza ceduta al carico e il massimo per R = r",
+      "Calcolare il rendimento del generatore",
+      "Applicare la condizione di equilibrio del ponte",
+      "Collegare batterie in serie e in parallelo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un generatore reale ha una <b>resistenza interna r</b> in serie alla forza elettromotrice ε. La tensione ai morsetti è <b>V = ε − r·i</b>: cala quando la corrente cresce. A vuoto (i = 0) V = ε. In corto circuito (R = 0) la corrente è la massima: <b>i_cc = ε/r</b>.",
+      "esempio_svolto": [
+        "Batteria d'auto: ε = 12,6 V, r = 20 mΩ = 0,020 Ω",
+        "Il motorino assorbe i = 150 A.",
+        "V = 12,6 − 0,020 · 150 = <b>9,6 V</b>.",
+        "Corrente di corto circuito: 12,6/0,020 = <b>630 A</b>."
+      ],
+      "prova": {
+        "domanda": "Un generatore con ε = 9,0 V e r = 3,0 Ω eroga 1,0 A. La tensione ai morsetti è…",
+        "opzioni": [
+          "6,0 V",
+          "9,0 V",
+          "3,0 V",
+          "12 V"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "V = ε − r·i = 9,0 − 3,0 · 1,0 = 6,0 V."
+      },
+      "perche": "Dentro la batteria la corrente incontra una resistenza: una parte della tensione, r·i, si perde lì. Più corrente chiedi, più ne perdi."
+    },
+    {
+      "testo": "Un generatore ε, r alimenta un carico R: <b>i = ε/(R + r)</b>. La potenza sul carico è <b>P = V·i = ε²R/(R + r)²</b>. Nel grafico P(R) sale, raggiunge un massimo e poi scende. Il massimo si ha per <b>R = r</b>, e vale <b>P_max = ε²/(4r)</b>. Muovi R nella simulazione e osserva il punto sulla curva.",
+      "esempio_svolto": [
+        "ε = 12 V, r = 2,0 Ω",
+        "R = 1,0 Ω: P = 144·1/9 = 16 W.",
+        "R = 2,0 Ω: P = 144·2/16 = <b>18 W</b> (massima).",
+        "R = 4,0 Ω: P = 16 W. R = 6,0 Ω: P = 13,5 W."
+      ],
+      "prova": {
+        "domanda": "La potenza sul carico è massima quando…",
+        "opzioni": [
+          "R = 0",
+          "R = r",
+          "R è molto grande",
+          "R = 2r"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il massimo di ε²R/(R + r)² si ha per R = r."
+      },
+      "perche": "Con R piccolo la corrente è alta ma la tensione sul carico è bassa. Con R grande la tensione è alta ma la corrente è bassa. Il prodotto è massimo a metà strada, quando R = r.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>rendimento</b> del generatore è la frazione di potenza utile: <b>η = V/ε = R/(R + r)</b>. Per R = r, alla potenza massima, η = 50%: metà dell'energia si perde nel generatore. Per questo la potenza massima si cerca solo quando il segnale è piccolo (altoparlanti, antenne). Nella distribuzione dell'energia si vuole R ≫ r, per avere η vicino a 1.",
+      "esempio_svolto": [
+        "Pila ε = 9,0 V, r = 3,0 Ω",
+        "Carico R = 12 Ω: i = 0,60 A, P = 4,3 W, η = 12/15 = <b>80%</b>.",
+        "Carico R = 3,0 Ω: i = 1,5 A, P = <b>6,75 W</b> (massima), η = 50%."
+      ],
+      "prova": {
+        "domanda": "Alla potenza massima trasferita al carico, il rendimento del generatore vale…",
+        "opzioni": [
+          "100%",
+          "25%",
+          "50%",
+          "75%"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "η = R/(R + r) = 1/2 quando R = r."
+      },
+      "perche": "Massima potenza e massimo rendimento sono obiettivi diversi: il rendimento cresce sempre con R, la potenza ha un massimo."
+    },
+    {
+      "testo": "<b>Batterie in serie e in parallelo</b>. In <b>serie</b> le f.e.m. e le resistenze interne si sommano: ε = Σεᵢ, r = Σrᵢ. In <b>parallelo</b> di n pile uguali la f.e.m. resta ε e la resistenza interna diventa r/n: si può erogare più corrente. Con f.e.m. diverse in parallelo circola una corrente tra le pile, come nel circuito di Kirchhoff della lezione precedente.",
+      "esempio_svolto": [
+        "4 pile AA, ciascuna 1,5 V e 0,20 Ω",
+        "In serie: ε = <b>6,0 V</b>, r = <b>0,80 Ω</b>.",
+        "In parallelo: ε = 1,5 V, r = <b>0,050 Ω</b>.",
+        "Corto circuito: serie 7,5 A, parallelo 30 A."
+      ],
+      "prova": {
+        "domanda": "Tre pile identiche (ε, r) in parallelo equivalgono a un generatore con…",
+        "opzioni": [
+          "ε e r/3",
+          "3ε e 3r",
+          "ε e 3r",
+          "3ε e r/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La tensione non cambia, la resistenza interna si divide per 3."
+      },
+      "perche": "Serie: più tensione, ma più resistenza interna. Parallelo: stessa tensione, più corrente e più durata."
+    },
+    {
+      "testo": "<b>Ponte di Wheatstone</b>. Quattro resistori formano un rombo alimentato da un generatore; un galvanometro G collega i due punti centrali M e N. Il ponte è <b>in equilibrio</b> quando V_M = V_N e in G non passa corrente: <b>R₁/R₂ = R₃/Rₓ</b>, cioè <b>Rₓ = R₃·R₂/R₁</b>. Si varia un resistore noto finché G segna zero e si ricava la resistenza incognita.",
+      "esempio_svolto": [
+        "R₁ = 120 Ω, R₂ = 360 Ω, R₃ = 250 Ω, ponte in equilibrio",
+        "Rₓ = 250 · 360/120 = <b>750 Ω</b>.",
+        "Con Rₓ = 600 Ω e 10 V: V_M = 7,50 V, V_N = 7,06 V e V_M − V_N = <b>0,44 V</b>."
+      ],
+      "prova": {
+        "domanda": "In un ponte di Wheatstone in equilibrio, nel galvanometro…",
+        "opzioni": [
+          "passa la corrente massima",
+          "non passa corrente",
+          "passa metà della corrente",
+          "la corrente dipende da ε"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "V_M = V_N, quindi la differenza di potenziale ai capi di G è nulla."
+      },
+      "perche": "In equilibrio i due rami sono due partitori con lo stesso rapporto: perciò M e N hanno lo stesso potenziale. La misura non dipende dalla tensione del generatore.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Batteria con ε = 12,6 V e r = 0,020 Ω che eroga 150 A. Tensione ai morsetti (V)?",
+      "risposta_numerica": 9.6,
+      "tolleranza": 0.05,
+      "suggerimento": "V = ε − r·i.",
+      "spiegazione": "12,6 − 3,0 = 9,6 V."
+    },
+    {
+      "domanda": "ε = 12 V, r = 2,0 Ω. Potenza massima sul carico (W)?",
+      "risposta_numerica": 18,
+      "tolleranza": 0.1,
+      "suggerimento": "P_max = ε²/(4r).",
+      "spiegazione": "144/8 = 18 W."
+    },
+    {
+      "domanda": "ε = 12 V, r = 2,0 Ω, R = 6,0 Ω. Rendimento in percentuale?",
+      "risposta_numerica": 75,
+      "tolleranza": 0.5,
+      "suggerimento": "η = R/(R + r).",
+      "spiegazione": "6/8 = 75%."
+    },
+    {
+      "domanda": "Per avere la massima potenza sul carico si sceglie R…",
+      "opzioni": [
+        "molto minore di r",
+        "molto maggiore di r",
+        "uguale a r",
+        "uguale a 2r"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "uguale a r",
+      "spiegazione": "Il massimo si ha per R = r."
+    },
+    {
+      "domanda": "Ponte in equilibrio con R₁ = 120 Ω, R₂ = 360 Ω, R₃ = 250 Ω. Quanto vale Rₓ in Ω?",
+      "risposta_numerica": 750,
+      "tolleranza": 2,
+      "suggerimento": "Rₓ = R₃R₂/R₁.",
+      "spiegazione": "250·360/120 = 750."
+    },
+    {
+      "domanda": "4 pile in serie, ciascuna con 0,20 Ω. Resistenza interna totale (Ω)?",
+      "risposta_numerica": 0.8,
+      "tolleranza": 0.01,
+      "suggerimento": "In serie si sommano.",
+      "spiegazione": "4 · 0,20 = 0,80 Ω."
+    },
+    {
+      "domanda": "Tre pile identiche in parallelo rispetto a una sola hanno la stessa f.e.m. e…",
+      "opzioni": [
+        "resistenza interna tre volte minore",
+        "resistenza interna tre volte maggiore",
+        "f.e.m. tripla",
+        "corrente massima invariata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "resistenza interna tre volte minore",
+      "spiegazione": "r diventa r/3, quindi la corrente massima triplica."
+    },
+    {
+      "domanda": "ε = 9,0 V, r = 3,0 Ω. Corrente di corto circuito (A)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.02,
+      "suggerimento": "i_cc = ε/r.",
+      "spiegazione": "9/3 = 3,0 A."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4f1-f14-a",
+      "type": "problema",
+      "lez": "Z4f14",
+      "liv": "base",
+      "titolo": "Batteria d’auto",
+      "q": "Una batteria d’auto ha ε = 12,6 V e resistenza interna r = 20 mΩ. Il motorino di avviamento assorbe 150 A.",
+      "min": 8,
+      "parti": [
+        {
+          "q": "Esprimi r in ohm.",
+          "sol": {
+            "v": 0.02,
+            "u": "Ω"
+          },
+          "hint": [
+            "1 mΩ = 10⁻³ Ω."
+          ],
+          "errs": [
+            {
+              "v": 20,
+              "msg": "Hai lasciato i milliohm: dividi per 1000."
+            }
+          ],
+          "svolto": [
+            "20 mΩ = 0,020 Ω."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi la tensione ai morsetti in funzione di e (ε), r e i.",
+          "sol": {
+            "f": "e-r*i"
+          },
+          "hint": [
+            "La tensione cala di r·i."
+          ],
+          "svolto": [
+            "V = ε − r·i."
+          ]
+        },
+        {
+          "q": "Calcola la tensione ai morsetti durante l’avviamento.",
+          "sol": {
+            "v": 9.6,
+            "u": "V",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "V = ε − r·i."
+          ],
+          "errs": [
+            {
+              "v": 12.6,
+              "msg": "Hai trascurato r·i: la tensione cala."
+            }
+          ],
+          "svolto": [
+            "V = 12,6 − 0,020·150 = 9,6 V."
+          ]
+        },
+        {
+          "q": "Calcola la corrente di corto circuito.",
+          "sol": {
+            "v": 630,
+            "u": "A",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "i_cc = ε/r."
+          ],
+          "svolto": [
+            "i_cc = 12,6/0,020 = 630 A."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f14-b",
+      "type": "aperta",
+      "lez": "Z4f14",
+      "liv": "medio",
+      "titolo": "Potenza massima e rendimento",
+      "q": "Spiega perché la potenza massima trasferita a un carico non coincide con il massimo rendimento del generatore.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa vale il rendimento quando R = r?",
+        "Che cosa succede al rendimento se R cresce?"
+      ],
+      "modello": "La potenza sul carico è massima quando R = r. In quel caso però il rendimento η = R/(R + r) vale solo 50%: metà della potenza si dissipa nella resistenza interna. Il rendimento aumenta sempre con R e tende a 1 per R molto maggiore di r, ma allora la corrente e la potenza sul carico diventano piccole. Sono due obiettivi diversi.",
+      "concetti": [
+        {
+          "k": "rr",
+          "nome": "Potenza massima per R = r",
+          "sin": [
+            "R = r",
+            "R uguale a r",
+            "uguale alla resistenza interna"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "50",
+          "nome": "Rendimento 50%",
+          "sin": [
+            "50%",
+            "metà",
+            "cinquanta"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "eta",
+          "nome": "Rendimento cresce con R",
+          "sin": [
+            "rendimento aumenta",
+            "rendimento cresce",
+            "tende a 1",
+            "aumenta con R"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "dis",
+          "nome": "Dissipazione nella resistenza interna",
+          "sin": [
+            "resistenza interna",
+            "dissipa"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f14-x1",
+      "type": "completa",
+      "lez": "Z4f14",
+      "liv": "medio",
+      "titolo": "Tabella della potenza",
+      "q": "Un generatore ha ε = 12 V e r = 2,0 Ω. Completa la tabella di P = ε²R/(R + r)².",
+      "righe": [
+        "R = 1,0 Ω: P = {{n:16~0,1}} W",
+        "R = 2,0 Ω: P = {{n:18~0,1}} W",
+        "R = 4,0 Ω: P = {{n:16~0,1}} W",
+        "R = 6,0 Ω: P = {{n:13,5~0,1}} W",
+        "La potenza è massima per {{s:R = 0|*R = r|R molto grande}}.",
+        "Nel massimo il rendimento vale {{n:50~0,5}} %."
+      ],
+      "hint": [
+        "P = ε²R/(R + r)².",
+        "Il massimo è a R = r."
+      ]
+    },
+    {
+      "id": "esz4f1-f14-c",
+      "type": "problema",
+      "lez": "Z4f14",
+      "liv": "verifica",
+      "titolo": "Misura con il ponte di Wheatstone",
+      "q": "Un ponte di Wheatstone è alimentato da 10 V. I resistori noti sono R₁ = 120 Ω, R₂ = 360 Ω e R₃ = 0,250 kΩ (R₃ e Rₓ sono sullo stesso lato).",
+      "dati": [
+        "ε = 10 V",
+        "R₁ = 120 Ω, R₂ = 360 Ω",
+        "R₃ = 0,250 kΩ"
+      ],
+      "min": 14,
+      "parti": [
+        {
+          "q": "Esprimi R₃ in ohm.",
+          "sol": {
+            "v": 250,
+            "u": "Ω"
+          },
+          "hint": [
+            "1 kΩ = 1000 Ω."
+          ],
+          "errs": [
+            {
+              "v": 0.25,
+              "msg": "Hai lasciato i kΩ: moltiplica per 1000."
+            }
+          ],
+          "svolto": [
+            "0,250 kΩ = 250 Ω."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi Rₓ all’equilibrio con a, b, c per R₁, R₂, R₃.",
+          "sol": {
+            "f": "c*b/a"
+          },
+          "hint": [
+            "R₁/R₂ = R₃/Rₓ."
+          ],
+          "svolto": [
+            "Rₓ = R₃·R₂/R₁."
+          ]
+        },
+        {
+          "q": "Calcola Rₓ all’equilibrio.",
+          "sol": {
+            "v": 750,
+            "u": "Ω",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Rₓ = R₃R₂/R₁."
+          ],
+          "errs": [
+            {
+              "v": 83.3,
+              "msg": "Hai invertito il rapporto R₂/R₁."
+            }
+          ],
+          "svolto": [
+            "Rₓ = 250·360/120 = 750 Ω."
+          ]
+        },
+        {
+          "q": "Con Rₓ = 600 Ω, calcola V_M − V_N in volt.",
+          "sol": {
+            "v": 0.441,
+            "u": "V",
+            "tolRel": 0.02
+          },
+          "hint": [
+            "V_M = 10·R₂/(R₁+R₂); V_N = 10·Rₓ/(R₃+Rₓ)."
+          ],
+          "svolto": [
+            "V_M = 7,50 V; V_N = 10·600/850 = 7,06 V; differenza 0,44 V."
+          ]
+        },
+        {
+          "q": "Con il ponte in equilibrio (Rₓ = 750 Ω) calcola la corrente totale erogata.",
+          "sol": {
+            "v": 0.03083,
+            "u": "A",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "I due rami sono in parallelo: 10/(R₁+R₂) e 10/(R₃+Rₓ)."
+          ],
+          "svolto": [
+            "i = 10/480 + 10/1000 = 20,8 mA + 10 mA = 30,8 mA."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-m-cor-2",
+      "type": "problema",
+      "lez": "Z4f14",
+      "liv": "verifica",
+      "titolo": "Generatore, carico e potenza",
+      "q": "Una pila ha ε = 9,0 V e resistenza interna r = 1,5 Ω. Viene collegata a un carico variabile R.",
+      "dati": [
+        "ε = 9,0 V",
+        "r = 1,5 Ω"
+      ],
+      "min": 14,
+      "parti": [
+        {
+          "q": "Calcola la corrente di corto circuito.",
+          "sol": {
+            "v": 6,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "i_cc = ε/r."
+          ],
+          "svolto": [
+            "9,0/1,5 = 6,0 A."
+          ]
+        },
+        {
+          "q": "Calcola la potenza massima trasferita al carico.",
+          "sol": {
+            "v": 13.5,
+            "u": "W",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "P_max = ε²/(4r)."
+          ],
+          "svolto": [
+            "81/6,0 = 13,5 W, per R = 1,5 Ω."
+          ]
+        },
+        {
+          "q": "Calcola il rendimento in percentuale con R = 6,0 Ω.",
+          "sol": {
+            "v": 80,
+            "u": "%",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "η = R/(R + r)."
+          ],
+          "errs": [
+            {
+              "v": 0.8,
+              "msg": "Il rendimento in percentuale è 80, non 0,8."
+            }
+          ],
+          "svolto": [
+            "η = 6,0/7,5 = 0,80 = 80%."
+          ]
+        },
+        {
+          "q": "Trova il valore di R maggiore di r per cui P = 12 W.",
+          "sol": {
+            "v": 3,
+            "u": "Ω",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Risolvi 12R² − 45R + 27 = 0."
+          ],
+          "svolto": [
+            "81R = 12(R + 1,5)² porta a R = 3,0 Ω o R = 0,75 Ω."
+          ]
+        },
+        {
+          "q": "Trova l’altro valore di R per cui P = 12 W.",
+          "sol": {
+            "v": 0.75,
+            "u": "Ω",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "I due valori hanno prodotto r²."
+          ],
+          "svolto": [
+            "R′ = r²/R = 2,25/3,0 = 0,75 Ω."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Con due pile identiche in parallelo, la resistenza interna equivalente è…",
+          "o": [
+            "0,75 Ω",
+            "3,0 Ω",
+            "1,5 Ω",
+            "0,30 Ω"
+          ],
+          "a": 0,
+          "hint": [
+            "In parallelo r si divide per n."
+          ],
+          "svolto": [
+            "1,5/2 = 0,75 Ω; la f.e.m. resta 9,0 V."
+          ]
+        }
+      ]
+    }
+  ]
+}

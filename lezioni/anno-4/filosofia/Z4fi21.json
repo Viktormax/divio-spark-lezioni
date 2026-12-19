@@ -1,0 +1,450 @@
+{
+  "id": "Z4fi21",
+  "titolo": "Leibniz: monadi e mondi possibili",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Dio poteva creare infiniti mondi diversi. Perché ha creato questo? Per Leibniz la risposta è che questo deve essere il migliore possibile. Nel 1759 Voltaire risponde con una commedia amara, il Candido, scritta dopo il terremoto di Lisbona. Chi ha ragione?",
+    "goals": [
+      "Distinguere verità di ragione e verità di fatto",
+      "Enunciare non contraddizione e ragion sufficiente",
+      "Descrivere monadi e armonia prestabilita",
+      "Spiegare «il migliore dei mondi possibili» e la critica di Voltaire",
+      "Confrontare Leibniz con Spinoza",
+      "Collegare Leibniz al calcolo e al sistema binario"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Gottfried Wilhelm Leibniz</b> (1646-1716) è filosofo, matematico e diplomatico. Inventa, indipendentemente da Newton, il calcolo infinitesimale (pubblicato nel 1684). Costruisce una macchina per calcolare e studia il sistema binario. Il suo progetto: una lingua e un metodo per risolvere le dispute filosofiche calcolando. Un filosofo che ragiona con i numeri si pone una domanda: perché esiste qualcosa invece del nulla?",
+      "spiegazioni_alternative": [
+        "Leibniz = filosofo + matematico. Calcolo infinitesimale, macchina calcolatrice, sistema binario."
+      ],
+      "esempio_svolto": [
+        "Una mente, molti campi",
+        "Matematica: calcolo infinitesimale (1684).",
+        "Tecnica: una macchina capace anche di moltiplicare.",
+        "Filosofia: monadi, principio di ragion sufficiente, migliore dei mondi possibili."
+      ],
+      "prova": {
+        "domanda": "Quale di queste attività NON appartiene a Leibniz?",
+        "opzioni": [
+          "Pubblicare i Principia mathematica nel 1687",
+          "Elaborare il calcolo infinitesimale",
+          "Costruire una macchina calcolatrice",
+          "Studiare il sistema binario"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I Principia sono di Newton; Leibniz pubblica il calcolo infinitesimale nel 1684."
+      },
+      "perche": "Leibniz non separa filosofia e scienza: i suoi principi logici servono sia a fare matematica sia a ragionare su Dio e sul mondo."
+    },
+    {
+      "testo": "Per Leibniz ci sono due tipi di verità. Le <b>verità di ragione</b> sono necessarie: negarle porta a una contraddizione (esempio: «2+2=4»). Le <b>verità di fatto</b> sono contingenti: potrebbero essere diverse (esempio: «Cesare passò il Rubicone»). Due principi le governano. Il <b>principio di non contraddizione</b>: una cosa non può essere e non essere nello stesso senso. Il <b>principio di ragion sufficiente</b>: nulla accade senza una ragione per cui è così e non altrimenti.",
+      "spiegazioni_alternative": [
+        "Ragione = vero per forza, negarlo è contraddittorio. Fatto = vero ma poteva non esserlo.",
+        "Ragion sufficiente = ogni cosa ha un perché."
+      ],
+      "esempio_svolto": [
+        "Ragione o fatto?",
+        "«Un triangolo ha tre lati»: ragione, negarlo è una contraddizione.",
+        "«Oggi piove a Cagliari»: fatto, poteva anche non piovere.",
+        "Per entrambe c'è una ragione, ma solo la prima è necessaria."
+      ],
+      "prova": {
+        "domanda": "Quale enunciato è una verità di fatto?",
+        "opzioni": [
+          "Un quadrato ha quattro lati uguali",
+          "La somma di 3 e 4 è 7",
+          "Un celibe non è sposato",
+          "Nel 1789 scoppia la Rivoluzione francese"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I fatti storici sono contingenti: potevano non avvenire."
+      },
+      "perche": "Il secondo principio è la novità di Leibniz: anche ciò che potrebbe essere diverso ha una ragione. Per questo si può cercare perché le cose stanno così."
+    },
+    {
+      "testo": "Per Leibniz la realtà è fatta di <b>monadi</b>: sostanze semplici, senza parti, né estese né visibili. Sono come «atomi» spirituali: ognuna ha <b>percezioni</b> (uno stato interno che rappresenta il mondo) e <b>appetizione</b> (la tendenza a passare da una percezione all'altra). Le monadi si distinguono per la chiarezza delle loro percezioni. Leggi l'inizio della <i>Monadologia</i> (1714, parafrasi).",
+      "approfondimento": "Leibniz scrive che le monadi «non hanno finestre»: nulla può entrare o uscire. Ogni monade contiene dentro di sé, come una rappresentazione, tutto l'universo.",
+      "spiegazioni_alternative": [
+        "Monade = unità semplice, senza parti, con percezioni. Un composto è un insieme di monadi."
+      ],
+      "esempio_svolto": [
+        "Che cosa non è una monade",
+        "Un sasso è un composto: ha parti e occupa spazio.",
+        "Una monade non ha parti: non occupa spazio.",
+        "Allora una monade è più simile a un punto di vista sul mondo che a una pallina."
+      ],
+      "prova": {
+        "domanda": "Che cos'è una monade?",
+        "opzioni": [
+          "Un atomo materiale, piccolo e duro",
+          "Una sostanza semplice, senza parti, con percezioni",
+          "Una porzione di materia divisibile all'infinito",
+          "Un attributo di Dio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È l'elemento ultimo della realtà: semplice, spirituale, attivo."
+      },
+      "perche": "Le monadi sono la risposta di Leibniz al problema della sostanza. Per Cartesio la materia è estensione divisibile all'infinito; per Leibniz la vera unità non può essere divisibile.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se le monadi non hanno finestre, come si spiega che mente e corpo si accordino? Leibniz risponde con l'<b>armonia prestabilita</b>: Dio le ha create in modo che ciascuna, sviluppando soltanto sé stessa, vada d'accordo con tutte le altre. L'immagine usata è quella di due orologi perfettamente regolati: indicano la stessa ora non perché si influenzino, ma perché sono stati costruiti per andare insieme. Si evita così il problema dell'interazione di Cartesio.",
+      "spiegazioni_alternative": [
+        "Armonia prestabilita = le monadi non si influenzano, ma sono coordinate da Dio fin dalla creazione."
+      ],
+      "esempio_svolto": [
+        "Due orologi",
+        "L'orologio A e l'orologio B segnano la stessa ora.",
+        "Non si toccano e nessuno dei due muove l'altro.",
+        "Vanno d'accordo perché l'orologiaio li ha messi in sincronia all'inizio."
+      ],
+      "prova": {
+        "domanda": "Che cosa spiega l'immagine dei due orologi?",
+        "opzioni": [
+          "L'accordo fra mente e corpo senza influenza reciproca",
+          "La velocità con cui scorre il tempo nel mondo",
+          "Il modo in cui Dio interviene di continuo nel mondo",
+          "L'azione del corpo sulla mente attraverso la ghiandola"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'armonia è prestabilita: nessuna interazione, solo coordinamento."
+      },
+      "perche": "Per Cartesio mente e corpo agiscono l'uno sull'altro, ma non si spiega come. Per Leibniz non agiscono affatto: sono sincronizzati fin dall'inizio."
+    },
+    {
+      "testo": "Perché esiste questo mondo? Per il principio di ragion sufficiente Dio deve aver avuto una ragione per sceglierlo tra infiniti mondi possibili: è il <b>migliore dei mondi possibili</b>. Il male non lo contraddice: ogni mondo finito è imperfetto, e questo ha il massimo di bene con il minimo di male. Nel <i>Candido</i> (1759) <b>Voltaire</b> deride questa tesi, dopo il terremoto di Lisbona del 1755, con il maestro Pangloss che ripete che «tutto va per il meglio».",
+      "approfondimento": "Il problema si chiama <b>teodicea</b>, termine coniato da Leibniz per un'opera del 1710. Voltaire attacca una versione semplificata della tesi: Leibniz non diceva che tutto è bene, ma che il mondo reale è il migliore tra quelli possibili.",
+      "spiegazioni_alternative": [
+        "Migliore dei mondi possibili ≠ tutto è bene. Significa: non ce n'è uno migliore.",
+        "Voltaire: dopo Lisbona, questa tesi sembra una beffa."
+      ],
+      "esempio_svolto": [
+        "Ottimismo e dolore",
+        "Leibniz: Dio sceglie il mondo con più bene possibile.",
+        "Voltaire: nel terremoto di Lisbona muoiono migliaia di persone; chiamare «migliore» questo mondo sembra crudele.",
+        "La domanda resta aperta: si può giustificare il male?"
+      ],
+      "prova": {
+        "domanda": "Che cosa vuol dire, per Leibniz, «il migliore dei mondi possibili»?",
+        "opzioni": [
+          "Tutto ciò che accade è buono per ogni persona",
+          "Il male non esiste e non è mai esistito davvero",
+          "Fra i mondi possibili, questo ha più bene e meno male",
+          "Dio non poteva creare altro che questo mondo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È un confronto fra mondi possibili, non una negazione del male."
+      },
+      "perche": "Voltaire non risponde con una dimostrazione, ma con una satira: davanti alle sofferenze reali, l'ottimismo di Leibniz suona vuoto. Leibniz rispondeva a un problema serio: come conciliare Dio e il male."
+    },
+    {
+      "testo": "Spinoza e Leibniz hanno rispettato lo stesso principio, la ragione, ma ne traggono conseguenze opposte. Confronta i due sistemi con il kit: sulla <b>necessità</b> la differenza è decisiva. Per Spinoza tutto è necessario in senso assoluto. Per Leibniz il mondo reale è solo uno dei possibili: Dio lo sceglie, e questo lascia spazio alla libertà.",
+      "spiegazioni_alternative": [
+        "Spinoza: una sostanza e necessità assoluta. Leibniz: infinite monadi e mondi possibili."
+      ],
+      "esempio_svolto": [
+        "Che cosa significa «poteva essere diverso»?",
+        "Per Spinoza: no, tutto segue dalla natura di Dio.",
+        "Per Leibniz: sì, esistono altri mondi possibili, ma Dio ha scelto il migliore.",
+        "La libertà umana ha più spazio per Leibniz."
+      ],
+      "prova": {
+        "domanda": "Quale affermazione distingue Leibniz da Spinoza?",
+        "opzioni": [
+          "Dio e Natura coincidono in un'unica sostanza",
+          "Tutto accade per una necessità assoluta",
+          "Ci sono infinite sostanze individuali, le monadi",
+          "Le cose singole sono modi dell'unica sostanza"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Leibniz difende la pluralità delle sostanze individuali, Spinoza il monismo."
+      },
+      "perche": "Spinoza elimina i possibili: tutto ciò che accade è l'unico modo in cui poteva accadere. Leibniz li conserva: esistono mondi alternativi, e la scelta di Dio è una ragione, non una costrizione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Leibniz sogna un linguaggio in cui ogni idea sia un simbolo e ogni ragionamento un calcolo: in caso di disaccordo, basterebbe dire <i>calculemus</i>, «calcoliamo». Nel <b>1703</b> descrive il <b>sistema binario</b>, che usa solo le cifre 0 e 1. Oggi è la base dei computer. Per scrivere 13 in binario scomponi: 13 = 8 + 4 + 1, cioè 1·8 + 1·4 + 0·2 + 1·1, quindi <b>1101</b>.",
+      "spiegazioni_alternative": [
+        "Binario: cifre 0 e 1. Posizioni = potenze di 2 (1, 2, 4, 8, 16...)."
+      ],
+      "esempio_svolto": [
+        "13 in binario",
+        "Le potenze di 2 sono 1, 2, 4, 8.",
+        "13 = 8 + 4 + 0 + 1.",
+        "Scrivi 1 per ogni potenza usata e 0 per quelle non usate: 1101."
+      ],
+      "prova": {
+        "domanda": "Quale numero decimale rappresenta 1010 in binario?",
+        "opzioni": [
+          "10",
+          "12",
+          "5",
+          "20"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1010 = 8 + 0 + 2 + 0 = 10."
+      },
+      "perche": "Il sistema binario è una conseguenza naturale delle idee di Leibniz: tutto ciò che si può calcolare si può ridurre a una scelta fra due simboli, sì o no, essere o non essere."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale principio afferma che nulla accade senza una ragione?",
+      "opzioni": [
+        "Non contraddizione",
+        "Armonia prestabilita",
+        "Identità degli indiscernibili",
+        "Ragion sufficiente"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ragion sufficiente",
+      "spiegazione": "È il principio di ragion sufficiente."
+    },
+    {
+      "domanda": "Quale enunciato è una verità di ragione?",
+      "opzioni": [
+        "Oggi in Sardegna fa caldo",
+        "Un triangolo ha tre angoli",
+        "Napoleone morì a Sant'Elena",
+        "Galileo scrisse il Saggiatore"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un triangolo ha tre angoli",
+      "spiegazione": "Negare che un triangolo abbia tre angoli porta a una contraddizione."
+    },
+    {
+      "domanda": "Che cosa NON dice il brano sulla Monadologia?",
+      "opzioni": [
+        "Che le monadi sono sostanze semplici",
+        "Che i composti sono insiemi di semplici",
+        "Che nelle monadi non c'è estensione",
+        "Che le monadi agiscono le une sulle altre"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Che le monadi agiscono le une sulle altre",
+      "spiegazione": "Per Leibniz le monadi non hanno finestre: non agiscono direttamente le une sulle altre."
+    },
+    {
+      "domanda": "Chi direbbe: «Questo è il migliore dei mondi possibili»?",
+      "opzioni": [
+        "Spinoza",
+        "Leibniz",
+        "Voltaire",
+        "Hobbes"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Leibniz",
+      "spiegazione": "È la tesi di Leibniz, che Voltaire attacca nel Candido."
+    },
+    {
+      "domanda": "Come Voltaire critica questa tesi?",
+      "opzioni": [
+        "Con una satira dopo il terremoto di Lisbona",
+        "Con una dimostrazione geometrica rigorosa",
+        "Con una prova sperimentale di laboratorio",
+        "Con un trattato di teologia cristiana"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Con una satira dopo il terremoto di Lisbona",
+      "spiegazione": "Il Candido (1759) è un racconto satirico."
+    },
+    {
+      "domanda": "Scrivi in binario il numero 13 (solo le cifre).",
+      "risposta_numerica": 1101,
+      "tolleranza": 0,
+      "suggerimento": "13 = 8 + 4 + 1.",
+      "spiegazione": "13 = 1·8 + 1·4 + 0·2 + 1·1, quindi 1101."
+    },
+    {
+      "domanda": "In che cosa Leibniz si distingue da Spinoza?",
+      "opzioni": [
+        "Pensa che esista una sola sostanza e un solo mondo",
+        "Nega l'esistenza di Dio come causa del mondo",
+        "Ammette infinite sostanze e mondi alternativi possibili",
+        "Rifiuta qualsiasi uso della ragione in filosofia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Ammette infinite sostanze e mondi alternativi possibili",
+      "spiegazione": "Pluralismo delle monadi e contingenza del mondo contro monismo e necessità."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi21-a",
+      "type": "completa",
+      "lez": "Z4fi21",
+      "liv": "base",
+      "titolo": "Verità di ragione e di fatto",
+      "q": "Completa le frasi su Leibniz.",
+      "righe": [
+        "Le verità di {{t:ragione}} sono necessarie: il loro contrario è contraddittorio.",
+        "Le verità di {{t:fatto}} sono contingenti: il loro contrario è possibile.",
+        "Le verità di ragione si fondano sul principio di {{t:non contraddizione}}.",
+        "Le verità di fatto si fondano sul principio di {{s:*ragion sufficiente|identità dei casi|autorità}}.",
+        "Le {{t:monadi}} sono le sostanze semplici di cui è fatta la realtà."
+      ],
+      "hint": [
+        "Il principio di ragion sufficiente: nulla accade senza un perché."
+      ],
+      "svolto": [
+        "Ragione: non contraddizione. Fatto: ragion sufficiente. Realtà: monadi."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi21-b",
+      "type": "problema",
+      "lez": "Z4fi21",
+      "liv": "base",
+      "titolo": "Numeri binari",
+      "q": "Leibniz studia il sistema binario (1703). Converti.",
+      "parti": [
+        {
+          "q": "Scrivi 13 in base 2.",
+          "sol": {
+            "v": 1101,
+            "tol": 0
+          },
+          "hint": [
+            "13 = 8 + 4 + 0 + 1."
+          ],
+          "errs": [
+            {
+              "v": 1011,
+              "msg": "1011 vale 11: controlla le potenze di 2 (8, 4, 2, 1)."
+            }
+          ],
+          "svolto": [
+            "13 = 1·8 + 1·4 + 0·2 + 1·1, cioè 1101."
+          ]
+        },
+        {
+          "q": "Quanto vale 1011 in base 10?",
+          "sol": {
+            "v": 11,
+            "tol": 0
+          },
+          "hint": [
+            "Potenze: 8, 4, 2, 1."
+          ],
+          "svolto": [
+            "1·8 + 0·4 + 1·2 + 1·1 = 11."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi21-ap",
+      "type": "aperta",
+      "lez": "Z4fi21",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "Il migliore dei mondi possibili",
+      "q": "Che cosa significa che questo è «il migliore dei mondi possibili» per Leibniz? Come risponde Voltaire?",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa spiega la ragion sufficiente?",
+        "Come si concilia con il male?",
+        "Che cosa pensa Voltaire?"
+      ],
+      "modello": "Per Leibniz Dio, avendo una ragione sufficiente per scegliere, ha creato tra i mondi possibili quello migliore nel complesso. Il male esiste ma serve all’armonia dell’insieme e non contraddice la bontà di Dio. Voltaire, dopo il terremoto di Lisbona e nel <i>Candido</i>, ironizza su questo ottimismo: davanti a tante sofferenze, dire che tutto è per il meglio gli sembra insostenibile.",
+      "concetti": [
+        {
+          "k": "rag",
+          "nome": "Ragion sufficiente",
+          "sin": [
+            "ragion sufficiente",
+            "ragione sufficiente"
+          ],
+          "les": true,
+          "peso": 2
+        },
+        {
+          "k": "mal",
+          "nome": "Il male ha un posto nell’insieme",
+          "sin": [
+            "il male",
+            "male",
+            "sofferenz"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dio",
+          "nome": "Dio sceglie il migliore",
+          "sin": [
+            "Dio",
+            "sceglie",
+            "creato"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ott",
+          "nome": "Ottimismo criticato da Voltaire",
+          "sin": [
+            "Voltaire",
+            "Candido",
+            "ironizza",
+            "ottimismo"
+          ],
+          "les": true,
+          "peso": 3
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene Leibniz",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Migliore dei mondi, male, Voltaire."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego ragion sufficiente, male e ottimismo"
+          ],
+          "desc": "Valuta tu."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Ragion sufficiente, ottimismo."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

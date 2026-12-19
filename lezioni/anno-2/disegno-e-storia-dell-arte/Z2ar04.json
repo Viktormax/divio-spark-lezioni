@@ -1,0 +1,390 @@
+{
+  "id": "Z2ar04",
+  "titolo": "Il Romanico: la forza dei muri",
+  "anno": 2,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Intorno al 1040 un monaco scrive che, passata la paura dell'anno Mille, il mondo «si scuote di dosso la vecchiaia» e si riveste di un candido manto di chiese. Dopo secoli di invasioni e di povertà, in tutta Europa si ricomincia a costruire in pietra. Come si costruisce una chiesa che deve durare e reggere tonnellate di pietra?",
+    "goals": [
+      "Collocare il Romanico (circa 1000-1200) e spiegare perché nasce",
+      "Riconoscere arco a tutto sesto, volta a botte e volta a crociera",
+      "Spiegare perché i muri romanici sono spessi e le finestre piccole",
+      "Descrivere esempi italiani, fra cui Saccargia"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dopo l'anno Mille l'Europa è più sicura: finiscono le grandi invasioni, la popolazione cresce, si coltivano più terre. Si diffondono i <b>pellegrinaggi</b> (Roma, Gerusalemme, Santiago di Compostela), i <b>monasteri</b> (Cluny, fondata nel 910; i Cistercensi, dal 1098) e i <b>comuni</b>. Le chiese servono a molta gente e devono durare. Questo stile, chiamato <b>Romanico</b> perché riprende arco e volta dei Romani, si diffonde in Europa fra l'XI e il XII secolo.",
+      "spiegazioni_alternative": [
+        "Romanico: circa 1000-1200. Si chiama così perché riprende l'arco romano.",
+        "Pellegrini + monaci + comuni = molte chiese nuove."
+      ],
+      "esempio_svolto": [
+        "Durata del Romanico",
+        "Dati: dal 1000 circa al 1200 circa.",
+        "1200 − 1000 = 200.",
+        "Circa due secoli."
+      ],
+      "prova": {
+        "domanda": "Perché lo stile si chiama «Romanico»?",
+        "opzioni": [
+          "Perché usa solo marmo bianco",
+          "Perché riprende arco e volta romani",
+          "Perché è un romanzo scolpito in pietra",
+          "Perché nasce a Roma nel 1100"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il nome, dato nell'Ottocento, ricorda l'uso dell'arco a tutto sesto e della volta."
+      },
+      "perche": "Per costruire grandi chiese servono tre cose: sicurezza, denaro e persone. Dopo il 1000 ci sono tutte e tre, e così rinasce l'architettura in pietra.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli elementi del Romanico: l'<b>arco a tutto sesto</b> (semicerchio), la <b>volta a botte</b> (un arco prolungato come un tunnel), la <b>volta a crociera</b> (due volte a botte che si incrociano). La pianta è a <b>croce latina</b>: navata lunga, <b>transetto</b> (braccio trasversale), abside. I <b>pilastri</b> sono grandi. I muri sono spessi e le <b>finestre</b> piccole. Fuori, le <b>lesene</b> e gli <b>archetti pensili</b> decorano la parete. Il <b>campanile</b> sta spesso accanto alla chiesa, separato.",
+      "spiegazioni_alternative": [
+        "Arco a tutto sesto = semicerchio. Volta a botte = tunnel. Crociera = due tunnel incrociati.",
+        "Croce latina = navata lunga + transetto."
+      ],
+      "prova": {
+        "domanda": "Una volta a crociera nasce dall'incrocio di…",
+        "opzioni": [
+          "Due volte a botte",
+          "Due cupole",
+          "Due archi acuti",
+          "Un arco e una colonna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Incrociando due volte a botte si ottiene una volta a crociera."
+      },
+      "perche": "La volta pesa molto e spinge i muri verso l'esterno. Per questo servono muri spessi e pochi buchi. Ogni scelta romanica nasce dalla statica.",
+      "interattivo": true
+    },
+    {
+      "testo": "Perché i muri sono così spessi? Una volta di pietra pesa tonnellate e <b>spinge verso l'esterno</b>. I muri spessi, con i <b>contrafforti</b> (rinforzi in pietra) e i pilastri, scaricano la spinta a terra. Poche finestre e piccole, per non indebolire la parete. Ogni elemento ha un compito: alcuni reggono (struttura), altri decorano.",
+      "approfondimento": "Casi limite: la distinzione non è netta, perché lesene e archetti pensili in parte irrigidiscono il muro. Errore tipico: pensare che i costruttori romanici «non sapessero» fare finestre grandi. Sapevano farle, ma la volta in pietra e le tecniche di allora le sconsigliavano.",
+      "spiegazioni_alternative": [
+        "Volta pesante → spinta → muri spessi → finestre piccole."
+      ],
+      "esempio_svolto": [
+        "Quanto spazio occupano i muri",
+        "Dati: chiesa 60 m × 20 m, muri spessi 1,5 m (stima semplificata).",
+        "Area in pianta = 60 × 20 = 1.200 m².",
+        "Perimetro = 2 × (60 + 20) = 160 m.",
+        "Area dei muri ≈ 160 × 1,5 = 240 m².",
+        "240 / 1.200 = 0,20: i muri occupano circa il 20 % della pianta."
+      ],
+      "prova": {
+        "domanda": "Chiesa 40 m × 15 m, muri spessi 1 m (stima semplificata). Qual è la percentuale occupata dai muri sulla pianta (circa)?",
+        "opzioni": [
+          "18 %",
+          "1 %",
+          "50 %",
+          "5 %"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Perimetro 2 × 55 = 110 m; area muri 110 m²; pianta 600 m²; 110 / 600 ≈ 18 %."
+      },
+      "perche": "La statica spiega le scelte formali: capire il perché di un muro spesso fa capire come si sono costruite le chiese.",
+      "interattivo": true
+    },
+    {
+      "testo": "Cantieri romanici in Italia. Le date sono di <b>inizio lavori</b>: nel Medioevo un cantiere dura decenni o secoli. Il Duomo di <b>Pisa</b> (1064), <b>San Nicola</b> a Bari (1087), il Duomo di <b>Modena</b> (1099, architetto Lanfranco), <b>Saccargia</b> (1112), il Battistero di <b>Pisa</b> (1152), la <b>torre di Pisa</b> (1173). Altri esempi: Sant'Ambrogio a Milano, San Michele a Pavia, San Zeno a Verona.",
+      "spiegazioni_alternative": [
+        "Pisa è un cantiere di più di un secolo: duomo, battistero, torre, camposanto."
+      ],
+      "esempio_svolto": [
+        "Anni di cantiere",
+        "Dati: la torre di Pisa inizia nel 1173 e termina nel 1372.",
+        "1372 − 1173 = 199.",
+        "Il cantiere dura circa due secoli."
+      ],
+      "prova": {
+        "domanda": "Quale edificio inizia nel 1099?",
+        "opzioni": [
+          "La torre di Pisa",
+          "Saccargia",
+          "San Nicola a Bari",
+          "Il Duomo di Modena"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il Duomo di Modena inizia nel 1099; la torre di Pisa nel 1173."
+      },
+      "perche": "Un cantiere così lungo era una scuola: maestranze che si spostavano, tecniche che passavano da una città all'altra.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Saccargia</b>, a Codrongianos (Sassari): la basilica della Santissima Trinità, fondata nel 1112 e consacrata nel <b>1116</b>. È un esempio di Romanico <b>pisano</b> in Sardegna. La facciata e i muri hanno fasce alternate di <b>calcare bianco</b> e <b>basalto nero</b>: l'effetto bicolore è tipico dell'architettura toscana. Il portico è un'aggiunta del XII secolo. Il campanile è alto circa 41 m. Pensa al cantiere: pietre locali, maestranze arrivate dalla Toscana.",
+      "spiegazioni_alternative": [
+        "Bianco e nero = calcare e basalto. Stile pisano. 1116."
+      ],
+      "esempio_svolto": [
+        "Fra fondazione e consacrazione",
+        "Dati: fondazione 1112; consacrazione 1116.",
+        "1116 − 1112 = 4.",
+        "Servono circa quattro anni."
+      ],
+      "prova": {
+        "domanda": "Che cosa rende riconoscibile Saccargia?",
+        "opzioni": [
+          "Fasce di calcare e basalto",
+          "Una grande cupola dorata sopra",
+          "Una facciata fatta di vetro",
+          "Pinnacoli gotici molto alti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La bicromia bianco-nera è il segno del Romanico pisano."
+      },
+      "perche": "La Sardegna non è isolata: nell'XI-XII secolo i giudicati sardi si legano a Pisa e Genova, e con loro arrivano architetti, pietre e idee.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale arco è tipico del Romanico?",
+      "opzioni": [
+        "L'arco acuto a sesto",
+        "L'arco rampante esterno",
+        "L'arco ribassato piatto",
+        "L'arco a tutto sesto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "L'arco a tutto sesto",
+      "spiegazione": "L'arco a tutto sesto è semicircolare."
+    },
+    {
+      "domanda": "Se i muri occupano 240 m² su una pianta di 1.200 m², che percentuale è?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "240 / 1.200 × 100.",
+      "spiegazione": "240 / 1.200 = 0,20 = 20 %."
+    },
+    {
+      "domanda": "Perché le finestre romaniche sono piccole?",
+      "opzioni": [
+        "Perché il vetro non esisteva ancora",
+        "Perché un muro forato regge poco",
+        "Perché ai monaci piaceva il buio",
+        "Per risparmiare sulle tasse"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché un muro forato regge poco",
+      "spiegazione": "Le volte spingono sui muri: pochi buchi, muri più forti."
+    },
+    {
+      "domanda": "La torre di Pisa inizia nel 1173. Dopo quanti anni di cantiere nel 1372 viene completata?",
+      "risposta_numerica": 199,
+      "tolleranza": 0.1,
+      "suggerimento": "1372 − 1173.",
+      "spiegazione": "1372 − 1173 = 199 anni."
+    },
+    {
+      "domanda": "Che cos'è il transetto?",
+      "opzioni": [
+        "Una cripta sotto l'abside",
+        "Una torre accanto alla facciata",
+        "Il braccio trasversale della croce",
+        "Un portale d'ingresso decorato"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il braccio trasversale della croce",
+      "spiegazione": "Il transetto è il braccio che incrocia la navata."
+    },
+    {
+      "domanda": "Che cosa caratterizza la basilica di Saccargia?",
+      "opzioni": [
+        "Marmo rosso di ogni tipo",
+        "Mosaici su fondo d'oro",
+        "Una cupola di tipo bizantino",
+        "Fasce bianche e nere di pietra"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Fasce bianche e nere di pietra",
+      "spiegazione": "La bicromia è il suo tratto più riconoscibile."
+    },
+    {
+      "domanda": "Qual è la funzione dei contrafforti?",
+      "opzioni": [
+        "Scaricare a terra la spinta",
+        "Illuminare meglio la navata",
+        "Sostenere il peso delle campane",
+        "Decorare i portali d'ingresso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Scaricare a terra la spinta",
+      "spiegazione": "Sono rinforzi che contrastano la spinta."
+    },
+    {
+      "domanda": "Quando si consacra Saccargia, se è fondata nel 1112 e occorrono 4 anni?",
+      "risposta_numerica": 1116,
+      "tolleranza": 0.1,
+      "suggerimento": "1112 + 4.",
+      "spiegazione": "1112 + 4 = 1116."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ar-04-a",
+      "type": "ordina",
+      "lez": "Z2ar04",
+      "liv": "base",
+      "titolo": "Cantieri romanici in Italia",
+      "q": "Ordina per anno di inizio dei lavori.",
+      "items": [
+        "Duomo di Pisa",
+        "San Nicola a Bari",
+        "Duomo di Modena",
+        "Saccargia",
+        "Torre di Pisa"
+      ],
+      "nota": "1064, 1087, 1099, 1112, 1173."
+    },
+    {
+      "id": "esz2ar-04-c",
+      "type": "completa",
+      "lez": "Z2ar04",
+      "liv": "medio",
+      "titolo": "Elementi romanici",
+      "q": "Completa.",
+      "righe": [
+        "L’arco semicircolare è l’arco a {{t:tutto sesto}}.",
+        "Due volte a botte che si incrociano formano una volta a {{t:crociera}}.",
+        "I rinforzi esterni che contrastano la spinta sono i {{t:contrafforti}}.",
+        "Le finestre romaniche sono {{s:*piccole|grandissime|assenti}}.",
+        "Il braccio trasversale della croce latina è il {{t:transetto}}."
+      ]
+    },
+    {
+      "id": "esz2ar-04-p",
+      "type": "problema",
+      "lez": "Z2ar04",
+      "liv": "medio",
+      "titolo": "Muri e pianta",
+      "q": "Stima semplificata: area dei muri = perimetro × spessore, senza correggere gli angoli.",
+      "min": 7,
+      "dati": [
+        "Chiesa di 50 m × 18 m",
+        "Muri spessi 1,2 m"
+      ],
+      "parti": [
+        {
+          "q": "Area in pianta (m²).",
+          "sol": {
+            "v": 900,
+            "u": "m^2",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Lunghezza × larghezza."
+          ],
+          "svolto": [
+            "50 × 18 = 900 m²."
+          ]
+        },
+        {
+          "q": "Perimetro (m).",
+          "sol": {
+            "v": 136,
+            "u": "m",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "2 × (50 + 18)."
+          ],
+          "svolto": [
+            "2 × 68 = 136 m."
+          ]
+        },
+        {
+          "q": "Area dei muri (m², un decimale).",
+          "sol": {
+            "v": 163.2,
+            "u": "m^2",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Perimetro × 1,2."
+          ],
+          "svolto": [
+            "136 × 1,2 = 163,2 m²."
+          ]
+        },
+        {
+          "q": "Quale percentuale della pianta occupano i muri (un decimale)?",
+          "sol": {
+            "v": 18.1,
+            "tol": 0.2
+          },
+          "hint": [
+            "163,2 / 900 × 100."
+          ],
+          "svolto": [
+            "163,2 / 900 ≈ 0,181, cioè 18,1 %."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ar-04-ap",
+      "type": "aperta",
+      "lez": "Z2ar04",
+      "liv": "medio",
+      "titolo": "Muri spessi e finestre piccole",
+      "q": "Spiega perché nelle chiese romaniche i muri sono spessi e le finestre piccole.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa pesa e spinge?",
+        "Che cosa servono i contrafforti?",
+        "Perché non si fanno grandi finestre?"
+      ],
+      "modello": "Le chiese romaniche hanno volte di pietra molto pesanti, che spingono verso l’esterno. Per reggerle servono muri spessi e contrafforti che scaricano la spinta a terra. Le finestre sono piccole perché un muro con molti buchi sarebbe più debole e non reggerebbe la volta.",
+      "concetti": [
+        {
+          "k": "vol",
+          "nome": "Volta pesante",
+          "sin": [
+            "volta",
+            "volte",
+            "pesa",
+            "pesanti",
+            "peso"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "spi",
+          "nome": "Spinta laterale",
+          "sin": [
+            "spinta",
+            "spinge",
+            "verso l’esterno",
+            "laterale"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "con",
+          "nome": "Contrafforti",
+          "sin": [
+            "contrafforti",
+            "contrafforte"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "fin",
+          "nome": "Finestre piccole per non indebolire il muro",
+          "sin": [
+            "finestre piccole",
+            "indebolire",
+            "più debole",
+            "buchi"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

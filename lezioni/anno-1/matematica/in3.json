@@ -1,0 +1,126 @@
+{
+  "id": "in3",
+  "titolo": "Logica e proposizioni",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "\"Se piove, allora prendo l'ombrello.\" Che cosa vuol dire esattamente? E come si nega \"tutti gli studenti hanno finito\"? La logica ti permette di ragionare senza ambiguità, ed è la base di ogni dimostrazione.",
+    "goals": [
+      "Riconoscere una proposizione e il suo valore di verità",
+      "Usare e, o, non, implicazione",
+      "Negare frasi con \"tutti\" ed \"esiste\""
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>proposizione</b> è una frase di cui si può dire se è vera o falsa (\"7 è primo\": vera). I <b>connettivi</b>: <b>non</b> (negazione), <b>e</b> (vera solo se entrambe sono vere), <b>o</b> (vera se almeno una è vera). Il \"o\" della matematica è <b>inclusivo</b>: vale anche se sono vere entrambe.",
+      "spiegazioni_alternative": [
+        "Una proposizione è un'affermazione di cui ha senso dire \"vero\" o \"falso\". \"e\" è vero solo se sono veri entrambi; \"o\" è vero se almeno uno è vero (anche tutti e due); \"non\" scambia vero e falso."
+      ],
+      "prova": {
+        "domanda": "\"Il 6 è pari o primo\". Questa proposizione è…",
+        "opzioni": [
+          "Vera",
+          "Falsa",
+          "Né vera né falsa",
+          "Dipende"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6 è pari, basta una parte vera."
+      },
+      "perche": "In italiano \"tè o caffè\" spesso è esclusivo. In matematica si decide una volta per tutte: \"o\" vuol dire \"almeno una delle due\"."
+    },
+    {
+      "testo": "L'<b>implicazione</b> \"se P allora Q\" (P ⇒ Q) è falsa solo quando P è vera e Q è falsa. Il suo <b>inverso</b> (Q ⇒ P) è un'altra affermazione. La <b>contronominale</b> \"se non Q allora non P\" è <b>equivalente</b> all'originale.",
+      "spiegazioni_alternative": [
+        "\"Se piove allora la strada è bagnata\" è falsa solo se piove e la strada è asciutta. Se non piove, l'affermazione non è smentita. La contronominale \"se la strada è asciutta allora non piove\" dice la stessa cosa. L'inversa è un'affermazione diversa."
+      ],
+      "esempio_svolto": [
+        "\"Se un numero è multiplo di 4, allora è pari\"",
+        "Vera.",
+        "Inversa: \"se è pari, allora è multiplo di 4\": <b>falsa</b> (6 è pari, non multiplo di 4).",
+        "Contronominale: \"se non è pari, non è multiplo di 4\": <b>vera</b>."
+      ],
+      "prova": {
+        "domanda": "\"Se un numero finisce per 0, è divisibile per 5\". L'inversa è vera?",
+        "opzioni": [
+          "No, il 15 è un controesempio",
+          "Sì",
+          "Solo per i pari",
+          "Non si può dire"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "15 è divisibile per 5 ma non finisce per 0."
+      },
+      "perche": "Se P ⇒ Q vale e vedi che Q è falsa, P non può essere vera. Per questo \"se piove prendo l'ombrello\" equivale a \"se non prendo l'ombrello, non piove\"."
+    },
+    {
+      "testo": "I <b>quantificatori</b>: <b>∀</b> \"per ogni\" e <b>∃</b> \"esiste\". Per <b>negare</b> \"tutti\" basta un <b>controesempio</b>: la negazione di \"tutti gli studenti hanno finito\" è \"<b>almeno uno</b> non ha finito\". La negazione di \"esiste\" è \"nessuno\".",
+      "spiegazioni_alternative": [
+        "\"Per ogni\" richiede che valga sempre; per smentirlo basta un controesempio. \"Esiste\" richiede che almeno un caso funzioni; per smentirlo devi mostrare che nessun caso funziona. Esempio: negazione di \"tutti i numeri primi sono dispari\" è \"esiste un primo pari\" (il 2)."
+      ],
+      "prova": {
+        "domanda": "Negazione di \"tutti i numeri primi sono dispari\".",
+        "opzioni": [
+          "Esiste un numero primo pari",
+          "Nessun primo è dispari",
+          "Tutti i primi sono pari",
+          "Esiste un dispari non primo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Basta un controesempio: il 2."
+      },
+      "perche": "Una affermazione universale è falsa appena ne trovi un caso contrario. Una esistenziale è vera appena ne trovi un caso."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"7 è pari e primo\" è…",
+      "opzioni": [
+        "falsa",
+        "vera",
+        "né vera né falsa",
+        "indeterminata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "falsa",
+      "spiegazione": "Basta una parte falsa in un \"e\"."
+    },
+    {
+      "domanda": "La negazione di \"x &gt; 3\" è…",
+      "opzioni": [
+        "x ≤ 3",
+        "x < 3",
+        "x ≥ 3",
+        "x = 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≤ 3",
+      "spiegazione": "Tutto ciò che non è maggiore."
+    },
+    {
+      "domanda": "Per mostrare che \"tutti i numeri primi sono dispari\" è falsa basta…",
+      "opzioni": [
+        "un controesempio",
+        "molti esempi",
+        "provare con 7",
+        "trovare un pari qualunque"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un controesempio",
+      "spiegazione": "Il numero 2."
+    },
+    {
+      "domanda": "\"Se P allora Q\" è equivalente a…",
+      "opzioni": [
+        "se non Q allora non P",
+        "se Q allora P",
+        "se non P allora non Q",
+        "P e Q"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "se non Q allora non P",
+      "spiegazione": "Contronominale."
+    }
+  ]
+}

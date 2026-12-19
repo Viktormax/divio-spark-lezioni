@@ -1,0 +1,160 @@
+{
+  "id": "y2geo2",
+  "titolo": "Pianure, fiumi e laghi: bacino, regime e portata",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Un fiume è un sistema: raccoglie l'acqua di un territorio, la porta al mare, deposita materiali e crea pianure. Capirlo serve a spiegare perché la Pianura Padana è fertile e anche perché le alluvioni tornano.",
+    "goals": [
+      "Spiegare che cos'è un bacino idrografico e uno spartiacque",
+      "Distinguere alto, medio e basso corso",
+      "Spiegare il regime di un fiume",
+      "Calcolare la portata con Q = A × v"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>bacino idrografico</b> è il territorio da cui un fiume (con i suoi affluenti) raccoglie le acque; è separato dagli altri bacini dallo <b>spartiacque</b>, la linea dei crinali. Il Po è lungo circa 650 km e ha un bacino di circa 71.000 km²; sfocia nel mare Adriatico formando un <b>delta</b>. Il corso si divide in tre parti. <b>Alto corso</b>: pendenza forte, velocità alta, il fiume <b>erode</b> e scava valli a V. <b>Medio corso</b>: valle più larga, meandri. <b>Basso corso</b>: pianura, velocità bassa, il fiume <b>deposita</b> sedimenti e forma meandri, argini naturali e delta. Alla foce si ha un <b>delta</b> (se il fiume porta molti sedimenti e il mare è poco agitato) o un <b>estuario</b> (se le maree sono forti).",
+      "approfondimento": "Casi limite. Non sempre il corso si divide nettamente: i fiumi in territori pianeggianti non hanno quasi un alto corso. Il delta non si forma in tutti i fiumi; dove ci sono dighe a monte arrivano meno sedimenti e un delta può arretrare invece di avanzare. Errore tipico: dire che lo spartiacque è «dove l'acqua si ferma»: è la linea oltre la quale l'acqua scorre verso un altro bacino.",
+      "spiegazioni_alternative": [
+        "Erosione → alto corso. Trasporto → medio corso. Deposito → basso corso.",
+        "Spartiacque = crinale tra due bacini; bacino = tutta l'area che versa nel fiume."
+      ],
+      "esempio_svolto": [
+        "Spiega la pianura padana",
+        "1) I fiumi alpini e appenninici scendono dai monti con forte velocità e trasportano detriti.",
+        "2) Arrivano in pianura, dove la pendenza cala e rallentano.",
+        "3) Depositano ghiaia, sabbia e limo.",
+        "4) Nei millenni i depositi formano una pianura alluvionale fertile."
+      ],
+      "prova": {
+        "domanda": "Dove un fiume deposita prevalentemente i sedimenti?",
+        "opzioni": [
+          "Nell'alto corso, dove la pendenza è forte",
+          "Alla sorgente",
+          "Sulle cime dei monti",
+          "Nel basso corso, dove la velocità è bassa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Con la velocità bassa il fiume non riesce a trasportare materiale e lo deposita."
+      },
+      "perche": "L'acqua scende finché trova una pendenza. Dove è veloce scava, dove rallenta deposita: così nascono le valli e le pianure alluvionali, fertili perché fatte di sedimenti fini.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>regime</b> di un fiume è la variazione della portata durante l'anno, e dipende da come è alimentato. <b>Glaciale</b>: massimo in estate, quando i ghiacciai fondono. <b>Nivale</b>: massimo in primavera-inizio estate, con lo scioglimento delle nevi. <b>Pluviale</b>: segue le piogge, con massimi in autunno e/o primavera e magra in estate (tipico dei fiumi appenninici e mediterranei). <b>Misto</b>: combina più alimentazioni (il Po, con affluenti alpini e appenninici, ha due massimi). I laghi regolano i fiumi: assorbono le piene e le restituiscono lentamente. I <b>laghi</b> possono essere glaciali (Garda, Como, Maggiore), vulcanici (Bolsena), tettonici (Baikal), costieri o artificiali.",
+      "approfondimento": "Casi limite. Il regime reale cambia da anno ad anno e sta cambiando con il clima: i ghiacciai alpini si ritirano e la portata estiva dei fiumi glaciali, prima in crescita, è destinata a diminuire una volta esaurito il ghiaccio. Le dighe e i prelievi modificano il regime naturale. Errore tipico: pensare che «più lungo» voglia dire «più portata»: la portata dipende dalla quantità d'acqua che arriva dal bacino, non dalla lunghezza.",
+      "spiegazioni_alternative": [
+        "Glaciale e nivale = massimo estivo o primaverile. Pluviale = massimo nelle stagioni piovose.",
+        "Portata = volume d'acqua al secondo; si misura in m³/s."
+      ],
+      "esempio_svolto": [
+        "Riconosci il regime",
+        "Un fiume ha portata massima in giugno e minima in gennaio; l'estate è fresca e c'è un grande ghiacciaio nel bacino.",
+        "Il massimo in giugno-luglio con ghiacciaio indica scioglimento.",
+        "Il minimo in inverno indica che la neve resta ferma.",
+        "Regime: nivo-glaciale."
+      ],
+      "prova": {
+        "domanda": "Un fiume ha portata massima in autunno e minima in estate. Quale regime è più probabile?",
+        "opzioni": [
+          "Pluviale",
+          "Glaciale",
+          "Nivale",
+          "Costiero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il massimo dopo le piogge e la magra estiva indicano alimentazione da piogge."
+      },
+      "perche": "Il regime spiega quando un fiume è pericoloso (piene) o quando scarseggia l'acqua (magre). Serve per decidere dove costruire dighe, come irrigare e quando prevenire alluvioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>portata</b> è il volume d'acqua che attraversa una sezione del fiume ogni secondo. Si calcola con <b>Q = A × v</b>, dove A è l'area della sezione (larghezza × profondità media) in m² e v la velocità in m/s; Q si misura in m³/s. Una portata di 60 m³/s significa 60 000 litri d'acqua al secondo (1 m³ = 1.000 litri). Il Po alla foce ha una portata media di circa 1.500 m³/s; il Rio delle Amazzoni è molto superiore (oltre 200.000 m³/s). Prova a modificare larghezza, profondità e velocità.",
+      "approfondimento": "Casi limite. La sezione reale non è un rettangolo: si usa la profondità media. In una piena la portata può aumentare di decine di volte rispetto alla media: il Po ha superato i 10.000 m³/s in piene storiche. Per i calcoli ricorda l'unità: se la profondità è in metri e la velocità in m/s, il risultato è in m³/s. Errore tipico: moltiplicare per la lunghezza del fiume invece che per la sezione.",
+      "spiegazioni_alternative": [
+        "Q = larghezza × profondità × velocità.",
+        "Volume in un'ora = Q × 3.600. Volume in un giorno = Q × 86.400."
+      ],
+      "esempio_svolto": [
+        "Calcola la portata",
+        "Fiume largo 30 m, profondo in media 2 m, velocità 1,2 m/s.",
+        "A = 30 × 2 = 60 m².",
+        "Q = 60 × 1,2 = 72 m³/s.",
+        "In un minuto: 72 × 60 = 4.320 m³ d'acqua."
+      ],
+      "prova": {
+        "domanda": "Un fiume largo 40 m, profondo in media 1,5 m, scorre a 2 m/s. Qual è la portata?",
+        "opzioni": [
+          "120 m³/s",
+          "60 m³/s",
+          "80 m³/s",
+          "240 m³/s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A = 40 × 1,5 = 60 m²; Q = 60 × 2 = 120 m³/s."
+      },
+      "perche": "La portata è un modo di misurare quanta acqua passa: due fiumi della stessa larghezza possono avere portate molto diverse se uno è più profondo o più veloce. In una piena aumentano insieme livello e velocità, e la portata cresce molto più in fretta di quanto si veda.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un fiume largo 25 m, profondo in media 3 m, ha velocità 1,6 m/s. Quanto vale la portata in m³/s?",
+      "risposta_numerica": 120,
+      "tolleranza": 0.5,
+      "suggerimento": "Area = 25 × 3, poi moltiplica per la velocità.",
+      "spiegazione": "A = 75 m²; Q = 75 × 1,6 = 120 m³/s."
+    },
+    {
+      "domanda": "Con la portata di 120 m³/s, quanti metri cubi d'acqua passano in 10 minuti?",
+      "risposta_numerica": 72000,
+      "tolleranza": 0,
+      "suggerimento": "10 minuti = 600 secondi.",
+      "spiegazione": "120 × 600 = 72.000 m³."
+    },
+    {
+      "domanda": "Durante una piena la profondità raddoppia e la velocità passa da 1,5 a 3 m/s, mentre la larghezza resta uguale. Di quante volte aumenta la portata?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Q è proporzionale a profondità × velocità.",
+      "spiegazione": "Profondità ×2 e velocità ×2: la portata aumenta di 2 × 2 = 4 volte."
+    },
+    {
+      "domanda": "Che cos'è lo spartiacque?",
+      "opzioni": [
+        "La linea dei crinali che separa due bacini idrografici",
+        "Il punto in cui un fiume entra nel lago",
+        "La zona in cui l'acqua si ferma dopo una piena",
+        "Il fondo del letto di un fiume"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La linea dei crinali che separa due bacini idrografici",
+      "spiegazione": "Dividendo il territorio in bacini, lo spartiacque segna da che parte scorre l'acqua."
+    },
+    {
+      "domanda": "Perché un fiume di pianura forma meandri e deposita sedimenti?",
+      "opzioni": [
+        "Perché in pianura ci sono meno affluenti",
+        "Perché la pendenza è bassa e la velocità cala",
+        "Perché la pendenza è molto forte e l'acqua accelera",
+        "Perché l'acqua di pianura è più fredda"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché la pendenza è bassa e la velocità cala",
+      "spiegazione": "La bassa pendenza riduce la velocità: l'acqua erode poco e deposita."
+    },
+    {
+      "domanda": "Quale fra questi è un lago di origine glaciale?",
+      "opzioni": [
+        "Lago d'Averno",
+        "Lago di Como",
+        "Lago di Bolsena",
+        "Lago Baikal"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Lago di Como",
+      "spiegazione": "Como è un lago alpino scavato da un ghiacciaio; Bolsena è vulcanico e Baikal è tettonico."
+    }
+  ]
+}

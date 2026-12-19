@@ -1,0 +1,126 @@
+{
+  "id": "pp1",
+  "titolo": "Energia interna, lavoro e primo principio",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il calore e il lavoro sono due modi di scambiare energia. Il primo principio della termodinamica dice che l'energia si conserva, e fa i conti tra calore, lavoro ed energia interna.",
+    "goals": [
+      "Definire l'energia interna",
+      "Calcolare il lavoro di un gas",
+      "Enunciare il primo principio",
+      "Usare le convenzioni di segno"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>energia interna U</b> di un sistema è la somma di tutte le energie (cinetiche e potenziali) delle sue molecole. È una <b>funzione di stato</b>: dipende solo dallo stato attuale (p, V, T), non da come ci si è arrivati. Per un gas perfetto dipende solo da T: <b>ΔU = n·c_V·ΔT</b>. Si può cambiare U in due modi: scambiando <b>calore Q</b> con l'ambiente, oppure compiendo <b>lavoro L</b>.",
+      "spiegazioni_alternative": [
+        "Pensa a un conto in banca: U è il saldo, Q e L sono i bonifici in entrata e in uscita (due canali diversi). Il saldo non dice da quale canale sono arrivati i soldi."
+      ],
+      "esempio_svolto": [
+        "1 mol di gas monoatomico passa da 300 K a 400 K",
+        "ΔU = 1,5·8,314·100 ≈ <b>1247 J</b>, indipendentemente dal modo in cui è stato scaldato."
+      ],
+      "prova": {
+        "domanda": "L'energia interna è una funzione…",
+        "opzioni": [
+          "di stato",
+          "del percorso",
+          "del tempo",
+          "della sola pressione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dipende dallo stato."
+      },
+      "perche": "Calore e lavoro non sono \"contenuti\" nel sistema: sono modi di trasferire energia (processi). U invece è una proprietà dello stato. Per questo ΔU tra due stati è sempre lo stesso, ma Q e L dipendono dalla trasformazione."
+    },
+    {
+      "testo": "<b>Lavoro di un gas</b>. Un gas che si espande contro una pressione esterna p compie lavoro <b>L = p·ΔV</b> (a pressione costante); in generale <b>L = ∫p dV</b>, l'<b>area sotto la curva nel piano p–V</b>. Espansione: L &gt; 0 (il gas cede energia all'ambiente); compressione: L &lt; 0. Il lavoro dipende dalla trasformazione: da A a B si possono avere aree diverse. Usa la simulazione: cambia trasformazione e volume finale.",
+      "spiegazioni_alternative": [
+        "Area sotto la curva = lavoro. Se la curva va verso volumi maggiori: lavoro positivo (fatto dal gas). Se torna indietro: negativo."
+      ],
+      "esempio_svolto": [
+        "Gas a 2×10⁵ Pa che si espande da 2 L a 5 L (isobara)",
+        "L = 2×10⁵ · 0,003 = <b>600 J</b>"
+      ],
+      "prova": {
+        "domanda": "Nel piano p–V il lavoro è…",
+        "opzioni": [
+          "l'area sotto la curva",
+          "la pendenza",
+          "il valore di p",
+          "il valore di V"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "∫p dV."
+      },
+      "perche": "Un gas spinge un pistone di area S con forza p·S su una distanza Δx: L = p·S·Δx = p·ΔV. Se p cambia, si sommano tanti pezzettini = l'area sotto la curva.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Primo principio</b>: <b>ΔU = Q − L</b>. Convenzione: Q &gt; 0 se il sistema <i>assorbe</i> calore; L &gt; 0 se il sistema <i>compie</i> lavoro (verso l'esterno). Il calore assorbito si divide tra aumento di energia interna e lavoro compiuto. Per un ciclo completo ΔU = 0, quindi Q = L. Il primo principio è la <b>conservazione dell'energia</b> estesa al calore: non si può creare energia dal nulla (niente moto perpetuo di prima specie).",
+      "spiegazioni_alternative": [
+        "Se ti confondi coi segni, usa le parole: ΔU = calore che entra − lavoro che esce."
+      ],
+      "esempio_svolto": [
+        "Gas assorbe 500 J e compie 200 J di lavoro",
+        "ΔU = 500 − 200 = <b>+300 J</b> (la temperatura sale)."
+      ],
+      "prova": {
+        "domanda": "In un ciclo completo ΔU =",
+        "opzioni": [
+          "0",
+          "Q",
+          "L",
+          "Q + L"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Funzione di stato."
+      },
+      "perche": "Joule dimostrò (mulinello che scalda l'acqua) che lavoro meccanico e calore sono equivalenti: 1 cal = 4,186 J. Così calore ed energia meccanica si sono unificati in un solo principio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Q = 800 J assorbiti, L = 300 J compiuto: ΔU (J)",
+      "risposta_numerica": 500,
+      "tolleranza": 1,
+      "suggerimento": "Q − L.",
+      "spiegazione": "500."
+    },
+    {
+      "domanda": "Isobara 1×10⁵ Pa, ΔV = 0,004 m³: L (J)",
+      "risposta_numerica": 400,
+      "tolleranza": 1,
+      "suggerimento": "pΔV.",
+      "spiegazione": "400."
+    },
+    {
+      "domanda": "Compressione: il lavoro del gas è…",
+      "opzioni": [
+        "negativo",
+        "positivo",
+        "nullo",
+        "uguale a Q"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "negativo",
+      "spiegazione": "ΔV < 0."
+    },
+    {
+      "domanda": "1 cal in J:",
+      "risposta_numerica": 4.186,
+      "tolleranza": 0.01,
+      "suggerimento": "Joule.",
+      "spiegazione": "4,186."
+    },
+    {
+      "domanda": "ΔU = −200 J, Q = 100 J: L (J)",
+      "risposta_numerica": 300,
+      "tolleranza": 1,
+      "suggerimento": "L = Q − ΔU.",
+      "spiegazione": "300."
+    }
+  ]
+}

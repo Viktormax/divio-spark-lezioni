@@ -1,0 +1,148 @@
+{
+  "id": "tb2",
+  "titolo": "To be: domande e parole interrogative",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Who are you? Where are you from? How old are you? Con poche parole interrogative puoi chiedere quasi tutto di una persona.",
+    "goals": [
+      "Conoscere le parole interrogative base",
+      "Costruire domande con to be",
+      "Rispondere a domande personali",
+      "Distinguere what, who, where, how, when, why"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le <b>question words</b> si mettono all'inizio della domanda, seguite da to be e dal soggetto: <b>What</b> is your name? (che cosa / quale) · <b>Who</b> is he? (chi) · <b>Where</b> are you from? (dove) · <b>How old</b> are you? (quanti anni) · <b>How</b> are you? (come) · <b>When</b> is the party? (quando) · <b>Why</b> are you late? (perché; si risponde con <i>because</i>) · <b>Which</b> bag is yours? (quale tra alcuni). La struttura è sempre: <b>question word + am/is/are + soggetto</b>. Forme brevi di uso frequente: <b>What's</b> your name?, <b>Where's</b> the station?, <b>Who's</b> she?, <b>How's</b> school?",
+      "spiegazioni_alternative": [
+        "What = che cosa. Who = chi. Where = dove. When = quando. Why = perché. How = come.",
+        "Domanda = parola interrogativa + verbo + soggetto."
+      ],
+      "esempio_svolto": [
+        "Conoscersi",
+        "What's your name? — I'm Anna. Where are you from? — I'm from Rome. How old are you? — I'm 15."
+      ],
+      "prova": {
+        "domanda": "\"Quanti anni hai?\"",
+        "opzioni": [
+          "How old are you?",
+          "How many years have you?",
+          "What age are you?",
+          "How old have you?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "How old + are + you."
+      },
+      "perche": "Le domande sono la parte più importante di una conversazione: chi sa chiedere sa anche capire le risposte."
+    },
+    {
+      "testo": "<b>Aggettivi possessivi e dimostrativi.</b> Accompagnano il verbo to be nelle descrizioni: <b>my</b> (mio), <b>your</b> (tuo/vostro), <b>his</b> (suo di lui), <b>her</b> (suo di lei), <b>its</b>, <b>our</b>, <b>their</b>. Attenzione: <b>his/her</b> dipendono da <b>chi possiede</b>, non dalla cosa posseduta (his mother = la madre di lui; her father = il padre di lei). Dimostrativi: <b>this</b> (questo, vicino), <b>that</b> (quello, lontano), plurali <b>these</b> / <b>those</b>: This is my room. Those are her friends. Esempi: \"Where is <b>your</b> bag?\" \"<b>My</b> bag is in the car.\" \"Are <b>these</b> your books?\"",
+      "spiegazioni_alternative": [
+        "His = di lui. Her = di lei. Dipende da chi possiede.",
+        "This/that: vicino/lontano. These/those: plurale."
+      ],
+      "esempio_svolto": [
+        "Descrizioni",
+        "This is my brother. His name is Luca. These are my friends. Their names are Ada and Eli."
+      ],
+      "prova": {
+        "domanda": "Completa: \"Anna is my friend. ___ brother is Paul.\"",
+        "opzioni": [
+          "Her",
+          "His",
+          "Its",
+          "Their"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il fratello è di Anna (lei)."
+      },
+      "perche": "Con questi aggettivi si descrivono persone e oggetti. Sono fondamentali nelle prime frasi: il mio, il tuo, il suo."
+    },
+    {
+      "testo": "<b>There is / there are.</b> Per dire che qualcosa <b>c'è</b>: <b>there is</b> (singolare, There's a book on the desk) e <b>there are</b> (plurale, There are two chairs). Negativa: <b>there isn't</b> / <b>there aren't</b>. Domanda: <b>Is there</b> a cafe near here? <b>Are there</b> any shops? Risposte brevi: Yes, there is. / No, there isn't. <b>Any</b> si usa nelle negative e nelle domande con i plurali, <b>some</b> nelle affermative: There are <b>some</b> apples. There aren't <b>any</b> apples. Is there <b>any</b> milk? Con there is/are si descrive una stanza, una città, una scuola: la prima volta che si nomina qualcosa si usa there is, poi \"it is\".",
+      "spiegazioni_alternative": [
+        "Singolare: there is. Plurale: there are.",
+        "Some = alcuni (frasi affermative). Any = nessuno/alcuni (negative e domande)."
+      ],
+      "esempio_svolto": [
+        "La mia camera",
+        "There's a bed and a desk. There are three posters. There isn't a TV. Is there a window? Yes, there is."
+      ],
+      "prova": {
+        "domanda": "Completa: \"___ two windows in my room.\"",
+        "opzioni": [
+          "There are",
+          "There is",
+          "They are",
+          "It is"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Plurale: there are."
+      },
+      "perche": "\"C'è\" e \"ci sono\" sono tra le frasi più usate per descrivere luoghi: casa, città, scuola. Compare sin dal primo test di inglese."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Dove sei?\"",
+      "opzioni": [
+        "Where are you?",
+        "What are you?",
+        "Who are you?",
+        "When are you?"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Where are you?",
+      "spiegazione": "Where = dove."
+    },
+    {
+      "domanda": "___ is your birthday? — It's in May.",
+      "opzioni": [
+        "When",
+        "Where",
+        "Who",
+        "Why"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "When",
+      "spiegazione": "When = quando."
+    },
+    {
+      "domanda": "John has a sister. ___ name is Kate.",
+      "opzioni": [
+        "Her",
+        "His",
+        "Its",
+        "Their"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Her",
+      "spiegazione": "Il nome è della sorella (lei)."
+    },
+    {
+      "domanda": "___ a cafe near the school.",
+      "opzioni": [
+        "There is",
+        "There are",
+        "It are",
+        "They are"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "There is",
+      "spiegazione": "Singolare: there is."
+    },
+    {
+      "domanda": "Is there ___ milk in the fridge?",
+      "opzioni": [
+        "any",
+        "some",
+        "a",
+        "an"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "any",
+      "spiegazione": "In una domanda si usa any."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "id": "Z2ch08",
+  "titolo": "Legame ionico e legame metallico",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il sale da cucina è una polvere bianca che si scioglie in acqua e non brucia. Dentro c'è un metallo che reagisce con l'acqua e un gas velenoso. Insieme diventano innocui. Il legame ionico spiega come due elementi pericolosi si trasformino in sale.",
+    "goals": [
+      "Descrivere un cristallo ionico e perché non esistono molecole di NaCl",
+      "Ricavare la formula di un composto ionico dalle cariche",
+      "Collegare proprietà e struttura dei composti ionici",
+      "Descrivere il legame metallico e le proprietà dei metalli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Sodio e cloro: Na cede un elettrone e diventa Na⁺, Cl lo prende e diventa Cl⁻. Gli ioni di segno opposto si attraggono con forza <b>elettrostatica</b>. Ogni ione attrae tutti quelli vicini, in tutte le direzioni, e si forma un <b>reticolo cristallino</b>. In NaCl ogni Na⁺ è circondato da 6 Cl⁻ e viceversa. Non esiste una «molecola di NaCl». La formula indica solo il rapporto minimo tra gli ioni: l'<b>unità formula</b>.",
+      "esempio_svolto": [
+        "Perché si dice «una mole di unità formula di NaCl» e non «molecole»?",
+        "Nel cristallo ogni ione è legato a sei vicini, senza coppie isolate.",
+        "Un grano di sale è un unico reticolo di miliardi di ioni.",
+        "La formula NaCl dice che gli ioni Na⁺ e Cl⁻ sono in rapporto 1 : 1. La massa «formula» è 23,0 + 35,5 = 58,5 u."
+      ],
+      "prova": {
+        "domanda": "Quanti ioni Cl⁻ circondano ogni Na⁺ nel cristallo di NaCl?",
+        "opzioni": [
+          "1",
+          "6",
+          "2",
+          "4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Reticolo cubico: ogni ione ha 6 vicini di segno opposto."
+      },
+      "perche": "La forza attrattiva non ha una direzione privilegiata, quindi gli ioni si dispongono in modo regolare nello spazio."
+    },
+    {
+      "testo": "Come si ricava la formula di un composto ionico: il composto è <b>neutro</b>, quindi la carica totale positiva eguaglia quella negativa. Metodo dell'incrocio: il valore della carica di un ione diventa il pedice dell'altro (poi si semplifica). Mg²⁺ e Cl⁻: MgCl₂. Al³⁺ e O²⁻: Al₂O₃. Ca²⁺ e O²⁻: Ca₂O₂ semplificato in <b>CaO</b>. Na⁺ e S²⁻: Na₂S.",
+      "esempio_svolto": [
+        "Ricavare la formula di alluminio più ossigeno.",
+        "Ioni: Al³⁺ e O²⁻.",
+        "Incrocio: 2 ioni Al (6+) e 3 ioni O (6−).",
+        "Controllo cariche: 2 · (+3) + 3 · (−2) = 0.",
+        "Formula: <b>Al₂O₃</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula del composto tra Ca²⁺ e Cl⁻?",
+        "opzioni": [
+          "Ca₂Cl",
+          "CaCl₂",
+          "CaCl",
+          "Ca₂Cl₂"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Servono 2 Cl⁻ per bilanciare un Ca²⁺. Ca₂Cl₂ è una scrittura non semplificata."
+      },
+      "perche": "Lo scopo è la neutralità: il rapporto tra gli ioni è l'unico che azzera la carica con numeri interi più piccoli."
+    },
+    {
+      "testo": "Le proprietà dei composti ionici nascono dal reticolo. <b>Alti punti di fusione</b>: NaCl 801 °C, MgO 2852 °C (cariche 2+ e 2−, attrazione più forte). Sono <b>duri ma fragili</b>: uno strato che scivola avvicina ioni uguali, che si respingono, e il cristallo si spacca. Allo stato solido <b>non conducono</b> la corrente, perché gli ioni sono bloccati. <b>Conducono</b> da fusi o sciolti in acqua, quando gli ioni si muovono. Molti si sciolgono in acqua.",
+      "esempio_svolto": [
+        "Perché MgO fonde a una temperatura molto più alta di NaCl?",
+        "In NaCl le cariche sono +1 e −1. In MgO sono +2 e −2.",
+        "L'attrazione tra cariche cresce con il prodotto delle cariche: 4 volte maggiore.",
+        "Serve più energia per separare gli ioni: 2852 °C contro 801 °C."
+      ],
+      "prova": {
+        "domanda": "Il sale da cucina fuso conduce la corrente perché…",
+        "opzioni": [
+          "contiene elettroni liberi di muoversi",
+          "le sue molecole si spostano facilmente",
+          "è un metallo in forma di polvere",
+          "i suoi ioni sono liberi di muoversi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Fondendo, il reticolo si rompe e gli ioni diventano mobili. Da solido sono fissi e non conduce."
+      },
+      "perche": "Per rompere il solido bisogna allontanare gli ioni. Più la loro attrazione è forte, più alta è la temperatura di fusione."
+    },
+    {
+      "testo": "Nel <b>legame metallico</b> gli atomi cedono gli elettroni di valenza, che formano una nuvola comune: il «mare di elettroni». Gli atomi diventano cationi fissi nel reticolo, immersi in elettroni <b>liberi di muoversi</b>. Da qui le proprietà. <b>Conducibilità</b>: gli elettroni liberi portano corrente e calore. <b>Lucentezza</b>: riflettono la luce. <b>Malleabilità</b> e duttilità: gli strati scorrono e il mare di elettroni tiene unito il metallo. Le <b>leghe</b> sono miscugli di metalli: bronzo (rame e stagno), ottone (rame e zinco).",
+      "esempio_svolto": [
+        "Perché un metallo si può martellare e un cristallo di sale si spacca?",
+        "Metallo: gli strati di cationi scorrono, ma il mare di elettroni si adatta e continua a tenerli uniti.",
+        "Sale: lo scorrimento affaccia ioni uguali, che si respingono.",
+        "Il metallo si deforma, il sale si <b>rompe</b>."
+      ],
+      "prova": {
+        "domanda": "Perché i metalli conducono la corrente?",
+        "opzioni": [
+          "Hanno elettroni liberi di muoversi",
+          "Hanno ioni negativi liberi di muoversi",
+          "Hanno molecole polari che si orientano",
+          "Hanno legami doppi tra gli atomi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli elettroni di valenza sono delocalizzati e trasportano la carica."
+      },
+      "perche": "Gli elettroni non appartengono a un solo atomo: per questo il legame resiste quando gli atomi cambiano posizione."
+    },
+    {
+      "testo": "Confronto fra i quattro tipi di solido. <b>Ionico</b>: NaCl, alto punto di fusione, fragile, conduce fuso. <b>Metallico</b>: Fe, Cu, fusione variabile (Na 98 °C, Fe 1538 °C, W 3422 °C), conduce sempre. <b>Molecolare</b>: ghiaccio, iodio (114 °C), zucchero: basso punto di fusione, non conduce. <b>Covalente reticolare</b>: diamante, quarzo SiO₂ (1710 °C): durissimo, fusione molto alta, non conduce (la grafite è un'eccezione).",
+      "esempio_svolto": [
+        "Una sostanza fonde a 98 °C, conduce da solida ed è tenera. Di che tipo è?",
+        "Conduce da solida: ci sono elettroni liberi, non ioni fissi.",
+        "Fonde bassa ma conduce: un metallo tenero, non un solido molecolare.",
+        "È il <b>sodio</b>, solido metallico (fusione 98 °C)."
+      ],
+      "prova": {
+        "domanda": "Un solido fonde a 800 °C, è fragile, non conduce da solido e conduce fuso. È probabilmente…",
+        "opzioni": [
+          "metallico",
+          "molecolare",
+          "ionico",
+          "covalente reticolare"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Fusione alta, fragile e conduzione solo da fuso sono tipiche del reticolo ionico."
+      },
+      "perche": "Tre domande bastano: conduce da solido? fonde alto? è fragile? Così riconosci la struttura."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Formula del composto tra Mg²⁺ e O²⁻:",
+      "opzioni": [
+        "Mg₂O₂",
+        "MgO₂",
+        "Mg₂O",
+        "MgO"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "MgO",
+      "spiegazione": "Le cariche sono uguali e opposte: rapporto 1 : 1."
+    },
+    {
+      "domanda": "Formula del composto tra Al³⁺ e Cl⁻:",
+      "opzioni": [
+        "Al₃Cl",
+        "AlCl",
+        "AlCl₃",
+        "Al₃Cl₃"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "AlCl₃",
+      "spiegazione": "Servono 3 Cl⁻ per bilanciare un Al³⁺."
+    },
+    {
+      "domanda": "Quanti ioni Na⁺ servono per bilanciare un ione S²⁻?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Cariche totali nulle.",
+      "spiegazione": "2 · (+1) + (−2) = 0: Na₂S."
+    },
+    {
+      "domanda": "Massa formula di MgCl₂ in u (Mg 24,3; Cl 35,5):",
+      "risposta_numerica": 95.3,
+      "tolleranza": 0.2,
+      "suggerimento": "24,3 + 2 · 35,5.",
+      "spiegazione": "24,3 + 71,0 = 95,3."
+    },
+    {
+      "domanda": "Perché un cristallo ionico è fragile?",
+      "opzioni": [
+        "Gli ioni sono molto piccoli e si muovono liberamente",
+        "Lo scorrimento affaccia ioni uguali che si respingono",
+        "Il cristallo ha pochi elettroni liberi di muoversi",
+        "È formato da molecole legate in modo debole"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Lo scorrimento affaccia ioni uguali che si respingono",
+      "spiegazione": "Uno strato spostato affaccia ioni dello stesso segno: la repulsione spacca il cristallo."
+    },
+    {
+      "domanda": "Quale solido conduce la corrente anche allo stato solido?",
+      "opzioni": [
+        "Rame",
+        "NaCl",
+        "Ghiaccio",
+        "Quarzo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Rame",
+      "spiegazione": "Il rame ha elettroni liberi. Gli altri tre non ne hanno."
+    },
+    {
+      "domanda": "Il ghiaccio fonde a 0 °C e il sale a 801 °C. Quale ipotesi spiega la differenza?",
+      "opzioni": [
+        "Il ghiaccio è molecolare, il sale ionico",
+        "Il ghiaccio è un solido metallico, il sale no",
+        "Il sale è un gas a temperatura ambiente",
+        "Il ghiaccio è un reticolo ionico, il sale no"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il ghiaccio è molecolare, il sale ionico",
+      "spiegazione": "I legami tra molecole sono deboli, quelli tra ioni forti."
+    },
+    {
+      "domanda": "Che cosa sono le leghe?",
+      "opzioni": [
+        "Composti ionici di metalli",
+        "Molecole",
+        "Miscugli di metalli",
+        "Gas nobili"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Miscugli di metalli",
+      "spiegazione": "Per esempio il bronzo, rame e stagno."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-08-b",
+      "type": "completa",
+      "lez": "Z2ch08",
+      "liv": "base",
+      "titolo": "Formule dei composti ionici",
+      "min": 5,
+      "q": "Scrivi la formula (puoi scrivere i pedici come cifre normali, per esempio MgCl2).",
+      "righe": [
+        "Mg²⁺ e Cl⁻ danno {{t:MgCl₂|MgCl2}}.",
+        "Al³⁺ e O²⁻ danno {{t:Al₂O₃|Al2O3}}.",
+        "Ca²⁺ e O²⁻ danno {{t:CaO}}.",
+        "Na⁺ e S²⁻ danno {{t:Na₂S|Na2S}}."
+      ]
+    },
+    {
+      "id": "esz2ch-08-e",
+      "type": "espressione",
+      "lez": "Z2ch08",
+      "liv": "base",
+      "titolo": "Massa formula del cloruro di magnesio",
+      "q": "Calcola la massa molare di MgCl₂ (Mg 24,3; Cl 35,5). Scrivi i passaggi fino a un numero decimale.",
+      "start": "24.3+2*35.5",
+      "forma": [
+        "decimale"
+      ],
+      "min": 2,
+      "hint": [
+        "Nella formula ci sono 2 atomi di cloro."
+      ],
+      "svolto": [
+        {
+          "e": "24.3+71.0",
+          "c": "2 · 35,5 = 71,0"
+        },
+        {
+          "e": "95.3",
+          "c": "somma"
+        }
+      ],
+      "errs": [
+        {
+          "e": "24.3+35.5",
+          "msg": "Hai contato un solo atomo di cloro: il pedice 2 vale per il cloro."
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-08-m",
+      "type": "problema",
+      "lez": "Z2ch08",
+      "liv": "medio",
+      "titolo": "Massa formula di tre sali",
+      "min": 7,
+      "q": "Masse atomiche: O 16,0; Na 23,0; Mg 24,3; Al 27,0; Cl 35,5.",
+      "dati": [
+        "O 16,0",
+        "Na 23,0",
+        "Mg 24,3",
+        "Al 27,0",
+        "Cl 35,5"
+      ],
+      "parti": [
+        {
+          "q": "Massa molare di NaCl.",
+          "sol": {
+            "v": 58.5,
+            "u": "g/mol",
+            "tol": 0.1
+          },
+          "hint": [
+            "23,0 + 35,5."
+          ]
+        },
+        {
+          "q": "Massa molare di MgCl₂.",
+          "sol": {
+            "v": 95.3,
+            "u": "g/mol",
+            "tol": 0.1
+          },
+          "hint": [
+            "24,3 + 2 · 35,5."
+          ],
+          "errs": [
+            {
+              "v": 59.8,
+              "msg": "Hai contato un solo atomo di cloro: nella formula ce ne sono due."
+            }
+          ]
+        },
+        {
+          "q": "Massa molare di Al₂O₃.",
+          "sol": {
+            "v": 102,
+            "u": "g/mol",
+            "tol": 0.2
+          },
+          "hint": [
+            "2 · 27,0 + 3 · 16,0."
+          ],
+          "svolto": [
+            "54,0 + 48,0 = 102,0."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-08-o",
+      "type": "ordina",
+      "lez": "Z2ch08",
+      "liv": "medio",
+      "titolo": "Punti di fusione crescenti",
+      "q": "Ordina le sostanze dal punto di fusione più basso al più alto.",
+      "items": [
+        "Mercurio (−39 °C)",
+        "Ghiaccio (0 °C)",
+        "Sodio (98 °C)",
+        "Cloruro di sodio (801 °C)",
+        "Ossido di magnesio (2852 °C)"
+      ],
+      "nota": "Metallo liquido, solido molecolare, metallo tenero, solidi ionici: più cariche, fusione più alta.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-08-v",
+      "type": "problema",
+      "lez": "Z2ch08",
+      "liv": "verifica",
+      "titolo": "Sale e ossido di magnesio",
+      "min": 8,
+      "q": "NaCl fonde a 801 °C e MgO a 2852 °C.",
+      "dati": [
+        "NaCl: 801 °C",
+        "MgO: 2852 °C"
+      ],
+      "parti": [
+        {
+          "q": "Di quanti °C il punto di fusione di MgO supera quello di NaCl?",
+          "sol": {
+            "v": 2051,
+            "u": "°C",
+            "tol": 1
+          },
+          "hint": [
+            "2852 − 801."
+          ]
+        },
+        {
+          "q": "Quale carica hanno gli ioni di MgO?",
+          "kind": "scelta",
+          "o": [
+            "1+ e 1−",
+            "2+ e 1−",
+            "2+ e 2−",
+            "1+ e 2−"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Perché MgO fonde molto più alto?",
+          "kind": "scelta",
+          "o": [
+            "Cariche maggiori, attrazione più forte",
+            "Gli ioni sono molto più leggeri",
+            "Non è un vero composto ionico",
+            "Ha legami a idrogeno molto forti"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Quale conduce la corrente allo stato solido?",
+          "kind": "scelta",
+          "o": [
+            "Entrambi",
+            "Solo NaCl",
+            "Solo MgO",
+            "Né NaCl né MgO"
+          ],
+          "a": 3
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-08-ap",
+      "type": "aperta",
+      "lez": "Z2ch08",
+      "liv": "medio",
+      "titolo": "Fragile o malleabile",
+      "q": "Spiega perché un cristallo di sale si spacca se colpito e un filo di rame si piega senza rompersi.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa succede quando uno strato scorre sull'altro in un cristallo ionico?",
+        "Che cosa tiene uniti gli atomi del metallo?"
+      ],
+      "modello": "In un cristallo ionico uno strato che scorre mette di fronte ioni con la stessa carica, che si respingono: il cristallo si spacca ed è fragile. Nel metallo gli elettroni di valenza formano un mare di elettroni liberi che tiene uniti gli atomi. Gli strati di atomi possono scorrere e gli elettroni continuano a tenerli insieme: il metallo si piega, è malleabile.",
+      "concetti": [
+        {
+          "k": "str",
+          "nome": "Gli strati scorrono",
+          "sin": [
+            "strato",
+            "strati",
+            "scorr"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "res",
+          "nome": "Ioni uguali si respingono",
+          "sin": [
+            "respingono",
+            "respinge",
+            "repulsione",
+            "stessa carica",
+            "stesso segno"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mar",
+          "nome": "Mare di elettroni",
+          "sin": [
+            "mare di elettroni",
+            "elettroni liberi",
+            "elettroni di valenza",
+            "elettroni delocalizzati"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mal",
+          "nome": "Il metallo si deforma",
+          "sin": [
+            "malleabil",
+            "si piega",
+            "deforma",
+            "duttil"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

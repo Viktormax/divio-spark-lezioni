@@ -1,0 +1,460 @@
+{
+  "id": "Z2sc14",
+  "titolo": "La selezione naturale in azione",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "L'evoluzione sembra una storia lunga milioni di anni, ma in alcuni casi si osserva in pochi anni: un batterio che resiste agli antibiotici, una falena che cambia colore, un becco che si allunga. Si segue, passo per passo, come funziona la selezione naturale.",
+    "goals": [
+      "Enunciare le quattro condizioni della selezione naturale",
+      "Applicarle a casi reali: falena, batteri, fringuelli",
+      "Calcolare come cambia una frequenza in un modello semplice",
+      "Distinguere selezione, deriva, selezione sessuale e artificiale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La selezione naturale funziona se valgono <b>quattro condizioni</b>. 1) <b>Variabilità</b>: gli individui di una popolazione differiscono. 2) <b>Ereditarietà</b>: una parte delle differenze si trasmette ai figli. 3) <b>Sovrapproduzione</b>: nascono più individui di quanti ne sopravvivono. 4) <b>Successo riproduttivo differente</b>: chi ha i caratteri più adatti lascia in media più figli. Risultato: nelle generazioni successive aumenta la frequenza dei caratteri favorevoli. Si chiama <b>adattamento</b>. La <b>fitness</b> non è la forza: è il numero di figli fertili che un individuo lascia.",
+      "spiegazioni_alternative": [
+        "Variabilità, ereditarietà, sovrapproduzione, successo differente.",
+        "Fitness = figli fertili lasciati."
+      ],
+      "esempio_svolto": [
+        "Una pianta produce 1000 semi, ne germinano 10: sovrapproduzione.",
+        "Quelle con le radici più profonde resistono alla siccità e lasciano più semi."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa «fitness» in biologia evolutiva?",
+        "opzioni": [
+          "la forza fisica dell'individuo",
+          "la durata della vita in anni",
+          "il numero di figli fertili lasciati",
+          "la velocità di corsa massima"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Conta il contributo alle generazioni successive, non la forza."
+      },
+      "perche": "La variabilità nasce dalle <b>mutazioni</b> (cambiamenti casuali del DNA) e dalla ricombinazione della meiosi. Le mutazioni sono casuali rispetto ai bisogni: non avvengono perché servono."
+    },
+    {
+      "testo": "<b>La falena del betulla</b> (<i>Biston betularia</i>). Prima della rivoluzione industriale quasi tutte erano chiare, mimetizzate sui tronchi coperti di licheni. Nel 1848 a Manchester si registra la prima falena scura. Con la fuliggine i tronchi si annerirono: nel 1895 circa il 98% delle falene di Manchester era scuro. Negli anni '50 Bernard Kettlewell rilasciò falene marcate in un bosco inquinato vicino a Birmingham: ne ricatturò il 53% delle scure (82 su 154) e il 25% delle chiare (16 su 64). In un bosco pulito del Dorset la situazione era opposta: 12,5% delle chiare (62 su 496) contro 6,3% delle scure (30 su 473). Con le leggi sull'aria pulita le falene chiare sono tornate comuni.",
+      "spiegazioni_alternative": [
+        "Più mimetismo → più sopravvivenza → più figli.",
+        "Cambia l'ambiente: cambia il carattere favorito."
+      ],
+      "esempio_svolto": [
+        "Recupero a Birmingham: scure 82 ÷ 154 = 53%, chiare 16 ÷ 64 = 25%.",
+        "Le scure sopravvivono circa il doppio."
+      ],
+      "prova": {
+        "domanda": "Dopo anni di fuliggine, perché le falene scure aumentarono?",
+        "opzioni": [
+          "le chiare diventarono scure con la fuliggine",
+          "le scure decisero di restare sui tronchi",
+          "gli uccelli vedevano meno le scure e ne mangiavano meno",
+          "la fuliggine modificò il DNA delle falene"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La selezione agisce sulla variabilità già esistente: le scure sopravvivono e si riproducono di più."
+      },
+      "perche": "Kettlewell fu criticato per il metodo (falene rilasciate di giorno, a densità innaturali). Esperimenti successivi, fra cui quelli di Michael Majerus, hanno confermato che gli uccelli mangiano di più le falene più visibili."
+    },
+    {
+      "testo": "<b>Resistenza agli antibiotici</b>. In una popolazione di 10¹⁰ batteri, per mutazioni casuali pochi sono già resistenti: supponiamo 1 ogni 10⁸, cioè 100 individui. L'antibiotico <b>non crea</b> la resistenza: uccide i sensibili e <b>lascia i resistenti</b>. Se i 100 sopravvissuti si dividono ogni 30 minuti, in 10 ore (20 raddoppi) diventano 100 × 2²⁰ = 104 857 600, circa 10⁸. Nel 1943 Luria e Delbrück mostrarono con un esperimento statistico che le mutazioni di resistenza compaiono <b>prima</b> dell'esposizione. Uso scorretto degli antibiotici (dosi troppo basse, terapia interrotta, uso inutile contro i virus) favorisce i resistenti.",
+      "spiegazioni_alternative": [
+        "L'antibiotico seleziona, non crea.",
+        "Resistenti pochi all'inizio, molti dopo."
+      ],
+      "esempio_svolto": [
+        "Dopo 1 ora (2 raddoppi): 100 × 4 = 400.",
+        "Dopo 5 ore (10 raddoppi): 100 × 1024 = 102 400."
+      ],
+      "prova": {
+        "domanda": "Perché una popolazione di batteri diventa resistente a un antibiotico?",
+        "opzioni": [
+          "i batteri già resistenti sopravvivono e si riproducono",
+          "l'antibiotico trasforma i batteri sensibili",
+          "i batteri sentono il farmaco e si adattano subito",
+          "il farmaco aumenta la mutazione in tutti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Selezione di una variante già presente, non trasformazione in risposta al farmaco."
+      },
+      "perche": "È evoluzione osservabile in tempo reale: variabilità, ereditarietà, differenza di sopravvivenza. Per questo i medici dicono di completare la terapia e di non usare antibiotici senza prescrizione."
+    },
+    {
+      "testo": "<b>Fringuelli di Darwin</b> a Daphne Major (Galápagos). Peter e Rosemary Grant studiano da decenni dal 1973 la specie <i>Geospiza fortis</i>. Nel 1977 una siccità riduce i semi piccoli e teneri e lascia semi duri e grandi. La popolazione scende da circa 1200 a circa 180 individui. I sopravvissuti hanno in media il becco più alto: circa 9,7 mm contro circa 9,2 mm prima. Differenza di circa 0,5 mm, +5%. Il carattere è <b>ereditario</b>: nella generazione successiva il becco medio è stato più grande. In pochi anni la popolazione si è spostata verso becchi più robusti.",
+      "spiegazioni_alternative": [
+        "Ambiente cambia: seme duro. Becco robusto favorito.",
+        "Selezione + ereditarietà = cambia la media della popolazione."
+      ],
+      "esempio_svolto": [
+        "Sopravvivenza: 180 ÷ 1200 = 15%.",
+        "Variazione del becco: (9,7 − 9,2) ÷ 9,2 = 5,4%."
+      ],
+      "prova": {
+        "domanda": "Nei fringuelli di Daphne Major dopo la siccità del 1977, che cosa è cambiato?",
+        "opzioni": [
+          "il numero di specie dell'isola",
+          "il colore delle piume dei maschi",
+          "la durata di vita media",
+          "la media delle dimensioni del becco"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I becchi più grandi favorirono la sopravvivenza e il carattere si trasmise."
+      },
+      "perche": "Quando tornarono gli anni piovosi, la selezione si è spostata di nuovo. Il becco «migliore» dipende dall'ambiente di quel momento, non è un valore assoluto."
+    },
+    {
+      "testo": "Un modello semplice per allenare il ragionamento. Una variante ha <b>fitness relativa</b> w rispetto a 1 della variante alternativa. Se la frequenza della variante è p, nella generazione successiva è <b>p′ = p·w ÷ (p·w + (1 − p))</b>. Esempio: p = 0,10 e w = 1,2: p′ = 0,12 ÷ (0,12 + 0,90) = 0,118. Dopo 13 generazioni supera il 50%; dopo 25 generazioni il 90%. Anche un vantaggio piccolo, ripetuto, basta. Il modello vale per organismi aploidi o come intuizione: per un organismo diploide le formule sono più complesse.",
+      "spiegazioni_alternative": [
+        "p′ = p·w ÷ (p·w + 1 − p).",
+        "Vantaggio piccolo, tempo lungo: cambiamento grande."
+      ],
+      "esempio_svolto": [
+        "p = 0,5 e w = 1,5: p′ = 0,75 ÷ (0,75 + 0,5) = 0,60.",
+        "Il vantaggio ha portato la frequenza dal 50% al 60%."
+      ],
+      "prova": {
+        "domanda": "Con p = 0,5 e w = 1,5, quanto vale p′?",
+        "opzioni": [
+          "0,75",
+          "0,60",
+          "0,50",
+          "0,25"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "0,75 ÷ 1,25 = 0,6."
+      },
+      "perche": "Il vantaggio non deve essere enorme: con w = 1,01 (1% in più) bastano alcune migliaia di generazioni per un cambiamento notevole."
+    },
+    {
+      "testo": "Non tutta l'evoluzione è selezione naturale. <b>Deriva genetica</b>: cambi casuali delle frequenze, importanti nelle popolazioni piccole (effetto del <b>collo di bottiglia</b> e del <b>fondatore</b>). <b>Flusso genico</b>: migrazioni che mescolano le popolazioni. <b>Selezione sessuale</b>: caratteri che aumentano il successo nell'accoppiamento, come la coda del pavone, anche se riducono la sopravvivenza. <b>Selezione artificiale</b>: scelta umana. Dal cavolo selvatico (<i>Brassica oleracea</i>) sono nati cavolfiore, broccoli, cavolo cappuccio, cavolini di Bruxelles e cavolo rapa, selezionando parti diverse della pianta.",
+      "spiegazioni_alternative": [
+        "Deriva: caso. Selezione: ambiente. Artificiale: umani.",
+        "Evolve la popolazione, non l'individuo."
+      ],
+      "esempio_svolto": [
+        "Poche coppie colonizzano un'isola: la popolazione ha solo parte delle varianti originali (effetto del fondatore).",
+        "Un allevatore sceglie le mucche che producono più latte: selezione artificiale."
+      ],
+      "prova": {
+        "domanda": "Quale affermazione sull'evoluzione è corretta?",
+        "opzioni": [
+          "evolvono le popolazioni, non i singoli individui",
+          "gli animali cambiano perché ne hanno bisogno",
+          "l'evoluzione tende a un organismo perfetto",
+          "sopravvive sempre l'individuo più forte"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un individuo non cambia il proprio DNA per adattarsi: cambia la frequenza dei caratteri nella popolazione."
+      },
+      "perche": "Errori frequenti. «Gli individui si evolvono»: no, evolvono le popolazioni. «Evolve per bisogno»: no, la variabilità c'è già. «L'evoluzione ha uno scopo o un progresso»: no, segue l'ambiente. «Sopravvive il più forte»: sopravvive chi lascia più figli.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale NON è una condizione della selezione naturale?",
+      "opzioni": [
+        "variabilità tra gli individui",
+        "ereditarietà dei caratteri",
+        "i caratteri acquisiti si trasmettono",
+        "più nati di quanti sopravvivano"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "i caratteri acquisiti si trasmettono",
+      "spiegazione": "La selezione naturale non richiede ereditarietà dei caratteri acquisiti."
+    },
+    {
+      "domanda": "Falene a Birmingham: 82 scure ricatturate su 154 rilasciate. Che percentuale? (%, intero)",
+      "risposta_numerica": 53,
+      "tolleranza": 0.7,
+      "suggerimento": "Dividi e moltiplica per 100.",
+      "spiegazione": "82 ÷ 154 = 0,532, cioè 53%."
+    },
+    {
+      "domanda": "Da 100 batteri resistenti, con 20 raddoppi, quanti milioni di batteri risultano? (un decimale)",
+      "risposta_numerica": 104.9,
+      "tolleranza": 0.2,
+      "suggerimento": "100 × 2²⁰ = 100 × 1 048 576.",
+      "spiegazione": "104 857 600, cioè circa 104,9 milioni."
+    },
+    {
+      "domanda": "L'antibiotico, rispetto alla resistenza dei batteri…",
+      "opzioni": [
+        "la induce in tutti i batteri esposti",
+        "seleziona le varianti resistenti già presenti",
+        "la rende ereditaria nei batteri sensibili",
+        "non ha nessun ruolo nel processo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "seleziona le varianti resistenti già presenti",
+      "spiegazione": "Le mutazioni sono casuali e precedono l'esposizione."
+    },
+    {
+      "domanda": "Nei fringuelli la media del becco passa da 9,2 mm a 9,7 mm. Quale variazione percentuale? (%, un decimale)",
+      "risposta_numerica": 5.4,
+      "tolleranza": 0.2,
+      "suggerimento": "(9,7 − 9,2) ÷ 9,2.",
+      "spiegazione": "0,5 ÷ 9,2 = 0,054, cioè 5,4%."
+    },
+    {
+      "domanda": "p = 0,2 e w = 1,5. Quanto vale p′? (due decimali)",
+      "risposta_numerica": 0.27,
+      "tolleranza": 0.01,
+      "suggerimento": "p·w = 0,3; 1 − p = 0,8.",
+      "spiegazione": "0,3 ÷ (0,3 + 0,8) = 0,27."
+    },
+    {
+      "domanda": "Che cos'è la deriva genetica?",
+      "opzioni": [
+        "selezione dei soli caratteri più utili in ogni popolazione",
+        "spostamento di una popolazione verso il mare",
+        "mutazione indotta direttamente dall'ambiente",
+        "variazione casuale delle frequenze, rilevante nelle popolazioni piccole"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "variazione casuale delle frequenze, rilevante nelle popolazioni piccole",
+      "spiegazione": "Il caso agisce di più quando i numeri sono piccoli."
+    },
+    {
+      "domanda": "Una coda molto vistosa nel maschio può evolvere perché…",
+      "opzioni": [
+        "aiuta il maschio a fuggire dai predatori",
+        "riduce il numero di predatori vicini",
+        "è un adattamento al clima freddo",
+        "aumenta il successo nell'accoppiamento"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "aumenta il successo nell'accoppiamento",
+      "spiegazione": "È selezione sessuale: conta il successo riproduttivo, non solo la sopravvivenza."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-14a",
+      "type": "problema",
+      "lez": "Z2sc14",
+      "liv": "base",
+      "titolo": "Le falene di Birmingham",
+      "q": "Negli anni '50 furono rilasciate 154 falene scure e 64 chiare in un bosco inquinato. Furono ricatturate 82 scure e 16 chiare.",
+      "dati": [
+        "scure: 82 su 154",
+        "chiare: 16 su 64"
+      ],
+      "parti": [
+        {
+          "q": "Percentuale di scure ricatturate (%).",
+          "sol": {
+            "v": 53.2,
+            "tol": 0.5
+          },
+          "hint": [
+            "82 ÷ 154."
+          ],
+          "svolto": [
+            "82 ÷ 154 = 0,532: 53,2%."
+          ]
+        },
+        {
+          "q": "Percentuale di chiare ricatturate (%).",
+          "sol": {
+            "v": 25,
+            "tol": 0.5
+          },
+          "hint": [
+            "16 ÷ 64."
+          ],
+          "svolto": [
+            "16 ÷ 64 = 0,25: 25%."
+          ]
+        },
+        {
+          "q": "Quante volte è più probabile ricatturare una scura rispetto a una chiara (due decimali)?",
+          "sol": {
+            "v": 2.13,
+            "tol": 0.05
+          },
+          "hint": [
+            "Dividi le due percentuali."
+          ],
+          "svolto": [
+            "53,2 ÷ 25 = 2,13."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-14b",
+      "type": "problema",
+      "lez": "Z2sc14",
+      "liv": "medio",
+      "titolo": "Un piccolo modello di selezione",
+      "q": "La variante con fitness relativa w aumenta così: p′ = p·w ÷ (p·w + 1 − p).",
+      "dati": [
+        "p′ = p·w ÷ (p·w + 1 − p)"
+      ],
+      "parti": [
+        {
+          "q": "p = 0,10 e w = 1,2. Quanto vale p′ (tre decimali)?",
+          "sol": {
+            "v": 0.118,
+            "tol": 0.002
+          },
+          "hint": [
+            "p·w = 0,12; 1 − p = 0,90."
+          ],
+          "svolto": [
+            "0,12 ÷ (0,12 + 0,90) = 0,118."
+          ]
+        },
+        {
+          "q": "p = 0,20 e w = 1,5. Quanto vale p′ (tre decimali)?",
+          "sol": {
+            "v": 0.273,
+            "tol": 0.002
+          },
+          "hint": [
+            "p·w = 0,30; 1 − p = 0,80."
+          ],
+          "svolto": [
+            "0,30 ÷ 1,10 = 0,273."
+          ]
+        },
+        {
+          "q": "p = 0,50 e w = 2. Quanto vale p′ (due decimali)?",
+          "sol": {
+            "v": 0.67,
+            "tol": 0.01
+          },
+          "hint": [
+            "p·w = 1,0; 1 − p = 0,5."
+          ],
+          "svolto": [
+            "1,0 ÷ 1,5 = 0,67."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-14c",
+      "type": "problema",
+      "lez": "Z2sc14",
+      "liv": "verifica",
+      "titolo": "Batteri e antibiotico",
+      "q": "Una coltura ha 2 · 10⁹ batteri. Per mutazioni casuali 1 batterio ogni 10⁸ è già resistente a un antibiotico. Si aggiunge l'antibiotico.",
+      "dati": [
+        "N = 2 · 10⁹",
+        "1 resistente ogni 10⁸"
+      ],
+      "parti": [
+        {
+          "q": "Quanti batteri resistenti ci sono prima dell'antibiotico?",
+          "sol": {
+            "v": 20,
+            "tol": 0.1
+          },
+          "hint": [
+            "2 · 10⁹ ÷ 10⁸."
+          ],
+          "svolto": [
+            "20."
+          ]
+        },
+        {
+          "q": "Dopo 15 raddoppi dei sopravvissuti, quanti batteri ci sono?",
+          "sol": {
+            "v": 655360,
+            "tolRel": 0.001
+          },
+          "hint": [
+            "20 · 2¹⁵."
+          ],
+          "svolto": [
+            "20 · 32 768 = 655 360."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa fa l'antibiotico?",
+          "o": [
+            "rende resistenti i batteri sensibili",
+            "seleziona i batteri già resistenti",
+            "crea nuove mutazioni utili",
+            "non ha effetti sulla popolazione"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-14ap",
+      "type": "aperta",
+      "lez": "Z2sc14",
+      "liv": "medio",
+      "titolo": "Come agisce la selezione naturale",
+      "q": "Spiega come agisce la selezione naturale usando un esempio a tua scelta (falene, batteri o fringuelli).",
+      "parole": [
+        60,
+        120
+      ],
+      "traccia": [
+        "Quali condizioni servono?",
+        "Che cosa cambia nella popolazione dopo molte generazioni?"
+      ],
+      "modello": "La selezione naturale richiede variabilità fra gli individui, ereditarietà dei caratteri e più nati di quanti sopravvivano. Esempio: in un bosco annerito dalla fuliggine le falene scure sono meno visibili agli uccelli di quelle chiare. Le scure sopravvivono di più, lasciano più figli e trasmettono il colore. Dopo molte generazioni nella popolazione le falene scure diventano più frequenti. Cambia la popolazione, non il singolo individuo, e il vantaggio dipende dall'ambiente.",
+      "concetti": [
+        {
+          "k": "var",
+          "nome": "Variabilità",
+          "sin": [
+            "variabilit",
+            "diversi",
+            "differenze"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ere",
+          "nome": "Ereditarietà",
+          "sin": [
+            "ereditar",
+            "trasmett",
+            "trasmesso"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "sop",
+          "nome": "Sopravvivenza e figli",
+          "sin": [
+            "sopravviv",
+            "più figli",
+            "riprodu"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fre",
+          "nome": "Cambia la frequenza",
+          "sin": [
+            "frequent",
+            "popolazione",
+            "generazioni"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "amb",
+          "nome": "Dipende dall'ambiente",
+          "sin": [
+            "ambiente"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

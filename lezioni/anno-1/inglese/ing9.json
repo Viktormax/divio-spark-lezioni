@@ -1,0 +1,277 @@
+{
+  "id": "ing9",
+  "titolo": "Futuro: scegliere la forma giusta",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "«I'm going to study tonight» o «I'll study tonight»? La differenza è nel momento in cui hai deciso e nelle prove che hai.",
+    "goals": [
+      "Scegliere tra will, going to e present continuous",
+      "Usare le espressioni di tempo del futuro",
+      "Riconoscere previsioni con prove e senza",
+      "Costruire frasi corrette in tutte le forme"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Tre forme, tre funzioni. <b>Going to + verbo</b>: piano già deciso (<i>I'm going to study tonight</i>) o previsione basata su una prova che vedi ora (<i>Look at those clouds! It's going to rain</i>). <b>Present continuous</b>: accordo organizzato, con data e persone (<i>I'm meeting Anna at six</i>). <b>Will + verbo</b>: decisione presa nel momento in cui parli (<i>The phone is ringing. I'll answer it</i>), previsione basata su opinione (<i>I think Italy will win</i>), offerte e promesse. <b>Espressioni di tempo</b>: tomorrow, next week, next month, in two days, tonight, this weekend, soon, one day, in 2030. Forma negativa: <b>I'm not going to</b> / <b>I won't</b>. Domanda: <b>Are you going to...?</b> / <b>Will you...?</b>",
+      "spiegazioni_alternative": [
+        "Will: decisione ora, opinione, promessa. Going to: piano o prova.",
+        "Present continuous: accordo con orario."
+      ],
+      "esempio_svolto": [
+        "Scegli",
+        "«Squilla il telefono!» → I'll answer. «Ho comprato i biglietti» → I'm going to see the film. «Ho un appuntamento alle 6» → I'm meeting Marco at six."
+      ],
+      "prova": {
+        "domanda": "«Guarda quelle nuvole nere!»",
+        "opzioni": [
+          "It's going to rain.",
+          "It rains.",
+          "It'll rains.",
+          "It is rain."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Prova visibile: going to."
+      },
+      "perche": "Non esiste una forma sola «del futuro»: ogni forma comunica un'intenzione diversa, e un madrelingua sente subito la differenza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Esercizio guidato.</b> Completa mentalmente prima di guardare. 1) «A: I haven't got any money. B: Don't worry, I ___ (lend) you some.» → <b>I'll lend</b> (offerta, decisione immediata). 2) «Next summer we ___ (go) to Sardinia. We have booked the hotel.» → <b>are going to go / are going</b> (piano già organizzato). 3) «I think robots ___ (clean) our houses in 2050.» → <b>will clean</b> (opinione). 4) «Sara ___ (not / come) to the party; she's ill.» → <b>isn't coming / isn't going to come</b>. 5) «___ you ___ (watch) the match tonight?» → <b>Are you going to watch</b> (piano). Attenzione: dopo <b>will</b> e <b>going to</b> il verbo resta alla forma base, senza -s (She will go, non «She will goes») e senza to dopo will.",
+      "spiegazioni_alternative": [
+        "Will + verbo base. Going to + verbo base.",
+        "Will not = won't."
+      ],
+      "esempio_svolto": [
+        "Correggi",
+        "«She will goes to school» → She will go to school. «I will to call you» → I will call you."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "He will call you tomorrow.",
+          "He will calls you tomorrow.",
+          "He will to call you tomorrow.",
+          "He wills call you tomorrow."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Will + base, senza -s."
+      },
+      "perche": "Gli errori più comuni sono: «will goes», «going to goes», «I will to go», «I'm going to go to school tomorrow» detto per una scelta improvvisa. Una checklist aiuta: tempo, decisione, prova."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Squilla il campanello. «I ___ open it.»",
+      "opzioni": [
+        "'ll",
+        "'m going to",
+        "'m opening",
+        "was"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "'ll",
+      "spiegazione": "Decisione immediata: will."
+    },
+    {
+      "domanda": "«Look at that car! It ___ crash!»",
+      "opzioni": [
+        "is going to",
+        "are going to",
+        "was going to",
+        "is going for"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "is going to",
+      "spiegazione": "Prova visibile."
+    },
+    {
+      "domanda": "«I ___ Anna at six: we've arranged it.»",
+      "opzioni": [
+        "am meeting",
+        "will meeting",
+        "meet",
+        "meets"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "am meeting",
+      "spiegazione": "Present continuous per accordo."
+    },
+    {
+      "domanda": "Forma negativa di «I will call you».",
+      "opzioni": [
+        "I won't call you.",
+        "I willn't call you.",
+        "I don't will call you.",
+        "I not will call you."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I won't call you.",
+      "spiegazione": "Will not = won't."
+    },
+    {
+      "domanda": "Quale espressione di tempo si usa per il futuro?",
+      "opzioni": [
+        "next week",
+        "last week",
+        "yesterday",
+        "ago"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "next week",
+      "spiegazione": "Next = prossimo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen1-ing9-ap",
+      "type": "aperta",
+      "lez": "ing9",
+      "liv": "medio",
+      "titolo": "My plans for next summer",
+      "q": "Write 40-60 words about your plans for next summer. Use «going to» for plans and «will» for a prediction or a quick decision.",
+      "parole": [
+        40,
+        70
+      ],
+      "modello": "Next summer I’m going to visit my grandparents in the country for two weeks. I’m going to help them in the garden and I’m going to read a lot of books. My friends are going to come to see me, I think. I hope it will be hot, so we will swim in the river every day.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: plans are clear",
+          "peso": 3,
+          "auto": "concetti"
+        },
+        {
+          "k": "gra",
+          "nome": "Grammar: going to and will",
+          "peso": 3,
+          "liv": [
+            "Wrong or missing forms",
+            "Some forms are correct",
+            "Correct and well chosen"
+          ],
+          "desc": "Valuta tu: be + going to + verbo base (I’m going to visit); will + verbo base, senza -s."
+        },
+        {
+          "k": "les",
+          "nome": "Vocabulary and linking words",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Very few words",
+            "Some useful words",
+            "Varied words"
+          ]
+        },
+        {
+          "k": "len",
+          "nome": "Length",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Spelling and punctuation",
+          "peso": 1,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "gt",
+          "nome": "Plans with going to",
+          "sin": [
+            "going to",
+            "I’m going",
+            "I am going",
+            "we’re going",
+            "we are going"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "wi",
+          "nome": "Prediction or decision with will",
+          "sin": [
+            "will",
+            "I’ll",
+            "we’ll",
+            "won’t"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "tim",
+          "nome": "Future time expression",
+          "sin": [
+            "next summer",
+            "next week",
+            "next month",
+            "next year",
+            "tomorrow",
+            "this summer",
+            "in July",
+            "in August"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "act",
+          "nome": "Activities",
+          "sin": [
+            "visit",
+            "help",
+            "read",
+            "swim",
+            "play",
+            "travel",
+            "go to",
+            "see",
+            "study",
+            "work",
+            "stay"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pl",
+          "nome": "Places or people",
+          "sin": [
+            "grandparents",
+            "friends",
+            "family",
+            "beach",
+            "country",
+            "mountains",
+            "city",
+            "sea",
+            "cousins"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "going to visiting",
+            "going to went",
+            "will to",
+            "will goes",
+            "will visits",
+            "I will visiting"
+          ],
+          "msg": "Dopo going to e dopo will il verbo resta alla forma base: going to visit, will go (senza -s, senza -ing)."
+        }
+      ]
+    }
+  ]
+}

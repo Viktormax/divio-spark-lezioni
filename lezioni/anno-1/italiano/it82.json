@@ -1,0 +1,121 @@
+{
+  "id": "it82",
+  "titolo": "La parafrasi",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Parafrasare vuol dire dire la stessa cosa con altre parole. Serve soprattutto per la poesia e i testi antichi, dove l'ordine delle parole non è quello di tutti i giorni.",
+    "goals": [
+      "Distinguere parafrasi e riassunto",
+      "Riordinare la sintassi",
+      "Sostituire le parole difficili"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>parafrasi</b> riscrive un testo in forma più semplice e chiara, mantenendo <b>tutte</b> le informazioni (diversamente dal riassunto). Si fa in prosa, con ordine normale (soggetto, verbo, complementi), parole di uso comune e frasi complete.",
+      "spiegazioni_alternative": [
+        "Riassunto = meno parole. Parafrasi = stesso numero di informazioni, ma più semplici."
+      ],
+      "prova": {
+        "domanda": "La parafrasi, rispetto al riassunto…",
+        "opzioni": [
+          "mantiene tutte le informazioni",
+          "è più breve",
+          "elimina i dettagli",
+          "aggiunge opinioni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non riduce il contenuto."
+      },
+      "perche": "La poesia usa inversioni e parole rare per ragioni di ritmo e rima; la parafrasi le riporta al linguaggio comune."
+    },
+    {
+      "testo": "<b>Procedura</b>. 1) Leggi più volte e capisci il senso. 2) Cerca sul dizionario le parole che non conosci. 3) Individua <b>soggetto, verbo e complementi</b> in ogni frase e rimettili nell'ordine usuale. 4) Sostituisci le espressioni difficili con sinonimi. 5) Spiega le <b>figure retoriche</b> in parole semplici (metafora → significato letterale).",
+      "spiegazioni_alternative": [
+        "Prima trova il verbo, poi chiedi \"chi?\" e \"che cosa?\": ricostruisci la frase come se parlassi."
+      ],
+      "esempio_svolto": [
+        "Riordina: \"Con la penna il testo scrisse Marco\"",
+        "<b>Marco scrisse il testo con la penna.</b>"
+      ],
+      "prova": {
+        "domanda": "Il primo passo della parafrasi è…",
+        "opzioni": [
+          "capire il senso complessivo",
+          "tradurre in inglese",
+          "contare i versi",
+          "cambiare titolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Comprensione."
+      },
+      "perche": "Se l'ordine è invertito (\"Il mio cuore commosso lo sguardo ella volse\"), rimetterlo in ordine (\"Ella volse lo sguardo commossa\") rende il senso evidente."
+    },
+    {
+      "testo": "<b>Errori da evitare</b>: tralasciare un verso; spiegare con le proprie opinioni (è un commento, non una parafrasi); lasciare le parole difficili senza sostituirle; usare frasi troppo lunghe. Meglio frasi brevi, una per volta, e verificare con il testo originale se tutto è stato reso.",
+      "prova": {
+        "domanda": "Un commento personale nella parafrasi è…",
+        "opzioni": [
+          "un errore, perché non è nel testo",
+          "obbligatorio",
+          "utile sempre",
+          "la conclusione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non appartiene al testo originale."
+      },
+      "perche": "Parafrasare bene è già una forma di analisi: per cambiare le parole devi aver capito davvero il testo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La parafrasi si fa in…",
+      "opzioni": [
+        "prosa",
+        "versi",
+        "rime",
+        "latino"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prosa",
+      "spiegazione": "Prosa semplice."
+    },
+    {
+      "domanda": "Qual è l'ordine normale della frase?",
+      "opzioni": [
+        "soggetto, verbo, complementi",
+        "complementi, verbo, soggetto",
+        "verbo, complementi, soggetto",
+        "non c'è ordine"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "soggetto, verbo, complementi",
+      "spiegazione": "SVO."
+    },
+    {
+      "domanda": "Una metafora nella parafrasi va…",
+      "opzioni": [
+        "spiegata col suo significato letterale",
+        "eliminata dal testo parafrasato",
+        "copiata uguale, tra virgolette",
+        "ripetuta due volte nel testo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "spiegata col suo significato letterale",
+      "spiegazione": "Si chiarisce."
+    },
+    {
+      "domanda": "La parafrasi serve soprattutto per…",
+      "opzioni": [
+        "poesia e testi antichi",
+        "email e messaggi informali",
+        "numeri e calcoli aritmetici",
+        "tabelle e grafici statistici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "poesia e testi antichi",
+      "spiegazione": "Sintassi non lineare."
+    }
+  ]
+}

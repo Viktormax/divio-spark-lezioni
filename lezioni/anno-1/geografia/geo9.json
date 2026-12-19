@@ -1,0 +1,146 @@
+{
+  "id": "geo9",
+  "titolo": "Piramidi demografiche e indice di dipendenza",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Una forma a triangolo, a campana, a botte: dalla piramide delle età si capisce se un Paese è giovane o anziano e che cosa lo aspetta.",
+    "goals": [
+      "Leggere una piramide delle età",
+      "Riconoscere le tre forme tipiche",
+      "Calcolare l'indice di dipendenza",
+      "Collegare la piramide alla transizione demografica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>piramide delle età</b> mostra la popolazione divisa per fasce d'età e per sesso: a sinistra i maschi, a destra le femmine; in basso i giovani, in alto gli anziani. Tre forme tipiche: <b>a triangolo</b> (base larga): molte nascite, mortalità alta, popolazione giovane (Niger); <b>a campana</b>: nascite in calo, popolazione in transizione (India); <b>a botte o a urna</b>: poche nascite, molti anziani, popolazione che invecchia (Italia, Giappone). Il simulatore mostra le tre forme. Osserva la base: più è stretta, meno bambini nascono.",
+      "spiegazioni_alternative": [
+        "Triangolo = paese giovane. Campana = transizione. Botte = paese che invecchia.",
+        "Base = nascite."
+      ],
+      "esempio_svolto": [
+        "Leggi",
+        "In Italia i bambini 0-14 sono circa il 12%, gli over 65 circa il 24%: gli anziani sono il doppio dei bambini."
+      ],
+      "prova": {
+        "domanda": "Una piramide con base molto larga indica…",
+        "opzioni": [
+          "Molte nascite e popolazione giovane",
+          "Popolazione anziana",
+          "Pochi abitanti",
+          "Mortalità nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Base larga = molti giovani."
+      },
+      "perche": "La piramide racconta il passato (guerre, boom delle nascite) e il futuro: una base stretta oggi vuol dire pochi adulti tra vent'anni.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Indice di dipendenza</b> = (popolazione 0-14 + popolazione oltre 65) ÷ popolazione 15-64 × 100. Indica quante persone «a carico» ci sono per ogni 100 in età lavorativa. In Italia è circa 57: ogni 100 persone in età di lavoro ce ne sono 57 giovani o anziani. Si distingue l'<b>indice di dipendenza giovanile</b> (0-14) e quello <b>senile</b> (oltre 65). L'età di lavoro dipende dai paesi: in molti paesi i giovani lavorano presto. Quando cala molto la natalità e crescono gli anziani, aumentano le spese per pensioni e sanità, mentre diminuiscono i lavoratori che versano contributi. Nel simulatore, per semplicità, si contano gli anziani dai 60 anni: per questo il valore dell'Italia (72) è più alto di quello ufficiale con gli over 65 (circa 57). Per questo molti paesi discutono di età pensionabile, immigrazione, incentivi alla natalità.",
+      "spiegazioni_alternative": [
+        "Indice di dipendenza = (0-14 + 65+) ÷ (15-64) × 100.",
+        "Dipendenza giovanile / senile."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Se su 100 persone, 20 hanno meno di 15 anni, 70 tra 15 e 64, 10 oltre: (20 + 10) / 70 × 100 ≈ 43."
+      ],
+      "prova": {
+        "domanda": "Su 100 abitanti: 15 hanno 0-14 anni, 60 hanno 15-64, 25 sopra i 65. Indice di dipendenza (arrotonda)?",
+        "opzioni": [
+          "67",
+          "40",
+          "25",
+          "100"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(15 + 25) / 60 × 100 ≈ 67."
+      },
+      "perche": "Una forma a botte significa che il welfare è sotto pressione: meno lavoratori per ogni pensionato. Un paese giovane ha pochi anziani ma molti bambini da istruire e nutrire.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Transizione demografica.</b> Molti paesi passano per quattro fasi: 1) <b>pre-transizione</b>: natalità e mortalità alte, popolazione stabile; 2) <b>inizio della transizione</b>: la mortalità cala (igiene, vaccini) mentre la natalità resta alta: la popolazione cresce in fretta; 3) <b>transizione avanzata</b>: cala anche la natalità (istruzione, lavoro femminile, contraccezione, urbanizzazione); 4) <b>post-transizione</b>: natalità e mortalità basse, crescita quasi nulla o negativa, invecchiamento. L'Europa ha impiegato circa 150-200 anni, molti paesi asiatici 40-60. Il <b>tasso di fecondità</b> che mantiene stabile la popolazione è circa <b>2,1 figli per donna</b>; l'Italia è intorno a 1,2-1,3, il Niger oltre 6. La popolazione mondiale supera 8 miliardi, e la crescita rallenta.",
+      "spiegazioni_alternative": [
+        "Quattro fasi della transizione. Sostituzione = 2,1 figli per donna.",
+        "Italia ~1,2-1,3; Niger >6."
+      ],
+      "esempio_svolto": [
+        "Perché la natalità cala?",
+        "Istruzione femminile, lavoro, urbanizzazione, costo di crescere i figli, minore mortalità infantile."
+      ],
+      "prova": {
+        "domanda": "Qual è il tasso di fecondità di sostituzione?",
+        "opzioni": [
+          "Circa 2,1 figli per donna",
+          "Circa 1 figlio",
+          "Circa 4 figli",
+          "Circa 6 figli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Mantiene stabile la popolazione."
+      },
+      "perche": "Si cresce velocemente quando la mortalità scende prima della natalità: è la fase di maggiore «esplosione» demografica, e oggi riguarda soprattutto l'Africa subsahariana.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una piramide «a botte» (o «a urna») indica…",
+      "opzioni": [
+        "popolazione che invecchia",
+        "popolazione molto giovane",
+        "guerra",
+        "alta natalità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "popolazione che invecchia",
+      "spiegazione": "Base stretta, molti anziani."
+    },
+    {
+      "domanda": "Su 100 abitanti: 20 con meno di 15 anni, 70 tra 15 e 64, 10 oltre 64. Indice di dipendenza (arrotonda a intero):",
+      "risposta_numerica": 43,
+      "tolleranza": 1,
+      "suggerimento": "(20 + 10) ÷ 70 × 100.",
+      "spiegazione": "≈ 43."
+    },
+    {
+      "domanda": "La mortalità cala ma la natalità resta alta. Che cosa succede?",
+      "opzioni": [
+        "La popolazione cresce rapidamente",
+        "La popolazione cala rapidamente",
+        "La popolazione resta uguale nel tempo",
+        "La popolazione scompare in pochi anni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La popolazione cresce rapidamente",
+      "spiegazione": "Seconda fase della transizione."
+    },
+    {
+      "domanda": "Quale paese ha oggi la popolazione più anziana tra questi?",
+      "opzioni": [
+        "Italia",
+        "Niger",
+        "Mali",
+        "Uganda"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Italia",
+      "spiegazione": "Natalità bassa."
+    },
+    {
+      "domanda": "Perché invecchiare è un problema per il welfare?",
+      "opzioni": [
+        "Pochi lavoratori sostengono molti pensionati",
+        "Perché in vecchiaia si vive meno a lungo",
+        "Perché nascono troppi bambini da mantenere",
+        "Perché mancano le case per gli anziani"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Pochi lavoratori sostengono molti pensionati",
+      "spiegazione": "Indice di dipendenza alto."
+    }
+  ]
+}

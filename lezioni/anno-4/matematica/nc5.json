@@ -1,0 +1,128 @@
+{
+  "id": "nc5",
+  "titolo": "Forma esponenziale e formule di Eulero",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "C'è una formula che mette insieme e, π, i, 1 e 0: e^(iπ) + 1 = 0. Viene dalla forma esponenziale dei numeri complessi, che rende moltiplicazioni, potenze e radici quasi automatiche.",
+    "goals": [
+      "Scrivere z = ρ e^(iθ)",
+      "Moltiplicare e elevare a potenza in forma esponenziale",
+      "Conoscere la formula di Eulero e l'identità e^(iπ) = −1"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>formula di Eulero</b> dice <b>e^(iθ) = cos θ + i sin θ</b>. Ogni numero complesso z = ρ(cos θ + i sin θ) si scrive allora <b>z = ρ e^(iθ)</b>: ρ è il modulo, θ l'argomento.",
+      "spiegazioni_alternative": [
+        "La formula di Eulero collega esponenziale e trigonometria: e^(iθ) è il punto sulla circonferenza unitaria all'angolo θ. Se il numero ha modulo ρ, basta moltiplicare per ρ: z = ρ e^(iθ). Il modulo è la distanza, l'argomento è l'angolo."
+      ],
+      "esempio_svolto": [
+        "z = 1 + i in forma esponenziale",
+        "Modulo: √2. Argomento: 45° = π/4.",
+        "<b>z = √2 · e^(iπ/4)</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale e^(iπ)?",
+        "opzioni": [
+          "−1",
+          "1",
+          "i",
+          "0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos π + i sin π = −1 + 0."
+      },
+      "perche": "e^(iθ) è il punto del cerchio unitario all'angolo θ: è la stessa cosa della forma trigonometrica, in una scrittura più corta. L'esponente immaginario fa ruotare.",
+      "interattivo": true
+    },
+    {
+      "testo": "In forma esponenziale valgono le regole delle potenze: <b>ρ₁e^(iθ₁) · ρ₂e^(iθ₂) = ρ₁ρ₂ e^(i(θ₁ + θ₂))</b> e <b>(ρe^(iθ))ⁿ = ρⁿ e^(inθ)</b>. Si moltiplicano i moduli e si sommano gli argomenti. Muovi i due numeri.",
+      "spiegazioni_alternative": [
+        "Con l'esponenziale valgono le regole delle potenze: moltiplicando si sommano gli esponenti (gli angoli) e si moltiplicano i numeri davanti (i moduli). Elevare a n moltiplica l'angolo per n: ecco perché la formula di De Moivre funziona."
+      ],
+      "esempio_svolto": [
+        "(2e^(iπ/6))³",
+        "Modulo: 2³ = 8.",
+        "Argomento: 3 · π/6 = π/2.",
+        "<b>8e^(iπ/2) = 8i</b>."
+      ],
+      "prova": {
+        "domanda": "(e^(iπ/2))² = ?",
+        "opzioni": [
+          "−1",
+          "1",
+          "i",
+          "−i"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "e^(iπ) = −1."
+      },
+      "perche": "È la formula di De Moivre che già conosci, ma scritta come una proprietà delle potenze: gli esponenti si sommano quando moltiplichi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Dalle formule di Eulero per θ e −θ si ricavano <b>cos θ = (e^(iθ) + e^(−iθ)) / 2</b> e <b>sin θ = (e^(iθ) − e^(−iθ)) / (2i)</b>. Mostrano che seno e coseno sono costruiti con esponenziali.",
+      "spiegazioni_alternative": [
+        "Sommando e^(iθ) = cos θ + i sin θ e e^(−iθ) = cos θ − i sin θ i seni si cancellano e resta 2 cos θ. Sottraendole restano i seni: 2i sin θ. Dividendo ottieni le due formule."
+      ],
+      "prova": {
+        "domanda": "e^(iθ) + e^(−iθ) è uguale a…",
+        "opzioni": [
+          "2 cos θ",
+          "2i sin θ",
+          "2",
+          "0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I termini con seno si cancellano."
+      },
+      "perche": "Somma e differenza di e^(iθ) = cos θ + i sin θ e e^(−iθ) = cos θ − i sin θ: i termini con i si cancellano nella somma, quelli reali nella differenza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Modulo di 3e^(iπ/4).",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Il numero davanti.",
+      "spiegazione": "ρ = 3."
+    },
+    {
+      "domanda": "e^(iπ/2) = ?",
+      "opzioni": [
+        "i",
+        "−i",
+        "1",
+        "−1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i",
+      "spiegazione": "cos 90° + i sin 90°."
+    },
+    {
+      "domanda": "(2e^(iπ/3)) · (3e^(iπ/6)) = ?",
+      "opzioni": [
+        "6e^(iπ/2)",
+        "5e^(iπ/2)",
+        "6e^(iπ/6)",
+        "6e^(iπ/18)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "6e^(iπ/2)",
+      "spiegazione": "Moduli moltiplicati, argomenti sommati."
+    },
+    {
+      "domanda": "Argomento di e^(i·2π)?",
+      "opzioni": [
+        "2π, cioè lo stesso punto di 1",
+        "π, cioè il punto −1",
+        "π/2, cioè il punto i",
+        "non esiste per esponente immaginario"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2π, cioè lo stesso punto di 1",
+      "spiegazione": "Un giro completo riporta in 1."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "cc3",
+  "titolo": "Combinazioni",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Scegli 3 amici per una pizza tra 8: non importa in che ordine li scegli, importa chi viene. Le combinazioni contano i gruppi, non le file.",
+    "goals": [
+      "Calcolare C(n, k)",
+      "Capire il legame con le disposizioni",
+      "Usare le simmetrie del coefficiente binomiale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Combinazioni</b> C(n, k): scegli k elementi tra n senza ripetizioni e <b>senza contare l'ordine</b>. Ogni gruppo di k elementi si può ordinare in k! modi, quindi le disposizioni lo contano k! volte: <b>C(n, k) = D(n, k)/k! = n!/(k!(n − k)!)</b>.",
+      "spiegazioni_alternative": [
+        "Con le disposizioni l'ordine conta: AB e BA sono diversi. Con le combinazioni no: formano lo stesso gruppo. Quindi parti dalle disposizioni e dividi per il numero di modi di ordinare lo stesso gruppo (k!). Esempio: scegliere 2 persone su 4: (4·3)/2 = 6."
+      ],
+      "esempio_svolto": [
+        "Quante terne di amici si scelgono da 8?",
+        "C(8, 3) = 8 · 7 · 6 / (3 · 2 · 1) = 336/6 = <b>56</b>."
+      ],
+      "prova": {
+        "domanda": "C(5, 2) = ?",
+        "opzioni": [
+          "10",
+          "20",
+          "5",
+          "25"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5 · 4 / 2 = 10."
+      },
+      "perche": "Dividi per k! per \"dimenticare l'ordine\". Nell'elenco ogni gruppo compare una volta sola.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>coefficiente binomiale</b> C(n, k) si legge \"n su k\". Proprietà utili: <b>C(n, k) = C(n, n − k)</b> (scegliere chi viene è come scegliere chi resta a casa), C(n, 0) = C(n, n) = 1, C(n, 1) = n.",
+      "approfondimento": "La somma di tutti i C(n, k), per k da 0 a n, è 2ⁿ: sono tutti i sottoinsiemi di un insieme di n elementi (ognuno ci può essere o no).",
+      "spiegazioni_alternative": [
+        "Scegliere k persone da invitare equivale a scegliere le n−k da lasciare a casa: per questo C(n, k) = C(n, n−k). Scegliere nessuno o tutti si può fare in un solo modo, scegliere una persona in n modi."
+      ],
+      "esempio_svolto": [
+        "Calcolare C(10, 8)",
+        "C(10, 8) = C(10, 2) = 10 · 9 / 2 = <b>45</b>."
+      ],
+      "prova": {
+        "domanda": "C(9, 7) è uguale a C(9, k) con k = …",
+        "opzioni": [
+          "2",
+          "7",
+          "9",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9 − 7 = 2."
+      },
+      "perche": "Scegliere i k che entrano equivale a scegliere gli n − k che restano fuori: stessa quantità."
+    },
+    {
+      "testo": "Problemi misti: una mano di poker (5 carte su 52) è C(52, 5) = 2 598 960. Con \"almeno uno\" conviene spesso <b>contare il complementare</b>: totale meno i casi che non vanno bene.",
+      "spiegazioni_alternative": [
+        "Quando senti \"almeno\", pensa subito a \"tutti i casi meno nessuno\"."
+      ],
+      "esempio_svolto": [
+        "Da 6 ragazzi e 4 ragazze scegli un comitato di 3. In quanti modi con almeno una ragazza?",
+        "Totale: C(10, 3) = 120.",
+        "Nessuna ragazza (solo ragazzi): C(6, 3) = 20.",
+        "Almeno una ragazza: 120 − 20 = <b>100</b>."
+      ],
+      "prova": {
+        "domanda": "Con 5 maschi e 3 femmine scegli 2 persone. Quante coppie senza femmine?",
+        "opzioni": [
+          "10",
+          "15",
+          "28",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "C(5, 2) = 10."
+      },
+      "perche": "Contare direttamente \"1, 2 o 3 ragazze\" richiede tre calcoli. Il complementare ne richiede due."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "C(6, 2) = ?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.01,
+      "suggerimento": "6 · 5 / 2.",
+      "spiegazione": "15."
+    },
+    {
+      "domanda": "C(7, 7) = ?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "Un solo modo di prenderli tutti.",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "C(10, 3) = ?",
+      "risposta_numerica": 120,
+      "tolleranza": 0.01,
+      "suggerimento": "10 · 9 · 8 / 6.",
+      "spiegazione": "120."
+    },
+    {
+      "domanda": "C(8, 5) è uguale a…",
+      "opzioni": [
+        "C(8, 3)",
+        "C(8, 4)",
+        "C(5, 8)",
+        "C(8, 6)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "C(8, 3)",
+      "spiegazione": "8 − 5 = 3."
+    },
+    {
+      "domanda": "In quanti modi scegli 3 persone da 7 per una commissione senza ruoli?",
+      "risposta_numerica": 35,
+      "tolleranza": 0.01,
+      "suggerimento": "C(7, 3).",
+      "spiegazione": "35."
+    }
+  ]
+}

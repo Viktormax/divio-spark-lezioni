@@ -1,0 +1,125 @@
+{
+  "id": "it52",
+  "titolo": "Il testo espositivo",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Una voce di enciclopedia, un manuale, una pagina di storia: sono testi espositivi. Lo scopo è informare in modo chiaro e ordinato.",
+    "goals": [
+      "Riconoscere la struttura del testo espositivo",
+      "Individuare parole-chiave e connettivi",
+      "Costruire un paragrafo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>testo espositivo</b> informa su un argomento in modo oggettivo, chiaro e ordinato. Ha una <b>struttura</b>: <b>introduzione</b> (presenta il tema), <b>sviluppo</b> (informazioni organizzate), <b>conclusione</b> (sintesi). Usa il presente, la terza persona, un lessico preciso e pochi giudizi personali.",
+      "spiegazioni_alternative": [
+        "Chiediti: di cosa parla (tema)? cosa dice (idee principali)? come finisce (sintesi)?"
+      ],
+      "prova": {
+        "domanda": "Un testo espositivo usa…",
+        "opzioni": [
+          "un linguaggio chiaro e oggettivo",
+          "molte metafore",
+          "solo dialoghi",
+          "la prima persona"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Informa."
+      },
+      "perche": "Chi legge un manuale vuole capire senza fatica: per questo il testo deve avere una struttura visibile."
+    },
+    {
+      "testo": "Un testo si divide in <b>paragrafi</b>: ogni paragrafo sviluppa <b>un'idea principale</b>, di solito espressa da una <b>frase chiave</b> all'inizio, e la sostiene con esempi e dettagli. I <b>connettivi</b> collegano le idee: <b>infatti, inoltre, tuttavia, quindi, per esempio, in conclusione</b>.",
+      "spiegazioni_alternative": [
+        "Metti un titolo di poche parole a ogni paragrafo: se non riesci, ci sono troppe idee."
+      ],
+      "esempio_svolto": [
+        "Collega con un connettivo adatto",
+        "Il Nilo è lungo. ___ ha permesso la nascita di una civiltà.",
+        "<b>Inoltre / Infatti</b> (aggiunge o spiega) oppure <b>Per questo</b> (conseguenza)."
+      ],
+      "prova": {
+        "domanda": "\"Tuttavia\" introduce…",
+        "opzioni": [
+          "un contrasto",
+          "una causa",
+          "un esempio",
+          "una conclusione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Connettivo avversativo."
+      },
+      "perche": "Un paragrafo senza connettivi sembra un elenco di fatti; con i connettivi diventa un ragionamento."
+    },
+    {
+      "testo": "<b>Prendere appunti</b>: leggi, sottolinea le <b>parole-chiave</b>, scrivi uno <b>schema</b> con titoli e sottotitoli. Per fare una <b>mappa concettuale</b>: scrivi il concetto centrale e collega con frecce le idee secondarie, scrivendo sulla freccia la relazione (è, causa, serve a).",
+      "spiegazioni_alternative": [
+        "Regola 5 parole: ogni appunto, al massimo cinque parole chiave. Il resto lo ricostruisci tu."
+      ],
+      "prova": {
+        "domanda": "Una mappa concettuale serve a…",
+        "opzioni": [
+          "vedere le relazioni tra le idee",
+          "copiare il testo",
+          "contare le parole",
+          "correggere l'ortografia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Struttura visiva."
+      },
+      "perche": "Studiare non è ricopiare: è ricostruire il ragionamento con parole proprie."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale connettivo indica una conseguenza?",
+      "opzioni": [
+        "quindi",
+        "tuttavia",
+        "per esempio",
+        "invece"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quindi",
+      "spiegazione": "Introduce un risultato."
+    },
+    {
+      "domanda": "In un paragrafo la frase chiave contiene…",
+      "opzioni": [
+        "l'idea principale",
+        "un esempio",
+        "il titolo",
+        "una citazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'idea principale",
+      "spiegazione": "Anticipa il contenuto."
+    },
+    {
+      "domanda": "Il testo espositivo usa di norma il…",
+      "opzioni": [
+        "presente",
+        "futuro anteriore",
+        "passato remoto sempre",
+        "congiuntivo imperfetto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "presente",
+      "spiegazione": "Presente espositivo."
+    },
+    {
+      "domanda": "Un esempio si introduce con…",
+      "opzioni": [
+        "per esempio",
+        "tuttavia",
+        "dunque",
+        "in conclusione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "per esempio",
+      "spiegazione": "Connettivo esemplificativo."
+    }
+  ]
+}

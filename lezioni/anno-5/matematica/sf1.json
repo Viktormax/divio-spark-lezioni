@@ -1,0 +1,120 @@
+{
+  "id": "sf1",
+  "titolo": "Studio di funzione: dominio, segno, asintoti",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Studiare una funzione vuol dire ricostruirne il grafico senza tracciarlo punto per punto. Si procede sempre nello stesso ordine: prima le informazioni che vengono dalle formule e dai limiti, poi quelle che vengono dalle derivate.",
+    "goals": [
+      "Seguire l'ordine dello studio",
+      "Trovare dominio, simmetrie, intersezioni e segno",
+      "Calcolare i limiti agli estremi e gli asintoti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ordine dello studio</b>: 1) dominio; 2) simmetrie (pari, dispari); 3) intersezioni con gli assi; 4) segno; 5) limiti agli estremi del dominio e asintoti; 6) derivata prima: crescenza e massimi/minimi; 7) derivata seconda: concavità e flessi; 8) grafico.",
+      "spiegazioni_alternative": [
+        "Studiare una funzione è come fare una radiografia: prima dove esiste (dominio), poi dove taglia gli assi e il segno, poi cosa fa agli estremi (limiti, asintoti), poi dove sale e scende (derivata prima), poi come si curva (derivata seconda). Infine metti tutto insieme in un grafico."
+      ],
+      "prova": {
+        "domanda": "Il primo passo dello studio è…",
+        "opzioni": [
+          "il dominio",
+          "la derivata seconda",
+          "il grafico",
+          "i flessi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si studia solo dove la funzione esiste."
+      },
+      "perche": "Ogni passo restringe il campo di possibilità del grafico. Alla fine tutte le informazioni si incastrano."
+    },
+    {
+      "testo": "<b>Esempio</b>: f(x) = x/(x² − 1). Dominio: x ≠ ±1. Simmetria: f(−x) = −f(x): dispari. Intersezione con gli assi: (0, 0). Segno: numeratore x, denominatore (x − 1)(x + 1): positiva per −1 &lt; x &lt; 0 e per x &gt; 1.",
+      "spiegazioni_alternative": [
+        "Per x/(x² − 1): il denominatore si annulla in ±1, quindi il dominio esclude ±1. Cambiando x in −x la funzione cambia segno: è dispari (simmetrica rispetto all'origine). Passa per l'origine. Il segno si legge dalla tabella di x, x − 1 e x + 1."
+      ],
+      "esempio_svolto": [
+        "Segni: x: − per x &lt; 0, + per x &gt; 0. x² − 1: + fuori da [−1, 1], − dentro.",
+        "Prodotto: x &lt; −1: (−)/(+) = −; −1 &lt; x &lt; 0: (−)/(−) = +; 0 &lt; x &lt; 1: (+)/(−) = −; x &gt; 1: +."
+      ],
+      "prova": {
+        "domanda": "f(x) = x/(x² − 1): il segno in 0 &lt; x &lt; 1 è…",
+        "opzioni": [
+          "negativo",
+          "positivo",
+          "nullo",
+          "non definito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Numeratore +, denominatore −."
+      },
+      "perche": "La simmetria dispari ti permette di studiare solo x &gt; 0 e poi riflettere rispetto all'origine."
+    },
+    {
+      "testo": "<b>Limiti e asintoti</b> di f(x) = x/(x² − 1): per x → ±∞ il grado del denominatore è maggiore: f → 0, asintoto orizzontale <b>y = 0</b>. Per x → ±1 il denominatore si annulla: asintoti verticali <b>x = −1</b> e <b>x = 1</b>. Un asintoto obliquo y = mx + q esiste se il grado del numeratore supera di uno quello del denominatore.",
+      "spiegazioni_alternative": [
+        "Per x che va all'infinito il denominatore (grado 2) cresce più del numeratore (grado 1), quindi f tende a 0: asintoto orizzontale y = 0. Vicino a ±1 il denominatore tende a zero, quindi f cresce all'infinito: asintoti verticali. Asintoto obliquo solo se il numeratore ha un grado in più."
+      ],
+      "esempio_svolto": [
+        "f(x) = (x² + 1)/x",
+        "Grado numeratore = grado denominatore + 1: asintoto obliquo.",
+        "m = lim f(x)/x = 1; q = lim (f(x) − x) = lim 1/x = 0.",
+        "Asintoto obliquo: <b>y = x</b>."
+      ],
+      "prova": {
+        "domanda": "f(x) = (2x + 1)/(x − 3) ha un asintoto orizzontale a…",
+        "opzioni": [
+          "y = 2",
+          "y = 3",
+          "y = 0",
+          "y = 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rapporto dei coefficienti: 2/1."
+      },
+      "perche": "Gli asintoti dicono come si comporta il grafico agli estremi: sono lo \"scheletro\" attorno a cui disegnarlo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f(x) = 1/(x² + 1): quanti asintoti verticali?",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "Il denominatore non si annulla mai.",
+      "spiegazione": "0."
+    },
+    {
+      "domanda": "f(x) = x² è…",
+      "opzioni": [
+        "pari",
+        "dispari",
+        "né pari né dispari",
+        "periodica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pari",
+      "spiegazione": "f(−x) = f(x)."
+    },
+    {
+      "domanda": "Asintoto orizzontale di (3x)/(x + 1).",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Per x → ∞.",
+      "spiegazione": "y = 3."
+    },
+    {
+      "domanda": "f(x) = (x² − 1)/x ha asintoto obliquo…",
+      "opzioni": [
+        "y = x",
+        "y = 1",
+        "y = 0",
+        "non ne ha"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = x",
+      "spiegazione": "(x² − 1)/x = x − 1/x."
+    }
+  ]
+}

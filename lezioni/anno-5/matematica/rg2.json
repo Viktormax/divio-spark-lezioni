@@ -1,0 +1,142 @@
+{
+  "id": "rg2",
+  "titolo": "Il coefficiente di correlazione",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "\"Questi due dati vanno insieme\" è una frase vaga. Il coefficiente di correlazione la trasforma in un numero tra −1 e 1, uguale per qualsiasi unità di misura.",
+    "goals": [
+      "Calcolare il coefficiente di correlazione lineare r",
+      "Interpretare il valore di r",
+      "Distinguere correlazione e causalità",
+      "Riconoscere i limiti di r"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>coefficiente di correlazione lineare</b> (di Pearson) è <b>r = Sxy / √(Sxx · Syy)</b>. È la covarianza \"ripulita\" dalle unità di misura, e vale sempre <b>−1 ≤ r ≤ 1</b>. Se r = 1 tutti i punti stanno su una retta crescente; se r = −1, su una retta decrescente; se r = 0 non c'è <b>relazione lineare</b>. Il segno dice la direzione, il valore assoluto la <b>forza</b>: |r| vicino a 1 → relazione lineare forte; intorno a 0,5 → moderata; vicino a 0 → debole. Cambia la dispersione nel simulatore e guarda come si muove r.",
+      "spiegazioni_alternative": [
+        "r vicino a +1: crescente forte. Vicino a −1: decrescente forte. Vicino a 0: nessuna tendenza lineare."
+      ],
+      "esempio_svolto": [
+        "Calcolo di r",
+        "Dati dell'esempio: Sxy = 6, Sxx = 10, Syy = 6. r = 6/√(10·6) = 6/√60 ≈ 6/7,746 ≈ <b>0,77</b>: relazione crescente piuttosto forte."
+      ],
+      "prova": {
+        "domanda": "Un coefficiente r = −0,95 indica…",
+        "opzioni": [
+          "relazione lineare decrescente molto forte",
+          "relazione crescente forte",
+          "nessuna relazione",
+          "un errore di calcolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Segno negativo, valore assoluto vicino a 1."
+      },
+      "perche": "r non dipende dalle unità (cm o metri) né dalla scala: è un numero puro. Per questo permette di confrontare relazioni tra grandezze molto diverse.",
+      "interattivo": true
+    },
+    {
+      "testo": "Alcuni errori frequenti. <b>(1) r ≈ 0 non vuol dire \"nessuna relazione\"</b>, ma nessuna relazione <b>lineare</b>: una parabola ha r vicino a 0. <b>(2) r alto non prova la causa</b>: i consumi di gelato e le scottature solari sono molto correlati perché dipendono entrambi dal caldo (fattore di confondimento); a volte la correlazione è solo un caso (<b>correlazione spuria</b>: il numero di film con Nicolas Cage e gli annegamenti in piscina, negli USA, sono andati su e giù insieme per anni). <b>(3) Un outlier</b> può cambiare r di molto. <b>(4) Pochi dati</b>: con tre punti si trova facilmente r = 0,9 senza che significhi nulla.",
+      "spiegazioni_alternative": [
+        "Per dire \"x causa y\" servono: esperimento controllato, meccanismo plausibile, risultato ripetuto."
+      ],
+      "esempio_svolto": [
+        "Terza causa",
+        "Studenti con più libri in casa hanno voti più alti (r positivo). Causa? Forse c'è una terza variabile: la famiglia, l'istruzione dei genitori, il tempo dedicato allo studio."
+      ],
+      "prova": {
+        "domanda": "Un r quasi nullo significa che…",
+        "opzioni": [
+          "non c'è relazione lineare (ma potrebbe essercene una non lineare)",
+          "le variabili sono indipendenti",
+          "i dati sono sbagliati",
+          "la media è zero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "r misura solo la relazione lineare."
+      },
+      "perche": "La correlazione è un indizio, non una prova. Serve a sospettare un legame; per confermarlo si progettano esperimenti, si cercano meccanismi e si ripete il controllo."
+    },
+    {
+      "testo": "Quanti dati servono, e che cosa si può dire? Con pochi dati r è <b>instabile</b>: un solo punto cambia tutto. Con molti dati diventa affidabile, ma resta valido soltanto per la <b>popolazione</b> da cui si è campionato: la correlazione tra altezza e peso negli adulti non vale per i neonati. Per questo ogni analisi riporta anche <b>quanti dati</b> sono stati usati e <b>da dove</b> vengono. L'indice <b>r² (coefficiente di determinazione)</b> dice quanta parte della variabilità di y è \"spiegata\" da x con un modello lineare: r = 0,77 → r² ≈ 0,60, cioè circa il 60%. Il restante 40% è dovuto ad altro.",
+      "spiegazioni_alternative": [
+        "r² = r × r. Se r = 0,5, r² = 0,25: x spiega solo il 25% di y.",
+        "Più dati e più vari → conclusioni più affidabili."
+      ],
+      "esempio_svolto": [
+        "Variabilità spiegata",
+        "r = 0,9 → r² = 0,81: l'81% della variabilità di y è spiegato da x. r = 0,3 → r² = 0,09: solo il 9%."
+      ],
+      "prova": {
+        "domanda": "Se r = 0,9, quanto vale r²?",
+        "opzioni": [
+          "0,81",
+          "0,9",
+          "0,18",
+          "1,8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,9 · 0,9 = 0,81."
+      },
+      "perche": "r² è più facile da interpretare di r: un 60% di variabilità spiegata dice quanto, in pratica, conosciamo y sapendo x."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che valori può assumere r?",
+      "opzioni": [
+        "Da −1 a 1",
+        "Da 0 a 1",
+        "Da 0 a 100",
+        "Qualsiasi numero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Da −1 a 1",
+      "spiegazione": "−1 ≤ r ≤ 1."
+    },
+    {
+      "domanda": "Con Sxy = 6, Sxx = 10, Syy = 6, il valore di r è circa…",
+      "opzioni": [
+        "0,77",
+        "0,6",
+        "1",
+        "0,1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0,77",
+      "spiegazione": "6/√60 ≈ 0,775."
+    },
+    {
+      "domanda": "r = 0 significa che…",
+      "opzioni": [
+        "non c'è relazione lineare",
+        "non c'è nessuna relazione",
+        "le variabili sono uguali",
+        "i dati sono sbagliati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non c'è relazione lineare",
+      "spiegazione": "Può esistere una relazione non lineare."
+    },
+    {
+      "domanda": "Due grandezze molto correlate: possiamo concludere che una è la causa dell'altra?",
+      "opzioni": [
+        "No: servono altre prove, come esperimenti",
+        "Sì, sempre: la correlazione prova la causa",
+        "Sì, ma solo se r è positivo e alto",
+        "Sì, se i dati sono molti e precisi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No: servono altre prove, come esperimenti",
+      "spiegazione": "Correlazione non è causalità."
+    },
+    {
+      "domanda": "Se r = 0,8, quanto vale r² (come numero decimale)?",
+      "risposta_numerica": 0.64,
+      "tolleranza": 0.005,
+      "suggerimento": "0,8 · 0,8.",
+      "spiegazione": "0,64 → il 64% della variabilità è spiegato."
+    }
+  ]
+}

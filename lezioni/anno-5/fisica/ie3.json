@@ -1,0 +1,125 @@
+{
+  "id": "ie3",
+  "titolo": "Corrente alternata e circuiti RLC",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La presa di casa dà 230 V a 50 Hz: la tensione cambia segno 100 volte al secondo. Condensatori e induttori si comportano in modo diverso con le correnti alternate: ne esce la sintonia delle radio.",
+    "goals": [
+      "Descrivere la tensione alternata e i valori efficaci",
+      "Definire reattanza capacitiva e induttiva",
+      "Calcolare l'impedenza di un RLC serie",
+      "Spiegare la risonanza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>alternatore</b> (spira che ruota in B) produce <b>ε = ε₀·sin(ωt)</b>, con ω = 2πf, ε₀ = N·B·S·ω. I <b>valori efficaci</b> sono quelli che producono lo stesso effetto Joule della corrente continua: <b>V_eff = V₀/√2</b>, <b>i_eff = i₀/√2</b>. In Italia 230 V efficaci a 50 Hz (picco ≈ 325 V). Prova a cambiare frequenza, campo e spire.",
+      "spiegazioni_alternative": [
+        "Efficace = \"equivalente in continua\". 230 V efficaci scaldano come 230 V continui."
+      ],
+      "esempio_svolto": [
+        "Presa a 230 V: picco",
+        "V₀ = 230·√2 = <b>325 V</b>",
+        "Stufa 1150 W: i_eff = 5 A."
+      ],
+      "prova": {
+        "domanda": "230 V sono il valore…",
+        "opzioni": [
+          "efficace",
+          "di picco",
+          "medio",
+          "istantaneo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "V_eff."
+      },
+      "perche": "La potenza istantanea è ∝ sin², che ha media ½. Quindi P media = ½·V₀²/R = V_eff²/R con V_eff = V₀/√2. Gli strumenti indicano sempre i valori efficaci.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Resistenza, condensatore, induttore in AC</b>:\n• <b>R</b>: V e i in fase.\n• <b>C</b>: la corrente <i>anticipa</i> la tensione di 90°; reattanza <b>X_C = 1/(ωC)</b> (diminuisce con f).\n• <b>L</b>: la corrente <i>ritarda</i> di 90°; reattanza <b>X_L = ωL</b> (cresce con f).\nUn condensatore lascia passare le alte frequenze e blocca la continua; un'induttanza fa il contrario. Così si fanno i <b>filtri</b> (crossover degli altoparlanti).",
+      "spiegazioni_alternative": [
+        "C: blocca la corrente continua (X_C → ∞ per f → 0). L: la lascia passare (X_L → 0)."
+      ],
+      "esempio_svolto": [
+        "C = 10 µF a 50 Hz",
+        "X_C = 1/(2π·50·10⁻⁵) ≈ <b>318 Ω</b>",
+        "L = 0,5 H a 50 Hz: X_L = 157 Ω."
+      ],
+      "prova": {
+        "domanda": "La reattanza induttiva con la frequenza…",
+        "opzioni": [
+          "cresce",
+          "cala",
+          "resta",
+          "è nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "X_L = ωL."
+      },
+      "perche": "Nel condensatore la corrente è massima quando la tensione cambia più in fretta (passa per zero): i = C·dV/dt. Nell'induttore la tensione è massima quando la corrente cambia più in fretta: V = L·di/dt."
+    },
+    {
+      "testo": "<b>Circuito RLC in serie</b>: <b>impedenza Z = √(R² + (X_L − X_C)²)</b>, i_eff = V_eff/Z, sfasamento tan φ = (X_L − X_C)/R. Quando <b>X_L = X_C</b> la reattanza totale è nulla: <b>risonanza</b>, a <b>f₀ = 1/(2π√(LC))</b>. Lì Z = R (minimo) e la corrente è massima. Una radio si sintonizza variando C: seleziona la frequenza della stazione. <b>Potenza media</b>: P = V_eff·i_eff·cosφ (fattore di potenza).",
+      "spiegazioni_alternative": [
+        "Risonanza = il circuito \"suona\" alla sua frequenza naturale, come un'altalena spinta al ritmo giusto.",
+        "R piccola = risonanza più acuta (più selettiva)."
+      ],
+      "esempio_svolto": [
+        "L = 1 mH, C = 100 nF",
+        "f₀ = 1/(2π√(10⁻³·10⁻⁷)) = <b>15,9 kHz</b>",
+        "Con R = 10 Ω e V = 5 V: i₀ = 0,5 A."
+      ],
+      "prova": {
+        "domanda": "A risonanza l'impedenza di un RLC serie vale…",
+        "opzioni": [
+          "R",
+          "0",
+          "X_L + X_C",
+          "infinito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "X_L = X_C."
+      },
+      "perche": "In risonanza l'energia passa avanti e indietro tra campo elettrico del condensatore e magnetico dell'induttore (come energia cinetica e potenziale nel pendolo), e il generatore deve compensare solo le perdite in R."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "V₀ = 170 V: V_eff",
+      "risposta_numerica": 120,
+      "tolleranza": 1,
+      "suggerimento": "V₀/√2.",
+      "spiegazione": "120 V."
+    },
+    {
+      "domanda": "C = 2 µF, f = 1000 Hz: X_C (Ω)",
+      "risposta_numerica": 79.6,
+      "tolleranza": 0.5,
+      "suggerimento": "1/(2πfC).",
+      "spiegazione": "79,6 Ω."
+    },
+    {
+      "domanda": "L = 20 mH, f = 500 Hz: X_L (Ω)",
+      "risposta_numerica": 62.8,
+      "tolleranza": 0.5,
+      "suggerimento": "2πfL.",
+      "spiegazione": "62,8 Ω."
+    },
+    {
+      "domanda": "R = 30 Ω, X_L = 70 Ω, X_C = 30 Ω: Z (Ω)",
+      "risposta_numerica": 50,
+      "tolleranza": 0.2,
+      "suggerimento": "√(900+1600).",
+      "spiegazione": "50 Ω."
+    },
+    {
+      "domanda": "L = 10 mH, C = 10 µF: f₀ (Hz)",
+      "risposta_numerica": 503,
+      "tolleranza": 3,
+      "suggerimento": "1/(2π√LC).",
+      "spiegazione": "503 Hz."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "gp3",
+  "titolo": "Teoria cinetica dei gas",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché un gas esercita pressione? Perché milioni di miliardi di molecole urtano le pareti. Da questa immagine segue un risultato notevole: la temperatura è energia cinetica.",
+    "goals": [
+      "Spiegare la pressione con gli urti",
+      "Ricavare p = ⅓·ρ·v²",
+      "Collegare T all'energia cinetica media",
+      "Calcolare la velocità quadratica media"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Modello cinetico</b>: un gas perfetto è fatto da N molecole puntiformi in moto casuale, che si urtano elasticamente tra loro e con le pareti, senza forze a distanza. La pressione è la <b>forza media per unità di area</b> degli urti sulle pareti. Dal calcolo degli impulsi: <b>p·V = ⅓·N·m·v²_qm</b>, dove v_qm è la velocità quadratica media. Combinata con pV = NkT: <b>½·m·v²_qm = (3/2)·k_B·T</b>.",
+      "spiegazioni_alternative": [
+        "Più calde = più veloci: più urti, più forti. Quindi più pressione.",
+        "Non conta la massa nel confronto delle energie: a pari T tutte le molecole hanno la stessa energia cinetica media, ma le più leggere vanno più veloci."
+      ],
+      "esempio_svolto": [
+        "Energia cinetica media a 300 K",
+        "E = 1,5·1,38×10⁻²³·300 ≈ <b>6,2×10⁻²¹ J</b>",
+        "(per ogni molecola, qualunque gas)"
+      ],
+      "prova": {
+        "domanda": "A parità di temperatura, tutte le molecole di gas diversi hanno la stessa…",
+        "opzioni": [
+          "energia cinetica media",
+          "velocità",
+          "massa",
+          "quantità di moto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(3/2)kT."
+      },
+      "perche": "Qui si ottiene un risultato profondo: <b>la temperatura assoluta è proporzionale all'energia cinetica media delle molecole</b>. T non è solo un numero su un termometro: misura l'agitazione molecolare. A 0 K (idealmente) tutto sarebbe fermo."
+    },
+    {
+      "testo": "<b>Velocità quadratica media</b>: <b>v_qm = √(3·k_B·T/m) = √(3·R·T/M)</b> (M massa molare in kg/mol). Per l'azoto N₂ (M = 0,028 kg/mol) a 300 K: v_qm = √(3·8,314·300/0,028) ≈ <b>517 m/s</b>. Per l'idrogeno (M = 0,002) a 300 K: ≈ 1930 m/s. Le molecole leggere vanno più veloci: l'idrogeno e l'elio sfuggono dall'atmosfera terrestre, l'azoto no. Sono velocità comparabili a quella del suono (~340 m/s), ma una molecola urta continuamente le altre e percorre solo traiettorie brevissime: per questo il profumo impiega secondi ad arrivare dall'altra parte della stanza.",
+      "spiegazioni_alternative": [
+        "v_qm cresce come √T: per raddoppiare la velocità bisogna quadruplicare T."
+      ],
+      "esempio_svolto": [
+        "Elio (M = 0,004 kg/mol) a 300 K",
+        "v_qm = √(3·8,314·300/0,004) ≈ <b>1370 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Se T quadruplica, v_qm…",
+        "opzioni": [
+          "raddoppia",
+          "quadruplica",
+          "si dimezza",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "v ∝ √T."
+      },
+      "perche": "La velocità del suono in un gas è dello stesso ordine della velocità molecolare: il suono è propagato dagli urti."
+    },
+    {
+      "testo": "<b>Energia interna di un gas perfetto</b>. La somma delle energie cinetiche delle molecole: per un gas <b>monoatomico</b> <b>U = (3/2)·n·R·T</b> (tre gradi di libertà: x, y, z). Per un gas <b>biatomico</b> a temperatura ambiente <b>U = (5/2)·n·R·T</b> (si aggiungono 2 rotazioni). Per un gas perfetto U dipende <b>solo dalla temperatura</b>: ΔU = n·c_V·ΔT. Questo è fondamentale per il primo principio.",
+      "spiegazioni_alternative": [
+        "Se ΔT = 0 (isoterma), ΔU = 0: l'energia interna di un gas perfetto non cambia, anche se p e V cambiano molto."
+      ],
+      "esempio_svolto": [
+        "2 mol di elio riscaldate di 50 K",
+        "ΔU = 1,5·2·8,314·50 ≈ <b>1247 J</b>"
+      ],
+      "prova": {
+        "domanda": "L'energia interna di un gas perfetto dipende da…",
+        "opzioni": [
+          "solo la temperatura",
+          "solo il volume",
+          "solo la pressione",
+          "p e V"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nessuna interazione."
+      },
+      "perche": "Principio di equipartizione: ogni \"grado di libertà\" ha energia media ½kT. Un gas monoatomico ha 3 gradi (traslazioni), uno biatomico 5 (3 traslazioni + 2 rotazioni)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "k_B = 1,38×10⁻²³, T = 300 K: Eₖ media (×10⁻²¹ J)",
+      "risposta_numerica": 6.2,
+      "tolleranza": 0.1,
+      "suggerimento": "1,5kT.",
+      "spiegazione": "6,2."
+    },
+    {
+      "domanda": "N₂ a 300 K: v_qm (m/s)",
+      "risposta_numerica": 517,
+      "tolleranza": 10,
+      "suggerimento": "√(3RT/M).",
+      "spiegazione": "517."
+    },
+    {
+      "domanda": "1 mol di gas monoatomico a 300 K: U (J)",
+      "risposta_numerica": 3741,
+      "tolleranza": 20,
+      "suggerimento": "1,5RT.",
+      "spiegazione": "3741."
+    },
+    {
+      "domanda": "A parità di T, l'idrogeno rispetto all'azoto ha v_qm…",
+      "opzioni": [
+        "maggiore",
+        "minore",
+        "uguale",
+        "nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "maggiore",
+      "spiegazione": "M minore."
+    },
+    {
+      "domanda": "In un'isoterma di un gas perfetto, ΔU =",
+      "opzioni": [
+        "0",
+        "positiva",
+        "negativa",
+        "pari al lavoro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "Dipende solo da T."
+    }
+  ]
+}

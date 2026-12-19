@@ -1,0 +1,139 @@
+{
+  "id": "df1",
+  "titolo": "Portata ed equazione di continuità",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Metti il pollice davanti a un tubo da giardino: l'acqua esce più forte e arriva più lontano. Non hai aumentato la pressione dell'acqua del rubinetto: hai ristretto il passaggio.",
+    "goals": [
+      "Definire la portata di un fluido",
+      "Usare l'equazione di continuità A₁v₁ = A₂v₂",
+      "Capire perché in una strozzatura la velocità aumenta",
+      "Risolvere problemi con tubi e condotti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>portata</b> Q è il volume di fluido che attraversa una sezione nell'unità di tempo: <b>Q = V/Δt</b>, in m³/s (spesso L/s). Per un tubo di sezione A in cui il fluido scorre con velocità media v: <b>Q = A·v</b>. Esempio: un tubo di sezione 4 cm² (4·10⁻⁴ m²) con v = 2 m/s ha Q = 8·10⁻⁴ m³/s = 0,8 L/s. Per fluidi <b>incomprimibili</b> (liquidi, in buona approssimazione) e in <b>regime stazionario</b> (le grandezze in un punto non cambiano nel tempo) la portata è la stessa in ogni sezione del tubo: ciò che entra, esce. Nel simulatore cambia le sezioni.",
+      "spiegazioni_alternative": [
+        "Portata = quanta acqua passa in un secondo.",
+        "Q = area × velocità. Area in m², velocità in m/s → m³/s."
+      ],
+      "esempio_svolto": [
+        "Calcolare la portata",
+        "Tubo di raggio 1 cm: A = π·0,01² = 3,14·10⁻⁴ m². Con v = 3 m/s: Q = 9,4·10⁻⁴ m³/s ≈ <b>0,94 L/s</b>."
+      ],
+      "prova": {
+        "domanda": "Un tubo di sezione 5·10⁻⁴ m² porta acqua a 2 m/s. Quanto vale la portata?",
+        "opzioni": [
+          "10⁻³ m³/s",
+          "2,5·10⁻⁴ m³/s",
+          "10⁻² m³/s",
+          "4·10³ m³/s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Q = A·v = 5·10⁻⁴·2 = 10⁻³ m³/s."
+      },
+      "perche": "Sulla portata si basano gli impianti idraulici, la circolazione sanguigna e i condotti dell'aria. È la prima grandezza \"di flusso\" della fisica dei fluidi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se la portata è costante, per due sezioni A₁ e A₂ vale l'<b>equazione di continuità</b>: <b>A₁·v₁ = A₂·v₂</b>. Quando la sezione si <b>restringe</b>, la velocità <b>aumenta</b> in proporzione inversa: se la sezione si riduce a un quarto, la velocità diventa quattro volte più grande. Per questo l'acqua di un fiume scorre veloce nelle gole e lenta nei tratti larghi, e per questo il pollice sul tubo del giardino fa uscire un getto veloce. Attenzione: la continuità riguarda la <b>velocità</b>; la pressione è un'altra questione, che affronta Bernoulli.",
+      "spiegazioni_alternative": [
+        "Meno spazio = più velocità. Stessa portata, sezione ¼ → velocità ×4.",
+        "A₁v₁ = A₂v₂: se conosci tre dati, trovi il quarto."
+      ],
+      "esempio_svolto": [
+        "Strozzatura",
+        "Tubo da 20 cm² con v₁ = 1 m/s si restringe a 5 cm². v₂ = 1·20/5 = <b>4 m/s</b>."
+      ],
+      "prova": {
+        "domanda": "Se la sezione di un tubo si dimezza, la velocità del fluido…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta uguale",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A₁v₁ = A₂v₂: meno area, più velocità."
+      },
+      "perche": "La continuità è una forma di <b>conservazione della massa</b>: l'acqua non si crea né sparisce, quindi deve passare più in fretta dove c'è meno spazio."
+    },
+    {
+      "testo": "Applicazioni. <b>Sangue</b>: l'aorta ha sezione di circa 3 cm², ma tutti i capillari insieme hanno una sezione totale di circa 2000 cm². Per questo nei capillari il sangue scorre lentissimo (circa 0,5 mm/s contro i circa 30 cm/s dell'aorta): così ha il tempo di scambiare ossigeno con i tessuti. <b>Fiume</b>: la portata è la stessa a monte e a valle di un ponte; se i piloni riducono la sezione, l'acqua accelera. <b>Impianti</b>: un ugello di un idrante è stretto proprio per ottenere un getto veloce. Se invece ci sono più rami in parallelo, la portata si divide: Q = Q₁ + Q₂.",
+      "spiegazioni_alternative": [
+        "Più rami = sezione totale più grande = velocità minore.",
+        "Sezione totale dei capillari ≫ aorta → sangue lentissimo."
+      ],
+      "esempio_svolto": [
+        "Idrante",
+        "Tubo da 40 cm², v = 1,5 m/s; ugello da 10 cm². v_uscita = 1,5·40/10 = <b>6 m/s</b>."
+      ],
+      "prova": {
+        "domanda": "Nei capillari il sangue scorre lento perché…",
+        "opzioni": [
+          "la sezione totale è molto più grande di quella dell'aorta",
+          "il cuore non spinge abbastanza",
+          "il sangue è più denso",
+          "i capillari sono più lunghi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con Q costante, A grande → v piccola."
+      },
+      "perche": "Dagli ordini di grandezza si capisce come funziona il corpo umano: nei capillari il sangue è lento non per un difetto, ma perché serve a nutrire le cellule."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un tubo di sezione 4 cm² ha v = 2 m/s. Quanto vale la portata in L/s? (1 cm² = 10⁻⁴ m²)",
+      "risposta_numerica": 0.8,
+      "tolleranza": 0.01,
+      "suggerimento": "Q = 4·10⁻⁴·2 m³/s; 1 m³ = 1000 L.",
+      "spiegazione": "8·10⁻⁴ m³/s = 0,8 L/s."
+    },
+    {
+      "domanda": "Un tubo da 20 cm² con v₁ = 1 m/s si restringe a 5 cm². Quanto vale v₂ in m/s?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "A₁v₁ = A₂v₂.",
+      "spiegazione": "v₂ = 20·1/5 = 4 m/s."
+    },
+    {
+      "domanda": "L'equazione di continuità esprime la conservazione…",
+      "opzioni": [
+        "della massa",
+        "dell'energia",
+        "della carica",
+        "della quantità di moto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "della massa",
+      "spiegazione": "La massa di fluido che entra è uguale a quella che esce."
+    },
+    {
+      "domanda": "Se la sezione diventa un terzo, la velocità diventa…",
+      "opzioni": [
+        "il triplo",
+        "un terzo",
+        "uguale",
+        "nove volte"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il triplo",
+      "spiegazione": "A·v = costante."
+    },
+    {
+      "domanda": "Qual è l'unità SI di portata?",
+      "opzioni": [
+        "m³/s",
+        "m/s",
+        "kg/m³",
+        "Pa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "m³/s",
+      "spiegazione": "Volume per unità di tempo."
+    }
+  ]
+}

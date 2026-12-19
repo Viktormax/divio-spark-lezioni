@@ -1,0 +1,318 @@
+{
+  "id": "Z4Imt2",
+  "titolo": "Gestire il tempo e gli errori ricorrenti",
+  "anno": 4,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Hai 75 minuti per 52 domande. Se passi dieci minuti su una sola trasformazione difficile, le dieci domande di Part 7 restano in bianco, e valgono un punto l'una. Una prova si vince anche con i minuti, non solo con la grammatica.",
+    "goals": [
+      "Distribuire il tempo tra le parti",
+      "Costruire il quaderno degli errori",
+      "Riconoscere i propri errori tipici",
+      "Usare il piano di ripasso a 1, 2, 4, 8, 16 giorni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Con 75 minuti e 52 domande hai circa <b>un minuto e mezzo a domanda</b> (75 : 52 ≈ 1,4). Ma le parti non richiedono lo stesso tempo. Una distribuzione indicativa (non ufficiale): Parts 1-3 circa 20 minuti; Part 4 circa 12; Part 5 circa 12; Part 6 circa 10; Part 7 circa 12; gli ultimi minuti per ricontrollare e trascrivere le risposte.",
+      "esempio_svolto": [
+        "Controlla il piano",
+        "20 minuti per Parts 1-3, 12 per Part 4, 12 per Part 5, 10 per Part 6, 12 per Part 7.",
+        "Somma: 20 + 12 + 12 + 10 + 12 = 66.",
+        "Rimangono 75 − 66 = 9 minuti per ricontrollare.",
+        "Se a Part 6 hai più di 10 minuti di ritardo, salta una domanda difficile e torna dopo."
+      ],
+      "prova": {
+        "domanda": "Il piano prevede 66 minuti per le sette parti. Quanti minuti restano per il controllo?",
+        "opzioni": [
+          "6 minuti",
+          "15 minuti",
+          "19 minuti",
+          "9 minuti"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "75 − 66 = 9."
+      },
+      "perche": "Le parti 1-3 hanno domande che o sai o non sai: se perdi tempo, lo perdi male. Il tempo guadagnato lì serve per le parti 5-7, dove devi leggere."
+    },
+    {
+      "testo": "Quattro abitudini che fanno guadagnare punti. 1) <b>Nei cloze</b> leggi prima tutto il testo senza guardare le opzioni. 2) <b>In Part 4</b> non cambiare la parola data e scrivi da due a cinque parole, compresa la parola data. 3) <b>In Part 6 e 7</b> sottolinea le parole chiave prima di leggere. 4) <b>Non lasciare spazi vuoti</b>: le risposte sbagliate non tolgono punti, quindi rispondi sempre.",
+      "esempio_svolto": [
+        "Part 4 passo per passo",
+        "Frase: «I haven't spoken to Anna since June.» Parola data: LAST. Spazio: «The ... to Anna was in June.»",
+        "Il senso: l'ultima volta in cui le ho parlato è stata a giugno.",
+        "Risposta: last time I spoke (4 parole, compresa LAST).",
+        "Controllo: da 2 a 5 parole, parola data invariata, verbo al past simple."
+      ],
+      "prova": {
+        "domanda": "In un esame Cambridge c'è una penalità per le risposte sbagliate?",
+        "opzioni": [
+          "No: conviene rispondere a tutto",
+          "Sì: si toglie mezzo punto",
+          "Sì: si toglie un punto",
+          "Solo in Part 4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non si tolgono punti: lasciare uno spazio vuoto non conviene mai."
+      },
+      "perche": "Le abitudini contano come la grammatica: evitano gli errori di distrazione, che nei punteggi pesano quanto quelli di conoscenza."
+    },
+    {
+      "testo": "Ogni errore è un dato. Nel <b>quaderno degli errori</b> scrivi quattro cose: la frase sbagliata, la frase corretta, la regola in una riga, il tipo di errore. Dopo una settimana guarda i tipi: due o tre coprono di solito la metà degli errori. Sono quelli da ripassare per primi.",
+      "esempio_svolto": [
+        "Registra un errore",
+        "Frase sbagliata: «I am agree with you.»",
+        "Frase corretta: I agree with you.",
+        "Regola: agree è un verbo, non si usa con be.",
+        "Tipo: grammatica. Dopo tre errori dello stesso tipo, ripassa la regola."
+      ],
+      "prova": {
+        "domanda": "Hai scritto «I made a photo of the castle». Di che tipo è l'errore?",
+        "opzioni": [
+          "Distrazione: hai saltato una parola",
+          "Lessico: si dice take a photo",
+          "Ortografia: photo si scrive con f",
+          "Grammatica: manca l'articolo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È un errore di collocazione: si dice take a photo."
+      },
+      "perche": "Un quaderno serve se lo riguardi. L'app lo fa per te: gli esercizi che sbagli (sotto il 60%) tornano nel quaderno degli errori con il ripasso a 1, 2, 4, 8, 16 giorni.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il ripasso a intervalli funziona perché richiami le cose quando stai per dimenticarle. Nell'app, se sbagli un esercizio, il primo ripasso è il <b>giorno dopo</b>. Se lo risolvi bene, il successivo arriva dopo <b>2 giorni</b>, poi <b>4</b>, <b>8</b>, <b>16</b>. Gli intervalli raddoppiano a ogni ripasso riuscito; un nuovo errore riparte da 1 giorno.",
+      "esempio_svolto": [
+        "Conta i giorni",
+        "Oggi sbagli un esercizio (giorno 0).",
+        "Primo ripasso: giorno 1. Se lo risolvi, il prossimo dopo 2 giorni: giorno 3.",
+        "Poi 4 giorni dopo: giorno 7. Poi 8 giorni dopo: giorno 15.",
+        "Ultimo, dopo 16 giorni: giorno 31."
+      ],
+      "prova": {
+        "domanda": "Se sbagli un esercizio oggi, quando torna nel ripasso la prima volta?",
+        "opzioni": [
+          "Dopo 16 giorni",
+          "Il giorno dopo",
+          "Dopo 4 giorni",
+          "Dopo 8 giorni"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il primo intervallo è di 1 giorno."
+      },
+      "perche": "Pochi minuti a distanza di giorni valgono più di un'ora la sera prima. Per questo ogni sessione deve toccare un solo tipo di errore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "75 minuti per 52 domande: quanto tempo medio per domanda?",
+      "opzioni": [
+        "Circa 2,5 minuti",
+        "Circa 0,7 minuti",
+        "Circa 3 minuti",
+        "Circa 1,4 minuti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Circa 1,4 minuti",
+      "spiegazione": "75 : 52 ≈ 1,44."
+    },
+    {
+      "domanda": "Quale consiglio vale per Part 4?",
+      "opzioni": [
+        "Usa da due a cinque parole, compresa la parola data",
+        "Cambia la parola data se non ti serve",
+        "Scrivi una frase molto lunga e dettagliata",
+        "Lascia lo spazio vuoto se non sei sicuro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Usa da due a cinque parole, compresa la parola data",
+      "spiegazione": "La parola data non si cambia e lo spazio ha da due a cinque parole."
+    },
+    {
+      "domanda": "Che cosa si scrive nel quaderno degli errori?",
+      "opzioni": [
+        "Solo la regola copiata dal libro intera",
+        "Frase sbagliata, corretta, regola e tipo",
+        "Solo la frase sbagliata e la data di oggi",
+        "Solo il voto e il nome dell'esercizio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Frase sbagliata, corretta, regola e tipo",
+      "spiegazione": "Le quattro voci permettono di riconoscere gli errori ricorrenti."
+    },
+    {
+      "domanda": "Un errore come «much people» di che tipo è?",
+      "opzioni": [
+        "Grammatica: people è numerabile",
+        "Ortografia: manca una lettera",
+        "Lessico: parola che non esiste",
+        "Distrazione: parola saltata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Grammatica: people è numerabile",
+      "spiegazione": "Con people si usa many, non much."
+    },
+    {
+      "domanda": "Dopo 20 minuti su Parts 1-3 e 12 su Part 4, quanto tempo hai usato?",
+      "opzioni": [
+        "36 minuti",
+        "28 minuti",
+        "32 minuti",
+        "30 minuti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "32 minuti",
+      "spiegazione": "20 + 12 = 32."
+    },
+    {
+      "domanda": "Se sbagli un esercizio, quando torna la prima volta nel ripasso?",
+      "opzioni": [
+        "Dopo 8 giorni",
+        "Dopo 16 giorni",
+        "Mai",
+        "Il giorno dopo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il giorno dopo",
+      "spiegazione": "Il primo ripasso è dopo 1 giorno."
+    },
+    {
+      "domanda": "Quanti punti può dare al massimo ogni domanda di Part 4?",
+      "opzioni": [
+        "1",
+        "3",
+        "5",
+        "2"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "2",
+      "spiegazione": "Fino a 2 punti per domanda."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen4a-Z4Imt2-a",
+      "type": "problema",
+      "lez": "Z4Imt2",
+      "liv": "medio",
+      "titolo": "Il tempo di Reading and Use of English",
+      "q": "Hai 75 minuti. Piano: Parts 1-3 in 20 minuti, Part 4 in 12, Part 5 in 12, Part 6 in 10, Part 7 in 12.",
+      "dati": [
+        "Totale: 75 minuti",
+        "Domande: 52"
+      ],
+      "min": 5,
+      "parti": [
+        {
+          "kind": "num",
+          "q": "Quanti minuti restano per il controllo?",
+          "sol": {
+            "v": 9,
+            "u": "min"
+          },
+          "hint": [
+            "Somma i minuti del piano e sottrai da 75."
+          ],
+          "svolto": [
+            "20 + 12 + 12 + 10 + 12 = 66; 75 − 66 = 9 minuti."
+          ]
+        },
+        {
+          "kind": "num",
+          "q": "Quanti minuti hai in media per domanda (75 : 52)? Arrotonda a un decimale.",
+          "sol": {
+            "v": 1.4,
+            "u": "min",
+            "tol": 0.06
+          },
+          "svolto": [
+            "75 : 52 ≈ 1,44 minuti."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se sbagli un esercizio oggi, quando torna la prima volta nel ripasso?",
+          "o": [
+            "Il giorno dopo",
+            "Dopo 4 giorni",
+            "Dopo 8 giorni",
+            "Dopo 16 giorni"
+          ],
+          "a": 0,
+          "svolto": [
+            "Il primo intervallo è di 1 giorno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esen4a-Z4Imt2-ap",
+      "type": "aperta",
+      "lez": "Z4Imt2",
+      "liv": "medio",
+      "titolo": "Il mio quaderno degli errori",
+      "q": "Descrivi come userai il quaderno degli errori nelle prossime due settimane.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa scriverai per ogni errore?",
+        "Quando lo riguarderai?"
+      ],
+      "modello": "Per ogni errore scriverò la frase sbagliata, la frase corretta, la regola in una riga e il tipo di errore. Ogni sera dedicherò dieci minuti al quaderno e il sabato conterò i tipi di errore. Poi ripasserò per primo il tipo più frequente, con il ripasso dopo uno, due e quattro giorni.",
+      "concetti": [
+        {
+          "k": "qua",
+          "nome": "Quaderno e errori",
+          "sin": [
+            "quaderno",
+            "errori",
+            "errore"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "reg",
+          "nome": "Regola",
+          "sin": [
+            "regola"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "tip",
+          "nome": "Tipo di errore",
+          "sin": [
+            "tipo",
+            "tipi",
+            "categoria"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "rip",
+          "nome": "Ripasso nel tempo",
+          "sin": [
+            "ripasso",
+            "ripasserò",
+            "riguard",
+            "rivedr"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "gio",
+          "nome": "Giorni o settimane",
+          "sin": [
+            "giorni",
+            "giorno",
+            "settimana",
+            "sera"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

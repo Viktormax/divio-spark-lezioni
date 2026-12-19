@@ -1,0 +1,468 @@
+{
+  "id": "Z5ch17",
+  "titolo": "Energia, ATP e coenzimi",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nel corpo umano c'è, in ogni istante, pochissimo ATP. Eppure in un giorno se ne consuma e se ne rigenera una massa di decine di chili. Come si spiega? L'ATP non è una riserva: è una moneta che passa di mano in continuazione.",
+    "goals": [
+      "Distinguere catabolismo e anabolismo e usare il segno di ΔG",
+      "Spiegare l'accoppiamento di reazioni con l'ATP e calcolare ΔG totale",
+      "Descrivere NAD⁺ e FAD come trasportatori di elettroni",
+      "Stimare il ricambio quotidiano di ATP e l'energia ceduta all'ossigeno"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>metabolismo</b> è l'insieme delle reazioni della cellula. <b>Catabolismo</b>: demolisce molecole grandi in piccole, libera energia (ossidazione). <b>Anabolismo</b>: costruisce molecole grandi e richiede energia. Gli <b>autotrofi</b> (piante) usano la luce, gli <b>eterotrofi</b> usano molecole organiche.<br>Una reazione avviene spontaneamente se la <b>variazione di energia libera</b> è negativa: <b>ΔG &lt; 0</b> (esoergonica). Se ΔG &gt; 0 (endoergonica) serve energia dall'esterno. In biochimica si usa <b>ΔG°′</b>, riferito a pH 7 e alle condizioni standard.",
+      "esempio_svolto": [
+        "Classifica: (a) idrolisi dell'amido, (b) sintesi delle proteine, (c) respirazione cellulare, (d) fotosintesi.",
+        "(a) Rompe molecole grandi, libera energia: <b>catabolica</b>.",
+        "(b) Unisce amminoacidi, consuma energia: <b>anabolica</b>.",
+        "(c) Ossida il glucosio: <b>catabolica</b>.",
+        "(d) Costruisce zuccheri dalla CO₂: <b>anabolica</b> (energia dalla luce)."
+      ],
+      "prova": {
+        "domanda": "Una reazione ha ΔG = −20 kJ/mol. Che cosa significa?",
+        "opzioni": [
+          "Richiede energia (endoergonica)",
+          "È spontanea (esoergonica)",
+          "Non avviene mai in natura",
+          "È già in equilibrio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ΔG negativo: la reazione procede da sola nel verso scritto."
+      },
+      "perche": "Catabolismo e anabolismo sono collegati: l'energia liberata dall'uno finanzia l'altro, tramite l'ATP."
+    },
+    {
+      "testo": "<b>ATP</b> = adenina + ribosio + tre fosfati. L'idrolisi: <b>ATP + H₂O → ADP + Pᵢ</b>, con <b>ΔG°′ ≈ −30,5 kJ/mol</b>. È molto esoergonica per la repulsione tra le cariche negative dei fosfati vicini e per la stabilità dei prodotti. Una reazione sfavorita (ΔG &gt; 0) può procedere se è <b>accoppiata</b> all'idrolisi dell'ATP: i ΔG si sommano.<br>Esempio: glucosio + Pᵢ → glucosio-6-fosfato, ΔG°′ = +13,8 kJ/mol; con l'idrolisi di ATP la reazione complessiva è esoergonica.",
+      "spiegazioni_alternative": [
+        "Come un'auto in salita che può salire se è trainata da un'altra che scende in discesa, e il bilancio complessivo è in discesa."
+      ],
+      "esempio_svolto": [
+        "Calcola il ΔG°′ della reazione accoppiata: glucosio + ATP → glucosio-6-fosfato + ADP.",
+        "Fosforilazione: +13,8 kJ/mol.",
+        "Idrolisi ATP: −30,5 kJ/mol.",
+        "Somma: 13,8 + (−30,5) = <b>−16,7 kJ/mol</b>.",
+        "Il totale è negativo: la fosforilazione del glucosio avviene."
+      ],
+      "prova": {
+        "domanda": "Se una reazione ha ΔG°′ = +20 kJ/mol e viene accoppiata all'idrolisi di ATP (−30,5), il ΔG totale è:",
+        "opzioni": [
+          "+50,5 kJ/mol",
+          "−50,5 kJ/mol",
+          "+10,5 kJ/mol",
+          "−10,5 kJ/mol"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "20 − 30,5 = −10,5: la reazione accoppiata è spontanea."
+      },
+      "perche": "I ΔG sono additivi: un passaggio sfavorito si può «pagare» con una reazione molto favorita."
+    },
+    {
+      "testo": "<b>Quanto ATP usiamo?</b> L'ATP non si accumula: si usa e si rigenera di continuo (ADP + Pᵢ → ATP nei mitocondri). Si può stimare il ricambio. Una persona consuma circa 2000 kcal al giorno (1 kcal = 4,184 kJ). Supponiamo che circa il 40% dell'energia degli alimenti venga conservata come ATP, e usiamo la massa molare dell'ATP, 507 g/mol.",
+      "esempio_svolto": [
+        "Stima la massa di ATP rigenerata in un giorno.",
+        "Energia: 2000 · 4,184 = 8368 kJ.",
+        "Conservata come ATP (40%): 0,40 · 8368 = 3347 kJ.",
+        "Moli di ATP (30,5 kJ/mol): 3347 / 30,5 = 110 mol.",
+        "Massa: 110 · 507 g/mol ≈ <b>56 kg</b>, cioè quasi il peso corporeo."
+      ],
+      "prova": {
+        "domanda": "Perché l'ATP si definisce «moneta energetica» e non «riserva»?",
+        "opzioni": [
+          "Si conserva a lungo nel tessuto adiposo",
+          "Si scioglie solo nei lipidi del corpo",
+          "Si consuma e si rigenera di continuo",
+          "Fornisce energia solo ai muscoli"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La quantità presente è piccola, ma il ricambio è enorme."
+      },
+      "perche": "La stima dipende dalle ipotesi (il 40%): conta l'ordine di grandezza. Il corpo contiene solo decine di grammi di ATP: ogni molecola è rigenerata più di mille volte al giorno."
+    },
+    {
+      "testo": "<b>Coenzimi redox.</b> Il catabolismo è una serie di <b>ossidazioni</b>: gli elettroni passano dalle molecole organiche a trasportatori. <b>NAD⁺</b> (dalla niacina, vitamina B₃) accetta due elettroni e un H⁺: <b>NAD⁺ + 2e⁻ + H⁺ ⇌ NADH</b>. <b>FAD</b> (dalla riboflavina, B₂) diventa <b>FADH₂</b>. NADH e FADH₂ portano gli elettroni alla catena respiratoria, che li cede all'ossigeno. Il potenziale redox standard (pH 7) è E°′ = −0,32 V per NAD⁺/NADH e +0,82 V per O₂/H₂O.",
+      "esempio_svolto": [
+        "Calcola l'energia liberata quando 1 mol di NADH cede due elettroni all'ossigeno. (ΔG = −n·F·ΔE; F = 96,485 kJ/(V·mol))",
+        "ΔE = 0,82 − (−0,32) = 1,14 V.",
+        "n = 2 elettroni.",
+        "ΔG°′ = −2 · 96,485 · 1,14 = <b>−220 kJ/mol</b>.",
+        "Il confronto con l'ATP (30,5 kJ/mol): l'energia di 1 NADH basta per diverse molecole di ATP."
+      ],
+      "prova": {
+        "domanda": "Che cosa accade al NAD⁺ quando ossida un substrato?",
+        "opzioni": [
+          "Si riduce a NADH",
+          "Si ossida a NAD²⁺",
+          "Perde un gruppo fosfato",
+          "Si trasforma in ATP"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Accetta gli elettroni sottratti al substrato e diventa NADH."
+      },
+      "perche": "Una pila e la catena respiratoria funzionano allo stesso modo: una differenza di potenziale fa scorrere gli elettroni e libera energia."
+    },
+    {
+      "testo": "<b>Mappa del catabolismo</b>, in tre stadi.<br>1. <b>Digestione</b>: polimeri → monomeri (zuccheri, acidi grassi, amminoacidi).<br>2. <b>Conversione</b> in un intermedio comune, l'<b>acetil-CoA</b>: glicolisi (citoplasma) per gli zuccheri, β-ossidazione per i grassi.<br>3. <b>Ossidazione completa</b>: ciclo di Krebs e fosforilazione ossidativa (mitocondri), con produzione di CO₂, H₂O e la maggior parte dell'ATP.<br>Le prossime lezioni percorrono questi stadi e la fotosintesi.",
+      "esempio_svolto": [
+        "Metti in ordine: ciclo di Krebs, digestione dell'amido, glicolisi, catena respiratoria.",
+        "Digestione: l'amido diventa glucosio.",
+        "Glicolisi: glucosio → piruvato (citoplasma).",
+        "Ciclo di Krebs: ossida l'acetil-CoA.",
+        "Catena respiratoria: gli elettroni arrivano all'ossigeno e si produce ATP."
+      ],
+      "prova": {
+        "domanda": "In quale compartimento cellulare avviene la glicolisi?",
+        "opzioni": [
+          "Matrice mitocondriale",
+          "Nucleo",
+          "Membrana mitocondriale interna",
+          "Citoplasma"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La glicolisi è citoplasmatica e non richiede ossigeno."
+      },
+      "perche": "Vie diverse (zuccheri, grassi, amminoacidi) convergono su acetil-CoA e sul ciclo di Krebs: un solo «imbuto» finale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale ΔG°′ se si somma una reazione a +13,8 kJ/mol e l'idrolisi di ATP a −30,5 kJ/mol?",
+      "risposta_numerica": -16.7,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma algebrica.",
+      "spiegazione": "13,8 − 30,5 = −16,7 kJ/mol."
+    },
+    {
+      "domanda": "Quanti kJ sono 2000 kcal? (1 kcal = 4,184 kJ). Arrotonda all'intero.",
+      "risposta_numerica": 8368,
+      "tolleranza": 2,
+      "suggerimento": "2000 · 4,184.",
+      "spiegazione": "2000 · 4,184 = 8368 kJ."
+    },
+    {
+      "domanda": "Qual è la massa molare dell'ATP C₁₀H₁₆N₅O₁₃P₃ (C 12, H 1, N 14, O 16, P 31), in g/mol?",
+      "risposta_numerica": 507,
+      "tolleranza": 0.5,
+      "suggerimento": "120 + 16 + 70 + 208 + 93.",
+      "spiegazione": "120 + 16 + 70 + 208 + 93 = 507 g/mol."
+    },
+    {
+      "domanda": "Quale vitamina è precursore del NAD⁺?",
+      "opzioni": [
+        "Riboflavina (B₂)",
+        "Niacina (B₃)",
+        "Vitamina C",
+        "Vitamina D"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Niacina (B₃)",
+      "spiegazione": "La riboflavina dà FAD; la niacina dà NAD⁺."
+    },
+    {
+      "domanda": "Quale processo è anabolico?",
+      "opzioni": [
+        "Glicolisi",
+        "Sintesi proteica",
+        "Digestione dell'amido",
+        "Respirazione cellulare"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Sintesi proteica",
+      "spiegazione": "Costruisce molecole grandi e consuma ATP."
+    },
+    {
+      "domanda": "Se 1 mol di ATP idrolizzata libera 30,5 kJ, quanti kJ si liberano da 4 mol di ATP idrolizzate?",
+      "risposta_numerica": 122,
+      "tolleranza": 0.5,
+      "suggerimento": "4 · 30,5.",
+      "spiegazione": "4 · 30,5 = 122 kJ."
+    },
+    {
+      "domanda": "Quale accettore finale di elettroni usa la respirazione aerobia?",
+      "opzioni": [
+        "Glucosio",
+        "NAD⁺",
+        "Anidride carbonica",
+        "Ossigeno"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ossigeno",
+      "spiegazione": "L'O₂ è ridotto ad acqua."
+    },
+    {
+      "domanda": "Una reazione con ΔG > 0 è detta:",
+      "opzioni": [
+        "Endoergonica",
+        "Esoergonica",
+        "Catabolica",
+        "Spontanea"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Endoergonica",
+      "spiegazione": "Richiede energia: endoergonica."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-17-b",
+      "type": "problema",
+      "lez": "Z5ch17",
+      "liv": "base",
+      "titolo": "Accoppiare le reazioni",
+      "min": 5,
+      "q": "Una reazione sfavorita può essere accoppiata all'idrolisi di ATP (ΔG°′ = −30,5 kJ/mol). I ΔG si sommano.",
+      "parti": [
+        {
+          "q": "Glucosio + ATP → glucosio-6-fosfato + ADP: la fosforilazione vale +13,8 kJ/mol. Quanto vale il ΔG°′ totale?",
+          "sol": {
+            "v": -16.7,
+            "u": "kJ/mol",
+            "tol": 0.1
+          },
+          "hint": [
+            "13,8 + (−30,5)."
+          ],
+          "errs": [
+            {
+              "v": 44.3,
+              "msg": "Hai sommato i moduli: l'idrolisi dell'ATP ha segno negativo."
+            }
+          ],
+          "svolto": [
+            "13,8 − 30,5 = −16,7 kJ/mol: la reazione accoppiata è spontanea."
+          ]
+        },
+        {
+          "q": "Una reazione ha ΔG°′ = +20 kJ/mol. Quanto vale il ΔG°′ se è accoppiata a una idrolisi di ATP?",
+          "sol": {
+            "v": -10.5,
+            "u": "kJ/mol",
+            "tol": 0.1
+          },
+          "svolto": [
+            "20 − 30,5 = −10,5 kJ/mol."
+          ]
+        },
+        {
+          "q": "Una reazione con ΔG°′ = −16,7 kJ/mol è esoergonica o endoergonica?",
+          "kind": "scelta",
+          "o": [
+            "Endoergonica",
+            "In equilibrio",
+            "Impossibile",
+            "Esoergonica"
+          ],
+          "a": 3,
+          "hint": [
+            "Il segno negativo indica energia liberata."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-17-m",
+      "type": "problema",
+      "lez": "Z5ch17",
+      "liv": "medio",
+      "titolo": "Quanto ATP in un giorno?",
+      "min": 8,
+      "q": "Una persona consuma 2000 kcal al giorno. Assumi che il 40% dell'energia sia conservato come ATP, con 30,5 kJ/mol. M(ATP) = 507 g/mol; 1 kcal = 4,184 kJ.",
+      "parti": [
+        {
+          "q": "Quanti kJ sono 2000 kcal?",
+          "sol": {
+            "v": 8368,
+            "u": "kJ",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "2000 · 4,184 = 8368 kJ."
+          ]
+        },
+        {
+          "q": "Quanti kJ sono conservati come ATP?",
+          "sol": {
+            "v": 3347,
+            "u": "kJ",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "0,40 · 8368 = 3347 kJ."
+          ]
+        },
+        {
+          "q": "Quante moli di ATP sono state rigenerate?",
+          "sol": {
+            "v": 110,
+            "u": "mol",
+            "tolRel": 0.02
+          },
+          "svolto": [
+            "3347 / 30,5 = 109,7 mol."
+          ]
+        },
+        {
+          "q": "Quanti kg di ATP corrispondono?",
+          "sol": {
+            "v": 55.6,
+            "tolRel": 0.02
+          },
+          "hint": [
+            "110 mol · 507 g/mol, poi dividi per 1000."
+          ],
+          "errs": [
+            {
+              "v": 55600,
+              "msg": "È il valore in grammi: la domanda chiede i kg."
+            }
+          ],
+          "svolto": [
+            "109,7 · 507 = 55 600 g = 55,6 kg: nel corpo ce ne sono solo circa 50 g, quindi ogni molecola è riciclata più di mille volte al giorno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-17-v",
+      "type": "problema",
+      "lez": "Z5ch17",
+      "liv": "verifica",
+      "titolo": "Dal NADH all'ossigeno",
+      "min": 9,
+      "q": "Il NADH cede due elettroni all'ossigeno. ΔG = −n·F·ΔE, con F = 96,485 kJ/(V·mol), E°′(O₂/H₂O) = +0,82 V, E°′(NAD⁺/NADH) = −0,32 V.",
+      "parti": [
+        {
+          "q": "Quanto vale ΔE in volt?",
+          "sol": {
+            "v": 1.14,
+            "u": "V",
+            "tol": 0.01
+          },
+          "svolto": [
+            "0,82 − (−0,32) = 1,14 V."
+          ]
+        },
+        {
+          "q": "Quanto vale ΔG°′ per mole di NADH, in kJ/mol (con segno)?",
+          "sol": {
+            "v": -220,
+            "u": "kJ/mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "−2 · 96,485 · 1,14."
+          ],
+          "errs": [
+            {
+              "v": 220,
+              "msg": "Il segno è negativo: la reazione libera energia."
+            }
+          ],
+          "svolto": [
+            "−2 · 96,485 · 1,14 = −220 kJ/mol."
+          ]
+        },
+        {
+          "q": "Un NADH rende 2,5 ATP. Quanti kJ sono conservati?",
+          "sol": {
+            "v": 76.3,
+            "u": "kJ/mol",
+            "tol": 0.5
+          },
+          "svolto": [
+            "2,5 · 30,5 = 76,3 kJ."
+          ]
+        },
+        {
+          "q": "Qual è l'efficienza in percentuale (intera)?",
+          "sol": {
+            "v": 35,
+            "tol": 1
+          },
+          "svolto": [
+            "76,3 / 220 = 0,347, circa il 35%. Il resto diventa calore, che mantiene la temperatura del corpo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-17-c",
+      "type": "completa",
+      "lez": "Z5ch17",
+      "liv": "base",
+      "titolo": "Catabolismo e anabolismo",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Il catabolismo {{s:*demolisce molecole e libera energia|costruisce molecole e richiede energia}}.",
+        "L'anabolismo {{s:demolisce molecole e libera energia|*costruisce molecole e richiede energia}}.",
+        "L'ATP libera energia quando perde un gruppo {{t:fosfato}}.",
+        "Il trasportatore di elettroni che si riduce a NADH è il {{t:NAD⁺}}."
+      ]
+    },
+    {
+      "id": "esz5ch-17-ap",
+      "type": "aperta",
+      "lez": "Z5ch17",
+      "liv": "medio",
+      "titolo": "Perché serve l'ATP",
+      "q": "Spiega perché la cellula usa l'ATP come «moneta energetica» invece di usare direttamente l'energia del glucosio.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Quanta energia libera un'idrolisi di ATP, rispetto alla combustione del glucosio?",
+        "Che cosa significa accoppiare due reazioni?"
+      ],
+      "modello": "La combustione di una mole di glucosio libera circa 2800 kJ, troppo in una volta sola: una reazione cellulare ne richiede poche decine. L'ATP libera circa 30 kJ per mole quando si idrolizza ad ADP e fosfato, una quantità adatta alle singole reazioni. Si accoppia una reazione sfavorita a questa idrolisi: i ΔG si sommano e il totale diventa negativo, quindi la reazione procede. L'ATP è poi rigenerato con l'energia dei nutrienti, in un ciclo continuo.",
+      "concetti": [
+        {
+          "k": "atp",
+          "nome": "ATP si idrolizza, libera circa 30 kJ/mol",
+          "sin": [
+            "30",
+            "idrolisi",
+            "idrolizza"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "acc",
+          "nome": "Accoppiamento: i ΔG si sommano",
+          "sin": [
+            "accopp",
+            "somma",
+            "sommano"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "gluc",
+          "nome": "Il glucosio libera troppa energia in una volta",
+          "sin": [
+            "2800",
+            "troppa",
+            "troppo",
+            "molta energia"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cic",
+          "nome": "ATP rigenerato",
+          "sin": [
+            "rigener",
+            "ricicl",
+            "ciclo"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

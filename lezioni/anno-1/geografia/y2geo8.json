@@ -1,0 +1,155 @@
+{
+  "id": "y2geo8",
+  "titolo": "Leggere carte tematiche e grafici senza farsi ingannare",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Lo stesso dato può sembrare un disastro o una cosa da poco, a seconda di come è disegnato il grafico. Questa lezione serve a leggere tabelle, carte e grafici con spirito critico, un'abilità che serve in ogni materia.",
+    "goals": [
+      "Scegliere il tipo di carta o grafico adatto ai dati",
+      "Distinguere valori assoluti e valori relativi (densità, percentuali)",
+      "Riconoscere un asse troncato e valutare l'effetto",
+      "Distinguere punti percentuali e variazioni percentuali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Carte tematiche</b>: rappresentano un fenomeno (popolazione, clima, reddito). <b>Coropletiche</b>: colorano le aree in base a un valore (di solito un <b>rapporto</b> come densità o percentuale, non un valore assoluto). <b>A simboli proporzionali</b>: cerchi o figure di dimensione proporzionale al valore (adatte ai valori <b>assoluti</b>, come la popolazione di una città). <b>A punti</b>: ogni punto rappresenta una quantità. <b>Isarithmiche</b>: linee che uniscono punti con lo stesso valore (curve di livello, isoterme, isobare). Regola: i rapporti (densità, %) si rappresentano con i colori; i valori assoluti con simboli proporzionali.",
+      "approfondimento": "Casi limite. Anche la scelta delle classi (intervalli) e dei colori cambia l'impressione: con classi diverse la stessa carta sembra più o meno «allarmante». Le proiezioni cartografiche deformano le aree (Mercatore ingrandisce le alte latitudini), perciò confrontare superfici su una carta non adatta è un errore. Errore tipico: leggere come «più persone» un colore più scuro in una carta di densità: indica più persone per km², non più persone in totale.",
+      "spiegazioni_alternative": [
+        "Rapporto → colori (coropletica). Quantità → simboli proporzionali. Punti con la stessa quota → isarithmica.",
+        "Controlla sempre la legenda: unità, classi e anno."
+      ],
+      "esempio_svolto": [
+        "Scegli e calcola",
+        "Compito: mostrare quanti abitanti ha ogni capoluogo, e quanto è densa la popolazione di ogni regione.",
+        "Abitanti dei capoluoghi → quantità assoluta → simboli proporzionali.",
+        "Densità delle regioni → rapporto → carta coropletica.",
+        "Densità = abitanti / km²: ad esempio 4 milioni / 20.000 km² = 200 ab/km²."
+      ],
+      "prova": {
+        "domanda": "Per rappresentare la densità di popolazione di ogni regione conviene…",
+        "opzioni": [
+          "una carta a simboli proporzionali",
+          "una isoipsa",
+          "una carta coropletica",
+          "una carta a punti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La densità è un rapporto: si rappresenta con colori diversi per classi."
+      },
+      "perche": "Una carta con la scelta sbagliata distorce il messaggio. Se colori i paesi in base al numero assoluto di abitanti, un paese grande ma poco popolato può sembrare più importante di uno piccolo ma densissimo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Valori assoluti e relativi</b>. Il paese A ha 60 milioni di abitanti su 300.000 km²; il paese B ha 80 milioni su 1.600.000 km². B ha più abitanti in assoluto, ma A è più <b>denso</b>: 60.000.000 / 300.000 = 200 ab/km²; 80.000.000 / 1.600.000 = 50 ab/km². Stesso discorso per le percentuali: se la disoccupazione passa dal 6 % al 9 %, aumenta di <b>3 punti percentuali</b> ma del <b>50 %</b> in termini relativi (3 / 6). Confondere i due modi porta a titoli ingannevoli.",
+      "approfondimento": "Casi limite. Una variazione relativa può essere grande anche se il numero assoluto è piccolo (da 2 a 4 casi: +100 %). Una diminuzione del 50 % seguita da un aumento del 50 % non riporta al valore iniziale: da 100 si va a 50 e poi a 75. Errore tipico: sommare variazioni percentuali successive; vanno composte (moltiplicazione dei fattori).",
+      "spiegazioni_alternative": [
+        "Punti percentuali = differenza semplice tra percentuali.",
+        "Variazione relativa % = (nuovo − vecchio) ÷ vecchio × 100."
+      ],
+      "esempio_svolto": [
+        "Calcola le due variazioni",
+        "Dati: la quota di energia rinnovabile passa dal 20 % al 25 %.",
+        "In punti percentuali: 25 − 20 = +5 punti.",
+        "In variazione relativa: 5 / 20 = 0,25 = +25 %.",
+        "Due modi corretti di dire la stessa cosa: l'importante è dire quale."
+      ],
+      "prova": {
+        "domanda": "La quota di laureati in una regione passa dal 10 % al 15 %. Quale affermazione è corretta?",
+        "opzioni": [
+          "Aumenta di 5 punti, cioè del 50 % in termini relativi",
+          "Aumenta del 5 % in termini relativi",
+          "Aumenta di 50 punti percentuali",
+          "Aumenta di 5 punti, cioè del 15 % in relativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "15 − 10 = 5 punti; 5 / 10 = 50 %."
+      },
+      "perche": "I titoli delle notizie usano spesso la variazione relativa (che fa più effetto) o i punti percentuali (che fa meno). Capire la differenza ti permette di leggere il dato per quello che è.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il grafico e l'asse</b>. Lo stesso dato appare molto diverso se l'asse verticale parte da 0 o è <b>troncato</b>. Nel grafico a barre l'altezza deve essere proporzionale al valore: con l'asse da 0 questa proporzione è rispettata; con un asse troncato no. Nel grafico a linee un asse troncato è più accettabile, ma va dichiarato. Prova con il simulatore: i dati sono sempre gli stessi (da 48 a 57 iscritti in 5 anni), cambia solo l'asse.",
+      "approfondimento": "Casi limite. Nei grafici a linee un asse non da zero è normale se si vuole mostrare l'andamento (la temperatura): l'importante è che sia indicato chiaramente. Nei grafici a barre un asse troncato è considerato ingannevole. Altre trappole: scale diverse sui due assi, intervalli di tempo non uniformi, «torte» con troppe fette, grafici in 3D che deformano le aree. Errore tipico: confrontare due grafici con scale diverse senza controllare i numeri.",
+      "spiegazioni_alternative": [
+        "Barre: asse da 0. Linee: asse non da 0 accettabile se dichiarato.",
+        "Controlla: unità, asse, fonte, anno, scala."
+      ],
+      "esempio_svolto": [
+        "Calcola l'effetto",
+        "Dati: 48 (2019) e 57 (2023). Aumento reale = 57/48 − 1 = 18,75 %.",
+        "Asse troncato a 45: altezze 3 e 12.",
+        "Rapporto visivo = 12 / 3 = 4 volte: sembra +300 %.",
+        "L'impressione supera di molto il dato reale."
+      ],
+      "prova": {
+        "domanda": "Un grafico a barre ha l'asse verticale che parte da 90 invece che da 0. Che effetto ha?",
+        "opzioni": [
+          "Non cambia nulla",
+          "Rende i dati più precisi",
+          "Esagera le differenze tra le barre",
+          "Riduce le differenze tra le barre"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Le altezze non sono più proporzionali ai valori: le differenze sembrano più grandi."
+      },
+      "perche": "Un asse troncato fa sembrare enorme una variazione piccola. È una scelta (a volte onesta, a volte no) e serve riconoscerla. Prima di fidarti di un grafico guarda sempre da dove parte l'asse.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il paese A ha 45 milioni di abitanti su 150.000 km². Qual è la densità in ab/km²?",
+      "risposta_numerica": 300,
+      "tolleranza": 0,
+      "suggerimento": "45.000.000 / 150.000.",
+      "spiegazione": "45.000.000 / 150.000 = 300."
+    },
+    {
+      "domanda": "La disoccupazione passa dal 5 % all'8 %. Di quanti punti percentuali aumenta?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Differenza semplice.",
+      "spiegazione": "8 − 5 = 3 punti percentuali."
+    },
+    {
+      "domanda": "La stessa variazione dal 5 % all'8 %: di quanto aumenta in termini relativi (in %)?",
+      "risposta_numerica": 60,
+      "tolleranza": 0,
+      "suggerimento": "3 / 5 × 100.",
+      "spiegazione": "3 / 5 = 0,6 = 60 %."
+    },
+    {
+      "domanda": "In un grafico a barre l'asse parte da 45 e le due barre valgono 48 e 57. Quante volte sembra più alta la seconda rispetto alla prima?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Considera le altezze (valore − 45).",
+      "spiegazione": "(57 − 45) / (48 − 45) = 12 / 3 = 4."
+    },
+    {
+      "domanda": "Quale tipo di carta è più adatto a rappresentare il numero assoluto di turisti per paese?",
+      "opzioni": [
+        "Simboli proporzionali",
+        "Coropletica",
+        "Isoipsa",
+        "Carta a curve di livello"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Simboli proporzionali",
+      "spiegazione": "Un valore assoluto si rappresenta con simboli di dimensione proporzionale."
+    },
+    {
+      "domanda": "Un'azienda dice: «le vendite sono aumentate del 100 %». Il numero di pezzi venduti è passato da 2 a 4. Qual è la lettura più corretta?",
+      "opzioni": [
+        "L'azienda ha raddoppiato le vendite mondiali",
+        "L'aumento è di 100 punti percentuali",
+        "I dati sono certamente falsi",
+        "L'aumento è reale ma riguarda numeri molto piccoli"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "L'aumento è reale ma riguarda numeri molto piccoli",
+      "spiegazione": "Con una base piccola le variazioni relative sono grandi anche se i valori assoluti sono modesti."
+    }
+  ]
+}

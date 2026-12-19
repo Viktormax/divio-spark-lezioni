@@ -1,0 +1,201 @@
+{
+  "id": "y1l17",
+  "titolo": "Lessico di base e latino nella lingua italiana",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "La maggior parte delle parole italiane viene dal latino. Impari il lessico più in fretta se ne conosci le leggi di trasformazione, e capisci meglio l'italiano se sai da dove vengono parole come quorum, habitat, agenda.",
+    "goals": [
+      "Ricavare l'italiano dal latino con poche leggi di trasformazione",
+      "Distinguere parole popolari e parole dotte",
+      "Riconoscere la grammatica dentro i latinismi (quorum, habitat, video)",
+      "Conoscere la pronuncia classica e quella ecclesiastica, e memorizzare preposizioni e numerali di base"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'italiano è il latino parlato che si è trasformato nei secoli, secondo regole abbastanza regolari. Alcune <b>leggi di trasformazione</b> utili: <b>cl- → chi-</b> (<i>clavis</i> → chiave, <i>clarus</i> → chiaro); <b>pl- → pi-</b> (<i>plenus</i> → pieno, <i>planus</i> → piano); <b>fl- → fi-</b> (<i>flamma</i> → fiamma); <b>-ct- → -tt-</b> (<i>factum</i> → fatto, <i>noctem</i> → notte, <i>octo</i> → otto); <b>-tio → -zione</b> (<i>natio</i> → nazione, <i>actio</i> → azione); <b>-tas → -tà</b> (<i>civitas</i> → città, <i>libertas</i> → libertà). Per i nomi l'italiano deriva di solito dall'<b>accusativo</b> (<i>noctem</i>, <i>montem</i>), non dal nominativo. Distingui poi le <b>parole popolari</b> (trasformate dall'uso: <i>plenus</i> → pieno) dalle <b>parole dotte</b> (riprese dai libri con poche modifiche: <i>plenarius</i> → plenario). Spesso la stessa parola latina ha dato un esito di ciascun tipo: <i>clavis</i> → chiave e clavicola, <i>frigidus</i> → freddo e frigido, <i>capillus</i> → capello e capillare.",
+      "approfondimento": "Attenzione alle eccezioni. L'italiano ha anche parole che sembrano latine ma hanno un altro significato. Un esempio classico: <i>captivus</i> significa «prigioniero» e ha dato l'italiano «cattivo» (nel senso antico di «prigioniero, misero») accanto al dotto «captivo». Verifica sempre sul dizionario: una parola che somiglia all'italiano può avere un significato diverso.",
+      "spiegazioni_alternative": [
+        "cl→chi, pl→pi, fl→fi, ct→tt, -tio→-zione, -tas→-tà. L'italiano deriva dall'accusativo.",
+        "Popolare = trasformata (pieno). Dotta = ripresa (plenario)."
+      ],
+      "esempio_svolto": [
+        "Prevedere l'italiano di octo e lactem",
+        "octo: -ct- → -tt-, quindi <b>otto</b>.",
+        "lactem (accusativo di lac, lactis): -ct- → -tt-, quindi <b>latte</b>.",
+        "Prova con <i>tectum</i>: tetto."
+      ],
+      "prova": {
+        "domanda": "Da quale parola latina viene l'italiano «fatto»?",
+        "opzioni": [
+          "factum, con -ct- → -tt-",
+          "fatum, destino, con -tu- → -tt-",
+          "factio, fazione, con -ctio → -tto",
+          "fautor, sostenitore, con -au- → -a-"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "factum (da facio) → fatto, con il passaggio -ct- → -tt-. Fatum ha dato «fato»."
+      },
+      "perche": "Imparare il lessico per leggi è più economico che imparare parola per parola: una regola vale per decine di parole. In più, le regole funzionano anche all'incontrario: se vedi <i>pectus</i>, puoi riconoscere il tuo «petto».",
+      "interattivo": true
+    },
+    {
+      "testo": "Molte parole latine sono rimaste <b>identiche</b> e si usano in italiano come <b>latinismi</b>. Dentro ognuna c'è una forma grammaticale che ora sai analizzare. <b>Quorum</b> è il <b>genitivo plurale</b> del relativo (<i>qui</i>): «dei quali». L'uso moderno viene da antiche formule in cui si nominava un gruppo di persone «dei quali» (quorum) alcune dovevano essere presenti perché la riunione fosse valida. <b>Habitat</b> è la 3ª singolare del presente di <i>habito</i>: «egli abita». <b>Video</b> è la 1ª singolare di <i>video</i>: «vedo». <b>Alibi</b> è un avverbio: «altrove». <b>Status</b> è un nome di 4ª declinazione (<i>status, -us</i>): «condizione, stato». <b>Agenda</b> è un neutro plurale: «le cose da fare» (gerundivo di <i>ago</i>, che vedrai più avanti). <b>Referendum</b> è «[cosa] da riferire» (gerundivo di <i>refero</i>). <b>Curriculum</b> significa «corsa, percorso» (da <i>curro</i>). Una regola pratica: in italiano si dice <i>il</i> quorum, <i>il</i> referendum, <i>l'</i>agenda, trattando il latinismo come un nome maschile o femminile italiano. Il plurale latino (<i>referenda</i>) non si usa: l'italiano lascia il latinismo invariato.",
+      "approfondimento": "Alcuni latinismi cambiano significato nell'uso moderno: <i>habitat</i> in biologia indica il luogo in cui vive una specie, ma in latino è un verbo («abita»). <i>Alibi</i> in italiano è la prova di essere altrove al momento di un delitto, ma in latino è solo l'avverbio «altrove». I significati si specializzano.",
+      "spiegazioni_alternative": [
+        "quorum = «dei quali» (relativo, genitivo plurale). habitat = «abita». video = «vedo».",
+        "Il latinismo italiano non cambia: il quorum, i quorum non esiste come plurale latino in uso."
+      ],
+      "esempio_svolto": [
+        "Analizzare quorum e habitat",
+        "quorum: relativo qui, quae, quod al genitivo plurale (m. e n.): «dei quali».",
+        "habitat: verbo habito (1ª), desinenza -t = 3ª singolare del presente: «egli abita».",
+        "Nota che sono parole di tipi diversi: pronome e verbo."
+      ],
+      "prova": {
+        "domanda": "Che cos'è «quorum» nella grammatica latina?",
+        "opzioni": [
+          "Nominativo singolare neutro di un nome in -um",
+          "Genitivo plurale (m. e n.) del relativo: «dei quali»",
+          "Accusativo plurale del dimostrativo hic",
+          "Ablativo plurale di un nome della 2ª declinazione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "quorum = qui, quae, quod al genitivo plurale maschile e neutro: «dei quali». In italiano indica il numero minimo di presenti necessario per rendere valida una riunione."
+      },
+      "perche": "I latinismi sono un modo per ripassare: riconoscere la forma grammaticale di <i>habitat</i> o <i>quorum</i> è lo stesso lavoro che fai su una frase. E ti ricordano che il latino non è una lingua «morta» ma dentro l'italiano.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La pronuncia.</b> Esistono due tradizioni. La <b>pronuncia classica</b> ricostruisce il latino dell'età di Cesare e Cicerone; la <b>pronuncia ecclesiastica</b> (o «all'italiana») è la tradizione della Chiesa e delle scuole italiane. <b>In questo corso usiamo la pronuncia classica</b>; se la tua scuola usa quella ecclesiastica, segui l'indicazione dell'insegnante: la scelta non cambia né la grammatica né la traduzione. Le differenze principali. <b>c e g</b>: classica sempre dure (<i>Cicero</i> = Kìkero, <i>gens</i> = ghens); ecclesiastica dolci davanti a e, i, ae, oe (<i>Cicero</i> = Cìcero, <i>gens</i> = gens, con g di «gelo»). <b>ae</b>: classica «ai» (<i>caelum</i> = kàilum); ecclesiastica «e» (<i>cèlum</i>). <b>ti + vocale</b>: classica «ti» (<i>natio</i> = nàtio); ecclesiastica «zi» (<i>nàzio</i>). <b>v</b>: classica come «u» (<i>vita</i> = uìta); ecclesiastica come «v» (<i>vìta</i>). L'accento è lo stesso in entrambe: cade sulla penultima sillaba se è lunga, altrimenti sulla terzultima (regola già vista nel modulo sull'alfabeto).",
+      "approfondimento": "I testi antichi non indicano la pronuncia: la ricostruzione deriva da prove come gli errori di scrittura (<i>Kaesar</i>, trascrizioni greche come Καῖσαρ), le descrizioni dei grammatici e la metrica dei poeti. Per questo la classica è considerata più vicina al latino di età repubblicana, ma l'ecclesiastica si è mantenuta nella liturgia e nella scuola italiana per secoli.",
+      "spiegazioni_alternative": [
+        "Classica: c e g dure, ae = ai, ti = ti, v = u. Ecclesiastica: c e g dolci davanti a e/i, ae = e, ti + vocale = zi, v = v.",
+        "La pronuncia non cambia grammatica e traduzione."
+      ],
+      "esempio_svolto": [
+        "Leggere caelum in entrambe le pronunce",
+        "Classica: c = k, ae = ai → <b>kàilum</b>.",
+        "Ecclesiastica: c davanti a ae = come in «cena», ae = e → <b>cèlum</b>.",
+        "Il significato («cielo») e la grammatica non cambiano."
+      ],
+      "prova": {
+        "domanda": "Come si legge «Cicero» in pronuncia classica?",
+        "opzioni": [
+          "Sìsero",
+          "Cìcero (c come in cena)",
+          "Kìkero",
+          "Ciciero"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "In pronuncia classica c è sempre dura. Cìcero è la lettura ecclesiastica."
+      },
+      "perche": "Perché due pronunce? Il latino non ha più parlanti nativi: la pronuncia classica si ricostruisce da iscrizioni, grammatici antichi e confronto con altre lingue; quella ecclesiastica è la continuità della tradizione italiana. Nessuna delle due è «sbagliata»: basta usare quella dichiarata dal docente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il lessico di base comprende anche le <b>preposizioni</b> e i <b>numerali</b>. Preposizioni con l'<b>accusativo</b>: <b>ad</b> (a, verso), <b>apud</b> (presso), <b>ante</b> (prima, davanti), <b>post</b> (dopo, dietro), <b>per</b> (attraverso), <b>contra</b> (contro), <b>inter</b> (tra), <b>propter</b> (a causa di). Con l'<b>ablativo</b>: <b>a/ab</b> (da, agente), <b>e/ex</b> (da, fuori da), <b>de</b> (da, su), <b>cum</b> (con), <b>sine</b> (senza), <b>pro</b> (davanti a, per, a favore di). <b>In</b> e <b>sub</b> reggono l'accusativo con il moto e l'ablativo con lo stato: <i>in urbem</i> (verso la città), <i>in urbe</i> (nella città). Numerali (cardinali): <b>unus, duo, tres, quattuor, quinque, sex, septem, octo, novem, decem</b>. Gli ordinali: <b>primus, secundus, tertius, quartus, quintus, sextus, septimus, octavus, nonus, decimus</b>. <b>Unus</b> ha genitivo <i>unius</i> e dativo <i>uni</i>; <b>duo</b> ha <i>duo, duae, duo</i>; <b>tres</b> ha <i>tres, tria</i>. I numerali da <i>quattuor</i> a <i>decem</i> sono indeclinabili.",
+      "approfondimento": "Preposizione e caso insieme definiscono il complemento: <i>ad urbem</i> è moto a luogo, <i>ab urbe</i> è moto da luogo, <i>in urbe</i> è stato in luogo, <i>per urbem</i> è moto per luogo. La stessa preposizione con un altro caso cambia funzione: <i>in urbem</i> e <i>in urbe</i>.",
+      "spiegazioni_alternative": [
+        "Accusativo: ad, apud, ante, post, per, contra, inter, propter. Ablativo: a/ab, e/ex, de, cum, sine, pro.",
+        "in/sub + acc. = moto; in/sub + abl. = stato."
+      ],
+      "esempio_svolto": [
+        "Sommare numerali",
+        "<i>duo et tres et quattuor</i>: 2 + 3 + 4.",
+        "Si ottiene 9: <b>novem</b>.",
+        "Controlla: novem è il numero tra octo e decem."
+      ],
+      "prova": {
+        "domanda": "Quale preposizione regge l'ablativo?",
+        "opzioni": [
+          "contra",
+          "ad",
+          "post",
+          "sine"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "sine (senza) regge l'ablativo. Ad, post e contra reggono l'accusativo."
+      },
+      "perche": "Le preposizioni sono poche e frequentissime: su ogni testo ne troverai decine. La regola da fissare è semplice: ogni preposizione regge un solo caso (con l'eccezione di in e sub). Sapere il caso aiuta a riconoscere la forma di un nome.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Da quale parola latina viene l'italiano «notte»?",
+      "opzioni": [
+        "noctem, con -ct- → -tt-",
+        "nox, nominativo senza modifiche",
+        "notum, con -t- ripetuto",
+        "nocte, ablativo con -c- → -t-"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "noctem, con -ct- → -tt-",
+      "spiegazione": "L'italiano viene dall'accusativo noctem; il gruppo -ct- diventa -tt-. Nox è il nominativo, ma da lì non si spiega la forma."
+    },
+    {
+      "domanda": "Che cos'è «quorum» nella grammatica latina?",
+      "opzioni": [
+        "Nominativo singolare neutro di un nome in -um",
+        "Genitivo plurale (m. e n.) del relativo: «dei quali»",
+        "Accusativo plurale del dimostrativo hic",
+        "Ablativo plurale di un nome della 2ª declinazione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Genitivo plurale (m. e n.) del relativo: «dei quali»",
+      "spiegazione": "quorum è il genitivo plurale maschile e neutro di qui, quae, quod."
+    },
+    {
+      "domanda": "Come si legge «Cicero» in pronuncia classica?",
+      "opzioni": [
+        "Sìsero, con la c sibilante",
+        "Cìcero, con c come in cena",
+        "Kìkero, con c sempre dura",
+        "Ciciero, con la i muta"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Kìkero, con c sempre dura",
+      "spiegazione": "In pronuncia classica la c è dura anche davanti a e e i. Cìcero è la lettura ecclesiastica."
+    },
+    {
+      "domanda": "Che cos'è «habitat» in latino?",
+      "opzioni": [
+        "Imperativo di habito: «abita!»",
+        "Perfetto di habeo, 3ª singolare: «egli ebbe»",
+        "Nome della 3ª declinazione: «l'abitante»",
+        "Presente di habito, 3ª singolare: «egli abita»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Presente di habito, 3ª singolare: «egli abita»",
+      "spiegazione": "habitat = habito + -t, 3ª singolare del presente. L'imperativo sarebbe habita."
+    },
+    {
+      "domanda": "Quale preposizione regge l'ablativo?",
+      "opzioni": [
+        "sine",
+        "ad",
+        "post",
+        "contra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sine",
+      "spiegazione": "sine regge l'ablativo, le altre l'accusativo."
+    },
+    {
+      "domanda": "Quanto fa «tres et quattuor et duo»? (tres = 3, quattuor = 4, duo = 2)",
+      "risposta_numerica": 9,
+      "tolleranza": 0,
+      "suggerimento": "Somma 3, 4 e 2.",
+      "spiegazione": "3 + 4 + 2 = 9, cioè novem."
+    },
+    {
+      "domanda": "Quante delle preposizioni ex, ad, cum, sine, de, apud, post, a reggono l'ablativo?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Ablativo: ex, cum, sine, de, a. Accusativo: ad, apud, post.",
+      "spiegazione": "ex, cum, sine, de, a (5). Ad, apud e post reggono l'accusativo."
+    }
+  ]
+}

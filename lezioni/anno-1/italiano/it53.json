@@ -1,0 +1,124 @@
+{
+  "id": "it53",
+  "titolo": "Lessico, registri e uso del dizionario",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Le parole giuste fanno la differenza tra un testo piatto e uno preciso. Lessico e registro cambiano in base a chi legge e a cosa si scrive.",
+    "goals": [
+      "Riconoscere sinonimi, contrari e polisemia",
+      "Scegliere il registro",
+      "Usare il dizionario"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Sinonimi</b>: parole con significato simile (<b>bello, grazioso</b>), mai del tutto uguali. <b>Contrari</b>: <b>alto/basso</b>. <b>Polisemia</b>: una parola con più significati (<b>pianta</b>: vegetale, mappa, della scarpa). <b>Omonimi</b>: stessa forma, significato diverso (<b>porto</b>: di mare / io porto).",
+      "spiegazioni_alternative": [
+        "Per scegliere un sinonimo, prova a sostituirlo nella frase: se il senso cambia, non è un buon sinonimo."
+      ],
+      "prova": {
+        "domanda": "\"Pianta\" ha più significati: è un caso di…",
+        "opzioni": [
+          "polisemia",
+          "sinonimia",
+          "antonimia",
+          "metafora"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Molti significati."
+      },
+      "perche": "Il contesto dice quale significato è in gioco: \"ho preso il cane\" e \"ho preso il raffreddore\" usano due sensi di \"prendere\"."
+    },
+    {
+      "testo": "<b>Registri</b>: <b>formale</b> (lettera al preside, relazione), <b>informale</b> (messaggio a un amico), <b>colloquiale</b> e <b>gergale</b>. In un testo formale si evitano abbreviazioni e termini familiari: <b>\"Gentile Professore\"</b> e non <b>\"Ciao Prof\"</b>. Scegliere il registro vuol dire pensare al destinatario.",
+      "spiegazioni_alternative": [
+        "Chiediti: a chi sto scrivendo? Se è una persona che rispetto o non conosco, registro formale."
+      ],
+      "esempio_svolto": [
+        "Trasforma in registro formale: \"Ti scrivo per dirti che non vengo.\"",
+        "<b>Le scrivo per comunicarle che non potrò essere presente.</b>"
+      ],
+      "prova": {
+        "domanda": "\"Gentile Dottor Rossi\" è un esordio…",
+        "opzioni": [
+          "formale",
+          "informale",
+          "gergale",
+          "poetico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Registro formale."
+      },
+      "perche": "Un registro sbagliato rovina un buon contenuto: una mail troppo informale a un'azienda lascia una cattiva impressione."
+    },
+    {
+      "testo": "<b>Il dizionario</b>: ogni voce ha il <b>lemma</b> (forma base: infinito per i verbi, singolare maschile per gli aggettivi), la <b>categoria grammaticale</b> (v. tr., s.f.), i <b>significati</b> numerati, <b>esempi</b>, <b>etimologia</b> (origine) e a volte <b>sinonimi</b> e <b>locuzioni</b>. Si cerca la forma base: \"mangiavano\" sotto \"mangiare\".",
+      "spiegazioni_alternative": [
+        "Se non trovi una parola, torna alla forma base: verbo → infinito, nome → singolare."
+      ],
+      "prova": {
+        "domanda": "Dove si cerca \"mangiavano\"?",
+        "opzioni": [
+          "sotto \"mangiare\"",
+          "sotto \"mangia\"",
+          "sotto \"vano\"",
+          "non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si cerca il lemma."
+      },
+      "perche": "Cercare le parole nuove arricchisce il lessico. Un dizionario di sinonimi e contrari è utile per la scrittura."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Bello\" e \"grazioso\" sono…",
+      "opzioni": [
+        "sinonimi",
+        "contrari",
+        "omonimi",
+        "omografi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sinonimi",
+      "spiegazione": "Significato vicino."
+    },
+    {
+      "domanda": "Registro adatto a una lettera a un'azienda…",
+      "opzioni": [
+        "formale",
+        "gergale",
+        "dialettale",
+        "informale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "formale",
+      "spiegazione": "Destinatario non conosciuto."
+    },
+    {
+      "domanda": "Il lemma di \"scrivevano\" è…",
+      "opzioni": [
+        "scrivere",
+        "scrivo",
+        "scrittura",
+        "scrivevo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "scrivere",
+      "spiegazione": "Infinito."
+    },
+    {
+      "domanda": "L'etimologia indica…",
+      "opzioni": [
+        "l'origine della parola",
+        "il plurale",
+        "il contrario",
+        "la sillabazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'origine della parola",
+      "spiegazione": "Da dove viene."
+    }
+  ]
+}

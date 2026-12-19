@@ -1,0 +1,217 @@
+{
+  "id": "Z4fi12",
+  "titolo": "Locke: la mente come foglio bianco",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Un neonato sa già che 2+2=4? Sa che «una cosa non può essere e non essere nello stesso tempo»? Se la risposta è no, da dove arrivano le nostre idee? Locke risponde: dall'esperienza, e da nient'altro.",
+    "goals": [
+      "Spiegare la critica alle idee innate",
+      "Distinguere sensazione e riflessione",
+      "Distinguere idee semplici e complesse",
+      "Distinguere qualità primarie e secondarie",
+      "Spiegare identità personale e memoria"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>John Locke</b> (1632-1704) pubblica nel 1689 (con data di frontespizio 1690) il <i>Saggio sull'intelletto umano</i>. Vuole capire che cosa possiamo conoscere, esaminando prima come si formano le idee. Il suo avversario è l'<b>innatismo</b>: l'idea che alcune idee o principi siano nella mente fin dalla nascita (come per Cartesio l'idea di Dio).",
+      "prova": {
+        "domanda": "Quale posizione sostiene Locke?",
+        "opzioni": [
+          "Nessuna idea è presente nella mente alla nascita",
+          "Le idee di Dio e di numero sono innate",
+          "La mente nasce piena di verità",
+          "Le idee vengono solo dalla ragione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rifiuta l'innatismo."
+      },
+      "perche": "Prima di chiedersi che cosa sappiamo, Locke chiede da dove viene ciò che sappiamo."
+    },
+    {
+      "testo": "Locke argomenta così. Se un principio fosse innato, tutti lo conoscerebbero. Ma bambini e persone senza istruzione non conoscono principi come «ciò che è, è». Quindi non sono innati. Leggi la parafrasi del passo in cui propone l'alternativa.",
+      "perche": "Il foglio bianco è un'immagine: la mente ha capacità, ma i contenuti vengono dall'esperienza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le idee arrivano da due fonti. <b>Sensazione</b>: i sensi ci danno idee di colori, suoni, caldo, duro. <b>Riflessione</b>: la mente osserva se stessa e ha idee su ciò che fa (pensare, dubitare, volere). Le idee sono <b>semplici</b> (non scomponibili: «rosso», «freddo») oppure <b>complesse</b>, costruite dalla mente combinando, confrontando e astraendo le semplici.",
+      "esempio_svolto": [
+        "Dall'idea semplice alla complessa",
+        "Con la vista ho «rosso»; con il tatto «rotondo» e «liscio»; con il gusto «dolce».",
+        "La mente le combina: «mela».",
+        "Confronta mela e arancia: «più grande di» (relazione).",
+        "Trascura i dettagli di ogni mela e forma l'idea astratta «frutto»."
+      ],
+      "prova": {
+        "domanda": "Quale idea viene dalla riflessione?",
+        "opzioni": [
+          "L'idea di dubitare",
+          "L'idea di rosso",
+          "L'idea di freddo",
+          "L'idea di duro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Viene dall'osservazione delle attività della mente."
+      },
+      "perche": "Anche le idee più astratte sono costruite con materiali che vengono dall'esperienza."
+    },
+    {
+      "testo": "Le qualità sono i poteri degli oggetti di produrre idee in noi. Le <b>primarie</b> (solidità, estensione, figura, moto o quiete, numero) stanno nell'oggetto e non possono essergli tolte. Le <b>secondarie</b> (colore, suono, sapore, odore, caldo e freddo) dipendono da come l'oggetto agisce sui nostri sensi. Galileo aveva già detto qualcosa di simile.",
+      "esempio_svolto": [
+        "L'esperimento delle due mani (Locke)",
+        "Metto una mano in acqua calda e una in acqua fredda.",
+        "Poi le immergo insieme in acqua tiepida.",
+        "Alla mano calda sembra fredda, all'altra calda.",
+        "Dunque il «caldo» non è una proprietà fissa dell'acqua: è una qualità secondaria."
+      ],
+      "prova": {
+        "domanda": "Quale qualità è primaria per Locke?",
+        "opzioni": [
+          "Il colore",
+          "Il sapore",
+          "L'odore",
+          "La figura"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La figura è una qualità dell'oggetto."
+      },
+      "perche": "Le qualità primarie sono quelle che la scienza può misurare."
+    },
+    {
+      "testo": "Che cosa fa di te la stessa persona che eri a otto anni? Non il corpo, che cambia. Non un'anima che non possiamo osservare. Per Locke è la <b>coscienza</b> di sé, estesa dalla <b>memoria</b>: sei la stessa persona fin dove puoi ricordare le tue azioni come tue. Una questione aperta: che cosa succede se perdi la memoria?",
+      "prova": {
+        "domanda": "Per Locke la stessa persona nel tempo è garantita da...",
+        "opzioni": [
+          "il corpo",
+          "coscienza e memoria",
+          "un'anima osservabile",
+          "il nome"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Identità personale = coscienza estesa dalla memoria."
+      },
+      "perche": "<table><tr><th></th><th>Cartesio</th><th>Locke</th></tr><tr><td>Idee</td><td>alcune innate</td><td>tutte dall'esperienza</td></tr><tr><td>Mente alla nascita</td><td>già dotata</td><td>foglio bianco</td></tr><tr><td>Io</td><td>sostanza pensante</td><td>coscienza e memoria</td></tr></table>"
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Da dove vengono le idee secondo Locke?",
+      "opzioni": [
+        "Dalla nascita, già nella mente",
+        "Da sensazione e riflessione",
+        "Da Dio soltanto, per rivelazione",
+        "Dalla ragione pura e dalla logica"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Da sensazione e riflessione",
+      "spiegazione": "Le due fonti sono sensazione e riflessione."
+    },
+    {
+      "domanda": "Chi direbbe: «Ciò che so l'ho imparato vivendo: non c'era già scritto dentro di me»?",
+      "opzioni": [
+        "Cartesio sull'idea innata di Dio",
+        "Platone con l'anamnesi",
+        "Un fautore dell'innatismo",
+        "Locke"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Locke",
+      "spiegazione": "È la tesi del foglio bianco."
+    },
+    {
+      "domanda": "Quale affermazione su Locke è sbagliata?",
+      "opzioni": [
+        "Nega l'esistenza delle qualità primarie",
+        "Distingue qualità primarie e secondarie",
+        "Critica le idee innate",
+        "Parla di coscienza e memoria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nega l'esistenza delle qualità primarie",
+      "spiegazione": "Le qualità primarie esistono negli oggetti."
+    },
+    {
+      "domanda": "«Rosso» è per Locke...",
+      "opzioni": [
+        "un'idea complessa costruita dalla mente",
+        "un'idea innata presente alla nascita",
+        "un'idea semplice che viene dalla sensazione",
+        "un'idea che viene dalla riflessione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un'idea semplice che viene dalla sensazione",
+      "spiegazione": "Non si scompone e viene dai sensi."
+    },
+    {
+      "domanda": "Che cosa dimostra l'esperimento delle due mani?",
+      "opzioni": [
+        "Che l'acqua non esiste davvero come corpo",
+        "Che le mani sono sempre uguali fra loro",
+        "Che il caldo e il freddo sono qualità secondarie",
+        "Che i sensi non funzionano mai bene"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Che il caldo e il freddo sono qualità secondarie",
+      "spiegazione": "La stessa acqua appare diversa."
+    },
+    {
+      "domanda": "Che cosa garantisce l'identità personale per Locke?",
+      "opzioni": [
+        "La coscienza estesa dalla memoria",
+        "Il corpo che resta sempre lo stesso",
+        "Il nome che portiamo",
+        "La ragione pura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La coscienza estesa dalla memoria",
+      "spiegazione": "Ricordare le azioni come proprie."
+    },
+    {
+      "domanda": "Qual è la differenza fra Cartesio e Locke sulle idee?",
+      "opzioni": [
+        "Locke ammette idee innate, Cartesio no",
+        "Sono d'accordo",
+        "Nessuno dei due parla di idee",
+        "Cartesio ammette idee innate, Locke no"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cartesio ammette idee innate, Locke no",
+      "spiegazione": "Innatismo contro empirismo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi12-a",
+      "type": "ordina",
+      "lez": "Z4fi12",
+      "mod": "fi4emp",
+      "liv": "base",
+      "titolo": "Dall’esperienza alle idee complesse",
+      "q": "Ordina i passi con cui, per Locke, si forma un’idea complessa.",
+      "items": [
+        "Con la vista e il tatto ricevo idee semplici: rosso, rotondo, liscio.",
+        "La mente le combina nell’idea della mela.",
+        "Confronta mele e arance e coglie una relazione.",
+        "Trascura i dettagli delle singole mele e forma l’idea astratta di «frutto»."
+      ],
+      "nota": "Sensazione, combinazione, confronto, astrazione."
+    },
+    {
+      "id": "esfi4-z4fi12-b",
+      "type": "completa",
+      "lez": "Z4fi12",
+      "mod": "fi4emp",
+      "liv": "base",
+      "titolo": "Il lessico di Locke",
+      "q": "Completa.",
+      "righe": [
+        "Per Locke la mente alla nascita è un {{t:foglio bianco}}.",
+        "Le fonti delle idee sono la {{t:sensazione}} e la {{t:riflessione}}.",
+        "La figura è una qualità {{s:*primaria|secondaria|innata}}; il colore è una qualità {{s:*secondaria|primaria|innata}}.",
+        "Il Saggio uscì nel {{n:1689}}."
+      ],
+      "nota": "Frontespizio 1690."
+    }
+  ]
+}

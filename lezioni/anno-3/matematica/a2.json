@@ -1,0 +1,136 @@
+{
+  "id": "a2",
+  "titolo": "Vertice e asse di simmetria",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una palla lanciata sale, si ferma un istante e ricade. Il punto più alto è il vertice della parabola. Trovarlo ti permette di rispondere a domande tipo \"qual è l'altezza massima?\".",
+    "goals": [
+      "Calcolare asse di simmetria e vertice",
+      "Capire perché il vertice è un massimo o un minimo",
+      "Applicare il vertice a un problema di lancio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La parabola è <b>simmetrica</b> rispetto a una retta verticale, l'<b>asse</b>: <b>x = −b/(2a)</b> (linea tratteggiata). Le due radici sono simmetriche rispetto all'asse.",
+      "spiegazioni_alternative": [
+        "Piega il foglio lungo l'asse: i due rami si sovrappongono."
+      ],
+      "prova": {
+        "domanda": "Asse di simmetria di y = x² − 6x + 5:",
+        "opzioni": [
+          "x = 6",
+          "x = 5",
+          "x = 3",
+          "x = −3"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "−b/2a = 6/2 = 3."
+      },
+      "perche": "L'asse passa a metà strada tra le due radici: la media di (−b − √Δ)/2a e (−b + √Δ)/2a è −b/2a.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>vertice</b> è il punto sull'asse: <b>V(−b/2a , −Δ/4a)</b>. Per a > 0 è il punto più basso, per a < 0 il più alto.",
+      "spiegazioni_alternative": [
+        "Più comodo: trovi xV con −b/2a e poi sostituisci nell'equazione per ottenere yV."
+      ],
+      "esempio_svolto": [
+        "Vertice di y = x² − 4x + 3",
+        "xV = −b/2a = 4/2 = <b>2</b>.",
+        "Δ = 16 − 12 = 4, quindi yV = −Δ/4a = <b>−1</b>.",
+        "V = <b>(2, −1)</b>."
+      ],
+      "prova": {
+        "domanda": "Vertice di y = x² + 4x + 3:",
+        "opzioni": [
+          "(2, −1)",
+          "(−2, −1)",
+          "(−2, 1)",
+          "(−4, 3)"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "xV = −2, yV = 4 − 8 + 3 = −1."
+      },
+      "perche": "Il vertice è dove la curva \"gira\". Su un asse di simmetria x = xV si calcola y sostituendo xV nell'equazione, e il risultato è −Δ/4a.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il vertice risponde a domande di <b>massimo e minimo</b>: l'altezza massima di un lancio, il costo minimo, il guadagno massimo. Con a < 0 il vertice è un massimo.",
+      "spiegazioni_alternative": [
+        "Trova il tempo del vertice con −b/2a, poi calcola l'altezza in quel tempo."
+      ],
+      "esempio_svolto": [
+        "Altezza massima di h(t) = −5t² + 20t",
+        "a = −5, b = 20: tV = −b/2a = −20/(−10) = <b>2 s</b>.",
+        "h(2) = −5·4 + 20·2 = −20 + 40 = <b>20 m</b>."
+      ],
+      "prova": {
+        "domanda": "h(t) = −5t² + 20t. Dopo quanti secondi è all'altezza massima?",
+        "opzioni": [
+          "2",
+          "4",
+          "20",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "t = −20/(−10) = 2."
+      },
+      "perche": "Una quantità che prima cresce e poi cala ha un massimo nel punto in cui \"gira\": è il vertice.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Asse di simmetria di y = x² − 4x + 3:",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "−b/2a.",
+      "spiegazione": "x = 2."
+    },
+    {
+      "domanda": "Vertice di y = x² − 2x − 3:",
+      "opzioni": [
+        "(1, −4)",
+        "(−1, 4)",
+        "(2, −3)",
+        "(1, 4)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(1, −4)",
+      "spiegazione": "xV = 1, yV = −4."
+    },
+    {
+      "domanda": "Per a < 0 il vertice è…",
+      "opzioni": [
+        "un massimo",
+        "un minimo",
+        "sempre zero",
+        "non esiste"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un massimo",
+      "spiegazione": "La parabola è a \"∩\"."
+    },
+    {
+      "domanda": "h(t) = −5t² + 20t: altezza massima?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "t = 2 e h(2) = ?",
+      "spiegazione": "h(2) = 20."
+    },
+    {
+      "domanda": "Le due radici di una parabola sono…",
+      "opzioni": [
+        "simmetriche rispetto all'asse",
+        "sempre entrambe positive",
+        "sempre uguali tra loro",
+        "sempre opposte tra loro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "simmetriche rispetto all'asse",
+      "spiegazione": "L'asse è a metà strada."
+    }
+  ]
+}

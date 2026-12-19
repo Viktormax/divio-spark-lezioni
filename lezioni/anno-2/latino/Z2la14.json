@@ -1,0 +1,247 @@
+{
+  "id": "Z2la14",
+  "titolo": "Altri usi dell'infinito: ordinare, vietare, essere lecito",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Cesare ordinò ai soldati di costruire un ponte.» In latino non c'è un «di» e non c'è «ai»: i soldati vanno all'accusativo e il verbo all'infinito. Un'altra frase che sembra infinitiva e non lo è: «È necessario che tu venga».",
+    "goals": [
+      "Usare iubeo, veto, prohibeo con accusativo e infinito",
+      "Riconoscere i verbi impersonali con l'infinito soggetto",
+      "Tradurre videor e dicor in forma personale",
+      "Distinguere infinito semplice e infinitiva"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I verbi <b>iubeo</b> (ordino), <b>veto</b> (vieto), <b>prohibeo</b> (impedisco), <b>patior</b> e <b>sino</b> (permetto) reggono l'<b>accusativo e l'infinito</b>. «Caesar <b>milites castra munire</b> iussit» = «Cesare ordinò <b>ai soldati</b> di fortificare l'accampamento». Il destinatario dell'ordine è all'<b>accusativo</b> (non al dativo come in italiano): <b>milites</b>. Il contenuto dell'ordine è all'infinito: <b>munire</b>. «Pater filium <b>exire</b> vetat» = «Il padre vieta <b>al figlio</b> di uscire». Un'altra costruzione: dopo <b>volo, nolo, malo</b> con soggetti diversi: «Volo te venire» = «Voglio che tu venga».",
+      "spiegazioni_alternative": [
+        "iubeo, veto, prohibeo, sino + accusativo + infinito.",
+        "In italiano: ordinare «a qualcuno di fare»."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Pater pueros dormire iussit»",
+        "<b>Iussit</b>: perfetto di iubeo, 3ª singolare.",
+        "<b>Pueros dormire</b>: accusativo + infinito.",
+        "«Il padre ordinò ai ragazzi di dormire»."
+      ],
+      "prova": {
+        "domanda": "«Caesar milites pontem facere iussit» significa:",
+        "opzioni": [
+          "Cesare ordinò ai soldati che un ponte facesse",
+          "Cesare fece un ponte per i soldati",
+          "I soldati ordinarono a Cesare di fare un ponte",
+          "Cesare ordinò ai soldati di fare un ponte"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "iussit regge milites (acc.) + facere (inf.)."
+      },
+      "perche": "Per questi verbi dimentica «di» e «a». La struttura è: verbo + accusativo + infinito.",
+      "interattivo": true
+    },
+    {
+      "testo": "Altri verbi <b>impersonali</b> hanno un infinito come <b>soggetto</b>. <b>Oportet</b> = «bisogna»: «<b>Oportet te venire</b>» = «Bisogna che tu venga». <b>Licet</b> = «è lecito, è permesso» (con dativo): «<b>Licet mihi venire</b>» = «Mi è permesso venire». <b>Decet</b> = «conviene». <b>Constat</b> = «è noto»: «<b>Constat Romam magnam esse</b>» = «È noto che Roma è grande». <b>Apparet</b> = «è chiaro»: «<b>Apparet te errare</b>» = «È evidente che sbagli». <b>Necesse est</b> = «è necessario». L'infinito (o l'infinitiva) è il vero soggetto del verbo impersonale. Il verbo è sempre alla 3ª singolare.",
+      "spiegazioni_alternative": [
+        "oportet, licet, decet, constat, apparet, necesse est + infinito o infinitiva.",
+        "licet vuole il dativo della persona a cui è permesso."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Licet mihi in horto ludere»",
+        "<b>Licet</b>: «è permesso».",
+        "<b>Mihi</b>: dativo, «a me». <b>Ludere</b>: infinito, soggetto.",
+        "«Mi è permesso giocare nell'orto»."
+      ],
+      "prova": {
+        "domanda": "«Constat Romam magnam esse» significa:",
+        "opzioni": [
+          "È noto che Roma è grande",
+          "Roma è grande da sempre?",
+          "Si domanda se Roma è grande",
+          "Roma sta con la grande"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "constat introduce un'infinitiva soggettiva: «è noto che»."
+      },
+      "perche": "In italiano «bisogna», «conviene», «è noto» sono impersonali. In latino sono verbi di terza persona singolare con un infinito soggetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con i verbi di dire e di sembrare, il <b>passivo</b> ha di norma la costruzione <b>personale</b>: il soggetto va al <b>nominativo</b> e l'infinito resta. «<b>Marcus venire dicitur</b>» = «Si dice che Marco venga» (letteralmente «Marco è detto venire»). «<b>Caesar venisse dicitur</b>» = «Si dice che Cesare sia venuto». «<b>Videor errare</b>» = «Mi sembra di sbagliare» (sembro sbagliare). «<b>Marcus venire videtur</b>» = «Sembra che Marco venga». Nota: con <b>videtur</b> il soggetto è nominativo + infinito: non c'è l'accusativo. Il passivo del verbo di dire non vuole l'infinitiva.",
+      "approfondimento": "Anche «putatur», «traditur» e «existimatur» si costruiscono in questo modo. Traditur = «si tramanda»: «Urbs capta esse traditur» = «Si tramanda che la città sia stata presa».",
+      "spiegazioni_alternative": [
+        "dicitur, putatur, videtur + nominativo + infinito.",
+        "dicit + accusativo + infinito."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Hostes fugisse dicuntur»",
+        "<b>Hostes</b>: nominativo plurale, soggetto.",
+        "<b>Fugisse</b>: infinito perfetto.",
+        "«Si dice che i nemici siano fuggiti»."
+      ],
+      "prova": {
+        "domanda": "«Marcus beatus esse videtur» significa:",
+        "opzioni": [
+          "Marco sembra felice",
+          "Marco vede che è felice",
+          "Si vede Marco felice",
+          "Marco vede di essere felice"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "videtur è passivo di video, qui «sembra»: costruzione personale."
+      },
+      "perche": "Se il verbo di dire è passivo (dicitur, putatur, traditur), il soggetto passa al nominativo. Se è attivo (dicit), è un'infinitiva con l'accusativo."
+    },
+    {
+      "testo": "Quando è infinitiva e quando è un infinito semplice? Domande utili. <b>1)</b> Il soggetto dell'infinito è diverso dal reggente? Se sì, è un'infinitiva con l'accusativo («Dico te venire»). <b>2)</b> Lo stesso soggetto? Allora o c'è se («Dico me venire») o l'infinito è semplice («Venire possum»). <b>3)</b> Il verbo reggente è un verbo di ordine (iubeo, veto)? Allora accusativo e infinito, ma non è una vera infinitiva (non ha tempo relativo). <b>4)</b> Il reggente è impersonale? Allora l'infinito è soggetto. Questi quattro controlli bastano per quasi tutte le frasi.",
+      "spiegazioni_alternative": [
+        "Soggetto uguale: infinito semplice (o se). Soggetto diverso: accusativo + infinito.",
+        "Impersonali: infinito soggetto."
+      ],
+      "esempio_svolto": [
+        "Classificare «Volo venire», «Volo te venire», «Dico te venire»",
+        "<b>Volo venire</b>: infinito semplice (stesso soggetto).",
+        "<b>Volo te venire</b>: accusativo + infinito dopo volo.",
+        "<b>Dico te venire</b>: infinitiva dopo verbo di dire."
+      ],
+      "prova": {
+        "domanda": "«Cupio venire» e «Cupio te venire» differiscono perché:",
+        "opzioni": [
+          "Il soggetto: nel primo è «io», nel secondo è «tu»",
+          "Il primo verbo è passivo, mentre il secondo non lo è",
+          "Il secondo verbo è al tempo futuro, il primo al presente",
+          "Sono la stessa frase con ordine diverso e identico senso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nel primo venire ha il soggetto del reggente (io); nel secondo il soggetto è te (accusativo)."
+      },
+      "perche": "Un'altra buona abitudine: sottolinea sempre i verbi reggenti. Con un po' di pratica li riconosci a colpo d'occhio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Pater filium domum redire iussit» significa:",
+      "opzioni": [
+        "Il figlio ordinò al padre di tornare",
+        "Il padre ordinò al figlio di tornare a casa",
+        "Il padre disse che il figlio tornava",
+        "Il padre tornò a casa con il figlio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il padre ordinò al figlio di tornare a casa",
+      "spiegazione": "iussit + filium (acc.) + redire (inf.)."
+    },
+    {
+      "domanda": "Quale verbo è impersonale e regge un infinito soggetto?",
+      "opzioni": [
+        "dico (dico)",
+        "oportet (bisogna)",
+        "amo (amo)",
+        "iubeo (ordino)"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "oportet (bisogna)",
+      "spiegazione": "oportet = «bisogna». Gli altri hanno un soggetto personale."
+    },
+    {
+      "domanda": "«Licet mihi abire» significa:",
+      "opzioni": [
+        "Mi piace andar via",
+        "Devo andar via",
+        "Mi è permesso andar via",
+        "Non posso andar via"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Mi è permesso andar via",
+      "spiegazione": "licet + dativo + infinito = è permesso a me di..."
+    },
+    {
+      "domanda": "«Caesar venisse dicitur» significa:",
+      "opzioni": [
+        "Si dice che Cesare sia venuto",
+        "Si dice che Cesare venga",
+        "Cesare ordinò di venire",
+        "Cesare dice di essere venuto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Si dice che Cesare sia venuto",
+      "spiegazione": "dicitur è passivo: costruzione personale (nominativo + infinito). Venisse è anteriore."
+    },
+    {
+      "domanda": "Nella frase «Apparet te errare», chi sbaglia?",
+      "opzioni": [
+        "Io",
+        "Egli",
+        "Tu",
+        "Nessuno"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Tu",
+      "spiegazione": "apparet introduce un'infinitiva soggettiva: te (acc.) errare."
+    },
+    {
+      "domanda": "Quante di queste frasi sono infinitive vere (accusativo + infinito dopo un verbo di dire, pensare, sentire): «Dico te venire», «Volo venire», «Audio pueros ludere», «Pater filium exire vetat», «Credo Marcum errare»?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Cerca i verbi di dire, sentire e pensare con accusativo + infinito.",
+      "spiegazione": "Dico te venire, Audio pueros ludere, Credo Marcum errare (3). Volo venire è un infinito semplice; vetat è un verbo di divieto."
+    },
+    {
+      "domanda": "«Prohibeo te discedere» significa:",
+      "opzioni": [
+        "Voglio che parta tu",
+        "Ti ordino di partire",
+        "Dico che parti",
+        "Ti impedisco di partire"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ti impedisco di partire",
+      "spiegazione": "prohibeo regge accusativo + infinito: «ti impedisco di partire»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-14-a",
+      "type": "completa",
+      "lez": "Z2la14",
+      "liv": "base",
+      "titolo": "Iubeo e gli impersonali",
+      "q": "Completa con la parola giusta.",
+      "righe": [
+        "«Cesare ordinò ai soldati di costruire un ponte»: Caesar {{t:milites}} pontem facere iussit.",
+        "«Bisogna che tu venga»: {{t:oportet}} te venire.",
+        "«Mi è permesso venire»: {{t:licet}} mihi venire.",
+        "«È noto che Roma è grande»: {{t:constat}} Romam magnam esse."
+      ]
+    },
+    {
+      "id": "esz2la-14-b",
+      "type": "completa",
+      "lez": "Z2la14",
+      "liv": "medio",
+      "titolo": "Costruzioni dell'infinito",
+      "q": "Traduci.",
+      "righe": [
+        "<b>Pater filium exire vetat.</b>",
+        "Traduci: {{r:Il padre vieta al figlio di uscire|Il padre proibisce al figlio di uscire}}",
+        "<b>Caesar venisse dicitur.</b>",
+        "Traduci: {{r:Si dice che Cesare sia venuto|Si dice che Cesare è venuto|Cesare è detto essere venuto}}",
+        "<b>Marcus venire videtur.</b>",
+        "Traduci: {{r:Sembra che Marco venga|Marco sembra venire|Sembra che Marco viene}}"
+      ]
+    },
+    {
+      "id": "esz2la-14-c",
+      "type": "completa",
+      "lez": "Z2la14",
+      "liv": "verifica",
+      "titolo": "Quale costruzione?",
+      "q": "Classifica le frasi.",
+      "righe": [
+        "<b>Volo venire.</b> È {{s:*infinito semplice|infinitiva (verbo di dire)|impersonale + infinito}}.",
+        "<b>Dico te venire.</b> È {{s:infinito semplice|*infinitiva (verbo di dire)|impersonale + infinito}}.",
+        "<b>Oportet te venire.</b> È {{s:infinito semplice|infinitiva (verbo di dire)|*impersonale + infinito}}.",
+        "<b>Caesar milites castra munire iussit.</b> «milites» è {{s:nominativo|*accusativo|dativo}}."
+      ]
+    }
+  ]
+}

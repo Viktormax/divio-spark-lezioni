@@ -1,0 +1,120 @@
+{
+  "id": "cg1",
+  "titolo": "Enti geometrici e angoli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La geometria parte da pochi oggetti: punti, rette, piani. Da questi si costruiscono segmenti, angoli, figure. Questa lezione mette ordine nel vocabolario che userai per ogni dimostrazione.",
+    "goals": [
+      "Distinguere punto, retta, semiretta e segmento",
+      "Riconoscere angoli complementari, supplementari, opposti al vertice",
+      "Misurare e confrontare angoli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Punto</b>, <b>retta</b> e <b>piano</b> sono enti primitivi: non si definiscono, si descrivono. Per due punti passa <b>una e una sola</b> retta. Un <b>segmento</b> è la parte di retta tra due punti, una <b>semiretta</b> ha un'origine e va all'infinito.",
+      "spiegazioni_alternative": [
+        "Punto, retta e piano non si definiscono: si \"vedono\" (la punta di una matita, un filo teso, un foglio). Per due punti passa una sola retta. Un segmento ha due estremi, una semiretta ne ha uno e prosegue all'infinito."
+      ],
+      "prova": {
+        "domanda": "Quante rette passano per due punti distinti?",
+        "opzioni": [
+          "Una",
+          "Due",
+          "Infinite",
+          "Nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Assioma di partenza."
+      },
+      "perche": "Sono le regole del gioco (assiomi): da qui si deducono tutte le altre proprietà."
+    },
+    {
+      "testo": "Un <b>angolo</b> è la parte di piano compresa tra due semirette con la stessa origine (il vertice). Un angolo <b>retto</b> misura 90°, <b>piatto</b> 180°, <b>giro</b> 360°. Due angoli sono <b>complementari</b> se sommano 90°, <b>supplementari</b> se sommano 180°.",
+      "spiegazioni_alternative": [
+        "Un angolo è l'apertura tra due semirette. 90° retto, 180° piatto, 360° giro. Complementari: sommano 90°; supplementari: sommano 180°. Esempio: il complementare di 35° è 55°, il supplementare è 145°."
+      ],
+      "esempio_svolto": [
+        "Il complementare di 35°",
+        "90° − 35° = <b>55°</b>.",
+        "Il supplementare di 35° è 180° − 35° = <b>145°</b>."
+      ],
+      "prova": {
+        "domanda": "Il supplementare di 110° è…",
+        "opzioni": [
+          "70°",
+          "80°",
+          "250°",
+          "20°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "180° − 110°."
+      },
+      "perche": "Il retto è un quarto di giro. Complementare = completa il retto, supplementare = completa il piatto."
+    },
+    {
+      "testo": "Due rette che si incontrano formano quattro angoli. Quelli <b>opposti al vertice</b> sono <b>uguali</b>; quelli adiacenti sono supplementari.",
+      "spiegazioni_alternative": [
+        "Due rette che si incrociano formano quattro angoli. Quelli opposti sono uguali (opposti al vertice); quelli affiancati sommano 180° (adiacenti). Esempio: se uno è 40°, l'opposto è 40° e gli adiacenti sono 140°."
+      ],
+      "esempio_svolto": [
+        "Due rette formano un angolo di 50°",
+        "L'opposto al vertice è <b>50°</b>.",
+        "Gli adiacenti sono 180° − 50° = <b>130°</b>."
+      ],
+      "prova": {
+        "domanda": "Due rette incidenti formano un angolo di 70°. Quanto misurano gli altri tre?",
+        "opzioni": [
+          "110°, 70°, 110°",
+          "70°, 70°, 70°",
+          "110°, 110°, 110°",
+          "20°, 70°, 20°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Opposto 70°, adiacenti 110°."
+      },
+      "perche": "Un angolo e il suo opposto sono entrambi supplementari dello stesso angolo adiacente, quindi sono uguali."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Complementare di 20°.",
+      "risposta_numerica": 70,
+      "tolleranza": 0.01,
+      "suggerimento": "90° − 20°.",
+      "spiegazione": "70°."
+    },
+    {
+      "domanda": "Supplementare di 125°.",
+      "risposta_numerica": 55,
+      "tolleranza": 0.01,
+      "suggerimento": "180° − 125°.",
+      "spiegazione": "55°."
+    },
+    {
+      "domanda": "Angoli opposti al vertice sono…",
+      "opzioni": [
+        "uguali",
+        "supplementari",
+        "complementari",
+        "retti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uguali",
+      "spiegazione": "Proprietà delle rette incidenti."
+    },
+    {
+      "domanda": "Per un punto passano…",
+      "opzioni": [
+        "infinite rette",
+        "una retta",
+        "due rette",
+        "nessuna retta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "infinite rette",
+      "spiegazione": "Per un solo punto ne passano infinite."
+    }
+  ]
+}

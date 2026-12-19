@@ -1,0 +1,143 @@
+{
+  "id": "ia2",
+  "titolo": "L'atmosfera: composizione e strati",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Non la vediamo, ma pesa: sopra ogni metro quadrato di terreno c'è una colonna d'aria di circa 10 tonnellate. Perché non ci schiaccia?",
+    "goals": [
+      "Elencare i gas dell'atmosfera",
+      "Descrivere gli strati",
+      "Spiegare pressione e quota",
+      "Calcolare la temperatura in troposfera"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>atmosfera</b> è l'involucro di gas che avvolge la Terra, trattenuto dalla gravità. Composizione (aria secca): <b>azoto N₂ circa 78%</b>, <b>ossigeno O₂ circa 21%</b>, <b>argon circa 0,9%</b>, <b>anidride carbonica CO₂ circa 0,04%</b>, più tracce di altri gas; in più c'è <b>vapore acqueo</b> in quantità variabile (0-4%). L'atmosfera non ha un limite netto: si fa sempre più rarefatta con la quota. Più del 99% della massa si trova entro 30 km.",
+      "spiegazioni_alternative": [
+        "Tre gas fanno il 99,9%: azoto, ossigeno, argon.",
+        "0,04% = 4 parti su 10 000 = circa 420 ppm (parti per milione)."
+      ],
+      "esempio_svolto": [
+        "Quanta aria è ossigeno?",
+        "In 1000 L di aria secca ci sono circa 780 L di azoto e <b>210 L</b> di ossigeno (21%)."
+      ],
+      "prova": {
+        "domanda": "Il gas più abbondante nell'atmosfera è…",
+        "opzioni": [
+          "l'azoto",
+          "l'ossigeno",
+          "l'anidride carbonica",
+          "l'argon"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Circa il 78%."
+      },
+      "perche": "La CO₂ è poca in percentuale, ma pesa moltissimo sul clima: come il sale in una minestra, anche una piccola quantità cambia il risultato. L'ossigeno, necessario alla respirazione, è un prodotto della fotosintesi."
+    },
+    {
+      "testo": "Gli <b>strati</b> dell'atmosfera, dal basso: <b>troposfera</b> (fino a circa 8 km ai poli e 16-18 km all'equatore, in media 12 km): contiene quasi tutta l'aria e il vapore, e ci avvengono i fenomeni meteorologici; la temperatura <b>diminuisce</b> con la quota di circa <b>6,5 °C ogni km</b>. <b>Stratosfera</b> (fino a circa 50 km): qui c'è lo <b>strato di ozono</b>, che assorbe i raggi UV nocivi, e la temperatura <b>aumenta</b> con la quota. <b>Mesosfera</b> (fino a circa 85 km): freddissima, dove bruciano le meteore. <b>Termosfera</b>: l'aria è rarefattissima, le temperature sono molto alte, vi si formano le aurore e orbita la ISS. Più in alto l'<b>esosfera</b>, che sfuma nello spazio.",
+      "spiegazioni_alternative": [
+        "Ordine: Troposfera, Stratosfera, Mesosfera, Termosfera, Esosfera (TSMTE).",
+        "Le montagne sono più fredde perché in troposfera la temperatura scende con la quota."
+      ],
+      "esempio_svolto": [
+        "Temperatura in quota",
+        "Al livello del mare 15 °C; a 3000 m: 15 − 6,5 · 3 = <b>−4,5 °C</b>."
+      ],
+      "prova": {
+        "domanda": "Lo strato di ozono si trova nella…",
+        "opzioni": [
+          "stratosfera",
+          "troposfera",
+          "mesosfera",
+          "esosfera"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Assorbe gli UV."
+      },
+      "perche": "Il gradiente nella troposfera dipende dal fatto che il suolo, scaldato dal Sole, riscalda l'aria dal basso. L'ozono, invece, scalda la stratosfera assorbendo i raggi UV."
+    },
+    {
+      "testo": "La <b>pressione atmosferica</b> è il peso dell'aria sovrastante per unità di superficie. Al livello del mare vale circa <b>1013 hPa</b> (1 atm, circa 101 300 Pa). Diminuisce con la quota, perché c'è meno aria sopra: a circa 5500 m è già la metà. Per questo in montagna si fa più fatica a respirare: l'ossigeno è sempre il 21%, ma l'aria è meno densa. Non siamo schiacciati perché i fluidi del nostro corpo spingono verso l'esterno con la stessa pressione. La pressione si misura con il <b>barometro</b>, un'invenzione di Torricelli (1643).",
+      "spiegazioni_alternative": [
+        "1 atm = 1013 hPa = 760 mmHg.",
+        "Salendo la pressione scende, le orecchie si \"tappano\" per la differenza fra dentro e fuori."
+      ],
+      "esempio_svolto": [
+        "Aria in quota",
+        "A 5500 m la pressione è circa 1013/2 ≈ <b>506 hPa</b>, e a circa 11 000 m (quota di crociera di un aereo) circa un quarto di quella a livello del mare, 250 hPa."
+      ],
+      "prova": {
+        "domanda": "Salendo di quota la pressione atmosferica…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "resta uguale",
+          "diventa nulla subito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sopra di noi c'è meno aria."
+      },
+      "perche": "La percentuale di ossigeno è la stessa in cima all'Everest, ma lassù la pressione è circa un terzo: ogni respiro porta tre volte meno ossigeno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale gas costituisce circa il 21% dell'aria secca?",
+      "opzioni": [
+        "Ossigeno",
+        "Azoto",
+        "Argon",
+        "Anidride carbonica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ossigeno",
+      "spiegazione": "O₂ ≈ 21%."
+    },
+    {
+      "domanda": "In quale strato avvengono le nuvole e il tempo meteorologico?",
+      "opzioni": [
+        "Troposfera",
+        "Stratosfera",
+        "Termosfera",
+        "Esosfera"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Troposfera",
+      "spiegazione": "Lì sta quasi tutta l'aria e il vapore."
+    },
+    {
+      "domanda": "Che cosa fa lo strato di ozono?",
+      "opzioni": [
+        "Assorbe i raggi UV dannosi",
+        "Produce ossigeno",
+        "Forma le nuvole",
+        "Riflette le onde radio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Assorbe i raggi UV dannosi",
+      "spiegazione": "Protegge dagli UV."
+    },
+    {
+      "domanda": "Perché in alta montagna si respira peggio?",
+      "opzioni": [
+        "Perché la pressione è minore: meno ossigeno per respiro",
+        "Perché lassù non c'è più ossigeno nell'aria",
+        "Perché fa freddo e il corpo consuma di più",
+        "Perché nell'aria c'è più azoto che a valle"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Perché la pressione è minore: meno ossigeno per respiro",
+      "spiegazione": "La percentuale è uguale, la densità no."
+    },
+    {
+      "domanda": "Al livello del mare la temperatura è 15 °C. Quanti °C si hanno a 2000 m, con un calo di 6,5 °C/km?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "15 − 6,5 · 2.",
+      "spiegazione": "15 − 13 = 2 °C."
+    }
+  ]
+}

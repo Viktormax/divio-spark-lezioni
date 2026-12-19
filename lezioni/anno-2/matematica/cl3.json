@@ -1,0 +1,127 @@
+{
+  "id": "cl3",
+  "titolo": "Poligoni inscritti e circoscritti",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un poligono è inscritto se i suoi vertici stanno sulla circonferenza, circoscritto se i suoi lati la toccano. Sono due modi di \"incastrare\" una figura in un cerchio.",
+    "goals": [
+      "Riconoscere i poligoni inscritti e circoscritti",
+      "Applicare le condizioni per i quadrilateri",
+      "Calcolare con i poligoni regolari"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Triangolo: ha sempre una circonferenza <b>circoscritta</b> (centro = circocentro) e una <b>inscritta</b> (centro = incentro). <b>Quadrilatero</b>: è inscrivibile in una circonferenza se gli angoli opposti sono supplementari; è circoscrivibile se la somma di due lati opposti è uguale alla somma degli altri due.",
+      "spiegazioni_alternative": [
+        "Ogni triangolo ha un cerchio circoscritto (per i tre vertici) e uno inscritto (tangente ai tre lati). Per i quadrilateri servono condizioni: inscrivibile se gli angoli opposti sommano 180°, circoscrivibile se le somme dei lati opposti sono uguali."
+      ],
+      "esempio_svolto": [
+        "ABCD con lati 5, 7, 9, 3 (in ordine)",
+        "5 + 9 = 14 e 7 + 3 = 10: diversi.",
+        "Non è circoscrivibile a una circonferenza."
+      ],
+      "prova": {
+        "domanda": "Ogni triangolo ha una circonferenza inscritta?",
+        "opzioni": [
+          "Sì",
+          "No",
+          "Solo il rettangolo",
+          "Solo l'equilatero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'incentro è sempre interno."
+      },
+      "perche": "Per un triangolo il punto è unico; per i quadrilateri servono condizioni."
+    },
+    {
+      "testo": "<b>Poligoni regolari</b> (lati e angoli uguali): hanno sempre sia la circonferenza inscritta sia la circoscritta, con lo stesso centro. L'<b>apotema</b> è il raggio della circonferenza inscritta. Area = perimetro · apotema / 2.",
+      "spiegazioni_alternative": [
+        "Un poligono regolare ha tutti i lati e gli angoli uguali: ha un centro, un cerchio circoscritto (raggio = distanza del centro dai vertici) e uno inscritto (raggio = apotema). Area = perimetro × apotema / 2."
+      ],
+      "esempio_svolto": [
+        "Esagono regolare di lato 4",
+        "Il raggio circoscritto è uguale al lato: 4.",
+        "Apotema = lato · √3/2 = 4 · √3/2 = 2√3.",
+        "Perimetro = 6 · 4 = 24.",
+        "Area = perimetro · apotema / 2 = 24 · 2√3 / 2 = <b>24√3</b> (circa 41,6)."
+      ],
+      "prova": {
+        "domanda": "Un esagono regolare ha il raggio circoscritto uguale…",
+        "opzioni": [
+          "al lato",
+          "alla metà del lato",
+          "al doppio del lato",
+          "all'apotema"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Composto da 6 triangoli equilateri."
+      },
+      "perche": "Il poligono si scompone in n triangoli isosceli con vertice nel centro: base = lato, altezza = apotema."
+    },
+    {
+      "testo": "<b>Lunghezza e area del cerchio</b>: C = 2πr, A = πr². La lunghezza di un arco dipende dall'angolo al centro α: l = α/360° · 2πr. L'area del settore: α/360° · πr².",
+      "spiegazioni_alternative": [
+        "La circonferenza è 2πr e l'area πr². Un arco è la frazione α/360° della circonferenza, il settore la stessa frazione dell'area. Esempio: arco di 90° in un cerchio di raggio 4: (90/360)·2π·4 = 2π."
+      ],
+      "esempio_svolto": [
+        "Raggio 6, angolo 60°",
+        "Arco: 60/360 · 12π = <b>2π ≈ 6,28</b>.",
+        "Settore: 1/6 · 36π = <b>6π ≈ 18,85</b>."
+      ],
+      "prova": {
+        "domanda": "Circonferenza di raggio 3: lunghezza?",
+        "opzioni": [
+          "6π",
+          "9π",
+          "3π",
+          "12π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2πr."
+      },
+      "perche": "Un arco di α gradi è la frazione α/360 dell'intera circonferenza: la stessa frazione si applica all'area."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Raggio 10: area del cerchio in unità di π.",
+      "risposta_numerica": 100,
+      "tolleranza": 0.01,
+      "suggerimento": "r².",
+      "spiegazione": "100π."
+    },
+    {
+      "domanda": "Arco di 90° in una circonferenza di raggio 8: lunghezza in unità di π.",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "1/4 · 16π.",
+      "spiegazione": "4π."
+    },
+    {
+      "domanda": "Nel quadrilatero ABCD i lati misurano AB = 8, BC = 9, CD = 6, DA = 5 (AB e CD sono opposti, come BC e DA). È circoscrivibile a una circonferenza?",
+      "opzioni": [
+        "Sì",
+        "No",
+        "Solo se rombo",
+        "Dipende dagli angoli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sì",
+      "spiegazione": "AB + CD = 14 = BC + DA."
+    },
+    {
+      "domanda": "L'apotema di un poligono regolare è il raggio della circonferenza…",
+      "opzioni": [
+        "inscritta",
+        "circoscritta",
+        "esterna",
+        "tangente"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "inscritta",
+      "spiegazione": "Distanza dal centro al lato."
+    }
+  ]
+}

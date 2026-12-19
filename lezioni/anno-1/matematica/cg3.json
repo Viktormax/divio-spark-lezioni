@@ -1,0 +1,121 @@
+{
+  "id": "cg3",
+  "titolo": "Proprietà dei triangoli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "L'isoscele ha due angoli uguali, l'angolo esterno è sempre maggiore di ciascuno dei due interni non adiacenti, e il lato maggiore sta di fronte all'angolo maggiore. Sono proprietà che userai continuamente.",
+    "goals": [
+      "Usare le proprietà del triangolo isoscele",
+      "Applicare il teorema dell'angolo esterno",
+      "Confrontare lati e angoli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Triangolo isoscele</b>: gli <b>angoli alla base</b> sono uguali, e la bisettrice dell'angolo al vertice è anche altezza e mediana. È vero anche il contrario: se due angoli sono uguali, il triangolo è isoscele.",
+      "spiegazioni_alternative": [
+        "Il triangolo isoscele è simmetrico: gli angoli alla base sono uguali, e la linea che parte dal vertice ed è bisettrice è anche mediana e altezza. Vale anche al contrario: due angoli uguali implicano due lati uguali."
+      ],
+      "esempio_svolto": [
+        "Isoscele con angolo al vertice 40°",
+        "Gli altri due sommano 180° − 40° = 140°.",
+        "Sono uguali: <b>70° ciascuno</b>."
+      ],
+      "prova": {
+        "domanda": "Un isoscele ha un angolo alla base di 65°. Quanto misura l'angolo al vertice?",
+        "opzioni": [
+          "50°",
+          "65°",
+          "115°",
+          "25°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "180° − 130°."
+      },
+      "perche": "Si dimostra con la congruenza: la bisettrice divide il triangolo in due triangoli congruenti (1° criterio)."
+    },
+    {
+      "testo": "<b>Angolo esterno</b>: è l'angolo formato da un lato e dal prolungamento del lato adiacente. Misura la <b>somma dei due angoli interni non adiacenti</b>, quindi è maggiore di ciascuno di essi.",
+      "spiegazioni_alternative": [
+        "L'angolo esterno è il \"prolungamento\" di un lato che apre un angolo supplementare a quello interno. Misura quanto i due angoli interni opposti messi insieme. Esempio: angoli interni 50° e 60° → angolo esterno 110°."
+      ],
+      "esempio_svolto": [
+        "Triangolo con angoli 50°, 60°, 70°. Angolo esterno in corrispondenza dell'angolo di 70°",
+        "180° − 70° = 110°.",
+        "Verifica: 50° + 60° = <b>110°</b>."
+      ],
+      "prova": {
+        "domanda": "Gli angoli interni non adiacenti sono 30° e 45°. L'angolo esterno è…",
+        "opzioni": [
+          "75°",
+          "105°",
+          "15°",
+          "150°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "30° + 45°."
+      },
+      "perche": "L'angolo esterno e quello interno adiacente sommano 180°; anche i tre interni sommano 180°: sottraendo l'interno adiacente resta la somma degli altri due."
+    },
+    {
+      "testo": "<b>Confronto</b>: in un triangolo, al lato maggiore sta opposto l'angolo maggiore e viceversa. Se due lati sono uguali, gli angoli opposti sono uguali.",
+      "spiegazioni_alternative": [
+        "In un triangolo il lato più lungo sta di fronte all'angolo più grande. Se due lati sono uguali, anche gli angoli opposti sono uguali (isoscele)."
+      ],
+      "prova": {
+        "domanda": "Triangolo con lati 5, 7 e 9. L'angolo maggiore sta di fronte al lato…",
+        "opzioni": [
+          "9",
+          "5",
+          "7",
+          "non si sa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lato maggiore, angolo maggiore."
+      },
+      "perche": "Un lato più lungo \"apre\" di più l'angolo opposto: si vede muovendo i lati nella figura.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Isoscele con angolo al vertice 100°: angolo alla base?",
+      "risposta_numerica": 40,
+      "tolleranza": 0.01,
+      "suggerimento": "(180° − 100°)/2.",
+      "spiegazione": "40°."
+    },
+    {
+      "domanda": "Angolo esterno con interni non adiacenti 40° e 50°: quanto vale?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma.",
+      "spiegazione": "90°."
+    },
+    {
+      "domanda": "Il triangolo equilatero ha angoli di…",
+      "opzioni": [
+        "60°",
+        "45°",
+        "90°",
+        "30°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "60°",
+      "spiegazione": "180°/3."
+    },
+    {
+      "domanda": "Se due angoli di un triangolo sono uguali, il triangolo è…",
+      "opzioni": [
+        "isoscele",
+        "equilatero",
+        "rettangolo",
+        "scaleno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "isoscele",
+      "spiegazione": "Teorema inverso."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "y2it6",
+  "titolo": "Le subordinate: completive e relative",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "«Dico che…», «Spero di…», «L'amico che…»: sono frasi che non stanno in piedi da sole. Dipendono da una reggente e ne completano il senso. Imparare a distinguerle è la base della scrittura complessa.",
+    "goals": [
+      "Distinguere subordinate esplicite e implicite e indicare il grado",
+      "Riconoscere oggettive, soggettive, dichiarative e interrogative indirette",
+      "Riconoscere le relative e la differenza tra restrittive e appositive",
+      "Correggere gli usi sbagliati del «che»"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>subordinata</b> dipende da un'altra proposizione, la <b>reggente</b>. È <b>esplicita</b> se il suo verbo è di modo finito (<i>Penso che sia tardi</i>), <b>implicita</b> se è all'infinito, al gerundio o al participio (<i>Penso di essere in ritardo</i>). Il <b>grado</b> dice da chi dipende: di <b>1° grado</b> se dipende dalla principale, di <b>2° grado</b> se dipende da una subordinata di 1° grado, e così via.",
+      "approfondimento": "Il «che» è un segnale, non un'etichetta. «Dico che piove» (oggettiva), «Il libro che leggo» (relativa), «Sono così stanco che dormo» (consecutiva): la stessa parola, tre funzioni. Per decidere si fa una domanda: «dico che cosa?» → oggettiva; «quale libro?» → relativa. Errore tipico: segnare tutte le subordinate di 1° grado senza controllare da chi dipendono.",
+      "spiegazioni_alternative": [
+        "Principale = grado 0. Dipende da lei = 1° grado. Dipende da una di 1° grado = 2° grado.",
+        "Per trovare la reggente chiediti: questa frase completa quale verbo o quale nome?"
+      ],
+      "esempio_svolto": [
+        "Trova il grado",
+        "«Spero che tu mi dica perché sei arrabbiato.»",
+        "Verbi: spero (principale), dica, sei.",
+        "«che tu mi dica»: spero che cosa? Oggettiva di 1° grado.",
+        "«perché sei arrabbiato»: dica che cosa? Interrogativa indiretta, dipende da «dica»: 2° grado.",
+        "Catena: spero → dica → sei."
+      ],
+      "prova": {
+        "domanda": "Nel periodo «Ti dico che verrò se avrò tempo», «se avrò tempo» è di…",
+        "opzioni": [
+          "1° grado, dipende da «dico»",
+          "3° grado",
+          "grado zero",
+          "2° grado, dipende da «verrò»"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il «se» condiziona il verbo «verrò», che è già una subordinata di 1° grado: quindi 2° grado."
+      },
+      "perche": "Il grado fa vedere la «catena» del periodo. Chi sa dire da quale proposizione dipende ciascuna delle altre ha capito come è costruito il ragionamento.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le <b>completive</b> completano il verbo della reggente. <b>Oggettiva</b>: fa da complemento oggetto (<i>Dico che è tardi</i>, <i>Voglio che tu venga</i>). <b>Soggettiva</b>: fa da soggetto di un verbo impersonale (<i>Bisogna che tu parta</i>, <i>È importante studiare</i>). <b>Dichiarativa</b>: spiega un nome astratto (<i>Ho l'impressione che sia triste</i>). <b>Interrogativa indiretta</b>: riporta una domanda (<i>Chiedo se vieni</i>, <i>Non so chi sia</i>).",
+      "approfondimento": "Casi limite. «Voglio che tu venga» e «Voglio venire» hanno la stessa funzione, una esplicita e una implicita; l'implicita è possibile quando il soggetto è lo stesso. Il modo dipende dal verbo reggente: dopo verbi di dichiarazione (dire, sapere) c'è di solito l'indicativo; dopo verbi di opinione e volontà (credere, volere) il congiuntivo. Errori tipici: «Voglio che vieni» (→ <i>che tu venga</i>); confondere la dichiarativa (completa un nome: speranza, notizia, convinzione) con l'oggettiva (completa un verbo).",
+      "spiegazioni_alternative": [
+        "Oggettiva = «che cosa?». Soggettiva = «che cosa è importante / bisogna?». Dichiarativa = spiega un nome. Interrogativa indiretta = domanda raccontata.",
+        "Se puoi mettere un nome al posto della subordinata (la sua partenza, la notizia), tieni conto di quale funzione avrebbe quel nome."
+      ],
+      "esempio_svolto": [
+        "Riconosci la completiva",
+        "«È evidente che non hai studiato.»",
+        "Alla reggente chiedi: «che cosa è evidente?» → che non hai studiato.",
+        "La subordinata fa da soggetto di «è evidente» (verbo impersonale): soggettiva esplicita.",
+        "Confronto: «Dico che non hai studiato» → dico che cosa? Oggettiva."
+      ],
+      "prova": {
+        "domanda": "In «Ho la speranza che tutto vada bene» la subordinata è…",
+        "opzioni": [
+          "dichiarativa",
+          "soggettiva",
+          "oggettiva",
+          "relativa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Completa e spiega il nome «speranza»: dichiarativa."
+      },
+      "perche": "Domanda-test: alla reggente poni «che cosa?» e vedi se la subordinata risponde (oggettiva); oppure chiedi «che cosa è importante?» (soggettiva). La subordinata prende il posto di un complemento che avresti potuto esprimere con un nome.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>relativa</b> è introdotta da un pronome relativo (<b>che, cui, il quale, chi</b>) che sostituisce un nome già detto, l'<b>antecedente</b>. <i>Il libro che leggo è lungo</i>: «che» = il libro. <b>Cui</b> si usa dopo preposizione: <i>la scuola in cui studio</i>. La relativa può essere <b>restrittiva</b> (serve a identificare: <i>Gli studenti che hanno studiato passeranno</i>, solo quelli) o <b>appositiva</b> (aggiunge un'informazione tra virgole: <i>Gli studenti, che hanno studiato, passeranno</i>, tutti).",
+      "approfondimento": "Test per riconoscere una relativa: dopo un nome chiedi «quale?». «Quale libro? Quello che leggo»: relativa. Errori tipici del parlato: «Il ragazzo che gli ho parlato» (→ <i>a cui ho parlato</i>) e «La casa che ci abito» (→ <i>in cui abito</i>). Il «che» da solo funziona solo come soggetto o oggetto diretto; con una preposizione serve «cui» (o «il quale»).",
+      "spiegazioni_alternative": [
+        "Nome + che + verbo: probabile relativa. Verbo + che + frase: probabile oggettiva.",
+        "Con la virgola la relativa aggiunge una notizia su tutti; senza virgola sceglie un gruppo."
+      ],
+      "esempio_svolto": [
+        "Distingui i due «che»",
+        "«Penso che il libro che leggi sia lungo.»",
+        "Primo «che»: penso che cosa? Oggettiva.",
+        "Secondo «che»: quale libro? Quello che leggi: relativa.",
+        "Struttura: penso (principale) → che il libro sia lungo (oggettiva, 1°) con dentro «che leggi» (relativa di 2° grado, dipende da «libro»)."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene una relativa restrittiva?",
+        "opzioni": [
+          "Penso che i turisti abbiano perso il treno.",
+          "I turisti erano in ritardo, perciò hanno perso il treno.",
+          "I turisti che erano in ritardo hanno perso il treno.",
+          "I turisti, che erano in ritardo, hanno perso il treno."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Senza virgole la relativa identifica un gruppo preciso: hanno perso il treno solo i turisti in ritardo."
+      },
+      "perche": "La relativa evita di ripetere il nome e permette di unire due informazioni in una frase. La virgola davanti alla relativa non è un dettaglio: cambia il significato.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In «Dico che tornerò quando avrò finito», «quando avrò finito» è una subordinata temporale di…",
+      "opzioni": [
+        "3° grado",
+        "grado zero",
+        "2° grado",
+        "1° grado"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2° grado",
+      "spiegazione": "Dipende da «tornerò», che è una subordinata di 1° grado."
+    },
+    {
+      "domanda": "Quale subordinata è implicita?",
+      "opzioni": [
+        "Penso che tu abbia sbagliato.",
+        "Penso che sbagli spesso.",
+        "Penso che lui abbia ragione.",
+        "Penso di aver sbagliato."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Penso di aver sbagliato.",
+      "spiegazione": "«Di aver sbagliato» ha il verbo all'infinito passato: è implicita. Le altre hanno un verbo di modo finito."
+    },
+    {
+      "domanda": "Nel periodo «Sai chi ha vinto?» la subordinata è…",
+      "opzioni": [
+        "soggettiva implicita",
+        "interrogativa indiretta",
+        "oggettiva esplicita",
+        "relativa propria"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "interrogativa indiretta",
+      "spiegazione": "«Chi ha vinto» riporta una domanda in forma indiretta."
+    },
+    {
+      "domanda": "Conta le subordinate in: «Dico che il libro che mi hai prestato è bello perché lo ha scritto un mio amico.»",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Verbi: dico, hai prestato, è, ha scritto. Una sola è la principale.",
+      "spiegazione": "Dico = principale; «che il libro… è bello» oggettiva; «che mi hai prestato» relativa; «perché lo ha scritto…» causale: tre subordinate."
+    },
+    {
+      "domanda": "Quale frase contiene una relativa appositiva?",
+      "opzioni": [
+        "Mio fratello vive a Torino perché lavora lì.",
+        "Mio fratello, che vive a Torino, è medico.",
+        "Il fratello che vive a Torino è medico.",
+        "Penso che mio fratello viva a Torino."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Mio fratello, che vive a Torino, è medico.",
+      "spiegazione": "Le virgole segnalano un'informazione aggiunta su un nome già identificato."
+    },
+    {
+      "domanda": "Come si corregge «La casa che ci abito è vecchia»?",
+      "opzioni": [
+        "La casa in cui abito è vecchia.",
+        "La casa che abito in è vecchia.",
+        "La casa dove che abito è vecchia.",
+        "La casa cui ci abito è vecchia."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La casa in cui abito è vecchia.",
+      "spiegazione": "Con la preposizione serve «cui» (o «il quale») e il «ci» diventa inutile."
+    },
+    {
+      "domanda": "Quale frase contiene una subordinata soggettiva?",
+      "opzioni": [
+        "È importante che tu venga.",
+        "Dico che vengo.",
+        "Il libro che leggo è bello.",
+        "Chiedo se vieni."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "È importante che tu venga.",
+      "spiegazione": "«Che tu venga» è il soggetto di «è importante»: che cosa è importante?"
+    }
+  ]
+}

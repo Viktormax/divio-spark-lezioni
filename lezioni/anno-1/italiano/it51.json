@@ -1,0 +1,126 @@
+{
+  "id": "it51",
+  "titolo": "Il testo descrittivo",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Descrivere vuol dire far vedere a chi legge. Si può farlo con la precisione di un tecnico o con la sensibilità di un poeta.",
+    "goals": [
+      "Distinguere descrizione oggettiva e soggettiva",
+      "Organizzare una descrizione",
+      "Usare i cinque sensi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>descrizione oggettiva</b> informa con precisione, senza giudizi: misure, colori, forme, materiali (come una scheda tecnica). La <b>descrizione soggettiva</b> aggiunge impressioni e sentimenti dell'autore (<b>una casa cupa e minacciosa</b>). Usa aggettivi qualificativi, similitudini, metafore.",
+      "spiegazioni_alternative": [
+        "Se potresti misurarlo o fotografarlo, è oggettivo. Se dipende da come ti fa sentire, è soggettivo."
+      ],
+      "esempio_svolto": [
+        "\"La stanza misura 4 per 5 metri, ha una finestra a sud.\"",
+        "<b>Oggettiva</b>.",
+        "\"La stanza era soffocante, con quella finestra che sembrava un occhio.\"",
+        "<b>Soggettiva</b>."
+      ],
+      "prova": {
+        "domanda": "\"Il mare era una distesa d'argento\" è una descrizione…",
+        "opzioni": [
+          "soggettiva",
+          "oggettiva",
+          "tecnica",
+          "scientifica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Contiene una metafora e un'impressione."
+      },
+      "perche": "La stessa stanza raccontata da un agente immobiliare e da un bambino spaventato è descritta in modo diverso: cambia lo scopo."
+    },
+    {
+      "testo": "<b>Come si organizza</b>: si sceglie un <b>punto di vista</b> (dall'alto, dal basso, da fermo, in movimento) e un <b>ordine</b>: dal generale al particolare, da sinistra a destra, dal vicino al lontano. Si usano <b>indicatori spaziali</b> (davanti, dietro, a destra, più in là). Si descrive con <b>tutti i sensi</b>: vista, udito, olfatto, tatto, gusto.",
+      "spiegazioni_alternative": [
+        "Immagina una telecamera: parti da una panoramica e poi stringi sui dettagli."
+      ],
+      "prova": {
+        "domanda": "Un buon ordine descrittivo è…",
+        "opzioni": [
+          "dal generale al particolare",
+          "casuale",
+          "solo i colori",
+          "dal particolare al nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si guida l'occhio."
+      },
+      "perche": "Senza un ordine la descrizione diventa un elenco confuso: il lettore non riesce a costruire l'immagine."
+    },
+    {
+      "testo": "<b>Descrivere una persona</b>: aspetto fisico (altezza, capelli, occhi), abbigliamento, gesti, carattere (<b>ritratto</b>). Il <b>ritratto fisico</b> descrive il corpo, il <b>ritratto psicologico</b> il carattere. Un personaggio ben descritto mostra il carattere attraverso i gesti più che dichiararlo.",
+      "spiegazioni_alternative": [
+        "Mostra, non dire: sostituisci un'etichetta (generoso, timido) con un gesto che la dimostri."
+      ],
+      "prova": {
+        "domanda": "Quale frase \"mostra\" invece di dire?",
+        "opzioni": [
+          "Arrossì e guardò per terra",
+          "Era timido",
+          "Era molto timido",
+          "Si sa che era timido"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Mostra un gesto."
+      },
+      "perche": "\"Era generoso\" è debole. \"Divise il suo panino con un compagno senza dirlo a nessuno\" mostra la generosità."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una scheda tecnica è una descrizione…",
+      "opzioni": [
+        "oggettiva",
+        "soggettiva",
+        "poetica",
+        "narrativa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "oggettiva",
+      "spiegazione": "Dati senza giudizio."
+    },
+    {
+      "domanda": "Quale è un indicatore spaziale?",
+      "opzioni": [
+        "davanti a",
+        "ieri",
+        "purtroppo",
+        "quindi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "davanti a",
+      "spiegazione": "Posizione."
+    },
+    {
+      "domanda": "Il ritratto psicologico descrive…",
+      "opzioni": [
+        "il carattere",
+        "i vestiti",
+        "l'altezza",
+        "la casa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il carattere",
+      "spiegazione": "Aspetti interiori."
+    },
+    {
+      "domanda": "Quale senso viene attivato da \"profumo di pane caldo\"?",
+      "opzioni": [
+        "olfatto",
+        "udito",
+        "vista",
+        "tatto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "olfatto",
+      "spiegazione": "Odore."
+    }
+  ]
+}

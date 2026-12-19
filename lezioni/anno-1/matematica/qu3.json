@@ -1,0 +1,104 @@
+{
+  "id": "qu3",
+  "titolo": "Trapezi e aree dei quadrilateri",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il trapezio ha almeno una coppia di lati paralleli, le basi. Le formule delle aree si ricavano tutte dal rettangolo: basta scomporre la figura.",
+    "goals": [
+      "Riconoscere i trapezi",
+      "Calcolare l'area di parallelogramma, rombo, trapezio",
+      "Spiegare perché le formule funzionano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Trapezio</b>: quadrilatero con almeno una coppia di lati paralleli, le <b>basi</b> (B maggiore e b minore); se anche gli altri due lati sono paralleli è un parallelogramma (alcuni libri dicono «una sola coppia»: noi usiamo la definizione inclusiva, come per il quadrato che è anche rombo e rettangolo); l'<b>altezza</b> h è la distanza tra le basi. È isoscele se i lati obliqui sono uguali, rettangolo se uno è perpendicolare alle basi.",
+      "spiegazioni_alternative": [
+        "Il trapezio ha due basi parallele (B maggiore, b minore). L'altezza è la distanza tra le basi, misurata in perpendicolare. Isoscele: lati obliqui uguali; rettangolo: un lato obliquo perpendicolare alle basi."
+      ],
+      "prova": {
+        "domanda": "L'altezza di un trapezio è…",
+        "opzioni": [
+          "la distanza tra le basi",
+          "un lato obliquo",
+          "la base maggiore",
+          "la diagonale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Perpendicolare alle basi."
+      },
+      "perche": "L'altezza non è un lato obliquo: è sempre perpendicolare alle basi."
+    },
+    {
+      "testo": "<b>Aree</b>: parallelogramma A = b · h; triangolo A = b · h / 2; rombo A = (d₁ · d₂)/2; trapezio A = (B + b) · h / 2. Se a un trapezio affianchi una sua copia ruotata di 180° (rovesciata), ottieni un parallelogramma di base B + b.",
+      "spiegazioni_alternative": [
+        "Il trapezio: ne unisci due uguali (uno ribaltato) e ottieni un parallelogramma di base B + b e altezza h. Area del parallelogramma (B + b)·h, quindi quella del trapezio è la metà: (B + b)·h/2."
+      ],
+      "esempio_svolto": [
+        "Trapezio con B = 10, b = 6, h = 4",
+        "A = (10 + 6) · 4 / 2 = <b>32</b>."
+      ],
+      "prova": {
+        "domanda": "Rombo con diagonali 8 e 6: area?",
+        "opzioni": [
+          "24",
+          "48",
+          "14",
+          "12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8 · 6 / 2."
+      },
+      "perche": "Due trapezi uguali affiancati e rovesciati formano un parallelogramma di base (B + b) e altezza h: l'area del trapezio ne è la metà."
+    },
+    {
+      "testo": "<b>Equiscomponibilità</b>: figure che si possono scomporre in parti uguali hanno la stessa area. Per questo un parallelogramma è equivalente a un rettangolo con stessa base e stessa altezza.",
+      "spiegazioni_alternative": [
+        "Se tagli e ricomponi una figura senza sovrapporre pezzi, l'area non cambia. Per questo un parallelogramma ha la stessa area di un rettangolo con la stessa base e la stessa altezza."
+      ],
+      "prova": {
+        "domanda": "Parallelogrammi con stessa base e stessa altezza hanno…",
+        "opzioni": [
+          "la stessa area",
+          "lo stesso perimetro",
+          "gli stessi angoli",
+          "le stesse diagonali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Area = b · h."
+      },
+      "perche": "Si taglia un triangolo a un lato e lo si sposta all'altro: l'area non cambia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Trapezio B = 12, b = 8, h = 5: area?",
+      "risposta_numerica": 50,
+      "tolleranza": 0.01,
+      "suggerimento": "(12 + 8) · 5 / 2.",
+      "spiegazione": "50."
+    },
+    {
+      "domanda": "Parallelogramma base 7, altezza 4: area?",
+      "risposta_numerica": 28,
+      "tolleranza": 0.01,
+      "suggerimento": "b · h.",
+      "spiegazione": "28."
+    },
+    {
+      "domanda": "Rombo con diagonali 10 e 4: area?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "10 · 4 / 2.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Un quadrato di lato 5 ha area…",
+      "risposta_numerica": 25,
+      "tolleranza": 0.01,
+      "suggerimento": "Lato al quadrato.",
+      "spiegazione": "25."
+    }
+  ]
+}

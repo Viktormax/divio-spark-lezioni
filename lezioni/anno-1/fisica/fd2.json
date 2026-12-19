@@ -1,0 +1,134 @@
+{
+  "id": "fd2",
+  "titolo": "Legge di Stevin e vasi comunicanti",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché i sub sentono male alle orecchie in profondità, e perché le dighe sono più spesse alla base? La pressione di un liquido cresce con la profondità, e la formula è semplice.",
+    "goals": [
+      "Enunciare la legge di Stevin",
+      "Calcolare la pressione a una data profondità",
+      "Spiegare i vasi comunicanti",
+      "Distinguere pressione assoluta e relativa"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Legge di Stevin</b>: in un liquido di densità <b>ρ</b>, la pressione alla profondità <b>h</b> è <b>p = p₀ + ρ·g·h</b>, dove p₀ è la pressione in superficie (atmosferica, se il liquido è aperto). Cresce <b>linearmente</b> con la profondità. Per l'acqua (ρ = 1000 kg/m³): ogni 10 m di profondità aggiungono circa 1 atm (ρgh = 1000 · 9,8 · 10 ≈ 10⁵ Pa). Cambia profondità e liquido nella simulazione.",
+      "spiegazioni_alternative": [
+        "Sott'acqua si somma il peso della colonna d'acqua sopra di te alla pressione dell'aria sopra la superficie.",
+        "Per l'acqua: 10 m ≈ +1 atm. A 30 m sotto la superficie la pressione è circa 4 atm."
+      ],
+      "esempio_svolto": [
+        "Pressione a 20 m sott'acqua",
+        "ρgh = 1000 · 9,8 · 20 = 196 000 Pa ≈ 1,96 atm",
+        "p = 1 atm + 1,96 atm ≈ <b>3 atm</b>"
+      ],
+      "prova": {
+        "domanda": "La pressione di un liquido dipende dalla profondità e da…",
+        "opzioni": [
+          "la densità",
+          "la forma del recipiente",
+          "la quantità totale",
+          "l'area del fondo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p = ρ g h."
+      },
+      "perche": "Immagina una colonna di liquido sopra un punto: la pressione è il peso della colonna per unità di area, cioè ρ·V·g/A = ρ·h·g. Dipende solo da h e ρ, <b>non</b> dalla forma del recipiente né dalla quantità totale di liquido: un tubo sottile e un lago, alla stessa profondità, hanno la stessa pressione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Paradosso idrostatico e vasi comunicanti</b>. La pressione sul fondo dipende solo da h, non dalla forma: tre recipienti diversi, pieni alla stessa altezza di liquido, hanno la stessa pressione sul fondo (e quindi, a parità di area, la stessa forza), anche se contengono quantità diverse di liquido. Ne segue che in <b>vasi comunicanti</b> lo stesso liquido raggiunge lo <b>stesso livello</b> in tutti i rami, qualunque sia la forma. Con due liquidi non miscibili le altezze sono inversamente proporzionali alle densità: <b>ρ₁h₁ = ρ₂h₂</b>.",
+      "spiegazioni_alternative": [
+        "I livelli si eguagliano perché la pressione al fondo, ρ g h, deve essere uguale in ogni ramo.",
+        "Con olio (più leggero) e acqua: l'olio sta più in alto, in proporzione inversa alle densità."
+      ],
+      "esempio_svolto": [
+        "Tubo a U con acqua (ρ = 1000) e olio (ρ = 800). L'acqua è alta 20 cm",
+        "ρ_a·h_a = ρ_o·h_o → h_o = 1000 · 20/800 = <b>25 cm</b>"
+      ],
+      "prova": {
+        "domanda": "In due vasi comunicanti con lo stesso liquido, i livelli…",
+        "opzioni": [
+          "sono uguali",
+          "sono diversi",
+          "dipendono dalla forma",
+          "dipendono dall'area"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stessa pressione al fondo."
+      },
+      "perche": "Se i livelli fossero diversi, alla stessa quota del fondo ci sarebbe una pressione diversa e il liquido si muoverebbe finché non si pareggia. È il principio degli acquedotti: l'acqua sale in casa fino al livello del serbatoio."
+    },
+    {
+      "testo": "<b>Pressione assoluta e relativa</b>. La <b>pressione assoluta</b> include quella atmosferica (p = p₀ + ρgh). La <b>pressione relativa</b> (o manometrica) è solo la parte in eccesso rispetto all'atmosfera (ρgh): la misurano le gomme dell'auto (2,2 bar è la differenza con l'esterno). Il <b>manometro a U</b> misura questa differenza con il dislivello h di un liquido: Δp = ρ·g·h.",
+      "spiegazioni_alternative": [
+        "Relativa = assoluta − atmosferica. Se non specifichi, \"pressione\" nei problemi di fluidi di solito è assoluta; leggi il testo."
+      ],
+      "esempio_svolto": [
+        "Manometro a mercurio (ρ = 13 600) con dislivello 5 cm",
+        "Δp = 13 600 · 9,8 · 0,05 ≈ <b>6660 Pa</b>"
+      ],
+      "prova": {
+        "domanda": "La pressione relativa è…",
+        "opzioni": [
+          "assoluta − atmosferica",
+          "assoluta + atmosferica",
+          "uguale all'assoluta",
+          "sempre zero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Parte in eccesso."
+      },
+      "perche": "Per questo una gomma \"a 2 bar\" ha in realtà circa 3 bar di pressione assoluta all'interno. Contano le differenze di pressione: sono quelle che spingono."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "ρ = 1000, g = 10, h = 5 m: ρgh (Pa)",
+      "risposta_numerica": 50000,
+      "tolleranza": 10,
+      "suggerimento": "1000·10·5.",
+      "spiegazione": "5×10⁴."
+    },
+    {
+      "domanda": "A che profondità in acqua la pressione relativa è 2 atm (circa)? (m)",
+      "risposta_numerica": 20,
+      "tolleranza": 1,
+      "suggerimento": "10 m per atm.",
+      "spiegazione": "20 m."
+    },
+    {
+      "domanda": "Due liquidi in un tubo a U: h₁ = 10 cm (ρ = 1000). ρ₂ = 500: h₂ (cm)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "ρ₁h₁ = ρ₂h₂.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "La pressione sul fondo di un recipiente dipende da…",
+      "opzioni": [
+        "la profondità e la densità",
+        "il volume totale del liquido",
+        "la forma del recipiente",
+        "la larghezza del fondo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la profondità e la densità",
+      "spiegazione": "ρgh."
+    },
+    {
+      "domanda": "Raddoppiando h, la pressione relativa…",
+      "opzioni": [
+        "raddoppia",
+        "quadruplica",
+        "si dimezza",
+        "resta uguale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "raddoppia",
+      "spiegazione": "Proporzionale a h."
+    }
+  ]
+}

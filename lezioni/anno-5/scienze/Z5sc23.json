@@ -1,0 +1,391 @@
+{
+  "id": "Z5sc23",
+  "titolo": "La Terra come sistema: carbonati-silicati, grandi province magmatiche, estinzioni",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Se la Terra interna e la superficie fossero due mondi separati, un'eruzione non potrebbe cambiare il clima. Invece i vulcani emettono CO₂, le rocce la sequestrano, gli oceani si acidificano e gli organismi muoiono: un unico sistema, con tempi che vanno da pochi anni a centinaia di milioni.",
+    "goals": [
+      "Descrivere il ciclo carbonati-silicati e il suo effetto stabilizzante",
+      "Collegare le grandi province magmatiche alle estinzioni",
+      "Descrivere il PETM come analogo di riscaldamento rapido",
+      "Confrontare emissioni vulcaniche e antropiche e riflettere sul metodo scientifico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b> (Z5sc01-03: clima; Z5sc20-21: tettonica). Il <b>ciclo carbonati-silicati</b> regola la CO₂ su tempi di milioni di anni. (1) I <b>vulcani</b> e le dorsali emettono CO₂. (2) La CO₂ si scioglie nella pioggia (acido carbonico, pH circa 5,6 per acqua pura in equilibrio con 420 ppm) e <b>altera i silicati</b> delle rocce: CaSiO₃ + 2CO₂ + H₂O → Ca²⁺ + 2HCO₃⁻ + SiO₂. (3) I fiumi portano ioni al mare; gli organismi formano <b>carbonato di calcio</b> (Ca²⁺ + 2HCO₃⁻ → CaCO₃ + CO₂ + H₂O). (4) I sedimenti scendono in <b>subduzione</b>, e il carbonio torna al vulcanismo. <b>Retroazione negativa</b>: più CO₂ → più caldo → più pioggia e alterazione più rapida (le reazioni chimiche sono più veloci con la temperatura: nell'Arrhenius ×1,9-2,8 per +10 °C, a seconda dell'energia) → più CO₂ rimossa → raffreddamento. Questo spiega perché il clima è rimasto abitabile per miliardi di anni nonostante un Sole 30% più debole all'inizio (Z5sc01). Tempi: da centinaia di migliaia a milioni di anni. È <b>troppo lento</b> per compensare in tempi umani le emissioni attuali.",
+      "spiegazioni_alternative": [
+        "Vulcani → CO₂ → alterazione dei silicati → carbonati → subduzione.",
+        "Retroazione negativa su scala di 10⁵-10⁶ anni."
+      ],
+      "esempio_svolto": [
+        "Sole giovane ≈ 70% dell'attuale (circa 30% in meno).",
+        "Alterazione più veloce con T: ×1,9 per +10 °C se E = 50 kJ/mol."
+      ],
+      "prova": {
+        "domanda": "Perché il ciclo carbonati-silicati è una retroazione negativa?",
+        "opzioni": [
+          "perché una diminuzione di CO₂ produce un riscaldamento globale",
+          "perché un aumento di temperatura accelera l'alterazione e riduce la CO₂",
+          "perché i vulcani si spengono se la temperatura aumenta",
+          "perché la subduzione si ferma quando il clima si raffredda"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Un cambiamento innesca una risposta che lo contrasta."
+      },
+      "perche": "Un termostato lento. Oggi immettiamo CO₂ in decenni, cioè migliaia di volte più in fretta di quanto il ciclo la possa rimuovere: per questo il carbonio emesso resta nel sistema per tempi molto lunghi."
+    },
+    {
+      "testo": "<b>Grandi province magmatiche (LIP) ed estinzioni.</b> Una LIP è un'enorme eruzione di basalti (oltre 10⁵-10⁶ km³ in meno di qualche milione di anni): Trappole siberiane (circa 252 Ma, fine Permiano), Provincia magmatica dell'Atlantico centrale (CAMP, circa 201 Ma, fine Triassico), Trappole del Deccan (circa 66 Ma, fine Cretaceo), Karoo-Ferrar (circa 183 Ma). Coincidenze di data con le estinzioni di massa (Z5sc16): le più forti sono Siberia-Permiano e CAMP-Triassico. <b>Meccanismi proposti</b>: CO₂ (riscaldamento), SO₂ (raffreddamento a breve termine e piogge acide), metano e CO₂ prodotti dal contatto del magma con rocce sedimentarie ricche di carbonio, acidificazione e anossia oceaniche. A fine Cretaceo coesistono LIP e impatto (Chicxulub): il peso relativo delle due cause è discusso. <b>Metodo</b>: correlazione di date e meccanismi plausibili; la correlazione non prova la causa, ma il numero di coincidenze la rende più forte.",
+      "spiegazioni_alternative": [
+        "LIP: Siberia (252), CAMP (201), Deccan (66).",
+        "Meccanismi: CO₂, SO₂, metano, anossia."
+      ],
+      "esempio_svolto": [
+        "Fine Permiano: 252 Ma; fine Triassico: 201 Ma; fine Cretaceo: 66 Ma.",
+        "252 − 201 = 51 milioni di anni fra i primi due eventi."
+      ],
+      "prova": {
+        "domanda": "Perché una coincidenza di date fra vulcanismo ed estinzione non basta come prova?",
+        "opzioni": [
+          "perché le date delle eruzioni non si possono misurare",
+          "perché i vulcani non emettono mai gas nell'atmosfera",
+          "perché le estinzioni sono un fenomeno non osservabile",
+          "perché una correlazione non dimostra la causa senza un meccanismo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Servono meccanismi e prove indipendenti."
+      },
+      "perche": "Una correlazione ripetuta (4 casi su 5 con grande vulcanismo contemporaneo) è un indizio forte ma non una dimostrazione: servono i meccanismi, che vengono verificati con isotopi e modelli."
+    },
+    {
+      "testo": "<b>Il PETM e il confronto con oggi.</b> Il <b>massimo termico Paleocene-Eocene</b> (PETM, circa 56 milioni di anni fa) fu un riscaldamento globale di circa <b>5-8 °C</b> in un tempo stimato di circa 20 000 anni o meno (il valore è discusso), con un forte calo del δ¹³C (segnale di carbonio «leggero», di origine organica) e acidificazione degli oceani: molti foraminiferi del fondo scomparvero. Il recupero richiese circa 150 000-200 000 anni. È un <b>analogo parziale</b> delle emissioni attuali: il carbonio rilasciato è stimato in migliaia di GtC, ma a ritmo molto più lento delle emissioni attuali, almeno secondo gran parte delle stime. <b>Confronto emissioni</b>: le emissioni vulcaniche di CO₂ (terrestri e sottomarine) sono stimate in circa 0,3 GtCO₂/anno; quelle antropiche, circa 42 GtCO₂/anno (Global Carbon Budget 2025): un rapporto di circa <b>127 volte</b> (42/0,33), cioè dell'ordine di 100 volte. Quindi le eruzioni normali non spiegano il riscaldamento attuale. L'impronta isotopica del carbonio atmosferico (δ¹³C in calo, ¹⁴C assente nei combustibili fossili: effetto Suess) indica l'origine fossile della CO₂ aggiunta.",
+      "spiegazioni_alternative": [
+        "PETM: 5-8 °C, ~56 Ma, recupero 150-200 ka.",
+        "Antropiche/vulcaniche ≈ 42/0,33 ≈ 127."
+      ],
+      "esempio_svolto": [
+        "42/0,33 = 127,3.",
+        "Il ¹⁴C manca nei combustibili fossili (troppo antichi): la CO₂ aggiunta è «morta»."
+      ],
+      "prova": {
+        "domanda": "Quale prova indipendente mostra l'origine fossile della CO₂ aggiunta?",
+        "opzioni": [
+          "l'aumento della temperatura media nei decenni recenti",
+          "l'aumento dei terremoti nelle zone vulcaniche attive",
+          "la maggiore luminosità del Sole negli ultimi decenni",
+          "il calo del δ¹³C e del ¹⁴C atmosferico (effetto Suess)"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Carbonio fossile: povero di ¹³C e privo di ¹⁴C."
+      },
+      "perche": "Si risponde a un'obiezione frequente («i vulcani emettono di più») con numeri e con una seconda prova indipendente (isotopi): è il metodo corretto, e non richiede alcuna presa di posizione politica."
+    },
+    {
+      "testo": "<b>Collegamenti: scienza e cultura.</b> <b>Filosofia della scienza</b>: Thomas Kuhn (<i>La struttura delle rivoluzioni scientifiche</i>, 1962) descrive il passaggio da un paradigma a un altro con le «rivoluzioni»: la tettonica a placche (accettata fra anni '60 e '70, dopo Wegener) è un esempio. Karl Popper: una teoria si controlla cercando di falsificarla. <b>Letteratura</b>: Leopardi, nella <i>Ginestra</i> (1836), mette in scena il Vesuvio e le città sepolte: la natura indifferente ai destini umani, e la risposta etica («social catena») alla fragilità. Resta nel testo la sola immagine, senza citazione estesa. <b>Latino</b>: Plinio il Giovane nelle lettere a Tacito (Epist. VI, 16 e 20) descrive l'eruzione del Vesuvio del 79 d.C. e la morte dello zio: è una testimonianza scientifica ante litteram (la «pigna» di cenere, i terremoti, l'oscurità), usata ancora oggi dai vulcanologi. <b>Storia</b>: nel 79 d.C. Pompei ed Ercolano furono sepolte; il Vesuvio ha avuto numerose eruzioni dopo (1631, 1944). <b>Italiano e Cittadinanza</b>: informare in modo corretto sul rischio è parte dell'educazione civica (piani di protezione civile, informazione sui Campi Flegrei e sul Vesuvio).",
+      "spiegazioni_alternative": [
+        "Kuhn 1962: paradigmi e rivoluzioni. Popper: falsificabilità.",
+        "Plinio il Giovane (Epist. VI, 16 e 20): eruzione del 79 d.C."
+      ],
+      "esempio_svolto": [
+        "Tettonica a placche: da deriva (Wegener 1912) ad accettazione (anni '60): circa 50 anni.",
+        "Vesuvio: 79 d.C., 1631, 1944."
+      ],
+      "prova": {
+        "domanda": "Perché le lettere di Plinio il Giovane sono utili ai vulcanologi?",
+        "opzioni": [
+          "perché contengono misure strumentali dei sismografi dell'epoca",
+          "perché descrivono con precisione fenomeni dell'eruzione del 79 d.C.",
+          "perché provano che il Vesuvio non è più attivo da allora",
+          "perché indicano la data esatta di tutte le eruzioni successive"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Testimone oculare: la colonna eruttiva «a pino»."
+      },
+      "perche": "Leopardi e Plinio mostrano due modi di guardare lo stesso evento: la testimonianza e la riflessione. La scienza dà i numeri, la cultura il senso: insieme sono l'educazione al rischio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale processo toglie CO₂ dall'atmosfera su scala di milioni di anni?",
+      "opzioni": [
+        "l'eruzione dei vulcani nelle dorsali oceaniche",
+        "la fusione dei ghiacciai alle alte latitudini",
+        "l'alterazione dei silicati con formazione di carbonati",
+        "la respirazione degli organismi del suolo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "l'alterazione dei silicati con formazione di carbonati",
+      "spiegazione": "Ciclo carbonati-silicati."
+    },
+    {
+      "domanda": "Perché il ciclo carbonati-silicati non può compensare le emissioni attuali?",
+      "opzioni": [
+        "perché è troppo lento rispetto al ritmo umano",
+        "perché si è fermato definitivamente da milioni di anni",
+        "perché funziona solo sotto i 0 °C di temperatura",
+        "perché le emissioni umane sono più piccole dei vulcani"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "perché è troppo lento rispetto al ritmo umano",
+      "spiegazione": "Scala di 10⁵-10⁶ anni."
+    },
+    {
+      "domanda": "Emissioni antropiche 42 GtCO₂/anno e vulcaniche 0,33 GtCO₂/anno. Quante volte maggiori le prime? (arrotonda)",
+      "risposta_numerica": 127,
+      "tolleranza": 3,
+      "suggerimento": "42/0,33.",
+      "spiegazione": "42/0,33 ≈ 127."
+    },
+    {
+      "domanda": "Che cosa indica un calo del δ¹³C durante il PETM?",
+      "opzioni": [
+        "un forte raffreddamento globale del pianeta",
+        "l'immissione di molto carbonio di origine organica",
+        "un aumento del carbonio di origine carbonatica",
+        "un'assenza di carbonio nell'atmosfera"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "l'immissione di molto carbonio di origine organica",
+      "spiegazione": "Carbonio leggero, povero in ¹³C."
+    },
+    {
+      "domanda": "Fra la fine del Permiano (252 Ma) e la fine del Triassico (201 Ma): quanti milioni di anni?",
+      "risposta_numerica": 51,
+      "tolleranza": 0.01,
+      "suggerimento": "Sottrazione.",
+      "spiegazione": "252 − 201 = 51."
+    },
+    {
+      "domanda": "Quale tra queste è una LIP associata alla fine del Permiano?",
+      "opzioni": [
+        "le Trappole del Deccan",
+        "il vulcano Krakatoa",
+        "la caldera dei Campi Flegrei",
+        "le Trappole siberiane"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "le Trappole siberiane",
+      "spiegazione": "Circa 252 Ma."
+    },
+    {
+      "domanda": "Che cosa significa che una correlazione non prova la causa?",
+      "opzioni": [
+        "che serve un meccanismo verificato oltre alla coincidenza",
+        "che le coincidenze di date non esistono mai",
+        "che la causa di un evento è sempre sconosciuta",
+        "che una correlazione è sempre dovuta al caso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "che serve un meccanismo verificato oltre alla coincidenza",
+      "spiegazione": "Metodo: correlazione, meccanismo, prove indipendenti."
+    },
+    {
+      "domanda": "Chi descrisse l'eruzione del Vesuvio del 79 d.C. in lettere a Tacito?",
+      "opzioni": [
+        "Plinio il Vecchio",
+        "Lucrezio",
+        "Plinio il Giovane",
+        "Seneca"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Plinio il Giovane",
+      "spiegazione": "Epist. VI, 16 e 20; Plinio il Vecchio morì nell'eruzione."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-23a",
+      "type": "problema",
+      "lez": "Z5sc23",
+      "liv": "base",
+      "titolo": "Vulcani e emissioni umane",
+      "q": "Emissioni antropiche di CO₂: 42,2 GtCO₂/anno (Global Carbon Budget 2025). Emissioni vulcaniche: circa 0,33 GtCO₂/anno (stima, da verificare). C/CO₂ = 12/44.",
+      "dati": [
+        "42 GtCO₂/anno",
+        "0,33 GtCO₂/anno"
+      ],
+      "parti": [
+        {
+          "q": "Quante volte le emissioni umane superano quelle vulcaniche (usa 42)?",
+          "sol": {
+            "v": 127,
+            "tol": 1
+          },
+          "hint": [
+            "42 ÷ 0,33."
+          ],
+          "svolto": [
+            "42 ÷ 0,33 = 127."
+          ]
+        },
+        {
+          "q": "Quale percentuale delle emissioni umane (42) rappresentano quelle vulcaniche (due decimali)?",
+          "sol": {
+            "v": 0.79,
+            "tol": 0.02
+          },
+          "hint": [
+            "0,33 ÷ 42 · 100."
+          ],
+          "svolto": [
+            "0,79%."
+          ]
+        },
+        {
+          "q": "Emissioni umane (42,2 GtCO₂) in GtC.",
+          "sol": {
+            "v": 11.5,
+            "tol": 0.1
+          },
+          "hint": [
+            "42,2 · 12 ÷ 44."
+          ],
+          "svolto": [
+            "42,2 · 0,2727 = 11,5 GtC."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-23b",
+      "type": "ordina",
+      "lez": "Z5sc23",
+      "liv": "medio",
+      "titolo": "Il ciclo carbonati-silicati",
+      "q": "Ordina i passaggi del ciclo.",
+      "items": [
+        "I vulcani e le dorsali emettono CO₂",
+        "La CO₂ si scioglie nella pioggia e altera le rocce silicatiche",
+        "I fiumi portano ioni al mare, dove gli organismi formano CaCO₃",
+        "I sedimenti sprofondano in subduzione e il carbonio ritorna al vulcanismo"
+      ],
+      "nota": "È una retroazione negativa: più caldo, più alterazione, meno CO₂."
+    },
+    {
+      "id": "esz5sc-23c",
+      "type": "problema",
+      "lez": "Z5sc23",
+      "liv": "verifica",
+      "titolo": "Ritmi di riscaldamento a confronto",
+      "q": "Confronto semplificato dei ritmi. PETM: +5 °C in circa 20 000 anni (valore discusso). Oggi: circa +1,4 °C in 175 anni (1850-2025).",
+      "dati": [
+        "PETM: 5 °C / 20 000 anni",
+        "oggi: 1,4 °C / 175 anni"
+      ],
+      "parti": [
+        {
+          "q": "Ritmo del PETM (°C per millennio, due decimali).",
+          "sol": {
+            "v": 0.25,
+            "tol": 0.01
+          },
+          "hint": [
+            "5 ÷ 20."
+          ],
+          "svolto": [
+            "5 ÷ 20 = 0,25 °C/millennio."
+          ]
+        },
+        {
+          "q": "Ritmo attuale (°C per millennio).",
+          "sol": {
+            "v": 8,
+            "tol": 0.1
+          },
+          "hint": [
+            "1,4 ÷ 0,175."
+          ],
+          "svolto": [
+            "1,4 ÷ 0,175 = 8,0 °C/millennio."
+          ]
+        },
+        {
+          "q": "Quante volte il ritmo attuale supera quello del PETM?",
+          "sol": {
+            "v": 32,
+            "tol": 0.5
+          },
+          "hint": [
+            "8 ÷ 0,25."
+          ],
+          "svolto": [
+            "32."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-23ap",
+      "type": "aperta",
+      "lez": "Z5sc23",
+      "liv": "medio",
+      "titolo": "«I vulcani emettono più CO₂ degli esseri umani»",
+      "q": "Rispondi con dati e metodo a questa affermazione, citando almeno due prove indipendenti.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "Che confronto numerico si può fare?",
+        "Che cosa dicono gli isotopi del carbonio?"
+      ],
+      "modello": "L'affermazione non è corretta. Le emissioni vulcaniche di anidride carbonica sono stimate in circa 0,3 miliardi di tonnellate all'anno, mentre quelle umane sono circa 42 miliardi: il rapporto è di circa cento volte, dunque le eruzioni ordinarie non spiegano l'aumento. Una seconda prova indipendente sono gli isotopi: nella CO₂ in più cala il carbonio-13 e il carbonio-14 è assente, perché il carbonio dei combustibili fossili è molto antico. Una correlazione di date non basta, servono sempre un confronto quantitativo e un meccanismo verificato.",
+      "concetti": [
+        {
+          "k": "num",
+          "nome": "Confronto numerico",
+          "sin": [
+            "0,3",
+            "42",
+            "cento volte",
+            "100 volte",
+            "127"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "iso",
+          "nome": "Isotopi del carbonio",
+          "sin": [
+            "isotop",
+            "carbonio-13",
+            "carbonio-14",
+            "13c",
+            "14c"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fos",
+          "nome": "Carbonio fossile antico",
+          "sin": [
+            "fossil",
+            "antico"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "met",
+          "nome": "Metodo: correlazione e meccanismo",
+          "sin": [
+            "correlazione",
+            "meccanismo"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "vul",
+          "nome": "Emissioni vulcaniche",
+          "sin": [
+            "vulcan",
+            "eruzion"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

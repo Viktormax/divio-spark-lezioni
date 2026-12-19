@@ -1,0 +1,463 @@
+{
+  "id": "z3l13",
+  "titolo": "I verbi deponenti e semideponenti",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un verbo che sembra passivo ma agisce: il paradosso del deponente.",
+    "goals": [
+      "Riconoscere forma passiva e senso attivo",
+      "Coniugare hortor, vereor, sequor, patior",
+      "Riconoscere il participio perfetto con valore attivo",
+      "Riconoscere i semideponenti (audeo, gaudeo, soleo, fido)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>deponenti</b> hanno la <b>forma passiva</b> ma il <b>significato attivo</b>. <i>Hortor</i> non vuol dire «sono esortato»: vuol dire «esorto». L'enunciato è <i>hortor, hortari, hortatus sum</i>. Presente indicativo: <i>hortor, hortaris, hortatur, hortamur, hortamini, hortantur</i>. Il nome viene da <i>deponere</i>: questi verbi hanno «deposto» il significato passivo. Nel kit trovi il congiuntivo presente: <i>horter, horteris, hortetur...</i>, che segue il modello del passivo.",
+      "spiegazioni_alternative": [
+        "Deponente = forma passiva, significato attivo.",
+        "Si riconosce dall'enunciato."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un deponente",
+        "Hortor: forma passiva, senso attivo.",
+        "Enunciato: hortor, hortari, hortatus sum.",
+        "Non esiste un hortor attivo: la forma passiva è l'unica."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «hortatur»?",
+        "opzioni": [
+          "Esortò",
+          "È esortato",
+          "Sarà esortato",
+          "Esorta"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Hortatur è la 3ª singolare del presente di hortor, deponente: senso attivo."
+      },
+      "perche": "In italiano non esistono verbi simili: il latino ne ha circa duecento, e molti sono frequenti (hortor, vereor, sequor, patior, loquor, proficiscor). Vanno riconosciuti dall'enunciato.",
+      "interattivo": true
+    },
+    {
+      "testo": "I deponenti si coniugano come quattro tipi: <i>hortor</i> (1ª), <i>vereor</i> (2ª), <i>sequor</i> (3ª), <i>largior</i> (4ª), e <i>patior</i> (3ª in -io). Le forme sono le stesse dei passivi delle quattro coniugazioni. Nella tabella trovi il presente, l'infinito, il perfetto e il significato. Il perfetto è composto: participio perfetto + sum (<i>hortatus sum</i> «ho esortato»).",
+      "spiegazioni_alternative": [
+        "Quattro coniugazioni di deponenti, più patior.",
+        "Perfetto: participio perfetto + sum."
+      ],
+      "esempio_svolto": [
+        "Leggere un enunciato",
+        "Sequor, sequi, secutus sum: 3ª coniugazione, «seguo».",
+        "Il perfetto è un participio + sum.",
+        "Secutus sum: «ho seguito»."
+      ],
+      "prova": {
+        "domanda": "Qual è l'infinito presente di «sequor»?",
+        "opzioni": [
+          "sequor",
+          "sequere",
+          "sequi",
+          "secutus esse"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'infinito presente dei deponenti ha forma passiva: sequi. Sequere è l'imperativo."
+      },
+      "perche": "Ricorda: l'infinito presente termina in -ari, -eri, -i, -iri. Se l'enunciato ha l'infinito in -i, -ari o -eri e il verbo ha una forma passiva, probabilmente è un deponente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>participio perfetto</b> dei deponenti ha <b>valore attivo</b>: <i>hortatus</i> «avendo esortato», <i>secutus</i> «avendo seguito», <i>profectus</i> «partito». È molto frequente: <i>Caesar milites hortatus ad castra contendit</i>, «Cesare, avendo esortato i soldati, si diresse all'accampamento». Gli altri participi e l'infinito seguono i modelli regolari: participio presente <i>hortans</i>, participio futuro <i>hortaturus</i>, infinito perfetto <i>hortatus esse</i>. L'imperativo ha la forma dell'infinito (<i>hortare</i>, <i>sequere</i>) e il plurale in -mini (<i>hortamini</i>). Un esempio dal testo: <i>mortuus</i> (da morior) vale «morto», perfetto attivo.",
+      "spiegazioni_alternative": [
+        "Participio perfetto di un deponente: valore attivo.",
+        "Imperativo = infinito: hortare, sequere."
+      ],
+      "esempio_svolto": [
+        "Tradurre il participio",
+        "Hortatus: avendo esortato.",
+        "Secutus: avendo seguito.",
+        "Mortuus: morto, da morior."
+      ],
+      "prova": {
+        "domanda": "«Caesar milites hortatus»: hortatus è:",
+        "opzioni": [
+          "participio passivo: «esortato»",
+          "participio attivo: «avendo esortato»",
+          "infinito perfetto: «aver esortato»",
+          "perfetto indicativo: «esortò»"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il participio dei deponenti ha valore attivo."
+      },
+      "perche": "In italiano il participio passato di un verbo attivo ha valore attivo («avendo mangiato»). Il participio del deponente va tradotto allo stesso modo.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>semideponenti</b> hanno forma attiva nei tempi del presente e forma passiva (con senso attivo) nei tempi del perfetto: <i>audeo, audere, ausus sum</i> «oso»; <i>gaudeo, gaudere, gavisus sum</i> «mi rallegro»; <i>soleo, solere, solitus sum</i> «ho l'abitudine»; <i>fido, fidere, fisus sum</i> «mi fido». <i>Audet</i> è «osa» (presente attivo); <i>ausus est</i> è «osò». Anche i semideponenti hanno il participio perfetto con valore attivo: <i>ausus</i> «avendo osato».",
+      "spiegazioni_alternative": [
+        "Semideponenti: presente attivo, perfetto con forma passiva.",
+        "I quattro da sapere: audeo, gaudeo, soleo, fido."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un semideponente",
+        "Audet: presente attivo, «osa».",
+        "Ausus est: perfetto passivo, senso attivo: «osò».",
+        "Anche ausus significa «avendo osato»."
+      ],
+      "prova": {
+        "domanda": "Quale verbo è semideponente?",
+        "opzioni": [
+          "vereor",
+          "audeo",
+          "hortor",
+          "largior"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Audeo ha il presente attivo e il perfetto passivo (ausus sum). Gli altri sono deponenti veri."
+      },
+      "perche": "Sono pochi (quattro da sapere): il trucco è impararli come gruppo, per esempio con la frase «audeo gaudeo soleo fido»."
+    },
+    {
+      "testo": "<b>Deponenti nei testi.</b> Impara a riconoscerli. <i>Quo usque tandem abutere, Catilina, patientia nostra?</i> (Cic., Cat. I,1): <i>abutere</i> è la 2ª singolare del presente del deponente <i>abutor</i> («abuso»), che regge l'ablativo (<i>patientia nostra</i>): «Fino a quando abuserai, Catilina, della nostra pazienza?» Attenzione agli intrusi: <i>incolunt</i> (Caes., BG I,1: «Belgae incolunt», «abitano») non è un deponente: <i>incolo</i> ha forma attiva e senso attivo. Alcuni deponenti frequenti: <i>miror</i> «mi stupisco», <i>conor</i> «cerco di», <i>loquor</i> «parlo», <i>proficiscor</i> «parto», <i>nascor</i> «nasco», <i>morior</i> «muoio», <i>utor</i> «uso», <i>fruor</i> «godo», <i>patior</i> «soffro, permetto».",
+      "spiegazioni_alternative": [
+        "Abutor, utor, fruor: deponenti con l'ablativo.",
+        "Incolo è attivo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere nei testi",
+        "Abutere: abutor + ablativo (patientia nostra).",
+        "Incolunt: attivo, non deponente.",
+        "Utor, fruor: deponenti con l'ablativo."
+      ],
+      "prova": {
+        "domanda": "Perché «incolunt» NON è un deponente?",
+        "opzioni": [
+          "Perché è al plurale",
+          "Perché finisce in -nt",
+          "Perché è un participio passivo",
+          "Ha forma attiva e senso attivo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Un deponente ha forma passiva e senso attivo: incolunt è una forma attiva normale."
+      },
+      "perche": "Il metodo: leggi la forma, guarda l'enunciato. Se il verbo ha solo forme passive ma il senso è attivo, è un deponente.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale verbo è un deponente?",
+      "opzioni": [
+        "regor",
+        "sequor",
+        "moneor",
+        "amor"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "sequor",
+      "spiegazione": "Sequor ha forma passiva e senso attivo. Amor, moneor e regor sono passivi veri di amo, moneo, rego."
+    },
+    {
+      "domanda": "«Hortatus est» si traduce:",
+      "opzioni": [
+        "Fu esortato",
+        "Esortò",
+        "Sarà esortato",
+        "Esorta"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Esortò",
+      "spiegazione": "Perfetto del deponente hortor: senso attivo."
+    },
+    {
+      "domanda": "Quale verbo è semideponente?",
+      "opzioni": [
+        "largior",
+        "hortor",
+        "audeo",
+        "vereor"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "audeo",
+      "spiegazione": "Audeo ha il presente attivo e il perfetto con forma passiva (ausus sum)."
+    },
+    {
+      "domanda": "«Caesar milites hortatus ad castra contendit»: hortatus è:",
+      "opzioni": [
+        "participio attivo: «avendo esortato»",
+        "infinito perfetto: «aver esortato»",
+        "perfetto indicativo: «esortò»",
+        "participio passivo: «esortato»"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "participio attivo: «avendo esortato»",
+      "spiegazione": "Il participio perfetto di un deponente ha valore attivo."
+    },
+    {
+      "domanda": "Qual è l'infinito presente di «sequor»?",
+      "opzioni": [
+        "secutus esse",
+        "sequi",
+        "sequor",
+        "sequere"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "sequi",
+      "spiegazione": "L'infinito presente dei deponenti ha forma passiva: sequi."
+    },
+    {
+      "domanda": "Perché «incolunt» (BG I,1) non è un deponente?",
+      "opzioni": [
+        "Perché finisce in -nt",
+        "Perché è un participio passivo",
+        "Ha forma attiva e senso attivo",
+        "Perché è al plurale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Ha forma attiva e senso attivo",
+      "spiegazione": "I deponenti hanno forma passiva; incolunt è una forma attiva normale."
+    },
+    {
+      "domanda": "Quanti di questi verbi sono deponenti: hortor, amor, sequor, vereor, moneor, patior?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Escludi i passivi veri amor e moneor.",
+      "spiegazione": "Sono deponenti hortor, sequor, vereor e patior: quattro. Amor e moneor sono passivi di amo e moneo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l13-a",
+      "type": "completa",
+      "lez": "z3l13",
+      "liv": "base",
+      "titolo": "Riconosci i deponenti",
+      "q": "Completa le traduzioni.",
+      "righe": [
+        "<i>Hortor</i> significa «{{r:esorto}}».",
+        "<i>Sequitur</i> significa «{{r:segue|insegue}}».",
+        "<i>Veretur</i> significa «{{r:teme|ha paura}}».",
+        "Il participio perfetto <i>secutus</i> significa «{{r:avendo seguito}}».",
+        "L'infinito presente di sequor è {{t:sequi}}."
+      ],
+      "hint": [
+        "Forma passiva, senso attivo.",
+        "Il participio perfetto del deponente ha valore attivo."
+      ],
+      "svolto": [
+        "Hortor: «esorto».",
+        "Sequitur: 3ª singolare di sequor.",
+        "Veretur: 3ª singolare di vereor.",
+        "Secutus: «avendo seguito».",
+        "Infinito in -i: sequi."
+      ]
+    },
+    {
+      "id": "esla3-z3l13-b",
+      "type": "completa",
+      "lez": "z3l13",
+      "liv": "medio",
+      "titolo": "Deponenti nei testi",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Caesar milites hortatus ad castra contendit.</i> «Cesare, {{r:avendo esortato|dopo aver esortato}} i soldati, si diresse all'accampamento.»",
+        "<i>Audet.</i> «{{r:Osa}}.»",
+        "<i>Ausus est.</i> «{{r:Osò|Ha osato}}.»",
+        "<i>Quo usque tandem abutere, Catilina, patientia nostra?</i> «Fino a quando {{r:abuserai|abusi}}, Catilina, della nostra pazienza?»",
+        "Quale verbo è semideponente? {{s:incolo|*audeo|hortor}}"
+      ],
+      "hint": [
+        "Hortatus è un participio perfetto attivo.",
+        "Abutere è la 2ª singolare di abutor."
+      ],
+      "svolto": [
+        "Hortatus: «avendo esortato».",
+        "Audet: presente attivo.",
+        "Ausus est: perfetto con senso attivo.",
+        "Abutere: 2ª singolare di abutor.",
+        "Audeo: presente attivo, perfetto passivo."
+      ]
+    },
+    {
+      "id": "esla3-z3l13-c",
+      "type": "problema",
+      "lez": "z3l13",
+      "liv": "verifica",
+      "titolo": "Un perfetto deponente",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Caesar milites hortatus est.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Hortatus est» è:",
+          "o": [
+            "presente indicativo di hortor",
+            "participio perfetto di hortor",
+            "perfetto indicativo di hortor, 3ª singolare",
+            "perfetto indicativo passivo di horto"
+          ],
+          "a": 2,
+          "svolto": [
+            "Participio hortatus + est: perfetto del deponente hortor."
+          ],
+          "hint": [
+            "Il verbo è hortor, hortari."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il senso del verbo è:",
+          "o": [
+            "impersonale",
+            "passivo, perché ha la forma passiva",
+            "riflessivo",
+            "attivo, perché hortor è deponente"
+          ],
+          "a": 3,
+          "svolto": [
+            "I deponenti hanno forma passiva e senso attivo."
+          ],
+          "hint": [
+            "Chi esorta?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Cesare sarà esortato",
+            "Cesare fu esortato dai soldati",
+            "Cesare esortò i soldati",
+            "I soldati esortarono Cesare"
+          ],
+          "a": 2,
+          "svolto": [
+            "Perfetto attivo: «esortò»."
+          ],
+          "hint": [
+            "Milites è oggetto."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l13-ap",
+      "type": "aperta",
+      "lez": "z3l13",
+      "liv": "medio",
+      "titolo": "Il paradosso del deponente",
+      "q": "Perché i deponenti sono verbi attivi con forma passiva? Spiega con un esempio latino e la traduzione.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "I deponenti sono verbi latini che hanno solo forme passive, ma il loro significato è attivo. Per esempio <i>hortor</i> ha la forma di un passivo, ma significa «esorto», non «sono esortato». Si dicono deponenti perché hanno «deposto» il significato passivo. Si riconoscono dall'enunciato: <i>hortor, hortari, hortatus sum</i>. Anche il participio perfetto ha valore attivo: <i>hortatus</i> vuol dire «avendo esortato». Altri esempi sono <i>sequor</i>, «seguo», e <i>vereor</i>, «temo».",
+      "concetti": [
+        {
+          "k": "for",
+          "nome": "Forma passiva",
+          "sin": [
+            "forma passiva",
+            "forme passive",
+            "passiv*"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sen",
+          "nome": "Significato attivo",
+          "sin": [
+            "significato attivo",
+            "senso attivo",
+            "attiv*"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dep",
+          "nome": "Hanno «deposto» il significato passivo (deponere)",
+          "sin": [
+            "deposto",
+            "deponere",
+            "deporre"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "enu",
+          "nome": "Si riconoscono dall'enunciato",
+          "sin": [
+            "enunciato",
+            "infinito"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "ex",
+          "nome": "Esempio latino con traduzione",
+          "sin": [
+            "hortor",
+            "esorto",
+            "sequor",
+            "seguo",
+            "vereor",
+            "temo",
+            "hortatus"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini: deponente, enunciato, participio",
+          "sin": [
+            "deponent*",
+            "enunciato",
+            "participio",
+            "semideponent*"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Che forma ha un deponente?",
+        "Che significato ha?",
+        "Un esempio?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: forma passiva e significato attivo",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: deponente, enunciato, participio",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio latino con traduzione",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "y4mi1",
+  "titolo": "I minerali: struttura, proprietà e riconoscimento",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Sembrano uguali: un sasso giallo che luccica può essere oro oppure pirite, l'«oro degli stolti». Per distinguerli non serve l'occhio: servono prove, e ogni prova misura una proprietà precisa del minerale.",
+    "goals": [
+      "Definire un minerale e distinguerlo da una roccia",
+      "Usare durezza, densità, striscio e sfaldatura per identificare un campione",
+      "Calcolare la densità con il metodo dell'immersione",
+      "Collocare i principali minerali nei gruppi dei silicati e dei non silicati"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>minerale</b> è un solido <b>naturale</b>, <b>inorganico</b>, con composizione chimica definita (o variabile entro limiti precisi) e una <b>struttura cristallina</b>: gli atomi sono disposti in un reticolo ordinato che si ripete. Una <b>roccia</b> è invece un aggregato di uno o più minerali: il granito contiene quarzo, feldspati e miche. Il <b>cristallo</b> è la forma geometrica esterna che nasce, quando lo spazio lo permette, dall'ordine interno. Restano fuori dalla definizione: il vetro e l'ossidiana (la struttura è disordinata, <i>amorfa</i>), il carbone (di origine organica) e i materiali artificiali come il cemento. Il ghiaccio dei ghiacciai, invece, è un minerale a tutti gli effetti. Caso limite importante: lo stesso elemento può formare minerali diversi se cambia il reticolo (<b>polimorfismo</b>). Diamante e grafite sono entrambi carbonio puro: nel diamante ogni atomo ha quattro legami in un reticolo tridimensionale rigidissimo; nella grafite gli atomi stanno in strati che scivolano l'uno sull'altro.",
+      "spiegazioni_alternative": [
+        "Minerale = naturale + inorganico + composizione definita + reticolo cristallino.",
+        "Roccia = insieme di minerali. Polimorfismo = stessa formula, struttura diversa."
+      ],
+      "esempio_svolto": [
+        "Classifica",
+        "Quarzo: minerale (SiO₂, reticolo cristallino). Ossidiana: no (amorfa, vetro vulcanico). Carbone: no (origine organica). Granito: no, è una roccia fatta di quarzo, feldspato e mica."
+      ],
+      "prova": {
+        "domanda": "Quale di questi materiali è un minerale?",
+        "opzioni": [
+          "Il carbone fossile",
+          "Il vetro di una bottiglia",
+          "Il ghiaccio di un ghiacciaio",
+          "Il cemento"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È solido, naturale, inorganico e cristallino: soddisfa la definizione. Gli altri sono organico, amorfo o artificiale."
+      },
+      "perche": "La struttura conta più della composizione: con gli stessi atomi di carbonio si ottiene il materiale più duro che conosciamo o uno dei più teneri, quello della mina della matita."
+    },
+    {
+      "testo": "<b>Come si riconosce un minerale.</b> Le proprietà utili sono quelle che dipendono dalla struttura e non cambiano da campione a campione. <b>Durezza</b>: resistenza al graffio, misurata con la <b>scala di Mohs</b> da 1 a 10: talco, gesso, calcite, fluorite, apatite, ortoclasio, quarzo, topazio, corindone, diamante. È una scala <i>ordinale</i>: dice chi graffia chi, non di quanto. Strumenti pratici: unghia (circa 2,5), moneta di rame (circa 3,5), lama d'acciaio e vetro (circa 5,5). <b>Striscio</b>: il colore della polvere ottenuta strofinando il minerale su una piastrella non smaltata; l'ematite ha sempre striscio rosso-bruno anche quando il campione è nero. <b>Sfaldatura</b>: rottura lungo piani regolari (la mica si sfoglia, la calcite dà romboedri); se la rottura è irregolare si parla di <b>frattura</b> (concoide, a conchiglia, nel quarzo). <b>Lucentezza</b> (metallica, vitrea, perlacea), <b>magnetismo</b> (magnetite), <b>reazione con acido cloridrico diluito</b> (la calcite fa effervescenza). Il <b>colore</b> è la prova meno affidabile: il quarzo può essere incolore, viola (ametista), rosa o fumé, per piccole impurità.",
+      "spiegazioni_alternative": [
+        "Una prova sola restringe il campo, più prove lo chiudono.",
+        "Mohs è una classifica, non una misura: il diamante (10) non è «il doppio» del quarzo (7)."
+      ],
+      "esempio_svolto": [
+        "Identifica un campione",
+        "Non è scalfito dall'unghia (H maggiore di 2,5) ma è scalfito dalla moneta di rame (H minore di 3,5): H è fra 2,5 e 3,5. Con una goccia di HCl diluito fa effervescenza: calcite (H = 3)."
+      ],
+      "prova": {
+        "domanda": "Un minerale graffia la calcite (3) ed è graffiato dalla fluorite (4). La sua durezza può essere",
+        "opzioni": [
+          "3,5",
+          "2,5",
+          "4,5",
+          "6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Se graffia la calcite ha durezza maggiore di 3; se è graffiato dalla fluorite ha durezza minore di 4. Solo 3,5 sta nell'intervallo."
+      },
+      "perche": "Si usano più prove insieme perché una sola non basta. Il colore inganna spesso, mentre durezza, striscio e sfaldatura restano uguali."
+    },
+    {
+      "testo": "<b>Densità e composizione.</b> La <b>densità</b> è ρ = m / V, in g/cm³. Per un campione irregolare si misura il volume per <b>immersione</b>: si legge il livello dell'acqua in un cilindro graduato prima e dopo, e la differenza (in mL, che sono cm³) è il volume. Nel simulatore ricava ρ da massa e volume e confrontala con la tabella: la densità è molto utile perché pirite (5,0) e oro (19,3) non si confondono mai, anche se hanno quasi lo stesso colore. Chimicamente i minerali si raggruppano in <b>silicati</b> e <b>non silicati</b>. I silicati sono costruiti con il <b>tetraedro SiO₄</b> (un atomo di silicio circondato da quattro di ossigeno) e sono la grande maggioranza dei minerali della crosta: olivina, pirosseni, anfiboli, miche, feldspati, quarzo. Non silicati: <b>carbonati</b> (calcite CaCO₃), <b>ossidi</b> (ematite Fe₂O₃, magnetite Fe₃O₄), <b>solfuri</b> (pirite FeS₂, galena PbS), <b>solfati</b> (gesso CaSO₄·2H₂O), <b>alogenuri</b> (salgemma NaCl), <b>elementi nativi</b> (oro, zolfo, diamante). Non a caso ossigeno e silicio, insieme, fanno circa il 74% della massa della crosta.",
+      "spiegazioni_alternative": [
+        "ρ = m / V. Immersione: V = livello finale − livello iniziale.",
+        "Silicati = tetraedro SiO₄. Gli altri gruppi si riconoscono dall'anione: CO₃, O, S, SO₄, Cl."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Campione di 52,5 g: il livello sale da 20,0 a 30,5 mL. V = 30,5 − 20,0 = 10,5 cm³. ρ = 52,5 / 10,5 = 5,0 g/cm³: compatibile con la pirite."
+      ],
+      "prova": {
+        "domanda": "La formula FeS₂ appartiene al gruppo dei",
+        "opzioni": [
+          "silicati",
+          "carbonati",
+          "ossidi",
+          "solfuri"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Contiene zolfo come anione (S), non silicio e ossigeno: pirite, un solfuro."
+      },
+      "perche": "Il rapporto fra massa e volume dipende dagli atomi (pesanti o leggeri) e da come sono impacchettati: è una proprietà del minerale, non del singolo campione.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale coppia di elementi è la più abbondante, in massa, nella crosta terrestre?",
+      "opzioni": [
+        "Ferro e carbonio",
+        "Ossigeno e silicio",
+        "Alluminio e calcio",
+        "Sodio e cloro"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Ossigeno e silicio",
+      "spiegazione": "Insieme fanno circa il 74% della crosta: per questo i silicati dominano."
+    },
+    {
+      "domanda": "Un campione di minerale ha massa 78 g. Immerso in un cilindro, il livello dell'acqua sale da 40,0 mL a 55,0 mL. Qual è la densità, in g/cm³?",
+      "risposta_numerica": 5.2,
+      "tolleranza": 0.05,
+      "suggerimento": "Volume = 55,0 − 40,0. Poi m / V.",
+      "spiegazione": "V = 15 cm³; ρ = 78 / 15 = 5,2 g/cm³, la densità della magnetite."
+    },
+    {
+      "domanda": "Un cubo di galena (densità 7,5 g/cm³) ha lo spigolo di 2,0 cm. Quanto pesa, in grammi?",
+      "risposta_numerica": 60,
+      "tolleranza": 0.5,
+      "suggerimento": "Prima il volume (spigolo al cubo), poi m = ρ · V.",
+      "spiegazione": "V = 2³ = 8 cm³; m = 7,5 · 8 = 60 g."
+    },
+    {
+      "domanda": "Un campione giallo e lucente lascia striscio nero-verdastro, graffia il vetro ed è fragile. Si tratta di",
+      "opzioni": [
+        "oro nativo",
+        "pirite",
+        "zolfo",
+        "mica dorata"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "pirite",
+      "spiegazione": "L'oro ha striscio giallo ed è tenero e malleabile; lo zolfo è tenero e non graffia il vetro; la mica si sfoglia ed è tenera. La pirite è dura (6-6,5), fragile, con striscio scuro."
+    },
+    {
+      "domanda": "Un campione ha densità 2,7 g/cm³, viene scalfito da una lama d'acciaio e fa effervescenza con acido cloridrico diluito. Fra quarzo (H 7, ρ 2,65), calcite (H 3, ρ 2,71), galena (H 2,5, ρ 7,5) e magnetite (H 6, ρ 5,2) è",
+      "opzioni": [
+        "il quarzo",
+        "la galena",
+        "la magnetite",
+        "la calcite"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la calcite",
+      "spiegazione": "La densità esclude galena e magnetite; l'acciaio (circa 5,5) non scalfirebbe il quarzo (7); l'effervescenza con HCl è tipica dei carbonati."
+    },
+    {
+      "domanda": "Diamante e grafite sono entrambi carbonio puro ma hanno proprietà molto diverse perché",
+      "opzioni": [
+        "gli atomi formano reticoli cristallini diversi",
+        "hanno un diverso numero di protoni",
+        "il diamante contiene anche silicio",
+        "la grafite è un composto e il diamante un elemento"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "gli atomi formano reticoli cristallini diversi",
+      "spiegazione": "È il polimorfismo: stessa composizione, struttura diversa. Il numero di protoni definisce l'elemento ed è uguale; entrambi sono carbonio."
+    },
+    {
+      "domanda": "Perché il colore da solo non basta per riconoscere un minerale?",
+      "opzioni": [
+        "I minerali non hanno mai un colore proprio",
+        "Il colore dipende dalla durezza del campione",
+        "Lo stesso minerale cambia colore per piccole impurità",
+        "Il colore cambia con il peso del campione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Lo stesso minerale cambia colore per piccole impurità",
+      "spiegazione": "L'ametista e il quarzo incolore sono lo stesso minerale; per questo si usano proprietà come striscio, durezza e sfaldatura."
+    },
+    {
+      "domanda": "La scala di Mohs è una scala ordinale. Che cosa significa?",
+      "opzioni": [
+        "Ogni grado è il doppio del precedente",
+        "Misura la densità in g/cm³ del minerale",
+        "Misura la resistenza alla rottura in newton",
+        "Indica chi graffia chi, ma non di quanto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Indica chi graffia chi, ma non di quanto",
+      "spiegazione": "La scala ordina i minerali per graffiabilità: l'intervallo fra due gradi non è costante."
+    },
+    {
+      "domanda": "Il reticolo del quarzo (SiO₂) è formato da tetraedri SiO₄ condivisi in tutte le direzioni. A quale gruppo appartiene?",
+      "opzioni": [
+        "Ai carbonati",
+        "Ai silicati",
+        "Agli elementi nativi",
+        "Agli alogenuri"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Ai silicati",
+      "spiegazione": "Contiene il tetraedro silicio-ossigeno: è un silicato."
+    }
+  ]
+}

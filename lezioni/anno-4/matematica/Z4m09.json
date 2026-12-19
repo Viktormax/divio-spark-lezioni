@@ -1,0 +1,481 @@
+{
+  "id": "Z4m09",
+  "titolo": "Trigonometria nei problemi di geometria",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un esagono regolare è inscritto in una circonferenza di raggio 6 cm. Non conosci il lato né l'apotema: hai solo il raggio. Un seno basta per trovare l'area.",
+    "goals": [
+      "Calcolare lato, apotema e area di un poligono regolare dal raggio",
+      "Calcolare il raggio inscritto e circoscritto di un triangolo",
+      "Calcolare l'area di un quadrilatero con le diagonali",
+      "Impostare problemi con angolo incognito e area massima"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un poligono regolare di <b>n lati</b>, inscritto in una circonferenza di raggio <b>R</b>, si divide in <b>n triangoli isosceli</b> con i lati uguali a R. L'angolo al centro di ciascuno è <b>2π/n</b> (cioè 360°/n). Area di un triangolo: ½·R²·sin(2π/n). Quindi <b>Area = ½·n·R²·sin(2π/n)</b>, il lato è <b>ℓ = 2R·sin(π/n)</b> e l'apotema è <b>a = R·cos(π/n)</b>.",
+      "approfondimento": "Per n molto grande l'area ½·n·R²·sin(2π/n) si avvicina a πR². Con R = 1 e n = 96 vale 3,1394: è l'idea con cui Archimede stimò π usando poligoni di 96 lati.",
+      "spiegazioni_alternative": [
+        "Con la calcolatrice in gradi l'angolo al centro è 360° diviso n: 60° per l'esagono, 45° per l'ottagono, 72° per il pentagono."
+      ],
+      "esempio_svolto": [
+        "Esagono regolare con R = 6 cm: area, lato, apotema.",
+        "Angolo al centro: 360° : 6 = 60°.",
+        "Area = ½·6·6²·sin 60° = 108·(√3/2) = <b>54√3 ≈ 93,53 cm²</b>.",
+        "Lato = 2·6·sin 30° = <b>6 cm</b>: nell'esagono il lato è uguale al raggio.",
+        "Apotema = 6·cos 30° = <b>3√3 ≈ 5,20 cm</b>."
+      ],
+      "prova": {
+        "domanda": "Area di un ottagono regolare inscritto in una circonferenza di raggio 1?",
+        "opzioni": [
+          "2√2",
+          "4",
+          "4√2",
+          "√2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "½·8·1²·sin 45° = 4·(√2/2) = 2√2."
+      },
+      "perche": "L'altezza del triangolo isoscele è l'apotema e lo divide in due triangoli rettangoli. L'ipotenusa è R, l'angolo al centro è π/n. Il cateto opposto è metà lato (R·sin(π/n)), quello adiacente è l'apotema (R·cos(π/n))."
+    },
+    {
+      "testo": "Per un triangolo di lati a, b, c e area A: <b>raggio inscritto r = A/p</b>, con p = (a + b + c)/2 il semiperimetro; <b>raggio circoscritto R = abc/(4A)</b>. Con il teorema dei seni: a/sin α = b/sin β = c/sin γ = <b>2R</b>. Muovi i lati nella figura: il rapporto a/sin A è il diametro della circonferenza circoscritta.",
+      "spiegazioni_alternative": [
+        "La formula r = A/p vale per ogni poligono che ha una circonferenza inscritta: area = ½·perimetro·r."
+      ],
+      "esempio_svolto": [
+        "Triangolo di lati 13, 14, 15.",
+        "Semiperimetro p = 21. Erone: A = √(21·8·7·6) = √7056 = 84.",
+        "r = A/p = 84/21 = <b>4</b>.",
+        "R = 13·14·15/(4·84) = 2730/336 = <b>8,125</b>.",
+        "Controllo con i seni: cos β = (13² + 15² − 14²)/(2·13·15) = 33/65, quindi sin β = 56/65 e 2R = 14/(56/65) = 16,25."
+      ],
+      "prova": {
+        "domanda": "Triangolo rettangolo 3, 4, 5 (area 6). Raggio inscritto?",
+        "opzioni": [
+          "2",
+          "1,5",
+          "1",
+          "0,5"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "p = 6, r = A/p = 6/6 = 1."
+      },
+      "perche": "r: unendo l'incentro ai vertici il triangolo si divide in tre triangoli con altezza r, quindi A = ½·r·(a + b + c) = r·p. R: da A = ½·bc·sin α e sin α = a/(2R) si ottiene A = abc/(4R).",
+      "interattivo": true
+    },
+    {
+      "testo": "Un quadrilatero convesso con diagonali d₁ e d₂ che formano un angolo θ ha area <b>½·d₁·d₂·sin θ</b>. Vale per rombi, rettangoli, trapezi e quadrilateri irregolari. Per un parallelogramma di lati a e b e angolo α vale <b>a·b·sin α</b>.",
+      "esempio_svolto": [
+        "Un campo ha diagonali di 12 m e 9 m che si incrociano a 40°.",
+        "Area = ½·12·9·sin 40° = 54·0,6428 ≈ <b>34,71 m²</b>.",
+        "Rombo con diagonali 6 e 8: θ = 90°, area = ½·6·8 = <b>24</b>; il lato è √(3² + 4²) = 5.",
+        "Parallelogramma di lati 7 e 5 con angolo 60°: area = 35·sin 60° ≈ <b>30,31</b>."
+      ],
+      "prova": {
+        "domanda": "Diagonali di 10 e 8 che formano 30°. Area?",
+        "opzioni": [
+          "40",
+          "20",
+          "34,6",
+          "17,3"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "½·10·8·sin 30° = 40·0,5 = 20."
+      },
+      "perche": "Le diagonali dividono il quadrilatero in quattro triangoli. Ognuno ha area ½·(pezzo di d₁)·(pezzo di d₂)·sin θ (o sin(180° − θ), che è uguale). Sommando, i pezzi ricompongono d₁ e d₂."
+    },
+    {
+      "testo": "In molti problemi l'incognita è un angolo x. Si scrive l'area in funzione di x e si studia il seno. Con due lati fissi a e b l'area è ½·a·b·sin x: è <b>massima quando sin x = 1</b>, cioè x = 90°. Se l'area è assegnata si risolve sin x = valore: in (0°; 180°) ci sono <b>due angoli</b>, x e 180° − x.",
+      "esempio_svolto": [
+        "Un terreno triangolare ha due lati di 40 m e 30 m. Area in funzione dell'angolo γ tra i lati: 600·sin γ.",
+        "Area massima: γ = 90°, <b>600 m²</b>.",
+        "Se l'area è 300 m²: sin γ = 1/2, quindi γ = <b>30°</b> oppure <b>150°</b>. Il testo dice se l'angolo è acuto.",
+        "Rettangolo inscritto in un cerchio di raggio 5: la diagonale (10) forma l'angolo x con il lato maggiore. Lati 10·cos x e 10·sin x, area 50·sin 2x, massima per x = 45° (quadrato): <b>50</b>."
+      ],
+      "prova": {
+        "domanda": "Terreno con lati di 40 m e 30 m e area 300 m². Quanti valori può avere l'angolo tra i lati?",
+        "opzioni": [
+          "Uno: 30°",
+          "Due: 30° e 60°",
+          "Nessuno",
+          "Due: 30° e 150°"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "sin γ = 1/2 ha due soluzioni in (0°; 180°): 30° e 150°."
+      },
+      "perche": "Il seno vale al massimo 1, e solo a 90°. A parità di lati il triangolo rettangolo ha l'area più grande. Il seno è uguale in x e in 180° − x: con due lati e l'area dati l'angolo può essere acuto o ottuso."
+    },
+    {
+      "testo": "Metodo in quattro passi. <b>1)</b> Fai la figura e dai un nome all'incognita (spesso un angolo x). <b>2)</b> Scrivi lati e area in funzione di x con seno e coseno. <b>3)</b> Indica i valori ammessi di x (per esempio 0° &lt; x &lt; 180°). <b>4)</b> Controlla con un caso noto. Errori tipici: <b>calcolatrice in radianti</b> con angolo in gradi, <b>una sola soluzione</b> quando il seno ne dà due, <b>area con il semiperimetro</b> al posto di ½·perimetro·apotema.",
+      "esempio_svolto": [
+        "Marco calcola l'area dell'esagono con R = 6 come ½·6·36·sin 60 e scrive −32,92.",
+        "Un'area non può essere negativa: controlla la modalità della calcolatrice.",
+        "In radianti sin 60 = −0,3048, perché 60 sono 60 radianti.",
+        "In gradi: 108·sin 60° = <b>93,53</b>."
+      ],
+      "prova": {
+        "domanda": "Una calcolatrice dà sin(60) = −0,3048. Perché?",
+        "opzioni": [
+          "60 è letto in radianti",
+          "Il seno di 60° è negativo",
+          "Manca il fattore ½",
+          "Il risultato va diviso per 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Letto in radianti, sin 60 vale −0,3048; in gradi sin 60° vale 0,866."
+      },
+      "perche": "Questi tre errori compaiono in quasi ogni compito. Un caso noto (esagono con lato uguale al raggio, triangolo 3-4-5, quadrato a 45°) li fa emergere subito."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Area di un esagono regolare inscritto in una circonferenza di raggio 4 (due decimali).",
+      "risposta_numerica": 41.57,
+      "tolleranza": 0.02,
+      "suggerimento": "Area = ½·6·R²·sin 60°.",
+      "spiegazione": "½·6·16·(√3/2) = 24√3 ≈ 41,57. Controllo: sei triangoli equilateri di lato 4, 6·(√3/4)·16."
+    },
+    {
+      "domanda": "Lato di un ottagono regolare inscritto in una circonferenza di raggio R:",
+      "opzioni": [
+        "R·sin 45°",
+        "2R·sin 22,5°",
+        "2R·sin 45°",
+        "R·sin 22,5°"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "2R·sin 22,5°",
+      "spiegazione": "ℓ = 2R·sin(π/n) con n = 8: π/8 = 22,5°."
+    },
+    {
+      "domanda": "Triangolo di lati 13, 14, 15 (area 84). Raggio della circonferenza inscritta?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "r = A/p, con p il semiperimetro.",
+      "spiegazione": "p = 21, r = 84/21 = 4."
+    },
+    {
+      "domanda": "Stesso triangolo 13, 14, 15: raggio della circonferenza circoscritta?",
+      "risposta_numerica": 8.125,
+      "tolleranza": 0.01,
+      "suggerimento": "R = abc/(4A).",
+      "spiegazione": "R = 2730/336 = 8,125."
+    },
+    {
+      "domanda": "Un quadrilatero ha diagonali di 12 m e 9 m che formano 40°. Area in m² (due decimali).",
+      "risposta_numerica": 34.71,
+      "tolleranza": 0.05,
+      "suggerimento": "Area = ½·d₁·d₂·sin θ.",
+      "spiegazione": "54·sin 40° ≈ 34,71."
+    },
+    {
+      "domanda": "Due lati di un triangolo sono fissi e l'angolo tra loro varia. Per quale angolo l'area è massima?",
+      "opzioni": [
+        "60°",
+        "45°",
+        "90°",
+        "120°"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "90°",
+      "spiegazione": "L'area è ½·a·b·sin γ e il seno è massimo (1) a 90°."
+    },
+    {
+      "domanda": "Terreno triangolare con lati di 40 m e 30 m e area 300 m². Angolo acuto tra i lati, in gradi.",
+      "risposta_numerica": 30,
+      "tolleranza": 0.01,
+      "suggerimento": "Da ½·40·30·sin γ = 300 ricava sin γ.",
+      "spiegazione": "sin γ = 1/2, quindi γ = 30° (l'altro valore, 150°, è ottuso)."
+    },
+    {
+      "domanda": "Marco calcola l'area di un esagono con R = 6 e ottiene −32,92 cm². Che cosa ha sbagliato?",
+      "opzioni": [
+        "La calcolatrice era in radianti",
+        "Ha dimenticato il fattore ½",
+        "Ha usato 360 invece di 60",
+        "Ha scambiato seno e coseno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La calcolatrice era in radianti",
+      "spiegazione": "Un'area non è mai negativa. Con 60 radianti il seno vale −0,3048 e 108·(−0,3048) = −32,92."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m2-09a",
+      "type": "espressione",
+      "lez": "Z4m09",
+      "mod": "tq",
+      "liv": "base",
+      "titolo": "Area dell’esagono in forma esatta",
+      "q": "Un esagono regolare è inscritto in una circonferenza di raggio 6 cm. Scrivi l’area come ½·n·R²·sin(360°/n) e semplifica fino a una forma con radicale.",
+      "start": "1/2*6*6^2*sin(60°)",
+      "forma": [
+        "ris"
+      ],
+      "ris": "54*sqrt(3)",
+      "min": 4,
+      "hint": [
+        "Per n = 6 l’angolo al centro è 360° : 6 = 60°.",
+        "sin 60° = √3/2: sostituisci e moltiplica i numeri."
+      ],
+      "svolto": [
+        {
+          "e": "108*sin(60°)",
+          "c": "½·6·36 = 108"
+        },
+        {
+          "e": "108*sqrt(3)/2",
+          "c": "sin 60° = √3/2"
+        },
+        {
+          "e": "54*sqrt(3)",
+          "c": "divido 108 per 2"
+        }
+      ],
+      "errs": [
+        {
+          "e": "9*sqrt(3)",
+          "msg": "Il raggio va elevato al quadrato: R² = 36, non 6."
+        },
+        {
+          "e": "108*sqrt(3)",
+          "msg": "sin 60° vale √3/2: manca il denominatore 2."
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-09b",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "Z4m09",
+      "mod": "tq",
+      "liv": "medio",
+      "titolo": "Angolo che dà l’area assegnata",
+      "q": "Un terreno triangolare ha due lati di 40 m e 30 m. Con x angolo tra i lati, l’area è 600·sin x. Trova gli angoli (in radianti) per cui l’area è 300 m².",
+      "eq": "600*sin(x)=300",
+      "int": [
+        "0",
+        "pi"
+      ],
+      "intTxt": "(0; π)",
+      "sol": [
+        "pi/6",
+        "5*pi/6"
+      ],
+      "min": 5,
+      "hint": [
+        "Dividi per 600: sin x = 1/2.",
+        "In (0; π) il seno vale 1/2 in due punti, simmetrici rispetto a π/2."
+      ],
+      "svolto": [
+        {
+          "e": "sin(x)=1/2",
+          "c": "divido per 600"
+        },
+        {
+          "e": "x=pi/6; x=5*pi/6",
+          "c": "x e π − x"
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-09c",
+      "type": "problema",
+      "lez": "Z4m09",
+      "mod": "tq",
+      "liv": "verifica",
+      "titolo": "Raggio inscritto e circoscritto",
+      "min": 9,
+      "q": "Un triangolo ha lati di 7 m, 15 m e 20 m.",
+      "dati": [
+        "a = 7 m",
+        "b = 15 m",
+        "c = 20 m"
+      ],
+      "parti": [
+        {
+          "q": "Calcola l’area con la formula di Erone.",
+          "sol": {
+            "v": 42,
+            "u": "m^2"
+          },
+          "hint": [
+            "Il semiperimetro è p = 21."
+          ],
+          "svolto": [
+            "p = 21; A = √(21·14·6·1) = √1764 = 42 m²."
+          ]
+        },
+        {
+          "q": "Calcola il raggio della circonferenza inscritta.",
+          "sol": {
+            "v": 2,
+            "u": "m"
+          },
+          "hint": [
+            "r = A/p, con p il semiperimetro."
+          ],
+          "errs": [
+            {
+              "v": 1,
+              "msg": "Hai diviso per il perimetro (42): serve il semiperimetro p = 21."
+            }
+          ],
+          "svolto": [
+            "r = 42/21 = 2 m."
+          ]
+        },
+        {
+          "q": "Calcola il raggio della circonferenza circoscritta.",
+          "sol": {
+            "v": 12.5,
+            "u": "m"
+          },
+          "hint": [
+            "R = abc/(4A)."
+          ],
+          "errs": [
+            {
+              "v": 50,
+              "msg": "Hai dimenticato il 4 al denominatore: R = abc/(4A)."
+            }
+          ],
+          "svolto": [
+            "R = 7·15·20/(4·42) = 2100/168 = 12,5 m."
+          ]
+        },
+        {
+          "q": "Calcola l’angolo opposto al lato di 20 m, in gradi (a una cifra decimale).",
+          "sol": {
+            "v": 126.9,
+            "u": "°",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Teorema del coseno: cos γ = (a² + b² − c²)/(2ab)."
+          ],
+          "svolto": [
+            "cos γ = (49 + 225 − 400)/210 = −0,6, quindi γ ≈ 126,9°.",
+            "Controllo con i seni: 2R = 20/sin γ, sin γ = 0,8, 2R = 25 ✓."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il triangolo è…",
+          "o": [
+            "acutangolo",
+            "rettangolo",
+            "ottusangolo"
+          ],
+          "a": 2,
+          "hint": [
+            "Guarda il segno del coseno dell’angolo maggiore."
+          ],
+          "svolto": [
+            "cos γ &lt; 0: l’angolo è ottuso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-tqv1",
+      "type": "problema",
+      "lez": "Z4m09",
+      "mod": "tq",
+      "liv": "verifica",
+      "titolo": "Aiuola a forma di pentagono regolare",
+      "min": 10,
+      "q": "Un’aiuola ha la forma di un pentagono regolare inscritto in una circonferenza di raggio 10 m.",
+      "dati": [
+        "n = 5",
+        "R = 10 m"
+      ],
+      "parti": [
+        {
+          "q": "Lato del pentagono (due decimali).",
+          "sol": {
+            "v": 11.76,
+            "u": "m",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "ℓ = 2R·sin(π/n) = 2R·sin 36°."
+          ],
+          "errs": [
+            {
+              "v": 19.02,
+              "msg": "Hai usato sin 72°: il lato è 2R·sin(180°/n) = 2R·sin 36°."
+            }
+          ],
+          "svolto": [
+            "ℓ = 20·sin 36° ≈ 11,76 m."
+          ]
+        },
+        {
+          "q": "Apotema (due decimali).",
+          "sol": {
+            "v": 8.09,
+            "u": "m",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "a = R·cos(π/n)."
+          ],
+          "svolto": [
+            "a = 10·cos 36° ≈ 8,09 m."
+          ]
+        },
+        {
+          "q": "Area dell’aiuola con ½·n·R²·sin(2π/n).",
+          "sol": {
+            "v": 237.76,
+            "u": "m^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Angolo al centro: 72°."
+          ],
+          "svolto": [
+            "½·5·100·sin 72° = 250·0,9511 ≈ 237,76 m²."
+          ]
+        },
+        {
+          "q": "Controlla l’area con ½·perimetro·apotema.",
+          "sol": {
+            "v": 237.76,
+            "u": "m^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Perimetro = 5ℓ."
+          ],
+          "errs": [
+            {
+              "v": 475.5,
+              "msg": "Hai usato il perimetro intero senza il fattore ½."
+            }
+          ],
+          "svolto": [
+            "½·(5·11,76)·8,09 ≈ 237,76 m² ✓."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi l’area di un poligono regolare di n lati inscritto in una circonferenza di raggio R (angoli in radianti).",
+          "sol": {
+            "f": "1/2*n*R^2*sin(2*pi/n)"
+          },
+          "hint": [
+            "Area di n triangoli con angolo al centro 2π/n."
+          ],
+          "svolto": [
+            "A = ½·n·R²·sin(2π/n)."
+          ]
+        }
+      ]
+    }
+  ]
+}

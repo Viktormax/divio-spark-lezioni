@@ -1,0 +1,220 @@
+{
+  "id": "ms2",
+  "titolo": "Notazione scientifica e cifre significative",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il diametro di un atomo e la distanza dalla stella più vicina differiscono di 26 ordini di grandezza. Non si possono scrivere con gli zeri: serve un modo compatto e onesto di dire quanto precisi sono i nostri numeri.",
+    "goals": [
+      "Scrivere e leggere numeri in notazione scientifica",
+      "Operare con le potenze di 10",
+      "Contare le cifre significative",
+      "Arrotondare il risultato di un calcolo nel modo giusto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un numero in <b>notazione scientifica</b> si scrive come <b>a × 10ⁿ</b> con 1 ≤ a &lt; 10 e n intero. Il raggio della Terra, 6 371 000 m, diventa 6,371 × 10⁶ m: la virgola si sposta di 6 posti a sinistra e l'esponente è +6. La massa di un elettrone, 0,000 000 000 000 000 000 000 000 000 000 911 kg, diventa 9,11 × 10⁻³¹ kg: la virgola si sposta di 31 posti a destra, esponente −31. Prova a spostare mantissa ed esponente nella simulazione.",
+      "spiegazioni_alternative": [
+        "Regola della virgola: se sposti la virgola verso sinistra l'esponente cresce; se la sposti verso destra l'esponente cala. Il numero resta lo stesso.",
+        "Numero grande (&gt; 10) → esponente positivo. Numero piccolo (&lt; 1) → esponente negativo."
+      ],
+      "esempio_svolto": [
+        "Scrivi 0,000 45 in notazione scientifica",
+        "Sposto la virgola di 4 posti a destra per avere 4,5.",
+        "Risultato: <b>4,5 × 10⁻⁴</b>"
+      ],
+      "prova": {
+        "domanda": "45 000 000 in notazione scientifica è…",
+        "opzioni": [
+          "4,5 × 10⁷",
+          "4,5 × 10⁶",
+          "45 × 10⁶",
+          "4,5 × 10⁻⁷"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "7 posti verso sinistra."
+      },
+      "perche": "L'esponente ti dice a colpo d'occhio la grandezza del numero (l'<b>ordine di grandezza</b>), la mantissa ne dà le cifre. Così si confrontano cose lontanissime (atomo 10⁻¹⁰ m, Terra 10⁷ m) sulla stessa riga.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con le <b>potenze di 10</b> i calcoli sono semplici: nel prodotto si <b>moltiplicano le mantisse e si sommano gli esponenti</b>; nel quoziente si dividono le mantisse e si <b>sottraggono</b> gli esponenti. (3 × 10⁴)(2 × 10³) = 6 × 10⁷. (8 × 10⁵)/(4 × 10²) = 2 × 10³. Nelle somme gli esponenti devono essere uguali: 3 × 10⁴ + 5 × 10³ = 3 × 10⁴ + 0,5 × 10⁴ = 3,5 × 10⁴. Se il risultato esce 12 × 10⁵ si riscrive come 1,2 × 10⁶.",
+      "spiegazioni_alternative": [
+        "Separa il problema in due: prima i numeri \"normali\" (mantisse), poi le potenze di 10. Poi rimetti insieme.",
+        "Per la divisione con esponente: 10⁵/10² = 10³ (togli 2 zeri), 10²/10⁵ = 10⁻³."
+      ],
+      "esempio_svolto": [
+        "Quanto tempo impiega la luce a coprire la distanza Terra-Sole (1,5 × 10¹¹ m) con c = 3 × 10⁸ m/s?",
+        "t = (1,5 × 10¹¹)/(3 × 10⁸) = 0,5 × 10³ = <b>5 × 10² s</b> ≈ 8 minuti e 20 s."
+      ],
+      "prova": {
+        "domanda": "(2 × 10⁵)·(4 × 10³) =",
+        "opzioni": [
+          "8 × 10⁸",
+          "6 × 10⁸",
+          "8 × 10¹⁵",
+          "8 × 10²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2·4 = 8 e 10⁵⁺³ = 10⁸."
+      },
+      "perche": "Le regole sono quelle delle potenze: 10ᵃ·10ᵇ = 10ᵃ⁺ᵇ. Per le somme si deve \"portare allo stesso formato\", altrimenti sommeresti quantità di grandezza diversa (un po' come sommare euro e centesimi senza convertire)."
+    },
+    {
+      "testo": "Le <b>cifre significative</b> sono le cifre che hanno senso in una misura: quelle certe più la prima incerta. Regole: gli zeri <b>iniziali</b> non contano (0,0045 ha 2 cifre significative); gli zeri <b>in mezzo</b> contano (3005 ne ha 4); gli zeri <b>finali dopo la virgola</b> contano (2,50 ne ha 3, mentre 2,5 ne ha 2). Gli zeri finali di un numero intero sono ambigui: 1200 può averne 2, 3 o 4. La notazione scientifica toglie l'ambiguità: 1,2 × 10³ (due), 1,200 × 10³ (quattro).",
+      "spiegazioni_alternative": [
+        "Parti dalla prima cifra diversa da zero e conta fino all'ultima cifra scritta (zeri finali dopo la virgola inclusi).",
+        "Se non sei sicuro, riscrivi in notazione scientifica e conta le cifre della mantissa."
+      ],
+      "esempio_svolto": [
+        "Conta le cifre significative",
+        "0,0230 → 2, 3, 0 → <b>3</b>",
+        "1,05 × 10³ → 1, 0, 5 → <b>3</b>",
+        "7000 → ambiguo; scritto 7,0 × 10³ → <b>2</b>"
+      ],
+      "prova": {
+        "domanda": "Quante cifre significative ha 0,0508?",
+        "opzioni": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Contano 5, 0, 8."
+      },
+      "perche": "Scrivere 2,50 m dice \"ho misurato al centimetro\"; scrivere 2,5 m dice \"ho misurato al decimetro\". Le due non sono la stessa informazione. Un risultato con troppe cifre promette una precisione che il metro non ha."
+    },
+    {
+      "testo": "<b>Arrotondare</b> il risultato di un calcolo. Nel <b>prodotto e quoziente</b>: tante cifre significative quante ne ha il dato con meno cifre. Nella <b>somma e differenza</b>: tante cifre decimali quante ne ha il dato con meno decimali. Esempio: 2,5 m × 3,24 m = 8,1 m² (2 cifre, perché 2,5 ne ha 2); 12,11 + 0,3 = 12,4 (un decimale, come 0,3). Si arrotonda <b>alla fine</b>, non nei passaggi intermedi.",
+      "spiegazioni_alternative": [
+        "Pensa alla frase \"il dato più scarso comanda\". Individua il dato con meno cifre (o meno decimali nelle somme) e allinea il risultato a lui."
+      ],
+      "esempio_svolto": [
+        "Area di un rettangolo 4,2 cm × 1,15 cm",
+        "4,2 ha 2 cifre significative, 1,15 ne ha 3.",
+        "Calcolatrice: 4,83 → arrotondo a 2 cifre: <b>4,8 cm²</b>"
+      ],
+      "prova": {
+        "domanda": "1,25 + 3,2 = ? Arrotonda ai decimali del dato meno preciso (il 5 finale si arrotonda per eccesso).",
+        "opzioni": [
+          "4,5",
+          "4,45",
+          "4,4",
+          "4,450"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un solo decimale nel dato peggiore: 4,45 → 4,5."
+      },
+      "perche": "Il risultato non può essere più preciso del dato meno preciso: la catena è forte quanto il suo anello più debole. Se arrotondi nei passaggi, accumuli errori."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "0,00032 in notazione scientifica è…",
+      "opzioni": [
+        "3,2 × 10⁻⁴",
+        "3,2 × 10⁴",
+        "32 × 10⁻⁵",
+        "0,32 × 10⁻³"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3,2 × 10⁻⁴",
+      "spiegazione": "4 posti a destra."
+    },
+    {
+      "domanda": "(6 × 10⁴)/(2 × 10²) = a × 10ⁿ. Quanto vale n?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Sottrai gli esponenti.",
+      "spiegazione": "3 × 10²."
+    },
+    {
+      "domanda": "Cifre significative di 3005:",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "Gli zeri in mezzo contano.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "2,5 × 3,24 con le cifre significative giuste:",
+      "opzioni": [
+        "8,1",
+        "8,10",
+        "8,100",
+        "8"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "8,1",
+      "spiegazione": "2 cifre significative."
+    },
+    {
+      "domanda": "Quanti secondi impiega la luce a fare 3 × 10⁸ m se c = 3 × 10⁸ m/s?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "t = x/c.",
+      "spiegazione": "1 s."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-ms2-a",
+      "type": "problema",
+      "lez": "ms2",
+      "liv": "medio",
+      "titolo": "La luce del Sole",
+      "q": "La distanza media Terra-Sole è 1,5·10¹¹ m. La velocità della luce è 3,0·10⁸ m/s.",
+      "dati": [
+        "d = 1,5·10¹¹ m",
+        "c = 3,0·10⁸ m/s"
+      ],
+      "incognite": "il tempo impiegato dalla luce",
+      "parti": [
+        {
+          "q": "Quanto tempo impiega la luce ad arrivare sulla Terra? Scrivi il risultato in secondi, in notazione scientifica con due cifre significative.",
+          "sol": {
+            "v": 500,
+            "u": "s",
+            "sci": true,
+            "sf": 2
+          },
+          "hint": [
+            "t = d / c.",
+            "Dividi le mantisse e sottrai gli esponenti."
+          ],
+          "errs": [
+            {
+              "v": 50000000000000000000,
+              "msg": "Hai moltiplicato invece di dividere: t = d / c."
+            }
+          ],
+          "svolto": [
+            "t = (1,5·10¹¹) / (3,0·10⁸) = 0,5·10³ s = 5,0·10² s."
+          ]
+        },
+        {
+          "q": "Esprimi lo stesso tempo in minuti (un decimale).",
+          "sol": {
+            "v": 8.3,
+            "u": "min",
+            "tolRel": 0.005,
+            "strictUnit": true
+          },
+          "hint": [
+            "1 min = 60 s."
+          ],
+          "errs": [
+            {
+              "v": 30000,
+              "msg": "Hai moltiplicato per 60: per passare da secondi a minuti si divide."
+            }
+          ],
+          "svolto": [
+            "500 s / 60 = 8,3 min."
+          ]
+        }
+      ]
+    }
+  ]
+}

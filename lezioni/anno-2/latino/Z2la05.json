@@ -1,0 +1,299 @@
+{
+  "id": "Z2la05",
+  "titolo": "La quinta declinazione e il quadro delle cinque",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Hai già incontrato la «res publica» e il «dies». Sono i due nomi più importanti dell'ultima declinazione. La parte nuova è un test rapido: dato un nome, in quale declinazione sta? Basta un'abitudine: guardare il genitivo.",
+    "goals": [
+      "Declinare dies e res",
+      "Riconoscere i nomi della quinta (quasi tutti femminili)",
+      "Usare le espressioni con res e dies",
+      "Riconoscere la declinazione dal genitivo singolare"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>quinta declinazione</b> ha il genitivo singolare in <b>-ei</b>. I nomi sono pochi, ma importanti: <b>dies</b> (il giorno), <b>res</b> (la cosa), <b>fides</b> (fede, fiducia), <b>spes</b> (speranza), <b>acies</b> (schiera, battaglia), <b>facies</b> (aspetto). Singolare: dies, <b>diei</b>, diei, <b>diem</b>, <b>die</b>. Plurale: dies, dierum, diebus, dies, diebus. Solo <b>dies</b> e <b>res</b> (e <i>species</i>) hanno il plurale completo; <i>fides</i> e <i>spes</i> quasi non lo usano.",
+      "spiegazioni_alternative": [
+        "Genitivo singolare in -ei. Accusativo singolare in -em. Ablativo in -e.",
+        "dies: maschile (o femminile quando indica un giorno stabilito); res: femminile."
+      ],
+      "esempio_svolto": [
+        "Declinare res al singolare",
+        "Nominativo: res. Genitivo: rei.",
+        "Dativo: rei. Accusativo: rem.",
+        "Ablativo: re."
+      ],
+      "prova": {
+        "domanda": "Qual è l'accusativo singolare di «dies»?",
+        "opzioni": [
+          "dies",
+          "diem",
+          "diei",
+          "die"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'accusativo singolare della quinta è -em: diem."
+      },
+      "perche": "La quinta è la più piccola e anche la più regolare: le desinenze sono -es, -ei, -ei, -em, -e, e al plurale -es, -erum, -ebus, -es, -ebus.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Res</b> è un nome «tuttofare»: il significato dipende dalle parole vicine. <b>Res publica</b> = lo Stato. <b>Res gestae</b> = le imprese compiute. <b>Res secundae</b> = i fatti favorevoli, la fortuna. <b>Res adversae</b> = le avversità. <b>Re vera</b> = in verità, davvero. <b>Res novae</b> = rivolgimenti politici. Anche <b>dies</b> si trova in espressioni: <b>hodie</b> (oggi, da hoc die), <b>postridie</b> (il giorno dopo), <b>pridie</b> (il giorno prima), <b>dies natalis</b> (compleanno), <b>in dies</b> (di giorno in giorno). Imparale a blocchi: appaiono in tutti i testi.",
+      "approfondimento": "L'espressione «rebus sic stantibus» (stando così le cose) è un ablativo assoluto: rebus stantibus, con sic come avverbio. La rivedrai nella lezione sull'ablativo assoluto.",
+      "spiegazioni_alternative": [
+        "res + aggettivo cambia significato: res publica, res gestae, res adversae.",
+        "hodie = oggi; postridie = il giorno dopo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Res publica magnas res gessit»",
+        "<b>Res publica</b>: lo Stato (soggetto). <b>Res</b>: accusativo plurale (oggetto).",
+        "<b>Gessit</b>: perfetto di gero (gessi), 3ª singolare.",
+        "«Lo Stato compì grandi imprese»."
+      ],
+      "prova": {
+        "domanda": "«In rebus adversis» significa:",
+        "opzioni": [
+          "Con le cose",
+          "Nelle avversità",
+          "Nelle cose belle",
+          "Le cose della repubblica"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "rebus adversis è ablativo plurale: «nelle avversità»."
+      },
+      "perche": "In italiano molte sopravvivono: «res publica» (repubblica), «rebus» (ablativo plurale: «con le cose»), «effigie», «specie»."
+    },
+    {
+      "testo": "Quasi tutti i nomi della quinta sono <b>femminili</b>, tranne <b>dies</b> e <b>meridies</b> (mezzogiorno), che sono maschili. <b>Dies</b> diventa femminile quando indica un giorno stabilito, una scadenza o una data: «<b>constituta die</b>» (nel giorno stabilito). Gli aggettivi concordano di conseguenza: <b>«magna spes»</b>, <b>«bona fides»</b>, <b>«primus dies»</b> o <b>«prima dies»</b> (per una data). Fides ha un valore morale forte: la fiducia che si dà e che si riceve; «fides» è anche la parola da cui viene l'italiano «fede».",
+      "spiegazioni_alternative": [
+        "Femminili: res, fides, spes, acies, facies, species.",
+        "Maschile: dies (anche f. se è una data); meridies."
+      ],
+      "esempio_svolto": [
+        "Scegliere l'aggettivo per «spes»",
+        "Spes è femminile.",
+        "L'aggettivo «bonus» diventa bona.",
+        "«Bona spes»: buona speranza."
+      ],
+      "prova": {
+        "domanda": "Quale aggettivo concorda con «fides» in nominativo?",
+        "opzioni": [
+          "bonae (bonae fides)",
+          "bonus (bonus fides)",
+          "bona (bona fides)",
+          "bonum (bonum fides)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "fides è femminile singolare: nominativo bona."
+      },
+      "perche": "Una regola utile: se un nome in -es con genitivo in -ei non è dies, pensalo femminile."
+    },
+    {
+      "testo": "Ora il <b>quadro delle cinque declinazioni</b>. Per riconoscere la declinazione guarda il <b>genitivo singolare</b>: <b>-ae</b> → 1ª; <b>-i</b> → 2ª; <b>-is</b> → 3ª; <b>-us</b> → 4ª; <b>-ei</b> → 5ª. Il dativo singolare è -ae, -o, -i, -ui, -ei; l'ablativo singolare è -a, -o, -e (o -i), -u, -e. Esempi: rosa, servus, rex, fructus, dies. Un nome nuovo (diciamo «lacus, lacus»): genitivo -us, quarta; si declina come fructus. Una forma nuova: «diei» è per forza della quinta, perché -ei compare solo lì.",
+      "spiegazioni_alternative": [
+        "Genitivo: -ae, -i, -is, -us, -ei = 1ª, 2ª, 3ª, 4ª, 5ª.",
+        "La forma del nominativo non basta: serve il genitivo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la declinazione di «lacus, -us»",
+        "Genitivo: lacus, che finisce in -us.",
+        "Quindi quarta declinazione.",
+        "Si declina come fructus (maschile)."
+      ],
+      "prova": {
+        "domanda": "A quale declinazione appartiene «civitas, civitatis»?",
+        "opzioni": [
+          "Terza",
+          "Quinta",
+          "Prima",
+          "Quarta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il genitivo in -is è della terza declinazione."
+      },
+      "perche": "Il genitivo è la «carta d'identità» del nome: nel dizionario lo trovi sempre dopo il nominativo (rosa, -ae; rex, regis; dies, -ei).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il genitivo singolare di «dies»?",
+      "opzioni": [
+        "dierum",
+        "diebus",
+        "diei",
+        "dies"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "diei",
+      "spiegazione": "Il genitivo singolare della quinta è -ei."
+    },
+    {
+      "domanda": "«Res secundae» significa:",
+      "opzioni": [
+        "La seconda cosa in ordine",
+        "Fortuna, cose favorevoli",
+        "Le cose che seguono",
+        "Le cose nascoste a tutti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Fortuna, cose favorevoli",
+      "spiegazione": "res secundae = situazione favorevole; secundus significa anche «favorevole»."
+    },
+    {
+      "domanda": "A quale declinazione appartiene «exercitus, -us»?",
+      "opzioni": [
+        "Quinta",
+        "Quarta",
+        "Seconda",
+        "Terza"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Quarta",
+      "spiegazione": "Il genitivo in -us indica la quarta declinazione."
+    },
+    {
+      "domanda": "«Hodie» significa:",
+      "opzioni": [
+        "Domani",
+        "Oggi",
+        "Il giorno dopo",
+        "Ieri"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Oggi",
+      "spiegazione": "hodie deriva da hoc die: «in questo giorno»."
+    },
+    {
+      "domanda": "Qual è l'ablativo plurale di «res»?",
+      "opzioni": [
+        "rebus",
+        "res",
+        "rei",
+        "rerum"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "rebus",
+      "spiegazione": "La quinta ha dativo e ablativo plurale in -ebus: rebus."
+    },
+    {
+      "domanda": "Quanti di questi genitivi appartengono alla quinta declinazione: rei, mensae, diei, servi, fructus, spei?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Cerca il genitivo in -ei.",
+      "spiegazione": "rei, diei, spei (3)."
+    },
+    {
+      "domanda": "«Spes mea in te est» significa:",
+      "opzioni": [
+        "La tua speranza è in me",
+        "La speranza di tutti",
+        "La mia speranza è in te",
+        "La mia fede è nel dio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La mia speranza è in te",
+      "spiegazione": "spes è soggetto femminile (mea). «In te» = in te: te è un ablativo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-05-a",
+      "type": "completa",
+      "lez": "Z2la05",
+      "liv": "base",
+      "titolo": "Dies e res",
+      "q": "Completa la forma richiesta.",
+      "righe": [
+        "Accusativo singolare di «dies»: {{t:diem}}",
+        "Genitivo singolare di «res»: {{t:rei}}",
+        "Ablativo plurale di «res»: {{t:rebus}}",
+        "Nominativo plurale di «dies»: {{t:dies}}",
+        "«Hodie» significa {{s:ieri|*oggi|domani}}."
+      ]
+    },
+    {
+      "id": "esz2la-05-b",
+      "type": "completa",
+      "lez": "Z2la05",
+      "liv": "medio",
+      "titolo": "Quale declinazione?",
+      "q": "Indica la declinazione dal genitivo.",
+      "righe": [
+        "<b>mensae</b> → {{s:*prima|seconda|terza|quarta}}",
+        "<b>servi</b> → {{s:prima|*seconda|terza}}",
+        "<b>regis</b> → {{s:prima|seconda|*terza}}",
+        "<b>fructus</b> → {{s:terza|*quarta|quinta}}",
+        "<b>diei</b> → {{s:quarta|*quinta|seconda}}"
+      ]
+    },
+    {
+      "id": "esz2la-05-ap",
+      "type": "aperta",
+      "lez": "Z2la05",
+      "liv": "medio",
+      "titolo": "Riconoscere una declinazione",
+      "q": "Come si riconosce a quale declinazione appartiene un nome latino? Fai due esempi.",
+      "parole": [
+        30,
+        90
+      ],
+      "modello": "Per riconoscere la declinazione si guarda il genitivo singolare, che nel dizionario segue il nominativo. Il genitivo in -ae indica la prima declinazione, in -i la seconda, in -is la terza, in -us la quarta, in -ei la quinta. Per esempio rosa, rosae è di prima, fructus, fructus è di quarta.",
+      "concetti": [
+        {
+          "k": "gen",
+          "nome": "Si guarda il genitivo",
+          "sin": [
+            "genitivo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "term",
+          "nome": "Terminazioni -ae, -i, -is, -us, -ei",
+          "sin": [
+            "-ae",
+            "-is",
+            "-us",
+            "-ei",
+            "ae",
+            "is",
+            "us",
+            "ei"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "dec",
+          "nome": "Declinazioni (prima... quinta)",
+          "sin": [
+            "prima",
+            "seconda",
+            "terza",
+            "quarta",
+            "quinta"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio",
+          "sin": [
+            "rosa",
+            "fructus",
+            "dies",
+            "servus",
+            "rex",
+            "esempio",
+            "per esempio"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": []
+    }
+  ]
+}

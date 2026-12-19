@@ -1,0 +1,246 @@
+{
+  "id": "Z2la15",
+  "titolo": "Il comparativo di maggioranza",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Chi è più alto, Marco o Paolo?» In italiano basta una parolina: «più». In latino cambia la parola stessa: altus diventa altior. E il secondo termine («di Paolo») ha due costruzioni possibili.",
+    "goals": [
+      "Formare e declinare il comparativo (-ior, -ius)",
+      "Costruire il secondo termine di paragone (quam o ablativo)",
+      "Formare l'avverbio comparativo",
+      "Riconoscere il comparativo assoluto («piuttosto»)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>comparativo di maggioranza</b> si forma aggiungendo al tema <b>-ior</b> (maschile e femminile) e <b>-ius</b> (neutro). Il tema si ricava togliendo la desinenza del genitivo: altus → alt-ior, altius; fortis → fort-ior, fortius; felix, felicis → felic-ior, felicius. Si declina come un aggettivo della 3ª declinazione, con genitivo <b>-ioris</b>: altior, altioris. Nota: il neutro singolare è <b>altius</b>, diverso dal maschile. Plurale: altiores, altiora. Ablativo singolare di solito -e: altiore.",
+      "spiegazioni_alternative": [
+        "Comparativo = tema + -ior (m, f), -ius (n); genitivo -ioris.",
+        "Si declina come un aggettivo della 3ª con tema in -ior-."
+      ],
+      "esempio_svolto": [
+        "Formare il comparativo di pulcher",
+        "Genitivo: pulchri, tema pulchr-.",
+        "Aggiungi -ior: <b>pulchrior</b> (neutro pulchrius).",
+        "«Più bello»."
+      ],
+      "prova": {
+        "domanda": "Qual è il comparativo di «fortis» (maschile nominativo)?",
+        "opzioni": [
+          "fortius",
+          "fortioris",
+          "fortissimus",
+          "fortior"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "fortior è il comparativo maschile e femminile. fortius è il neutro; fortissimus è il superlativo."
+      },
+      "perche": "Il comparativo ha una forma sola per maschile e femminile (altior) e una per il neutro (altius). Il genitivo -ioris è la firma.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>secondo termine</b> («di Paolo») ha due costruzioni. <b>1)</b> <b>Quam</b> + lo stesso caso del primo termine: «Marcus altior est <b>quam Paulus</b>» (due nominativi). <b>2)</b> <b>Ablativo di paragone</b>, senza quam: «Marcus altior est <b>Paulo</b>». La seconda si può usare solo se il primo termine è al <b>nominativo</b> o all'<b>accusativo</b>. «Puto Marcum altiorem esse <b>quam Paulum</b>» (due accusativi) oppure «<b>Paulo</b>» (ablativo). Con <b>quam</b> il secondo termine ha lo stesso caso del primo: è la regola più sicura. Varianti: «<b>plus quam</b> decem» (più di dieci), «<b>magis</b> sapiens <b>quam</b> fortis» (più saggio che forte).",
+      "spiegazioni_alternative": [
+        "quam + stesso caso; oppure ablativo (solo se il primo è nominativo o accusativo).",
+        "plus quam = più di; magis... quam = più... che."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Haec turris altior est illa»",
+        "Comparativo: altior. Secondo termine: illa (ablativo di illa).",
+        "Paragone senza quam: illa = ablativo.",
+        "«Questa torre è più alta di quella»."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta per «Paolo è più forte di Marco»?",
+        "opzioni": [
+          "Paulus fortior est Marco",
+          "Paulum fortior est Marco",
+          "Paulus fortior est Marcus",
+          "Paulus fortior est Marci"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con l'ablativo di paragone, il secondo termine è in ablativo: Marco. Con quam si direbbe «quam Marcus»."
+      },
+      "perche": "Un modo semplice: se non sai che caso usare, metti quam e ripeti il caso del primo termine. L'ablativo è una scorciatoia.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>avverbio comparativo</b> è uguale al <b>neutro singolare</b> del comparativo: <b>altius</b> (più in alto), <b>fortius</b> (più coraggiosamente), <b>facilius</b> (più facilmente), <b>celerius</b> (più velocemente), <b>diutius</b> (più a lungo), <b>saepius</b> (più spesso). Esempio: «Marcus <b>celerius</b> currit quam Paulus» = «Marco corre <b>più velocemente</b> di Paolo». Gli avverbi positivi si formano di solito con <b>-e</b> (alte, pulchre) o <b>-iter</b> (fortiter, feliciter). Attenzione: gli aggettivi in -eus, -ius, -uus (idoneus, pius, arduus) non hanno il comparativo in -ior: usano <b>magis</b> («magis pius») e <b>maxime</b> per il superlativo.",
+      "spiegazioni_alternative": [
+        "Avverbio comparativo = neutro singolare del comparativo.",
+        "Aggettivi in -eus, -ius, -uus: magis + positivo."
+      ],
+      "esempio_svolto": [
+        "Formare l'avverbio comparativo di «facilis»",
+        "Neutro del comparativo: facilius.",
+        "Avverbio: <b>facilius</b>.",
+        "«Più facilmente»."
+      ],
+      "prova": {
+        "domanda": "«Pueri celerius currunt quam puellae» significa:",
+        "opzioni": [
+          "I ragazzi corrono più in fretta delle ragazze",
+          "Le ragazze corrono più dei ragazzi stessi",
+          "I ragazzi corrono molto veloci, da soli",
+          "I ragazzi sono più veloci di prima ora"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "celerius è un avverbio comparativo; quam puellae è il secondo termine."
+      },
+      "perche": "Quando il comparativo è un avverbio, non cambia mai: resta altius, celerius. Non si declina.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>comparativo assoluto</b> non ha il secondo termine e vale «piuttosto, abbastanza, troppo». «Epistula <b>longior</b> est» = «La lettera è <b>piuttosto lunga</b>». «Puella <b>pulchrior</b>» = «una ragazza piuttosto bella». «<b>Senior</b>» (da senex) = «piuttosto anziano», che ha dato l'italiano «senior»; «<b>iunior</b>» = «piuttosto giovane». Dai comparativi latini vengono molte parole italiane: <b>maggiore</b> (maior), <b>minore</b> (minor), <b>superiore</b>, <b>inferiore</b>, <b>interiore</b>, <b>posteriore</b>. Quando non vedi nessun secondo termine, prova prima «piuttosto» e poi «più».",
+      "spiegazioni_alternative": [
+        "Comparativo senza secondo termine = piuttosto, abbastanza.",
+        "Molti comparativi latini sopravvivono in italiano: maggiore, minore, superiore."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Vir senior in foro sedet»",
+        "<b>Senior</b>: comparativo di senex, senza secondo termine.",
+        "Valore assoluto: «piuttosto anziano».",
+        "«Un uomo piuttosto anziano siede nel foro»."
+      ],
+      "prova": {
+        "domanda": "«Via longior est» significa:",
+        "opzioni": [
+          "La strada non è lunga",
+          "La strada è più lunga di tutte",
+          "La strada è piuttosto lunga",
+          "La strada è lunghissima"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Senza secondo termine, longior è un comparativo assoluto: «piuttosto lunga»."
+      },
+      "perche": "In italiano il comparativo assoluto è raro, ma esiste: «un uomo piuttosto vecchio». Il latino lo usa per attenuare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il comparativo neutro di «altus»?",
+      "opzioni": [
+        "altior",
+        "altius",
+        "altissimus",
+        "altiorem"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "altius",
+      "spiegazione": "Il neutro singolare è -ius: altius."
+    },
+    {
+      "domanda": "«Marcus fortior est quam Paulus» significa:",
+      "opzioni": [
+        "Marco è più forte di Paolo",
+        "Marco è fortissimo",
+        "Paolo è più forte di Marco",
+        "Marco è forte quanto Paolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Marco è più forte di Paolo",
+      "spiegazione": "fortior = più forte; quam Paulus = di Paolo."
+    },
+    {
+      "domanda": "Quale forma è un ablativo di paragone corretto per «più saggio di Cicerone»?",
+      "opzioni": [
+        "sapientior Cicerone",
+        "sapientior Ciceronem",
+        "sapientior quam Ciceronem",
+        "sapientior Ciceronis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sapientior Cicerone",
+      "spiegazione": "Con l'ablativo di paragone il secondo termine è in ablativo: Cicerone."
+    },
+    {
+      "domanda": "Come si traduce «celerius»?",
+      "opzioni": [
+        "piuttosto veloce",
+        "più velocemente",
+        "il più veloce",
+        "molto veloce"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "più velocemente",
+      "spiegazione": "celerius è un avverbio comparativo."
+    },
+    {
+      "domanda": "«Vir sapientior» senza secondo termine può significare:",
+      "opzioni": [
+        "Un uomo il più saggio",
+        "Un uomo non saggio",
+        "Un uomo piuttosto saggio",
+        "Un uomo saggissimo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un uomo piuttosto saggio",
+      "spiegazione": "Il comparativo assoluto significa «piuttosto»."
+    },
+    {
+      "domanda": "In «Marcus altior est quam Paulus et celerior» quanti comparativi compaiono?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Conta altior e celerior.",
+      "spiegazione": "altior e celerior (2)."
+    },
+    {
+      "domanda": "Quale aggettivo non forma il comparativo con -ior?",
+      "opzioni": [
+        "idoneus (idoneo)",
+        "fortis (forte)",
+        "felix (felice)",
+        "altus (alto)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "idoneus (idoneo)",
+      "spiegazione": "Gli aggettivi in -eus usano magis idoneus."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-15-a",
+      "type": "completa",
+      "lez": "Z2la15",
+      "liv": "base",
+      "titolo": "Formare il comparativo",
+      "q": "Completa con il comparativo (maschile nominativo).",
+      "righe": [
+        "altus → {{t:altior}}",
+        "fortis → {{t:fortior}}",
+        "felix → {{t:felicior}}",
+        "pulcher → {{t:pulchrior}}",
+        "Il neutro di «altior» è {{t:altius}}."
+      ]
+    },
+    {
+      "id": "esz2la-15-b",
+      "type": "completa",
+      "lez": "Z2la15",
+      "liv": "medio",
+      "titolo": "Il secondo termine",
+      "q": "Traduci e scegli la forma del secondo termine.",
+      "righe": [
+        "«Marco è più alto di Paolo» con quam: Marcus altior est quam {{s:*Paulus|Paulum|Paulo}}",
+        "«Marco è più alto di Paolo» senza quam: Marcus altior est {{s:Paulus|Paulum|*Paulo}}",
+        "<b>Pueri celerius currunt quam puellae.</b>",
+        "Traduci: {{r:I ragazzi corrono più velocemente delle ragazze|I ragazzi corrono più in fretta delle ragazze|I ragazzi corrono più rapidamente delle ragazze}}"
+      ]
+    },
+    {
+      "id": "esz2la-15-c",
+      "type": "completa",
+      "lez": "Z2la15",
+      "liv": "verifica",
+      "titolo": "Comparativo assoluto e avverbio",
+      "q": "Traduci.",
+      "righe": [
+        "<b>Epistula longior est.</b>",
+        "Traduci: {{r:La lettera è piuttosto lunga|La lettera è abbastanza lunga|La lettera è alquanto lunga}}",
+        "Avverbio comparativo di «facilis»: {{t:facilius}}",
+        "«Puto Marcum altiorem esse quam Paulum». «Paulum» è {{s:nominativo|*accusativo|ablativo}}."
+      ]
+    }
+  ]
+}

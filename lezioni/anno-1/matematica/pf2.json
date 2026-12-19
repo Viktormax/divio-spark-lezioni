@@ -1,0 +1,187 @@
+{
+  "id": "pf2",
+  "titolo": "Potenze, radici e notazione scientifica",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La distanza Terra-Sole è 150 000 000 000 m, la massa di un elettrone ha 30 zeri dopo la virgola. In fisica si scrivono con le potenze di 10: è la lingua dei numeri molto grandi e molto piccoli.",
+    "goals": [
+      "Usare le proprietà delle potenze",
+      "Scrivere numeri in notazione scientifica",
+      "Calcolare con ordini di grandezza",
+      "Capire radice quadrata e quadrato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Proprietà delle potenze</b> (stessa base): <b>aⁿ·aᵐ = aⁿ⁺ᵐ</b>; <b>aⁿ/aᵐ = aⁿ⁻ᵐ</b>; <b>(aⁿ)ᵐ = aⁿᵐ</b>; <b>a⁰ = 1</b>; <b>a⁻ⁿ = 1/aⁿ</b>. Con le potenze di 10: 10³ = 1000, 10⁻³ = 0,001. La <b>radice quadrata</b> √x è il numero positivo che al quadrato dà x; √(a·b) = √a·√b, ma √(a + b) ≠ √a + √b.",
+      "spiegazioni_alternative": [
+        "10⁵·10⁻² = 10³: gli esponenti si sommano anche se uno è negativo.",
+        "Errore tipico: (a + b)² ≠ a² + b². Il quadrato di una somma ha anche il doppio prodotto."
+      ],
+      "esempio_svolto": [
+        "(3×10⁴)·(2×10⁻²) = 6×10² = <b>600</b>",
+        "√(4×10⁶) = 2×10³ = <b>2000</b>"
+      ],
+      "prova": {
+        "domanda": "10⁶ · 10⁻⁴ =",
+        "opzioni": [
+          "10²",
+          "10¹⁰",
+          "10⁻²",
+          "10⁻²⁴"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6 − 4 = 2."
+      },
+      "perche": "Moltiplicare potenze è \"contare quante volte compare la base\": 10²·10³ = (10·10)·(10·10·10) = 10⁵. Da qui nascono tutte le altre regole."
+    },
+    {
+      "testo": "<b>Notazione scientifica</b>: un numero si scrive <b>a × 10ⁿ</b> con 1 ≤ a &lt; 10. 150 000 000 000 = 1,5×10¹¹; 0,00032 = 3,2×10⁻⁴. L'<b>ordine di grandezza</b> è la potenza di 10 più vicina. Prefissi: nano 10⁻⁹, micro 10⁻⁶, milli 10⁻³, kilo 10³, mega 10⁶, giga 10⁹. Con la calcolatrice si usa il tasto <b>EXP</b> o <b>×10ˣ</b>: 3,2×10⁻⁴ si digita 3,2 EXP −4. Esplora la scala.",
+      "spiegazioni_alternative": [
+        "Per scrivere un numero in notazione scientifica conta di quante cifre sposti la virgola: a sinistra → esponente positivo, a destra → negativo.",
+        "Se il risultato è 12×10³, normalizza: 1,2×10⁴."
+      ],
+      "esempio_svolto": [
+        "(6×10⁸)/(3×10⁻³) = 2×10¹¹",
+        "Luce dal Sole: 1,5×10¹¹ m / 3×10⁸ m/s = <b>500 s</b> (8 min 20 s)"
+      ],
+      "prova": {
+        "domanda": "0,000045 in notazione scientifica",
+        "opzioni": [
+          "4,5×10⁻⁵",
+          "45×10⁻⁶",
+          "4,5×10⁵",
+          "0,45×10⁻⁴"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cinque posti a destra."
+      },
+      "perche": "Il numero davanti dice \"quanto\", l'esponente \"quanto grande\": confrontare due numeri enormi si riduce a confrontare gli esponenti. Per moltiplicare si sommano gli esponenti, per dividere si sottraggono.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Calcolatrice scientifica</b>: attenzione alle parentesi, al segno e all'ordine delle operazioni. 1/2·3 vs 1/(2·3). Per √ usa il tasto √ (non x^0,5 se non sai farlo). Per x² il tasto x², per xⁿ il tasto ^ . Controlla sempre l'<b>ordine di grandezza</b>: se un'auto ha energia cinetica di 10⁻³ J, hai sbagliato un esponente. E arrotonda alla fine, non nei passaggi intermedi. Cifre significative: il risultato non può essere più preciso dei dati.",
+      "spiegazioni_alternative": [
+        "Stima mentale: 4,9×10³ · 2,1×10⁻² ≈ 5·2 ×10¹ = 100 (il vero valore è 102,9)."
+      ],
+      "esempio_svolto": [
+        "F = G·m₁·m₂/r², G = 6,67×10⁻¹¹, m₁ = 60, m₂ = 6×10²⁴, r = 6,4×10⁶",
+        "numeratore ≈ 2,4×10¹⁶, r² = 4,1×10¹³; F ≈ <b>586 N</b> (il tuo peso)"
+      ],
+      "prova": {
+        "domanda": "Digiti 1/2·4 per fare 1/(2·4). Cosa ottieni?",
+        "opzioni": [
+          "2 invece di 0,125",
+          "0,125",
+          "8",
+          "0,5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Serve la parentesi."
+      },
+      "perche": "La calcolatrice esegue esattamente quello che digiti, non quello che intendi. Gli errori più comuni sono di parentesi e di esponenti; una stima mentale prima del calcolo li intercetta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(2×10³)·(4×10⁵) = a×10⁸: a",
+      "risposta_numerica": 8,
+      "tolleranza": 0.05,
+      "suggerimento": "2·4.",
+      "spiegazione": "8×10⁸."
+    },
+    {
+      "domanda": "3,6×10⁹/1,2×10⁴ = a×10⁵: a",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "3,6/1,2.",
+      "spiegazione": "3×10⁵."
+    },
+    {
+      "domanda": "√(2,5×10⁷) ≈ (×10³)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "√25×10⁶.",
+      "spiegazione": "5×10³."
+    },
+    {
+      "domanda": "10⁻⁹ è il prefisso…",
+      "opzioni": [
+        "nano",
+        "micro",
+        "milli",
+        "giga"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nano",
+      "spiegazione": "nano = 10⁻⁹."
+    },
+    {
+      "domanda": "Quanti metri sono 7,5 km in notazione scientifica?",
+      "opzioni": [
+        "7,5×10³",
+        "7,5×10⁻³",
+        "75×10²",
+        "7,5×10⁶"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "7,5×10³",
+      "spiegazione": "1 km = 10³ m."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-pf2-a",
+      "type": "espressione",
+      "lez": "pf2",
+      "liv": "base",
+      "titolo": "Potenze con la stessa base",
+      "q": "Calcola il valore dell’espressione.",
+      "start": "(2^3*2^5):2^6",
+      "forma": "numero",
+      "hint": [
+        "Prodotto: gli esponenti si sommano. Quoziente: si sottraggono."
+      ],
+      "svolto": [
+        {
+          "e": "2^8:2^6",
+          "c": "sommo gli esponenti nel prodotto"
+        },
+        {
+          "e": "2^2",
+          "c": "sottraggo gli esponenti nel quoziente"
+        },
+        {
+          "e": "4",
+          "c": "calcolo la potenza"
+        }
+      ],
+      "min": 1
+    },
+    {
+      "id": "esm1-pf2-b",
+      "type": "espressione",
+      "lez": "pf2",
+      "liv": "medio",
+      "titolo": "Somma di radicali",
+      "q": "Semplifica portando fuori dalla radice ciò che si può.",
+      "start": "sqrt(50)-sqrt(18)+sqrt(2)",
+      "forma": "radicali",
+      "hint": [
+        "50 = 25·2 e 18 = 9·2."
+      ],
+      "svolto": [
+        {
+          "e": "5sqrt(2)-3sqrt(2)+sqrt(2)",
+          "c": "porto fuori dalla radice i quadrati"
+        },
+        {
+          "e": "3sqrt(2)",
+          "c": "sommo i radicali simili: 5 − 3 + 1 = 3"
+        }
+      ],
+      "min": 1
+    }
+  ]
+}

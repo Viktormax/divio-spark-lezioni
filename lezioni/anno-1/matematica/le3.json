@@ -1,0 +1,219 @@
+{
+  "id": "le3",
+  "titolo": "Problemi con le equazioni",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il vero uso delle equazioni è risolvere problemi: scegliere l'incognita, tradurre il testo in una uguaglianza, risolvere e controllare che la risposta abbia senso.",
+    "goals": [
+      "Scegliere l'incognita",
+      "Tradurre il testo in equazione",
+      "Verificare la soluzione nel problema"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Metodo</b>: 1) leggi e individua cosa cerchi: sarà x; 2) scrivi le altre quantità usando x; 3) trova il legame che le unisce (somme, totale, uguaglianza); 4) risolvi; 5) controlla che il risultato abbia senso (positivo? intero?).",
+      "spiegazioni_alternative": [
+        "Per un problema: 1) scegli x per ciò che cerchi, 2) esprimi le altre quantità con x, 3) cerca la relazione tra loro (somma, totale, uguaglianza), 4) risolvi, 5) controlla che il risultato abbia senso nel testo."
+      ],
+      "esempio_svolto": [
+        "La somma di tre numeri consecutivi è 48. Quali sono?",
+        "Primo: x. Altri: x + 1 e x + 2.",
+        "x + (x + 1) + (x + 2) = 48, quindi 3x + 3 = 48.",
+        "x = 15: i numeri sono <b>15, 16, 17</b>."
+      ],
+      "prova": {
+        "domanda": "Quattro numeri consecutivi si scrivono…",
+        "opzioni": [
+          "x, x+1, x+2, x+3",
+          "x, 2x, 3x, 4x",
+          "x, x+2, x+4, x+6",
+          "x, x², x³, x⁴"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Aumentano di 1 alla volta."
+      },
+      "perche": "La parte difficile è la traduzione. Dopo, è solo un'equazione di primo grado."
+    },
+    {
+      "testo": "Esempio con le <b>percentuali</b>: una giacca scontata del 20% costa 64 euro. Qual era il prezzo originale? Prezzo originale x: dopo lo sconto costa 0,8x.",
+      "spiegazioni_alternative": [
+        "Scontare del 20% significa pagare l'80%. Se x è il prezzo originale, 0,8x = 64, quindi x = 64/0,8 = 80 euro. Controlla: il 20% di 80 è 16 e 80 − 16 = 64."
+      ],
+      "esempio_svolto": [
+        "0,8x = 64",
+        "x = 64 / 0,8 = <b>80 euro</b>.",
+        "Controllo: 20% di 80 = 16, e 80 − 16 = 64. Torna."
+      ],
+      "prova": {
+        "domanda": "Un prezzo aumenta del 10% e diventa 55 euro. Quanto era prima?",
+        "opzioni": [
+          "50",
+          "49,5",
+          "60,5",
+          "45"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1,1x = 55, x = 50."
+      },
+      "perche": "Sconto del 20% vuol dire pagare l'80%: il prezzo scontato è 0,8 volte quello originale."
+    },
+    {
+      "testo": "Esempio con il <b>moto</b>: due amici partono dallo stesso posto, uno a 4 km/h e l'altro a 6 km/h, nello stesso verso. Dopo quanto tempo distano 5 km? Dopo t ore: 6t − 4t = 5.",
+      "spiegazioni_alternative": [
+        "Quando due persone vanno nello stesso verso, la distanza tra loro cresce di (6 − 4) = 2 km ogni ora. Dopo t ore la differenza è 6t − 4t = 2t. Per 5 km: 2t = 5, t = 2,5 ore."
+      ],
+      "esempio_svolto": [
+        "6t − 4t = 5",
+        "2t = 5, <b>t = 2,5 ore</b>.",
+        "Controllo: 6 · 2,5 = 15 km, 4 · 2,5 = 10 km, differenza 5. Torna."
+      ],
+      "prova": {
+        "domanda": "Un'auto va a 80 km/h. In quanto tempo percorre 200 km?",
+        "opzioni": [
+          "2,5 ore",
+          "3 ore",
+          "2 ore",
+          "16 ore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "t = s/v = 200/80."
+      },
+      "perche": "Lo spazio è velocità per tempo. La distanza tra loro è la differenza degli spazi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il doppio di un numero, aumentato di 5, è 21. Qual è il numero?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "2x + 5 = 21.",
+      "spiegazione": "x = 8."
+    },
+    {
+      "domanda": "Un padre ha 30 anni più del figlio. Tra 5 anni avrà il triplo dell'età del figlio. Quanti anni ha il figlio oggi?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "x + 35 = 3(x + 5).",
+      "spiegazione": "x + 35 = 3x + 15, x = 10."
+    },
+    {
+      "domanda": "Una penna costa 1,50 euro, un quaderno 3,50. Con 20 euro compri 4 quaderni e quante penne al massimo?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "20 − 14 = 6, poi 6 / 1,5.",
+      "spiegazione": "4 penne."
+    },
+    {
+      "domanda": "Dopo aver risolto un problema, che cosa controlli?",
+      "opzioni": [
+        "Che la soluzione abbia senso nel contesto",
+        "Che sia un numero intero, sempre",
+        "Che sia positiva, in ogni caso",
+        "Niente: se i passaggi sono giusti basta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Che la soluzione abbia senso nel contesto",
+      "spiegazione": "Ad esempio un'età non può essere negativa."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-le3-b",
+      "type": "equazione",
+      "sub": "sist",
+      "lez": "le3",
+      "liv": "base",
+      "titolo": "Due numeri",
+      "q": "Trova due numeri la cui somma è 31 e la cui differenza è 7. Scrivi la coppia (x; y).",
+      "sistema": [
+        "x+y=31",
+        "x-y=7"
+      ],
+      "vars": [
+        "x",
+        "y"
+      ],
+      "sol": [
+        [
+          19,
+          12
+        ]
+      ],
+      "hint": [
+        "Sommando le due equazioni sparisce y."
+      ],
+      "svolto": [
+        "Sommo membro a membro: 2x = 38, quindi x = 19. Da x + y = 31 ricavo y = 12. <b>(19; 12)</b>"
+      ]
+    },
+    {
+      "id": "esm1-le3-a",
+      "type": "problema",
+      "lez": "le3",
+      "liv": "medio",
+      "titolo": "Il rettangolo con il perimetro dato",
+      "q": "Un rettangolo ha il perimetro di 46 cm. Un lato supera di 5 cm il doppio dell’altro. Indica con x il lato minore.",
+      "dati": [
+        "Perimetro = 46 cm",
+        "Lato maggiore = 2x + 5"
+      ],
+      "incognite": "i due lati e l’area",
+      "parti": [
+        {
+          "q": "Scrivi il semiperimetro in funzione di x (somma dei due lati).",
+          "kind": "formula",
+          "sol": {
+            "f": "x+(2x+5)"
+          },
+          "hint": [
+            "Il semiperimetro è la somma di due lati consecutivi: x + (2x + 5)."
+          ],
+          "svolto": [
+            "x + (2x + 5) = 3x + 5."
+          ]
+        },
+        {
+          "q": "Quanto misura il lato minore?",
+          "sol": {
+            "v": 6,
+            "u": "cm"
+          },
+          "hint": [
+            "Il semiperimetro vale 46 : 2 = 23. Risolvi 3x + 5 = 23."
+          ],
+          "svolto": [
+            "3x + 5 = 23, quindi 3x = 18 e x = 6 cm."
+          ]
+        },
+        {
+          "q": "Quanto misura il lato maggiore?",
+          "sol": {
+            "v": 17,
+            "u": "cm"
+          },
+          "svolto": [
+            "2x + 5 = 2·6 + 5 = 17 cm. Verifica: 2·(6 + 17) = 46."
+          ]
+        },
+        {
+          "q": "Calcola l’area.",
+          "sol": {
+            "v": 102,
+            "u": "cm^2"
+          },
+          "errs": [
+            {
+              "v": 23,
+              "msg": "23 è il semiperimetro. L’area è il prodotto dei due lati."
+            }
+          ],
+          "svolto": [
+            "A = 6 · 17 = 102 cm²."
+          ]
+        }
+      ]
+    }
+  ]
+}

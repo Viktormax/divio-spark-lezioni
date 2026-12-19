@@ -1,0 +1,127 @@
+{
+  "id": "ing11",
+  "titolo": "Ascolto: la mia famiglia",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Ascolta due persone che si presentano. Prima senza testo, poi con testo. Alla fine rispondi: ti accorgerai di quanto capisci già.",
+    "goals": [
+      "Capire un dialogo semplice sulla famiglia",
+      "Riconoscere i nomi dei familiari ascoltandoli",
+      "Rispondere a domande di comprensione",
+      "Usare le stesse frasi per parlare di te"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Strategia per l'ascolto</b>: 1) leggi le domande prima; 2) ascolta la prima volta per capire il tema; 3) ascolta la seconda volta cercando le informazioni (nomi, numeri, età); 4) controlla il testo solo alla fine. Non devi capire ogni parola: cerca le <b>parole chiave</b>. Premi il pulsante per sentire il dialogo (la voce dipende dal dispositivo). Domande: 1) Quante persone ci sono nella famiglia di Lucy? 2) Come si chiama il suo fratello? 3) Che lavoro fa suo padre?",
+      "spiegazioni_alternative": [
+        "Prima leggi le domande, poi ascolta, poi verifica.",
+        "Parole chiave: nomi, numeri, lavori."
+      ],
+      "esempio_svolto": [
+        "Tocca a te",
+        "Riscrivi il dialogo con la tua famiglia: There are ... of us. My dad is a ... My mum ..."
+      ],
+      "prova": {
+        "domanda": "Dopo il primo dialogo: quanti sono in famiglia di Lucy?",
+        "opzioni": [
+          "Cinque",
+          "Quattro",
+          "Sei",
+          "Sette"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Mum, dad, Ben, Emma e Lucy."
+      },
+      "perche": "Ascoltare con un compito preciso (cercare un nome, un numero) rende l'ascolto molto più facile che cercare di capire tutto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Lessico della famiglia e dei lavori.</b> <b>Famiglia</b>: mum, dad, brother, sister, grandparents, cousin, aunt, uncle. <b>Lavori</b> (<i>jobs</i>): teacher (insegnante), nurse (infermiere/a), doctor (medico), engineer (ingegnere), farmer (agricoltore), shop assistant (commesso/a), police officer, chef (cuoco), lawyer (avvocato). Domanda: <b>What does your father do?</b> (che lavoro fa?). Risposta: <b>He's a teacher</b>. Per l'età: <b>How old is she? She is twelve</b>. Per l'aspetto: <b>He has got</b> (o <b>He's got</b>) <b>brown hair and blue eyes</b>. Per il carattere: <b>kind, funny, shy, clever, lazy, friendly</b>. Attenzione: «Ha 12 anni» = <b>He is 12</b> (non «has 12 years»).",
+      "spiegazioni_alternative": [
+        "What does he do? = che lavoro fa? He's a... = fa il/la...",
+        "Anni: to be (He is 12). Aspetto: has got."
+      ],
+      "esempio_svolto": [
+        "Presenta",
+        "My uncle is a chef. He is forty. He has got short black hair. He is very funny."
+      ],
+      "prova": {
+        "domanda": "Come si dice «Ha 12 anni»?",
+        "opzioni": [
+          "He is twelve.",
+          "He has twelve.",
+          "He has twelve years.",
+          "He is having twelve."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con to be."
+      },
+      "perche": "Falso amico importante: <i>sympathetic</i> significa «comprensivo», non «simpatico» (che è <i>nice</i> o <i>friendly</i>).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "What does your mum do? («She's a nurse»). Che lavoro fa?",
+      "opzioni": [
+        "L'infermiera",
+        "L'insegnante",
+        "La cuoca",
+        "L'avvocata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'infermiera",
+      "spiegazione": "Nurse."
+    },
+    {
+      "domanda": "«Il fratello più grande» in inglese:",
+      "opzioni": [
+        "older brother",
+        "oldest sister",
+        "big brother's",
+        "more old brother"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "older brother",
+      "spiegazione": "Older."
+    },
+    {
+      "domanda": "Ha 17 anni:",
+      "opzioni": [
+        "He is seventeen.",
+        "He has seventeen.",
+        "He has seventeen years.",
+        "He is having seventeen."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "He is seventeen.",
+      "spiegazione": "To be per l'età."
+    },
+    {
+      "domanda": "Quale parola significa «gentile»?",
+      "opzioni": [
+        "kind",
+        "lazy",
+        "shy",
+        "sympathetic"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "kind",
+      "spiegazione": "Kind = gentile."
+    },
+    {
+      "domanda": "«Sympathetic» significa…",
+      "opzioni": [
+        "comprensivo",
+        "simpatico",
+        "sportivo",
+        "serio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "comprensivo",
+      "spiegazione": "Falso amico."
+    }
+  ]
+}

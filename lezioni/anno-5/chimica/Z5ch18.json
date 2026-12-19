@@ -1,0 +1,421 @@
+{
+  "id": "Z5ch18",
+  "titolo": "Glicolisi e fermentazioni",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Dopo 200 metri di corsa le gambe «bruciano»; lo stesso vino, lo stesso pane e lo yogurt dipendono da una via che funziona anche senza ossigeno. Una sequenza antichissima, presente in quasi tutti i viventi, che spezza il glucosio in due. Con quale guadagno?",
+    "goals": [
+      "Descrivere le due fasi della glicolisi e scriverne il bilancio",
+      "Spiegare perché servono le fermentazioni (rigenerare NAD⁺)",
+      "Scrivere fermentazione lattica e alcolica e fare calcoli stechiometrici",
+      "Spiegare il ciclo di Cori e l'effetto Pasteur"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Glicolisi</b> (citoplasma, senza O₂): una via di <b>10 reazioni</b> che trasforma una molecola di glucosio (6 C) in <b>due di piruvato</b> (3 C).<br><b>Fase di investimento</b> (reazioni 1-5): il glucosio è fosforilato due volte (<b>2 ATP spesi</b>) e diviso in due triosi fosfati.<br><b>Fase di recupero</b> (6-10): ogni trioso produce <b>2 ATP</b> e <b>1 NADH</b>.<br>Bilancio: glucosio + 2 NAD⁺ + 2 ADP + 2 Pᵢ → 2 piruvato + 2 NADH + 2 H⁺ + 2 ATP + 2 H₂O.",
+      "esempio_svolto": [
+        "Calcola l'ATP netto e il NADH prodotti da 1 glucosio.",
+        "ATP spesi: 2.",
+        "ATP prodotti: 2 per ognuno dei 2 triosi = 4.",
+        "ATP netto: 4 − 2 = <b>2</b>.",
+        "NADH: 1 per ogni trioso = <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "Quante molecole di piruvato si formano da una molecola di glucosio?",
+        "opzioni": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il glucosio a 6 C è diviso in due triosi, ciascuno diventa piruvato."
+      },
+      "perche": "Il guadagno è modesto: 2 ATP netti. Il resto dell'energia è ancora nel piruvato e nei NADH."
+    },
+    {
+      "testo": "<b>Punti chiave.</b> Le tappe obbligate: esochinasi (glucosio → glucosio-6-P, ATP), <b>fosfofruttochinasi</b> (fruttosio-6-P → fruttosio-1,6-bisfosfato, ATP), <b>aldolasi</b> (divide il bisfosfato in due triosi), gliceraldeide-3-P deidrogenasi (NAD⁺ → NADH), fosforilazione a livello del substrato (PEP + ADP → piruvato + ATP). La <b>fosfofruttochinasi</b> è il punto principale di controllo: è inibita da ATP e citrato, attivata da AMP.<br>Energia: due ATP corrispondono a 2 · 30,5 = 61 kJ, circa il 2% dei 2800 kJ/mol disponibili dall'ossidazione completa del glucosio.",
+      "esempio_svolto": [
+        "Quale frazione dell'energia del glucosio è conservata come ATP nella glicolisi?",
+        "Energia disponibile: circa 2800 kJ/mol (combustione completa).",
+        "ATP netto: 2 · 30,5 = 61 kJ.",
+        "Frazione: 61 / 2800 = 0,022, cioè circa <b>2%</b>.",
+        "Con la respirazione si arriva a circa il 35% (lezione seguente)."
+      ],
+      "prova": {
+        "domanda": "Quale enzima è il principale punto di controllo della glicolisi?",
+        "opzioni": [
+          "Aldolasi (la scissione)",
+          "Piruvato chinasi (ultima)",
+          "Catalasi (perossidi)",
+          "Fosfofruttochinasi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La fosfofruttochinasi risponde ai livelli di ATP, AMP e citrato."
+      },
+      "perche": "La glicolisi libera poca energia, ma lo fa in fretta e senza ossigeno: è utile quando serve energia subito."
+    },
+    {
+      "testo": "<b>Fermentazione lattica.</b> Senza ossigeno il NADH non può cedere gli elettroni alla catena respiratoria. La glicolisi si bloccherebbe per mancanza di NAD⁺. Soluzione: il piruvato accetta gli elettroni: <b>piruvato + NADH + H⁺ → lattato + NAD⁺</b>. Si produce NAD⁺ e la glicolisi continua. Avviene nei muscoli sotto sforzo intenso e nei batteri lattici (yogurt, crauti).<br><b>Ciclo di Cori</b>: il lattato va al fegato dal sangue e viene riconvertito in glucosio (gluconeogenesi, che costa ATP), che torna ai muscoli. I dolori muscolari del giorno dopo non sono dovuti al lattato, che è smaltito in tempi brevi.",
+      "esempio_svolto": [
+        "Perché la fermentazione lattica non produce ATP, ma serve comunque?",
+        "L'ATP è prodotto già dalla glicolisi (2 per glucosio).",
+        "La fermentazione serve a rigenerare NAD⁺.",
+        "Senza NAD⁺ la glicolisi si fermerebbe e non si avrebbe nessun ATP.",
+        "Bilancio con fermentazione: 2 ATP per glucosio, 2 lattato."
+      ],
+      "prova": {
+        "domanda": "Qual è lo scopo della riduzione del piruvato a lattato?",
+        "opzioni": [
+          "Produrre NADH",
+          "Produrre CO₂",
+          "Rigenerare NAD⁺",
+          "Produrre ossigeno"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il NADH è riossidato a NAD⁺, necessario alla glicolisi."
+      },
+      "perche": "La fermentazione non è un passo di produzione di energia: è il modo di ripristinare un coenzima."
+    },
+    {
+      "testo": "<b>Fermentazione alcolica</b> (lieviti, <i>Saccharomyces cerevisiae</i>): piruvato → acetaldeide + CO₂ → etanolo (il NADH è riossidato). Equazione: <b>C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂</b>. Dal pane che lievita alla birra e al vino.<br>Con ossigeno i lieviti consumano meno zucchero: è l'<b>effetto Pasteur</b>, perché la respirazione produce circa 15 volte più ATP per glucosio.",
+      "esempio_svolto": [
+        "Calcola le masse di etanolo e CO₂ prodotte da 180 g di glucosio. (EtOH 46 g/mol, CO₂ 44 g/mol)",
+        "180 g di glucosio sono 1 mol: si formano 2 mol di etanolo e 2 mol di CO₂.",
+        "Etanolo: 2 · 46 = <b>92 g</b>.",
+        "CO₂: 2 · 44 = <b>88 g</b>.",
+        "Controllo: 92 + 88 = 180 g. La massa si conserva."
+      ],
+      "prova": {
+        "domanda": "Quanti g di CO₂ si formano da 90 g di glucosio fermentato (CO₂ 44 g/mol)?",
+        "opzioni": [
+          "88 g",
+          "44 g",
+          "22 g",
+          "90 g"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "90 g = 0,5 mol di glucosio → 1 mol di CO₂ = 44 g."
+      },
+      "perche": "Metà della massa dello zucchero esce come CO₂: è il gas che fa lievitare la pasta e frizzare la birra."
+    },
+    {
+      "testo": "<b>Quanto zucchero per il vino?</b> Il grado alcolico è il volume di etanolo per 100 volumi. Il teorico: 1% vol = 10 mL/L di etanolo = 7,89 g/L, cioè 7,89 · 180/92 = 15,4 g/L di zucchero. In pratica, si usano circa <b>17 g/L di zucchero per ogni 1% vol</b>, perché i lieviti ne usano una parte per crescere. Un mosto che dà un vino a 12% vol deve quindi contenere circa 12 · 17 = 204 g/L di zuccheri.",
+      "esempio_svolto": [
+        "Quanto zucchero serve, in teoria, per fare 1 L di etanolo (densità 0,789 g/mL)?",
+        "Massa di etanolo: 1000 mL · 0,789 = 789 g.",
+        "Moli: 789 / 46 = 17,15 mol.",
+        "Glucosio: 17,15 / 2 = 8,58 mol, cioè 8,58 · 180 = 1544 g.",
+        "Servono circa <b>1,5 kg</b> di zucchero per litro di etanolo puro."
+      ],
+      "prova": {
+        "domanda": "Perché il lievito, in presenza di ossigeno, consuma meno zucchero a parità di crescita?",
+        "opzioni": [
+          "La respirazione rende molto più ATP",
+          "L'ossigeno trasforma lo zucchero in etanolo",
+          "Il lievito smette di crescere in aria",
+          "L'ossigeno blocca la glicolisi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Effetto Pasteur: con O₂ servono meno molecole di glucosio per la stessa quantità di ATP."
+      },
+      "perche": "La stechiometria dà il limite teorico; la pratica richiede di più perché una parte dello zucchero va ad altri usi dei lieviti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto ATP netto produce la glicolisi per molecola di glucosio?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "4 prodotti − 2 spesi.",
+      "spiegazione": "4 − 2 = 2."
+    },
+    {
+      "domanda": "Quanti g di etanolo si ottengono da 360 g di glucosio fermentato? (EtOH 46 g/mol; glucosio 180 g/mol)",
+      "risposta_numerica": 184,
+      "tolleranza": 0.5,
+      "suggerimento": "360 g = 2 mol di glucosio.",
+      "spiegazione": "2 mol · 2 · 46 = 184 g."
+    },
+    {
+      "domanda": "Quanti g di CO₂ si formano da 360 g di glucosio fermentato (CO₂ 44 g/mol)?",
+      "risposta_numerica": 176,
+      "tolleranza": 0.5,
+      "suggerimento": "2 mol di glucosio → 4 mol CO₂.",
+      "spiegazione": "4 · 44 = 176 g."
+    },
+    {
+      "domanda": "Quanto zucchero serve all'incirca per un vino a 11% vol, con la regola di 17 g/L per 1% vol (in g/L)?",
+      "risposta_numerica": 187,
+      "tolleranza": 1,
+      "suggerimento": "11 · 17.",
+      "spiegazione": "11 · 17 = 187 g/L."
+    },
+    {
+      "domanda": "Quale molecola è il prodotto finale della glicolisi?",
+      "opzioni": [
+        "Piruvato",
+        "Lattato",
+        "Acetil-CoA",
+        "Glucosio-6-fosfato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Piruvato",
+      "spiegazione": "Il lattato e l'etanolo si formano solo nelle fermentazioni."
+    },
+    {
+      "domanda": "Dove avviene la glicolisi?",
+      "opzioni": [
+        "Nel mitocondrio",
+        "Nel nucleo",
+        "Nel citoplasma",
+        "Nel cloroplasto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Nel citoplasma",
+      "spiegazione": "È una via citoplasmatica."
+    },
+    {
+      "domanda": "Quale microrganismo è usato per il pane e per il vino?",
+      "opzioni": [
+        "Lactobacillus bulgaricus",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli (batterio)",
+        "Thermus aquaticus (batterio)"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Saccharomyces cerevisiae",
+      "spiegazione": "È il lievito che compie la fermentazione alcolica."
+    },
+    {
+      "domanda": "Che cosa ha di speciale il ciclo di Cori?",
+      "opzioni": [
+        "Il glucosio diventa grasso nei muscoli",
+        "Il lattato produce ATP nel cuore",
+        "Il processo avviene solo nei batteri",
+        "Il lattato torna glucosio nel fegato"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il lattato torna glucosio nel fegato",
+      "spiegazione": "Collega muscolo e fegato: il lattato torna a glucosio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-18-b",
+      "type": "completa",
+      "lez": "Z5ch18",
+      "liv": "base",
+      "titolo": "La glicolisi in numeri",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "La glicolisi trasforma una molecola di glucosio (6 C) in {{n:2}} molecole di piruvato (3 C).",
+        "Il bilancio netto è di {{n:2}} ATP e {{n:2}} NADH per glucosio.",
+        "La glicolisi avviene nel {{s:*citoplasma|mitocondrio|nucleo}}.",
+        "Senza ossigeno il NADH è riossidato dalle {{t:fermentazioni}}."
+      ]
+    },
+    {
+      "id": "esz5ch-18-m",
+      "type": "problema",
+      "lez": "Z5ch18",
+      "liv": "medio",
+      "titolo": "Fermentazione alcolica",
+      "min": 8,
+      "q": "C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ (C 12, H 1, O 16). Parti da 180 g di glucosio.",
+      "parti": [
+        {
+          "q": "Quante moli di glucosio sono?",
+          "sol": {
+            "v": 1,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "svolto": [
+            "M(glucosio) = 180 g/mol, quindi 1 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di etanolo si formano (M = 46 g/mol)?",
+          "sol": {
+            "v": 92,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Per 1 mol di glucosio si ottengono 2 mol di etanolo."
+          ],
+          "errs": [
+            {
+              "v": 46,
+              "msg": "Per ogni mole di glucosio si formano 2 mol di etanolo."
+            }
+          ],
+          "svolto": [
+            "2 · 46 = 92 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di CO₂ si formano (M = 44 g/mol)?",
+          "sol": {
+            "v": 88,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "2 · 44 = 88 g."
+          ]
+        },
+        {
+          "q": "Controlla la massa: la somma dei prodotti, in grammi, è?",
+          "sol": {
+            "v": 180,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "92 + 88 = 180 g, come il glucosio: la massa si conserva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-18-v",
+      "type": "problema",
+      "lez": "Z5ch18",
+      "liv": "verifica",
+      "titolo": "Resa energetica della glicolisi",
+      "min": 8,
+      "q": "La combustione completa di 1 mol di glucosio libera circa 2800 kJ. Nella glicolisi il guadagno netto è di 2 ATP (30,5 kJ/mol ciascuno).",
+      "parti": [
+        {
+          "q": "Quanti kJ sono conservati come ATP per mole di glucosio?",
+          "sol": {
+            "v": 61,
+            "u": "kJ",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "2 · 30,5 = 61 kJ."
+          ]
+        },
+        {
+          "q": "Quale percentuale dei 2800 kJ è conservata? (un decimale)",
+          "sol": {
+            "v": 2.2,
+            "tol": 0.1
+          },
+          "svolto": [
+            "61 / 2800 = 0,0218, circa il 2,2%."
+          ]
+        },
+        {
+          "q": "Quante moli di ATP netto si ottengono da 3 mol di glucosio?",
+          "sol": {
+            "v": 6,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "svolto": [
+            "3 · 2 = 6 mol."
+          ]
+        },
+        {
+          "q": "Dove resta il 97,8% dell'energia?",
+          "kind": "scelta",
+          "o": [
+            "Perso come calore nella glicolisi",
+            "Nel piruvato e nel NADH",
+            "Immagazzinato come glicogeno",
+            "Trasformato in luce"
+          ],
+          "a": 1,
+          "hint": [
+            "Il piruvato contiene ancora molta energia chimica."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-18-o",
+      "type": "ordina",
+      "lez": "Z5ch18",
+      "liv": "base",
+      "titolo": "La via del glucosio",
+      "q": "Ordina i passaggi, dal glucosio al lattato in assenza di ossigeno.",
+      "items": [
+        "Il glucosio è fosforilato con ATP",
+        "Il composto a 6 C è diviso in due a 3 C",
+        "Si formano ATP e NADH",
+        "Si forma il piruvato",
+        "Il piruvato è ridotto a lattato e il NADH torna NAD⁺"
+      ],
+      "nota": "Il passaggio finale rigenera il NAD⁺, necessario per continuare la glicolisi.",
+      "min": 4
+    },
+    {
+      "id": "esz5ch-18-ap",
+      "type": "aperta",
+      "lez": "Z5ch18",
+      "liv": "medio",
+      "titolo": "A che serve fermentare",
+      "q": "Se la fermentazione produce poca energia, perché le cellule la usano? Spiega quale problema risolve.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa serve alla glicolisi per continuare?",
+        "Che cosa succede senza ossigeno?"
+      ],
+      "modello": "La glicolisi produce 2 ATP e 2 NADH per glucosio, ma consuma NAD⁺. Se il NAD⁺ finisce la glicolisi si ferma. In presenza di ossigeno il NADH è riossidato nella catena respiratoria; senza ossigeno questo non è possibile. La fermentazione, lattica o alcolica, trasferisce gli elettroni del NADH al piruvato o a un suo derivato e rigenera il NAD⁺. L'energia resa è poca, 2 ATP, ma basta a mantenere la cellula viva quando manca l'ossigeno.",
+      "concetti": [
+        {
+          "k": "nad",
+          "nome": "Rigenera il NAD⁺",
+          "sin": [
+            "nad",
+            "riossida",
+            "rigenera"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "gli",
+          "nome": "La glicolisi può continuare",
+          "sin": [
+            "continua",
+            "prosegue",
+            "non si ferma",
+            "si ferma"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "oss",
+          "nome": "Senza ossigeno",
+          "sin": [
+            "senza ossigeno",
+            "assenza di ossigeno",
+            "anaerob"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "atp",
+          "nome": "2 ATP per glucosio",
+          "sin": [
+            "2 atp",
+            "due atp",
+            "poca energia"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

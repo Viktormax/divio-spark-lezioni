@@ -1,0 +1,129 @@
+{
+  "id": "pc1",
+  "titolo": "Probabilità condizionata e indipendenza",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Sai che oggi il cielo è nuvoloso. La probabilità che piova cambia, perché hai una informazione in più. La probabilità condizionata dice quanto cambia una probabilità quando conosci qualcosa.",
+    "goals": [
+      "Calcolare p(A|B)",
+      "Usare la regola del prodotto, anche per estrazioni senza reinserimento",
+      "Distinguere eventi indipendenti da eventi incompatibili"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La probabilità di A <b>sapendo che è accaduto B</b> si scrive <b>p(A | B) = p(A ∩ B) / p(B)</b>. L'informazione su B restringe il mondo ai soli casi di B: tra quelli conti quante volte accade anche A.",
+      "spiegazioni_alternative": [
+        "Quando sai che B è accaduto, il mondo si restringe ai soli casi di B. Tra quei casi, quanti sono anche casi di A? p(A|B) = casi di A∩B su casi di B. Esempio: dado, p(6 | pari) = 1/3, non 1/6."
+      ],
+      "esempio_svolto": [
+        "Lancia un dado. Sai che è uscito almeno 4. Qual è la probabilità che sia pari?",
+        "B = {4; 5; 6}, A = pari: A ∩ B = {4; 6}.",
+        "<b>p(A | B) = (2/6) / (3/6) = 2/3</b>."
+      ],
+      "prova": {
+        "domanda": "Dado. Sai che è uscito un numero dispari. Probabilità che sia 5?",
+        "opzioni": [
+          "1/3",
+          "1/6",
+          "1/2",
+          "5/6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Casi: {1; 3; 5}, favorevole uno solo."
+      },
+      "perche": "Se sai che B è vero, i casi possibili non sono più tutti: sono quelli di B. Dei casi di B, quelli favorevoli ad A sono quelli di A ∩ B. Il rapporto dà la formula."
+    },
+    {
+      "testo": "Dalla definizione ricavi la <b>regola del prodotto</b>: <b>p(A ∩ B) = p(B) · p(A | B)</b>. Serve per le estrazioni <b>senza reinserimento</b>, dove la seconda probabilità cambia dopo la prima.",
+      "spiegazioni_alternative": [
+        "Ruota la formula: p(A∩B) = p(B) · p(A|B). È la regola del prodotto: la probabilità che accadano entrambi è la probabilità del primo per quella del secondo \"dopo\" il primo. Esempio: due carte senza rimettere: 4/52 · 3/51."
+      ],
+      "esempio_svolto": [
+        "Urna con 3 palline rosse e 2 blu. Estrai due palline senza rimetterle. Probabilità di due rosse?",
+        "Prima rossa: 3/5.",
+        "Seconda rossa, dato che la prima era rossa: 2/4.",
+        "<b>p = 3/5 · 2/4 = 3/10</b>."
+      ],
+      "prova": {
+        "domanda": "Stessa urna. Probabilità che la prima sia rossa e la seconda blu?",
+        "opzioni": [
+          "3/10",
+          "6/25",
+          "1/5",
+          "2/5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3/5 · 2/4 = 3/10."
+      },
+      "perche": "Prima accade B, poi A dato B: le probabilità si moltiplicano lungo il percorso, come nel diagramma ad albero."
+    },
+    {
+      "testo": "Due eventi sono <b>indipendenti</b> se sapere B non cambia p(A): <b>p(A ∩ B) = p(A) · p(B)</b>. Non è lo stesso di <b>incompatibili</b>: due eventi incompatibili non possono accadere insieme, quindi se uno accade l'altro è impossibile, cioè sono molto <b>dipendenti</b>.",
+      "spiegazioni_alternative": [
+        "Indipendenti: uno non influenza l'altro. Incompatibili: uno esclude l'altro. Sono idee diverse, quasi opposte."
+      ],
+      "prova": {
+        "domanda": "Due lanci di moneta: probabilità di due teste?",
+        "opzioni": [
+          "1/4",
+          "1/2",
+          "1/3",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I lanci sono indipendenti: 1/2 · 1/2."
+      },
+      "perche": "Due lanci di moneta sono indipendenti: la moneta non ricorda il primo lancio. \"Esce testa\" ed \"esce croce\" nello stesso lancio sono incompatibili: se esce una, l'altra no.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dado. Dato che è uscito pari, probabilità che sia 6?",
+      "opzioni": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "2/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/3",
+      "spiegazione": "Casi {2; 4; 6}."
+    },
+    {
+      "domanda": "Urna con 4 rosse e 6 blu. Due estrazioni senza reinserimento: probabilità di due rosse. (due decimali)",
+      "risposta_numerica": 0.13,
+      "tolleranza": 0.01,
+      "suggerimento": "4/10 · 3/9.",
+      "spiegazione": "12/90 ≈ 0,133."
+    },
+    {
+      "domanda": "Due lanci di dado: probabilità di due 6.",
+      "risposta_numerica": 0.0278,
+      "tolleranza": 0.002,
+      "suggerimento": "1/6 · 1/6.",
+      "spiegazione": "1/36 ≈ 0,0278."
+    },
+    {
+      "domanda": "Due eventi incompatibili con probabilità positive sono…",
+      "opzioni": [
+        "dipendenti",
+        "indipendenti",
+        "certi",
+        "uguali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dipendenti",
+      "spiegazione": "p(A ∩ B) = 0, ma p(A) · p(B) &gt; 0."
+    },
+    {
+      "domanda": "p(A) = 0,5, p(B) = 0,4 e A, B indipendenti. Quanto vale p(A ∩ B)?",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.01,
+      "suggerimento": "Il prodotto.",
+      "spiegazione": "0,5 · 0,4 = 0,2."
+    }
+  ]
+}

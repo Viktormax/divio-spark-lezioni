@@ -1,0 +1,145 @@
+{
+  "id": "ast3",
+  "titolo": "Il tempio greco e gli ordini architettonici",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Il Partenone ha quasi 2500 anni, ma oggi molti edifici (banche, tribunali, musei) usano ancora colonne e frontoni greci. Perché la forma funziona?",
+    "goals": [
+      "Descrivere un tempio periptero",
+      "Riconoscere dorico, ionico e corinzio",
+      "Distinguere colonna e trabeazione",
+      "Leggere il Partenone"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>tempio greco</b> è la casa della statua del dio, non un luogo dove si prega dentro: i riti si svolgevano all'aperto davanti all'ingresso. Pianta del tipo <b>periptero</b>: una stanza centrale, la <b>cella</b> (<i>naos</i>) con la statua; davanti il <b>pronao</b> (porticato d'ingresso); attorno una fila di <b>colonne</b> (peristasi). Il tetto a due spioventi forma sulle facciate un <b>frontone</b> (timpano) triangolare, spesso decorato con sculture. Il sistema è <b>trilitico</b>: pilastri verticali e travi orizzontali; l'architrave poggia sulle colonne.",
+      "spiegazioni_alternative": [
+        "Tempio = casa del dio. Cella con la statua, colonne tutt'attorno.",
+        "Trilite = due pilastri + una trave. È il mattone del tempio greco."
+      ],
+      "esempio_svolto": [
+        "Leggi la pianta",
+        "Nel Partenone: peristasi dorica con 8 colonne sul lato corto e 17 sul lungo; cella con statua di Atena."
+      ],
+      "prova": {
+        "domanda": "Dove si trovava la statua del dio?",
+        "opzioni": [
+          "Nella cella (naos)",
+          "Nel frontone",
+          "Nel pronao",
+          "Fuori dal tempio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La cella era la stanza interna."
+      },
+      "perche": "Il sistema trilitico è semplice e stabile, ma limita la distanza tra le colonne (le travi di pietra si spezzano se troppo lunghe). Per questo i templi hanno tante colonne ravvicinate.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Gli ordini architettonici</b> sono sistemi di proporzioni e decorazioni. Ogni ordine ha <b>colonna</b> (base, fusto, capitello) e <b>trabeazione</b> (architrave, fregio, cornice). <b>Dorico</b>: robusto, senza base, capitello semplice a \"cuscino\"; il fregio ha <b>triglifi</b> e <b>metope</b> (Partenone). <b>Ionico</b>: più slanciato, con base e capitello a <b>volute</b>; il fregio è continuo. <b>Corinzio</b>: simile allo ionico ma con capitello a <b>foglie d'acanto</b>; più ricco e tardo. Le <b>scanalature</b> del fusto fanno giocare la luce. Il fusto ha l'<b>entasis</b>, un lieve rigonfiamento che corregge l'illusione ottica di concavità.",
+      "spiegazioni_alternative": [
+        "Dorico = semplice. Ionico = volute. Corinzio = foglie d'acanto.",
+        "Trabeazione = tutto ciò che sta sopra le colonne."
+      ],
+      "esempio_svolto": [
+        "Riconosci",
+        "Capitello a due spirali ai lati: ionico. Capitello con foglie di acanto: corinzio. Cuscino liscio: dorico."
+      ],
+      "prova": {
+        "domanda": "Il capitello con le volute appartiene all'ordine…",
+        "opzioni": [
+          "ionico",
+          "dorico",
+          "corinzio",
+          "toscano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le volute sono la firma dell'ionico."
+      },
+      "perche": "Gli ordini sono un \"linguaggio\" che tornerà con Romani, Rinascimento e architettura moderna: chi lo conosce legge facciate in qualsiasi città.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il Partenone</b> (Atene, 447-432 a.C.) fu costruito sull'Acropoli per volere di Pericle, dagli architetti <b>Ictino e Callicrate</b>, con la direzione artistica di <b>Fidia</b>. È un tempio dorico (8 × 17 colonne), con elementi ionici (un fregio continuo attorno alla cella), dedicato ad <b>Atena Parthenos</b>. Per correggere le illusioni ottiche, le linee non sono perfettamente dritte: lo stilobate si incurva appena verso il centro, le colonne angolari sono più larghe e tutte inclinate leggermente all'interno (<b>correzioni ottiche</b>). Il risultato è un edificio che sembra perfettamente regolare. Oggi è danneggiato: nel 1687 un'esplosione di polvere da sparo (usata come deposito) distrusse il tetto.",
+      "spiegazioni_alternative": [
+        "Ictino e Callicrate = architetti. Fidia = scultore e direttore.",
+        "Linee leggermente curve per sembrare dritte."
+      ],
+      "esempio_svolto": [
+        "Numeri",
+        "8 colonne sulla facciata corta, 17 sul lato lungo: la regola è \"n sulla fronte, 2n+1 sul fianco\"."
+      ],
+      "prova": {
+        "domanda": "Chi diresse la parte artistica del Partenone?",
+        "opzioni": [
+          "Fidia",
+          "Mirone",
+          "Policleto",
+          "Prassitele"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Amico di Pericle e grande scultore."
+      },
+      "perche": "Il Partenone è l'esempio più riuscito di \"ordine\": proporzioni matematiche e correzioni ottiche per ingannare l'occhio nel modo giusto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale ordine ha il capitello decorato da foglie d'acanto?",
+      "opzioni": [
+        "Corinzio",
+        "Dorico",
+        "Ionico",
+        "Nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Corinzio",
+      "spiegazione": "Corinzio."
+    },
+    {
+      "domanda": "Il sistema costruttivo del tempio greco è…",
+      "opzioni": [
+        "trilitico",
+        "ad arco",
+        "a volta",
+        "a cupola"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "trilitico",
+      "spiegazione": "Pilastri e architravi."
+    },
+    {
+      "domanda": "Quante colonne ha la facciata corta del Partenone?",
+      "risposta_numerica": 8,
+      "tolleranza": 0,
+      "suggerimento": "Una per ogni anno di una... settimana più uno.",
+      "spiegazione": "8 colonne."
+    },
+    {
+      "domanda": "La cella è…",
+      "opzioni": [
+        "la stanza che ospita la statua del dio",
+        "il porticato esterno con le colonne",
+        "il frontone triangolare sulla facciata",
+        "la base a gradini su cui poggia il tempio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la stanza che ospita la statua del dio",
+      "spiegazione": "Naos."
+    },
+    {
+      "domanda": "Lo scopo delle correzioni ottiche è…",
+      "opzioni": [
+        "far sembrare dritte linee in realtà curve",
+        "risparmiare marmo e tempo di lavoro",
+        "resistere ai terremoti più forti",
+        "decorare il fregio con scene sacre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "far sembrare dritte linee in realtà curve",
+      "spiegazione": "L'occhio vede curve linee perfettamente dritte."
+    }
+  ]
+}

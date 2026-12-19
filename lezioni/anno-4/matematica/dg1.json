@@ -1,0 +1,146 @@
+{
+  "id": "dg1",
+  "titolo": "Disequazioni goniometriche elementari",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando è alta la marea? Quando il sole è sopra l'orizzonte? Sono domande del tipo \"per quali angoli il seno è maggiore di…?\". Si risolvono guardando un arco della circonferenza, senza algebra complicata.",
+    "goals": [
+      "Risolvere sin x &gt; a e cos x &lt; a sulla circonferenza",
+      "Scrivere la soluzione come intervallo, con il periodo",
+      "Risolvere tan x &gt; a"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per <b>sin x &gt; a</b> prendi sulla circonferenza tutti i punti la cui <b>altezza</b> è maggiore di a: è un arco. Il seno è l'altezza, quindi la linea tratteggiata y = a taglia la circonferenza e la parte sopra è la soluzione. Cambia a e il segno.",
+      "spiegazioni_alternative": [
+        "Il seno è l'altezza di un punto sulla circonferenza. \"sin x > a\" significa: quali punti sono più alti della linea y = a? È un arco continuo sopra la linea. Gli estremi dell'arco sono gli angoli dell'equazione sin x = a. Poi aggiungi 2kπ."
+      ],
+      "esempio_svolto": [
+        "sin x &gt; 1/2 in [0; 2π]",
+        "sin x = 1/2 negli angoli <b>π/6</b> e <b>5π/6</b>.",
+        "Sopra la retta sta l'arco tra i due: <b>π/6 &lt; x &lt; 5π/6</b>.",
+        "Su tutta la retta reale aggiungi il periodo: π/6 + 2kπ &lt; x &lt; 5π/6 + 2kπ."
+      ],
+      "prova": {
+        "domanda": "sin x &gt; 1/2 in [0; 2π]. Qual è la soluzione?",
+        "opzioni": [
+          "π/6 < x < 5π/6",
+          "0 < x < π/6",
+          "5π/6 < x < 2π",
+          "π/6 < x < π/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'arco sopra la retta y = 1/2 va da 30° a 150°."
+      },
+      "perche": "Ogni punto della circonferenza ha un angolo e una altezza. \"Il seno è maggiore di a\" vuol dire \"il punto sta sopra la retta y = a\". L'arco sopra la retta è l'insieme degli angoli cercati.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per <b>cos x &lt; a</b> usi la <b>ascissa</b>: i punti a sinistra della retta verticale x = a. Per cos x &lt; 0 è tutta la metà sinistra, cioè da π/2 a 3π/2. Cambia funzione con il pulsante.",
+      "spiegazioni_alternative": [
+        "Il coseno è l'ascissa. \"cos x < a\" chiede i punti a sinistra della linea verticale x = a. Per cos x < 0 è la metà sinistra della circonferenza: da π/2 a 3π/2. Per cos x > 0 è la metà destra."
+      ],
+      "esempio_svolto": [
+        "cos x &lt; 1/2 in [0; 2π]",
+        "cos x = 1/2 in <b>π/3</b> e <b>5π/3</b>.",
+        "A sinistra di x = 1/2 c'è l'arco che passa per π: <b>π/3 &lt; x &lt; 5π/3</b>."
+      ],
+      "prova": {
+        "domanda": "cos x &lt; 0 in [0; 2π]. La soluzione è…",
+        "opzioni": [
+          "π/2 < x < 3π/2",
+          "0 < x < π",
+          "π < x < 2π",
+          "0 < x < π/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ascissa è negativa nella metà sinistra della circonferenza."
+      },
+      "perche": "Il coseno è l'ascissa: \"minore di a\" vuol dire \"a sinistra della retta x = a\". Anche qui la soluzione è un arco continuo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per <b>tan x &gt; a</b> il grafico è più comodo: la tangente ha periodo <b>π</b> e asintoti in π/2 + kπ. Per tan x &gt; 1 la curva sta sopra la retta y = 1 da π/4 fino all'asintoto: <b>π/4 + kπ &lt; x &lt; π/2 + kπ</b>.",
+      "spiegazioni_alternative": [
+        "Per la tangente disegna il grafico: ha periodo π e asintoti verticali dove cos x = 0. \"tan x > 1\" significa \"il grafico sta sopra la retta y = 1\": succede da π/4 fino all'asintoto π/2, e poi si ripete ogni π."
+      ],
+      "prova": {
+        "domanda": "Ogni quanto si ripete la soluzione di tan x &gt; 1?",
+        "opzioni": [
+          "π",
+          "2π",
+          "π/2",
+          "4π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La tangente ha periodo π."
+      },
+      "perche": "Dopo l'asintoto la tangente riparte da meno infinito, quindi la soluzione si ripete ogni π, non ogni 2π. L'estremo con l'asintoto è sempre escluso: lì la tangente non esiste.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "sin x ≥ 0 in [0; 2π]: la soluzione è…",
+      "opzioni": [
+        "0 ≤ x ≤ π",
+        "π ≤ x ≤ 2π",
+        "0 ≤ x ≤ π/2",
+        "Sempre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 ≤ x ≤ π",
+      "spiegazione": "Il seno è non negativo nella metà alta."
+    },
+    {
+      "domanda": "cos x &gt; 1/2 in (−π; π]: la soluzione è…",
+      "opzioni": [
+        "−π/3 < x < π/3",
+        "π/3 < x < 5π/3",
+        "−π/6 < x < π/6",
+        "0 < x < π/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−π/3 < x < π/3",
+      "spiegazione": "A destra della retta x = 1/2 c'è l'arco centrato sull'angolo 0, da −60° a 60°."
+    },
+    {
+      "domanda": "sin x &gt; 1: quante soluzioni?",
+      "opzioni": [
+        "Nessuna",
+        "Una",
+        "Infinite",
+        "Due"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nessuna",
+      "spiegazione": "Il seno non supera mai 1."
+    },
+    {
+      "domanda": "sin x &lt; 2: la soluzione è…",
+      "opzioni": [
+        "Ogni x reale",
+        "Nessun x",
+        "x < 1",
+        "x < π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ogni x reale",
+      "spiegazione": "Il seno è sempre minore o uguale a 1, quindi sempre minore di 2."
+    },
+    {
+      "domanda": "tan x &lt; 0 con x tra −π/2 e π/2: la soluzione è…",
+      "opzioni": [
+        "−π/2 < x < 0",
+        "0 < x < π/2",
+        "−π < x < 0",
+        "Nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−π/2 < x < 0",
+      "spiegazione": "La tangente è negativa nel quarto quadrante, cioè per angoli negativi dopo −π/2."
+    }
+  ]
+}

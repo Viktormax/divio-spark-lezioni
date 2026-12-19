@@ -1,0 +1,560 @@
+{
+  "id": "Z4f13",
+  "titolo": "Circuiti con più maglie: il metodo di Kirchhoff",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Alcuni circuiti non si riducono a serie e parallelo. Per risolverli bastano due regole: una conta le auto che arrivano ai nodi e ripartono, l'altra somma i dislivelli lungo ogni anello.",
+    "goals": [
+      "Scegliere correnti, versi, nodi e maglie",
+      "Scrivere un sistema di tre equazioni",
+      "Risolverlo (sostituzione o riduzione)",
+      "Controllare con il bilancio di potenza",
+      "Trattare circuiti con due generatori"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due generatori collegati allo stesso resistore centrale non formano una serie né un parallelo di resistori. Servono le <b>leggi di Kirchhoff</b>. <b>Nodi</b>: in un nodo la somma delle correnti entranti è uguale a quella delle uscenti (<b>Σi = 0</b>). <b>Maglie</b>: lungo un percorso chiuso la somma algebrica delle tensioni è zero (<b>ΣΔV = 0</b>). Il circuito della simulazione ha 2 nodi (A e B), 3 rami e 2 maglie indipendenti.",
+      "spiegazioni_alternative": [
+        "Con 3 correnti incognite servono 3 equazioni: 1 di nodo e 2 di maglia."
+      ],
+      "esempio_svolto": [
+        "Contare le equazioni",
+        "Rami = 3 → 3 correnti incognite.",
+        "Nodi = 2 → solo 1 equazione di nodo è indipendente (l'altra è la stessa).",
+        "Maglie indipendenti = 2."
+      ],
+      "prova": {
+        "domanda": "In un circuito con 2 nodi e 3 rami, quante equazioni di nodo sono indipendenti?",
+        "opzioni": [
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con n nodi le equazioni indipendenti sono n − 1."
+      },
+      "perche": "La prima legge è la conservazione della carica: nei nodi non si accumula carica. La seconda è la conservazione dell'energia: tornando al punto di partenza il potenziale ritorna uguale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo in cinque passi</b>. 1) Scegli un verso per ogni corrente (se sbagli, il risultato sarà negativo). 2) Scrivi la legge dei nodi. 3) Scegli le maglie e un verso di percorrenza. 4) Scrivi ΣΔV = 0: attraversando un resistore nel verso della corrente si ha <b>−R·i</b>, in verso opposto <b>+R·i</b>; attraversando un generatore dal polo − al polo + si ha <b>+ε</b>. 5) Risolvi.",
+      "esempio_svolto": [
+        "Circuito: ε₁ = 9 V, ε₂ = 18 V, R₁ = 3 Ω, R₂ = 6 Ω, R₃ = 2 Ω",
+        "Nodo A: i₁ + i₂ = i₃.",
+        "Maglia sinistra: 9 − 3i₁ − 2i₃ = 0.",
+        "Maglia destra: 18 − 6i₂ − 2i₃ = 0."
+      ],
+      "prova": {
+        "domanda": "Percorrendo una maglia nel verso della corrente, un resistore R dà il termine…",
+        "opzioni": [
+          "−R·i",
+          "+R·i",
+          "+R/i",
+          "−i/R"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il potenziale scende nel verso della corrente: ΔV = −R·i."
+      },
+      "perche": "Il segno non è una convenzione magica: nel verso della corrente il potenziale scende sui resistori e sale nei generatori. Il percorso di maglia e il verso delle correnti sono indipendenti."
+    },
+    {
+      "testo": "<b>Risoluzione dell'esempio</b>. Sostituisci i₃ = i₁ + i₂ nelle maglie: 9 − 3i₁ − 2(i₁ + i₂) = 0, cioè 5i₁ + 2i₂ = 9. E 18 − 6i₂ − 2(i₁ + i₂) = 0, cioè 2i₁ + 8i₂ = 18. Dalla seconda i₁ = 9 − 4i₂. Nella prima: 45 − 20i₂ + 2i₂ = 9, quindi i₂ = 2 A, i₁ = 1 A, i₃ = 3 A. Un risultato <b>negativo</b> non è un errore: significa che la corrente ha verso opposto a quello scelto.",
+      "esempio_svolto": [
+        "Stesso circuito con ε₁ = 12 V, ε₂ = 3 V, R₁ = 2 Ω, R₂ = 3 Ω, R₃ = 3 Ω",
+        "Risultato: i₁ = 3 A, i₂ = <b>−1 A</b>, i₃ = 2 A.",
+        "i₂ negativa: nel ramo destro la corrente va verso il basso, contro ε₂.",
+        "Il generatore da 3 V sta ricevendo energia: si sta caricando."
+      ],
+      "prova": {
+        "domanda": "In un ramo risulta i = −2,0 A. Significa che…",
+        "opzioni": [
+          "il calcolo è certamente sbagliato",
+          "la resistenza del ramo è negativa",
+          "ha verso opposto a quello scelto",
+          "la corrente nel ramo vale zero"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il segno dipende dal verso di riferimento scelto all'inizio."
+      },
+      "perche": "Controlla subito nelle equazioni di partenza: 9 − 3·1 − 2·3 = 0 e 18 − 6·2 − 2·3 = 0. Un controllo con i valori sostituiti vale più di un secondo calcolo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Bilancio di potenza</b>. Un generatore eroga <b>P = ε·i</b> (negativa se assorbe). Le resistenze dissipano <b>P = R·i²</b>. In ogni circuito: <b>Σε·i = ΣR·i²</b>. Nell'esempio con i₂ negativa: 12·3 + 3·(−1) = 33 W e 2·9 + 3·1 + 3·4 = 33 W.",
+      "spiegazioni_alternative": [
+        "Energia fornita al secondo = energia dissipata al secondo."
+      ],
+      "esempio_svolto": [
+        "ε₁ = 9 V, ε₂ = 18 V, R₁ = 3 Ω, R₂ = 6 Ω, R₃ = 2 Ω",
+        "Erogata: 9·1 + 18·2 = <b>45 W</b>.",
+        "Dissipata: 3·1² + 6·2² + 2·3² = 3 + 24 + 18 = <b>45 W</b>."
+      ],
+      "prova": {
+        "domanda": "In un circuito la potenza erogata dai generatori è 45 W. La potenza dissipata nei resistori è…",
+        "opzioni": [
+          "22,5 W",
+          "90 W",
+          "non si può sapere",
+          "45 W"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Conservazione dell'energia: erogata = dissipata."
+      },
+      "perche": "Il bilancio è un controllo indipendente: se non torna, c'è un errore di segno o di calcolo. Mostra anche chi cede e chi riceve energia: un generatore con corrente negativa è in carica."
+    },
+    {
+      "testo": "<b>Due generatori in un circuito</b>. Un generatore può anche ricevere energia, come quando si ricarica una batteria collegandola a un alimentatore. Il verso reale della corrente dipende dai valori di ε e dalle resistenze. Con i valori della seconda simulazione l'alimentatore da 12 V (R₁ = 2 Ω) carica una pila da 3 V (R₂ = 3 Ω) e alimenta il resistore centrale da 3 Ω.",
+      "esempio_svolto": [
+        "Potenze nel circuito con 12 V e 3 V",
+        "Alimentatore: 12 · 3 = 36 W erogati.",
+        "Pila: 3 · (−1) = −3 W (assorbiti).",
+        "Resistori: 18 + 3 + 12 = 33 W, e 36 − 3 = 33 W."
+      ],
+      "prova": {
+        "domanda": "Un generatore ha corrente negativa rispetto al verso scelto. In quel ramo il generatore…",
+        "opzioni": [
+          "eroga più energia",
+          "assorbe energia",
+          "non fa nulla",
+          "dissipa meno calore"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ε·i < 0: è attraversato in verso opposto alla sua spinta."
+      },
+      "perche": "Per sapere dove va l'energia basta il segno di ε·i: positivo, il generatore eroga; negativo, assorbe. La pila da 3 V assorbe 3·1 = 3 W."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Con 4 nodi e 6 rami, quante equazioni di nodo indipendenti si scrivono?",
+      "opzioni": [
+        "4",
+        "6",
+        "3",
+        "2"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "3",
+      "spiegazione": "n − 1 = 3."
+    },
+    {
+      "domanda": "In un nodo entrano 5,0 A e 2,0 A ed esce 3,0 A attraverso un altro ramo. Quanto vale la corrente nel terzo ramo uscente (A)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Entranti = uscenti.",
+      "spiegazione": "5 + 2 = 3 + i, quindi i = 4."
+    },
+    {
+      "domanda": "ε₁ = 9 V, ε₂ = 18 V, R₁ = 3 Ω, R₂ = 6 Ω, R₃ = 2 Ω. Quanto vale i₃ in A?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.02,
+      "suggerimento": "Risolvi il sistema con i₃ = i₁ + i₂.",
+      "spiegazione": "i₁ = 1 A, i₂ = 2 A, i₃ = 3 A."
+    },
+    {
+      "domanda": "Si percorre una maglia attraversando un generatore dal polo − al polo +. Il termine è…",
+      "opzioni": [
+        "−ε",
+        "+ε/R",
+        "0",
+        "+ε"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "+ε",
+      "spiegazione": "Si sale di potenziale: ΔV = +ε."
+    },
+    {
+      "domanda": "ε₁ = 12 V, ε₂ = 3 V, R₁ = 2 Ω, R₂ = 3 Ω, R₃ = 3 Ω. Quanto vale i₂ in A (con segno)?",
+      "risposta_numerica": -1,
+      "tolleranza": 0.02,
+      "suggerimento": "Risolvi con i₃ = i₁ + i₂.",
+      "spiegazione": "i₂ = −1 A: verso opposto a quello scelto."
+    },
+    {
+      "domanda": "Nello stesso circuito, quanti watt dissipano in totale i tre resistori?",
+      "risposta_numerica": 33,
+      "tolleranza": 0.2,
+      "suggerimento": "Σ R·i² con i = 3, −1, 2 A.",
+      "spiegazione": "2·9 + 3·1 + 3·4 = 33 W."
+    },
+    {
+      "domanda": "Una corrente negativa in un ramo vuol dire che…",
+      "opzioni": [
+        "il circuito è stato disegnato male",
+        "il verso reale è opposto",
+        "il resistore è difettoso",
+        "il nodo perde carica"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "il verso reale è opposto",
+      "spiegazione": "Il segno dipende solo dal verso di riferimento."
+    },
+    {
+      "domanda": "Due generatori uguali ε = 12 V e tre resistori R = 2,0 Ω (R₁ = R₂ = R₃). Quanto vale i₃ in A?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Per simmetria i₁ = i₂ = i e ε = 3Ri.",
+      "spiegazione": "i = 12/6 = 2 A, i₃ = 4 A."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4f1-f13-a",
+      "type": "equazione",
+      "lez": "Z4f13",
+      "liv": "base",
+      "titolo": "Il sistema di Kirchhoff",
+      "q": "Un circuito ha correnti x, y, z. Nodo: x + y = z. Maglie: 3x + 2z = 9 e 6y + 2z = 18. Scrivi la terna (x; y; z) in ampere.",
+      "sub": "sist",
+      "sistema": [
+        "x+y=z",
+        "3x+2z=9",
+        "6y+2z=18"
+      ],
+      "vars": [
+        "x",
+        "y",
+        "z"
+      ],
+      "sol": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "hint": [
+        "Sostituisci z = x + y nelle altre due equazioni.",
+        "Ottieni 5x + 2y = 9 e 2x + 8y = 18."
+      ],
+      "svolto": [
+        "Con z = x + y: 5x + 2y = 9 e 2x + 8y = 18.",
+        "Dalla seconda x = 9 − 4y; nella prima 45 − 18y = 9, quindi y = 2.",
+        "x = 1 e z = 3: (1; 2; 3)."
+      ]
+    },
+    {
+      "id": "esz4f1-f13-o",
+      "type": "ordina",
+      "lez": "Z4f13",
+      "liv": "medio",
+      "titolo": "I passi del metodo di Kirchhoff",
+      "q": "Ordina i passi per risolvere un circuito a due maglie.",
+      "items": [
+        "Disegna il circuito e scegli un verso per ogni corrente",
+        "Scrivi la legge dei nodi per il nodo A",
+        "Scegli le maglie indipendenti e il verso di percorrenza",
+        "Scrivi ΣΔV = 0 per ogni maglia, con i segni giusti",
+        "Risolvi il sistema delle tre equazioni",
+        "Controlla con il bilancio di potenza e interpreta i segni"
+      ],
+      "nota": "Il verso delle correnti si sceglie all’inizio: un risultato negativo indica il verso opposto."
+    },
+    {
+      "id": "esz4f1-f13-ap",
+      "type": "aperta",
+      "lez": "Z4f13",
+      "liv": "medio",
+      "titolo": "Una corrente negativa",
+      "q": "Dopo aver risolto un circuito con il metodo di Kirchhoff trovi i₂ = −1,0 A. Spiega che cosa significa e se hai sbagliato.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Da che cosa dipende il segno di una corrente?",
+        "Che cosa fa il generatore in quel ramo?"
+      ],
+      "modello": "Non è un errore. Il segno dipende dal verso che ho scelto all’inizio per i₂. Un valore negativo dice che il verso reale è opposto a quello scelto. In quel ramo il generatore è attraversato in verso opposto alla sua spinta: assorbe energia, per esempio si sta caricando.",
+      "concetti": [
+        {
+          "k": "noerr",
+          "nome": "Non è un errore",
+          "sin": [
+            "non è un errore",
+            "non è sbagliato",
+            "nessun errore"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "verso",
+          "nome": "Verso scelto/opposto",
+          "sin": [
+            "verso opposto",
+            "verso scelto",
+            "verso reale",
+            "opposto"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ass",
+          "nome": "Generatore che assorbe o si carica",
+          "sin": [
+            "assorbe",
+            "si carica",
+            "in carica",
+            "riceve"
+          ],
+          "peso": 2
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f13-c",
+      "type": "problema",
+      "lez": "Z4f13",
+      "liv": "verifica",
+      "titolo": "Alimentatore e pila ricaricabile",
+      "q": "Un alimentatore da 12 V (resistenza interna R₁ = 2,0 Ω) e una pila ricaricabile da 3000 mV (R₂ = 3,0 Ω) sono collegati agli estremi di un resistore da R₃ = 3,0 Ω. Scegli i₁ e i₂ dai generatori verso il nodo A e i₃ da A verso B nel resistore.",
+      "dati": [
+        "ε₁ = 12 V, R₁ = 2,0 Ω",
+        "ε₂ = 3000 mV, R₂ = 3,0 Ω",
+        "R₃ = 3,0 Ω"
+      ],
+      "min": 14,
+      "parti": [
+        {
+          "q": "Esprimi ε₂ in volt.",
+          "sol": {
+            "v": 3,
+            "u": "V"
+          },
+          "hint": [
+            "1 V = 1000 mV."
+          ],
+          "errs": [
+            {
+              "v": 3000,
+              "msg": "Hai lasciato i millivolt: dividi per 1000."
+            }
+          ],
+          "svolto": [
+            "3000 mV = 3,0 V."
+          ]
+        },
+        {
+          "q": "Calcola i₁.",
+          "sol": {
+            "v": 3,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Nodo A: i₃ = i₁ + i₂. Maglie: 12 − 2i₁ − 3i₃ = 0 e 3 − 3i₂ − 3i₃ = 0."
+          ],
+          "svolto": [
+            "Con i₃ = i₁ + i₂: 5i₁ + 3i₂ = 12 e 3i₁ + 6i₂ = 3; da cui i₁ = 3 A."
+          ]
+        },
+        {
+          "q": "Calcola i₂, con il segno.",
+          "sol": {
+            "v": -1,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Usa la seconda maglia: 3i₁ + 6i₂ = 3."
+          ],
+          "errs": [
+            {
+              "v": 1,
+              "msg": "Il segno è importante: la pila è attraversata in verso opposto alla sua spinta."
+            }
+          ],
+          "svolto": [
+            "3·3 + 6i₂ = 3, quindi i₂ = −1 A."
+          ]
+        },
+        {
+          "q": "Calcola la corrente nel resistore R₃.",
+          "sol": {
+            "v": 2,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "i₃ = i₁ + i₂."
+          ],
+          "svolto": [
+            "i₃ = 3 − 1 = 2 A."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa fa la pila ricaricabile?",
+          "o": [
+            "Eroga energia",
+            "Assorbe energia: si carica",
+            "È scollegata",
+            "Dissipa tutta la potenza del circuito"
+          ],
+          "a": 1,
+          "hint": [
+            "Guarda il segno di ε₂·i₂."
+          ],
+          "svolto": [
+            "ε₂·i₂ = −3 W: la pila assorbe energia."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi la potenza dissipata totale con le correnti a, b, c (i₁, i₂, i₃) e le resistenze r, s, t (R₁, R₂, R₃).",
+          "sol": {
+            "f": "a^2*r+b^2*s+c^2*t"
+          },
+          "hint": [
+            "Somma R·i² per ogni resistore."
+          ],
+          "svolto": [
+            "P = R₁i₁² + R₂i₂² + R₃i₃²."
+          ]
+        },
+        {
+          "q": "Calcola la potenza totale dissipata.",
+          "sol": {
+            "v": 33,
+            "u": "W",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Usa i valori trovati: 18 + 3 + 12."
+          ],
+          "svolto": [
+            "2·9 + 3·1 + 3·4 = 33 W (= 36 − 3 erogati dai generatori)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-m-cor-1",
+      "type": "problema",
+      "lez": "Z4f13",
+      "liv": "verifica",
+      "titolo": "Rete con due generatori",
+      "q": "Un circuito ha ε₁ = 24 V, ε₂ = 15 V, R₁ = 4,0 Ω, R₂ = 3,0 Ω e R₃ = 3,0 Ω nel ramo centrale. Correnti i₁ e i₂ dai generatori verso il nodo A, i₃ da A verso B.",
+      "dati": [
+        "ε₁ = 24 V, R₁ = 4,0 Ω",
+        "ε₂ = 15 V, R₂ = 3,0 Ω",
+        "R₃ = 3,0 Ω"
+      ],
+      "min": 14,
+      "parti": [
+        {
+          "kind": "formula",
+          "q": "Scrivi la legge delle maglie a sinistra: ε₁ in funzione di R₁, i₁ (a), R₃ e i₃ (b). Usa r per R₁ e s per R₃.",
+          "sol": {
+            "f": "r*a+s*b"
+          },
+          "hint": [
+            "ε₁ = R₁i₁ + R₃i₃."
+          ],
+          "svolto": [
+            "ε₁ = R₁·i₁ + R₃·i₃."
+          ]
+        },
+        {
+          "q": "Calcola i₁.",
+          "sol": {
+            "v": 3,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Sostituisci i₃ = i₁ + i₂: 7i₁ + 3i₂ = 24 e 3i₁ + 6i₂ = 15."
+          ],
+          "svolto": [
+            "Dalla seconda i₁ = 5 − 2i₂; nella prima 35 − 11i₂ = 24, i₂ = 1; i₁ = 3 A."
+          ]
+        },
+        {
+          "q": "Calcola i₂.",
+          "sol": {
+            "v": 1,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Vedi sopra."
+          ],
+          "svolto": [
+            "i₂ = 1 A."
+          ]
+        },
+        {
+          "q": "Calcola i₃.",
+          "sol": {
+            "v": 4,
+            "u": "A",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "i₃ = i₁ + i₂."
+          ],
+          "svolto": [
+            "i₃ = 4 A."
+          ]
+        },
+        {
+          "q": "Calcola la tensione V_AB ai capi di R₃.",
+          "sol": {
+            "v": 12,
+            "u": "V",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "V = R₃·i₃."
+          ],
+          "svolto": [
+            "V_AB = 3,0 · 4 = 12 V."
+          ]
+        },
+        {
+          "q": "Calcola la potenza erogata dai due generatori.",
+          "sol": {
+            "v": 87,
+            "u": "W",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Σε·i."
+          ],
+          "svolto": [
+            "24·3 + 15·1 = 87 W (= 36 + 3 + 48 dissipati)."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il bilancio di potenza richiede che la potenza dissipata sia…",
+          "o": [
+            "uguale a 87 W",
+            "minore di 87 W",
+            "maggiore di 87 W",
+            "indipendente dai generatori"
+          ],
+          "a": 0,
+          "hint": [
+            "Conservazione dell’energia."
+          ],
+          "svolto": [
+            "4·9 + 3·1 + 3·16 = 87 W."
+          ]
+        }
+      ]
+    }
+  ]
+}

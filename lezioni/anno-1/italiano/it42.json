@@ -1,0 +1,120 @@
+{
+  "id": "it42",
+  "titolo": "Personaggi, narratore e punto di vista",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Chi racconta? E da dove vede? Cambia il racconto cambiando chi lo racconta, come cambia una scena cambiando l'inquadratura.",
+    "goals": [
+      "Classificare i personaggi",
+      "Distinguere autore, narratore e personaggio",
+      "Riconoscere la focalizzazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Personaggi</b>: il <b>protagonista</b> è al centro; l'<b>antagonista</b> gli si oppone; ci sono <b>aiutanti</b> e <b>comprimari</b>. Per profondità: <b>personaggi piatti</b> (poche qualità, non cambiano) e <b>personaggi a tutto tondo</b> (complessi, evolvono). Si presentano con descrizione <b>diretta</b> (il narratore li descrive), <b>indiretta</b> (si capiscono da ciò che fanno e dicono).",
+      "spiegazioni_alternative": [
+        "Quando leggi chiediti: cosa vuole il protagonista? Chi o che cosa glielo impedisce? Quello è l'antagonista."
+      ],
+      "prova": {
+        "domanda": "Il personaggio che si oppone al protagonista è…",
+        "opzioni": [
+          "l'antagonista",
+          "l'aiutante",
+          "il narratore",
+          "il comprimario"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ostacolo."
+      },
+      "perche": "Un personaggio che cambia durante il racconto crea interesse: è ciò che si chiama evoluzione."
+    },
+    {
+      "testo": "<b>Autore</b> (persona reale che scrive), <b>narratore</b> (voce che racconta nel testo), <b>personaggio</b> (chi agisce). Il narratore può essere <b>esterno</b> (racconta in terza persona, non partecipa) o <b>interno</b> (racconta in prima persona, è tra i personaggi). Il narratore può essere <b>onnisciente</b> (sa tutto, anche i pensieri).",
+      "spiegazioni_alternative": [
+        "Se leggi \"io\" e quello che racconta fa parte della storia, è narratore interno. Se leggi \"egli/ella\" e non compare mai, è esterno."
+      ],
+      "prova": {
+        "domanda": "Un narratore che racconta in prima persona ed è un personaggio è…",
+        "opzioni": [
+          "interno",
+          "esterno",
+          "onnisciente",
+          "l'autore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Partecipa alla storia."
+      },
+      "perche": "Autore e narratore non coincidono: in un romanzo in prima persona di un assassino, l'autore non è l'assassino."
+    },
+    {
+      "testo": "<b>Focalizzazione</b> (punto di vista): <b>zero</b> (il narratore sa più dei personaggi), <b>interna</b> (si vede con gli occhi di un personaggio, si sanno solo i suoi pensieri), <b>esterna</b> (si registrano solo azioni e parole, come una telecamera). La scelta del punto di vista cambia l'effetto: un fantasma raccontato da chi ne ha paura è più inquietante.",
+      "spiegazioni_alternative": [
+        "Telecamera: esterna (solo ciò che si vede). Dentro la testa di uno: interna. Dall'alto, vedendo tutto: zero."
+      ],
+      "prova": {
+        "domanda": "Se il testo mostra solo ciò che si vede e si sente, la focalizzazione è…",
+        "opzioni": [
+          "esterna",
+          "interna",
+          "zero",
+          "mista"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Come una telecamera."
+      },
+      "perche": "Con la focalizzazione interna il lettore è ingannato quanto il personaggio: è la tecnica dei romanzi gialli e di suspense."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un personaggio che non cambia mai è…",
+      "opzioni": [
+        "piatto",
+        "a tutto tondo",
+        "protagonista per forza",
+        "narratore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "piatto",
+      "spiegazione": "Poche qualità fisse."
+    },
+    {
+      "domanda": "L'autore e il narratore…",
+      "opzioni": [
+        "sono distinti",
+        "coincidono sempre",
+        "sono lo stesso nome",
+        "non esistono"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sono distinti",
+      "spiegazione": "Persona reale vs voce del testo."
+    },
+    {
+      "domanda": "Focalizzazione interna: il lettore conosce…",
+      "opzioni": [
+        "i pensieri di un solo personaggio",
+        "i pensieri di tutti i personaggi",
+        "nessun pensiero dei personaggi",
+        "soltanto il finale della storia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i pensieri di un solo personaggio",
+      "spiegazione": "Prospettiva limitata."
+    },
+    {
+      "domanda": "Narratore esterno e onnisciente: racconta…",
+      "opzioni": [
+        "in terza persona sapendo tutto",
+        "in prima persona, da protagonista",
+        "senza sapere nulla dei personaggi",
+        "solo i dialoghi, senza commenti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in terza persona sapendo tutto",
+      "spiegazione": "Sta sopra la storia."
+    }
+  ]
+}

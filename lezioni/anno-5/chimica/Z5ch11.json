@@ -1,0 +1,467 @@
+{
+  "id": "Z5ch11",
+  "titolo": "Chiralità ed enantiomeri",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "La mano destra e la mano sinistra hanno la stessa forma, ma non si sovrappongono: un guanto destro non entra nella sinistra. Certe molecole sono fatte così. Lo stesso composto, il carvone, ha in una forma l'odore della menta e nell'altra quello del cumino. Come può accadere?",
+    "goals": [
+      "Riconoscere un centro stereogenico e una molecola chirale",
+      "Spiegare enantiomeri, attività ottica e miscela racemica",
+      "Assegnare R/S con le priorità CIP",
+      "Contare gli stereoisomeri con 2ⁿ e riconoscere le forme meso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una molecola è <b>chirale</b> se <b>non si sovrappone alla propria immagine speculare</b>. Succede con un <b>centro stereogenico</b> (spesso un C asimmetrico): un carbonio sp³ con <b>quattro sostituenti diversi</b>. Le due immagini speculari sono <b>enantiomeri</b>.<br>Esempi: 2-butanolo (C2 legato a OH, H, CH₃ e CH₂CH₃), acido lattico, alanina. Il 2-propanolo non è chirale: il C centrale ha due CH₃ uguali.",
+      "spiegazioni_alternative": [
+        "Un carbonio con quattro «braccia» tutte diverse è come una mano: la sua immagine nello specchio è l'altra mano."
+      ],
+      "esempio_svolto": [
+        "Il 2-butanolo CH₃–CH(OH)–CH₂–CH₃ è chirale? E l'1-butanolo?",
+        "Cerco i C con 4 sostituenti diversi.",
+        "2-butanolo, C2: –OH, –H, –CH₃, –CH₂CH₃, tutti diversi: <b>centro stereogenico</b>.",
+        "1-butanolo, C1 ha due H uguali; gli altri C hanno gruppi uguali: nessun centro.",
+        "Il 2-butanolo è chirale (2 enantiomeri), l'1-butanolo no."
+      ],
+      "prova": {
+        "domanda": "Quale molecola ha un centro stereogenico?",
+        "opzioni": [
+          "CH₃–CH₂–OH",
+          "CH₃–CH(OH)–COOH",
+          "CH₃–COOH",
+          "CH₃–CH(OH)–CH₃"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'acido lattico: C2 ha H, OH, CH₃ e COOH."
+      },
+      "perche": "Il test del centro: quattro gruppi diversi. Se due sono uguali, il carbonio non genera chiralità."
+    },
+    {
+      "testo": "Gli enantiomeri hanno <b>stesso punto di fusione, di ebollizione e solubilità</b>. Differiscono per due fatti.<br>1. Fanno ruotare in senso opposto il piano della <b>luce polarizzata</b>: <b>destrogiro</b> (+) e <b>levogiro</b> (−), con la stessa intensità. Una miscela 50:50 è un <b>racemo</b> (±) ed è otticamente inattivo.<br>2. Interagiscono in modo diverso con altre molecole chirali (recettori, enzimi): il carvone (R) sa di menta, il (S) di cumino.<br>La <b>rotazione specifica</b> è [α] = α / (l · c), con l in dm e c in g/mL.",
+      "esempio_svolto": [
+        "Una soluzione di saccarosio ha c = 10 g/100 mL, in una cella da 2 dm. La rotazione specifica è +66,5. Quanto ruota il piano?",
+        "c = 10 g / 100 mL = 0,10 g/mL.",
+        "α = [α] · l · c = 66,5 · 2 · 0,10.",
+        "α = <b>+13,3°</b>.",
+        "Il segno + indica una rotazione destrogira. Con la forma speculare si avrebbe −13,3°."
+      ],
+      "prova": {
+        "domanda": "Che cosa si può dire di una miscela racemica?",
+        "opzioni": [
+          "Non ruota il piano della luce polarizzata",
+          "Contiene un solo enantiomero",
+          "Ruota sempre in senso orario",
+          "Ha un punto di ebollizione diverso dall'enantiomero puro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le rotazioni dei due enantiomeri, uguali e opposte, si annullano."
+      },
+      "perche": "L'attività ottica è una proprietà misurabile della soluzione: la rotazione è proporzionale alla concentrazione e allo spessore."
+    },
+    {
+      "testo": "<b>R e S</b> (regole CIP). 1. Assegna le <b>priorità</b> ai quattro gruppi in base al <b>numero atomico</b> del primo atomo (O &gt; N &gt; C &gt; H). 2. Guarda la molecola con il gruppo a <b>priorità più bassa</b> dietro. 3. Se 1 → 2 → 3 gira in <b>senso orario</b> è <b>R</b> (<i>rectus</i>), antiorario è <b>S</b> (<i>sinister</i>).<br>Nel 2-butanolo: –OH &gt; –CH₂CH₃ &gt; –CH₃ &gt; –H.<br>Nei viventi gli amminoacidi sono <b>L</b>; quasi tutti sono (S). R/S descrive la geometria; (+)/(−) la rotazione: non c'è una relazione semplice.",
+      "esempio_svolto": [
+        "Metti in ordine di priorità i gruppi dell'alanina (centro C2).",
+        "I quattro gruppi: –NH₂, –COOH, –CH₃, –H.",
+        "Primo atomo: N (7), C (6), C (6), H (1): –NH₂ è il primo, –H l'ultimo.",
+        "Tra –COOH e –CH₃ (entrambi C) guardo gli atomi successivi: (O, O, O) contro (H, H, H): –COOH vince.",
+        "Ordine: <b>–NH₂ &gt; –COOH &gt; –CH₃ &gt; –H</b>. La L-alanina è (S)."
+      ],
+      "prova": {
+        "domanda": "Qual è il gruppo a priorità più alta intorno al C2 dell'acido lattico CH₃–CH(OH)–COOH?",
+        "opzioni": [
+          "–OH",
+          "–COOH",
+          "–CH₃",
+          "–H"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ossigeno (Z = 8) ha numero atomico maggiore del carbonio e dell'idrogeno."
+      },
+      "perche": "Se i primi atomi sono uguali, si guarda alla sfera successiva di atomi, fino a trovare una differenza."
+    },
+    {
+      "testo": "<b>Più centri.</b> Con <b>n centri stereogenici</b> si hanno al massimo <b>2ⁿ</b> stereoisomeri. Con 2 centri: 4. Le coppie speculari sono <b>enantiomeri</b>; gli altri rapporti sono <b>diastereoisomeri</b> (proprietà fisiche diverse).<br>A volte la molecola ha un piano di simmetria interno: è una forma <b>meso</b>, achirale anche se ha centri. L'<b>acido tartarico</b> (2 centri) ha solo <b>3</b> stereoisomeri: (R,R), (S,S) e meso (R,S). Pasteur nel 1848 separò a mano i cristalli speculari di un sale dell'acido tartarico.<br>Il <b>glucosio</b> a catena aperta ha 4 centri: <b>16</b> stereoisomeri.",
+      "esempio_svolto": [
+        "Quanti stereoisomeri ha una molecola con 3 centri stereogenici, senza forme meso?",
+        "Massimo 2ⁿ con n = 3.",
+        "2³ = <b>8</b> stereoisomeri.",
+        "Sono 4 coppie di enantiomeri.",
+        "Se vi fosse simmetria interna (forme meso) sarebbero meno: per l'acido tartarico 3 invece di 4."
+      ],
+      "prova": {
+        "domanda": "Quanti stereoisomeri massimi ha una molecola con 4 centri stereogenici?",
+        "opzioni": [
+          "8",
+          "4",
+          "16",
+          "32"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2⁴ = 16, come il glucosio a catena aperta."
+      },
+      "perche": "2ⁿ è un limite superiore: la simmetria della molecola può ridurre il numero."
+    },
+    {
+      "testo": "<b>Farmaci e vita.</b> Gli enzimi sono chirali e riconoscono un solo enantiomero. Per questo gli amminoacidi delle proteine sono quasi tutti L e gli zuccheri D. Molti farmaci sono chirali: l'<b>ibuprofene</b> si vende come racemo, ma l'attività antinfiammatoria è dovuta soprattutto all'enantiomero (S).<br>Il <b>talidomide</b>, venduto come racemo fra la fine degli anni Cinquanta e il 1961-62 come sedativo, causò gravi malformazioni nei neonati. I due enantiomeri si trasformano uno nell'altro nell'organismo: separarli non avrebbe evitato il problema. Dopo quel caso molti Paesi hanno rafforzato i controlli sui farmaci.",
+      "esempio_svolto": [
+        "Perché si dice che un enzima è «stereospecifico»?",
+        "L'enzima ha un sito attivo con forma precisa, chirale.",
+        "Un enantiomero si adatta, come una mano destra in un guanto destro.",
+        "L'altro no: non si lega, o dà un altro effetto.",
+        "Per questo gli enantiomeri possono avere effetti biologici molto diversi."
+      ],
+      "prova": {
+        "domanda": "Quale affermazione è corretta?",
+        "opzioni": [
+          "Gli enantiomeri hanno sempre lo stesso effetto biologico",
+          "Gli enantiomeri hanno lo stesso punto di fusione",
+          "Un racemo contiene un solo enantiomero",
+          "Le molecole chirali non possono essere farmaci"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Proprietà fisiche uguali; differiscono in luce polarizzata e interazione con molecole chirali."
+      },
+      "perche": "Il corpo umano è chirale: un enantiomero e l'altro sono come due chiavi quasi uguali per la stessa serratura."
+    },
+    {
+      "testo": "<b>Per il colloquio: collegamenti.</b><br>• <b>Educazione civica / Diritto</b>: dopo il talidomide i farmaci passano per studi su sicurezza ed efficacia prima della commercializzazione.<br>• <b>Fisica</b>: la luce polarizzata e la simmetria (destra/sinistra).<br>• <b>Biologia</b>: omochiralità della vita (amminoacidi L, zuccheri D).<br>• <b>Arte</b>: simmetria speculare nell'architettura e nella decorazione.",
+      "esempio_svolto": [
+        "Collega la chiralità a una disciplina a scelta, in due frasi.",
+        "Esempio: «La chiralità spiega perché un enzima distingue due molecole con la stessa formula. In fisica la polarizzazione della luce rivela questa differenza.»",
+        "Un buon collegamento nomina un fatto, una misura e una conseguenza."
+      ],
+      "prova": {
+        "domanda": "Quale strumento usa la luce per rivelare la chiralità di una soluzione?",
+        "opzioni": [
+          "Il pHmetro",
+          "Lo spettrometro di massa",
+          "Il termometro",
+          "Il polarimetro"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il polarimetro misura la rotazione del piano della luce polarizzata."
+      },
+      "perche": "La chiralità è un ponte fra chimica, biologia, fisica e regolazione dei farmaci."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti stereoisomeri massimi ha una molecola con 3 centri stereogenici?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "2ⁿ.",
+      "spiegazione": "2³ = 8."
+    },
+    {
+      "domanda": "Quanti stereoisomeri ha l'acido tartarico (2 centri, con forma meso)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "(R,R), (S,S) e una forma meso.",
+      "spiegazione": "Sono 3: la forma (R,S) è meso e coincide con (S,R)."
+    },
+    {
+      "domanda": "Quanti stereoisomeri ha il glucosio a catena aperta (4 centri)?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "2⁴.",
+      "spiegazione": "2⁴ = 16."
+    },
+    {
+      "domanda": "Una soluzione ha [α] = +66,5, c = 0,10 g/mL e cella di 2 dm. Quanto vale α in gradi, con un decimale?",
+      "risposta_numerica": 13.3,
+      "tolleranza": 0.1,
+      "suggerimento": "α = [α]·l·c.",
+      "spiegazione": "66,5 · 2 · 0,10 = 13,3°."
+    },
+    {
+      "domanda": "Quale molecola è chirale?",
+      "opzioni": [
+        "Etanolo",
+        "2-propanolo",
+        "2-butanolo",
+        "Metanolo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2-butanolo",
+      "spiegazione": "Il C2 del 2-butanolo ha quattro sostituenti diversi."
+    },
+    {
+      "domanda": "Qual è la massa molare dell'acido lattico C₃H₆O₃ (C 12, H 1, O 16), in g/mol?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.1,
+      "suggerimento": "36 + 6 + 48.",
+      "spiegazione": "36 + 6 + 48 = 90 g/mol."
+    },
+    {
+      "domanda": "Quale proprietà è diversa tra due enantiomeri?",
+      "opzioni": [
+        "Il verso della rotazione",
+        "Il punto di ebollizione",
+        "La solubilità in acqua",
+        "La massa molare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il verso della rotazione",
+      "spiegazione": "Ruotano il piano in sensi opposti."
+    },
+    {
+      "domanda": "Come si chiama una miscela 1:1 di due enantiomeri?",
+      "opzioni": [
+        "Forma meso",
+        "Diastereoisomero",
+        "Anomero",
+        "Racemo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Racemo",
+      "spiegazione": "È otticamente inattiva perché le rotazioni si compensano."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-11-b",
+      "type": "problema",
+      "lez": "Z5ch11",
+      "liv": "base",
+      "titolo": "Centri stereogenici",
+      "min": 5,
+      "q": "Individua i centri stereogenici e conta gli stereoisomeri.",
+      "parti": [
+        {
+          "q": "Quanti centri stereogenici ha il 2-butanolo?",
+          "sol": {
+            "v": 1
+          },
+          "hint": [
+            "Cerca un C con quattro gruppi diversi."
+          ],
+          "svolto": [
+            "Solo il C2."
+          ]
+        },
+        {
+          "q": "Quanti stereoisomeri ha?",
+          "sol": {
+            "v": 2
+          },
+          "svolto": [
+            "2¹ = 2: una coppia di enantiomeri."
+          ]
+        },
+        {
+          "q": "Quanti centri stereogenici ha il 2-propanolo?",
+          "sol": {
+            "v": 0
+          },
+          "hint": [
+            "Il C centrale ha due CH₃ uguali."
+          ],
+          "svolto": [
+            "Nessuno: la molecola è achirale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-11-m",
+      "type": "problema",
+      "lez": "Z5ch11",
+      "liv": "medio",
+      "titolo": "Rotazione ottica",
+      "min": 7,
+      "q": "La rotazione osservata è α = [α]·l·c, con l in dm e c in g/mL.",
+      "parti": [
+        {
+          "q": "Saccarosio, [α] = +66,5, soluzione 0,20 g/mL in una cella di 1 dm. Quanto vale α in gradi?",
+          "sol": {
+            "v": 13.3,
+            "tol": 0.1
+          },
+          "svolto": [
+            "66,5 · 1 · 0,20 = 13,3°."
+          ]
+        },
+        {
+          "q": "Glucosio all'equilibrio, [α] = +52,7, c = 0,050 g/mL, cella di 2 dm. Quanto vale α in gradi?",
+          "sol": {
+            "v": 5.27,
+            "tol": 0.05
+          },
+          "hint": [
+            "0,050 g/mL = 5 g/100 mL."
+          ],
+          "svolto": [
+            "52,7 · 2 · 0,050 = 5,27°."
+          ]
+        },
+        {
+          "q": "Quanti g/100 mL servono per avere α = 3,0° con [α] = +52,7 e l = 1 dm?",
+          "sol": {
+            "v": 5.69,
+            "tol": 0.05
+          },
+          "hint": [
+            "c = α / ([α]·l), poi moltiplica per 100."
+          ],
+          "svolto": [
+            "c = 3,0 / 52,7 = 0,0569 g/mL = 5,69 g/100 mL."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-11-c",
+      "type": "completa",
+      "lez": "Z5ch11",
+      "liv": "medio",
+      "titolo": "Priorità CIP",
+      "min": 6,
+      "q": "Completa con le priorità di Cahn, Ingold e Prelog.",
+      "righe": [
+        "Nell'acido lattico, intorno al C2 il gruppo a priorità più alta è {{s:*–OH|–COOH|–CH₃|–H}}.",
+        "Il gruppo a priorità più bassa è {{s:–OH|–COOH|–CH₃|*–H}}.",
+        "Tra –COOH e –CH₃ vince {{s:*–COOH|–CH₃}}.",
+        "Se 1 → 2 → 3 gira in senso orario la configurazione è {{t:R}}."
+      ]
+    },
+    {
+      "id": "esz5ch-11-v",
+      "type": "problema",
+      "lez": "Z5ch11",
+      "liv": "verifica",
+      "titolo": "Contare gli stereoisomeri",
+      "min": 8,
+      "q": "Conta gli stereoisomeri.",
+      "parti": [
+        {
+          "q": "Quanti centri stereogenici ha il glucosio a catena aperta?",
+          "sol": {
+            "v": 4
+          },
+          "svolto": [
+            "C2, C3, C4, C5."
+          ]
+        },
+        {
+          "q": "Quanti stereoisomeri ha (al massimo)?",
+          "sol": {
+            "v": 16
+          },
+          "svolto": [
+            "2⁴ = 16."
+          ]
+        },
+        {
+          "q": "L'acido tartarico ha 2 centri. Quanti stereoisomeri esistono davvero?",
+          "sol": {
+            "v": 3
+          },
+          "hint": [
+            "C'è una forma meso."
+          ],
+          "errs": [
+            {
+              "v": 4,
+              "msg": "4 è il massimo 2². Ma la forma (R,S) ha un piano di simmetria ed è identica alla (S,R)."
+            }
+          ],
+          "svolto": [
+            "(R,R), (S,S) e la forma meso (R,S): 3."
+          ]
+        },
+        {
+          "q": "Quanti stereoisomeri massimi ha una molecola con 5 centri?",
+          "sol": {
+            "v": 32
+          },
+          "svolto": [
+            "2⁵ = 32."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-11-o",
+      "type": "ordina",
+      "lez": "Z5ch11",
+      "liv": "medio",
+      "titolo": "Assegnare R o S",
+      "q": "Ordina i passaggi per assegnare la configurazione R/S.",
+      "items": [
+        "Individuo il centro stereogenico",
+        "Assegno le priorità ai quattro gruppi in base al numero atomico",
+        "Guardo la molecola con il gruppo a priorità più bassa dietro",
+        "Seguo 1 → 2 → 3: orario = R, antiorario = S"
+      ],
+      "nota": "Se due gruppi hanno lo stesso primo atomo si passa agli atomi successivi.",
+      "min": 3
+    },
+    {
+      "id": "esz5ch-11-ap",
+      "type": "aperta",
+      "lez": "Z5ch11",
+      "liv": "medio",
+      "titolo": "Enantiomeri e farmaci",
+      "q": "Spiega perché due enantiomeri possono avere effetti biologici diversi, pur avendo le stesse proprietà fisiche. Cita un esempio.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa è chirale nel nostro corpo?",
+        "Che esempio conosci?"
+      ],
+      "modello": "Gli enantiomeri sono immagini speculari non sovrapponibili e hanno stesso punto di fusione e solubilità. Nel nostro corpo enzimi e recettori sono molecole chirali e hanno un sito che riconosce uno solo dei due enantiomeri, come una mano destra entra in un guanto destro. L'altro si lega male o dà un effetto diverso. Il carvone, per esempio, ha un enantiomero che sa di menta e uno che sa di cumino. Il caso del talidomide mostra i rischi di somministrare una miscela racemica senza conoscere gli effetti.",
+      "concetti": [
+        {
+          "k": "spe",
+          "nome": "Immagini speculari non sovrapponibili",
+          "sin": [
+            "speculari",
+            "immagini speculari",
+            "non sovrapponibil"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "rec",
+          "nome": "Enzimi e recettori chirali",
+          "sin": [
+            "enzim",
+            "recettor",
+            "sito attivo",
+            "chiral"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fis",
+          "nome": "Stesse proprietà fisiche",
+          "sin": [
+            "stesso punto di fusione",
+            "stesse proprietà",
+            "solubilità",
+            "proprietà fisiche"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "esem",
+          "nome": "Esempio (carvone, talidomide, ibuprofene)",
+          "sin": [
+            "carvone",
+            "talidomide",
+            "ibuprofene",
+            "menta",
+            "cumino"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

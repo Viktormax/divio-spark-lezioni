@@ -1,0 +1,233 @@
+{
+  "id": "la3",
+  "titolo": "Come funziona una frase latina",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "In italiano il senso dipende dall'ordine delle parole (\"Il cane morde l'uomo\" ≠ \"L'uomo morde il cane\"). In latino dipende dalla desinenza. Questo cambia il modo di leggere.",
+    "goals": [
+      "Spiegare cos'è un caso",
+      "Elencare i sei casi e le loro funzioni",
+      "Individuare verbo, soggetto e oggetto",
+      "Applicare un metodo di traduzione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il latino non ha articoli. Le funzioni logiche (soggetto, oggetto, termine…) si riconoscono dalle <b>desinenze</b> dei nomi, i <b>casi</b>: <b>nominativo</b> (soggetto), <b>genitivo</b> (specificazione: \"di\"), <b>dativo</b> (termine: \"a\"), <b>accusativo</b> (oggetto diretto), <b>vocativo</b> (chiamata), <b>ablativo</b> (complementi vari: mezzo, luogo, modo...). Nomi che si declinano allo stesso modo formano una <b>declinazione</b>; ce ne sono cinque. Il verbo si <b>coniuga</b> per persona, numero, tempo e modo.",
+      "spiegazioni_alternative": [
+        "L'ordine tipico: soggetto – complementi – verbo alla fine (SOV). Ma è solo una tendenza: le desinenze comandano.",
+        "Il verbo latino già contiene il soggetto: \"amat\" = \"(egli) ama\"."
+      ],
+      "esempio_svolto": [
+        "<b>Puella aquam portat.</b> Puella (nom.) = soggetto; aquam (acc.) = oggetto; portat = \"porta\". La ragazza porta l'acqua.",
+        "<b>Aquam puella portat.</b> Stesso significato."
+      ],
+      "prova": {
+        "domanda": "\"Servus dominum videt\": chi vede chi?",
+        "opzioni": [
+          "il servo vede il padrone",
+          "il padrone vede il servo",
+          "non si può dire",
+          "si vedono a vicenda"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "servus nom., dominum acc."
+      },
+      "perche": "In italiano e inglese le preposizioni e l'ordine fanno il lavoro delle desinenze: \"Marco ama Anna\". In latino \"Marcus Annam amat\" e \"Annam Marcus amat\" hanno lo stesso significato, perché Marcus (nominativo) è il soggetto e Annam (accusativo) l'oggetto."
+    },
+    {
+      "testo": "<b>Le funzioni dei casi</b>. <b>Nominativo</b>: soggetto e parte nominale del predicato (<i>Roma est magna</i>). <b>Genitivo</b>: specificazione (<i>villa domini</i> = la villa del padrone). <b>Dativo</b>: termine (<i>do aquam puellae</i> = do l'acqua alla ragazza). <b>Accusativo</b>: oggetto; moto a luogo con in/ad. <b>Vocativo</b>: <i>Marce!</i>, di solito uguale al nominativo (eccezione: 2ª declinazione in -us → -e). <b>Ablativo</b>: mezzo, modo, compagnia (con <i>cum</i>), luogo (con <i>in</i>), origine, tempo...",
+      "spiegazioni_alternative": [
+        "Il nome che corrisponde a \"chi/che cosa\" fa da soggetto: nominativo. A \"chi/che cosa\" fa da oggetto: accusativo. \"A chi\": dativo. \"Di chi\": genitivo."
+      ],
+      "esempio_svolto": [
+        "<b>Dominus servo librum dat.</b> dominus = chi dà (nom.); servo = a chi (dativo); librum = che cosa (acc.). Il padrone dà un libro al servo."
+      ],
+      "prova": {
+        "domanda": "Il caso del complemento di termine (\"a chi\") è…",
+        "opzioni": [
+          "dativo",
+          "genitivo",
+          "ablativo",
+          "vocativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A chi → dativo."
+      },
+      "perche": "Sei casi per tante funzioni: l'ablativo è il \"ripostiglio\" in cui sono confluiti tre casi indoeuropei (strumentale, locativo, ablativo vero e proprio). Per questo ha tanti usi diversi."
+    },
+    {
+      "testo": "<b>Metodo di traduzione in 5 passi</b>. (1) Trova il <b>verbo</b> (spesso in fondo): persona, numero, tempo. (2) Trova il <b>soggetto</b> (nominativo concordato col verbo; se manca è nel verbo). (3) Trova l'<b>oggetto</b> (accusativo) e gli altri complementi, guardando desinenza e preposizione. (4) Controlla le <b>concordanze</b> (aggettivi con i nomi). (5) Rileggi in italiano: la frase ha senso? Un errore tipico: tradurre \"nell'ordine in cui compaiono le parole\".",
+      "spiegazioni_alternative": [
+        "Se una parola è dubbia, controlla se la desinenza può appartenere a più casi: ad esempio -ae può essere genitivo singolare, dativo singolare o nominativo plurale."
+      ],
+      "esempio_svolto": [
+        "<b>Agricolae rosas puellis dant.</b> dant: 3ª plur. → soggetto plurale: agricolae (nom. pl.); rosas (acc. pl.); puellis (dat. pl.). I contadini danno rose alle ragazze."
+      ],
+      "prova": {
+        "domanda": "Il primo passo per tradurre è…",
+        "opzioni": [
+          "trovare il verbo",
+          "tradurre la prima parola",
+          "indovinare",
+          "cercare tutti i nomi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il verbo regge la frase."
+      },
+      "perche": "In latino la traduzione è un'analisi logica: prima si capisce la struttura, poi si scelgono le parole italiane. Se ti metti a tradurre parola per parola, sbagli quasi sempre."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Nauta puellam amat\": soggetto?",
+      "opzioni": [
+        "nauta",
+        "puellam",
+        "amat",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nauta",
+      "spiegazione": "Nominativo."
+    },
+    {
+      "domanda": "Il caso dell'oggetto diretto è…",
+      "opzioni": [
+        "accusativo",
+        "nominativo",
+        "dativo",
+        "vocativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "accusativo",
+      "spiegazione": "Accusativo."
+    },
+    {
+      "domanda": "Il latino ha quanti casi (classici)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.05,
+      "suggerimento": "Nom, gen, dat, acc, voc, abl.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "\"Domini villa\" significa…",
+      "opzioni": [
+        "la villa del padrone",
+        "la villa al padrone",
+        "il padrone della villa nuova",
+        "il padrone è nella villa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la villa del padrone",
+      "spiegazione": "Genitivo."
+    },
+    {
+      "domanda": "Il latino ha l'articolo?",
+      "opzioni": [
+        "No",
+        "Sì, come l'italiano",
+        "Solo il determinativo",
+        "Solo l'indeterminativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "Non ci sono articoli."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esl1-ord-a",
+      "type": "ordina",
+      "lez": "la3",
+      "liv": "medio",
+      "titolo": "Come si traduce una frase latina",
+      "q": "Ordina i passi del metodo di traduzione.",
+      "items": [
+        "Cerco il verbo, spesso in fondo alla frase, e riconosco persona e numero",
+        "Cerco il soggetto: il nominativo che concorda con il verbo",
+        "Cerco il complemento oggetto: l’accusativo senza preposizione",
+        "Analizzo gli altri complementi guardando caso e preposizioni",
+        "Ricostruisco la frase in italiano, con l’ordine delle parole italiano, e ricontrollo"
+      ]
+    },
+    {
+      "id": "esl1-la3-ap",
+      "type": "aperta",
+      "lez": "la3",
+      "liv": "medio",
+      "titolo": "L’ordine delle parole in latino",
+      "q": "In latino l’ordine delle parole è molto più libero che in italiano. Come si capisce allora chi fa l’azione e chi la subisce? Fai un esempio.",
+      "parole": [
+        30,
+        90
+      ],
+      "modello": "In latino la funzione di una parola nella frase non dipende dalla posizione, ma dalla desinenza, cioè dal caso. Il soggetto è al nominativo e il complemento oggetto all’accusativo. Per questo «Puella rosam amat» e «Rosam puella amat» significano la stessa cosa: la ragazza ama la rosa. Di solito il verbo sta in fondo alla frase.",
+      "concetti": [
+        {
+          "k": "des",
+          "nome": "La desinenza / il caso indica la funzione",
+          "sin": [
+            "desinenza",
+            "desinenze",
+            "caso",
+            "casi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "nom",
+          "nome": "Soggetto al nominativo",
+          "sin": [
+            "nominativo"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "acc",
+          "nome": "Oggetto all’accusativo",
+          "sin": [
+            "accusativo"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "ord",
+          "nome": "L’ordine non cambia il significato",
+          "sin": [
+            "stessa cosa",
+            "stesso significato",
+            "ordine+libero",
+            "non dipende dalla posizione",
+            "posizione+non"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio con una frase",
+          "sin": [
+            "puella",
+            "rosam",
+            "dominus",
+            "servum",
+            "esempio"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "ordine+importante come in italiano",
+            "ordine+serve a capire"
+          ],
+          "msg": "In latino l’ordine non basta a capire la funzione: contano le desinenze."
+        }
+      ]
+    }
+  ]
+}

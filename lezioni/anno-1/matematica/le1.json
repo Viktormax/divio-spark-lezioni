@@ -1,0 +1,222 @@
+{
+  "id": "le1",
+  "titolo": "Equazioni di primo grado",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "\"Pensa a un numero, raddoppialo e togli 4: ottieni 10.\" Trovare quel numero è risolvere un'equazione. È il primo strumento per tradurre un problema in matematica.",
+    "goals": [
+      "Usare i due principi di equivalenza",
+      "Risolvere ax + b = c",
+      "Riconoscere equazioni impossibili e indeterminate"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'<b>equazione</b> è una uguaglianza con un'incognita. <b>Risolverla</b> vuol dire trovare il valore che la rende vera. Il primo <b>principio di equivalenza</b>: puoi sommare o sottrarre lo stesso numero a entrambi i membri. Il secondo: puoi moltiplicare o dividere entrambi per lo stesso numero <b>diverso da zero</b>.",
+      "spiegazioni_alternative": [
+        "Un'equazione è una bilancia in equilibrio: se fai la stessa cosa su entrambi i piatti, resta in equilibrio. Puoi sommare, sottrarre, moltiplicare o dividere i due membri per lo stesso numero (non zero) senza cambiare la soluzione."
+      ],
+      "esempio_svolto": [
+        "2x − 4 = 10",
+        "Sommo 4 a entrambi: 2x = 14.",
+        "Divido per 2: <b>x = 7</b>.",
+        "Controllo: 2 · 7 − 4 = 10. Torna."
+      ],
+      "prova": {
+        "domanda": "3x + 5 = 20: quanto vale x?",
+        "opzioni": [
+          "5",
+          "25/3",
+          "15",
+          "8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3x = 15, x = 5."
+      },
+      "perche": "L'uguaglianza è una bilancia: se fai la stessa operazione su entrambi i piatti l'equilibrio resta. Il punto in cui la retta incontra lo zero è la soluzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se le incognite compaiono da entrambe le parti, <b>porta tutte le x a sinistra</b> e i numeri a destra (cambiando segno), poi riduci e dividi per il coefficiente. Con le parentesi, <b>sviluppa</b> prima.",
+      "spiegazioni_alternative": [
+        "Porta le x da una parte e i numeri dall'altra. Quando sposti un termine, cambia segno. Esempio: 3x + 2 = x + 8 → 3x − x = 8 − 2 → 2x = 6 → x = 3. Con le parentesi, prima sviluppa."
+      ],
+      "esempio_svolto": [
+        "3(x − 2) = x + 6",
+        "Sviluppo: 3x − 6 = x + 6.",
+        "Porto x a sinistra e −6 a destra: 3x − x = 6 + 6.",
+        "2x = 12, <b>x = 6</b>.",
+        "Controllo: 3 · 4 = 12 e 6 + 6 = 12. Torna."
+      ],
+      "prova": {
+        "domanda": "5x − 3 = 2x + 9: x = ?",
+        "opzioni": [
+          "4",
+          "2",
+          "12",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3x = 12."
+      },
+      "perche": "Trasportare un termine dall'altra parte con il segno cambiato è solo il primo principio fatto in un colpo."
+    },
+    {
+      "testo": "Due casi particolari: <b>impossibile</b> (0x = 5, nessuna soluzione) e <b>indeterminata</b> (0x = 0, ogni numero è soluzione).",
+      "spiegazioni_alternative": [
+        "Può capitare che le x spariscano. Se resta 0 = 5 (falso), non esiste nessun x che funzioni: equazione impossibile. Se resta 0 = 0 (sempre vero), ogni x va bene: indeterminata."
+      ],
+      "esempio_svolto": [
+        "2(x + 1) = 2x + 5",
+        "Sviluppo: 2x + 2 = 2x + 5.",
+        "Le x si cancellano: 2 = 5, falso.",
+        "<b>Equazione impossibile</b>."
+      ],
+      "prova": {
+        "domanda": "3x + 1 = 3x + 1. Quante soluzioni?",
+        "opzioni": [
+          "Infinite",
+          "Una",
+          "Nessuna",
+          "Due"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È sempre vera: indeterminata."
+      },
+      "perche": "Se dopo aver ridotto l'incognita scompare, resta un'uguaglianza di numeri: o sempre falsa (impossibile) o sempre vera (indeterminata)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2x + 7 = 15: x = ?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "2x = 8.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "4(x − 1) = 12: x = ?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "x − 1 = 3.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "x + 3 = x + 5 è…",
+      "opzioni": [
+        "impossibile",
+        "indeterminata",
+        "determinata con x = 2",
+        "vera per x = 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "impossibile",
+      "spiegazione": "3 = 5 è falso."
+    },
+    {
+      "domanda": "−2x = 8: x = ?",
+      "risposta_numerica": -4,
+      "tolleranza": 0.01,
+      "suggerimento": "Dividi per −2.",
+      "spiegazione": "−4."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-le1-a",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "le1",
+      "liv": "base",
+      "titolo": "Equazione di primo grado",
+      "q": "Risolvi l’equazione.",
+      "eq": "2(x-3)+1=5x-8",
+      "sol": [
+        "1"
+      ],
+      "svolto": [
+        {
+          "e": "2x-6+1=5x-8",
+          "c": "distribuisco"
+        },
+        {
+          "e": "2x-5=5x-8",
+          "c": "riduco"
+        },
+        {
+          "e": "-3x=-3",
+          "c": "porto le x a sinistra e i numeri a destra"
+        },
+        {
+          "e": "x=1",
+          "c": "divido per −3"
+        }
+      ]
+    },
+    {
+      "id": "esm1-le1-b",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "le1",
+      "liv": "base",
+      "titolo": "Equazione con parentesi",
+      "q": "Risolvi l’equazione.",
+      "eq": "3(x-2)-2(1-x)=x+4",
+      "sol": [
+        "3"
+      ],
+      "hint": [
+        "Elimina prima le parentesi, facendo attenzione al segno meno."
+      ],
+      "svolto": [
+        {
+          "e": "3x-6-2+2x=x+4",
+          "c": "distribuisco; −2·(−x) = +2x"
+        },
+        {
+          "e": "5x-8=x+4",
+          "c": "riduco"
+        },
+        {
+          "e": "4x=12",
+          "c": "porto le x a sinistra e i numeri a destra"
+        },
+        {
+          "e": "x=3",
+          "c": "divido per 4"
+        }
+      ]
+    },
+    {
+      "id": "esm1-le1-c",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "le1",
+      "liv": "medio",
+      "titolo": "Equazione con denominatori numerici",
+      "q": "Risolvi l’equazione.",
+      "eq": "(x+1)/2-(x-1)/3=1",
+      "sol": [
+        "1"
+      ],
+      "hint": [
+        "Il minimo comune multiplo di 2 e 3 è 6: moltiplica tutto per 6."
+      ],
+      "svolto": [
+        {
+          "e": "3(x+1)-2(x-1)=6",
+          "c": "moltiplico per 6"
+        },
+        {
+          "e": "3x+3-2x+2=6",
+          "c": "distribuisco"
+        },
+        {
+          "e": "x=1",
+          "c": "riduco: x + 5 = 6"
+        }
+      ]
+    }
+  ]
+}

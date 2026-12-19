@@ -1,0 +1,445 @@
+{
+  "id": "Z2ge05",
+  "titolo": "Le regioni italiane: dati, densità e autonomia",
+  "anno": 2,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "In Lombardia vive circa un italiano su sei. In Valle d'Aosta, circa uno su 490. Le venti regioni italiane hanno dimensioni e popolazioni molto diverse. Per confrontarle serve un numero che non dipenda dalle dimensioni: la densità.",
+    "goals": [
+      "Collocare le venti regioni e i loro capoluoghi",
+      "Calcolare densità e percentuali di popolazione",
+      "Distinguere regioni ordinarie e a statuto speciale",
+      "Leggere il saldo naturale della popolazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'Italia è divisa in <b>20 regioni</b>. Sono enti con un consiglio regionale, una giunta e un presidente, e competenze importanti: soprattutto la <b>sanità</b>, ma anche trasporti locali, agricoltura, turismo. La Costituzione le prevede dal 1948, ma sono nate davvero nel <b>1970</b>, con le prime elezioni regionali. Il Molise si è staccato dall'Abruzzo nel 1963. Ogni regione ha un <b>capoluogo</b> (per esempio Cagliari per la Sardegna).",
+      "spiegazioni_alternative": [
+        "20 regioni, 20 capoluoghi. Il Trentino-Alto Adige ha due province autonome.",
+        "Regione = ente con propri poteri. Capoluogo = la città che ospita la sede."
+      ],
+      "prova": {
+        "domanda": "Qual è il capoluogo della Basilicata?",
+        "opzioni": [
+          "Campobasso",
+          "Potenza",
+          "Matera",
+          "Catanzaro"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Potenza è il capoluogo; Matera è una città importante ma non il capoluogo della regione."
+      },
+      "perche": "Le regioni decidono molto su servizi vicini alla vita quotidiana, come la sanità. Conoscerle aiuta a capire chi decide che cosa.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per confrontare regioni diverse serve la <b>densità</b>: abitanti divisi per superficie. I dati qui sono <b>approssimati</b> (circa 2022, valori arrotondati) e servono per esercitarsi. <b>Lombardia</b>: circa 9,98 milioni di abitanti su circa 23.900 km², cioè circa <b>418 ab/km²</b>. <b>Valle d'Aosta</b>: circa 120.000 abitanti su circa 3.300 km², cioè circa <b>36 ab/km²</b>. La Lombardia è circa 11-12 volte più densa. Il totale dell'Italia nella nostra tabella è circa 59 milioni.",
+      "spiegazioni_alternative": [
+        "Densità = abitanti / km². Più è alta, più il territorio è affollato.",
+        "Quota = popolazione della regione / popolazione totale × 100."
+      ],
+      "esempio_svolto": [
+        "Densità della Sardegna",
+        "Dati: circa 1.580.000 abitanti; circa 24.100 km².",
+        "Densità = 1.580.000 / 24.100.",
+        "1.580.000 / 24.100 ≈ 65,6.",
+        "Circa 66 abitanti per km²."
+      ],
+      "prova": {
+        "domanda": "La Basilicata ha circa 540.000 abitanti su circa 10.100 km². Densità (arrotonda)?",
+        "opzioni": [
+          "5 ab/km²",
+          "530 ab/km²",
+          "190 ab/km²",
+          "53 ab/km²"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "540.000 / 10.100 ≈ 53,5, cioè circa 53-54 ab/km²."
+      },
+      "perche": "La popolazione assoluta confonde: una regione grande può avere pochi abitanti per km². La densità dice quanto è affollato il territorio.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le regioni si raggruppano in cinque <b>macroaree</b> (ripartizioni ISTAT): <b>Nord-Ovest</b> (Valle d'Aosta, Piemonte, Liguria, Lombardia), <b>Nord-Est</b> (Trentino-Alto Adige, Veneto, Friuli Venezia Giulia, Emilia-Romagna), <b>Centro</b> (Toscana, Umbria, Marche, Lazio), <b>Sud</b> (Abruzzo, Molise, Campania, Puglia, Basilicata, Calabria) e <b>Isole</b> (Sicilia, Sardegna). Con i dati approssimati della nostra tabella: Nord-Ovest circa 26,9 % degli abitanti, Nord-Est 19,6 %, Centro 19,9 %, Sud 22,8 %, Isole 10,8 %. La somma fa 100 %. Sud e Isole insieme sono il cosiddetto <b>Mezzogiorno</b>: circa 33,6 % degli abitanti su circa 40,9 % del territorio.",
+      "spiegazioni_alternative": [
+        "Nord (2 gruppi), Centro, Sud, Isole = 5 ripartizioni.",
+        "Il Nord-Ovest è il più popoloso; le Isole sono le meno popolose."
+      ],
+      "esempio_svolto": [
+        "Quota del Mezzogiorno",
+        "Dati: Sud 22,8 %; Isole 10,8 %.",
+        "22,8 + 10,8 = 33,6.",
+        "Un italiano su tre circa vive nel Mezzogiorno."
+      ],
+      "prova": {
+        "domanda": "Quale regione appartiene al Centro?",
+        "opzioni": [
+          "Sardegna",
+          "Umbria",
+          "Abruzzo",
+          "Liguria"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il Centro comprende Toscana, Umbria, Marche e Lazio."
+      },
+      "perche": "Raggruppare serve a vedere differenze: le macroaree non hanno gli stessi redditi né le stesse opportunità, e confrontarle aiuta a capire dove servono più servizi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Cinque regioni hanno un'<b>autonomia speciale</b>, fissata da uno statuto: <b>Valle d'Aosta, Trentino-Alto Adige, Friuli Venezia Giulia, Sicilia e Sardegna</b>. Le ragioni sono diverse: minoranze linguistiche (francese, tedesco, sloveno), confini delicati, insularità. Hanno più poteri e trattengono una parte maggiore delle tasse. Con i dati della tabella, vi vive circa il <b>14,9 %</b> degli italiani su circa il <b>24,7 %</b> del territorio. Lo statuto della Sardegna è del 1948.",
+      "spiegazioni_alternative": [
+        "5 speciali: VdA, TAA, FVG, Sicilia, Sardegna. Le altre 15 sono ordinarie."
+      ],
+      "esempio_svolto": [
+        "Quota della popolazione",
+        "Dati: abitanti delle cinque regioni speciali circa 8.770.000; totale circa 59.000.000.",
+        "8.770.000 / 59.000.000 ≈ 0,1486.",
+        "Circa 14,9 %."
+      ],
+      "prova": {
+        "domanda": "Quante sono le regioni a statuto speciale?",
+        "opzioni": [
+          "10",
+          "5",
+          "3",
+          "7"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono cinque: Valle d'Aosta, Trentino-Alto Adige, Friuli Venezia Giulia, Sicilia e Sardegna."
+      },
+      "perche": "Alcune parti del Paese hanno condizioni particolari: lingue diverse, isole lontane, confini con Stati vicini. L'autonomia speciale è la risposta della Costituzione a queste differenze.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una popolazione cambia per due motivi: il <b>saldo naturale</b> (nati meno morti) e il <b>saldo migratorio</b> (chi arriva meno chi parte). Nel <b>2023</b> in Italia sono nati circa <b>380.000</b> bambini e sono morte circa <b>660.000</b> persone (ISTAT, arrotondati): il saldo naturale è circa <b>−280.000</b>. La <b>natalità</b> è circa il 6,5 per mille, la <b>mortalità</b> circa l'11,2 per mille. Senza immigrazione la popolazione italiana diminuirebbe. L'età media è circa 46 anni.",
+      "spiegazioni_alternative": [
+        "Saldo naturale = nati − morti. Saldo migratorio = immigrati − emigrati.",
+        "Per mille = ogni 1.000 abitanti."
+      ],
+      "esempio_svolto": [
+        "Natalità",
+        "Dati: circa 380.000 nati su circa 58.850.000 abitanti (2023).",
+        "Natalità = nati / abitanti × 1.000.",
+        "380.000 / 58.850.000 × 1.000 ≈ 6,46.",
+        "Circa 6,5 per mille."
+      ],
+      "prova": {
+        "domanda": "Nati: 380.000; morti: 660.000. Quanto vale il saldo naturale?",
+        "opzioni": [
+          "−280.000",
+          "+280.000",
+          "1.040.000",
+          "−1.040.000"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "380.000 − 660.000 = −280.000: i morti sono più dei nati."
+      },
+      "perche": "Una popolazione che invecchia ha più pensionati e meno lavoratori. Questo cambia scuola, sanità e lavoro per decenni.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quante sono le regioni italiane?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.1,
+      "suggerimento": "Fra regioni ordinarie e speciali.",
+      "spiegazione": "Sono venti, di cui cinque a statuto speciale."
+    },
+    {
+      "domanda": "La Sicilia ha circa 4.800.000 abitanti su circa 25.800 km². Densità (arrotonda)?",
+      "risposta_numerica": 186,
+      "tolleranza": 2,
+      "suggerimento": "4.800.000 / 25.800.",
+      "spiegazione": "4.800.000 / 25.800 ≈ 186 ab/km²."
+    },
+    {
+      "domanda": "Quale regione ha la densità più alta fra quelle studiate?",
+      "opzioni": [
+        "Valle d'Aosta",
+        "Lombardia",
+        "Sardegna",
+        "Basilicata"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Lombardia",
+      "spiegazione": "La Lombardia ha circa 418 ab/km²; Sardegna, Basilicata e Valle d'Aosta sono molto meno dense."
+    },
+    {
+      "domanda": "Il Nord-Ovest è il 26,9 % e il Nord-Est il 19,6 % degli abitanti. Quale percentuale ha il Nord intero?",
+      "risposta_numerica": 46.5,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma le due quote.",
+      "spiegazione": "26,9 + 19,6 = 46,5 %."
+    },
+    {
+      "domanda": "Quale NON è una regione a statuto speciale?",
+      "opzioni": [
+        "Toscana",
+        "Sicilia",
+        "Sardegna",
+        "Valle d'Aosta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Toscana",
+      "spiegazione": "La Toscana è una regione ordinaria."
+    },
+    {
+      "domanda": "Nel 2023 in Italia: circa 380.000 nati e 660.000 morti. Il saldo naturale è…",
+      "risposta_numerica": -280000,
+      "tolleranza": 1000,
+      "suggerimento": "Nati meno morti.",
+      "spiegazione": "380.000 − 660.000 = −280.000."
+    },
+    {
+      "domanda": "Se il saldo naturale è negativo ma la popolazione non cala, perché?",
+      "opzioni": [
+        "Il saldo migratorio compensa",
+        "Nascono molti più bambini",
+        "Muoiono molte meno persone",
+        "Il territorio si sta ampliando"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il saldo migratorio compensa",
+      "spiegazione": "Gli immigrati in più dei emigrati possono compensare la perdita."
+    },
+    {
+      "domanda": "Quale macroarea comprende Sicilia e Sardegna?",
+      "opzioni": [
+        "Nord-Est",
+        "Isole",
+        "Sud",
+        "Centro"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Isole",
+      "spiegazione": "Per l'ISTAT le due isole formano la ripartizione «Isole»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ge-05-a",
+      "type": "ordina",
+      "lez": "Z2ge05",
+      "liv": "base",
+      "titolo": "Regioni per densità",
+      "q": "Ordina dalla densità più alta alla più bassa (valori approssimati, circa 2022).",
+      "items": [
+        "Lombardia (circa 418 ab/km²)",
+        "Lazio (circa 332 ab/km²)",
+        "Sicilia (circa 186 ab/km²)",
+        "Sardegna (circa 66 ab/km²)",
+        "Valle d’Aosta (circa 36 ab/km²)"
+      ],
+      "nota": "Dati arrotondati: popolazione e superficie sono approssimate."
+    },
+    {
+      "id": "esz2ge-05-c",
+      "type": "completa",
+      "lez": "Z2ge05",
+      "liv": "base",
+      "titolo": "Regioni e macroaree",
+      "q": "Completa.",
+      "righe": [
+        "Le regioni italiane sono {{n:20}}.",
+        "Il capoluogo della Sardegna è {{t:Cagliari}}.",
+        "Sicilia e Sardegna formano la macroarea delle {{t:Isole}}.",
+        "Le regioni a statuto speciale sono {{n:5}}.",
+        "Il Molise si è staccato dall’{{t:Abruzzo}} nel 1963."
+      ]
+    },
+    {
+      "id": "esz2ge-05-p",
+      "type": "problema",
+      "lez": "Z2ge05",
+      "liv": "medio",
+      "titolo": "Densità e quote",
+      "q": "Usa i dati approssimati (circa 2022).",
+      "min": 7,
+      "dati": [
+        "Piemonte: circa 4.250.000 abitanti; circa 25.400 km²",
+        "Lombardia: circa 9.980.000 abitanti",
+        "Italia (somma delle regioni nella tabella): circa 59.000.000 abitanti",
+        "Valle d’Aosta: circa 36 ab/km²; Lombardia circa 418 ab/km²"
+      ],
+      "parti": [
+        {
+          "q": "Densità del Piemonte (ab/km², intero).",
+          "sol": {
+            "v": 167,
+            "tol": 1
+          },
+          "hint": [
+            "4.250.000 / 25.400."
+          ],
+          "svolto": [
+            "4.250.000 / 25.400 ≈ 167,3."
+          ]
+        },
+        {
+          "q": "Quota della Lombardia sulla popolazione italiana (%, un decimale).",
+          "sol": {
+            "v": 16.9,
+            "tol": 0.1
+          },
+          "hint": [
+            "9.980.000 / 59.000.000 × 100."
+          ],
+          "svolto": [
+            "9.980.000 / 59.000.000 ≈ 0,1692, cioè 16,9 %."
+          ]
+        },
+        {
+          "q": "Quante volte la Lombardia è più densa della Valle d’Aosta (un decimale)?",
+          "sol": {
+            "v": 11.6,
+            "tol": 0.3
+          },
+          "hint": [
+            "418 / 36."
+          ],
+          "svolto": [
+            "418 / 36 ≈ 11,6."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ge-05-q",
+      "type": "problema",
+      "lez": "Z2ge05",
+      "liv": "verifica",
+      "titolo": "Saldo naturale e migratorio",
+      "q": "Usa i dati ISTAT 2023 (arrotondati).",
+      "min": 8,
+      "dati": [
+        "Nati: circa 380.000; morti: circa 660.000",
+        "Popolazione: circa 58.850.000",
+        "Saldo migratorio con l’estero: circa +270.000 (dato didattico)"
+      ],
+      "parti": [
+        {
+          "q": "Saldo naturale.",
+          "sol": {
+            "v": -280000,
+            "tol": 1000
+          },
+          "hint": [
+            "Nati meno morti."
+          ],
+          "errs": [
+            {
+              "v": 280000,
+              "msg": "Il segno è sbagliato: i morti sono più dei nati."
+            }
+          ],
+          "svolto": [
+            "380.000 − 660.000 = −280.000."
+          ]
+        },
+        {
+          "q": "Natalità (per mille, due decimali).",
+          "sol": {
+            "v": 6.46,
+            "tol": 0.05
+          },
+          "hint": [
+            "380.000 / 58.850.000 × 1.000."
+          ],
+          "svolto": [
+            "380.000 / 58.850.000 × 1.000 ≈ 6,46 per mille."
+          ]
+        },
+        {
+          "q": "Variazione totale della popolazione (nati − morti + saldo migratorio).",
+          "sol": {
+            "v": -10000,
+            "tol": 1000
+          },
+          "hint": [
+            "Somma il saldo naturale e quello migratorio."
+          ],
+          "svolto": [
+            "−280.000 + 270.000 = −10.000."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa mostra il risultato?",
+          "o": [
+            "L’immigrazione compensa il calo naturale",
+            "La popolazione sale molto in fretta ogni anno",
+            "Il saldo naturale è ormai positivo",
+            "Il saldo migratorio non ha effetti"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2ge-05-ap",
+      "type": "aperta",
+      "lez": "Z2ge05",
+      "liv": "medio",
+      "titolo": "Perché la densità",
+      "q": "Perché, per confrontare due regioni, si usa la densità e non il numero di abitanti?",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa è la densità?",
+        "Che problema crea confrontare regioni di superficie diversa?"
+      ],
+      "modello": "La densità è il numero di abitanti diviso per la superficie, cioè gli abitanti per chilometro quadrato. Si usa perché le regioni hanno dimensioni molto diverse: una regione grande può avere molti abitanti ma essere poco affollata. Con la densità si confronta quanto è affollato il territorio, a parità di superficie.",
+      "concetti": [
+        {
+          "k": "den",
+          "nome": "Densità = abitanti / superficie",
+          "sin": [
+            "abitanti diviso",
+            "abitanti per km",
+            "abitanti per chilometro",
+            "abitanti / superficie",
+            "abitanti/superficie"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sup",
+          "nome": "Superfici diverse",
+          "sin": [
+            "dimensioni diverse",
+            "superficie diversa",
+            "superfici diverse",
+            "grande",
+            "più grande"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "aff",
+          "nome": "Quanto è affollato il territorio",
+          "sin": [
+            "affollat",
+            "popolato",
+            "concentrazione"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "con",
+          "nome": "Confronto",
+          "sin": [
+            "confronto",
+            "confrontare",
+            "confronta"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

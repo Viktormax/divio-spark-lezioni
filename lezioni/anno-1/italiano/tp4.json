@@ -1,0 +1,142 @@
+{
+  "id": "tp4",
+  "titolo": "Forme e temi della poesia",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Una poesia di quattordici versi e un haiku di tre righe non seguono le stesse regole. Riconoscere la forma è il primo passo per capire che cosa vuole fare un testo.",
+    "goals": [
+      "Riconoscere sonetto, haiku e verso libero",
+      "Distinguere i principali temi poetici",
+      "Leggere una poesia partendo da forma e tema",
+      "Collegare poesia e storia letteraria"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>sonetto</b> ha <b>14 versi</b> (endecasillabi) divisi in due <b>quartine</b> e due <b>terzine</b>. Nasce alla corte di Federico II, nella Scuola siciliana (Giacomo da Lentini, XIII secolo), e viene portato alla perfezione da Petrarca. Schema tipico: ABAB ABAB nelle quartine, CDC DCD (o CDE CDE) nelle terzine. In genere le quartine presentano la situazione e le terzine ne traggono la conclusione. L'<b>haiku</b> è una forma giapponese di <b>tre versi</b> (5-7-5 unità sonore, in italiano adattate) che fissa un attimo di natura in poche immagini, senza spiegazioni. Il <b>verso libero</b>, diffuso nel Novecento, non ha schema fisso di rime né di sillabe: poeti come Ungaretti usano versi brevissimi, a volte di una sola parola.",
+      "spiegazioni_alternative": [
+        "Sonetto = 4 + 4 + 3 + 3 = 14 versi.",
+        "Haiku = 3 versi, un'immagine di natura. Verso libero = niente schema."
+      ],
+      "esempio_svolto": [
+        "Contare i versi del sonetto",
+        "2 quartine × 4 versi + 2 terzine × 3 versi = 8 + 6 = <b>14 versi</b>."
+      ],
+      "prova": {
+        "domanda": "Un sonetto è composto da…",
+        "opzioni": [
+          "due quartine e due terzine",
+          "tre quartine e una coppia",
+          "quattordici strofe",
+          "tre versi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 + 4 + 3 + 3 = 14."
+      },
+      "perche": "La forma è parte del significato. Il sonetto, con la sua struttura \"tesi e svolta\", si presta al ragionamento; l'haiku, a cogliere un istante; il verso libero, alla voce del poeta moderno."
+    },
+    {
+      "testo": "Le poesie parlano da sempre di pochi grandi <b>temi</b>. L'<b>amore</b> (lirica amorosa, da Petrarca in poi). La <b>natura</b> (paesaggi, stagioni, spesso specchio dell'animo). Il <b>tempo</b> e la <b>morte</b> (la brevità della vita, il ricordo). La <b>patria</b> e la <b>storia</b> (poesia civile, guerra e libertà). Il <b>dolore</b> e la <b>solitudine</b>, tipici del Novecento. La <b>vita quotidiana</b> (le piccole cose). Lo stesso tema cambia con l'epoca: l'amore in Petrarca è idealizzato e tormentato, in un poeta moderno può essere un gesto semplice. Per riconoscere il tema, guarda le parole ripetute, le immagini dominanti, il titolo.",
+      "spiegazioni_alternative": [
+        "Tema = di che cosa parla in profondità. Argomento = che cosa racconta in superficie.",
+        "Una poesia sul tramonto può avere come tema il tempo che passa."
+      ],
+      "esempio_svolto": [
+        "Dal paesaggio al tema",
+        "Argomento: una sera d'autunno, foglie che cadono. Tema possibile: il passare del tempo e la fine di qualcosa."
+      ],
+      "prova": {
+        "domanda": "Una poesia sulle foglie che cadono può avere come tema…",
+        "opzioni": [
+          "il passare del tempo",
+          "la geometria",
+          "la fotosintesi soltanto",
+          "la rima baciata"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'immagine naturale rimanda a un significato più profondo."
+      },
+      "perche": "Capire il tema aiuta a leggere anche i versi più difficili: sapendo di che cosa parla, le figure retoriche diventano strumenti e non indovinelli."
+    },
+    {
+      "testo": "<b>Metodo di lettura in cinque passi</b>. 1) Leggi ad alta voce, due volte. 2) Guarda la <b>forma</b>: quanti versi, che metro, che schema di rime. 3) Individua il <b>tema</b> e chi parla. 4) Cerca le <b>figure</b> (metafore, similitudini, anafore, enjambement) e chiediti perché il poeta le ha scelte. 5) Scrivi la <b>parafrasi</b> (in prosa, parola per parola nel senso) e poi un breve <b>commento</b> in cui collega forma, tema e figure. Collega infine il testo al suo <b>contesto</b>: epoca, autore, genere. Il commento non è un riassunto: spiega come il testo dice ciò che dice.",
+      "spiegazioni_alternative": [
+        "Ordine: ascolto → forma → tema → figure → parafrasi e commento."
+      ],
+      "esempio_svolto": [
+        "Commento breve",
+        "\"L'uso dell'enjambement rallenta la lettura e mette in rilievo la parola in fine verso, sottolineando il senso di attesa.\""
+      ],
+      "prova": {
+        "domanda": "Il commento a una poesia deve…",
+        "opzioni": [
+          "spiegare come forma, tema e figure producono il significato",
+          "ripetere i versi con altre parole",
+          "elencare solo le rime",
+          "contare le parole"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non è un riassunto né un elenco."
+      },
+      "perche": "Il significato di una poesia non sta solo in ciò che dice, ma in come lo dice. La forma, il suono e le pause fanno parte del messaggio e l'analisi serve a vederli."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale forma ha tre versi e fissa un'immagine di natura?",
+      "opzioni": [
+        "Haiku",
+        "Sonetto",
+        "Ballata",
+        "Poema epico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Haiku",
+      "spiegazione": "Forma giapponese di tre versi."
+    },
+    {
+      "domanda": "Il verso libero…",
+      "opzioni": [
+        "non segue schemi fissi di rime e sillabe",
+        "ha sempre 11 sillabe per ogni verso",
+        "rima sempre in schema AABB, a coppie",
+        "è tipico solo della poesia medievale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non segue schemi fissi di rime e sillabe",
+      "spiegazione": "Si diffonde nel Novecento."
+    },
+    {
+      "domanda": "Dove nasce il sonetto?",
+      "opzioni": [
+        "Alla corte di Federico II (Scuola siciliana)",
+        "Nell'antica Grecia, nei cori della tragedia",
+        "In Giappone, alla corte degli shogun",
+        "Nel Novecento, con i poeti ermetici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Alla corte di Federico II (Scuola siciliana)",
+      "spiegazione": "Giacomo da Lentini, XIII secolo."
+    },
+    {
+      "domanda": "Qual è il primo passo del metodo di lettura?",
+      "opzioni": [
+        "Leggere ad alta voce",
+        "Scrivere il commento",
+        "Fare la parafrasi",
+        "Cercare le rime"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Leggere ad alta voce",
+      "spiegazione": "Si parte dall'ascolto."
+    },
+    {
+      "domanda": "Quanti versi hanno in tutto tre quartine e una terzina?",
+      "risposta_numerica": 15,
+      "tolleranza": 0,
+      "suggerimento": "3·4 + 3.",
+      "spiegazione": "12 + 3 = 15."
+    }
+  ]
+}

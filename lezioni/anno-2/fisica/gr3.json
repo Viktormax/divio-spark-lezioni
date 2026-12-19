@@ -1,0 +1,131 @@
+{
+  "id": "gr3",
+  "titolo": "Energia potenziale gravitazionale e velocità di fuga",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Per lasciare la Terra senza ritorno non basta \"spingere forte\": bisogna avere una certa energia. E questa energia dipende da quanto \"in profondità\" nel campo gravitazionale si parte.",
+    "goals": [
+      "Scrivere U = −G·M·m/r",
+      "Capire il significato del segno meno",
+      "Calcolare la velocità di fuga",
+      "Collegare energia e tipo di orbita"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Lontano dalla Terra <b>mgh</b> non vale più (g cambia con la distanza). L'<b>energia potenziale gravitazionale</b> corretta, con zero all'infinito, è <b>U = −G·M·m/r</b>. È <b>negativa</b> perché per portare il corpo all'infinito (dove U = 0) bisogna <b>fornire</b> energia: più si è vicini alla massa, più U è bassa (più negativa). Vicino alla superficie la differenza U(h) − U(0) ≈ m·g·h: le due formule coincidono.",
+      "spiegazioni_alternative": [
+        "Pensa a una buca: più sei in fondo, più energia serve per uscirne. U = −GMm/r è la profondità della \"buca\" gravitazionale."
+      ],
+      "esempio_svolto": [
+        "U di un satellite di 500 kg a r = 7×10⁶ m (GM = 4×10¹⁴)",
+        "U = −4×10¹⁴·500/7×10⁶ ≈ <b>−2,9×10¹⁰ J</b>"
+      ],
+      "prova": {
+        "domanda": "Quando r → ∞, U vale…",
+        "opzioni": [
+          "0",
+          "−∞",
+          "+∞",
+          "mgh"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Convenzione."
+      },
+      "perche": "Il segno meno non è un capriccio: è conseguenza del fatto che la forza è attrattiva e che si sceglie lo zero all'infinito. Dice che un corpo legato (in orbita) ha energia totale negativa."
+    },
+    {
+      "testo": "<b>Velocità di fuga</b>: la velocità minima da dare a un corpo perché lasci il campo gravitazionale senza tornare. Si impone E_tot = 0 (arrivare all'infinito con v = 0): <b>½·m·v² − G·M·m/R = 0 → v_f = √(2·G·M/R)</b>. Per la Terra ≈ <b>11,2 km/s</b>; per la Luna 2,4 km/s; per il Sole 618 km/s. Non dipende dalla massa del corpo né dalla direzione di lancio (senza aria).",
+      "spiegazioni_alternative": [
+        "v_fuga = √2 · v_orbitale circolare (alla stessa distanza). Questa relazione è comoda da ricordare.",
+        "Perché i razzi non partono dritti a 11 km/s: accelerano gradualmente, ma serve comunque quell'energia."
+      ],
+      "esempio_svolto": [
+        "Luna: M = 7,35×10²² kg, R = 1,74×10⁶ m",
+        "v_f = √(2·6,67×10⁻¹¹·7,35×10²²/1,74×10⁶) ≈ <b>2,37 km/s</b>"
+      ],
+      "prova": {
+        "domanda": "La velocità di fuga dipende dalla massa del corpo lanciato?",
+        "opzioni": [
+          "No",
+          "Sì, cresce",
+          "Sì, decresce",
+          "Solo sulla Terra"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si semplifica."
+      },
+      "perche": "Se l'energia totale è ≥ 0 il corpo non è legato: sfugge. Per un buco nero la velocità di fuga supera c: nemmeno la luce esce."
+    },
+    {
+      "testo": "<b>Energia e tipo di orbita</b>. Per un'orbita circolare: Eₖ = GMm/(2r), U = −GMm/r, E_tot = <b>−GMm/(2r)</b> (negativa: corpo legato). E_tot &lt; 0 → orbita chiusa (ellisse, cerchio); E_tot = 0 → parabola (fuga al limite); E_tot &gt; 0 → iperbole (fuga con velocità residua). Per portare un satellite su un'orbita più alta serve fornire energia (ma poi va più lento!).",
+      "spiegazioni_alternative": [
+        "E = −Eₖ nell'orbita circolare: se conosci l'energia cinetica, conosci quella totale."
+      ],
+      "esempio_svolto": [
+        "Satellite 500 kg a r = 7×10⁶ m (GM = 4×10¹⁴)",
+        "E_tot = −4×10¹⁴·500/(2·7×10⁶) ≈ <b>−1,4×10¹⁰ J</b>"
+      ],
+      "prova": {
+        "domanda": "Un corpo con E_tot ≥ 0 nel campo gravitazionale…",
+        "opzioni": [
+          "sfugge all'infinito",
+          "orbita in ellisse",
+          "cade",
+          "resta fermo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non legato."
+      },
+      "perche": "Il paradosso: un satellite frenato dall'atmosfera \"scende\" e acquista velocità: perde energia totale, la potenziale diminuisce il doppio di quanto la cinetica aumenta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Terra, R = 6,4×10⁶ m, GM = 4×10¹⁴: v di fuga (km/s)",
+      "risposta_numerica": 11.2,
+      "tolleranza": 0.2,
+      "suggerimento": "√(2GM/R).",
+      "spiegazione": "11,2."
+    },
+    {
+      "domanda": "Orbita circolare: rapporto E_tot/Eₖ",
+      "risposta_numerica": -1,
+      "tolleranza": 0.05,
+      "suggerimento": "E = −Eₖ.",
+      "spiegazione": "−1."
+    },
+    {
+      "domanda": "U = −GMm/r: se r raddoppia, U (in modulo)…",
+      "opzioni": [
+        "si dimezza",
+        "raddoppia",
+        "quadruplica",
+        "resta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si dimezza",
+      "spiegazione": "∝ 1/r."
+    },
+    {
+      "domanda": "La velocità di fuga di un corpo di 1 kg e di uno di 100 kg dalla stessa Terra…",
+      "opzioni": [
+        "è la stessa",
+        "è 100 volte maggiore",
+        "è 100 volte minore",
+        "dipende dalla forma"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "è la stessa",
+      "spiegazione": "Non dipende da m."
+    },
+    {
+      "domanda": "v_fuga / v_orbitale (a pari r)",
+      "risposta_numerica": 1.414,
+      "tolleranza": 0.02,
+      "suggerimento": "√2.",
+      "spiegazione": "√2."
+    }
+  ]
+}

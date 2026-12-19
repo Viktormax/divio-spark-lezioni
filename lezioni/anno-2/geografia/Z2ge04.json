@@ -1,0 +1,327 @@
+{
+  "id": "Z2ge04",
+  "titolo": "L'Italia fisica: posizione, rilievi, pianure, fiumi e coste",
+  "anno": 2,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Su cento metri quadrati di territorio italiano, soltanto 23 sono pianura. Gli altri sono montagna o collina. Questo spiega perché le città sono dove sono, perché le strade fanno tante curve e perché i fiumi corrono in fretta.",
+    "goals": [
+      "Collocare l'Italia nel Mediterraneo e nominare i suoi confini",
+      "Calcolare superfici da percentuali (montagna, collina, pianura)",
+      "Distinguere fiumi alpini e appenninici",
+      "Confrontare le coste dell'Adriatico e del Tirreno"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>Italia</b> è una grande <b>penisola</b> al centro del Mediterraneo, a forma di stivale, con due isole maggiori: <b>Sicilia</b> (circa 25.800 km², la più grande del Mediterraneo) e <b>Sardegna</b> (circa 24.100 km²). Ha una superficie di circa <b>302.000 km²</b> e circa <b>7.500 km</b> di coste. Confina con <b>Francia, Svizzera, Austria e Slovenia</b>; dentro i suoi confini ci sono due piccoli Stati: San Marino e Vaticano. I mari che la bagnano sono Ligure, Tirreno, Ionio, Adriatico, e il Mare di Sardegna e il Canale di Sicilia.",
+      "spiegazioni_alternative": [
+        "Penisola = circondata dal mare su tre lati. Isola = circondata su tutti i lati.",
+        "Confini terrestri: Francia, Svizzera, Austria, Slovenia (4 Stati)."
+      ],
+      "esempio_svolto": [
+        "Coste rispetto alla superficie",
+        "Dati: circa 7.500 km di coste e circa 302.000 km² di superficie.",
+        "Rapporto = 7.500 / 302.000 ≈ 0,025 km di costa per km².",
+        "Cioè circa 25 m di costa per ogni km² di territorio."
+      ],
+      "prova": {
+        "domanda": "Quale Stato NON confina con l'Italia?",
+        "opzioni": [
+          "Austria",
+          "Slovenia",
+          "Germania",
+          "Francia"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'Italia confina con Francia, Svizzera, Austria e Slovenia, non con la Germania."
+      },
+      "perche": "La posizione al centro del Mediterraneo ha fatto dell'Italia, per secoli, un luogo di scambi e incontri. Le tante coste spiegano anche perché il mare sia così presente nell'economia e nella storia.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il territorio italiano è per circa il <b>35,2 %</b> montagna, il <b>41,6 %</b> collina e il <b>23,2 %</b> pianura (dati ISTAT arrotondati). Si capisce subito: tre quarti dell'Italia non sono piani. La <b>montagna</b> comprende Alpi e Appennini. La <b>collina</b> è tipica della Toscana, delle Langhe e delle Marche. La <b>pianura</b> più grande è la <b>Pianura Padana</b>; altre pianure sono il Tavoliere delle Puglie, il Campidano in Sardegna e la Piana del Sele. Le soglie fra montagna, collina e pianura sono convenzionali.",
+      "spiegazioni_alternative": [
+        "Tre fasce: 35 % montagna, 42 % collina, 23 % pianura. Somma 100 %.",
+        "La Pianura Padana è la più grande, ma è una sola pianura su tante."
+      ],
+      "esempio_svolto": [
+        "Superficie di pianura",
+        "Dati: pianura 23,2 % di 302.000 km².",
+        "Calcolo: 302.000 × 0,232 = 70.064.",
+        "Arrotondo: circa 70.000 km² di pianura.",
+        "Controllo: 35,2 + 41,6 + 23,2 = 100."
+      ],
+      "prova": {
+        "domanda": "La montagna è il 35,2 % di 302.000 km². Quanti km² circa?",
+        "opzioni": [
+          "35.200 km²",
+          "106.000 km²",
+          "70.000 km²",
+          "126.000 km²"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "302.000 × 0,352 ≈ 106.300 km², cioè circa 106.000."
+      },
+      "perche": "Poca pianura vuol dire poco spazio facile da coltivare e da costruire. Molte città e fabbriche si concentrano nelle pianure, spesso lungo i grandi fiumi.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>fiumi italiani</b> sono di due tipi. I fiumi <b>alpini</b> (Po, Adige) hanno acqua tutto l'anno, perché sono alimentati da neve e ghiacciai; hanno le piene in primavera e in estate. I fiumi <b>appenninici</b> (Tevere, Arno) sono più brevi e hanno regime più irregolare: piene in autunno e primavera, magre in estate. Il <b>Po</b> (circa 652 km) è il più lungo e il più importante: attraversa la Pianura Padana e sfocia nell'Adriatico con un delta. In Sardegna il più lungo è il Tirso (circa 150 km).",
+      "spiegazioni_alternative": [
+        "Alpino = neve = più regolare. Appenninico = pioggia = più irregolare.",
+        "Po: il più lungo. Sfocia nell'Adriatico con un delta."
+      ],
+      "esempio_svolto": [
+        "Confronto di lunghezze",
+        "Dati: Po 652 km, Adige circa 410 km, Tevere circa 405 km.",
+        "Il Po supera l'Adige di 652 − 410 = 242 km.",
+        "Il Po è lungo circa 1,6 volte l'Adige (652 / 410 ≈ 1,59)."
+      ],
+      "prova": {
+        "domanda": "Un fiume ha piene in autunno e in primavera e quasi si secca in estate. Che regime ha?",
+        "opzioni": [
+          "Di tipo equatoriale",
+          "Di tipo alpino",
+          "Di tipo appenninico",
+          "Di tipo glaciale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Un regime irregolare, con magre estive, è tipico dei fiumi appenninici."
+      },
+      "perche": "Un fiume irregolare è più difficile da gestire: quando piove molto la piena è improvvisa, in estate può quasi sparire. Per questo servono argini, dighe e invasi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le <b>coste</b> italiane sono molto diverse. Sul <b>Tirreno</b> le coste sono in gran parte alte e rocciose, con un mare che diventa profondo in fretta (oltre 3.000 m). Sull'<b>Adriatico</b> sono in gran parte basse e sabbiose, con un mare poco profondo nella parte settentrionale. Le <b>lagune</b> (Venezia) e i <b>delta</b> (Po) sono tipici dell'Alto Adriatico. Le isole più note sono Eolie, Egadi, arcipelago toscano, Tremiti.",
+      "spiegazioni_alternative": [
+        "Adriatico: costa bassa, sabbia, lagune.",
+        "Tirreno: costa alta, rocce, mare profondo."
+      ],
+      "prova": {
+        "domanda": "Quale costa è tipica dell'Adriatico settentrionale?",
+        "opzioni": [
+          "Bassa e sabbiosa, con lagune",
+          "Alta e rocciosa con fiordi",
+          "Con ghiacciai che arrivano al mare",
+          "Quasi senza spiagge"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nell'Alto Adriatico i fiumi portano sedimenti e il fondale è poco profondo: coste basse, lagune e delta."
+      },
+      "perche": "Un mare poco profondo (Adriatico del nord) si riempie in fretta di sedimenti portati dai fiumi: così nascono lagune, delta e spiagge. Una costa alta e frastagliata è invece scolpita dalle onde.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le <b>isole maggiori</b> hanno storie geologiche diverse. La <b>Sardegna</b> è antica: rocce granitiche e scisti, rilievi bassi (Gennargentu, Punta La Marmora 1.834 m), pochi fiumi, molte coste. La <b>Sicilia</b> è più giovane e movimentata: l'Etna (circa 3.300 m, l'altezza varia a ogni eruzione), montagne a nord (Madonie) e colline all'interno. Tutte e due hanno un clima mediterraneo e sono lontane dalle Alpi: per questo le loro risorse idriche sono più fragili.",
+      "approfondimento": "La Sardegna, nella carta della pericolosità sismica, è fra le aree più tranquille d'Italia. Questo non vuol dire che sia priva di rischi: alluvioni, incendi e siccità sono problemi reali. Errore tipico: confondere «bassa quota» con «poco pericolo».",
+      "spiegazioni_alternative": [
+        "Sardegna: antica, bassa, pochi fiumi. Sicilia: giovane, vulcano, rilievi più mossi."
+      ],
+      "prova": {
+        "domanda": "Qual è il punto più alto della Sardegna?",
+        "opzioni": [
+          "Punta La Marmora, 1.834 m",
+          "Monte Bianco, 4.806 m",
+          "Etna, circa 3.300 m",
+          "Corno Grande, 2.912 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Punta La Marmora, nel Gennargentu, è la vetta più alta dell'isola."
+      },
+      "perche": "Una terra antica ha avuto più tempo per essere consumata dall'erosione: ecco perché in Sardegna le montagne sono basse. In Sicilia i movimenti della crosta sono ancora attivi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale percentuale del territorio italiano è pianura (dati arrotondati)?",
+      "opzioni": [
+        "Circa il 35 %",
+        "Circa il 70 %",
+        "Circa il 23 %",
+        "Circa il 50 %"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Circa il 23 %",
+      "spiegazione": "Pianura 23 %, collina 42 %, montagna 35 %."
+    },
+    {
+      "domanda": "La collina è il 41,6 % di 302.000 km². Quanti km² circa?",
+      "risposta_numerica": 125600,
+      "tolleranza": 1500,
+      "suggerimento": "302.000 × 0,416.",
+      "spiegazione": "302.000 × 0,416 ≈ 125.632 km²."
+    },
+    {
+      "domanda": "Il Po è lungo circa 652 km, il Tevere circa 405 km. Quanti km in più?",
+      "risposta_numerica": 247,
+      "tolleranza": 1,
+      "suggerimento": "Sottrai le lunghezze.",
+      "spiegazione": "652 − 405 = 247 km."
+    },
+    {
+      "domanda": "Quale fiume è alpino?",
+      "opzioni": [
+        "Il Tevere",
+        "Il Tirso",
+        "L'Adige",
+        "L'Arno"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L'Adige",
+      "spiegazione": "L'Adige nasce nelle Alpi ed è alimentato da neve e ghiacciai."
+    },
+    {
+      "domanda": "Un fiume ha il 70 % della portata annua concentrato in due stagioni di pioggia. Che regime ha probabilmente?",
+      "opzioni": [
+        "Di tipo appenninico",
+        "Di tipo glaciale",
+        "Di tipo equatoriale",
+        "Di tipo alpino"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Di tipo appenninico",
+      "spiegazione": "Una portata molto variabile con piogge autunnali e primaverili è tipica dei fiumi appenninici."
+    },
+    {
+      "domanda": "Quale è la caratteristica della costa adriatica settentrionale?",
+      "opzioni": [
+        "Senza porti naturali",
+        "Alta e rocciosa ovunque",
+        "Bassa e sabbiosa, con lagune",
+        "Con grandi fiordi profondi"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Bassa e sabbiosa, con lagune",
+      "spiegazione": "Il fondale è poco profondo e i fiumi portano sedimenti: lagune e delta."
+    },
+    {
+      "domanda": "Quanti Stati confinano via terra con l'Italia?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "Francia, Svizzera, Austria, ...",
+      "spiegazione": "Francia, Svizzera, Austria e Slovenia: quattro Stati."
+    },
+    {
+      "domanda": "Perché in Sardegna le montagne sono basse?",
+      "opzioni": [
+        "Perché le hanno costruite i Romani",
+        "Perché sono antiche e a lungo erose",
+        "Perché non c'è mai stata erosione",
+        "Perché sono vulcani ancora attivi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché sono antiche e a lungo erose",
+      "spiegazione": "Le rocce sarde sono molto antiche: l'erosione ha abbassato i rilievi."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ge-04-a",
+      "type": "ordina",
+      "lez": "Z2ge04",
+      "liv": "base",
+      "titolo": "Le vette per altezza",
+      "q": "Ordina dalla più alta alla più bassa.",
+      "items": [
+        "Monte Bianco (4.806 m)",
+        "Etna (circa 3.300 m)",
+        "Corno Grande (2.912 m)",
+        "Punta La Marmora (1.834 m)"
+      ],
+      "nota": "Il Monte Bianco è la più alta; Punta La Marmora, in Sardegna, la più bassa fra queste."
+    },
+    {
+      "id": "esz2ge-04-c",
+      "type": "completa",
+      "lez": "Z2ge04",
+      "liv": "medio",
+      "titolo": "Rilievi, fiumi e coste",
+      "q": "Completa.",
+      "righe": [
+        "Il fiume più lungo d’Italia è il {{t:Po}}.",
+        "L’Adige è un fiume {{s:*alpino|appenninico|torrentizio}}.",
+        "La costa dell’Adriatico settentrionale è {{s:*bassa e sabbiosa|alta e rocciosa|piena di fiordi}}.",
+        "L’Italia confina con Francia, Svizzera, Austria e {{t:Slovenia}}.",
+        "La pianura è circa il {{n:23~1}} % del territorio."
+      ]
+    },
+    {
+      "id": "esz2ge-04-p",
+      "type": "problema",
+      "lez": "Z2ge04",
+      "liv": "medio",
+      "titolo": "Quanto è grande la montagna",
+      "q": "Calcola le superfici (arrotonda all’intero).",
+      "min": 6,
+      "dati": [
+        "Superficie dell’Italia: circa 302.000 km²",
+        "Montagna 35,2 %, collina 41,6 %, pianura 23,2 % (ISTAT, arrotondati)"
+      ],
+      "parti": [
+        {
+          "q": "Superficie di montagna (km²).",
+          "sol": {
+            "v": 106304,
+            "u": "km²",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "302.000 × 0,352."
+          ],
+          "errs": [
+            {
+              "v": 35200,
+              "msg": "Hai preso 35,2 come se fosse una quantità: la percentuale va convertita in 0,352."
+            }
+          ],
+          "svolto": [
+            "302.000 × 0,352 = 106.304 km²."
+          ]
+        },
+        {
+          "q": "Superficie di collina (km²).",
+          "sol": {
+            "v": 125632,
+            "u": "km²",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "302.000 × 0,416."
+          ],
+          "svolto": [
+            "302.000 × 0,416 = 125.632 km²."
+          ]
+        },
+        {
+          "q": "Superficie di pianura (km²).",
+          "sol": {
+            "v": 70064,
+            "u": "km²",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "302.000 × 0,232."
+          ],
+          "svolto": [
+            "302.000 × 0,232 = 70.064 km²."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Qual è la somma delle tre percentuali?",
+          "o": [
+            "100 %",
+            "90 %",
+            "110 %",
+            "35,2 %"
+          ],
+          "a": 0,
+          "hint": [
+            "Sono tutte le parti del territorio."
+          ]
+        }
+      ]
+    }
+  ]
+}

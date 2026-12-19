@@ -1,0 +1,146 @@
+{
+  "id": "cb1",
+  "titolo": "Classificare i viventi: Linneo e la specie",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Sulla Terra vivono milioni di specie. Per parlarne senza confondersi, tra scienziati di ogni lingua, serve un sistema di nomi e di gruppi. Lo propose Linneo nel Settecento.",
+    "goals": [
+      "Spiegare perché si classifica",
+      "Usare la nomenclatura binomiale",
+      "Ordinare i taxa dal più ampio al più specifico",
+      "Definire la specie e i suoi limiti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Classificare significa ordinare i viventi in gruppi in base a caratteri comuni. La <b>sistematica</b> o <b>tassonomia</b> usa nomi internazionali, scritti in latino. Carlo Linneo introdusse la <b>nomenclatura binomiale</b> (applicata in modo sistematico nel 1753 alle piante, in <i>Species Plantarum</i>, e nel 1758 agli animali, nella 10ª edizione del <i>Systema Naturae</i>, la cui prima edizione è del 1735): ogni specie ha due nomi, il <b>genere</b> (maiuscola) e l'<b>epiteto specifico</b> (minuscola), scritti in corsivo. Esempi: <i>Homo sapiens</i> (essere umano), <i>Canis lupus</i> (lupo), <i>Quercus ilex</i> (leccio). Un nome comune cambia da luogo a luogo (il \"pettirosso\" non è lo stesso uccello in tutto il mondo); il nome scientifico è uno solo.",
+      "spiegazioni_alternative": [
+        "Genere + specie, in latino, in corsivo: <i>Genere specie</i>.",
+        "Il lupo e il cane sono dello stesso genere (<i>Canis</i>): cane = <i>Canis lupus familiaris</i>, una sottospecie del lupo."
+      ],
+      "esempio_svolto": [
+        "Scrivere il nome scientifico",
+        "Giusto: <i>Felis catus</i> (gatto). Sbagliato: felis Catus, o Felis Catus."
+      ],
+      "prova": {
+        "domanda": "Nel nome <i>Homo sapiens</i>, \"Homo\" indica…",
+        "opzioni": [
+          "il genere",
+          "la specie",
+          "la famiglia",
+          "l'ordine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il primo termine è il genere."
+      },
+      "perche": "In inglese \"robin\" è un uccello diverso dal pettirosso italiano, e molti nomi dialettali non sono comprensibili altrove. Un nome scientifico evita ambiguità."
+    },
+    {
+      "testo": "I viventi si raggruppano in <b>taxa</b> (singolare: taxon) sempre più ampi, come scatole dentro scatole: <b>specie → genere → famiglia → ordine → classe → phylum (tipo) → regno → dominio</b>. Esempio, il lupo: Eukarya, Animalia, Chordata, Mammalia, Carnivora, Canidae, <i>Canis</i>, <i>Canis lupus</i>. Al livello più alto, i <b>tre domini</b>: <b>Bacteria</b>, <b>Archaea</b> (procarioti) ed <b>Eukarya</b> (eucarioti: protisti, funghi, piante, animali). La classificazione moderna si basa sempre più sulle parentele evolutive, confermate dal DNA, non solo sull'aspetto.",
+      "spiegazioni_alternative": [
+        "Ogni livello contiene quelli sotto: una famiglia contiene più generi, un genere più specie."
+      ],
+      "esempio_svolto": [
+        "Dal gruppo più ampio al più piccolo",
+        "Animalia → Chordata → Mammalia → Carnivora → Canidae → <i>Canis</i> → <i>Canis lupus</i>."
+      ],
+      "prova": {
+        "domanda": "Quale taxon è più ampio, il genere o la famiglia?",
+        "opzioni": [
+          "la famiglia",
+          "il genere",
+          "la specie",
+          "sono uguali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una famiglia contiene più generi."
+      },
+      "perche": "Una buona classificazione riflette l'evoluzione: i gruppi di organismi più simili hanno un antenato comune più recente."
+    },
+    {
+      "testo": "Che cos'è una <b>specie</b>? Per il <b>concetto biologico</b>, è un insieme di individui che si possono incrociare tra loro generando <b>prole fertile</b> e che non lo fanno, in natura, con individui di altre specie. Il <b>mulo</b>, figlio di un asino e di una cavalla, è sterile: asino e cavallo sono specie diverse. I limiti: il concetto non funziona per i <b>fossili</b> (non possiamo provare l'incrocio), per gli organismi a <b>riproduzione asessuata</b> (batteri), e c'è qualche ibrido fertile tra specie vicine. Per questo si usano anche criteri morfologici e genetici. La specie è l'unico taxon con un significato biologico diretto; gli altri sono raggruppamenti per comodità e parentela.",
+      "spiegazioni_alternative": [
+        "Stessa specie = si incrociano e fanno figli che a loro volta possono avere figli."
+      ],
+      "esempio_svolto": [
+        "Perché il mulo è sterile e questo conta",
+        "Cavallo (64 cromosomi) × asino (62) → mulo (63): numero dispari, i cromosomi non si appaiano bene nella meiosi, quindi di norma è sterile."
+      ],
+      "prova": {
+        "domanda": "Il mulo è un incrocio tra asino e cavalla ed è sterile. Questo indica che asino e cavallo sono…",
+        "opzioni": [
+          "specie diverse",
+          "la stessa specie",
+          "due razze",
+          "due famiglie"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non generano prole fertile."
+      },
+      "perche": "I confini fra le specie non sono sempre netti, perché sono il risultato di un processo, l'evoluzione, che procede in modo graduale. La definizione serve a organizzare, non a dire una verità assoluta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Chi introdusse la nomenclatura binomiale?",
+      "opzioni": [
+        "Linneo",
+        "Darwin",
+        "Galileo",
+        "Mendel"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Linneo",
+      "spiegazione": "Carlo Linneo, nel Settecento."
+    },
+    {
+      "domanda": "Quale nome scientifico ha le maiuscole corrette?",
+      "opzioni": [
+        "Quercus ilex",
+        "quercus Ilex",
+        "Quercus Ilex",
+        "QUERCUS ILEX"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Quercus ilex",
+      "spiegazione": "Genere con la maiuscola, specie con la minuscola, in corsivo."
+    },
+    {
+      "domanda": "Quale ordine dei taxa va dal più ampio al più specifico?",
+      "opzioni": [
+        "Dominio, regno, phylum, classe, ordine, famiglia, genere, specie",
+        "Specie, genere, famiglia, ordine, classe, phylum, regno, dominio",
+        "Genere, specie, regno, classe, ordine, famiglia, phylum, dominio",
+        "Famiglia, dominio, specie, genere, phylum, regno, classe, ordine"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Dominio, regno, phylum, classe, ordine, famiglia, genere, specie",
+      "spiegazione": "Si parte dal gruppo più grande."
+    },
+    {
+      "domanda": "Quali sono i tre domini?",
+      "opzioni": [
+        "Bacteria, Archaea, Eukarya",
+        "Piante, animali, funghi",
+        "Procarioti, virus, protisti",
+        "Animalia, Plantae, Fungi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Bacteria, Archaea, Eukarya",
+      "spiegazione": "Piante, animali e funghi stanno tutti dentro Eukarya."
+    },
+    {
+      "domanda": "Perché il concetto biologico di specie non funziona per i batteri?",
+      "opzioni": [
+        "Si riproducono senza incrocio (asessuati)",
+        "Sono troppo grandi per incrociarsi",
+        "Non hanno DNA con cui riprodursi",
+        "Sono tutti uguali, senza variabilità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Si riproducono senza incrocio (asessuati)",
+      "spiegazione": "La definizione si basa sull'incrocio."
+    }
+  ]
+}

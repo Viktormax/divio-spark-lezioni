@@ -1,0 +1,178 @@
+{
+  "id": "pf3",
+  "titolo": "Pitagora, seno, coseno e tangente nei triangoli rettangoli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando in fisica scomponi una forza o una velocità lungo due assi, usi sempre lo stesso strumento: un triangolo rettangolo. Qui lo impari in versione \"da fisico\", senza aspettare la trigonometria.",
+    "goals": [
+      "Applicare il teorema di Pitagora",
+      "Definire seno, coseno e tangente",
+      "Scomporre un vettore nelle componenti",
+      "Usare la calcolatrice in gradi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Teorema di Pitagora</b>: in un triangolo rettangolo, <b>c² = a² + b²</b> (c ipotenusa, il lato opposto all'angolo retto). Serve per trovare un lato conoscendo gli altri due. Terne comuni: 3-4-5, 5-12-13, 8-15-17. In fisica: il modulo di un vettore con componenti x e y è <b>√(x² + y²)</b>; lo spostamento di 3 km a est e 4 km a nord è lungo 5 km.",
+      "spiegazioni_alternative": [
+        "Se cerchi l'ipotenusa, somma i quadrati e fai la radice. Se cerchi un cateto, sottrai.",
+        "L'ipotenusa è sempre il lato più lungo: se il tuo risultato è minore di un cateto, hai sbagliato."
+      ],
+      "esempio_svolto": [
+        "Cateti 6 e 8",
+        "c = √(36 + 64) = <b>10</b>",
+        "Ipotenusa 13, cateto 5: altro cateto = √(169 − 25) = <b>12</b>."
+      ],
+      "prova": {
+        "domanda": "Cateti 9 e 12: l'ipotenusa vale…",
+        "opzioni": [
+          "15",
+          "21",
+          "17",
+          "108"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(81 + 144) = 15."
+      },
+      "perche": "La somma delle aree dei quadrati sui cateti è uguale all'area del quadrato sull'ipotenusa: è un fatto geometrico, verificabile con tagli e ricomposizioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Seno, coseno, tangente</b> di un angolo acuto α in un triangolo rettangolo: <b>sin α = cateto opposto / ipotenusa</b>, <b>cos α = cateto adiacente / ipotenusa</b>, <b>tan α = cateto opposto / cateto adiacente</b>. Sono rapporti: dipendono solo dall'angolo, non dalla grandezza del triangolo. Valori da sapere: 30° → sin ½, cos √3/2 ≈ 0,87; 45° → √2/2 ≈ 0,71 entrambi; 60° → sin 0,87, cos ½. Muovi l'angolo e osserva i rapporti.",
+      "spiegazioni_alternative": [
+        "Mnemonico: SOH-CAH-TOA, cioè Sin = Opposto/Ipotenusa, Cos = Adiacente/Ipotenusa, Tan = Opposto/Adiacente.",
+        "Opposto e adiacente dipendono dall'angolo scelto: cambia angolo, si scambiano."
+      ],
+      "esempio_svolto": [
+        "Ipotenusa 10, α = 30°",
+        "cateto opposto = 10·sin30° = <b>5</b>; adiacente = 10·cos30° ≈ <b>8,66</b>",
+        "Controllo: 5² + 8,66² = 25 + 75 = 100 ✓"
+      ],
+      "prova": {
+        "domanda": "Ipotenusa 20, angolo 30°: il cateto opposto vale…",
+        "opzioni": [
+          "10",
+          "17,3",
+          "20",
+          "40"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "20·½."
+      },
+      "perche": "Triangoli rettangoli con lo stesso angolo sono simili: i lati sono in proporzione, quindi i rapporti sono uguali. Per questo basta una tabella (o la calcolatrice) per tutti i triangoli.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Scomporre un vettore</b>. Un vettore di modulo V con angolo α rispetto all'asse x ha componenti <b>Vₓ = V·cos α</b> e <b>V_y = V·sin α</b>. Viceversa, date le componenti: V = √(Vₓ² + V_y²) e tan α = V_y/Vₓ, quindi α = arctan(V_y/Vₓ) (tasto tan⁻¹). <b>La calcolatrice deve essere in gradi (DEG)</b>, non in radianti. Prova con il vettore.",
+      "spiegazioni_alternative": [
+        "Controllo: Vₓ e V_y devono essere minori di V, e Vₓ² + V_y² = V².",
+        "Se l'angolo è oltre 90° i segni cambiano (le componenti possono essere negative)."
+      ],
+      "esempio_svolto": [
+        "Forza 50 N a 40° sopra l'orizzontale",
+        "Fₓ = 50·cos40° ≈ <b>38,3 N</b>; F_y = 50·sin40° ≈ <b>32,1 N</b>",
+        "Controllo: √(38,3² + 32,1²) = 50 ✓"
+      ],
+      "prova": {
+        "domanda": "Componente orizzontale di un vettore di 10 a 60°:",
+        "opzioni": [
+          "5",
+          "8,66",
+          "10",
+          "6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10·cos60°."
+      },
+      "perche": "Le componenti sono le \"ombre\" del vettore sugli assi: la proiezione sull'asse x è il cateto adiacente (cos), quella sull'asse y il cateto opposto (sin).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Cateti 5 e 12: ipotenusa",
+      "risposta_numerica": 13,
+      "tolleranza": 0.05,
+      "suggerimento": "√169.",
+      "spiegazione": "13."
+    },
+    {
+      "domanda": "Ipotenusa 25, cateto 7: altro cateto",
+      "risposta_numerica": 24,
+      "tolleranza": 0.05,
+      "suggerimento": "√(625 − 49).",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "sin 30° · 40 =",
+      "risposta_numerica": 20,
+      "tolleranza": 0.1,
+      "suggerimento": "½·40.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Velocità 20 m/s a 60°: componente verticale (m/s)",
+      "risposta_numerica": 17.3,
+      "tolleranza": 0.1,
+      "suggerimento": "20·sin60°.",
+      "spiegazione": "17,3."
+    },
+    {
+      "domanda": "Componenti 6 e 8: modulo",
+      "risposta_numerica": 10,
+      "tolleranza": 0.05,
+      "suggerimento": "√100.",
+      "spiegazione": "10."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-pf3-a",
+      "type": "problema",
+      "lez": "pf3",
+      "liv": "medio",
+      "titolo": "La diagonale del quadrato",
+      "q": "La diagonale di un quadrato misura 10 cm.",
+      "dati": [
+        "d = 10 cm"
+      ],
+      "incognite": "lato e area",
+      "parti": [
+        {
+          "q": "Quanto misura il lato? Usa il teorema di Pitagora e approssima a due decimali.",
+          "sol": {
+            "v": 7.07,
+            "u": "cm",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "La diagonale divide il quadrato in due triangoli rettangoli isosceli: l² + l² = d²."
+          ],
+          "errs": [
+            {
+              "v": 5,
+              "msg": "5 cm sarebbe la metà della diagonale. Con Pitagora 2l² = 100, quindi l = √50."
+            }
+          ],
+          "svolto": [
+            "2l² = 100, l² = 50, l = √50 = 5√2 ≈ 7,07 cm."
+          ]
+        },
+        {
+          "q": "Calcola l’area.",
+          "sol": {
+            "v": 50,
+            "u": "cm^2"
+          },
+          "hint": [
+            "L’area è l², e l² lo hai già ottenuto."
+          ],
+          "svolto": [
+            "A = l² = 50 cm²."
+          ]
+        }
+      ]
+    }
+  ]
+}

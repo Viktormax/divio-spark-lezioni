@@ -1,0 +1,188 @@
+{
+  "id": "y3c8",
+  "titolo": "Concentrazione delle soluzioni: percentuali, ppm e miscele",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Dire \"acqua salata\" non basta: serve dire quanto sale. Concentrazioni diverse hanno usi diversi: la percentuale per i prodotti di uso quotidiano, i ppm per gli inquinanti, la molarità per la chimica. In questa lezione impari a esprimere e confrontare le prime.",
+    "goals": [
+      "Distinguere soluto, solvente e soluzione",
+      "Calcolare concentrazioni % m/m, % m/V, % V/V e ppm",
+      "Passare da una concentrazione all'altra con la densità",
+      "Risolvere problemi di miscele e diluizioni a percentuale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Soluto, solvente, soluzione</b>. Il <b>soluto</b> è il componente in minore quantità (o quello che si scioglie), il <b>solvente</b> quello in maggiore (acqua per le soluzioni acquose). La concentrazione misura quanto soluto è presente rispetto alla soluzione. Non si deve confondere con la massa di solvente: 10 g di sale in 90 g di acqua formano 100 g di soluzione, non 90. <b>% m/m = massa soluto / massa soluzione · 100</b> = 10/100 = <b>10%</b>.",
+      "esempio_svolto": [
+        "10 g di NaCl sono sciolti in 90 g di acqua. % m/m e massa di soluto in 250 g di quella soluzione.",
+        "Massa soluzione: 100 g → <b>10%</b>.",
+        "In 250 g: 0,10 · 250 = <b>25 g</b> di sale."
+      ],
+      "prova": {
+        "domanda": "Sciogliendo 20 g di zucchero in 180 g di acqua la concentrazione % m/m è…",
+        "opzioni": [
+          "10%",
+          "11%",
+          "9%",
+          "20%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "20/200 · 100 = 10: la massa totale è 200 g."
+      },
+      "perche": "La massa della soluzione include il soluto: è l'errore più comune dividere per la massa del solvente. Per volumi non si possono sommare: 50 mL di acqua e 50 mL di etanolo danno circa 96 mL di soluzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Altre percentuali</b>. <b>% m/V</b> = grammi di soluto in 100 mL di soluzione: la soluzione fisiologica è 0,9% m/V, cioè 9 g/L; 500 mL ne contengono 4,5 g. <b>% V/V</b> = mL di soluto in 100 mL di soluzione: un vino al 12% V/V contiene in 750 mL 90 mL di etanolo (circa 71 g con d = 0,789 g/mL). <b>ppm</b> (parti per milione) = mg di soluto per kg di soluzione; per soluzioni acquose diluite ≈ mg/L. Un'acqua con 0,5 mg/L di fluoruro ha 0,5 ppm.",
+      "esempio_svolto": [
+        "Una soluzione fisiologica 0,9% m/V. Quanto sale in 500 mL e in 2,0 L?",
+        "0,9 g ogni 100 mL: in 500 mL <b>4,5 g</b>.",
+        "In 2000 mL: <b>18 g</b>."
+      ],
+      "prova": {
+        "domanda": "Quanti mL di etanolo contiene una bottiglia da 750 mL al 12% V/V?",
+        "opzioni": [
+          "12 mL",
+          "90 mL",
+          "9 mL",
+          "120 mL"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "0,12 · 750 = 90."
+      },
+      "perche": "Il ppm è utile per sostanze presenti in tracce: 1 ppm = 1 mg per kg = 0,0001%. Il limite di legge per i nitrati in acqua potabile è 50 mg/L: 50 ppm."
+    },
+    {
+      "testo": "<b>Dalla % m/m alla % m/V</b>. Serve la densità. Una soluzione al 10% m/m ha d = 1,07 g/mL: 100 g di soluzione occupano 100/1,07 = 93,46 mL e contengono 10 g di soluto; in 100 mL ci sono 10/93,46 · 100 = <b>10,7 g</b>. Quindi: <b>% m/V = % m/m · d</b> (con d in g/mL). Se d = 1,00 le due percentuali coincidono (soluzioni molto diluite in acqua).",
+      "esempio_svolto": [
+        "Una soluzione al 10% m/m ha d = 1,07 g/mL. % m/V e g di soluto in 250 mL.",
+        "% m/V = 10 · 1,07 = <b>10,7 g/100 mL</b>.",
+        "In 250 mL: 10,7 · 2,5 = <b>26,8 g</b>."
+      ],
+      "prova": {
+        "domanda": "Una soluzione ha d = 1,20 g/mL e concentrazione 20% m/m. La % m/V è…",
+        "opzioni": [
+          "20 g/100 mL",
+          "16,7 g/100 mL",
+          "24 g/100 mL",
+          "30 g/100 mL"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "20 · 1,20 = 24."
+      },
+      "perche": "Le due percentuali coincidono solo in casi particolari: per soluzioni concentrate la differenza è sensibile. Gli acidi concentrati commerciali sono dati in % m/m con la densità: il solo volume non basta."
+    },
+    {
+      "testo": "<b>Miscele e diluizioni a percentuale</b>. Il soluto si conserva: massa totale di soluto = somma delle masse. Mescolando 200 g di soluzione al 5% e 300 g al 10%: soluto = 10 + 30 = 40 g in 500 g → <b>8,0%</b> (media pesata delle percentuali). Per diluire 200 g di soluzione al 10% fino al 4% si aggiunge acqua: il soluto (20 g) resta, la massa finale = 20/0,04 = 500 g, quindi acqua da aggiungere = <b>300 g</b>.",
+      "esempio_svolto": [
+        "200 g di soluzione al 5% e 300 g al 10% vengono mescolati. Concentrazione finale; poi quanta acqua serve per portarla al 4%?",
+        "Soluto: 0,05 · 200 + 0,10 · 300 = 10 + 30 = 40 g in 500 g: <b>8,0%</b>.",
+        "Al 4%: massa finale = 40/0,04 = 1000 g → aggiungi <b>500 g</b> di acqua."
+      ],
+      "prova": {
+        "domanda": "Aggiungendo acqua a una soluzione, la massa di soluto…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "raddoppia",
+          "resta uguale"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il soluto si conserva; cambia la massa di soluzione."
+      },
+      "perche": "La concentrazione di una miscela è una media pesata sulle masse delle soluzioni: più massa ha una soluzione, più influisce. Ogni problema di diluizione si risolve con la conservazione del soluto."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) dividere per la massa di solvente invece che di soluzione; (2) sommare volumi di liquidi diversi (non sempre additivi); (3) confondere % m/V e % m/m; (4) fare la media aritmetica delle percentuali di due soluzioni di massa diversa; (5) dire \"10 ppm\" senza specificare se in massa o in volume. Controllo: una concentrazione in % m/m è sempre tra 0 e 100; mescolando due soluzioni la concentrazione finale sta tra le due di partenza.",
+      "esempio_svolto": [
+        "Si mescolano 100 g al 20% e 100 g al 4%: media aritmetica o pesata? Risultato.",
+        "Masse uguali: media aritmetica (20 + 4)/2 = <b>12%</b> ✓.",
+        "Con 100 g al 20% e 300 g al 4% sarebbe (20 g + 12 g)/400 g = <b>8%</b>, non 12%."
+      ],
+      "prova": {
+        "domanda": "Mescolando soluzioni al 5% e al 10% la concentrazione finale può essere…",
+        "opzioni": [
+          "7%",
+          "4%",
+          "12%",
+          "15%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Deve stare tra 5% e 10%."
+      },
+      "perche": "Questi controlli intercettano gli errori più grossolani: se ottieni 12% mescolando soluzioni al 5% e al 10%, c'è sicuramente un errore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "10 g di NaCl in 90 g d'acqua: % m/m:",
+      "risposta_numerica": 10,
+      "tolleranza": 0.05,
+      "suggerimento": "La massa della soluzione è 100 g.",
+      "spiegazione": "10/100."
+    },
+    {
+      "domanda": "Soluzione fisiologica 0,9% m/V: g di sale in 500 mL:",
+      "risposta_numerica": 4.5,
+      "tolleranza": 0.01,
+      "suggerimento": "0,9 g ogni 100 mL.",
+      "spiegazione": "4,5."
+    },
+    {
+      "domanda": "Vino al 12% V/V: mL di etanolo in 750 mL:",
+      "risposta_numerica": 90,
+      "tolleranza": 0.1,
+      "suggerimento": "12% di 750 mL.",
+      "spiegazione": "0,12 · 750 = 90."
+    },
+    {
+      "domanda": "Acqua con 0,5 mg di fluoruro per litro: concentrazione in ppm:",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "Per acqua diluita 1 mg/L ≈ 1 ppm.",
+      "spiegazione": "0,5 ppm."
+    },
+    {
+      "domanda": "Una soluzione 10% m/m ha d = 1,07 g/mL. Concentrazione in g/100 mL:",
+      "risposta_numerica": 10.7,
+      "tolleranza": 0.05,
+      "suggerimento": "% m/V = % m/m · d.",
+      "spiegazione": "10 · 1,07 = 10,7."
+    },
+    {
+      "domanda": "200 g al 5% e 300 g al 10%: concentrazione % della miscela:",
+      "risposta_numerica": 8,
+      "tolleranza": 0.05,
+      "suggerimento": "Somma i grammi di soluto.",
+      "spiegazione": "40/500 = 8,0%."
+    },
+    {
+      "domanda": "Quanti g di acqua vanno aggiunti a 200 g di soluzione al 10% per portarla al 4%?",
+      "risposta_numerica": 300,
+      "tolleranza": 0.5,
+      "suggerimento": "20 g di soluto restano; la massa finale sarà 20/0,04.",
+      "spiegazione": "500 − 200 = 300."
+    },
+    {
+      "domanda": "Mescolando una soluzione all'8% con una al 20%, la concentrazione finale è…",
+      "opzioni": [
+        "tra 8% e 20%",
+        "oltre il 20%",
+        "sotto l'8%",
+        "sempre 14%"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tra 8% e 20%",
+      "spiegazione": "Media pesata: sta tra le due."
+    },
+    {
+      "domanda": "Quanti grammi di NaOH servono per preparare 250 g di soluzione al 4,0% m/m?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.05,
+      "suggerimento": "Massa × frazione.",
+      "spiegazione": "250 · 0,040 = 10."
+    }
+  ]
+}

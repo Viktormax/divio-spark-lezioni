@@ -1,0 +1,230 @@
+{
+  "id": "y3m9",
+  "titolo": "Misura, perimetri e aree: dal calcolo ai problemi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quanta vernice serve per una parete? Quanti metri di rete per un recinto? Misurare lunghezze e superfici è uno dei motivi per cui è nata la geometria. Qui consolidi le formule, impari a controllare le unità e a risolvere problemi in cui area e perimetro si combinano con equazioni e con il teorema di Pitagora.",
+    "goals": [
+      "Convertire unità di lunghezza e di superficie senza errori",
+      "Usare le formule delle aree e saperle giustificare con le scomposizioni",
+      "Calcolare aree di figure composte e per differenza",
+      "Risolvere problemi che combinano area, perimetro, equazioni e teorema di Pitagora"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Misurare</b> una grandezza vuol dire confrontarla con un'unità. Per le lunghezze l'unità è il metro (e i suoi multipli e sottomultipli); per le superfici è il <b>metro quadrato</b>, l'area di un quadrato di lato 1 m. Attenzione: 1 m = 100 cm ma <b>1 m² = 100 · 100 = 10 000 cm²</b>. In generale, se la lunghezza si converte con un fattore k, l'area si converte con k² (e il volume con k³). L'ettaro è 1 ha = 10 000 m² (un quadrato di 100 m di lato).",
+      "spiegazioni_alternative": [
+        "Disegna il quadrato di 1 m: ogni lato è 100 cm; ci stanno 100 × 100 = 10 000 quadratini da 1 cm²."
+      ],
+      "esempio_svolto": [
+        "Un pavimento è 4,5 m × 3,2 m. Calcola l'area in m², in cm² e il numero di piastrelle da 30 cm × 30 cm (senza scarti).",
+        "Area: 4,5 · 3,2 = <b>14,4 m²</b>.",
+        "In cm²: 14,4 · 10 000 = <b>144 000 cm²</b>.",
+        "Area di una piastrella: 30 · 30 = 900 cm².",
+        "Piastrelle: 144 000 / 900 = <b>160</b>."
+      ],
+      "prova": {
+        "domanda": "Quanti centimetri quadrati sono 0,35 m²?",
+        "opzioni": [
+          "35",
+          "3500",
+          "350",
+          "35 000"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "1 m² = 10 000 cm², quindi 0,35 · 10 000 = 3500 cm²."
+      },
+      "perche": "Un quadrato di lato 1 m ha lato di 100 cm: si può dividere in 100 file da 100 quadratini da 1 cm di lato, in tutto 10 000. È l'errore di conversione più frequente nei compiti: convertire un'area \"come se fosse una lunghezza\".",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dalla scomposizione alle formule</b>. Il <b>rettangolo</b> ha area base · altezza. Un <b>parallelogramma</b> si trasforma in un rettangolo spostando un triangolo da un lato all'altro: stessa base, stessa altezza, stessa area (A = b·h). Un <b>triangolo</b> è metà di un parallelogramma: A = b·h/2. Il <b>trapezio</b> è metà di un parallelogramma di base B + b: A = (B + b)·h/2. Il <b>rombo</b> è metà del rettangolo che ha per lati le diagonali: A = d₁·d₂/2. Cambia figura e misure nella simulazione.",
+      "spiegazioni_alternative": [
+        "Il triangolo con base 8 e altezza 5 ha area 20: due copie dello stesso triangolo, una capovolta, formano un parallelogramma di area 40."
+      ],
+      "esempio_svolto": [
+        "Trapezio con B = 20, b = 8 e h = 6; poi il rombo con diagonali 30 e 16.",
+        "Trapezio: (20 + 8) · 6 / 2 = 28 · 3 = <b>84</b>.",
+        "Rombo: 30 · 16 / 2 = <b>240</b>.",
+        "Nel rombo le diagonali sono perpendicolari e si dividono a metà: il lato è l'ipotenusa di un triangolo rettangolo con cateti 15 e 8: √(225 + 64) = 17."
+      ],
+      "prova": {
+        "domanda": "Area di un triangolo con base 12 cm e altezza 7 cm:",
+        "opzioni": [
+          "84 cm²",
+          "19 cm²",
+          "24 cm²",
+          "42 cm²"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "12 · 7 / 2 = 42."
+      },
+      "perche": "Ricordare \"come si taglia e si ricompone\" è più sicuro che ricordare le formule: se dimentichi una formula puoi sempre ritrovarla. L'altezza è sempre perpendicolare alla base: non va confusa con il lato obliquo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Triangolo di cui conosci i tre lati</b>: formula di <b>Erone</b>. Con il semiperimetro p = (a + b + c)/2: <b>A = √(p·(p − a)·(p − b)·(p − c))</b>. Per il triangolo 13, 14, 15: p = 21, A = √(21 · 8 · 7 · 6) = √7056 = <b>84</b>. Da A si ricava l'altezza sul lato b: h = 2A/b = 2 · 84/14 = 12. In un triangolo rettangolo l'area si calcola in due modi, <b>cateto·cateto/2</b> e <b>ipotenusa·altezza/2</b>: nel 3-4-5 l'altezza sull'ipotenusa è 3·4/5 = 2,4.",
+      "approfondimento": "La formula di Erone vale per qualsiasi triangolo. Se i lati non rispettano la disuguaglianza triangolare il radicando risulta negativo: la formula \"si accorge\" che il triangolo non esiste.",
+      "esempio_svolto": [
+        "Triangolo di lati 13, 14, 15: area, altezza sul lato 14 e altezza sul lato 15.",
+        "p = (13 + 14 + 15)/2 = 21. A = √(21·8·7·6) = √7056 = <b>84</b>.",
+        "Altezza sul lato 14: h = 2 · 84/14 = <b>12</b>.",
+        "Altezza sul lato 15: 2 · 84/15 = <b>11,2</b>."
+      ],
+      "prova": {
+        "domanda": "Altezza relativa all'ipotenusa in un triangolo rettangolo di cateti 6 e 8 (ipotenusa 10):",
+        "opzioni": [
+          "4",
+          "5",
+          "4,8",
+          "10"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "A = 6·8/2 = 24 = 10 · h/2 → h = 4,8."
+      },
+      "perche": "Il vantaggio di calcolare l'area in due modi è che dà un'equazione: area = ½ · cateto₁ · cateto₂ = ½ · ipotenusa · h, e da qui si ricava h senza usare la trigonometria. È un metodo che compare spesso nei problemi sui triangoli rettangoli."
+    },
+    {
+      "testo": "<b>Figure composte e per differenza</b>. Per una figura irregolare si scompone in rettangoli, triangoli e trapezi e si sommano le aree, oppure si calcola l'area del \"rettangolo grande\" e si <b>sottrae</b> ciò che manca. Esempio: un prato rettangolare 24 m × 15 m ha un vialetto largo 3 m lungo tutto il perimetro interno. Area totale 360 m². Parte interna a prato: (24 − 6) × (15 − 6) = 18 · 9 = 162 m² (il vialetto sottrae 3 m da ogni lato, in tutto 6 m per dimensione). Area del vialetto: 360 − 162 = <b>198 m²</b>.",
+      "spiegazioni_alternative": [
+        "Controlla il risultato con un altro metodo: il vialetto è formato da due fasce lunghe 24 m larghe 3 m (144 m²) e due fasce lunghe 15 − 6 = 9 m larghe 3 m (54 m²): 144 + 54 = 198 m² ✓."
+      ],
+      "esempio_svolto": [
+        "Un prato 24 m × 15 m ha un vialetto di larghezza 1,5 m lungo il perimetro interno. Area del vialetto?",
+        "Area totale: 24 · 15 = 360 m².",
+        "Dimensioni interne: 24 − 2·1,5 = 21 m e 15 − 2·1,5 = 12 m.",
+        "Area interna: 21 · 12 = 252 m².",
+        "Vialetto: 360 − 252 = <b>108 m²</b>."
+      ],
+      "prova": {
+        "domanda": "Se raddoppiano tutti i lati di un rettangolo, la sua area…",
+        "opzioni": [
+          "diventa 4 volte",
+          "raddoppia",
+          "diventa 3 volte",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Aree: fattore di scala al quadrato, 2² = 4."
+      },
+      "perche": "Il metodo per differenza è spesso più rapido: la cornice è tutto meno l'interno. L'errore tipico è sottrarre 3 invece di 6: la larghezza del vialetto va tolta da entrambi i lati opposti."
+    },
+    {
+      "testo": "<b>Problemi con Pitagora ed equazioni</b>. Un <b>trapezio isoscele</b> con basi 20 e 8 e lati obliqui 10: l'altezza taglia due triangoli rettangoli con cateto orizzontale (20 − 8)/2 = 6 e ipotenusa 10, quindi h = √(10² − 6²) = 8. Area (20 + 8) · 8/2 = <b>112</b>. Se l'incognita è una misura si imposta un'equazione: un rettangolo ha perimetro 54 cm e la base supera l'altezza di 5 cm. Detta h l'altezza: 2(h + h + 5) = 54 → 4h + 10 = 54 → h = 11, base 16, area 176 cm².",
+      "spiegazioni_alternative": [
+        "Se non vedi il triangolo rettangolo, traccia le altezze dagli estremi della base minore verso la base maggiore."
+      ],
+      "esempio_svolto": [
+        "Rombo con diagonali 30 e 16: lato, perimetro, area, altezza.",
+        "Metà diagonali 15 e 8 → lato √(15² + 8²) = √289 = <b>17</b>.",
+        "Perimetro 4 · 17 = <b>68</b>. Area 30 · 16/2 = <b>240</b>.",
+        "L'area è anche lato · altezza: 240 = 17 · h → h = 240/17 ≈ <b>14,1</b>."
+      ],
+      "prova": {
+        "domanda": "Un quadrato ha perimetro 36 cm. La sua area è…",
+        "opzioni": [
+          "81 cm²",
+          "36 cm²",
+          "9 cm²",
+          "324 cm²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lato 36/4 = 9, area 81."
+      },
+      "perche": "In tutti i problemi di geometria il metodo è lo stesso: disegna la figura, scrivi i dati con le unità, individua cosa serve (altezza? lato?), costruisci il legame (Pitagora, perimetro, area) e risolvi, poi controlla che la risposta abbia senso."
+    },
+    {
+      "testo": "<b>Errori tipici e controlli</b>. (1) Confondere altezza e lato obliquo. (2) Dimenticare il ½ nel triangolo e nel trapezio. (3) Non convertire le unità prima di calcolare (cm con m). (4) Sommare lunghezze e aree. (5) Scambiare perimetro e area. Controlli: le unità del risultato devono essere quadrate per un'area; l'ordine di grandezza deve essere plausibile (un campo da calcio, 105 m × 68 m, misura circa 7140 m², non 714). Variazioni percentuali: se il lato di un quadrato aumenta del 10%, l'area aumenta del 21% (1,1² = 1,21).",
+      "esempio_svolto": [
+        "Un quadrato ha lato 40 cm e viene allargato del 10%. Di quanto aumenta l'area in cm²?",
+        "Nuovo lato: 40 · 1,1 = 44 cm. Nuova area: 44² = 1936 cm².",
+        "Vecchia area: 40² = 1600 cm².",
+        "Aumento: 1936 − 1600 = <b>336 cm²</b>, cioè 336/1600 = <b>21%</b>."
+      ],
+      "prova": {
+        "domanda": "Quale unità è adatta per esprimere un'area?",
+        "opzioni": [
+          "m²",
+          "m",
+          "m³",
+          "m/s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un'area ha le dimensioni di una lunghezza al quadrato."
+      },
+      "perche": "Le aree crescono come il quadrato del fattore di scala, quindi anche piccoli errori sulle lunghezze si amplificano: un errore del 2% sul lato dà circa il 4% sull'area. È lo stesso ragionamento visto negli errori relativi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti m² sono 4500 cm²? (decimale)",
+      "risposta_numerica": 0.45,
+      "tolleranza": 0.001,
+      "suggerimento": "1 m² = 10 000 cm².",
+      "spiegazione": "4500/10 000 = 0,45."
+    },
+    {
+      "domanda": "Un salone misura 6,4 m × 4,5 m e si pavimenta con piastrelle quadrate di lato 40 cm. Quante piastrelle servono (senza scarti)?",
+      "risposta_numerica": 180,
+      "tolleranza": 0.5,
+      "suggerimento": "Converti in cm: 640 cm × 450 cm; poi dividi per l'area della piastrella (1600 cm²).",
+      "spiegazione": "Area = 288 000 cm²; 288 000/1600 = 180."
+    },
+    {
+      "domanda": "Calcola l'area di un triangolo di lati 13 cm, 14 cm, 15 cm (in cm²).",
+      "risposta_numerica": 84,
+      "tolleranza": 0.01,
+      "suggerimento": "Formula di Erone, semiperimetro 21.",
+      "spiegazione": "√(21 · 8 · 7 · 6) = √7056 = 84."
+    },
+    {
+      "domanda": "Trapezio isoscele con basi 20 cm e 8 cm e lati obliqui 10 cm. Calcola l'area in cm².",
+      "risposta_numerica": 112,
+      "tolleranza": 0.01,
+      "suggerimento": "Trova l'altezza con Pitagora: la proiezione di ciascun lato obliquo sulla base maggiore è (20 − 8)/2.",
+      "spiegazione": "Proiezione 6, altezza 8, area (20 + 8) · 8/2 = 112."
+    },
+    {
+      "domanda": "Rombo con diagonali di 30 cm e 16 cm: quanto misura il perimetro in cm?",
+      "risposta_numerica": 68,
+      "tolleranza": 0.01,
+      "suggerimento": "Il lato è l'ipotenusa di un triangolo con cateti pari a metà delle diagonali.",
+      "spiegazione": "Lato √(15² + 8²) = 17; perimetro 4 · 17 = 68."
+    },
+    {
+      "domanda": "Rettangolo con perimetro 54 cm e base maggiore dell'altezza di 5 cm: area in cm².",
+      "risposta_numerica": 176,
+      "tolleranza": 0.01,
+      "suggerimento": "Se h è l'altezza, 2(h + h + 5) = 54.",
+      "spiegazione": "h = 11, base 16: 11 · 16 = 176."
+    },
+    {
+      "domanda": "Un prato di 24 m × 15 m ha un vialetto largo 1,5 m lungo tutto il perimetro interno. Area del vialetto in m²:",
+      "risposta_numerica": 108,
+      "tolleranza": 0.01,
+      "suggerimento": "Sottrai 2 · 1,5 da ciascuna dimensione per ottenere l'interno.",
+      "spiegazione": "Interno 21 × 12 = 252; 360 − 252 = 108."
+    },
+    {
+      "domanda": "Se in un triangolo raddoppi la base e la altezza, l'area…",
+      "opzioni": [
+        "raddoppia",
+        "diventa 3 volte",
+        "diventa 4 volte",
+        "resta uguale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "diventa 4 volte",
+      "spiegazione": "A = b·h/2: 2b · 2h/2 = 4 · (b·h/2)."
+    },
+    {
+      "domanda": "Un quadrato ha lato 40 cm; aumentando il lato del 10% l'area aumenta di quanti cm²?",
+      "risposta_numerica": 336,
+      "tolleranza": 0.01,
+      "suggerimento": "Nuovo lato 44 cm.",
+      "spiegazione": "44² − 40² = 1936 − 1600 = 336."
+    }
+  ]
+}

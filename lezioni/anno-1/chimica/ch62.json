@@ -1,0 +1,299 @@
+{
+  "id": "ch62",
+  "titolo": "Massa molare e conversioni",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Pesare 18 g di acqua significa avere una mole. Questa corrispondenza tra grammi e moli è lo strumento più usato in chimica.",
+    "goals": [
+      "Definire la massa molare",
+      "Convertire grammi in moli e viceversa",
+      "Risolvere problemi con n = m / M"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>massa molare M</b> è la massa di una mole di sostanza, in <b>g/mol</b>. È numericamente uguale alla massa atomica o molecolare in u: H₂O ha massa molecolare 18 u e massa molare <b>18 g/mol</b>; CO₂ → 44 g/mol; NaCl → 58,5 g/mol (23 + 35,5).",
+      "spiegazioni_alternative": [
+        "Stesso numero, unità diversa: la massa molecolare è in u per una molecola, la massa molare è in g per una mole."
+      ],
+      "prova": {
+        "domanda": "La massa molare di CO₂ è…",
+        "opzioni": [
+          "44 g/mol",
+          "44 u/mol",
+          "28 g/mol",
+          "12 g/mol"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "12 + 2·16."
+      },
+      "perche": "Questo coincide per come è definita la mole: 1 mol di C-12 pesa 12 g."
+    },
+    {
+      "testo": "<b>Relazione fondamentale</b>: <b>n = m / M</b> (moli = grammi / massa molare), da cui <b>m = n · M</b>. 36 g di H₂O: n = 36 / 18 = <b>2 mol</b>. 0,5 mol di CO₂: m = 0,5 × 44 = <b>22 g</b>.",
+      "spiegazioni_alternative": [
+        "Triangolo come per la densità: m in alto, n e M in basso. Copri ciò che cerchi."
+      ],
+      "esempio_svolto": [
+        "Moli in 90 g di H₂O",
+        "M = 18 g/mol",
+        "n = 90 / 18 = <b>5 mol</b>",
+        "Molecole = 5 × 6,02 × 10²³ = <b>3,0 × 10²⁴</b>"
+      ],
+      "prova": {
+        "domanda": "Quante moli sono 88 g di CO₂?",
+        "opzioni": [
+          "2 mol",
+          "4 mol",
+          "0,5 mol",
+          "44 mol"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "88 / 44."
+      },
+      "perche": "Ogni problema stechiometrico passa da qui: grammi → moli → rapporti → moli → grammi."
+    },
+    {
+      "testo": "<b>Catena di conversioni</b>: grammi ⇄ moli ⇄ particelle. Per passare da grammi a particelle: n = m / M, poi N = n · Nₐ. Per 9 g di acqua: n = 9/18 = 0,5 mol; N = 0,5 × 6,02 × 10²³ = <b>3,0 × 10²³ molecole</b>. Al contrario si fa il percorso inverso.",
+      "spiegazioni_alternative": [
+        "Disegna tre rettangoli in fila: grammi, moli, particelle. Le frecce dicono per cosa dividere (M) o moltiplicare (Nₐ)."
+      ],
+      "prova": {
+        "domanda": "Quale passaggio porta da moli a particelle?",
+        "opzioni": [
+          "moltiplicare per Nₐ",
+          "dividere per M",
+          "moltiplicare per M",
+          "dividere per Nₐ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "N = n · Nₐ."
+      },
+      "perche": "Una mappa a tre caselle (g, mol, particelle) rende ogni problema una sequenza di due moltiplicazioni o divisioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Moli in 36 g di H₂O (M = 18 g/mol):",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "n = m / M.",
+      "spiegazione": "36 / 18 = 2."
+    },
+    {
+      "domanda": "Massa di 0,5 mol di CO₂ (M = 44 g/mol), in g:",
+      "risposta_numerica": 22,
+      "tolleranza": 0.2,
+      "suggerimento": "m = n · M.",
+      "spiegazione": "0,5 · 44 = 22."
+    },
+    {
+      "domanda": "Massa molare di NaCl (Na=23, Cl=35,5), in g/mol:",
+      "risposta_numerica": 58.5,
+      "tolleranza": 0.2,
+      "suggerimento": "Somma.",
+      "spiegazione": "58,5."
+    },
+    {
+      "domanda": "Moli in 100 g di CaCO₃ (M = 100 g/mol):",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "100 / 100.",
+      "spiegazione": "1 mol."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esc1-ch62-a",
+      "type": "completa",
+      "lez": "ch62",
+      "liv": "base",
+      "titolo": "Masse molari",
+      "q": "Calcola le masse molari (usa H = 1, C = 12, O = 16, Na = 23, Cl = 35,5).",
+      "righe": [
+        "M(H₂O) = 2·1 + 16 = {{n:18}} g/mol",
+        "M(CO₂) = 12 + 2·16 = {{n:44}} g/mol",
+        "M(NaCl) = 23 + 35,5 = {{n:58,5}} g/mol",
+        "M(O₂) = {{n:32}} g/mol"
+      ]
+    },
+    {
+      "id": "esc1-ch62-b",
+      "type": "problema",
+      "lez": "ch62",
+      "liv": "base",
+      "titolo": "Dalla massa alle moli",
+      "q": "Hai a disposizione 90 g di acqua. Usa M(H₂O) = 18 g/mol e N_A = 6,02·10²³ mol⁻¹.",
+      "dati": [
+        "m = 90 g",
+        "M(H₂O) = 18 g/mol",
+        "N_A = 6,02·10²³ mol⁻¹"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli sono?",
+          "sol": {
+            "v": 5,
+            "u": "mol"
+          },
+          "hint": [
+            "n = m / M."
+          ],
+          "errs": [
+            {
+              "v": 1620,
+              "msg": "Hai moltiplicato massa e massa molare: le moli si ottengono dividendo, n = m / M."
+            }
+          ],
+          "svolto": [
+            "n = 90 / 18 = 5,0 mol."
+          ]
+        },
+        {
+          "q": "Quante molecole sono? (notazione scientifica, tre cifre significative)",
+          "sol": {
+            "v": 3.01e+24,
+            "sci": true,
+            "sf": 3,
+            "tolRel": 0.003
+          },
+          "hint": [
+            "N = n · N_A."
+          ],
+          "svolto": [
+            "N = 5,0 · 6,02·10²³ = 3,01·10²⁴ molecole."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esc1-ch62-c",
+      "type": "problema",
+      "lez": "ch62",
+      "liv": "medio",
+      "titolo": "Cloruro di sodio",
+      "q": "Sul tavolo ci sono 117 g di sale da cucina (NaCl, M = 58,5 g/mol). Poi ne servono 0,25 mol per una soluzione.",
+      "dati": [
+        "m = 117 g",
+        "M(NaCl) = 58,5 g/mol",
+        "n = 0,25 mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli sono 117 g di NaCl?",
+          "sol": {
+            "v": 2,
+            "u": "mol"
+          },
+          "svolto": [
+            "n = 117 / 58,5 = 2,0 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi servono per 0,25 mol?",
+          "sol": {
+            "v": 14.6,
+            "u": "g",
+            "tolRel": 0.006
+          },
+          "hint": [
+            "m = n · M."
+          ],
+          "errs": [
+            {
+              "v": 0.0043,
+              "msg": "Hai diviso invece di moltiplicare: m = n · M."
+            }
+          ],
+          "svolto": [
+            "m = 0,25 · 58,5 = 14,6 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esc1-ch62-d",
+      "type": "problema",
+      "lez": "ch62",
+      "liv": "verifica",
+      "titolo": "Decomposizione del carbonato di calcio",
+      "q": "Scaldando il carbonato di calcio, CaCO₃, si ottiene ossido di calcio e anidride carbonica: CaCO₃ → CaO + CO₂. Si scaldano 250 g di CaCO₃ (Ca = 40, C = 12, O = 16). Una mole di CaCO₃ produce una mole di CO₂. Volume molare dei gas nelle condizioni standard: 22,4 L/mol.",
+      "dati": [
+        "m(CaCO₃) = 250 g",
+        "Ca = 40, C = 12, O = 16",
+        "V molare = 22,4 L/mol"
+      ],
+      "incognite": "moli e volume di CO₂",
+      "parti": [
+        {
+          "q": "Quanto vale la massa molare di CaCO₃?",
+          "sol": {
+            "v": 100,
+            "u": "g/mol"
+          },
+          "hint": [
+            "40 + 12 + 3·16."
+          ],
+          "svolto": [
+            "M = 40 + 12 + 48 = 100 g/mol."
+          ]
+        },
+        {
+          "q": "Quante moli di CaCO₃ ci sono?",
+          "sol": {
+            "v": 2.5,
+            "u": "mol"
+          },
+          "svolto": [
+            "n = 250 / 100 = 2,5 mol."
+          ]
+        },
+        {
+          "q": "Quante moli di CO₂ si formano?",
+          "sol": {
+            "v": 2.5,
+            "u": "mol"
+          },
+          "hint": [
+            "Guarda i coefficienti della reazione."
+          ],
+          "svolto": [
+            "Rapporto 1 : 1, quindi 2,5 mol."
+          ]
+        },
+        {
+          "q": "Che volume occupa la CO₂ in condizioni standard?",
+          "sol": {
+            "v": 56,
+            "u": "L"
+          },
+          "errs": [
+            {
+              "v": 0.11,
+              "msg": "Hai diviso per 22,4: il volume si ottiene moltiplicando le moli per il volume molare."
+            }
+          ],
+          "svolto": [
+            "V = 2,5 · 22,4 = 56 L."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esc1-ord-a",
+      "type": "ordina",
+      "lez": "ch62",
+      "liv": "medio",
+      "titolo": "Dalla massa al numero di molecole",
+      "q": "Ordina i passaggi per trovare quante molecole ci sono in una massa data di sostanza.",
+      "items": [
+        "Scrivo la formula e calcolo la massa molare M dalle masse atomiche",
+        "Converto la massa in grammi",
+        "Calcolo le moli con n = m / M",
+        "Moltiplico le moli per il numero di Avogadro: N = n · N_A",
+        "Scrivo il risultato in notazione scientifica con le cifre significative giuste"
+      ]
+    }
+  ]
+}

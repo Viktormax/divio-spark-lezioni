@@ -1,0 +1,409 @@
+{
+  "id": "Z2sc10",
+  "titolo": "Mendel e gli incroci con un carattere",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un monaco agostiniano di Brno, in un orto, incrocia piselli per otto anni e conta migliaia di piante. Dai numeri ricava una regola che nessuno aveva visto: l'ereditarietà non mescola i caratteri come si mescolano due vernici, li passa come unità separate.",
+    "goals": [
+      "Usare i termini carattere, allele, genotipo, fenotipo, omozigote ed eterozigote",
+      "Costruire un quadrato di Punnett per un carattere",
+      "Calcolare probabilità e proporzioni attese",
+      "Distinguere l'atteso dall'osservato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Gregor Mendel</b> (1822-1884) lavorò nel monastero di Brno, nell'attuale Repubblica Ceca. Scelse il pisello (<i>Pisum sativum</i>): cresce in fretta, si può incrociare a mano e ha <b>caratteri nettamente alternativi</b> (semi lisci o rugosi, fiori viola o bianchi, pianta alta o bassa). Partì da <b>linee pure</b>, che incrociate fra loro danno sempre lo stesso carattere. Nel 1865 presentò i risultati alla Società di Storia naturale di Brno; furono pubblicati nel 1866. Il lavoro fu ignorato per oltre trent'anni e <b>riscoperto nel 1900</b>.",
+      "spiegazioni_alternative": [
+        "Mendel: piselli, Brno, 1865-1866, riscoperto nel 1900.",
+        "Linea pura = discendenti sempre uguali al genitore."
+      ],
+      "esempio_svolto": [
+        "Un carattere: colore dei semi. Due varianti: giallo e verde.",
+        "Linea pura gialla × linea pura verde: tutti i figli gialli."
+      ],
+      "prova": {
+        "domanda": "Perché Mendel scelse linee pure di pisello?",
+        "opzioni": [
+          "perché sono resistenti a tutte le malattie del campo",
+          "perché incrociate fra loro danno sempre lo stesso carattere",
+          "perché hanno un solo cromosoma per cellula",
+          "perché producono più semi di ogni altra pianta"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le linee pure garantiscono un punto di partenza controllato."
+      },
+      "perche": "Il suo punto di forza fu contare: confrontò i numeri delle piante dei diversi tipi su campioni grandi. Allora era un modo di lavorare insolito in biologia."
+    },
+    {
+      "testo": "Vocabolario. <b>Gene</b>: un tratto di DNA che influenza un carattere. <b>Allele</b>: una versione di un gene (A oppure a). Ogni individuo diploide ha <b>due alleli</b> per gene, uno da ciascun genitore. <b>Dominante</b> (A): si manifesta anche con una sola copia. <b>Recessivo</b> (a): si manifesta solo con due copie. <b>Omozigote</b>: due alleli uguali (AA o aa). <b>Eterozigote</b>: due alleli diversi (Aa). <b>Genotipo</b>: gli alleli (Aa). <b>Fenotipo</b>: il carattere che si osserva (seme giallo).",
+      "spiegazioni_alternative": [
+        "Genotipo = alleli. Fenotipo = aspetto.",
+        "Omozigote: AA o aa. Eterozigote: Aa."
+      ],
+      "esempio_svolto": [
+        "Seme giallo (Y dominante), verde (y recessivo).",
+        "YY e Yy: giallo. Solo yy: verde."
+      ],
+      "prova": {
+        "domanda": "Una pianta Yy con semi gialli: il giallo è dominante. Qual è il suo fenotipo?",
+        "opzioni": [
+          "verde",
+          "giallo e verde insieme",
+          "Yy",
+          "giallo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il fenotipo è l'aspetto: nell'eterozigote si vede l'allele dominante."
+      },
+      "perche": "Dominante non vuol dire «più frequente» né «migliore». Vuol dire solo che nell'eterozigote si vede quel carattere."
+    },
+    {
+      "testo": "<b>Prima legge</b> (dominanza o uniformità): incrociando due linee pure diverse, tutta la <b>F1</b> è uguale e mostra il carattere dominante. YY × yy → tutti Yy, gialli. <b>Seconda legge</b> (segregazione): gli alleli si separano quando si formano i gameti. Ogni gamete porta <b>un solo allele</b> per gene. Incrociando due F1 (Yy × Yy) nella <b>F2</b> ricompare il carattere recessivo.",
+      "spiegazioni_alternative": [
+        "F1: tutti uguali (dominante). F2: 3 dominanti : 1 recessivo.",
+        "Ogni gamete porta un solo allele."
+      ],
+      "esempio_svolto": [
+        "P: YY × yy. Gameti: Y e y. F1: Yy (tutti gialli).",
+        "F2: Yy × Yy."
+      ],
+      "prova": {
+        "domanda": "Incrociando YY × yy, quale genotipo ha tutta la F1?",
+        "opzioni": [
+          "YY",
+          "yy",
+          "metà YY e metà yy",
+          "Yy"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I gameti sono Y e y: ogni figlio riceve un allele da ciascuno: Yy."
+      },
+      "perche": "La numerazione delle leggi varia da libro a libro: alcuni dividono la dominanza dalla uniformità. L'importante è capire il contenuto."
+    },
+    {
+      "testo": "<b>Quadrato di Punnett</b> (Reginald Punnett, inizio Novecento): sui lati i gameti dei due genitori, nelle caselle i genotipi dei figli, tutti ugualmente probabili. Yy × Yy:<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Y</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">y</th></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Y</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">YY</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Yy</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">y</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Yy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">yy</td></tr></table></div>Genotipi: 1 YY : 2 Yy : 1 yy (rapporto <b>1:2:1</b>). Fenotipi: 3 gialli : 1 verde (<b>3:1</b>). Probabilità di un figlio verde: <b>1/4 = 25%</b>.",
+      "spiegazioni_alternative": [
+        "Caselle: 1 YY, 2 Yy, 1 yy.",
+        "Probabilità di yy: 1 su 4."
+      ],
+      "esempio_svolto": [
+        "Fra i figli gialli, quanti sono Yy? Le caselle gialle sono 3 (YY, Yy, Yy): 2 su 3.",
+        "Probabilità: 2/3."
+      ],
+      "prova": {
+        "domanda": "In un incrocio Yy × Yy, quale frazione dei figli ha semi gialli?",
+        "opzioni": [
+          "1/4",
+          "3/4",
+          "1/2",
+          "2/3"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Tre caselle su quattro: YY, Yy e yY sono tutte gialle."
+      },
+      "perche": "Attenzione: «3:1» è una probabilità per ogni figlio, non una garanzia. Con 4 figli si può avere anche nessun figlio verde, o tutti."
+    },
+    {
+      "testo": "<b>Test cross</b> (reincrocio): come sapere se un individuo giallo è YY o Yy? Lo si incrocia con un <b>recessivo yy</b>. Se è YY: tutti i figli Yy, tutti gialli. Se è Yy: metà Yy (gialli) e metà yy (verdi), <b>1:1</b>.<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">y</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">y</th></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Y</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Yy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Yy</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">y</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">yy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">yy</td></tr></table></div>Un solo figlio verde basta a dimostrare che il genitore è Yy. Per dimostrare che è YY servono molti figli tutti gialli: con n figli, la probabilità di sbagliare è (1/2)ⁿ. Con 5 figli gialli è 1/32, circa il 3%.",
+      "spiegazioni_alternative": [
+        "Test cross: incrocio con il recessivo. YY → tutti gialli. Yy → 1:1.",
+        "Un solo recessivo basta a dire che è eterozigote."
+      ],
+      "esempio_svolto": [
+        "Giallo × verde. Figli: 6 gialli e 7 verdi. Il giallo è Yy.",
+        "Se fossero stati 13 gialli: probabilmente YY (probabilità di sbagliarsi (1/2)¹³)."
+      ],
+      "prova": {
+        "domanda": "Un incrocio giallo × verde dà 20 figli, di cui 9 verdi. Che genotipo ha il genitore giallo?",
+        "opzioni": [
+          "YY",
+          "yy",
+          "Yy",
+          "non si può sapere"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Compaiono figli verdi (yy): il genitore giallo deve avere l'allele y."
+      },
+      "perche": "Il test cross è molto usato in agricoltura e nell'allevamento, per sapere se un animale o una pianta porta un allele recessivo senza manifestarlo."
+    },
+    {
+      "testo": "I dati reali di Mendel, nella F2:<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Carattere</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Dominanti</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Recessivi</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Rapporto</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">forma del seme</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">5474 lisci</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1850 rugosi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2,96</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">colore del seme</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">6022 gialli</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2001 verdi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">3,01</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">colore del fiore</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">705 viola</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">224 bianchi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">3,15</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">forma del baccello</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">882 gonfi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">299 strozzati</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2,95</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">colore del baccello</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">428 verdi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">152 gialli</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2,82</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">posizione dei fiori</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">651 ascellari</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">207 terminali</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">3,14</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">altezza del fusto</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">787 alti</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">277 bassi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2,84</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>Totale</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>14 949</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>5010</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>2,98</b></td></tr></table></div>Nessun rapporto è esattamente 3: il caso fa oscillare i numeri. Il totale, su quasi ventimila piante, è molto vicino a 3:1.",
+      "spiegazioni_alternative": [
+        "Più campioni grandi: il rapporto si avvicina a 3.",
+        "Il caso fa oscillare i numeri attorno al valore atteso."
+      ],
+      "esempio_svolto": [
+        "Forma del seme: 5474 ÷ 1850 = 2,96.",
+        "Totale: 14 949 ÷ 5010 = 2,98."
+      ],
+      "prova": {
+        "domanda": "Perché nei dati di Mendel il rapporto non è mai esattamente 3?",
+        "opzioni": [
+          "perché il caso fa oscillare i numeri attorno all'atteso",
+          "perché Mendel sbagliava a contare le piante",
+          "perché la legge di Mendel è sbagliata in pratica",
+          "perché i caratteri studiati erano nove in tutto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ogni figlio è un evento casuale: su molti casi il rapporto si avvicina al valore atteso senza coincidere."
+      },
+      "perche": "Il matematico e statistico Ronald Fisher, nel 1936, notò che i dati di Mendel sono forse troppo vicini ai valori attesi. La discussione sulle cause è ancora aperta e non toglie valore alle leggi, confermate da moltissimi altri esperimenti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il genotipo di una pianta eterozigote per il colore del seme (Y dominante)?",
+      "opzioni": [
+        "YY",
+        "Yy",
+        "yy",
+        "Y"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Yy",
+      "spiegazione": "L'eterozigote ha due alleli diversi."
+    },
+    {
+      "domanda": "Un allele recessivo si manifesta…",
+      "opzioni": [
+        "sempre, in ogni caso",
+        "solo negli individui maschi",
+        "solo se il dominante è assente da una generazione",
+        "solo quando è presente in doppia copia"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "solo quando è presente in doppia copia",
+      "spiegazione": "Con un solo allele recessivo e uno dominante si vede il dominante."
+    },
+    {
+      "domanda": "Incrocio Aa × Aa. Quale frazione dei figli (in %) ha il fenotipo recessivo?",
+      "risposta_numerica": 25,
+      "tolleranza": 0.5,
+      "suggerimento": "Disegna il quadrato di Punnett.",
+      "spiegazione": "1 casella su 4: aa, il 25%."
+    },
+    {
+      "domanda": "Incrocio Aa × Aa con 80 figli. Quanti figli recessivi ti aspetti (valore atteso)?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.5,
+      "suggerimento": "80 × 1/4.",
+      "spiegazione": "80 · 0,25 = 20."
+    },
+    {
+      "domanda": "Quale rapporto fenotipico si ottiene da Aa × aa?",
+      "opzioni": [
+        "1:1",
+        "3:1",
+        "1:2:1",
+        "tutti uguali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1:1",
+      "spiegazione": "Gameti A, a contro a, a: metà Aa (dominanti), metà aa."
+    },
+    {
+      "domanda": "Fra i figli di fenotipo dominante di Aa × Aa, quale frazione è eterozigote?",
+      "opzioni": [
+        "1/2",
+        "1/4",
+        "2/3",
+        "3/4"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2/3",
+      "spiegazione": "Caselle dominanti: AA, Aa, Aa. Due su tre sono Aa."
+    },
+    {
+      "domanda": "Mendel contò, nella F2 della forma del seme, 5474 lisci e 1850 rugosi. Quanto vale il rapporto lisci/rugosi? (due decimali)",
+      "risposta_numerica": 2.96,
+      "tolleranza": 0.02,
+      "suggerimento": "Dividi.",
+      "spiegazione": "5474 ÷ 1850 = 2,96."
+    },
+    {
+      "domanda": "Come si scopre il genotipo di un individuo con fenotipo dominante?",
+      "opzioni": [
+        "incrociandolo con un omozigote dominante puro",
+        "guardando con attenzione il solo colore dei fiori",
+        "con un test cross, incrociandolo con un omozigote recessivo",
+        "contando i cromosomi di ogni sua cellula"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "con un test cross, incrociandolo con un omozigote recessivo",
+      "spiegazione": "Un omozigote recessivo mostra i figli con chiarezza: ogni allele del genitore si vede."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-10a",
+      "type": "problema",
+      "lez": "Z2sc10",
+      "liv": "base",
+      "titolo": "Aa × Aa con 64 figli",
+      "q": "Due piante eterozigote (Aa × Aa) producono 64 figli. A è dominante.",
+      "dati": [
+        "Aa × Aa",
+        "64 figli"
+      ],
+      "parti": [
+        {
+          "q": "Quanti figli aa ti aspetti?",
+          "sol": {
+            "v": 16,
+            "tol": 0.1
+          },
+          "hint": [
+            "La probabilità di aa è 1/4."
+          ],
+          "svolto": [
+            "64 ÷ 4 = 16."
+          ]
+        },
+        {
+          "q": "Quanti figli con fenotipo dominante?",
+          "sol": {
+            "v": 48,
+            "tol": 0.1
+          },
+          "hint": [
+            "3 caselle su 4."
+          ],
+          "svolto": [
+            "64 · 3/4 = 48."
+          ]
+        },
+        {
+          "q": "Quanti figli Aa?",
+          "sol": {
+            "v": 32,
+            "tol": 0.1
+          },
+          "hint": [
+            "2 caselle su 4."
+          ],
+          "svolto": [
+            "64 · 2/4 = 32."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-10b",
+      "type": "problema",
+      "lez": "Z2sc10",
+      "liv": "medio",
+      "titolo": "Che genotipo ha il genitore giallo",
+      "q": "Una pianta a semi gialli (Y dominante) è incrociata con una a semi verdi (yy). Nascono 38 gialli e 42 verdi.",
+      "dati": [
+        "gialli × verdi",
+        "38 gialli, 42 verdi"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Genotipo del genitore giallo.",
+          "o": [
+            "YY",
+            "Yy",
+            "yy",
+            "non si può sapere"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Su 80 figli, quanti gialli ti aspetti se è Yy?",
+          "sol": {
+            "v": 40,
+            "tol": 0.1
+          },
+          "hint": [
+            "La metà."
+          ],
+          "svolto": [
+            "80 ÷ 2 = 40."
+          ]
+        },
+        {
+          "q": "Probabilità (in %) che due figli di Yy × Yy siano entrambi verdi.",
+          "sol": {
+            "v": 6.25,
+            "tol": 0.1
+          },
+          "hint": [
+            "1/4 · 1/4."
+          ],
+          "svolto": [
+            "1/16 = 6,25%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-10c",
+      "type": "problema",
+      "lez": "Z2sc10",
+      "liv": "verifica",
+      "titolo": "I numeri di Mendel",
+      "q": "Nella F2 dell'altezza del fusto Mendel contò 787 piante alte e 277 basse.",
+      "dati": [
+        "alte 787",
+        "basse 277",
+        "totale F2 di tutti i caratteri: 14 949 dominanti, 5010 recessivi"
+      ],
+      "parti": [
+        {
+          "q": "Rapporto alte/basse (due decimali).",
+          "sol": {
+            "v": 2.84,
+            "tol": 0.02
+          },
+          "hint": [
+            "787 ÷ 277."
+          ],
+          "svolto": [
+            "787 ÷ 277 = 2,84."
+          ]
+        },
+        {
+          "q": "Su 1064 piante, quante alte ci sarebbero con rapporto esatto 3:1?",
+          "sol": {
+            "v": 798,
+            "tol": 1
+          },
+          "hint": [
+            "3/4 di 1064."
+          ],
+          "svolto": [
+            "1064 · 0,75 = 798."
+          ]
+        },
+        {
+          "q": "Percentuale di dominanti sul totale di tutti i caratteri (14 949 + 5010).",
+          "sol": {
+            "v": 74.9,
+            "tol": 0.2
+          },
+          "hint": [
+            "Dominanti ÷ totale."
+          ],
+          "svolto": [
+            "14 949 ÷ 19 959 = 0,749: 74,9%."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Perché i rapporti non sono esattamente 3?",
+          "o": [
+            "perché il caso fa oscillare i numeri",
+            "perché la legge è sbagliata",
+            "perché Mendel ha corretto i dati",
+            "perché i caratteri sono sette"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

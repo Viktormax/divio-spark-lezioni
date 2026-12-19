@@ -1,0 +1,388 @@
+{
+  "id": "Z2sc01",
+  "titolo": "Silicati: dal tetraedro ai minerali",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un granello di sabbia, una lamina di mica che si sfoglia con l'unghia e il verde dell'olivina nelle rocce vulcaniche sono tre minerali diversi. Eppure sono fatti degli stessi mattoni. Cambia solo il modo in cui i mattoni si uniscono.",
+    "goals": [
+      "Descrivere il tetraedro SiO₄ e la sua carica",
+      "Collegare la struttura (isolata, catena, strati, reticolo) alle proprietà",
+      "Calcolare quanti ossigeni toccano ogni atomo di silicio",
+      "Calcolare la percentuale di un elemento in un minerale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Al centro un atomo di <b>silicio</b>, ai quattro vertici quattro atomi di <b>ossigeno</b>: è il <b>tetraedro SiO₄</b>. Il silicio ha carica +4, ogni ossigeno −2. Totale: +4 − 8 = <b>−4</b>. Da solo il tetraedro non è stabile. Si stabilizza in due modi: lega cationi (Mg²⁺, Fe²⁺, Ca²⁺, K⁺) oppure <b>condivide ossigeni</b> con altri tetraedri.",
+      "spiegazioni_alternative": [
+        "Tetraedro SiO₄: carica −4. Ha bisogno di cationi o di ossigeni in comune.",
+        "Un ossigeno condiviso appartiene a due tetraedri: conta metà per ciascuno."
+      ],
+      "esempio_svolto": [
+        "Quanti ossigeni ha il tetraedro? 4. Quanti legami con il silicio? 4, uno per ossigeno.",
+        "Carica: Si +4, quattro O da −2 = −8. Somma: −4."
+      ],
+      "prova": {
+        "domanda": "Un tetraedro SiO₄ isolato ha carica complessiva…",
+        "opzioni": [
+          "0",
+          "−4",
+          "+4",
+          "−2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Si +4 e quattro O da −2: +4 − 8 = −4."
+      },
+      "perche": "Ossigeno e silicio insieme fanno circa il 74% della massa della crosta (lo hai visto al primo anno). Per questo i silicati sono la grande maggioranza dei minerali."
+    },
+    {
+      "testo": "Contiamo quanti ossigeni ogni tetraedro <b>condivide</b>: lo chiamiamo <b>k</b>. Gli ossigeni per atomo di silicio sono <b>4 − k/2</b>, perché ogni ossigeno condiviso si divide fra due tetraedri.<br>• k = 0: <b>isolati</b>, SiO₄ (olivina)<br>• k = 2: <b>catena semplice</b>, SiO₃ (pirosseni)<br>• k = 2,5 in media: <b>catena doppia</b>, Si₄O₁₁ (anfiboli)<br>• k = 3: <b>strati</b>, Si₂O₅ (miche, argille)<br>• k = 4: <b>reticolo 3D</b>, SiO₂ (quarzo; nei feldspati parte del Si è sostituita da Al)",
+      "spiegazioni_alternative": [
+        "O per Si = 4 − k/2. Con k = 4 si arriva a SiO₂.",
+        "k cresce: isolati, catene, strati, reticolo."
+      ],
+      "esempio_svolto": [
+        "Strati: k = 3, quindi O per Si = 4 − 3/2 = 2,5. Per due Si servono 5 ossigeni: Si₂O₅.",
+        "Catena semplice: k = 2, O per Si = 4 − 1 = 3: SiO₃."
+      ],
+      "prova": {
+        "domanda": "In un reticolo tridimensionale ogni tetraedro condivide tutti e quattro gli ossigeni (k = 4). Quanti ossigeni toccano ogni silicio?",
+        "opzioni": [
+          "4",
+          "3",
+          "1",
+          "2"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "4 − 4/2 = 2: formula SiO₂, come nel quarzo."
+      },
+      "perche": "Più ossigeni si condividono, più il rapporto O:Si scende verso 2 e più la struttura è «legata» in tutte le direzioni. Esistono anche altre famiglie intermedie: qui vediamo le principali."
+    },
+    {
+      "testo": "La struttura decide le <b>proprietà</b>. Nella <b>mica</b> i legami dentro lo strato sono forti, quelli fra gli strati deboli: si sfoglia in lamine e si graffia con l'unghia (durezza circa 2-2,5). Nel <b>quarzo</b> i legami sono forti in tutte le direzioni: nessuna sfaldatura, rottura a conchiglia, durezza 7. Pirosseni e anfiboli, a catena, si sfaldano lungo le catene: due piani di sfaldatura. Nei pirosseni si incontrano quasi a 90° (87° e 93°), negli anfiboli a circa 56° e 124°.",
+      "spiegazioni_alternative": [
+        "Legami forti ovunque: durezza alta, nessuna sfaldatura. Legami deboli in una direzione: sfaldatura.",
+        "Pirosseno: sfaldature quasi a 90°. Anfibolo: circa 56° e 124°."
+      ],
+      "esempio_svolto": [
+        "Un campione si divide in sottili fogli flessibili, lucidi, e si graffia con l'unghia.",
+        "Strati deboli: mica (fillosilicato)."
+      ],
+      "prova": {
+        "domanda": "Un minerale scuro si sfalda in due direzioni che formano un angolo di circa 56° e 124°. Quale famiglia?",
+        "opzioni": [
+          "anfiboli",
+          "miche",
+          "pirosseni",
+          "olivine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pirosseni: circa 90°. Anfiboli: 56° e 124°. Le miche si sfaldano in una sola direzione."
+      },
+      "perche": "L'angolo fra le sfaldature dice a quale famiglia appartiene un minerale scuro: è il modo più rapido per distinguere pirosseno e anfibolo con la lente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un <b>cristallo</b> nasce quando gli atomi si dispongono in una cella che si ripete: la <b>cella elementare</b>. Le celle si classificano in <b>sette sistemi cristallini</b>: cubico, tetragonale, ortorombico, monoclino, triclino, esagonale e trigonale. Il salgemma (NaCl) è cubico e forma cubi; il quarzo è trigonale e forma prismi a sei facce con la punta. Nel 1669 il danese <b>Niels Stenone</b> (Steno) osservò che in tutti i cristalli di quarzo gli angoli fra le facce sono uguali, qualunque sia la grandezza del cristallo: è la <b>legge della costanza degli angoli</b>.",
+      "spiegazioni_alternative": [
+        "Cella elementare ripetuta = cristallo. Sette sistemi.",
+        "Steno, 1669: gli angoli fra le facce del quarzo sono sempre uguali."
+      ],
+      "esempio_svolto": [
+        "Un cristallo piccolo e uno grande di salgemma: stessa forma cubica, stessi angoli di 90°.",
+        "Cambia la dimensione, non gli angoli."
+      ],
+      "prova": {
+        "domanda": "Due cristalli di quarzo hanno dimensioni molto diverse. Che cosa è uguale in entrambi?",
+        "opzioni": [
+          "la lunghezza dei prismi del cristallo",
+          "il numero di facce piccole sul prisma",
+          "gli angoli fra le facce corrispondenti",
+          "il peso del cristallo in grammi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La costanza degli angoli dipende dall'ordine interno, non dalle dimensioni."
+      },
+      "perche": "Alcuni testi contano sei sistemi, perché uniscono esagonale e trigonale. L'importante è che l'ordine interno si legge nella forma esterna."
+    },
+    {
+      "testo": "Stessa formula, struttura diversa: <b>polimorfismo</b>. Carbonio: diamante e grafite. CaCO₃: <b>calcite</b> e <b>aragonite</b>. SiO₂: quarzo, tridimite, cristobalite. Il contrario: stessa struttura, elementi che si sostituiscono perché hanno dimensioni simili: <b>isomorfismo</b>. Nell'<b>olivina</b> (Mg,Fe)₂SiO₄ Mg²⁺ e Fe²⁺ si scambiano liberamente: da Mg₂SiO₄ (forsterite) a Fe₂SiO₄ (fayalite), con tutti i valori intermedi.",
+      "spiegazioni_alternative": [
+        "Polimorfismo: stessa formula, struttura diversa.",
+        "Isomorfismo: stessa struttura, atomi simili che si sostituiscono."
+      ],
+      "esempio_svolto": [
+        "Calcite e aragonite: entrambe CaCO₃, reticoli diversi. Sono polimorfi.",
+        "Olivina con più Mg o più Fe: stesso reticolo, composizione diversa. Isomorfismo."
+      ],
+      "prova": {
+        "domanda": "Calcite e aragonite hanno la stessa formula CaCO₃ ma struttura diversa. Questo fenomeno si chiama…",
+        "opzioni": [
+          "isomorfismo",
+          "sfaldatura",
+          "polimorfismo",
+          "foliazione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Polimorfismo: una sola formula, più strutture cristalline."
+      },
+      "perche": "Per questo un minerale ha una composizione «variabile entro limiti precisi»: non è un difetto, ma una soluzione solida."
+    },
+    {
+      "testo": "Dalla formula si ricava la <b>composizione percentuale</b>: percentuale di un elemento = (massa dell'elemento nella formula ÷ massa molare) × 100. <b>Magnetite</b> Fe₃O₄, con Fe = 55,85 e O = 16,00 g/mol: massa molare = 3 × 55,85 + 4 × 16,00 = 231,55 g/mol. Ferro: 167,55 ÷ 231,55 = <b>72,4%</b>. Nell'<b>ematite</b> Fe₂O₃ il ferro è il 69,9%; nella <b>pirite</b> FeS₂ solo il 46,5%. Per questo magnetite ed ematite sono i principali minerali di ferro da estrarre, la pirite no.",
+      "spiegazioni_alternative": [
+        "% = massa dell'elemento / massa molare × 100.",
+        "Massa molare = somma delle masse atomiche di tutti gli atomi della formula."
+      ],
+      "esempio_svolto": [
+        "Quarzo SiO₂ (Si 28,09; O 16,00): M = 28,09 + 32,00 = 60,09 g/mol.",
+        "Silicio: 28,09 ÷ 60,09 = 46,7%. Ossigeno: il resto, 53,3%."
+      ],
+      "prova": {
+        "domanda": "Quale minerale ha la percentuale di ferro più alta? (Fe₃O₄, Fe₂O₃, FeS₂)",
+        "opzioni": [
+          "Fe₃O₄ (magnetite)",
+          "Fe₂O₃ (ematite)",
+          "FeS₂ (pirite)",
+          "hanno tutti la stessa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Magnetite 72,4%, ematite 69,9%, pirite 46,5%."
+      },
+      "perche": "Conta anche quanto è facile separare l'elemento: dalla pirite si ricava prima lo zolfo, che crea problemi di inquinamento."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale carica ha un tetraedro SiO₄ isolato?",
+      "opzioni": [
+        "+4",
+        "0",
+        "−2",
+        "−4"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "−4",
+      "spiegazione": "Si +4, quattro O da −2: la somma è −4."
+    },
+    {
+      "domanda": "Perché la mica si sfoglia in lamine?",
+      "opzioni": [
+        "contiene solo atomi di ossigeno",
+        "i legami fra gli strati sono deboli",
+        "è un minerale senza struttura interna",
+        "è fatta da lunghe catene singole"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "i legami fra gli strati sono deboli",
+      "spiegazione": "Dentro lo strato i legami sono forti, fra gli strati sono deboli: si rompe lungo gli strati."
+    },
+    {
+      "domanda": "Ogni tetraedro di una struttura a strati condivide k = 3 ossigeni. Quanti ossigeni per atomo di silicio? (4 − k/2)",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.01,
+      "suggerimento": "Calcola 4 − 3/2.",
+      "spiegazione": "4 − 1,5 = 2,5, cioè Si₂O₅."
+    },
+    {
+      "domanda": "Percentuale di ferro nella magnetite Fe₃O₄. Usa Fe = 55,85 e O = 16,00. (Risposta in %, un decimale)",
+      "risposta_numerica": 72.4,
+      "tolleranza": 0.3,
+      "suggerimento": "Massa molare: 3·55,85 + 4·16,00.",
+      "spiegazione": "167,55 ÷ 231,55 = 0,7236, cioè 72,4%."
+    },
+    {
+      "domanda": "Quale coppia è un esempio di polimorfismo?",
+      "opzioni": [
+        "diamante e grafite",
+        "forsterite e fayalite",
+        "quarzo e mica",
+        "granito e riolite"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diamante e grafite",
+      "spiegazione": "Diamante e grafite sono entrambi carbonio con strutture diverse. Forsterite e fayalite sono isomorfe."
+    },
+    {
+      "domanda": "Un minerale si graffia con l'unghia e si divide in sottili fogli. A quale famiglia appartiene?",
+      "opzioni": [
+        "nesosilicati (isolati)",
+        "tectosilicati (reticolo)",
+        "fillosilicati (strati)",
+        "inosilicati a catena doppia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "fillosilicati (strati)",
+      "spiegazione": "Strati deboli: sfaldatura perfetta in una direzione e durezza bassa, come nelle miche."
+    },
+    {
+      "domanda": "Massa molare del quarzo SiO₂ con Si = 28,09 e O = 16,00 (g/mol).",
+      "risposta_numerica": 60.09,
+      "tolleranza": 0.2,
+      "suggerimento": "Somma: un Si e due O.",
+      "spiegazione": "28,09 + 2·16,00 = 60,09 g/mol."
+    },
+    {
+      "domanda": "Che cosa dice la legge di Steno sui cristalli di quarzo?",
+      "opzioni": [
+        "le facce hanno sempre la stessa area",
+        "gli angoli fra facce corrispondenti sono sempre uguali",
+        "ogni cristallo ha sempre sei facce tutte uguali",
+        "i cristalli più grandi hanno angoli maggiori"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "gli angoli fra facce corrispondenti sono sempre uguali",
+      "spiegazione": "La costanza degli angoli riflette l'ordine interno del reticolo, indipendente dalle dimensioni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-01a",
+      "type": "problema",
+      "lez": "Z2sc01",
+      "liv": "base",
+      "titolo": "Composizione della calcite",
+      "q": "La calcite ha formula CaCO₃. Usa Ca = 40,08, C = 12,01, O = 16,00.",
+      "dati": [
+        "Ca = 40,08",
+        "C = 12,01",
+        "O = 16,00"
+      ],
+      "parti": [
+        {
+          "q": "Massa molare della calcite (g/mol).",
+          "sol": {
+            "v": 100.09,
+            "tol": 0.05
+          },
+          "hint": [
+            "Somma gli atomi della formula: 1 Ca, 1 C, 3 O."
+          ],
+          "svolto": [
+            "40,08 + 12,01 + 3 · 16,00 = 100,09 g/mol."
+          ]
+        },
+        {
+          "q": "Percentuale di calcio (%).",
+          "sol": {
+            "v": 40,
+            "tol": 0.2
+          },
+          "hint": [
+            "Massa del calcio ÷ massa molare × 100."
+          ],
+          "svolto": [
+            "40,08 ÷ 100,09 = 0,4004: 40,0%."
+          ]
+        },
+        {
+          "q": "Percentuale di ossigeno.",
+          "sol": {
+            "v": 48,
+            "tol": 0.2
+          },
+          "hint": [
+            "Ci sono tre atomi di ossigeno."
+          ],
+          "svolto": [
+            "3 · 16,00 ÷ 100,09 = 0,4796: 48,0%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-01b",
+      "type": "completa",
+      "lez": "Z2sc01",
+      "liv": "medio",
+      "titolo": "Le famiglie dei silicati",
+      "q": "Completa la tabella: k è il numero di ossigeni condivisi da ogni tetraedro. Ossigeni per silicio = 4 − k/2.",
+      "righe": [
+        "Isolati: k = {{n:0}}, ossigeni per Si = {{n:4}}, esempio: {{s:*olivina|mica|quarzo}}",
+        "Catena semplice: k = {{n:2}}, ossigeni per Si = {{n:3}}",
+        "Strati: k = {{n:3}}, ossigeni per Si = {{n:2,5}}, esempio: {{s:olivina|*mica|quarzo}}",
+        "Reticolo 3D: k = {{n:4}}, ossigeni per Si = {{n:2}}, esempio: {{s:olivina|mica|*quarzo}}"
+      ]
+    },
+    {
+      "id": "esz2sc-01c",
+      "type": "problema",
+      "lez": "Z2sc01",
+      "liv": "verifica",
+      "titolo": "Quale minerale è il migliore per ricavare ferro",
+      "q": "Confronta tre minerali di ferro. Usa Fe = 55,85, O = 16,00, S = 32,06.",
+      "dati": [
+        "magnetite Fe₃O₄",
+        "ematite Fe₂O₃",
+        "pirite FeS₂"
+      ],
+      "parti": [
+        {
+          "q": "Percentuale di ferro nella magnetite.",
+          "sol": {
+            "v": 72.4,
+            "tol": 0.3
+          },
+          "hint": [
+            "Massa molare: 3 · 55,85 + 4 · 16,00."
+          ],
+          "svolto": [
+            "M = 231,55; Fe: 167,55 ÷ 231,55 = 72,4%."
+          ]
+        },
+        {
+          "q": "Percentuale di ferro nell'ematite.",
+          "sol": {
+            "v": 69.9,
+            "tol": 0.3
+          },
+          "hint": [
+            "Massa molare: 2 · 55,85 + 3 · 16,00."
+          ],
+          "svolto": [
+            "M = 159,70; Fe: 111,70 ÷ 159,70 = 69,9%."
+          ]
+        },
+        {
+          "q": "Percentuale di ferro nella pirite.",
+          "sol": {
+            "v": 46.6,
+            "tol": 0.3
+          },
+          "hint": [
+            "Massa molare: 55,85 + 2 · 32,06."
+          ],
+          "svolto": [
+            "M = 119,97; Fe: 55,85 ÷ 119,97 = 46,6%."
+          ]
+        },
+        {
+          "kind": "num",
+          "q": "Quanti chilogrammi di ferro contengono 1000 kg di magnetite pura?",
+          "sol": {
+            "v": 723.6,
+            "tol": 3
+          },
+          "hint": [
+            "Usa la percentuale calcolata."
+          ],
+          "svolto": [
+            "1000 · 0,7236 = 723,6 kg."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale minerale è il più ricco di ferro?",
+          "o": [
+            "pirite",
+            "ematite",
+            "magnetite",
+            "sono uguali"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}

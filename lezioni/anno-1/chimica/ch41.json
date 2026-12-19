@@ -1,0 +1,120 @@
+{
+  "id": "ch41",
+  "titolo": "Lavoisier: conservazione della massa",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Una candela che brucia sembra sparire. Ma pesando tutto, anche i fumi, si scopre che nulla va perso.",
+    "goals": [
+      "Enunciare la legge di Lavoisier",
+      "Applicarla ai bilanci di massa",
+      "Spiegare l'apparente perdita nelle combustioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Legge di Lavoisier</b> (1789): in una reazione chimica la <b>massa totale dei reagenti è uguale alla massa totale dei prodotti</b>. \"Nulla si crea, nulla si distrugge, tutto si trasforma\". Gli atomi si riorganizzano, ma non si perdono.",
+      "spiegazioni_alternative": [
+        "Come costruire con i mattoncini: smonti un castello e ne fai un altro. I mattoncini sono gli stessi, il peso totale non cambia."
+      ],
+      "esempio_svolto": [
+        "12 g di carbonio bruciano con 32 g di ossigeno",
+        "Massa dei reagenti = 12 + 32 = 44 g",
+        "Anidride carbonica prodotta: <b>44 g</b>"
+      ],
+      "prova": {
+        "domanda": "10 g di A reagiscono con 6 g di B formando solo C. Massa di C?",
+        "opzioni": [
+          "16 g",
+          "4 g",
+          "60 g",
+          "10 g"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10 + 6 = 16."
+      },
+      "perche": "È la prima legge quantitativa della chimica moderna: ha permesso di scrivere reazioni bilanciate."
+    },
+    {
+      "testo": "<b>Apparenti eccezioni</b>: se un legno brucia, la cenere pesa meno perché i prodotti gassosi (CO₂, vapore) se ne vanno nell'aria. Se invece il ferro arrugginisce, la massa <b>aumenta</b>, perché il ferro si combina con l'ossigeno dell'aria. In un recipiente <b>chiuso</b> la massa totale non cambia.",
+      "spiegazioni_alternative": [
+        "Chiediti: nel pesare ho contato tutti i reagenti e tutti i prodotti, compresi i gas? Se manca qualcosa, ritrovalo."
+      ],
+      "prova": {
+        "domanda": "Perché la cenere pesa meno del legno?",
+        "opzioni": [
+          "i prodotti gassosi si sono dispersi",
+          "la massa si è distrutta",
+          "il legno aveva acqua soltanto",
+          "la legge non vale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Massa conservata, ma in parte nell'aria."
+      },
+      "perche": "La legge vale per tutto il sistema, non solo per ciò che vediamo: va considerato anche ciò che entra o esce come gas."
+    },
+    {
+      "testo": "<b>Applicazione</b>: se conosci la massa di tutti tranne uno dei partecipanti, la ricavi per differenza. Se 20 g di calcare si scaldano e si ottengono 11,2 g di ossido di calcio, la massa di CO₂ liberata è 20 − 11,2 = <b>8,8 g</b>.",
+      "spiegazioni_alternative": [
+        "Mettilo in equazione: massa reagenti = massa prodotti, e isola l'incognita."
+      ],
+      "prova": {
+        "domanda": "15 g di un composto danno 9 g di un solido e un gas. Massa del gas?",
+        "opzioni": [
+          "6 g",
+          "24 g",
+          "9 g",
+          "15 g"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "15 − 9 = 6."
+      },
+      "perche": "Sapere quanto gas si è liberato da un solido scaldato si calcola senza raccoglierlo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Chi enunciò la legge di conservazione della massa?",
+      "opzioni": [
+        "Lavoisier",
+        "Dalton",
+        "Proust",
+        "Avogadro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Lavoisier",
+      "spiegazione": "Antoine Lavoisier."
+    },
+    {
+      "domanda": "10 g di idrogeno e 80 g di ossigeno reagiscono completamente. Massa dell'acqua?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.5,
+      "suggerimento": "Somma le masse.",
+      "spiegazione": "10 + 80 = 90 g."
+    },
+    {
+      "domanda": "Il ferro arrugginito pesa più del ferro iniziale perché…",
+      "opzioni": [
+        "ha preso ossigeno dall'aria",
+        "ha perso massa con la ruggine",
+        "si è dilatato ed è più pesante",
+        "la legge di Lavoisier non vale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ha preso ossigeno dall'aria",
+      "spiegazione": "Si è aggiunto ossigeno."
+    },
+    {
+      "domanda": "In una reazione in recipiente chiuso la massa totale…",
+      "opzioni": [
+        "resta costante",
+        "aumenta",
+        "diminuisce",
+        "dipende dal gas"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "resta costante",
+      "spiegazione": "Lavoisier."
+    }
+  ]
+}

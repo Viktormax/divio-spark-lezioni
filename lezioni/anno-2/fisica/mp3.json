@@ -1,0 +1,135 @@
+{
+  "id": "mp3",
+  "titolo": "Moto circolare uniforme",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La velocità è costante in modulo, eppure c'è un'accelerazione: la lancetta, la ruota, la Luna... Perché cambiare direzione vuol dire accelerare?",
+    "goals": [
+      "Descrivere un moto circolare con periodo, frequenza e velocità angolare",
+      "Collegare velocità lineare e angolare",
+      "Calcolare l'accelerazione centripeta",
+      "Riconoscere la forza centripeta nelle situazioni reali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel <b>moto circolare uniforme</b> il corpo percorre una circonferenza di raggio r con velocità di modulo costante. <b>Periodo T</b>: tempo di un giro (s). <b>Frequenza f = 1/T</b> (Hz, giri al secondo). <b>Velocità lineare v = 2πr/T</b> (m/s, tangente). <b>Velocità angolare ω = 2π/T = 2πf</b> (rad/s). Il legame è <b>v = ω·r</b>. Cambia r e T nella simulazione.",
+      "spiegazioni_alternative": [
+        "Due punti su un disco che ruota (uno vicino al centro, uno al bordo) hanno la stessa ω ma velocità lineari diverse: il bordo percorre più strada nello stesso tempo.",
+        "Giri al minuto (rpm) → rad/s: moltiplica per 2π/60 ≈ 0,105."
+      ],
+      "esempio_svolto": [
+        "Ruota di raggio 0,3 m che fa 120 giri/min",
+        "f = 2 Hz → T = 0,5 s",
+        "ω = 2π · 2 ≈ <b>12,6 rad/s</b>",
+        "v = 12,6 · 0,3 ≈ <b>3,77 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Se raddoppia il periodo T, la velocità angolare…",
+        "opzioni": [
+          "dimezza",
+          "raddoppia",
+          "resta uguale",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ω = 2π/T."
+      },
+      "perche": "In un giro l'angolo spazzato è 2π rad e la distanza percorsa 2πr: dividendo per T si ottengono ω e v. Il radiante è l'angolo \"naturale\": 1 rad = arco lungo quanto il raggio, quindi arco = r·θ.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Accelerazione centripeta</b>. La velocità ha modulo costante ma <b>direzione variabile</b>: quindi c'è accelerazione (cambia il vettore velocità). È diretta verso il <b>centro</b> e vale <b>aₙ = v²/r = ω²·r</b>. Cambia il suo modulo solo se cambiano v o r: a parità di velocità, curve più strette (r minore) richiedono accelerazioni maggiori.",
+      "spiegazioni_alternative": [
+        "In macchina in curva ti senti spinto verso l'esterno: in realtà il tuo corpo tende a proseguire dritto e l'auto lo \"costringe\" a curvare."
+      ],
+      "esempio_svolto": [
+        "Auto che percorre una curva di raggio 50 m a 20 m/s",
+        "aₙ = 400/50 = <b>8 m/s²</b>",
+        "Quasi 0,8 g: serve molto attrito."
+      ],
+      "prova": {
+        "domanda": "L'accelerazione nel moto circolare uniforme è diretta…",
+        "opzioni": [
+          "verso il centro",
+          "lungo la tangente",
+          "verso l'esterno",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Centripeta."
+      },
+      "perche": "Dopo un breve tempo Δt la velocità ruota di un angolo Δθ; la differenza vettoriale Δv punta verso il centro e ha modulo v·Δθ, dunque a = v·Δθ/Δt = v·ω = v²/r. Non serve una forza \"in avanti\": serve una forza che curvi."
+    },
+    {
+      "testo": "<b>Forza centripeta</b>. Per il secondo principio, serve una forza risultante verso il centro: <b>F = m·v²/r</b>. Non è una nuova forza: è il nome della risultante di quelle presenti. Per un sasso legato a un filo è la <b>tensione</b>; per un'auto in curva è l'<b>attrito</b> (statico!); per la Luna è la <b>gravità</b>; per un satellite, ancora la gravità. Se la forza viene a mancare il corpo prosegue <b>sulla tangente</b>, non verso l'esterno.",
+      "spiegazioni_alternative": [
+        "Domanda chiave: quale forza reale spinge verso il centro in questo caso? Filo, attrito, gravità, normale..."
+      ],
+      "esempio_svolto": [
+        "Auto di 1000 kg, curva di raggio 50 m, μs = 0,8. Velocità massima? (g = 10)",
+        "μs·m·g = m·v²/r → v = √(μs·g·r) = √(0,8·10·50) = <b>20 m/s = 72 km/h</b>"
+      ],
+      "prova": {
+        "domanda": "Se l'attrito scende (strada bagnata), la velocità massima in curva…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "resta uguale",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "v = √(μ g r)."
+      },
+      "perche": "Se tagli il filo del sasso che ruota, vola via tangenzialmente (primo principio). Per questo si dice che la \"forza centrifuga\" non esiste come forza reale, è un effetto del riferimento in rotazione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "T = 5 s: frequenza (Hz)",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.005,
+      "suggerimento": "1/T.",
+      "spiegazione": "0,2."
+    },
+    {
+      "domanda": "r = 2 m, T = π s: velocità lineare (m/s)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "2πr/T.",
+      "spiegazione": "4π/π = 4."
+    },
+    {
+      "domanda": "v = 10 m/s, r = 5 m: aₙ (m/s²)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "v²/r.",
+      "spiegazione": "100/5."
+    },
+    {
+      "domanda": "Se si spezza il filo, il sasso…",
+      "opzioni": [
+        "prosegue sulla tangente",
+        "va verso il centro",
+        "va verso l'esterno radialmente",
+        "si ferma"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prosegue sulla tangente",
+      "spiegazione": "Primo principio."
+    },
+    {
+      "domanda": "Raddoppiando la velocità a parità di raggio, la forza centripeta…",
+      "opzioni": [
+        "quadruplica",
+        "raddoppia",
+        "resta uguale",
+        "si dimezza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quadruplica",
+      "spiegazione": "F ∝ v²."
+    }
+  ]
+}

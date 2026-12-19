@@ -1,0 +1,137 @@
+{
+  "id": "ci3",
+  "titolo": "Tangenti alla circonferenza",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Dal punto di vista di una circonferenza, una retta tangente è quella che la sfiora senza entrare. Si trova in due modi, a seconda che il punto sia sulla circonferenza o fuori.",
+    "goals": [
+      "Trovare la tangente in un punto della circonferenza",
+      "Trovare le tangenti da un punto esterno",
+      "Contare le tangenti possibili"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>tangente in un punto P della circonferenza è perpendicolare al raggio CP</b>. Quindi il suo coefficiente angolare è l'<b>opposto del reciproco</b> di quello di CP: m_t = −1/m_CP.",
+      "spiegazioni_alternative": [
+        "Per x² + y² = r² la tangente in (x₀; y₀) è subito <b>x₀x + y₀y = r²</b>: qui 3x + 4y = 25."
+      ],
+      "esempio_svolto": [
+        "Circonferenza x² + y² = 25, punto P(3; 4)",
+        "m_CP = 4/3, quindi m_t = −3/4.",
+        "y − 4 = −3/4 (x − 3), cioè 4y − 16 = −3x + 9.",
+        "Tangente: <b>3x + 4y − 25 = 0</b>."
+      ],
+      "prova": {
+        "domanda": "Il raggio ha coefficiente angolare 2. La tangente ha…",
+        "opzioni": [
+          "−1/2",
+          "1/2",
+          "−2",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "m_t = −1/m_CP."
+      },
+      "perche": "Una retta che sfiora il cerchio in un punto non può \"inclinarsi\" verso l'interno: ha la direzione perpendicolare al raggio.",
+      "interattivo": true
+    },
+    {
+      "testo": "Da un <b>punto esterno P</b> si possono tracciare <b>due tangenti</b>. Si scrive il fascio di rette per P (y − y₀ = m(x − x₀)) e si impone che la distanza dal centro sia uguale al raggio. Le soluzioni per m sono i coefficienti delle tangenti.",
+      "spiegazioni_alternative": [
+        "Da un punto esterno partono due tangenti. Scrivi tutte le rette che passano per P (fascio) con pendenza m, poi imponi che la distanza dal centro sia uguale al raggio. L'equazione in m ha due soluzioni: sono le pendenze delle due tangenti."
+      ],
+      "esempio_svolto": [
+        "Circonferenza x² + y² = 9, punto P(5; 0)",
+        "Fascio: y = m(x − 5), cioè mx − y − 5m = 0.",
+        "d = |−5m|/√(m² + 1) = 3, quindi 25m² = 9m² + 9, 16m² = 9.",
+        "m = ±3/4.",
+        "Tangenti: <b>y = ±3/4 (x − 5)</b>."
+      ],
+      "prova": {
+        "domanda": "Se dall'esterno si ottengono due valori di m, le tangenti sono…",
+        "opzioni": [
+          "2",
+          "1",
+          "4",
+          "infinite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un valore di m per ogni tangente."
+      },
+      "perche": "Tra tutte le rette per P, solo due hanno d = r. Imponendo la condizione diventa un'equazione in m, e di solito è di secondo grado: due soluzioni."
+    },
+    {
+      "testo": "Quante tangenti da un punto? Dipende da dove si trova: <b>dentro</b> la circonferenza 0 tangenti, <b>sulla</b> circonferenza 1 tangente, <b>fuori</b> 2 tangenti. Anche la retta verticale va controllata: il fascio y − y₀ = m(x − x₀) non include x = x₀.",
+      "approfondimento": "Se risolvendo ottieni solo una soluzione per m, la seconda tangente è probabilmente la retta verticale x = x₀: controlla la distanza del centro dalla verticale.",
+      "spiegazioni_alternative": [
+        "Se il punto è dentro il cerchio nessuna retta è tangente; se è sulla circonferenza ce n'è una sola; se è fuori ce ne sono due. Occhio: il fascio y − y₀ = m(x − x₀) non contiene la retta verticale, quindi controllala a parte."
+      ],
+      "prova": {
+        "domanda": "Un punto interno alla circonferenza ha…",
+        "opzioni": [
+          "0 tangenti",
+          "1 tangente",
+          "2 tangenti",
+          "infinite tangenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ogni retta per un punto interno è secante."
+      },
+      "perche": "Dentro il cerchio ogni retta per il punto taglia la circonferenza. Fuori, due direzioni la sfiorano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Tangente a x² + y² = 25 in (5; 0)",
+      "opzioni": [
+        "x = 5",
+        "y = 0",
+        "y = 5",
+        "x = 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = 5",
+      "spiegazione": "Il raggio è orizzontale, la tangente verticale."
+    },
+    {
+      "domanda": "Tangente a x² + y² = 25 in (3; 4): termine noto di 3x + 4y − k = 0",
+      "risposta_numerica": 25,
+      "tolleranza": 0.01,
+      "suggerimento": "3·3 + 4·4.",
+      "spiegazione": "k = 25."
+    },
+    {
+      "domanda": "Quante tangenti si tracciano da un punto esterno?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Sempre lo stesso numero.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Il raggio CP ha m = −1/3. La tangente in P ha m…",
+      "opzioni": [
+        "3",
+        "−3",
+        "1/3",
+        "−1/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3",
+      "spiegazione": "−1/(−1/3) = 3."
+    },
+    {
+      "domanda": "Nel fascio y − y₀ = m(x − x₀) manca la retta…",
+      "opzioni": [
+        "verticale x = x₀",
+        "orizzontale",
+        "passante per il centro",
+        "con m = 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "verticale x = x₀",
+      "spiegazione": "Una verticale non ha coefficiente angolare."
+    }
+  ]
+}

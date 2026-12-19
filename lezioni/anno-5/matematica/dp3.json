@@ -1,0 +1,121 @@
+{
+  "id": "dp3",
+  "titolo": "La distribuzione normale",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Altezze, errori di misura, punteggi dei test: quando molti piccoli fattori casuali si sommano, il risultato ha la forma di una campana. È la distribuzione normale, la più importante della statistica.",
+    "goals": [
+      "Descrivere la curva normale",
+      "Usare la regola 68-95-99,7",
+      "Standardizzare con lo z-score"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>distribuzione normale</b> è continua, simmetrica, a campana, descritta da due numeri: la media <b>μ</b> (il centro) e la deviazione standard <b>σ</b> (la larghezza). La probabilità di un intervallo è l'<b>area</b> sotto la curva: ecco il legame con gli integrali. L'area totale è 1.",
+      "spiegazioni_alternative": [
+        "La distribuzione normale è la classica campana: simmetrica attorno alla media μ, larga secondo σ. La probabilità di un intervallo è l'area sotto la curva, e l'area totale è 1. Per questo serve l'integrale."
+      ],
+      "prova": {
+        "domanda": "La normale è simmetrica rispetto a…",
+        "opzioni": [
+          "la media",
+          "lo zero",
+          "σ",
+          "la moda soltanto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Centro della campana."
+      },
+      "perche": "Nei fenomeni continui nessun singolo valore ha probabilità positiva: contano gli intervalli, e la probabilità è l'integrale della densità."
+    },
+    {
+      "testo": "<b>Regola 68–95–99,7</b>: in una normale, circa il <b>68%</b> dei valori sta entro μ ± σ, il <b>95%</b> entro μ ± 2σ, il <b>99,7%</b> entro μ ± 3σ.",
+      "spiegazioni_alternative": [
+        "Ricorda 68–95–99,7: circa il 68% dei dati sta a meno di una σ dalla media, il 95% a meno di due, il 99,7% a meno di tre. Esempio: altezze con μ = 170 cm, σ = 6: il 95% sta tra 158 e 182."
+      ],
+      "esempio_svolto": [
+        "QI con μ = 100, σ = 15",
+        "Entro 85–115: circa 68%.",
+        "Entro 70–130: circa 95%.",
+        "Sopra 130: circa il 2,5% (metà del 5% restante)."
+      ],
+      "prova": {
+        "domanda": "Altezze con μ = 170 cm, σ = 6: circa il 95% sta tra…",
+        "opzioni": [
+          "158 e 182",
+          "164 e 176",
+          "152 e 188",
+          "170 e 182"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "μ ± 2σ."
+      },
+      "perche": "È un modo rapido per valutare cosa è \"normale\" e cosa è raro: oltre 3σ dalla media un valore è eccezionale."
+    },
+    {
+      "testo": "<b>Standardizzazione</b>: lo <b>z-score</b> z = (x − μ)/σ dice a quante deviazioni standard dalla media si trova x. Ogni normale diventa la normale standard (μ = 0, σ = 1) e si usano le stesse tabelle. Un valore con z = 2 è tra il 2,5% più alti.",
+      "spiegazioni_alternative": [
+        "Lo z-score dice \"quanto sei lontano dalla media, in unità di deviazione standard\". Così puoi confrontare grandezze diverse: un voto 85 con μ = 70, σ = 10 ha z = 1,5. Z = 2 significa essere tra il 2,5% più alti."
+      ],
+      "esempio_svolto": [
+        "Test con μ = 70, σ = 10; il tuo voto è 90",
+        "z = (90 − 70)/10 = <b>2</b>.",
+        "Fai meglio di circa il 97,5% dei partecipanti."
+      ],
+      "prova": {
+        "domanda": "μ = 50, σ = 4, x = 58: z =",
+        "opzioni": [
+          "2",
+          "8",
+          "0,5",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(58 − 50)/4."
+      },
+      "perche": "Permette di confrontare grandezze diverse: un voto di 90 in un test con σ = 5 è molto più eccezionale di 90 in un test con σ = 15."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "z per x = 120, μ = 100, σ = 10.",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "(120 − 100)/10.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Entro μ ± σ cade circa il…",
+      "opzioni": [
+        "68%",
+        "95%",
+        "50%",
+        "99,7%"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "68%",
+      "spiegazione": "Regola 68–95–99,7."
+    },
+    {
+      "domanda": "μ = 100, σ = 15: qual è l'intervallo che contiene circa il 95%?",
+      "opzioni": [
+        "70–130",
+        "85–115",
+        "55–145",
+        "100–130"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "70–130",
+      "spiegazione": "μ ± 2σ."
+    },
+    {
+      "domanda": "L'area totale sotto la curva normale vale…",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "Probabilità totale.",
+      "spiegazione": "1."
+    }
+  ]
+}

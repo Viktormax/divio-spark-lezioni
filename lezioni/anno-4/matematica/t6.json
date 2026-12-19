@@ -1,0 +1,363 @@
+{
+  "id": "t6",
+  "titolo": "La relazione fondamentale",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Pitagora lo conosci già. Ora scopri che è nascosto dentro il cerchio e ti regala la formula più usata di tutta la goniometria. La userai ogni volta che hai il seno e ti serve il coseno, o il contrario.",
+    "goals": [
+      "Spiegare da dove viene sin²α + cos²α = 1",
+      "Ricavare coseno da seno e viceversa",
+      "Scegliere il segno giusto dal quadrante"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel cerchio unitario il triangolo rettangolo ha ipotenusa 1 (il raggio) e come cateti il coseno e il seno di α. Muovi P e guardalo cambiare forma.",
+      "spiegazioni_alternative": [
+        "Immagina il raggio come una scala appoggiata al muro. La base è il coseno, l'altezza raggiunta è il seno, la scala è sempre lunga 1."
+      ],
+      "perche": "Per questo il cerchio è così utile: contiene un triangolo rettangolo per ogni angolo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Pitagora dice: cateto² + cateto² = ipotenusa². Qui <b>sin²α + cos²α = 1</b>, per qualsiasi α e in qualsiasi quadrante. Controlla la somma in basso mentre muovi P.",
+      "approfondimento": "sin²α significa (sin α)², non sin(α²). È la relazione fondamentale da cui si ricavano molte altre formule, per esempio 1 + tan²α = 1/cos²α.",
+      "spiegazioni_alternative": [
+        "P ha coordinate (x, y) con x² + y² = 1: è l'equazione del cerchio unitario! sin² + cos² = 1 è la stessa equazione scritta con seno e coseno."
+      ],
+      "prova": {
+        "domanda": "Se cos α = 0, quanto vale sin²α?",
+        "opzioni": [
+          "0",
+          "1",
+          "−1",
+          "1/2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "sin² = 1 − 0 = 1."
+      },
+      "perche": "Anche se il coseno è negativo, il quadrato lo rende positivo: i segni spariscono. Per questo la formula vale ovunque.",
+      "interattivo": true
+    },
+    {
+      "testo": "A cosa serve: se conosci uno tra seno e coseno, ricavi l'altro. Poi il segno lo decide il quadrante.",
+      "spiegazioni_alternative": [
+        "Tre passi: sostituisci nella formula, estrai la radice con ±, scegli il segno guardando il quadrante."
+      ],
+      "esempio_svolto": [
+        "sin α = 3/5, α nel secondo quadrante: trova cos α",
+        "cos²α = 1 − sin²α = 1 − 9/25 = <b>16/25</b>.",
+        "cos α = ± 4/5.",
+        "Secondo quadrante, a sinistra → coseno negativo: <b>cos α = −4/5</b>."
+      ],
+      "prova": {
+        "domanda": "sin α = 5/13, primo quadrante. Quanto vale cos α?",
+        "opzioni": [
+          "12/13",
+          "8/13",
+          "13/12",
+          "5/12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos² = 1 − 25/169 = 144/169, quindi cos = 12/13."
+      },
+      "perche": "Compare un ± perché il quadrato cancella il segno: due angoli diversi (uno per quadrante) hanno lo stesso seno ma coseni opposti.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "sin²α + cos²α vale sempre…",
+      "opzioni": [
+        "0",
+        "1",
+        "2",
+        "dipende da α"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "È il teorema di Pitagora sul cerchio unitario."
+    },
+    {
+      "domanda": "sin α = 0,6 e α è nel primo quadrante. Quanto vale cos α?",
+      "risposta_numerica": 0.8,
+      "tolleranza": 0.01,
+      "suggerimento": "cos² = 1 − 0,36 = 0,64.",
+      "spiegazione": "√0,64 = 0,8."
+    },
+    {
+      "domanda": "Se cos α = 0,5, quanto vale sin²α?",
+      "risposta_numerica": 0.75,
+      "tolleranza": 0.01,
+      "suggerimento": "sin² = 1 − cos².",
+      "spiegazione": "1 − 0,25 = 0,75."
+    },
+    {
+      "domanda": "Se sin α = 1, quanto vale cos α?",
+      "opzioni": [
+        "0",
+        "1",
+        "−1",
+        "1/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "cos² = 1 − 1 = 0."
+    },
+    {
+      "domanda": "Perché vale sin²α + cos²α = 1?",
+      "opzioni": [
+        "È Pitagora nel triangolo del cerchio unitario",
+        "È solo una convenzione per semplificare i calcoli",
+        "Perché il raggio del cerchio unitario è 2",
+        "Vale solo per l'angolo di 45°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "È Pitagora nel triangolo del cerchio unitario",
+      "spiegazione": "I cateti sono cos α e sin α, l'ipotenusa è il raggio 1."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-t6-a",
+      "type": "espressione",
+      "lez": "t6",
+      "liv": "medio",
+      "titolo": "Quadrato di una somma e relazione fondamentale",
+      "q": "Semplifica fino a ottenere un numero.",
+      "start": "(sin(x)+cos(x))^2-2sin(x)cos(x)",
+      "forma": "numero",
+      "hint": [
+        "Sviluppa il quadrato. Poi cerca sin²x + cos²x."
+      ],
+      "svolto": [
+        {
+          "e": "sin(x)^2+2sin(x)cos(x)+cos(x)^2-2sin(x)cos(x)",
+          "c": "sviluppo il quadrato"
+        },
+        {
+          "e": "sin(x)^2+cos(x)^2",
+          "c": "si annullano i doppi prodotti"
+        },
+        {
+          "e": "1",
+          "c": "relazione fondamentale: sin²x + cos²x = 1"
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "esm4-t6-b",
+      "type": "espressione",
+      "lez": "t6",
+      "liv": "verifica",
+      "titolo": "Semplificazione con la relazione fondamentale",
+      "q": "Semplifica l’espressione fino a ottenere una sola funzione (sin x ≠ 0).",
+      "start": "(1-cos(x)^2)/sin(x)",
+      "forma": "ris",
+      "ris": "sin(x)",
+      "hint": [
+        "1 − cos²x = sin²x."
+      ],
+      "svolto": [
+        {
+          "e": "sin(x)^2/sin(x)",
+          "c": "1 − cos²x = sin²x"
+        },
+        {
+          "e": "sin(x)",
+          "c": "semplifico per sin x"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "1/sin(x)",
+          "msg": "Non puoi eliminare cos²x come se fosse un fattore: 1 − cos²x è una differenza, non un prodotto."
+        }
+      ]
+    },
+    {
+      "id": "esm4-t6-c",
+      "type": "espressione",
+      "lez": "t6",
+      "liv": "verifica",
+      "titolo": "Tangente e coseno",
+      "q": "Semplifica fino a ottenere una sola funzione.",
+      "start": "tan(x)*cos(x)+sin(x)",
+      "forma": "ris",
+      "ris": "2sin(x)",
+      "hint": [
+        "tan x = sin x / cos x."
+      ],
+      "svolto": [
+        {
+          "e": "sin(x)/cos(x)*cos(x)+sin(x)",
+          "c": "scrivo la tangente come rapporto"
+        },
+        {
+          "e": "sin(x)+sin(x)",
+          "c": "semplifico cos x"
+        },
+        {
+          "e": "2sin(x)",
+          "c": "sommo"
+        }
+      ],
+      "min": 1
+    },
+    {
+      "id": "esm4-t6-d",
+      "type": "problema",
+      "lez": "t6",
+      "liv": "medio",
+      "titolo": "Dal seno al coseno",
+      "q": "Un angolo α del primo quadrante ha sin α = 3/5.",
+      "dati": [
+        "sin α = 3/5",
+        "α nel primo quadrante"
+      ],
+      "incognite": "cos α e tan α",
+      "parti": [
+        {
+          "q": "Quanto vale cos α? (scrivi un numero decimale, per esempio 0,6)",
+          "sol": {
+            "v": 0.8,
+            "tol": 0.001
+          },
+          "hint": [
+            "cos²α = 1 − sin²α.",
+            "Nel primo quadrante il coseno è positivo."
+          ],
+          "errs": [
+            {
+              "v": 0.64,
+              "msg": "0,64 è cos²α. Devi estrarre la radice quadrata."
+            },
+            {
+              "v": -0.8,
+              "msg": "Nel primo quadrante il coseno è positivo."
+            }
+          ],
+          "svolto": [
+            "cos²α = 1 − 9/25 = 16/25, quindi cos α = 4/5 = 0,8."
+          ]
+        },
+        {
+          "q": "Quanto vale tan α?",
+          "sol": {
+            "v": 0.75,
+            "tol": 0.001
+          },
+          "hint": [
+            "tan α = sin α / cos α."
+          ],
+          "svolto": [
+            "tan α = (3/5)/(4/5) = 3/4 = 0,75."
+          ]
+        },
+        {
+          "q": "Se α fosse nel secondo quadrante, quanto varrebbe cos α?",
+          "sol": {
+            "v": -0.8,
+            "tol": 0.001
+          },
+          "errs": [
+            {
+              "v": 0.8,
+              "msg": "Nel secondo quadrante il coseno è negativo."
+            }
+          ],
+          "svolto": [
+            "Il valore assoluto non cambia, ma nel secondo quadrante cos α < 0: cos α = −0,8."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esm4-ord-a",
+      "type": "ordina",
+      "lez": "t6",
+      "liv": "medio",
+      "titolo": "Dimostrazione guidata: 1 + tan²x",
+      "q": "Ordina i passaggi per dimostrare che 1 + tan²x = 1/cos²x (cos x ≠ 0).",
+      "items": [
+        "1 + tan²x = 1 + sin²x / cos²x",
+        "= (cos²x + sin²x) / cos²x",
+        "= 1 / cos²x, perché cos²x + sin²x = 1"
+      ],
+      "nota": "Si scrive la tangente come rapporto, si porta tutto allo stesso denominatore e si usa la relazione fondamentale."
+    },
+    {
+      "id": "esm4-t2-ap",
+      "type": "aperta",
+      "lez": "t6",
+      "liv": "medio",
+      "titolo": "Perché sin²x + cos²x = 1",
+      "q": "Spiega con parole tue perché la relazione sin²x + cos²x = 1 vale per ogni angolo.",
+      "parole": [
+        25,
+        90
+      ],
+      "traccia": [
+        "Dove sono seno e coseno sul cerchio unitario?",
+        "Quale teorema collega le due coordinate e il raggio?"
+      ],
+      "modello": "Sul cerchio unitario un angolo individua un punto, le cui coordinate sono il coseno (ascissa) e il seno (ordinata). Il punto sta a distanza 1 dall’origine, perché il raggio è 1. Il segmento dall’origine al punto è l’ipotenusa di un triangolo rettangolo con cateti cos x e sin x. Per il teorema di Pitagora cos²x + sin²x = 1 per qualunque angolo.",
+      "concetti": [
+        {
+          "k": "cer",
+          "nome": "Cerchio unitario di raggio 1",
+          "sin": [
+            "cerchio unitario",
+            "circonferenza goniometrica",
+            "raggio 1",
+            "raggio+uno",
+            "raggio+1"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "coo",
+          "nome": "Seno e coseno come coordinate del punto",
+          "sin": [
+            "coordinate",
+            "ascissa+ordinata",
+            "coseno+ascissa",
+            "seno+ordinata"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pit",
+          "nome": "Teorema di Pitagora",
+          "sin": [
+            "Pitagora"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ogn",
+          "nome": "Vale per ogni angolo",
+          "sin": [
+            "qualunque angolo",
+            "ogni angolo",
+            "qualsiasi angolo",
+            "per tutti gli angoli"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "solo+30",
+            "solo+45"
+          ],
+          "msg": "La relazione non vale solo per gli angoli notevoli: vale per ogni angolo."
+        }
+      ]
+    }
+  ]
+}

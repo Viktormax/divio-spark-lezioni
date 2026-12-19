@@ -1,0 +1,149 @@
+{
+  "id": "dq2",
+  "titolo": "Segno di un prodotto e disequazioni fratte",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando le disequazioni hanno più fattori o una frazione non basta una parabola sola. Serve un metodo: studiare il segno di ogni pezzo e metterli in una tabella.",
+    "goals": [
+      "Costruire una tabella dei segni",
+      "Risolvere disequazioni fratte senza moltiplicare per il denominatore",
+      "Risolvere sistemi di disequazioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per un <b>prodotto</b> studi il segno di ogni fattore e li combini con la regola dei segni. Si costruisce una <b>tabella</b>: una riga per fattore, una colonna per ogni intervallo tra le radici. Una linea continua = positivo, tratteggiata = negativo.",
+      "spiegazioni_alternative": [
+        "I segni si alternano a ogni radice semplice. Se parti dall'ultima zona (a destra) sai che il segno è quello del coefficiente principale."
+      ],
+      "esempio_svolto": [
+        "(x − 2)(x + 1)(x − 4) > 0",
+        "Radici in ordine: −1, 2, 4.",
+        "Prima di −1 tutti e tre i fattori sono negativi: prodotto negativo.",
+        "Tra −1 e 2 un fattore diventa positivo: due negativi, prodotto positivo.",
+        "Tra 2 e 4: un solo negativo, prodotto negativo. Dopo 4: tutti positivi, prodotto positivo.",
+        "Soluzione: <b>−1 &lt; x &lt; 2 oppure x &gt; 4</b>."
+      ],
+      "prova": {
+        "domanda": "(x − 1)(x − 3) < 0 è vera per…",
+        "opzioni": [
+          "1 < x < 3",
+          "x < 1 oppure x > 3",
+          "x < 3",
+          "x > 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il prodotto è negativo tra le radici."
+      },
+      "perche": "Un prodotto è positivo quando ha un numero pari di fattori negativi. La tabella conta i negativi per te."
+    },
+    {
+      "testo": "<b>Disequazioni fratte</b>: non moltiplicare mai per il denominatore, perché non ne conosci il segno. Porta tutto a un lato, riduci a un'unica frazione e studia <b>numeratore e denominatore</b> in una tabella. Il denominatore non può mai essere zero.",
+      "approfondimento": "Il denominatore va sempre preso con il segno \">\" stretto, anche quando la disequazione è \"≥\": un denominatore nullo non è mai accettabile.",
+      "spiegazioni_alternative": [
+        "Moltiplicare per il denominatore è rischioso: se è negativo il verso cambia, se è positivo no, e non lo sai finché non lo studi. Allora lascia la frazione, studia il segno di sopra e di sotto, e leggi dove il quoziente è positivo o negativo. Il denominatore uguale a zero non si può mai usare."
+      ],
+      "esempio_svolto": [
+        "(x − 1)/(x + 2) ≥ 0",
+        "Numeratore ≥ 0 per x ≥ 1. Denominatore > 0 per x > −2.",
+        "Il quoziente è positivo se i segni sono uguali: x &lt; −2 (entrambi negativi) oppure x ≥ 1 (entrambi positivi).",
+        "x = 1 annulla il numeratore ed è ammesso (≥). x = −2 annulla il denominatore ed è escluso.",
+        "Soluzione: <b>x &lt; −2 oppure x ≥ 1</b>."
+      ],
+      "prova": {
+        "domanda": "(x + 3)/(x − 1) > 0 è vera per…",
+        "opzioni": [
+          "x < −3 oppure x > 1",
+          "−3 < x < 1",
+          "x > −3",
+          "x > 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Numeratore e denominatore hanno segno concorde fuori dalle radici −3 e 1."
+      },
+      "perche": "Se moltiplichi per un'espressione che può essere negativa, devi invertire il verso, ma non sai quando. La tabella evita il problema."
+    },
+    {
+      "testo": "Un <b>sistema di disequazioni</b> richiede che valgano tutte insieme: si risolve ciascuna e si prende l'<b>intersezione</b> delle soluzioni. Conviene disegnare le soluzioni su rette parallele e cercare la zona comune.",
+      "spiegazioni_alternative": [
+        "Se le zone non si sovrappongono, il sistema è impossibile."
+      ],
+      "esempio_svolto": [
+        "{ x² − 4 < 0 ; x − 1 > 0 }",
+        "Prima: −2 < x < 2. Seconda: x > 1.",
+        "Zona comune: tra 1 e 2.",
+        "Soluzione: <b>1 &lt; x &lt; 2</b>."
+      ],
+      "prova": {
+        "domanda": "{ x > 3 ; x < 5 } ha soluzione…",
+        "opzioni": [
+          "3 < x < 5",
+          "x > 5",
+          "x < 3",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Intersezione dei due intervalli."
+      },
+      "perche": "\"E\" in logica significa intersezione: x deve soddisfare la prima e la seconda e le altre."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(x + 2)(x − 5) > 0 per…",
+      "opzioni": [
+        "x < −2 oppure x > 5",
+        "−2 < x < 5",
+        "x < −5 oppure x > 2",
+        "x < 2 oppure x > 5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x < −2 oppure x > 5",
+      "spiegazione": "Prodotto positivo fuori dalle radici."
+    },
+    {
+      "domanda": "(x − 4)/(x + 1) < 0 per…",
+      "opzioni": [
+        "−1 < x < 4",
+        "x < −1 oppure x > 4",
+        "x < 4",
+        "x > −1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−1 < x < 4",
+      "spiegazione": "Segni discordi tra le radici."
+    },
+    {
+      "domanda": "Quale valore non può mai essere soluzione di (x − 1)/(x + 2) ≥ 0?",
+      "risposta_numerica": -2,
+      "tolleranza": 0.01,
+      "suggerimento": "Annulla il denominatore.",
+      "spiegazione": "In x = −2 il denominatore vale 0."
+    },
+    {
+      "domanda": "{ x² − 9 < 0 ; x > 0 } ha soluzione…",
+      "opzioni": [
+        "0 < x < 3",
+        "−3 < x < 3",
+        "x > 3",
+        "x > 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 < x < 3",
+      "spiegazione": "Intersezione di −3 < x < 3 con x > 0."
+    },
+    {
+      "domanda": "Perché non si moltiplica per il denominatore in una disequazione fratta?",
+      "opzioni": [
+        "Non si sa se è positivo o negativo",
+        "È vietato dalle regole",
+        "Il risultato sarebbe sempre sbagliato",
+        "Si perdono le radici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Non si sa se è positivo o negativo",
+      "spiegazione": "Il segno del denominatore decide il verso."
+    }
+  ]
+}

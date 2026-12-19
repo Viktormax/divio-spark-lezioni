@@ -1,0 +1,200 @@
+{
+  "id": "fd1",
+  "titolo": "Pressione e legge di Pascal",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un tacco a spillo buca il parquet, un elefante no. Con la stessa forza, l'effetto dipende da quanta superficie la riceve. Questa è la pressione.",
+    "goals": [
+      "Definire la pressione",
+      "Usare le unità (Pa, atm, bar)",
+      "Enunciare la legge di Pascal",
+      "Calcolare il torchio idraulico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>pressione</b> è il rapporto tra la forza <b>perpendicolare</b> a una superficie e la sua area: <b>p = F/A</b>. Unità SI: il <b>pascal</b>, 1 Pa = 1 N/m². Un pascal è piccolissimo, per questo si usano anche l'atmosfera (1 atm ≈ 1,013 × 10⁵ Pa), il bar (10⁵ Pa) e l'ettopascal. Stessa forza su area minore = pressione maggiore.",
+      "spiegazioni_alternative": [
+        "Stessa forza, area piccola → pressione alta (spillo). Stessa forza, area grande → pressione bassa (racchette da neve)."
+      ],
+      "esempio_svolto": [
+        "Una persona di 70 kg (686 N) su due piedi, area totale 0,04 m²",
+        "p = 686/0,04 = <b>17 150 Pa ≈ 0,17 atm</b>",
+        "Sui tacchi a spillo (area 1 cm² = 10⁻⁴ m², sostenuta da un tacco): p = 686/10⁻⁴ = <b>6,9 MPa</b>!"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando l'area a parità di forza, la pressione…",
+        "opzioni": [
+          "dimezza",
+          "raddoppia",
+          "resta uguale",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p = F/A."
+      },
+      "perche": "Per questo i chiodi hanno la punta, i coltelli sono affilati e le racchette da neve sono larghe: servono a far aumentare o diminuire la pressione a parità di forza. La pressione è uno scalare (non ha direzione), anche se la forza che produce è perpendicolare alla superficie."
+    },
+    {
+      "testo": "<b>Legge di Pascal</b>: in un liquido in quiete, una variazione di pressione applicata in un punto si trasmette <b>inalterata a tutti i punti</b> del liquido e alle pareti. È ciò che permette al <b>torchio idraulico</b>: due pistoni di area A₁ (piccola) e A₂ (grande) collegati da un liquido. Se spingo con F₁ sul piccolo, p = F₁/A₁ e la stessa p agisce sul grande: <b>F₂ = F₁·A₂/A₁</b>. Muovi le aree nella simulazione.",
+      "spiegazioni_alternative": [
+        "Pensa a una leva \"idraulica\": il rapporto delle aree è il rapporto delle forze.",
+        "Non è una macchina che crea energia: forza 20 volte maggiore, ma spostamento 20 volte minore."
+      ],
+      "esempio_svolto": [
+        "F₁ = 50 N, A₁ = 5 cm², A₂ = 100 cm²",
+        "F₂ = 50 · 100/5 = <b>1000 N</b> (guadagno 20)",
+        "Il pistone piccolo va giù di 20 cm per alzare il grande di 1 cm."
+      ],
+      "prova": {
+        "domanda": "Il torchio idraulico moltiplica…",
+        "opzioni": [
+          "la forza",
+          "l'energia",
+          "il lavoro",
+          "la potenza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "F₂ = F₁·A₂/A₁, ma il lavoro si conserva."
+      },
+      "perche": "Funziona perché i liquidi sono praticamente incomprimibili e la pressione si distribuisce uniformemente. La forza si moltiplica, ma il <b>lavoro si conserva</b>: il pistone piccolo deve percorrere uno spazio A₂/A₁ volte più lungo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Pressione atmosferica</b>. Viviamo sotto una colonna d'aria alta decine di chilometri: al livello del mare la sua pressione è 1 atm = 101 325 Pa. Evangelista Torricelli la misurò con un tubo pieno di mercurio capovolto in una vaschetta: il mercurio scende fino a 760 mm e si ferma. Quindi 1 atm = 760 mmHg. Salendo di quota l'aria è meno densa e la pressione cala (a 5000 m circa metà).",
+      "spiegazioni_alternative": [
+        "1 atm è \"il peso di una colonna d'aria su 1 m²\": circa 10 tonnellate. Non ce ne accorgiamo perché dentro di noi la pressione è uguale."
+      ],
+      "esempio_svolto": [
+        "Esprimi 2 atm in Pa",
+        "2 · 101 325 ≈ <b>2,03 × 10⁵ Pa</b>"
+      ],
+      "prova": {
+        "domanda": "1 atm in mmHg:",
+        "opzioni": [
+          "760",
+          "1000",
+          "100",
+          "10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Torricelli."
+      },
+      "perche": "La colonna di mercurio si ferma quando la pressione del suo peso (ρ·g·h) uguaglia la pressione atmosferica. Con l'acqua (13,6 volte meno densa) il tubo dovrebbe essere alto circa 10 m: per questo una pompa a aspirazione non può sollevare l'acqua oltre i 10 m."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "F = 200 N su A = 0,5 m²: pressione (Pa)",
+      "risposta_numerica": 400,
+      "tolleranza": 1,
+      "suggerimento": "F/A.",
+      "spiegazione": "400."
+    },
+    {
+      "domanda": "Torchio: F₁ = 20 N, A₁ = 2 cm², A₂ = 50 cm². F₂ (N):",
+      "risposta_numerica": 500,
+      "tolleranza": 2,
+      "suggerimento": "F₁A₂/A₁.",
+      "spiegazione": "20 · 25."
+    },
+    {
+      "domanda": "Nel torchio idraulico si conserva…",
+      "opzioni": [
+        "il lavoro",
+        "la forza",
+        "lo spostamento",
+        "l'area"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il lavoro",
+      "spiegazione": "Energia."
+    },
+    {
+      "domanda": "La pressione atmosferica al livello del mare in Pa è circa…",
+      "opzioni": [
+        "10⁵",
+        "10³",
+        "10⁷",
+        "10"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "10⁵",
+      "spiegazione": "101 325 Pa."
+    },
+    {
+      "domanda": "La legge di Pascal vale per…",
+      "opzioni": [
+        "fluidi in quiete",
+        "solo gas",
+        "solo solidi",
+        "fluidi in moto veloce"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "fluidi in quiete",
+      "spiegazione": "Pressione trasmessa uniformemente."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-fd1-a",
+      "type": "problema",
+      "lez": "fd1",
+      "liv": "medio",
+      "titolo": "La pressione di una scatola",
+      "q": "Una scatola esercita sul tavolo una forza di 600 N, appoggiata su una base di 150 cm².",
+      "dati": [
+        "F = 600 N",
+        "S = 150 cm²"
+      ],
+      "parti": [
+        {
+          "q": "Esprimi la superficie in m².",
+          "sol": {
+            "v": 0.015,
+            "u": "m^2"
+          },
+          "hint": [
+            "1 cm² = 10⁻⁴ m²."
+          ],
+          "errs": [
+            {
+              "v": 0.15,
+              "msg": "1 cm² non è 10⁻³ m²: le superfici si convertono con il quadrato del fattore lineare (1 cm = 10⁻² m)."
+            }
+          ],
+          "svolto": [
+            "150 cm² = 150·10⁻⁴ m² = 0,015 m²."
+          ]
+        },
+        {
+          "q": "Calcola la pressione in pascal (notazione scientifica, due cifre significative).",
+          "sol": {
+            "v": 40000,
+            "u": "Pa",
+            "sci": true,
+            "sf": 2
+          },
+          "hint": [
+            "p = F / S."
+          ],
+          "svolto": [
+            "p = 600 / 0,015 = 4,0·10⁴ Pa."
+          ]
+        },
+        {
+          "q": "Esprimi la pressione in kPa.",
+          "sol": {
+            "v": 40,
+            "u": "kPa",
+            "strictUnit": true
+          },
+          "svolto": [
+            "40 000 Pa = 40 kPa."
+          ]
+        }
+      ]
+    }
+  ]
+}

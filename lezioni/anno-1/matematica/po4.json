@@ -1,0 +1,122 @@
+{
+  "id": "po4",
+  "titolo": "Divisione tra polinomi e Ruffini",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Dividere 17 per 5 dà 3 con resto 2. Anche i polinomi si dividono, con quoziente e resto. Se il divisore è x − a c'è una scorciatoia veloce, la regola di Ruffini, che userai per scomporre.",
+    "goals": [
+      "Dividere due polinomi",
+      "Applicare la regola di Ruffini",
+      "Usare il teorema del resto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La divisione tra polinomi segue la divisione tra numeri: dividi il termine di grado massimo del dividendo per quello del divisore, moltiplichi, sottrai, e ripeti finché il resto ha grado minore del divisore. In sintesi: <b>dividendo = divisore · quoziente + resto</b>.",
+      "spiegazioni_alternative": [
+        "Funziona come la divisione tra numeri. Dividi il primo termine del dividendo per il primo termine del divisore, scrivi il risultato, moltiplica per tutto il divisore, sottrai e ripeti. Ti fermi quando il resto ha grado minore del divisore."
+      ],
+      "esempio_svolto": [
+        "(x² + 5x + 6) ÷ (x + 2)",
+        "x² ÷ x = x: sottraggo x(x + 2) = x² + 2x, resta 3x + 6.",
+        "3x ÷ x = 3: sottraggo 3(x + 2) = 3x + 6, resta 0.",
+        "Quoziente <b>x + 3</b>, resto <b>0</b>."
+      ],
+      "prova": {
+        "domanda": "Se il resto è 0, il divisore è…",
+        "opzioni": [
+          "un fattore del dividendo",
+          "più grande del dividendo",
+          "uguale al quoziente",
+          "sempre x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dividendo = divisore · quoziente."
+      },
+      "perche": "È la stessa idea della divisione a mano: a ogni passaggio elimini il termine di grado più alto."
+    },
+    {
+      "testo": "La <b>regola di Ruffini</b> divide per x − a usando solo i coefficienti. Scrivi i coefficienti, riporti il primo, moltiplichi per a, sommi alla colonna successiva, e così via. L'ultimo numero è il <b>resto</b>.",
+      "spiegazioni_alternative": [
+        "Ruffini è un metodo rapido per dividere per x − a. Scrivi i coefficienti, riporti il primo sotto la riga, moltiplichi per a, sommi alla colonna successiva. L'ultimo numero è il resto; gli altri sono i coefficienti del quoziente."
+      ],
+      "esempio_svolto": [
+        "(x³ − 6x² + 11x − 6) ÷ (x − 1)",
+        "Coefficienti: 1, −6, 11, −6. Divisore: a = 1.",
+        "Riporto 1. 1 · 1 = 1, −6 + 1 = −5. −5 · 1 = −5, 11 − 5 = 6. 6 · 1 = 6, −6 + 6 = 0.",
+        "Quoziente: <b>x² − 5x + 6</b>. Resto: 0."
+      ],
+      "prova": {
+        "domanda": "Ruffini con coefficienti 1, 2, −3 e a = 1: l'ultimo numero (resto) è…",
+        "opzioni": [
+          "0",
+          "1",
+          "−3",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Riporto 1; 2 + 1 = 3; −3 + 3 = 0."
+      },
+      "perche": "Ogni passaggio è la divisione \"a mano\" senza le lettere: restano solo i numeri che contano."
+    },
+    {
+      "testo": "<b>Teorema del resto</b>: il resto della divisione di P(x) per (x − a) è <b>P(a)</b>. Se P(a) = 0, allora (x − a) è un fattore di P(x): è il teorema di Ruffini, e ti aiuta a cercare le radici.",
+      "spiegazioni_alternative": [
+        "Il teorema del resto è una scorciatoia: per sapere il resto di P(x) diviso (x − a) non devi dividere, basta calcolare P(a). Se esce zero, la divisione è esatta e (x − a) è un fattore. È il metodo per cercare le radici di un polinomio."
+      ],
+      "esempio_svolto": [
+        "Il polinomio x³ − 2x + 4 è divisibile per x + 2?",
+        "Calcolo P(−2) = −8 + 4 + 4 = 0.",
+        "Resto 0: <b>sì</b>, x + 2 è un fattore."
+      ],
+      "prova": {
+        "domanda": "Resto di x² + 1 diviso per x − 2.",
+        "opzioni": [
+          "5",
+          "1",
+          "3",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "P(2) = 4 + 1."
+      },
+      "perche": "Dividendo = (x − a) · Q(x) + resto. Se sostituisci x = a il primo termine sparisce e resta solo il resto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Resto di x² − 4 diviso per x − 2.",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "P(2).",
+      "spiegazione": "4 − 4 = 0."
+    },
+    {
+      "domanda": "Resto di x³ − 1 diviso per x + 1.",
+      "risposta_numerica": -2,
+      "tolleranza": 0.01,
+      "suggerimento": "P(−1) = −1 − 1.",
+      "spiegazione": "−2."
+    },
+    {
+      "domanda": "Per quale valore di a il polinomio x² + a x − 3 è divisibile per x − 1?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "P(1) = 1 + a − 3 = 0.",
+      "spiegazione": "a = 2."
+    },
+    {
+      "domanda": "(x² − 9) ÷ (x − 3) = ?",
+      "opzioni": [
+        "x + 3",
+        "x − 3",
+        "x² − 3",
+        "x + 9"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x + 3",
+      "spiegazione": "(x − 3)(x + 3) = x² − 9."
+    }
+  ]
+}

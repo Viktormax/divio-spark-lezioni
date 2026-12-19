@@ -1,0 +1,126 @@
+{
+  "id": "gs3",
+  "titolo": "Piramidi",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La piramide di Cheope ha base quadrata. Quanta pietra c'è dentro? E qual è la sua superficie? Il volume di una piramide è esattamente un terzo di quello del prisma con la stessa base e la stessa altezza: una delle sorprese più belle della geometria.",
+    "goals": [
+      "Calcolare il volume di una piramide",
+      "Usare l'apotema e Pitagora",
+      "Calcolare superficie laterale e totale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Volume della piramide: V = (1/3) · Area di base · altezza</b>. In un prisma con la stessa base e la stessa altezza ce ne stanno esattamente tre. Muovi lato e altezza.",
+      "approfondimento": "Con gli integrali lo vedi subito: la sezione a quota x ha area proporzionale a x² (similitudine, k²), e sommare x² da 0 a H dà H³/3.",
+      "spiegazioni_alternative": [
+        "Una piramide occupa esattamente un terzo del prisma con la stessa base e la stessa altezza. Immagina di riempire tre piramidi uguali dentro un prisma: ci stanno perfettamente. Quindi V = (1/3) · area di base · altezza."
+      ],
+      "esempio_svolto": [
+        "Piramide a base quadrata di lato 6 e altezza 4",
+        "Area di base = 36.",
+        "V = (1/3) · 36 · 4 = <b>48</b>."
+      ],
+      "prova": {
+        "domanda": "Piramide con base di area 9 e altezza 5. Volume?",
+        "opzioni": [
+          "15",
+          "45",
+          "14",
+          "30"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(1/3) · 9 · 5 = 15."
+      },
+      "perche": "Un cubo si divide in tre piramidi uguali con vertice in uno spigolo. Ognuna ha base uguale e altezza uguale al lato, e vale 1/3 del cubo.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>apotema</b> è l'altezza di una faccia laterale. In una piramide regolare a base quadrata di lato ℓ e altezza h forma, con h e con ℓ/2, un triangolo rettangolo: <b>a = √(h² + (ℓ/2)²)</b>.",
+      "spiegazioni_alternative": [
+        "È il solito 3-4-5: una piramide con lato 6 e altezza 4 ha apotema 5."
+      ],
+      "esempio_svolto": [
+        "ℓ = 6, h = 4",
+        "ℓ/2 = 3.",
+        "a = √(16 + 9) = <b>5</b>."
+      ],
+      "prova": {
+        "domanda": "ℓ = 10, h = 12: quanto vale l'apotema?",
+        "opzioni": [
+          "13",
+          "17",
+          "22",
+          "√119"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(144 + 25) = 13."
+      },
+      "perche": "L'altezza va dal vertice al centro della base. Dal centro al punto medio di un lato ci sono ℓ/2. L'apotema è l'ipotenusa che li unisce.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Superficie laterale</b> = 4 triangoli di base ℓ e altezza a, cioè <b>S_lat = (perimetro · apotema)/2 = 2ℓa</b>. <b>Superficie totale</b> = S_lat + area di base.",
+      "spiegazioni_alternative": [
+        "La superficie laterale è formata da 4 triangoli uguali. Ogni triangolo ha base ℓ e altezza uguale all'apotema a (l'altezza della faccia, non quella della piramide). Area di un triangolo ℓ·a/2, per 4 triangoli ottieni 2ℓa."
+      ],
+      "esempio_svolto": [
+        "Piramide con ℓ = 6, h = 4 (a = 5)",
+        "S_lat = 2 · 6 · 5 = 60.",
+        "S_base = 36.",
+        "S_tot = <b>96</b>."
+      ],
+      "prova": {
+        "domanda": "Con ℓ = 6 e a = 5 la superficie laterale è…",
+        "opzioni": [
+          "60",
+          "30",
+          "96",
+          "15"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 · 6 · 5 = 60."
+      },
+      "perche": "Ogni faccia laterale è un triangolo: area = base · altezza / 2, con altezza uguale all'apotema."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Volume di una piramide con base 12 e altezza 5",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "(1/3) · 12 · 5.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Apotema con ℓ = 6 e h = 4",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "√(16 + 9).",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Superficie laterale con ℓ = 8 e apotema 5",
+      "risposta_numerica": 80,
+      "tolleranza": 0.01,
+      "suggerimento": "2ℓa.",
+      "spiegazione": "80."
+    },
+    {
+      "domanda": "Quante piramidi uguali (stessa base e altezza) riempiono un prisma?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Il volume è 1/3.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Superficie totale con ℓ = 6 e h = 4",
+      "risposta_numerica": 96,
+      "tolleranza": 0.01,
+      "suggerimento": "Laterale 60 più base 36.",
+      "spiegazione": "96."
+    }
+  ]
+}

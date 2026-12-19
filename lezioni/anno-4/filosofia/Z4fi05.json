@@ -1,0 +1,300 @@
+{
+  "id": "Z4fi05",
+  "titolo": "Copernico e Keplero: un nuovo posto per la Terra",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Se la Terra corre a circa 30 km/s intorno al Sole, perché non lo senti? Per molti anni fu questa la domanda che fece dubitare di Copernico: nel 1543 sembrava una stranezza, non una scoperta.",
+    "goals": [
+      "Descrivere il modello aristotelico-tolemaico",
+      "Spiegare l'eliocentrismo (1543) e le sue ragioni",
+      "Enunciare le tre leggi di Keplero",
+      "Spiegare perché l'eliocentrismo non fu accolto subito",
+      "Distinguere ipotesi matematica e descrizione fisica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Stai fermo su una sedia e ti sembra di non muoverti. Ma la Terra gira su se stessa e intorno al Sole a circa 30 km/s (più di 100.000 km/h). Eppure non senti vento e un sasso lasciato cadere arriva ai tuoi piedi. Questa osservazione era la prima obiezione a Copernico.",
+      "prova": {
+        "domanda": "Quale osservazione spingeva molti, nel 1543, a pensare che la Terra fosse ferma?",
+        "opzioni": [
+          "Non si sente alcun moto e le cose cadono in verticale",
+          "Il Sole girava intorno alla Luna ogni giorno",
+          "I pianeti si fermavano ogni sera nello stesso punto",
+          "Le stagioni non cambiavano nel corso dell'anno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'esperienza quotidiana sembrava dare ragione alla Terra ferma."
+      },
+      "perche": "Per rispondere servirà un principio che Galileo formulerà nel Seicento: un moto uniforme non si avverte. Nel 1543 non era ancora chiaro."
+    },
+    {
+      "testo": "Per oltre 1.300 anni domina il modello di Aristotele e <b>Tolomeo</b> (II secolo d.C., <i>Almagesto</i>). Terra ferma al centro. Luna, Sole e pianeti su sfere che girano intorno a lei; ultima sfera, quella delle stelle fisse. Sotto la Luna il mondo cambia; sopra è perfetto e i moti sono circolari. Ma i pianeti a volte sembrano tornare indietro: Tolomeo usa gli <b>epicicli</b>, piccoli cerchi il cui centro percorre un cerchio più grande.",
+      "spiegazioni_alternative": [
+        "È come quando un'auto ne sorpassa un'altra: per un momento l'altra sembra andare all'indietro. Copernico userà proprio questa idea."
+      ],
+      "esempio_svolto": [
+        "Il moto retrogrado di Marte",
+        "Ogni notte Marte avanza fra le stelle.",
+        "Per qualche settimana sembra tornare indietro.",
+        "Tolomeo: Marte gira su un piccolo cerchio il cui centro gira intorno alla Terra."
+      ],
+      "prova": {
+        "domanda": "A che cosa servivano gli epicicli nel modello di Tolomeo?",
+        "opzioni": [
+          "A spiegare le fasi della Luna e le eclissi",
+          "A far girare la sfera delle stelle fisse intorno alla Terra",
+          "A calcolare la distanza esatta della Terra dal Sole",
+          "A spiegare perché i pianeti sembrano talvolta tornare indietro"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Spiegavano il moto retrogrado."
+      },
+      "perche": "Il modello funziona per i calcoli, ma diventa sempre più complicato."
+    },
+    {
+      "testo": "<b>Niccolò Copernico</b> (1473-1543) pubblica nel 1543, anno della sua morte, il <i>De revolutionibus orbium coelestium</i>. Propone di mettere il Sole al centro (<b>eliocentrismo</b>) e di far girare la Terra su se stessa e intorno al Sole. Il moto retrogrado diventa un effetto di prospettiva, e si può ordinare i pianeti per distanza con una regola semplice.",
+      "prova": {
+        "domanda": "Che cosa spiega in modo più semplice l'eliocentrismo?",
+        "opzioni": [
+          "Le fasi della Luna",
+          "Il moto retrogrado dei pianeti",
+          "L'alternarsi di giorno e notte",
+          "Il motivo per cui il sasso cade"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il retrogrado nasce dal sorpasso fra Terra e pianeta."
+      },
+      "perche": "Non è una rivoluzione di precisione: il sistema di Copernico, con ancora cerchi ed epicicli, non prevede i pianeti molto meglio di quello di Tolomeo. È una rivoluzione di ordine: poche idee spiegano molti fatti.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel 1543 pochi lo prendono sul serio. Le ragioni sono quattro. <b>Fisica</b>: se la Terra si muove, perché non senti il moto? <b>Osservazione</b>: non si vede la <b>parallasse</b> stellare (le stelle vicine non cambiano posizione apparente nel corso dell'anno). <b>Religione</b>: alcuni passi biblici sembrano parlare di un Sole che si muove. <b>Precisione</b>: il modello non è più preciso di quello di Tolomeo.",
+      "prova": {
+        "domanda": "Perché l'assenza di parallasse era un'obiezione seria?",
+        "opzioni": [
+          "Perché provava che le stelle sono fisse e immobili nello spazio",
+          "Se la Terra si muove, le stelle vicine dovrebbero cambiare posizione apparente",
+          "Perché mostrava che il Sole non esiste nel cielo",
+          "Perché a quei tempi non c'erano calendari precisi"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Era una previsione dell'eliocentrismo non verificabile con gli strumenti dell'epoca."
+      },
+      "perche": "La parallasse esiste ma è minuscola: sarà misurata solo nel 1838 (Bessel). Anche Tycho Brahe (1546-1601) la usò come obiezione: propose un sistema misto, con i pianeti intorno al Sole e il Sole intorno alla Terra ferma."
+    },
+    {
+      "testo": "<b>Johannes Keplero</b> (1571-1630) studia i dati di Tycho Brahe su Marte e scopre che le orbite non sono circolari. <b>1)</b> I pianeti descrivono <b>ellissi</b> con il Sole in un fuoco. <b>2)</b> Il segmento Sole-pianeta spazza aree uguali in tempi uguali: vicino al Sole il pianeta va più veloce. <b>3)</b> Il quadrato del periodo T è proporzionale al cubo del semiasse a: T² = k·a³.",
+      "esempio_svolto": [
+        "Terza legge: il periodo di Marte",
+        "Con a in unità astronomiche (UA) e T in anni, per la Terra a = 1 e T = 1, quindi k = 1.",
+        "Marte ha a = 1,524 UA.",
+        "T² = 1,524³ ≈ 3,54.",
+        "T = √3,54 ≈ 1,88 anni."
+      ],
+      "prova": {
+        "domanda": "Un pianeta ha semiasse a = 4 UA. Quanto vale T² (in anni²)?",
+        "opzioni": [
+          "16",
+          "8",
+          "12",
+          "64"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "T² = a³ = 4³ = 64."
+      },
+      "perche": "La prima legge rompe due millenni di cerchi perfetti. Per Keplero l'ellisse non è una comodità di calcolo: è la forma vera dell'orbita.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un'<b>ipotesi matematica</b> serve a calcolare dove sarà un pianeta. Una <b>descrizione fisica</b> dice come stanno davvero le cose. Nella prefazione al libro di Copernico, non firmata e scritta dal teologo Osiander, si dice che le ipotesi non devono essere vere: basta che permettano di calcolare. Copernico e poi Keplero sostengono l'opposto: il Sole è davvero al centro e i pianeti si muovono davvero così.",
+      "esempio_svolto": [
+        "Una mappa della metropolitana",
+        "Serve a trovare il percorso.",
+        "Non rispetta le distanze reali.",
+        "Se la usi per misurare i chilometri, sbagli.",
+        "Un modello può servire a calcolare senza descrivere la realtà: è la lettura di Osiander."
+      ],
+      "prova": {
+        "domanda": "Quale posizione sostiene la prefazione di Osiander?",
+        "opzioni": [
+          "Le ipotesi servono a calcolare, non devono essere vere",
+          "Il Sole è sicuramente al centro dell'universo",
+          "La Terra è sicuramente ferma al centro del cosmo",
+          "La matematica non serve a descrivere il cielo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È la lettura strumentale."
+      },
+      "perche": "Galileo sosterrà la lettura realista: la matematica dice come è fatta la natura."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un pianeta ha a = 5,203 UA (Giove). Quanto vale T in anni (T² = a³)?",
+      "risposta_numerica": 11.9,
+      "tolleranza": 0.1,
+      "suggerimento": "T = a elevato a 1,5.",
+      "spiegazione": "5,203³ ≈ 140,9; √140,9 ≈ 11,9."
+    },
+    {
+      "domanda": "La Terra percorre un'orbita lunga circa 940 milioni di km in un anno (circa 31,6 milioni di secondi). Quanti km al secondo?",
+      "risposta_numerica": 29.8,
+      "tolleranza": 0.5,
+      "suggerimento": "Dividi la lunghezza per i secondi.",
+      "spiegazione": "940 / 31,6 ≈ 29,8 km/s."
+    },
+    {
+      "domanda": "Quale affermazione su Copernico è sbagliata?",
+      "opzioni": [
+        "Pose il Sole al centro",
+        "Pubblicò l'opera nel 1543",
+        "Il suo modello era molto più preciso di quello di Tolomeo",
+        "Spiegò il moto retrogrado con la prospettiva"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il suo modello era molto più preciso di quello di Tolomeo",
+      "spiegazione": "La sua era una rivoluzione di ordine, non di precisione."
+    },
+    {
+      "domanda": "Quale legge spiega perché un pianeta va più veloce vicino al Sole?",
+      "opzioni": [
+        "La prima: orbite ellittiche",
+        "La terza: T² proporzionale ad a³",
+        "La seconda: aree uguali in tempi uguali",
+        "Nessuna delle tre"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La seconda: aree uguali in tempi uguali",
+      "spiegazione": "Per spazzare la stessa area serve più velocità se il raggio è corto."
+    },
+    {
+      "domanda": "Chi direbbe: «Il modello serve solo per calcolare, non importa se è vero»?",
+      "opzioni": [
+        "Osiander",
+        "Keplero",
+        "Copernico",
+        "Tycho Brahe"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Osiander",
+      "spiegazione": "È la posizione strumentalista della prefazione."
+    },
+    {
+      "domanda": "Perché la parallasse stellare non fu osservata nel Cinquecento?",
+      "opzioni": [
+        "Perché le stelle non esistono davvero come corpi lontani",
+        "Perché la Terra era ferma e non poteva produrla",
+        "Perché Keplero la tenne nascosta per prudenza",
+        "Perché è molto piccola e servono strumenti più precisi"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché è molto piccola e servono strumenti più precisi",
+      "spiegazione": "Sarà misurata solo nel 1838."
+    },
+    {
+      "domanda": "Che cosa mostra la prima legge di Keplero?",
+      "opzioni": [
+        "Che il Sole gira intorno alla Terra",
+        "Che le orbite sono ellissi e non cerchi perfetti",
+        "Che i pianeti sono fermi",
+        "Che la Luna ha un'orbita circolare perfetta"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Che le orbite sono ellissi e non cerchi perfetti",
+      "spiegazione": "I cerchi perfetti non bastano."
+    },
+    {
+      "domanda": "Qual è la differenza tra ipotesi matematica e descrizione fisica?",
+      "opzioni": [
+        "Sono la stessa cosa e vanno usate allo stesso modo",
+        "La prima serve a calcolare, la seconda dice come stanno le cose",
+        "La prima è sempre falsa e la seconda sempre vera",
+        "La seconda è sempre inutile per i calcoli degli astronomi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "La prima serve a calcolare, la seconda dice come stanno le cose",
+      "spiegazione": "Un modello può calcolare bene senza essere vero."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi05-a",
+      "type": "completa",
+      "lez": "Z4fi05",
+      "mod": "fi4sci",
+      "liv": "base",
+      "titolo": "Dal sistema tolemaico a Keplero",
+      "q": "Completa.",
+      "righe": [
+        "Nel sistema di Tolomeo al centro c’è la {{s:*Terra|Luna|Sole}}.",
+        "I piccoli cerchi con cui Tolomeo spiega il moto retrogrado si chiamano {{t:epicicli}}.",
+        "Copernico pubblicò il suo libro nel {{n:1543}} e pose al centro il {{s:*Sole|Marte|Giove}}.",
+        "Keplero scoprì che le orbite sono {{s:cerchi|quadrati|*ellissi}}."
+      ],
+      "nota": "De revolutionibus, 1543; Keplero 1609 e 1619."
+    },
+    {
+      "id": "esfi4-z4fi05-b",
+      "type": "problema",
+      "lez": "Z4fi05",
+      "mod": "fi4sci",
+      "liv": "medio",
+      "titolo": "La terza legge di Keplero",
+      "q": "Usa T² = a³ con a in unità astronomiche e T in anni.",
+      "dati": [
+        "Marte: a = 1,524 UA",
+        "Giove: a = 5,203 UA"
+      ],
+      "parti": [
+        {
+          "q": "Calcola il periodo di Marte, in anni.",
+          "sol": {
+            "v": 1.88,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "T = a^(3/2)."
+          ],
+          "errs": [
+            {
+              "v": 2.32,
+              "msg": "Hai fatto a² invece di a³ sotto radice: T² = a³."
+            }
+          ],
+          "svolto": [
+            "1,524³ ≈ 3,54; √3,54 ≈ 1,88 anni."
+          ]
+        },
+        {
+          "q": "Calcola il periodo di Giove, in anni.",
+          "sol": {
+            "v": 11.87,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "5,203³ ≈ 140,9."
+          ],
+          "svolto": [
+            "5,203³ ≈ 140,9; √140,9 ≈ 11,87 anni."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se la distanza dal Sole diventa 4 volte più grande, il periodo diventa...",
+          "o": [
+            "4 volte più grande",
+            "8 volte più grande",
+            "16 volte più grande",
+            "2 volte più grande"
+          ],
+          "a": 1,
+          "svolto": [
+            "T ∝ a^(3/2): 4^(3/2) = 8."
+          ]
+        }
+      ]
+    }
+  ]
+}

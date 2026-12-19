@@ -1,0 +1,130 @@
+{
+  "id": "qm2",
+  "titolo": "Conservazione della quantità di moto",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il rinculo di un fucile, il razzo nello spazio, i pattinatori che si spingono: in tutti questi casi, se non ci sono forze esterne, la quantità di moto totale resta quella iniziale.",
+    "goals": [
+      "Enunciare la conservazione di p",
+      "Applicarla a sistemi isolati",
+      "Spiegare il rinculo e la propulsione",
+      "Riconoscere quando un sistema è isolato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un <b>sistema isolato</b> (la risultante delle forze esterne è nulla), la <b>quantità di moto totale si conserva</b>: <b>Σp prima = Σp dopo</b>. Le forze interne si scambiano in coppie azione-reazione, uguali e opposte: i loro impulsi si cancellano. Quindi Δp_tot = J_esterno = 0.",
+      "spiegazioni_alternative": [
+        "Se un corpo guadagna quantità di moto, l'altro ne perde esattamente la stessa quantità (vettorialmente)."
+      ],
+      "esempio_svolto": [
+        "Pattinatore da 60 kg e uno da 40 kg, fermi, si spingono. Il primo parte a 2 m/s",
+        "0 = 60·2 + 40·v → <b>v = −3 m/s</b> (verso opposto)"
+      ],
+      "prova": {
+        "domanda": "Nel sistema isolato, Σp totale…",
+        "opzioni": [
+          "resta costante",
+          "aumenta",
+          "diminuisce",
+          "è nulla sempre"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Conservazione."
+      },
+      "perche": "Dal terzo principio: durante l'interazione F₁₂ = −F₂₁ per lo stesso tempo, quindi gli impulsi sono opposti e la somma delle variazioni è zero. Vale anche nell'urto, dove le forze sono enormi ma interne."
+    },
+    {
+      "testo": "<b>Rinculo e razzi</b>. Un cannone di massa M che spara un proiettile m a velocità v: prima p = 0, dopo M·V + m·v = 0 → <b>V = −m·v/M</b> (rinculo opposto, più piccolo perché M è grande). Il razzo funziona così: espelle gas all'indietro; non \"spinge sull'aria\", e per questo funziona anche nel vuoto. È per la conservazione di p che i razzi sono pensati a stadi: si getta la massa che non serve.",
+      "spiegazioni_alternative": [
+        "Se sali su un monopattino e lanci all'indietro uno zaino pesante, avanzi. Più massa e velocità lanci, più avanzi."
+      ],
+      "esempio_svolto": [
+        "Cannone di 1000 kg, proiettile 10 kg a 200 m/s",
+        "V = −10·200/1000 = <b>−2 m/s</b> (rinculo)"
+      ],
+      "prova": {
+        "domanda": "Il razzo funziona nel vuoto perché…",
+        "opzioni": [
+          "si conserva la quantità di moto",
+          "spinge sull'aria",
+          "ha una gravità propria",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Espelle massa."
+      },
+      "perche": "Ciò che il gas guadagna all'indietro, il razzo lo guadagna in avanti. Nello spazio non c'è niente contro cui \"appoggiarsi\", ma basta lo scambio con il proprio carburante."
+    },
+    {
+      "testo": "<b>Quando è isolato?</b> In un urto breve le forze esterne (peso, attrito) sono trascurabili rispetto alle forze interne, quindi <b>durante l'urto</b> p si conserva anche se il sistema non è perfettamente isolato. Attenzione al segno: p è un vettore; in 1D scegli un verso positivo. Se le velocità sono bidimensionali si conserva ogni <b>componente</b> separatamente.",
+      "spiegazioni_alternative": [
+        "Controllo: la somma delle p prima e dopo deve avere lo stesso segno e lo stesso valore."
+      ],
+      "esempio_svolto": [
+        "Vagone da 2000 kg a 3 m/s si aggancia a uno fermo da 1000 kg",
+        "p = 6000 = 3000·v → <b>v = 2 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "In un urto, p si conserva anche se c'è attrito esterno, purché…",
+        "opzioni": [
+          "l'urto sia molto breve",
+          "la massa sia grande",
+          "l'urto sia elastico",
+          "non sia vero mai"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Impulso esterno trascurabile."
+      },
+      "perche": "L'impulso delle forze esterne è F_ext·Δt: se Δt è piccolissimo, l'impulso è trascurabile. Per questo si usa la conservazione di p nei crash test, anche se c'è l'attrito della strada."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Pattinatori da 50 kg e 70 kg fermi si spingono. Il primo va a 7 m/s. Velocità del secondo (modulo, m/s):",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "50·7 = 70·v.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Cannone 500 kg, proiettile 5 kg a 100 m/s: rinculo (m/s, modulo)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "mv/M.",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "Vagone da 3 t a 4 m/s si aggancia a uno fermo da 1 t: v finale (m/s)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "12 = 4·v.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Perché un razzo funziona nel vuoto?",
+      "opzioni": [
+        "espelle massa all'indietro",
+        "spinge sull'aria circostante",
+        "ha le ali per sostenersi",
+        "sfrutta l'attrito con il suolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "espelle massa all'indietro",
+      "spiegazione": "Conservazione di p."
+    },
+    {
+      "domanda": "Nel rinculo, il corpo più pesante acquista velocità…",
+      "opzioni": [
+        "minore",
+        "maggiore",
+        "uguale",
+        "nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore",
+      "spiegazione": "m₁v₁ = m₂v₂."
+    }
+  ]
+}

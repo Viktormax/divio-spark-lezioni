@@ -1,0 +1,129 @@
+{
+  "id": "s3",
+  "titolo": "Ombre, Talete e trigonometria",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Come misuri l'altezza di un palazzo senza salire? Con le ombre. Poi scoprirai che la trigonometria è, in fondo, similitudine trasformata in una funzione.",
+    "goals": [
+      "Misurare un'altezza con il metodo dell'ombra",
+      "Enunciare il teorema di Talete",
+      "Collegare la similitudine a seno, coseno e tangente"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Metodo dell'ombra</b>: nello stesso momento, oggetti diversi proiettano ombre con lo stesso angolo di inclinazione dei raggi solari. I triangoli (altezza, ombra) sono simili: <b>altezza : ombra = altezza' : ombra'</b>.",
+      "spiegazioni_alternative": [
+        "Se l'ombra dell'albero è 4 volte più lunga di quella del bastone, l'albero è 4 volte più alto."
+      ],
+      "esempio_svolto": [
+        "Altezza di un albero",
+        "Un bastone di 2 m fa un'ombra di 3 m. L'albero fa un'ombra di 12 m.",
+        "Proporzione: 2 : 3 = h : 12.",
+        "h = 2 · 12 / 3 = <b>8 m</b>."
+      ],
+      "prova": {
+        "domanda": "Un'asta di 1,5 m ha ombra 2 m. Un palo ha ombra 8 m. Quanto è alto?",
+        "opzioni": [
+          "6 m",
+          "5 m",
+          "10,7 m",
+          "12 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1,5 : 2 = h : 8 → h = 6."
+      },
+      "perche": "I raggi del Sole sono quasi paralleli, quindi formano lo stesso angolo con il terreno. Due angoli uguali (quello e l'angolo retto) bastano per la similitudine."
+    },
+    {
+      "testo": "<b>Teorema di Talete</b>: un fascio di rette parallele taglia due trasversali in segmenti <b>proporzionali</b>. Se tre parallele tagliano due rette, i pezzi sulla prima stanno agli omologhi sulla seconda come i numeri di una proporzione.",
+      "spiegazioni_alternative": [
+        "Immagina una scala a pioli vista da lontano: i pioli sono paralleli e dividono le due aste in pezzi proporzionali."
+      ],
+      "prova": {
+        "domanda": "Tre rette parallele dividono una trasversale in 2 e 3. Sull'altra, il primo pezzo è 4. Il secondo è…",
+        "opzioni": [
+          "6",
+          "5",
+          "4",
+          "8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 : 3 = 4 : x → x = 6."
+      },
+      "perche": "Dietro c'è la similitudine: i triangoli formati dalle parallele sono simili, quindi i lati corrispondenti sono in proporzione."
+    },
+    {
+      "testo": "Il collegamento con la trigonometria: tutti i triangoli rettangoli con lo stesso angolo α sono <b>simili</b>, quindi il rapporto cateto opposto / ipotenusa è sempre lo stesso. Quel numero fisso è <b>sin α</b>. La trigonometria è la similitudine scritta come funzione.",
+      "approfondimento": "Gli antichi astronomi costruivano tavole di \"corde\" per misurare distanze di stelle e della Luna usando proprio questa idea. Ipparco e poi Tolomeo le calcolarono a mano.",
+      "spiegazioni_alternative": [
+        "Un triangolo rettangolo con angolo di 30° ha sempre il cateto opposto uguale alla metà dell'ipotenusa, grande o piccolo che sia. Quel \"metà\" è sin 30°."
+      ],
+      "prova": {
+        "domanda": "In un triangolo rettangolo con angolo 30° l'ipotenusa è 10. In uno simile con ipotenusa 20, il cateto opposto a 30° è…",
+        "opzioni": [
+          "10",
+          "5",
+          "20",
+          "15"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nel primo è 5 (metà). Nel secondo, con k = 2, è 10."
+      },
+      "perche": "Per questo una tabella di seno, coseno e tangente basta per misurare qualsiasi triangolo rettangolo: la forma fissa i rapporti, la scala fissa solo le lunghezze."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Bastone 2 m, ombra 3 m. Albero con ombra 12 m: altezza?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "2 : 3 = h : 12.",
+      "spiegazione": "h = 8."
+    },
+    {
+      "domanda": "Perché il metodo dell'ombra funziona?",
+      "opzioni": [
+        "I triangoli (altezza, ombra) sono simili",
+        "Perché le ombre sono uguali",
+        "Perché il Sole è lontano e basta",
+        "Per caso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I triangoli (altezza, ombra) sono simili",
+      "spiegazione": "Stesso angolo dei raggi, stessa forma."
+    },
+    {
+      "domanda": "Il teorema di Talete parla di…",
+      "opzioni": [
+        "rette parallele e segmenti proporzionali",
+        "angoli inscritti e archi corrispondenti",
+        "aree dei triangoli rettangoli e ipotenusa",
+        "rette perpendicolari e angoli retti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "rette parallele e segmenti proporzionali",
+      "spiegazione": "È la proporzionalità dei segmenti."
+    },
+    {
+      "domanda": "Tre parallele dividono una trasversale in 2 e 3. Sull'altra il primo pezzo è 4. Il secondo?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "2 : 3 = 4 : x.",
+      "spiegazione": "x = 6."
+    },
+    {
+      "domanda": "Perché sin α non dipende dalla grandezza del triangolo rettangolo?",
+      "opzioni": [
+        "Perché i triangoli con lo stesso α sono simili",
+        "Perché l'ipotenusa è sempre lunga 1 unità",
+        "Perché l'angolo α è sempre piccolo e fisso",
+        "Perché è una definizione senza motivo geometrico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Perché i triangoli con lo stesso α sono simili",
+      "spiegazione": "Triangoli simili hanno gli stessi rapporti tra i lati."
+    }
+  ]
+}

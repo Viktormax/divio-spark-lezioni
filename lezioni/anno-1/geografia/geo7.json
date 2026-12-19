@@ -1,0 +1,146 @@
+{
+  "id": "geo7",
+  "titolo": "Coordinate in pratica: trova il punto, calcola ora e distanza",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Dai un indirizzo di due numeri a un amico su una nave e ti raggiunge ovunque. Qui lo fai tu: sposti il punto, leggi le coordinate, calcoli ora e distanza.",
+    "goals": [
+      "Leggere e scrivere coordinate nei quattro quadranti",
+      "Calcolare differenze di latitudine e longitudine",
+      "Stimare distanza e differenza oraria",
+      "Capire come il GPS usa le coordinate"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le coordinate si scrivono con due numeri e due lettere: <b>latitudine</b> prima (N o S), <b>longitudine</b> poi (E od O). Cagliari è circa <b>39°N, 9°E</b>; New York <b>41°N, 74°O</b>; Sydney <b>34°S, 151°E</b>. Con il simulatore sposta il punto per scoprire: 1) come cambia il segno nel passaggio dall'equatore o da Greenwich; 2) in quale emisfero sei; 3) quale fuso orario teorico hai. Sul foglio, i segni sono utili per i calcoli: Nord e Est = positivi; Sud e Ovest = negativi.",
+      "spiegazioni_alternative": [
+        "Lat prima, long poi. N, E positivi; S, O negativi.",
+        "15° di longitudine = 1 ora."
+      ],
+      "esempio_svolto": [
+        "Prova",
+        "Porta il punto a −34° e +151°: dove sei? A Sydney, 10 ore avanti rispetto a Greenwich."
+      ],
+      "prova": {
+        "domanda": "Quali coordinate ha un punto a Sud dell'equatore e a Ovest di Greenwich?",
+        "opzioni": [
+          "Latitudine negativa e longitudine negativa",
+          "Latitudine positiva e longitudine negativa",
+          "Latitudine negativa e longitudine positiva",
+          "Entrambe positive"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "S e O sono negativi."
+      },
+      "perche": "Il segno dei numeri evita confusioni: −34° di latitudine è «34° Sud». Per i calcoli di distanza e di ora, i segni permettono di usare semplici sottrazioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Calcoli</b>. <b>Distanza lungo un meridiano</b>: Δlatitudine × 111 km (1° ≈ 111 km). Da 40°N a 30°N: 10 × 111 = 1 110 km. <b>Distanza lungo un parallelo</b>: Δlongitudine × 111 km × cos(latitudine). A 60° di latitudine 1° di longitudine vale circa 55 km (111 × 0,5), a 0° circa 111 km. <b>Differenza di ora</b> = Δlongitudine ÷ 15. Se Cagliari (9°E) è a +1 e New York (74°O) è a −5, la differenza è 6 ore. Attenzione: i fusi reali seguono i confini politici, e molti paesi usano l'ora legale. <b>Esempio</b>: quanto distano due punti sullo stesso meridiano a 20°N e 55°N? Δlat = 35°, quindi 35 × 111 = 3 885 km.",
+      "spiegazioni_alternative": [
+        "Δlat × 111 = km su un meridiano.",
+        "Δlong ÷ 15 = ore di differenza."
+      ],
+      "esempio_svolto": [
+        "Calcolo completo",
+        "Da Cagliari (9°E) a Tokyo (140°E): Δlong = 131°, 131 ÷ 15 ≈ 8,7 ore in teoria. Nei fusi reali la differenza è di 8 ore (Cagliari UTC+1, Tokyo UTC+9)."
+      ],
+      "prova": {
+        "domanda": "Quanti km valgono circa 5° di latitudine?",
+        "opzioni": [
+          "555 km",
+          "55 km",
+          "1 110 km",
+          "5 000 km"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5 × 111."
+      },
+      "perche": "Le distanze in longitudine diminuiscono con la latitudine perché i meridiani convergono ai poli. È la ragione per cui la Groenlandia sulle carte rettangolari sembra più grande dell'Africa (ma non lo è).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dalle coordinate al GPS.</b> Il sistema <b>GPS</b> (e il suo equivalente europeo <b>Galileo</b>) usa decine di satelliti con orologi atomici. Il ricevitore calcola la distanza da almeno <b>quattro satelliti</b> misurando il tempo che il segnale impiega ad arrivare (distanza = velocità della luce × tempo) e trova il punto in cui le distanze coincidono (<b>trilaterazione</b>). Il risultato è un punto con latitudine, longitudine e quota, con un errore tipico di pochi metri. Il quarto satellite serve a correggere l'errore dell'orologio del ricevitore. Le carte digitali usano le stesse coordinate (WGS84) dei planisferi: il reticolo è sempre lo stesso.",
+      "spiegazioni_alternative": [
+        "GPS: almeno 4 satelliti, trilaterazione, orologi atomici.",
+        "Galileo = sistema europeo."
+      ],
+      "esempio_svolto": [
+        "Perché l'orologio?",
+        "Segnale a 300 000 km/s: 1 µs di errore = 300 m di errore di distanza."
+      ],
+      "prova": {
+        "domanda": "Quanti satelliti servono almeno per un fix GPS tridimensionale?",
+        "opzioni": [
+          "Quattro",
+          "Uno",
+          "Due",
+          "Dieci"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tre per la posizione e uno per l'orologio."
+      },
+      "perche": "Oggi il telefono ti dice dove sei in pochi metri. Il segreto è la misura del tempo con orologi atomici: un errore di un milionesimo di secondo sposta la posizione di circa 300 metri.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "New York ha latitudine 41° N e longitudine 74° O. In numeri con segno:",
+      "opzioni": [
+        "+41 e −74",
+        "+41 e +74",
+        "−41 e −74",
+        "−41 e +74"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "+41 e −74",
+      "spiegazione": "N positivo, O negativo."
+    },
+    {
+      "domanda": "Quanti km separano due punti sullo stesso meridiano a 30°N e 40°N (km, tolleranza 20)?",
+      "risposta_numerica": 1110,
+      "tolleranza": 20,
+      "suggerimento": "10° × 111.",
+      "spiegazione": "10 × 111 = 1 110."
+    },
+    {
+      "domanda": "Se a Greenwich è mezzogiorno, a 45°E sono le…",
+      "opzioni": [
+        "15:00",
+        "9:00",
+        "12:45",
+        "13:00"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "15:00",
+      "spiegazione": "45 ÷ 15 = 3 ore avanti."
+    },
+    {
+      "domanda": "Perché 1° di longitudine vale meno vicino ai poli?",
+      "opzioni": [
+        "I meridiani convergono",
+        "La Terra è piatta",
+        "I poli sono più freddi",
+        "C'è meno terra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I meridiani convergono",
+      "spiegazione": "I paralleli sono cerchi più piccoli."
+    },
+    {
+      "domanda": "A che cosa serve il quarto satellite GPS?",
+      "opzioni": [
+        "A correggere l'orologio del ricevitore",
+        "A fotografare la Terra",
+        "A misurare la temperatura",
+        "A trasmettere la televisione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "A correggere l'orologio del ricevitore",
+      "spiegazione": "Errore di tempo = errore di distanza."
+    }
+  ]
+}

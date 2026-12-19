@@ -1,0 +1,458 @@
+{
+  "id": "Z2ch07",
+  "titolo": "Il legame covalente e le formule di Lewis",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Due atomi di idrogeno si avvicinano. Ognuno ha un solo elettrone e ne vorrebbe due. Nessuno dei due può regalarlo. Allora lo mettono in comune: il legame covalente è un accordo, non uno scambio. Si può disegnare con puntini e trattini, e funziona per molecole molto diverse.",
+    "goals": [
+      "Descrivere il legame covalente come condivisione di coppie di elettroni",
+      "Disegnare la formula di Lewis di una molecola con un metodo a passi",
+      "Riconoscere legami singoli, doppi e tripli e il loro effetto su lunghezza ed energia",
+      "Spiegare il legame covalente polare e il legame dativo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel legame covalente due atomi condividono una o più <b>coppie di elettroni</b>. Una coppia condivisa si indica con un <b>trattino</b>. Le coppie non condivise sono <b>coppie solitarie</b>. In H₂ la coppia condivisa dà a ogni atomo 2 elettroni (duetto). In Cl₂ la coppia condivisa dà a ogni atomo 8 elettroni, contando anche le 3 coppie solitarie. Gli elettroni condivisi contano per entrambi gli atomi.",
+      "esempio_svolto": [
+        "Disegna Cl₂.",
+        "Ogni Cl ha 7 elettroni di valenza: totale 14.",
+        "Una coppia condivisa (2 elettroni) e 6 coppie solitarie (12 elettroni): 2 + 12 = 14.",
+        "<span style=\"display:inline-block;font-family:ui-monospace,Menlo,monospace;white-space:pre;line-height:1.25;text-align:left;margin:4px 0\"> ··  ··\n:Cl–Cl:\n ··  ··</span>",
+        "Intorno a ciascun Cl: 6 elettroni solitari + 2 condivisi = 8."
+      ],
+      "prova": {
+        "domanda": "Quante coppie solitarie ci sono in totale in Cl₂?",
+        "opzioni": [
+          "6",
+          "1",
+          "3",
+          "7"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tre su ogni atomo: 3 + 3 = 6. L'unica coppia di legame è una."
+      },
+      "perche": "La coppia condivisa sta tra i due nuclei e li tiene vicini: la attraggono tutti e due."
+    },
+    {
+      "testo": "Metodo per la formula di Lewis. <b>1</b> Conta gli elettroni di valenza di tutta la molecola (aggiungi per gli anioni, togli per i cationi). <b>2</b> Disegna lo scheletro: l'atomo centrale è il meno elettronegativo, H sta sempre ai bordi. <b>3</b> Metti un legame singolo tra atomo centrale e atomi vicini. <b>4</b> Completa gli ottetti dei bordi con coppie solitarie. <b>5</b> Gli elettroni che restano vanno all'atomo centrale. <b>6</b> Se al centro manca l'ottetto, trasforma coppie solitarie in legami doppi o tripli.",
+      "spiegazioni_alternative": [
+        "Come un puzzle con un numero fisso di tessere: gli elettroni. Le disponi finché tutte hanno un posto e ogni atomo ha 8 (H 2)."
+      ],
+      "esempio_svolto": [
+        "Formula di Lewis dell'acqua, H₂O.",
+        "Elettroni: O 6, H 1 + 1 = 8 in tutto.",
+        "Scheletro: H–O–H usa 4 elettroni. Ne restano 4.",
+        "Gli H hanno già il duetto. I 4 restanti vanno come 2 coppie solitarie sull'ossigeno.",
+        "<span style=\"display:inline-block;font-family:ui-monospace,Menlo,monospace;white-space:pre;line-height:1.25;text-align:left;margin:4px 0\">  ··\nH–O–H\n  ··</span>",
+        "Controllo: O ha 2 legami (4 e⁻) + 2 coppie (4 e⁻) = 8."
+      ],
+      "prova": {
+        "domanda": "Quanti elettroni di valenza si contano per NH₃?",
+        "opzioni": [
+          "8",
+          "5",
+          "6",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "N ne ha 5 e i tre H uno ciascuno: 5 + 3 = 8."
+      },
+      "perche": "Il conteggio iniziale è la verifica più importante: gli elettroni nel disegno devono essere tanti quanti quelli contati."
+    },
+    {
+      "testo": "Altre molecole con lo stesso metodo. <b>NH₃</b>: 8 elettroni, N al centro con 3 legami e <b>1 coppia solitaria</b>. <b>CH₄</b>: 8 elettroni, C con 4 legami e nessuna coppia. <b>CO₂</b>: 16 elettroni. Con soli legami singoli O–C–O il carbonio avrebbe 4 elettroni: servono due <b>legami doppi</b>, O=C=O. <b>N₂</b>: 10 elettroni, un <b>triplo legame</b>, N≡N, e una coppia solitaria per atomo.",
+      "esempio_svolto": [
+        "Verifica CO₂: O=C=O.",
+        "Elettroni: C 4 + 2 · 6 = 16.",
+        "Due doppi legami: 4 coppie condivise, 8 elettroni.",
+        "Su ogni O restano 2 coppie solitarie: 8 elettroni.",
+        "Totale 8 + 8 = 16. Ogni atomo ha l'ottetto: C ha 4 + 4 = 8, ogni O ha 4 + 4 = 8.",
+        "<span style=\"display:inline-block;font-family:ui-monospace,Menlo,monospace;white-space:pre;line-height:1.25;text-align:left;margin:4px 0\"> ··  ··\nO=C=O\n··  ··</span>"
+      ],
+      "prova": {
+        "domanda": "Quale molecola ha un triplo legame?",
+        "opzioni": [
+          "O₂",
+          "H₂O",
+          "N₂",
+          "CH₄"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "N₂: N≡N. O₂ ha un legame doppio, H₂O e CH₄ solo singoli."
+      },
+      "perche": "Si passa a un legame doppio o triplo solo quando un atomo, con i soli legami singoli, resta senza ottetto."
+    },
+    {
+      "testo": "Più coppie sono condivise, più il legame è <b>corto e forte</b>. Legami tra carbonio e carbonio: singolo C–C circa 154 pm e 350 kJ/mol; doppio C=C circa 134 pm e 610 kJ/mol; triplo C≡C circa 120 pm e 840 kJ/mol. L'<b>energia di legame</b> è l'energia che serve per romperlo. Nel legame <b>covalente polare</b> la coppia è condivisa in modo disuguale: l'atomo più elettronegativo ha una carica parziale negativa (δ−), l'altro positiva (δ+).",
+      "esempio_svolto": [
+        "Indica il verso della polarità in H–Cl.",
+        "Cl (3,16) è più elettronegativo di H (2,20).",
+        "Gli elettroni di legame sono spostati verso Cl: <b>Cl δ−</b> e <b>H δ+</b>.",
+        "Non sono cariche intere: la coppia è ancora condivisa."
+      ],
+      "prova": {
+        "domanda": "Quale legame carbonio-carbonio è il più corto?",
+        "opzioni": [
+          "Singolo",
+          "Triplo",
+          "Doppio",
+          "Sono uguali"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il triplo legame, circa 120 pm, è più corto del doppio (134) e del singolo (154)."
+      },
+      "perche": "I legami doppio e triplo hanno più elettroni tra i nuclei, quindi i nuclei si avvicinano e legano più forte."
+    },
+    {
+      "testo": "Nel legame <b>dativo</b> la coppia condivisa viene da un solo atomo. L'ammoniaca NH₃ ha una coppia solitaria. Se si avvicina uno ione H⁺ (senza elettroni), la coppia di N lo lega: nasce lo ione <b>ammonio NH₄⁺</b>. Una volta formato, i quattro legami N–H sono tutti uguali. Esistono anche <b>eccezioni all'ottetto</b>: BF₃ ha 6 elettroni intorno a B; gli elementi dal terzo periodo in poi (come P e S) possono avere più di 8 elettroni, per esempio in PCl₅ e SF₆.",
+      "esempio_svolto": [
+        "Conta gli elettroni di NH₄⁺ e verifica l'ottetto.",
+        "N 5 + 4 H (4) = 9, meno 1 per la carica positiva = <b>8</b> elettroni.",
+        "Quattro legami singoli N–H usano 8 elettroni.",
+        "N ha 4 coppie condivise = 8 elettroni: ottetto. Gli H hanno il duetto."
+      ],
+      "prova": {
+        "domanda": "Come si forma lo ione ammonio?",
+        "opzioni": [
+          "NH₃ cede un elettrone a un atomo H",
+          "N e H condividono due coppie di elettroni",
+          "H₂ e N₂ si legano tra loro direttamente",
+          "NH₃ lega H⁺ con una sua coppia solitaria"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La coppia solitaria dell'azoto è messa in comune con H⁺, che non ha elettroni propri."
+      },
+      "perche": "Il legame dativo è un modo di costruire un legame, ma una volta fatto non si distingue dagli altri."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti elettroni di valenza si contano in totale per CH₄?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "C: 4. H: 1 ciascuno.",
+      "spiegazione": "4 + 4 · 1 = 8."
+    },
+    {
+      "domanda": "Quanti elettroni di valenza si contano per CO₂?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "C: 4, ogni O: 6.",
+      "spiegazione": "4 + 2 · 6 = 16."
+    },
+    {
+      "domanda": "Quante coppie solitarie ha l'atomo di azoto in NH₃?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.1,
+      "suggerimento": "8 elettroni − 6 di legame = 2 elettroni.",
+      "spiegazione": "3 legami usano 6 elettroni, ne restano 2: una coppia."
+    },
+    {
+      "domanda": "Quale molecola non ha coppie solitarie sull'atomo centrale?",
+      "opzioni": [
+        "H₂O",
+        "NH₃",
+        "CH₄",
+        "HCl"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "CH₄",
+      "spiegazione": "C ha 4 legami e 8 elettroni di legame. In H₂O ci sono 2 coppie, in NH₃ una."
+    },
+    {
+      "domanda": "In quale molecola c'è un doppio legame?",
+      "opzioni": [
+        "O₂",
+        "N₂",
+        "H₂",
+        "Cl₂"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "O₂",
+      "spiegazione": "O₂ ha 12 elettroni e un doppio legame O=O. N₂ ha un triplo, H₂ e Cl₂ un singolo."
+    },
+    {
+      "domanda": "Quante coppie di elettroni condivide N₂ tra i due atomi?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "N≡N.",
+      "spiegazione": "Tre coppie, cioè 6 elettroni nel triplo legame."
+    },
+    {
+      "domanda": "In H–F, quale atomo ha la carica parziale negativa?",
+      "opzioni": [
+        "H",
+        "Nessuno",
+        "Tutti e due",
+        "F"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "F",
+      "spiegazione": "F (3,98) attrae la coppia più di H (2,20)."
+    },
+    {
+      "domanda": "Quanti elettroni di valenza ha lo ione NH₄⁺?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "5 + 4 e poi togli la carica positiva.",
+      "spiegazione": "5 + 4 − 1 = 8."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-07-b",
+      "type": "problema",
+      "lez": "Z2ch07",
+      "liv": "base",
+      "titolo": "Conta gli elettroni di valenza",
+      "min": 6,
+      "q": "Il primo passo della formula di Lewis è contare gli elettroni di valenza della molecola. Valenza: H 1, C 4, N 5, O 6.",
+      "parti": [
+        {
+          "q": "NH₃",
+          "sol": {
+            "v": 8
+          },
+          "hint": [
+            "5 + 3 · 1."
+          ]
+        },
+        {
+          "q": "CO₂",
+          "sol": {
+            "v": 16
+          },
+          "hint": [
+            "4 + 2 · 6."
+          ]
+        },
+        {
+          "q": "N₂",
+          "sol": {
+            "v": 10
+          },
+          "hint": [
+            "2 · 5."
+          ]
+        },
+        {
+          "q": "NH₄⁺ (togli un elettrone per la carica positiva)",
+          "sol": {
+            "v": 8
+          },
+          "hint": [
+            "5 + 4 − 1."
+          ],
+          "errs": [
+            {
+              "v": 9,
+              "msg": "Per un catione si toglie un elettrone per ogni carica positiva."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-07-m",
+      "type": "completa",
+      "lez": "Z2ch07",
+      "liv": "medio",
+      "titolo": "Leggere le formule di Lewis",
+      "min": 6,
+      "q": "Completa.",
+      "righe": [
+        "In H₂O ci sono {{n:2}} legami singoli e {{n:2}} coppie solitarie sull'ossigeno.",
+        "In CO₂ ci sono {{n:2}} legami doppi.",
+        "In N₂ il legame è {{s:singolo|doppio|*triplo}}.",
+        "In NH₃ l'azoto ha {{n:1}} coppia solitaria.",
+        "In CH₄ le coppie solitarie sul carbonio sono {{n:0}}."
+      ]
+    },
+    {
+      "id": "esz2ch-07-o",
+      "type": "ordina",
+      "lez": "Z2ch07",
+      "liv": "base",
+      "titolo": "Il metodo di Lewis",
+      "q": "Ordina i passi per disegnare una formula di Lewis.",
+      "items": [
+        "Conta gli elettroni di valenza di tutta la molecola",
+        "Disegna lo scheletro con l'atomo meno elettronegativo al centro",
+        "Collega gli atomi con legami singoli",
+        "Completa gli ottetti dei bordi con coppie solitarie",
+        "Dai gli elettroni rimasti all'atomo centrale",
+        "Se al centro manca l'ottetto, forma legami doppi o tripli"
+      ],
+      "nota": "Alla fine gli elettroni disegnati devono essere quelli contati.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-07-v",
+      "type": "problema",
+      "lez": "Z2ch07",
+      "liv": "verifica",
+      "titolo": "L'acido cianidrico HCN",
+      "min": 9,
+      "q": "HCN ha scheletro H–C–N. Valenza: H 1, C 4, N 5. Elettronegatività: H 2,20; C 2,55; N 3,04.",
+      "dati": [
+        "H 1",
+        "C 4",
+        "N 5"
+      ],
+      "parti": [
+        {
+          "q": "Quanti elettroni di valenza ha la molecola?",
+          "sol": {
+            "v": 10
+          },
+          "hint": [
+            "1 + 4 + 5."
+          ]
+        },
+        {
+          "q": "Quale legame c'è tra C e N perché entrambi abbiano l'ottetto?",
+          "kind": "scelta",
+          "o": [
+            "Triplo",
+            "Doppio",
+            "Singolo",
+            "Dativo"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Quante coppie solitarie ci sono in tutto nella molecola?",
+          "sol": {
+            "v": 1
+          },
+          "hint": [
+            "Il carbonio ha 4 legami (1 + 3), l'azoto 3 legami: gli restano 2 elettroni."
+          ],
+          "svolto": [
+            "Su N: 5 elettroni, 3 nel triplo legame: ne restano 2, cioè una coppia."
+          ]
+        },
+        {
+          "q": "Quale atomo del legame C–N ha la carica parziale negativa?",
+          "kind": "testo",
+          "sol": [
+            "N",
+            "azoto"
+          ],
+          "hint": [
+            "È il più elettronegativo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-07-x",
+      "type": "problema",
+      "lez": "Z2ch07",
+      "liv": "medio",
+      "titolo": "Lunghezza ed energia dei legami",
+      "min": 6,
+      "q": "Legami tra carbonio e carbonio: C–C 154 pm e 350 kJ/mol; C≡C 120 pm e 840 kJ/mol.",
+      "dati": [
+        "C–C: 154 pm, 350 kJ/mol",
+        "C≡C: 120 pm, 840 kJ/mol"
+      ],
+      "parti": [
+        {
+          "q": "Di quanto il triplo legame è più corto del singolo?",
+          "sol": {
+            "v": 34,
+            "u": "pm",
+            "tol": 0.5
+          },
+          "hint": [
+            "154 − 120."
+          ]
+        },
+        {
+          "q": "Quante volte è maggiore l'energia del triplo rispetto al singolo (un decimale)?",
+          "sol": {
+            "v": 2.4,
+            "tol": 0.05
+          },
+          "hint": [
+            "840/350."
+          ],
+          "svolto": [
+            "840/350 = 2,4."
+          ]
+        },
+        {
+          "q": "Che cosa significa che il triplo legame ha energia maggiore?",
+          "kind": "scelta",
+          "o": [
+            "Si rompe con meno energia",
+            "Ha più coppie solitarie libere",
+            "Serve più energia per romperlo",
+            "È un legame di tipo ionico"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-07-ap",
+      "type": "aperta",
+      "lez": "Z2ch07",
+      "liv": "medio",
+      "titolo": "Covalente polare e apolare",
+      "q": "Spiega la differenza tra legame covalente apolare, come in H₂, e polare, come in HCl.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Come sono condivisi gli elettroni nei due casi?",
+        "Che cosa decide la differenza?"
+      ],
+      "modello": "In entrambi i casi gli atomi condividono una coppia di elettroni. In H₂ i due atomi sono uguali, hanno la stessa elettronegatività e la coppia è condivisa in modo uguale: il legame è apolare. In HCl il cloro è più elettronegativo dell'idrogeno e attira di più la coppia. Il cloro acquista una carica parziale negativa e l'idrogeno una carica parziale positiva: il legame è polare.",
+      "concetti": [
+        {
+          "k": "cond",
+          "nome": "Coppia di elettroni condivisa",
+          "sin": [
+            "condivis",
+            "condivid"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ele",
+          "nome": "Elettronegatività",
+          "sin": [
+            "elettronegativ"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "ugu",
+          "nome": "Atomi uguali, condivisione uguale",
+          "sin": [
+            "uguali",
+            "uguale",
+            "stessa"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "par",
+          "nome": "Cariche parziali",
+          "sin": [
+            "cariche parziali",
+            "carica parziale",
+            "parziale"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

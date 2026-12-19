@@ -1,0 +1,134 @@
+{
+  "id": "sm2",
+  "titolo": "La Luna: fasi, eclissi e maree",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "La Luna cambia forma ogni notte, a volte \"mangia\" il Sole e sposta il mare. Tre fenomeni diversi, una stessa spiegazione: geometria della luce.",
+    "goals": [
+      "Spiegare le fasi lunari",
+      "Spiegare eclissi solari e lunari",
+      "Spiegare le maree",
+      "Descrivere moti e caratteristiche della Luna"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>Luna</b> è il satellite naturale della Terra: diametro 3474 km (¼ della Terra), distanza media 384 400 km, non ha luce propria ma riflette quella del Sole. Compie la <b>rivoluzione</b> attorno alla Terra in 27,3 giorni (mese siderale) e ruota su sé stessa nello stesso tempo: per questo mostra sempre la <b>stessa faccia</b> (rotazione sincrona). Le <b>fasi</b> dipendono dalla posizione Sole-Terra-Luna: la metà illuminata è sempre rivolta al Sole, ma noi ne vediamo una parte variabile. Ciclo: <b>luna nuova → primo quarto → luna piena → ultimo quarto</b>, ogni 29,5 giorni (mese sinodico).",
+      "spiegazioni_alternative": [
+        "Luna nuova: tra Terra e Sole, lato illuminato dall'altra parte: non si vede. Piena: Terra in mezzo, tutto il disco illuminato.",
+        "Luna crescente: la \"gobba\" a ponente (\"gobba a ponente, luna crescente\"). Calante a levante."
+      ],
+      "esempio_svolto": [
+        "Luna piena oggi: la prossima sarà tra circa <b>29,5 giorni</b>; il primo quarto tra circa 7,4 giorni dalla nuova."
+      ],
+      "prova": {
+        "domanda": "Perché vediamo sempre la stessa faccia della Luna?",
+        "opzioni": [
+          "rotazione e rivoluzione durano uguale",
+          "non ruota",
+          "è piatta",
+          "è coperta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rotazione sincrona."
+      },
+      "perche": "Il ciclo delle fasi (29,5 giorni) è più lungo del mese siderale (27,3) perché nel frattempo anche la Terra si è spostata attorno al Sole: la Luna deve \"rincorrere\" l'allineamento."
+    },
+    {
+      "testo": "<b>Eclissi</b>. <b>Eclissi di Luna</b>: la Luna entra nell'ombra della Terra (Sole-Terra-Luna allineati, luna piena); è visibile da tutta la parte notturna della Terra e dura ore. <b>Eclissi di Sole</b>: la Luna passa tra Sole e Terra (luna nuova) e proietta la sua ombra: totale solo in una striscia stretta, parziale altrove. Non avvengono ogni mese perché l'orbita lunare è inclinata di circa 5° rispetto a quella terrestre: serve che la Luna sia vicino al piano dell'eclittica (ai \"nodi\"). La coincidenza che Sole e Luna abbiano lo stesso diametro apparente (circa 0,5°) è un caso: rende possibili le eclissi totali.",
+      "spiegazioni_alternative": [
+        "Eclissi di Luna: è la Terra che fa ombra. Eclissi di Sole: è la Luna che fa ombra."
+      ],
+      "esempio_svolto": [
+        "Perché non c'è un'eclissi ogni luna nuova? L'orbita lunare è inclinata di 5°: di solito la Luna passa \"sopra\" o \"sotto\" il Sole."
+      ],
+      "prova": {
+        "domanda": "L'eclissi di Sole si ha con…",
+        "opzioni": [
+          "luna nuova",
+          "luna piena",
+          "primo quarto",
+          "ultimo quarto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Luna tra Sole e Terra."
+      },
+      "perche": "Il Sole è 400 volte più grande della Luna ma anche 400 volte più lontano: stesso diametro apparente. Oggi la Luna si allontana di 3,8 cm/anno: tra centinaia di milioni di anni non ci saranno più eclissi totali."
+    },
+    {
+      "testo": "<b>Maree</b>: innalzamento e abbassamento periodico del livello del mare, circa due alte e due basse al giorno (ogni 12 h 25 min). Causa: la <b>differenza di attrazione gravitazionale</b> della Luna (e in misura minore del Sole) sulle varie parti della Terra: l'acqua dal lato rivolto alla Luna è attratta più del centro, e quella opposta meno, quindi si formano due \"rigonfiamenti\". Con Sole e Luna allineati (luna nuova e piena) le maree sono più forti: <b>maree sigiziali</b>; ai quarti sono deboli: <b>maree di quadratura</b>. Nel Mediterraneo sono piccole (pochi decimetri), in Normandia fino a 14 m.",
+      "spiegazioni_alternative": [
+        "Due rigonfiamenti, non uno: anche dal lato opposto alla Luna c'è l'alta marea.",
+        "Perché 12 h 25 min e non 12 h? Nel frattempo la Luna si è spostata nell'orbita."
+      ],
+      "esempio_svolto": [
+        "Il ciclo mareale è 12 h 25 min: se l'alta marea è alle 06:00, la prossima sarà circa alle <b>18:25</b>."
+      ],
+      "prova": {
+        "domanda": "Le maree sono più forti con…",
+        "opzioni": [
+          "luna nuova e luna piena",
+          "primo quarto",
+          "ultimo quarto",
+          "mai"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sole e Luna allineati."
+      },
+      "perche": "L'attrazione gravitazionale dipende dall'inverso del quadrato della distanza (visto in fisica): la differenza tra lato vicino e lato lontano è piccola ma abbastanza da deformare gli oceani."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Mese sinodico (fasi) ≈ giorni",
+      "risposta_numerica": 29.5,
+      "tolleranza": 0.2,
+      "suggerimento": "Da luna piena a luna piena.",
+      "spiegazione": "29,5."
+    },
+    {
+      "domanda": "Distanza Terra-Luna / 3×10⁵ km/s: tempo della luce (s)",
+      "risposta_numerica": 1.28,
+      "tolleranza": 0.03,
+      "suggerimento": "384400/300000.",
+      "spiegazione": "1,28 s."
+    },
+    {
+      "domanda": "In una località con maree semidiurne, tra due alte maree passano circa 12 ore e 25 minuti. Se la prima è alle 05:00, la successiva è alle…",
+      "opzioni": [
+        "17:25",
+        "17:04",
+        "18:25",
+        "12:25"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "17:25",
+      "spiegazione": "05:00 + 12 h 25 min = 17:25."
+    },
+    {
+      "domanda": "Nell'eclissi di Luna chi fa ombra?",
+      "opzioni": [
+        "la Terra",
+        "il Sole",
+        "Marte",
+        "la Luna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la Terra",
+      "spiegazione": "Ombra terrestre."
+    },
+    {
+      "domanda": "Luna piena: la Terra sta…",
+      "opzioni": [
+        "tra Sole e Luna",
+        "tra la Luna e Marte",
+        "dietro il Sole",
+        "lontano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tra Sole e Luna",
+      "spiegazione": "Sole-Terra-Luna."
+    }
+  ]
+}

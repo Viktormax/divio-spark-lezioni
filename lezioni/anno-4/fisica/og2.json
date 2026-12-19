@@ -1,0 +1,128 @@
+{
+  "id": "og2",
+  "titolo": "Rifrazione e riflessione totale",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una cannuccia in un bicchiere sembra spezzata, una piscina sembra meno profonda di quanto è. La luce cambia direzione quando passa da un mezzo all'altro: è la rifrazione.",
+    "goals": [
+      "Definire l'indice di rifrazione",
+      "Applicare la legge di Snell",
+      "Calcolare l'angolo limite",
+      "Spiegare fibre ottiche e miraggi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un mezzo trasparente la luce va più piano: <b>n = c/v</b> (indice di rifrazione, ≥ 1). Aria 1,0003; acqua 1,33; vetro ≈ 1,5; diamante 2,42. Passando da n₁ a n₂ il raggio cambia direzione secondo la <b>legge di Snell</b>: <b>n₁·sinθ₁ = n₂·sinθ₂</b>, con gli angoli misurati dalla <b>normale</b>. In un mezzo con n maggiore il raggio si <b>avvicina</b> alla normale. La frequenza non cambia; cambia λ (λ = λ₀/n). Prova la simulazione.",
+      "spiegazioni_alternative": [
+        "Verso un mezzo più denso (n maggiore): ti avvicini alla normale. Verso uno meno denso: te ne allontani.",
+        "Se incidi lungo la normale (0°) non c'è deviazione, comunque cambi mezzo."
+      ],
+      "esempio_svolto": [
+        "Luce dall'aria (n = 1) all'acqua (n = 1,33), θ₁ = 40°",
+        "sinθ₂ = sin40°/1,33 = 0,643/1,33 = 0,483 → θ₂ ≈ <b>28,9°</b>"
+      ],
+      "prova": {
+        "domanda": "Passando dall'aria al vetro, il raggio…",
+        "opzioni": [
+          "si avvicina alla normale",
+          "si allontana dalla normale",
+          "non devia",
+          "si ferma"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n aumenta."
+      },
+      "perche": "Come un'auto che passa da asfalto a sabbia con una ruota per volta: la ruota che entra prima rallenta e il veicolo gira. Il fronte d'onda si \"piega\" perché una parte viaggia più lentamente. Anche questo segue dal principio di Fermat.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Riflessione totale</b>. Dal mezzo più denso a quello meno denso (n₁ &gt; n₂) esiste un <b>angolo limite</b> <b>θ_L = arcsin(n₂/n₁)</b>: oltre di esso non c'è più rifrazione e il raggio si riflette <b>tutto</b> all'interno. Vetro-aria: θ_L ≈ 41,8°; acqua-aria: 48,8°; diamante-aria: 24,4° (per questo il diamante brilla). Aumenta l'angolo nella simulazione con n₁ &gt; n₂ e osserva la soglia.",
+      "spiegazioni_alternative": [
+        "Subacqueo che guarda in alto: vede un cerchio di cielo e, fuori dal cerchio, il riflesso del fondo."
+      ],
+      "esempio_svolto": [
+        "Vetro (1,5) verso aria",
+        "θ_L = arcsin(1/1,5) = arcsin(0,667) ≈ <b>41,8°</b>"
+      ],
+      "prova": {
+        "domanda": "La riflessione totale si verifica passando da…",
+        "opzioni": [
+          "mezzo più denso a meno denso",
+          "meno denso a più denso",
+          "aria a vuoto",
+          "mai"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n₁ > n₂."
+      },
+      "perche": "Per θ₁ crescente, sinθ₂ = (n₁/n₂)·sinθ₁ cresce fino a 1 (θ₂ = 90°, raggio radente). Oltre non esiste un angolo reale: tutta la luce torna indietro.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Applicazioni</b>. Le <b>fibre ottiche</b> guidano la luce con riflessioni totali ripetute (internet, endoscopi). Un <b>prisma</b> a riflessione totale (a 45° nel vetro) funziona da specchio perfetto (binocoli, periscopi). <b>Miraggio</b>: l'aria calda vicino al suolo ha n minore, e i raggi del cielo vengono rifratti fino a ritornare su: sembra che ci sia acqua. <b>Profondità apparente</b>: un oggetto sott'acqua guardato dall'alto sembra a profondità h′ ≈ h/n (3/4 di quella vera).",
+      "spiegazioni_alternative": [
+        "Per la profondità apparente osservi quasi perpendicolarmente: angoli piccoli, sinθ ≈ tanθ."
+      ],
+      "esempio_svolto": [
+        "Piscina profonda 2 m, vista dall'alto",
+        "Profondità apparente ≈ 2/1,33 ≈ <b>1,5 m</b>"
+      ],
+      "prova": {
+        "domanda": "Le fibre ottiche funzionano grazie a…",
+        "opzioni": [
+          "la riflessione totale",
+          "la diffrazione",
+          "la polarizzazione",
+          "l'effetto Doppler"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rimbalzo interno."
+      },
+      "perche": "La stessa legge spiega tutto: sempre n₁ sinθ₁ = n₂ sinθ₂ in ogni interfaccia. Il miraggio è una successione di rifrazioni in strati d'aria a temperature diverse."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "n = 1,5: velocità della luce nel vetro (×10⁸ m/s)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "c/n.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Aria→acqua (1,33), θ₁ = 30°: θ₂ (°)",
+      "risposta_numerica": 22,
+      "tolleranza": 0.5,
+      "suggerimento": "arcsin(0,5/1,33).",
+      "spiegazione": "22,1°."
+    },
+    {
+      "domanda": "Angolo limite vetro (1,5)→aria (°)",
+      "risposta_numerica": 41.8,
+      "tolleranza": 0.3,
+      "suggerimento": "arcsin(1/1,5).",
+      "spiegazione": "41,8."
+    },
+    {
+      "domanda": "Entrando nell'acqua (n più grande) la lunghezza d'onda…",
+      "opzioni": [
+        "diminuisce",
+        "aumenta",
+        "resta",
+        "dipende"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diminuisce",
+      "spiegazione": "λ = λ₀/n."
+    },
+    {
+      "domanda": "Piscina profonda 4 m: profondità apparente (m)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "4/1,33.",
+      "spiegazione": "3."
+    }
+  ]
+}

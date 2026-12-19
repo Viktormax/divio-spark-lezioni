@@ -1,0 +1,417 @@
+{
+  "id": "Z4fi07",
+  "titolo": "Bacone e Newton: due modi di fare metodo",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Perché ci sbagliamo sempre nello stesso modo? Nel 1620 Bacone elenca quattro «fabbriche di errori» presenti nella mente di tutti. Prima di cercare la verità, dice, bisogna ripulire lo specchio.",
+    "goals": [
+      "Spiegare i quattro idola",
+      "Descrivere l'induzione baconiana e le tre tavole",
+      "Spiegare la gravitazione universale e «non invento ipotesi»",
+      "Confrontare Bacone, Galileo e Newton"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Francis Bacon</b> (1561-1626), inglese, avvocato e uomo di Stato, pubblica nel 1620 il <i>Novum Organum</i> («nuovo strumento»), che vuole sostituire l'<i>Organon</i> di Aristotele. Per lui «sapere e potere umano coincidono»: conoscere le cause permette di intervenire sulla natura. Ma la mente è come uno specchio irregolare: deforma. Va prima ripulita.",
+      "prova": {
+        "domanda": "Che cosa vuol dire «sapere è potere» per Bacone?",
+        "opzioni": [
+          "Chi possiede il sapere comanda sempre sugli altri",
+          "Conoscere le cause permette di intervenire sulla natura",
+          "Il sapere è inutile se non si diventa ricchi",
+          "Il potere politico crea il sapere scientifico"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È la scienza come strumento."
+      },
+      "perche": "Per Bacone la scienza serve a migliorare la vita; per questo il metodo deve essere affidabile."
+    },
+    {
+      "testo": "Gli <b>idola</b> («idoli», immagini false) sono gli errori che bloccano la conoscenza. <b>Tribus</b> («della tribù»): comuni a tutti, come vedere ordine dove non c'è. <b>Specus</b> («della caverna»): propri di ciascuno, per carattere ed educazione. <b>Fori</b> («del foro», la piazza dove si discute): nascono dal linguaggio e dalle parole ambigue. <b>Theatri</b> («del teatro»): vengono dai sistemi filosofici ricevuti, recitati come commedie.",
+      "esempio_svolto": [
+        "Un esempio per ognuno",
+        "Tribù: ricordo solo i casi che confermano ciò che penso.",
+        "Caverna: ho studiato solo fisica e spiego tutto con la fisica.",
+        "Foro: due persone litigano perché usano «libertà» in sensi diversi.",
+        "Teatro: accetto una teoria perché l'ha detta un maestro famoso, senza controllare."
+      ],
+      "prova": {
+        "domanda": "Due amici litigano perché usano la parola «libertà» in sensi diversi. Quale idolo è?",
+        "opzioni": [
+          "Della tribù",
+          "Del foro",
+          "Della caverna",
+          "Del teatro"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli errori dovuti alle parole sono idoli del foro."
+      },
+      "perche": "Sono errori di tutti, non di pochi ignoranti."
+    },
+    {
+      "testo": "Il passo più famoso sugli idola della tribù riguarda la tendenza a cercare conferme. Leggi la parafrasi.",
+      "perche": "Oggi si chiama «distorsione di conferma». Bacone la descrive oltre tre secoli prima della psicologia moderna.",
+      "interattivo": true
+    },
+    {
+      "testo": "Contro i deduttivi Bacone propone l'<b>induzione</b>: partire da molti casi e salire per gradi alle leggi generali. Ma non basta contare i casi favorevoli. Servono tre tavole. <b>Presenza</b>: dove compare il fenomeno. <b>Assenza</b>: dove manca in casi simili. <b>Gradi</b>: dove varia, e come varia insieme ad altre cose. Ciò che c'è sempre e varia con il fenomeno è un candidato alla causa.",
+      "esempio_svolto": [
+        "Che cos'è il calore? (esempio di Bacone)",
+        "Presenza: raggi del Sole, fuoco, sfregamento.",
+        "Assenza: raggi della Luna, che non scaldano.",
+        "Gradi: sfregando più forte c'è più calore.",
+        "Conclusione provvisoria: il calore sembra legato a un moto rapido delle piccole parti dei corpi."
+      ],
+      "prova": {
+        "domanda": "Quale tavola cerca casi simili in cui il fenomeno NON si presenta?",
+        "opzioni": [
+          "La tavola di presenza",
+          "La tavola dei gradi",
+          "La tavola di assenza",
+          "Nessuna tavola"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'assenza cerca i casi in cui manca."
+      },
+      "perche": "Limite: Bacone lascia poco spazio a matematica e ipotesi, centrali per Galileo e Newton."
+    },
+    {
+      "testo": "<b>Isaac Newton</b> (1643-1727) pubblica nel 1687 i <i>Principia</i> (<i>Principi matematici della filosofia naturale</i>). Con tre leggi del moto e la <b>gravitazione universale</b> spiega nello stesso modo la caduta di un sasso e l'orbita di Luna e pianeti. La forza di attrazione fra due masse è inversamente proporzionale al quadrato della distanza.",
+      "esempio_svolto": [
+        "La Luna «cade» verso la Terra",
+        "La Luna è a circa 60 raggi terrestri.",
+        "Se la forza diminuisce con il quadrato della distanza, l'accelerazione è 60² = 3600 volte minore che in superficie.",
+        "9,8 / 3600 ≈ 0,0027 m/s².",
+        "Dal periodo (27,3 giorni) e dalla distanza (384.000 km) si ricava lo stesso valore: ≈ 0,0027 m/s²."
+      ],
+      "prova": {
+        "domanda": "Se la distanza fra due corpi raddoppia, la forza di gravità diventa...",
+        "opzioni": [
+          "la metà",
+          "il doppio",
+          "un quarto",
+          "un ottavo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dipende dal quadrato della distanza: 2² = 4."
+      },
+      "perche": "Per la prima volta le leggi della Terra e del cielo sono le stesse: la distinzione aristotelica fra mondo sublunare e cieli perfetti cade.",
+      "interattivo": true
+    },
+    {
+      "testo": "Newton sa descrivere la gravità con una formula ma non sa dire perché esista. Che cosa fa? Nello Scolio generale (2ª edizione, 1713) scrive una frase diventata un motto. Leggi la parafrasi.",
+      "perche": "<table><tr><th></th><th>Bacone</th><th>Galileo</th><th>Newton</th></tr><tr><td>Parte da</td><td>molti casi</td><td>esperienza e ipotesi</td><td>fenomeni misurati</td></tr><tr><td>Strumento</td><td>tavole</td><td>esperimento e geometria</td><td>matematica</td></tr><tr><td>Rischio</td><td>poca matematica</td><td>ipotesi da verificare</td><td>cause non spiegate</td></tr></table>",
+      "interattivo": true
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una persona ricorda solo i casi che confermano ciò che pensa. Quale idolo è?",
+      "opzioni": [
+        "Del foro",
+        "Della tribù",
+        "Del teatro",
+        "Della caverna"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Della tribù",
+      "spiegazione": "È un errore comune a tutti: idolo della tribù."
+    },
+    {
+      "domanda": "Chi direbbe: «Prima di decidere cerco anche i casi che smentiscono la mia idea»?",
+      "opzioni": [
+        "Qualcuno che difende la propria idea a ogni costo",
+        "Qualcuno che segue il metodo di Bacone",
+        "Un copista",
+        "Un teologo che cita un maestro"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Qualcuno che segue il metodo di Bacone",
+      "spiegazione": "Cercare i controesempi è il senso della tavola di assenza."
+    },
+    {
+      "domanda": "Se la distanza fra due corpi triplica, la forza diventa 1/n: quanto vale n?",
+      "risposta_numerica": 9,
+      "tolleranza": 0.01,
+      "suggerimento": "n = 3².",
+      "spiegazione": "La forza diminuisce con il quadrato della distanza: 3² = 9."
+    },
+    {
+      "domanda": "A 60 raggi terrestri l'accelerazione di gravità è g/3600. Con g = 9,8 m/s², quanto vale (in m/s²)?",
+      "risposta_numerica": 0.0027,
+      "tolleranza": 0.0003,
+      "suggerimento": "Dividi 9,8 per 3600.",
+      "spiegazione": "9,8 / 3600 ≈ 0,0027 m/s²."
+    },
+    {
+      "domanda": "Quale affermazione è sbagliata?",
+      "opzioni": [
+        "Newton pubblicò i Principia nel 1687",
+        "Bacone scrisse il Novum Organum",
+        "Newton unificò la fisica terrestre e quella celeste",
+        "Newton propose per primo l'eliocentrismo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Newton propose per primo l'eliocentrismo",
+      "spiegazione": "L'eliocentrismo è di Copernico (1543)."
+    },
+    {
+      "domanda": "Che cosa cerca la tavola dei gradi?",
+      "opzioni": [
+        "Come varia il fenomeno al variare di altre cose",
+        "Dove il fenomeno è assente nei casi osservati",
+        "Dove il fenomeno compare nei casi osservati",
+        "Chi ha scoperto per primo il fenomeno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Come varia il fenomeno al variare di altre cose",
+      "spiegazione": "Cerca le variazioni concomitanti."
+    },
+    {
+      "domanda": "Quale differenza c'è tra Bacone e Galileo?",
+      "opzioni": [
+        "Bacone costruisce tutto sulla matematica e Galileo non la usa",
+        "Nessuna: i due metodi sono identici in ogni punto",
+        "Bacone punta sull'induzione, Galileo su ipotesi matematiche verificate",
+        "Galileo rifiuta gli esperimenti e si affida ai libri"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Bacone punta sull'induzione, Galileo su ipotesi matematiche verificate",
+      "spiegazione": "Il ruolo della matematica e dell'ipotesi è diverso."
+    },
+    {
+      "domanda": "Che cosa significa «non invento ipotesi»?",
+      "opzioni": [
+        "Newton non usa mai la matematica nelle sue dimostrazioni fisiche",
+        "La gravità è soltanto un'invenzione del filosofo",
+        "Ciò che non si deduce dai fenomeni non ha posto nella filosofia sperimentale",
+        "Newton rifiuta l'esperienza e si affida alla fantasia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Ciò che non si deduce dai fenomeni non ha posto nella filosofia sperimentale",
+      "spiegazione": "È un limite di metodo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi07-a",
+      "type": "completa",
+      "lez": "Z4fi07",
+      "mod": "fi4sci",
+      "liv": "base",
+      "titolo": "Gli idola di Bacone",
+      "q": "Completa.",
+      "righe": [
+        "Gli {{t:idola}} sono gli errori che bloccano la conoscenza.",
+        "Gli idola della tribù sono errori propri della {{s:*natura umana|propria epoca|propria scuola}}.",
+        "Gli idola del {{t:teatro}} derivano dalle teorie e dai sistemi filosofici ereditati.",
+        "Bacone propone di raccogliere molti dati con l’{{t:induzione}}."
+      ],
+      "nota": "Novum Organum, I."
+    },
+    {
+      "id": "esfi4-z4fi07-b",
+      "type": "problema",
+      "lez": "Z4fi07",
+      "mod": "fi4sci",
+      "liv": "verifica",
+      "titolo": "Induzione, deduzione e idola",
+      "q": "Rispondi alle quattro domande.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Ho visto cento cigni bianchi, quindi tutti i cigni sono bianchi.» È un ragionamento...",
+          "o": [
+            "deduttivo",
+            "circolare",
+            "geometrico",
+            "induttivo"
+          ],
+          "a": 3,
+          "svolto": [
+            "Dal particolare al generale: induzione."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Tutti i metalli conducono; il rame è un metallo; il rame conduce.» È un ragionamento...",
+          "o": [
+            "deduttivo",
+            "induttivo",
+            "analogico",
+            "casuale"
+          ],
+          "a": 0,
+          "svolto": [
+            "Dal generale al particolare: deduzione."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Credo agli oroscopi perché ricordo solo le volte che ci hanno azzeccato.» Quale idolum?",
+          "o": [
+            "Teatro",
+            "Foro",
+            "Tribù",
+            "Spelonca"
+          ],
+          "a": 2,
+          "svolto": [
+            "La tendenza a cercare conferme è un errore della natura umana: idola della tribù."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Nelle tavole di Bacone, quale elenca i casi in cui il fenomeno cercato manca?",
+          "o": [
+            "Presenza",
+            "Gradi",
+            "Assenza",
+            "Teatro"
+          ],
+          "a": 2,
+          "svolto": [
+            "Presenza, Assenza e Gradi sono le tre tavole."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi07-ap",
+      "type": "aperta",
+      "lez": "Z4fi07",
+      "mod": "fi4sci",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "Bacone e Galileo",
+      "q": "Confronta il metodo di Bacone e quello di Galileo: che cosa hanno in comune e in che cosa differiscono?",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Contro chi si schierano entrambi?",
+        "Da dove parte ciascuno?"
+      ],
+      "modello": "Bacone e Galileo rifiutano l’autorità di Aristotele e vogliono fondare la conoscenza sull’esperienza. Bacone però insiste sull’induzione: bisogna raccogliere molti dati, ordinarli in tavole ed eliminare gli errori della mente, che chiama idola. Galileo parte invece da un’ipotesi matematica, la sviluppa con il calcolo e la controlla con esperimenti misurati. Per Bacone prima vengono i fatti, per Galileo l’ipotesi e la misura. Il metodo scientifico moderno usa entrambi gli aspetti.",
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene l’autore",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Assente",
+            "Parziale",
+            "Chiara"
+          ],
+          "desc": "Le idee principali ci sono, anche con parole tue."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Assente",
+            "Elenca soltanto",
+            "Collega le ragioni"
+          ],
+          "desc": "Valuta tu: non basta dire che cosa, devi dire perché."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copia dal testo",
+            "Mista",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi tue, maiuscole e punteggiatura a posto."
+        }
+      ],
+      "concetti": [
+        {
+          "k": "com",
+          "nome": "Rifiuto dell’autorità, appello all’esperienza",
+          "sin": [
+            "aristotele",
+            "autorità",
+            "esperienza",
+            "esperienze"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ind",
+          "nome": "Bacone: induzione e raccolta di dati",
+          "sin": [
+            "induzion",
+            "raccogliere",
+            "dati",
+            "tavole",
+            "fatti"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ipo",
+          "nome": "Galileo: ipotesi matematica",
+          "sin": [
+            "ipotesi",
+            "matematic",
+            "calcolo",
+            "misur"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "idl",
+          "nome": "Idola",
+          "sin": [
+            "idola",
+            "idoli"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "dim",
+          "nome": "Esperimento",
+          "sin": [
+            "esperiment"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Bacone usava la matematica",
+            "Galileo era un induttivista"
+          ],
+          "msg": "Il ruolo centrale della matematica è di Galileo; Bacone insiste sulla raccolta di dati."
+        }
+      ]
+    }
+  ]
+}

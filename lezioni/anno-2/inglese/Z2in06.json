@@ -1,0 +1,420 @@
+{
+  "id": "Z2in06",
+  "titolo": "Possibilità e deduzione",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Senti rumore nella stanza accanto. «It might be the cat.» «It can't be the cat, the cat is here.» «Then it must be your brother!» In tre frasi hai fatto una deduzione, come un detective. Con i modali puoi dire quanto sei sicuro, senza avere prove.",
+    "goals": [
+      "Esprimere possibilità con may, might e could",
+      "Fare deduzioni sicure con must be e can't be",
+      "Usare i modali con il passato (might have, must have)",
+      "Scegliere il modale giusto in base al grado di certezza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>May</b>, <b>might</b> e <b>could</b> dicono che qualcosa è <b>possibile</b>, ma non sicuro. <i>It may rain tonight. She might be late. We could go to the cinema.</i> Sono tutti vicini a «forse». Dopo il modale c'è sempre l'infinito senza to. Negativa: <i>may not / might not</i>, ma <b>non</b> <i>couldn't</i> per «forse no» (couldn't significa «impossibile»).",
+      "esempio_svolto": [
+        "Scegli il modale",
+        "Situazione: Gianni non risponde al telefono. Forse dorme, forse è fuori.",
+        "Non sei sicuro: may o might.",
+        "Frase: Gianni might be asleep. Gianni may be out.",
+        "Se avessi una prova (le luci spente), diresti: He must be asleep."
+      ],
+      "prova": {
+        "domanda": "Quale frase dice «forse piove»?",
+        "opzioni": [
+          "It must rain later.",
+          "It can't rain later.",
+          "It mustn't rain later.",
+          "It might rain later."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Might esprime una possibilità incerta."
+      },
+      "perche": "Pensa a una percentuale. May, might e could stanno intorno al 50%. Must be sta sopra il 90%. Can't be sta sotto il 10%.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Deduzioni sul presente</b>. Quando hai una <b>prova</b> usi <b>must be</b> (certo che sì) e <b>can't be</b> (certo che no). <i>The lights are on, so they must be at home.</i> <i>He has just eaten, so he can't be hungry.</i> Il contrario di must be è <b>can't be</b>, non <i>mustn't be</i>. Mustn't è solo per il divieto.",
+      "esempio_svolto": [
+        "Fai la deduzione",
+        "Prova: «Tom has a sports bag and wet hair.»",
+        "Conclusione molto probabile: He must have been at the gym (passato) / He must play sport (presente).",
+        "Frase al presente: He must be a sportsman.",
+        "Se invece il sacchetto è vuoto: He can't be training today."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "He is wearing a uniform, so he can be a pilot sure.",
+          "He is wearing a uniform, so he must be a pilot.",
+          "He is wearing a uniform, so he mustn't be a pilot.",
+          "He is wearing a uniform, so he maybe is a pilot."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con una prova forte si usa must be."
+      },
+      "perche": "Una deduzione ha sempre una ragione: <i>so</i>, <i>because</i>. Se non c'è una prova, usa might. Con una prova forte usa must.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Deduzioni sul passato</b>: modale + <b>have + participio</b>. <i>She must have forgotten</i> (sicuro). <i>He might have missed the bus</i> (possibile). <i>They can't have left</i> (impossibile). Dopo il modale si usa <b>have</b> (non <i>has</i>) e il participio: <i>He might have gone</i>. Attenzione a <i>can't have</i>, non <i>mustn't have</i>.",
+      "esempio_svolto": [
+        "Spiega un fatto passato",
+        "Scena: «The ground is wet.»",
+        "Probabile: Ha piovuto.",
+        "Frase: It must have rained.",
+        "Meno sicuro: It might have rained, or someone watered the plants."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "She must lose her phone yesterday.",
+          "She must had lost her phone.",
+          "She must have lost her phone.",
+          "She must has lost her phone."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Modale + have + participio."
+      },
+      "perche": "Dopo un modale il verbo ausiliare resta <i>have</i> anche con he/she/it, perché il modale non cambia mai.",
+      "interattivo": true
+    },
+    {
+      "testo": "Ascolta una conversazione tra due amici che cercano di capire <b>chi ha fatto un rumore</b>. Ascolta due volte, poi rispondi.",
+      "esempio_svolto": [
+        "Riconosci i gradi",
+        "Frase: «It might be the wind.»",
+        "Grado: forse (circa 50%).",
+        "Frase: «It can't be the wind.»",
+        "Grado: impossibile, c'è una prova (finestre chiuse)."
+      ],
+      "prova": {
+        "domanda": "Nel dialogo, «It must be the cat» significa…",
+        "opzioni": [
+          "Ben ha visto il gatto con i suoi occhi.",
+          "Ben pensa che sia quasi certamente il gatto.",
+          "Ben vuole che il gatto entri subito in casa.",
+          "Ben non sa niente e non ha nessuna idea."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Must be = deduzione quasi certa."
+      },
+      "perche": "Nel dialogo senti tre gradi: <i>might</i> (forse), <i>can't</i> (impossibile) e <i>must</i> (quasi certo). La conversazione procede per eliminazione, come in un'indagine.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Completa: «Look at the dark clouds. It ___ rain soon.»",
+      "opzioni": [
+        "might",
+        "mustn't",
+        "can't",
+        "should be"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "might",
+      "spiegazione": "Una possibilità: might."
+    },
+    {
+      "domanda": "Quale frase è un'ipotesi certa?",
+      "opzioni": [
+        "She must be very tired.",
+        "She might be tired.",
+        "She could be tired.",
+        "She may be tired."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "She must be very tired.",
+      "spiegazione": "Must be = quasi certo."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "He doesn't must be hungry.",
+        "He can be not hungry sure.",
+        "He can't be hungry: he has just eaten.",
+        "He mustn't be hungry: he has just eaten."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "He can't be hungry: he has just eaten.",
+      "spiegazione": "Il contrario di must be è can't be."
+    },
+    {
+      "domanda": "Quale frase indica una deduzione sul passato?",
+      "opzioni": [
+        "They have must missed the bus.",
+        "They must have missed the bus.",
+        "They must miss the bus.",
+        "They might missing the bus."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "They must have missed the bus.",
+      "spiegazione": "Must have + participio."
+    },
+    {
+      "domanda": "Completa: «I'm not sure, but it ___ be Maria's bag.»",
+      "opzioni": [
+        "mustn't",
+        "could",
+        "must",
+        "can't"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "could",
+      "spiegazione": "Dubbio: could (o may/might)."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "She might has forgotten her homework.",
+        "She might have forgotten her homework.",
+        "She must have forgotten her homework.",
+        "She can't have forgotten her homework."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "She might has forgotten her homework.",
+      "spiegazione": "Dopo il modale si usa have, mai has."
+    },
+    {
+      "domanda": "Traduci: «Non può essere vero!»",
+      "opzioni": [
+        "It can't be true!",
+        "It mustn't be true!",
+        "It doesn't must be true!",
+        "It no can be true!"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "It can't be true!",
+      "spiegazione": "Impossibile per deduzione: can't be."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in06-a",
+      "type": "completa",
+      "lez": "Z2in06",
+      "liv": "base",
+      "titolo": "Might, must, can't",
+      "q": "Completa con might, must o can't.",
+      "lingua": "en",
+      "righe": [
+        "She has a sports bag, so she {{t:must}} be an athlete.",
+        "I'm not sure, but it {{t:might|may|could}} rain this afternoon.",
+        "He has just eaten a huge pizza. He {{t:can't|cannot}} be hungry.",
+        "The lights are off. They {{t:must}} be asleep."
+      ],
+      "hint": [
+        "Prova forte: must. Impossibile: can't. Dubbio: might."
+      ],
+      "svolto": [
+        "Prova forte: must.",
+        "Dubbio: might.",
+        "Impossibile: can't.",
+        "Prova forte: must."
+      ]
+    },
+    {
+      "id": "esz2in06-b",
+      "type": "problema",
+      "lez": "Z2in06",
+      "liv": "medio",
+      "titolo": "Deduzioni sul passato",
+      "q": "Scegli la frase giusta.",
+      "lingua": "en",
+      "min": 5,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Marco is late. Forse ha perso l'autobus. Quale frase?",
+          "o": [
+            "He might has missed the bus.",
+            "He might have missed the bus.",
+            "He might missed the bus.",
+            "He must misses the bus."
+          ],
+          "a": 1,
+          "svolto": [
+            "Might have + participio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il pavimento è bagnato. Quale frase è una deduzione sicura?",
+          "o": [
+            "It must rained.",
+            "It must have rained.",
+            "It might to rain.",
+            "It can't have rain."
+          ],
+          "a": 1,
+          "svolto": [
+            "Must have + participio = deduzione sicura."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è sbagliata?",
+          "o": [
+            "She can't has left yet.",
+            "She can't have left yet.",
+            "She might have left.",
+            "She must have left."
+          ],
+          "a": 0,
+          "svolto": [
+            "Dopo il modale si usa have, non has."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «He has just spoken to me, so he ___ be in Rome.» (impossibile)",
+          "sol": [
+            "can't",
+            "cannot"
+          ],
+          "svolto": [
+            "Impossibile: can't be."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in06-c",
+      "type": "completa",
+      "lez": "Z2in06",
+      "liv": "verifica",
+      "titolo": "Chi ha fatto il rumore?",
+      "q": "Scrivi il modale giusto (una o due parole).",
+      "lingua": "en",
+      "righe": [
+        "It {{t:can't|cannot}} be the cat. The cat is in the garden.",
+        "It {{t:might|could|may}} be the wind, but I'm not sure.",
+        "It {{t:must}} be Dad. Nobody else has a key.",
+        "Dad {{t:must have|must've}} come home early."
+      ],
+      "hint": [
+        "Una frase al passato vuole modale + have + participio."
+      ],
+      "svolto": [
+        "Prova che esclude: can't.",
+        "Non sicuro: might.",
+        "Prova forte: must.",
+        "Deduzione sul passato: must have come."
+      ]
+    },
+    {
+      "id": "esz2in06-ap",
+      "type": "aperta",
+      "lez": "Z2in06",
+      "liv": "medio",
+      "titolo": "Il mistero della torta",
+      "q": "Write 40-80 words. Someone has eaten the last piece of your cake. Say what you think happened, using must, might and can't (for example: it can't be my sister because...).",
+      "lingua": "en",
+      "parole": [
+        40,
+        80
+      ],
+      "traccia": [
+        "Una deduzione sicura con must.",
+        "Una possibilità con might.",
+        "Un'esclusione con can't."
+      ],
+      "modello": "Someone has eaten my cake, and I want to know who. It can't be my sister, because she is at her grandma's house. It might be my brother, because he loves chocolate. But there are crumbs on the dog's bed, so it must have been the dog! Or maybe my dad did it, he might have been hungry at night.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: a small mystery with reasons",
+          "peso": 3,
+          "auto": "concetti",
+          "desc": "Chi può essere, chi no, e perché."
+        },
+        {
+          "k": "gra",
+          "nome": "Grammar: must, might, can't",
+          "peso": 3,
+          "liv": [
+            "Many mistakes",
+            "Some mistakes",
+            "Mostly correct"
+          ],
+          "desc": "Valuta tu: modale giusto con la prova giusta."
+        },
+        {
+          "k": "les",
+          "nome": "Vocabulary",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Very few structures",
+            "Some structures",
+            "Many structures from the lesson"
+          ]
+        },
+        {
+          "k": "len",
+          "nome": "Length",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Spelling and punctuation",
+          "peso": 1,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "mus",
+          "nome": "must (deduzione sicura)",
+          "sin": [
+            "must be",
+            "must have",
+            "must"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mig",
+          "nome": "might / may / could (possibilità)",
+          "sin": [
+            "might",
+            "may be",
+            "could be",
+            "might have"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cnt",
+          "nome": "can’t (impossibile)",
+          "sin": [
+            "can't",
+            "can’t",
+            "cannot"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "bec",
+          "nome": "because (la ragione)",
+          "sin": [
+            "because",
+            "so"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

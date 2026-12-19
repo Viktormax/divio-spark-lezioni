@@ -1,0 +1,131 @@
+{
+  "id": "oo2",
+  "titolo": "Diffrazione e reticolo",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La luce, passando per una fenditura stretta, non va dritta: si apre a ventaglio. La diffrazione è il motivo per cui nessun telescopio è perfetto e per cui un CD fa l'arcobaleno.",
+    "goals": [
+      "Descrivere la diffrazione da una fenditura",
+      "Calcolare la posizione del primo minimo",
+      "Usare un reticolo di diffrazione",
+      "Capire il potere risolutivo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Diffrazione</b>: un'onda che incontra un ostacolo o un'apertura di dimensioni confrontabili con λ si \"piega\" oltre di esso. Per una <b>fenditura</b> di larghezza a, il primo minimo è a <b>a·sinθ = λ</b>; la figura ha una frangia centrale larga il doppio delle altre. Più è stretta la fenditura, più la luce si apre. Principio di Huygens-Fresnel: ogni punto del fronte d'onda è sorgente di onde sferiche, e la figura finale è la loro interferenza.",
+      "spiegazioni_alternative": [
+        "Fenditura stretta = diffrazione grande. Foro grande = quasi nessuna diffrazione."
+      ],
+      "esempio_svolto": [
+        "λ = 600 nm, a = 0,06 mm",
+        "sinθ = 6×10⁻⁷/6×10⁻⁵ = 0,01 → θ ≈ <b>0,57°</b>"
+      ],
+      "prova": {
+        "domanda": "Riducendo la larghezza della fenditura, la figura di diffrazione…",
+        "opzioni": [
+          "si allarga",
+          "si stringe",
+          "non cambia",
+          "sparisce"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sinθ = λ/a."
+      },
+      "perche": "Ecco perché si sente il suono dietro l'angolo (λ ~ m) ma non si vede la luce (λ ~ µm): la diffrazione è importante quando a ~ λ."
+    },
+    {
+      "testo": "<b>Reticolo di diffrazione</b>: molte fenditure uguali (centinaia per mm) con passo <b>d</b>. I massimi sono molto netti e sottili, agli angoli <b>d·sinθ = m·λ</b>. Poiché θ dipende da λ, il reticolo <b>separa i colori</b> (spettroscopio). Un CD si comporta da reticolo (circa 625 righe/mm): per questo riflette l'arcobaleno. Dagli spettri di righe si identificano gli elementi: è così che si conosce la composizione delle stelle.",
+      "spiegazioni_alternative": [
+        "Il reticolo è un \"prisma migliore\": separa i colori in modo lineare e preciso."
+      ],
+      "esempio_svolto": [
+        "Reticolo 500 righe/mm (d = 2 µm), luce 600 nm",
+        "sinθ₁ = 600×10⁻⁹/2×10⁻⁶ = 0,3 → θ₁ ≈ <b>17,5°</b>",
+        "m = 2: sinθ = 0,6 → 36,9°."
+      ],
+      "prova": {
+        "domanda": "Un reticolo con più righe per mm ha d…",
+        "opzioni": [
+          "minore, angoli maggiori",
+          "maggiore",
+          "uguale",
+          "nullo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sinθ = mλ/d."
+      },
+      "perche": "Con N fenditure i massimi restano nelle stesse posizioni di quelle di due fenditure, ma diventano molto più stretti e luminosi (cresce il potere risolutivo). Così si distinguono righe vicinissime."
+    },
+    {
+      "testo": "<b>Potere risolutivo</b>. Anche una lente perfetta forma di un punto una macchia di diffrazione. Due punti sono distinguibili se il loro angolo supera il <b>criterio di Rayleigh</b>: <b>θ_min = 1,22·λ/D</b> (D = diametro dell'apertura). Un telescopio di 10 cm con luce a 550 nm risolve circa 1,4″; Hubble (2,4 m) circa 0,05″. Per questo i telescopi sono sempre più grandi, e l'occhio (pupilla 3-5 mm) non può distinguere due fari d'auto oltre i ~10 km.",
+      "spiegazioni_alternative": [
+        "D grande, λ piccolo = risoluzione migliore."
+      ],
+      "esempio_svolto": [
+        "Pupilla D = 4 mm, λ = 550 nm",
+        "θ_min = 1,22·550×10⁻⁹/0,004 ≈ <b>1,7×10⁻⁴ rad ≈ 35″</b>"
+      ],
+      "prova": {
+        "domanda": "Per vedere dettagli più fini conviene…",
+        "opzioni": [
+          "un diametro maggiore",
+          "una λ maggiore",
+          "una lente più spessa",
+          "un'apertura minore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "θ ∝ λ/D."
+      },
+      "perche": "La diffrazione pone un limite fisico alla nitidezza, indipendente dalla qualità della lente. Per migliorare bisogna aumentare D o diminuire λ (per questo i microscopi elettronici, con λ minuscola, vedono i virus)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "λ = 500 nm, a = 0,05 mm: sinθ del primo minimo",
+      "risposta_numerica": 0.01,
+      "tolleranza": 0.001,
+      "suggerimento": "λ/a.",
+      "spiegazione": "0,01."
+    },
+    {
+      "domanda": "Reticolo d = 2 μm, λ = 500 nm: sinθ per m = 1",
+      "risposta_numerica": 0.25,
+      "tolleranza": 0.01,
+      "suggerimento": "λ/d.",
+      "spiegazione": "0,25."
+    },
+    {
+      "domanda": "Reticolo con 400 righe/mm: d (μm)",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.05,
+      "suggerimento": "1 mm/400.",
+      "spiegazione": "2,5."
+    },
+    {
+      "domanda": "Raddoppiando il diametro del telescopio, il θ minimo…",
+      "opzioni": [
+        "si dimezza",
+        "raddoppia",
+        "resta",
+        "quadruplica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si dimezza",
+      "spiegazione": "θ ∝ 1/D."
+    },
+    {
+      "domanda": "La diffrazione è più evidente quando a è…",
+      "opzioni": [
+        "confrontabile con λ",
+        "molto più grande di λ",
+        "nulla",
+        "infinita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "confrontabile con λ",
+      "spiegazione": "a ~ λ."
+    }
+  ]
+}

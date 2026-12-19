@@ -1,0 +1,521 @@
+{
+  "id": "Z2ch17",
+  "titolo": "Problemi massa-massa e massa-volume",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Una fabbrica deve produrre 1 tonnellata di calce viva scaldando calcare. Quanto calcare deve comprare? E quanta anidride carbonica uscirà dal camino? Sono domande da stechiometria: una catena di conversioni dal grammo di un reagente al grammo (o al litro) di un prodotto.",
+    "goals": [
+      "Percorrere la catena grammi → moli → moli → grammi",
+      "Calcolare il volume di un gas a STP prodotto o consumato",
+      "Gestire un campione con purezza data e un reagente in soluzione",
+      "Controllare il risultato con la conservazione della massa"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Catena: <b>grammi (A) → moli (A) → moli (B) → grammi (B)</b>. Passaggi: dividere per M(A); moltiplicare per il rapporto dei coefficienti; moltiplicare per M(B). Valori usati: Mg 24,3; O 16,0. 2 Mg + O₂ → 2 MgO. 12,0 g di Mg: n(Mg) = 12,0/24,3 = 0,494 mol. n(MgO) = 0,494 mol (rapporto 2 : 2). M(MgO) = 40,3 g/mol: m = 0,494 · 40,3 = <b>19,9 g</b>. Per O₂: 0,494 · 1/2 = 0,247 mol → 0,247 · 32,0 = <b>7,90 g</b>.",
+      "spiegazioni_alternative": [
+        "Tre stazioni: grammi, moli, moli, grammi. Alla stazione centrale si usa l'equazione. Alle altre due la massa molare."
+      ],
+      "esempio_svolto": [
+        "Quanto MgO si ottiene da 12,0 g di Mg? Controlla con Lavoisier.",
+        "n(Mg) = 12,0 / 24,3 = 0,494 mol.",
+        "n(MgO) = 0,494 mol e m(MgO) = 0,494 · 40,3 = <b>19,9 g</b>.",
+        "O₂ consumato: 0,247 mol · 32,0 = 7,90 g.",
+        "Controllo: 12,0 + 7,90 = 19,9 g, uguale alla massa del prodotto."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo per trovare la massa di un prodotto dai grammi di un reagente?",
+        "opzioni": [
+          "Convertire i grammi in moli",
+          "Moltiplicare per il coefficiente",
+          "Dividere per il volume",
+          "Sommare le masse"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I coefficienti legano le moli, non i grammi: si parte da n = m/M."
+      },
+      "perche": "Le masse non si possono confrontare con i coefficienti. Si passa sempre dalle moli, dove i rapporti sono quelli dell'equazione."
+    },
+    {
+      "testo": "Con i gas a <b>STP</b> (0 °C, 1 atm) 1 mol occupa 22,4 L. CaCO₃ → CaO + CO₂ (M: CaCO₃ 100,1; CaO 56,1). Da 50,0 g di calcare: n = 50,0/100,1 = 0,4995 mol. CO₂: 0,4995 · 22,4 = <b>11,2 L</b>. CaO: 0,4995 · 56,1 = <b>28,0 g</b>. La massa di CO₂ è 0,4995 · 44,0 = 22,0 g: 28,0 + 22,0 = 50,0 g. La catena è: grammi → moli → volume, con 22,4 L/mol.",
+      "esempio_svolto": [
+        "Zn + 2 HCl → ZnCl₂ + H₂. Quanto idrogeno a STP si libera da 6,54 g di Zn (M = 65,4 g/mol)?",
+        "n(Zn) = 6,54/65,4 = 0,100 mol.",
+        "n(H₂) = 0,100 mol (rapporto 1 : 1).",
+        "V = 0,100 · 22,4 = <b>2,24 L</b>.",
+        "HCl consumato: 0,200 mol, cioè 0,200 · 36,5 = 7,30 g."
+      ],
+      "prova": {
+        "domanda": "Quanti litri di CO₂ a STP si formano da 0,50 mol di CaCO₃?",
+        "opzioni": [
+          "11 L",
+          "22 L",
+          "5,6 L",
+          "44 L"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,50 mol di CO₂ · 22,4 L/mol = 11,2 L."
+      },
+      "perche": "Il volume molare 22,4 L/mol permette di passare dalle moli di un gas ai litri, ma solo a 0 °C e 1 atm."
+    },
+    {
+      "testo": "Se il reagente è in <b>soluzione</b> si usa la molarità: <b>n = M · V</b>, con M in mol/L e V in litri. Quanti mL di HCl 2,0 mol/L servono per sciogliere 6,54 g di zinco? Da prima: servono 0,200 mol di HCl. V = n/M = 0,200 / 2,0 = 0,100 L = <b>100 mL</b>. Se il campione non è puro, si calcola prima la parte reattiva. 25,0 g di calcare all'80% in CaCO₃ contengono 25,0 · 0,80 = <b>20,0 g</b> di CaCO₃.",
+      "esempio_svolto": [
+        "Quanta CO₂ (a STP) da 25,0 g di calcare con l'80,0% di CaCO₃?",
+        "CaCO₃ puro: 25,0 · 0,800 = 20,0 g.",
+        "n = 20,0/100,1 = 0,200 mol.",
+        "CO₂: 0,200 mol, V = 0,200 · 22,4 = <b>4,48 L</b>."
+      ],
+      "prova": {
+        "domanda": "Quante moli di soluto in 250 mL di soluzione 0,40 mol/L?",
+        "opzioni": [
+          "1,6 mol",
+          "0,40 mol",
+          "0,10 mol",
+          "100 mol"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "250 mL = 0,250 L. n = 0,40 · 0,250 = 0,10 mol."
+      },
+      "perche": "Le impurità non partecipano: i conti si fanno solo sulla parte pura del campione."
+    },
+    {
+      "testo": "Esempio completo: combustione del propano, C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Si bruciano 22,0 g di C₃H₈ (M = 44,0). n = 22,0/44,0 = 0,500 mol. O₂: 2,50 mol, cioè 80,0 g. CO₂: 1,50 mol, cioè 66,0 g. H₂O: 2,00 mol, cioè 36,0 g. Controllo: reagenti 22,0 + 80,0 = 102 g; prodotti 66,0 + 36,0 = 102 g. Volume di CO₂ a STP: 1,50 · 22,4 = <b>33,6 L</b>.",
+      "esempio_svolto": [
+        "Quanti g di CO₂ per ogni g di propano bruciato?",
+        "1 mol di propano (44,0 g) → 3 mol di CO₂ (132,0 g).",
+        "Rapporto: 132,0/44,0 = <b>3,00 g</b> di CO₂ per grammo.",
+        "Per questo bruciare combustibili produce più CO₂ di quanto pesava il combustibile."
+      ],
+      "prova": {
+        "domanda": "Qual è la massa di CO₂ da 0,500 mol di C₃H₈?",
+        "opzioni": [
+          "22,0 g",
+          "66,0 g",
+          "132 g",
+          "44,0 g"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "1,50 mol · 44,0 g/mol = 66,0 g."
+      },
+      "perche": "La CO₂ è più pesante del carburante perché porta anche l'ossigeno dell'aria. Il controllo con Lavoisier lo mostra."
+    },
+    {
+      "testo": "Errori tipici. <b>1</b> Usare i coefficienti come grammi (2 Mg + O₂: non vuol dire 2 g di Mg e 1 g di O₂). <b>2</b> Dimenticare di bilanciare prima. <b>3</b> Usare 22,4 L/mol per un gas non a STP. <b>4</b> Dividere i grammi per la massa molare sbagliata (O è 16,0 ma O₂ è 32,0). <b>5</b> Arrotondare nei passaggi intermedi: tieni le cifre e arrotonda alla fine. Una verifica rapida: il risultato è plausibile? I prodotti non possono pesare più della somma dei reagenti.",
+      "esempio_svolto": [
+        "Uno studente scrive: 12,0 g di Mg + 8,0 g di O₂ danno 40,3 g di MgO. Perché è sbagliato?",
+        "I reagenti pesano 12,0 + 8,0 = 20,0 g.",
+        "I prodotti non possono pesare di più: 40,3 g violerebbe Lavoisier.",
+        "Ha preso la massa di una mole intera di MgO, ma di Mg ne ha meno di mezza mole (12,0/24,3 = 0,494 mol)."
+      ],
+      "prova": {
+        "domanda": "Quale controllo è sempre valido?",
+        "opzioni": [
+          "Moli dei prodotti uguali a moli dei reagenti",
+          "Volume dei prodotti uguale a quello dei reagenti",
+          "Numero di molecole uguale prima e dopo",
+          "Massa dei prodotti uguale a quella dei reagenti"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Si conserva la massa. Moli, volumi e molecole possono cambiare."
+      },
+      "perche": "Una stima a occhio vale più di una cifra con tre decimali sbagliata."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2 Mg + O₂ → 2 MgO. Massa di MgO (g) da 24,3 g di Mg (M(MgO) = 40,3):",
+      "risposta_numerica": 40.3,
+      "tolleranza": 0.2,
+      "suggerimento": "24,3 g di Mg = 1,00 mol.",
+      "spiegazione": "1,00 mol di Mg dà 1,00 mol di MgO = 40,3 g."
+    },
+    {
+      "domanda": "CaCO₃ → CaO + CO₂. Moli di CaCO₃ in 100,1 g:",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "M = 100,1 g/mol.",
+      "spiegazione": "100,1/100,1 = 1,00."
+    },
+    {
+      "domanda": "CaCO₃ → CaO + CO₂. Volume di CO₂ a STP da 20,0 g di CaCO₃, in L:",
+      "risposta_numerica": 4.48,
+      "tolleranza": 0.05,
+      "suggerimento": "n = 20,0/100,1.",
+      "spiegazione": "n = 0,200 mol, V = 0,200 · 22,4 = 4,48 L."
+    },
+    {
+      "domanda": "Zn + 2 HCl → ZnCl₂ + H₂. Massa di HCl (g) per 0,100 mol di Zn (M(HCl) = 36,5):",
+      "risposta_numerica": 7.3,
+      "tolleranza": 0.05,
+      "suggerimento": "Servono 0,200 mol di HCl.",
+      "spiegazione": "0,200 · 36,5 = 7,30 g."
+    },
+    {
+      "domanda": "Volume (mL) di HCl 2,0 mol/L che contiene 0,200 mol:",
+      "risposta_numerica": 100,
+      "tolleranza": 1,
+      "suggerimento": "V = n/M in litri.",
+      "spiegazione": "0,200/2,0 = 0,100 L = 100 mL."
+    },
+    {
+      "domanda": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Massa di acqua (g) da 0,500 mol di propano (M(H₂O) = 18,0):",
+      "risposta_numerica": 36,
+      "tolleranza": 0.2,
+      "suggerimento": "2,00 mol di H₂O.",
+      "spiegazione": "0,500 · 4 = 2,00 mol; 2,00 · 18,0 = 36,0 g."
+    },
+    {
+      "domanda": "Perché nei calcoli stechiometrici si passa dalle moli?",
+      "opzioni": [
+        "Le moli sono unità più grandi dei grammi",
+        "I grammi non si possono misurare in laboratorio",
+        "I coefficienti legano le moli, non i grammi",
+        "Le moli si conservano sempre in ogni reazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I coefficienti legano le moli, non i grammi",
+      "spiegazione": "I grammi dipendono dalla massa molare di ogni sostanza."
+    },
+    {
+      "domanda": "Si bruciano 22,0 g di C₃H₈. Massa di O₂ consumata (g), con M(O₂) = 32,0:",
+      "risposta_numerica": 80,
+      "tolleranza": 0.5,
+      "suggerimento": "0,500 mol di propano, 5 O₂ per ogni C₃H₈.",
+      "spiegazione": "0,500 · 5 = 2,50 mol; 2,50 · 32,0 = 80,0 g."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-17-b",
+      "type": "problema",
+      "lez": "Z2ch17",
+      "liv": "base",
+      "titolo": "Dal magnesio all'ossido",
+      "min": 7,
+      "q": "2 Mg + O₂ → 2 MgO. Si bruciano 12,0 g di magnesio. Masse molari: Mg 24,3; MgO 40,3; O₂ 32,0 g/mol.",
+      "dati": [
+        "M(Mg) = 24,3 g/mol",
+        "M(MgO) = 40,3 g/mol",
+        "M(O₂) = 32,0 g/mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di Mg?",
+          "sol": {
+            "v": 0.494,
+            "u": "mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "n = m/M."
+          ],
+          "svolto": [
+            "12,0/24,3 = 0,494 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di MgO si formano?",
+          "sol": {
+            "v": 19.9,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Rapporto 1 : 1 poi moltiplica per 40,3."
+          ],
+          "svolto": [
+            "0,494 · 40,3 = 19,9 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di O₂ si consumano?",
+          "sol": {
+            "v": 7.9,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "n(O₂) = n(Mg)/2."
+          ],
+          "svolto": [
+            "0,247 · 32,0 = 7,90 g. Controllo: 12,0 + 7,9 = 19,9 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-17-m",
+      "type": "problema",
+      "lez": "Z2ch17",
+      "liv": "medio",
+      "titolo": "La cottura del calcare",
+      "min": 8,
+      "q": "CaCO₃ → CaO + CO₂. Si scaldano 50,0 g di CaCO₃. Masse molari: CaCO₃ 100,1; CaO 56,1; CO₂ 44,0 g/mol. Volume molare a STP: 22,4 L/mol.",
+      "dati": [
+        "M(CaCO₃) = 100,1 g/mol",
+        "M(CaO) = 56,1 g/mol",
+        "M(CO₂) = 44,0 g/mol",
+        "22,4 L/mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di CaCO₃?",
+          "sol": {
+            "v": 0.4995,
+            "u": "mol",
+            "tolRel": 0.005
+          }
+        },
+        {
+          "q": "Quanti grammi di CaO?",
+          "sol": {
+            "v": 28,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Rapporto 1 : 1."
+          ]
+        },
+        {
+          "q": "Quanti litri di CO₂ a STP?",
+          "sol": {
+            "v": 11.2,
+            "u": "L",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "n · 22,4."
+          ],
+          "errs": [
+            {
+              "v": 22,
+              "msg": "22 g è la massa della CO₂ (0,4995 · 44,0), non il volume."
+            }
+          ]
+        },
+        {
+          "q": "Quanti grammi di CO₂?",
+          "sol": {
+            "v": 22,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Lavoisier: 50,0 − 28,0."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-17-p",
+      "type": "problema",
+      "lez": "Z2ch17",
+      "liv": "medio",
+      "titolo": "La combustione di 11,0 g di propano",
+      "min": 9,
+      "q": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Masse molari: C₃H₈ 44,0; O₂ 32,0; CO₂ 44,0 g/mol.",
+      "dati": [
+        "M(C₃H₈) = 44,0 g/mol",
+        "M(O₂) = 32,0 g/mol",
+        "M(CO₂) = 44,0 g/mol",
+        "22,4 L/mol a STP"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di propano in 11,0 g?",
+          "sol": {
+            "v": 0.25,
+            "u": "mol",
+            "tolRel": 0.01
+          }
+        },
+        {
+          "q": "Quanti grammi di CO₂ si formano?",
+          "sol": {
+            "v": 33,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "3 · 0,25 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di O₂ servono?",
+          "sol": {
+            "v": 40,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "5 · 0,25 mol."
+          ]
+        },
+        {
+          "q": "Quanti litri di CO₂ a STP?",
+          "sol": {
+            "v": 16.8,
+            "u": "L",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "0,75 mol · 22,4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-17-v",
+      "type": "problema",
+      "lez": "Z2ch17",
+      "liv": "verifica",
+      "titolo": "Zinco e acido cloridrico",
+      "min": 11,
+      "q": "Zn + 2 HCl → ZnCl₂ + H₂. Si fanno reagire 13,08 g di zinco con una soluzione di HCl 2,0 mol/L. Masse molari: Zn 65,4; HCl 36,5; ZnCl₂ 136,4 g/mol. Volume molare a STP: 22,4 L/mol.",
+      "dati": [
+        "M(Zn) = 65,4 g/mol",
+        "M(HCl) = 36,5 g/mol",
+        "M(ZnCl₂) = 136,4 g/mol",
+        "HCl 2,0 mol/L"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di zinco?",
+          "sol": {
+            "v": 0.2,
+            "u": "mol",
+            "tolRel": 0.01
+          }
+        },
+        {
+          "q": "Quante moli di HCl servono?",
+          "sol": {
+            "v": 0.4,
+            "u": "mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Rapporto 1 : 2."
+          ]
+        },
+        {
+          "q": "Quale volume di soluzione di HCl 2,0 mol/L serve?",
+          "sol": {
+            "v": 200,
+            "u": "mL",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "V = n/M, poi in mL."
+          ],
+          "svolto": [
+            "0,40/2,0 = 0,20 L = 200 mL."
+          ]
+        },
+        {
+          "q": "Quanti litri di idrogeno a STP si liberano?",
+          "sol": {
+            "v": 4.48,
+            "u": "L",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "0,20 mol di H₂."
+          ]
+        },
+        {
+          "q": "Quanti grammi di ZnCl₂ si formano?",
+          "sol": {
+            "v": 27.3,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "0,20 mol · 136,4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-17-o",
+      "type": "ordina",
+      "lez": "Z2ch17",
+      "liv": "base",
+      "titolo": "La catena dei calcoli",
+      "q": "Ordina i passaggi di un problema massa-massa.",
+      "items": [
+        "Scrivi l'equazione bilanciata",
+        "Converti i grammi del dato in moli con n = m/M",
+        "Passa alle moli della sostanza cercata con il rapporto dei coefficienti",
+        "Converti le moli in grammi con m = n · M",
+        "Controlla con la conservazione della massa"
+      ],
+      "nota": "Per un gas a STP l'ultimo passaggio può essere V = n · 22,4.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-17-ap",
+      "type": "aperta",
+      "lez": "Z2ch17",
+      "liv": "medio",
+      "titolo": "Perché si passa dalle moli",
+      "q": "In un problema di stechiometria, spiega perché non si può confrontare direttamente i grammi dei reagenti usando i coefficienti.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa legano i coefficienti?",
+        "Come si passa dai grammi alle moli?"
+      ],
+      "modello": "I coefficienti dell'equazione legano le moli delle sostanze, non le masse. Ogni sostanza ha una massa molare diversa, quindi la stessa quantità di moli pesa diversamente. Per questo si converte prima la massa in moli dividendo per la massa molare, poi si usa il rapporto dei coefficienti e infine si torna ai grammi moltiplicando per la massa molare del prodotto.",
+      "concetti": [
+        {
+          "k": "coe",
+          "nome": "I coefficienti legano le moli",
+          "sin": [
+            "coefficient",
+            "moli"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mm",
+          "nome": "Masse molari diverse",
+          "sin": [
+            "massa molare",
+            "masse molari"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "div",
+          "nome": "Dividere per M",
+          "sin": [
+            "dividendo",
+            "dividere",
+            "divide",
+            "n = m/m",
+            "m/m"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ret",
+          "nome": "Tornare ai grammi",
+          "sin": [
+            "moltiplic",
+            "torna",
+            "grammi"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

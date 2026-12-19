@@ -1,0 +1,122 @@
+{
+  "id": "ie2",
+  "titolo": "Autoinduzione, induttanza e trasformatore",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un circuito si oppone ai cambiamenti della propria corrente, come la massa si oppone ai cambiamenti di velocità. È l'induttanza, base dei trasformatori che portano la luce nelle case.",
+    "goals": [
+      "Definire induttanza e autoinduzione",
+      "Calcolare l'energia nel campo magnetico",
+      "Descrivere il circuito RL",
+      "Usare il trasformatore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un circuito percorso da corrente produce un flusso del proprio campo, proporzionale alla corrente: <b>Φ = L·i</b> (L = <b>induttanza</b>, henry H). Se i varia, nasce una f.e.m. <b>autoindotta ε = −L·Δi/Δt</b> che si oppone alla variazione. Per un solenoide: <b>L = μ₀·n²·S·ℓ</b> (ℓ lunghezza). L'induttanza è l'\"inerzia\" del circuito.",
+      "spiegazioni_alternative": [
+        "L è per la corrente ciò che la massa è per la velocità: resiste ai cambiamenti."
+      ],
+      "esempio_svolto": [
+        "L = 0,5 H, la corrente varia di 2 A in 0,01 s",
+        "|ε| = 0,5·2/0,01 = <b>100 V</b>"
+      ],
+      "prova": {
+        "domanda": "La f.e.m. autoindotta si oppone…",
+        "opzioni": [
+          "alla variazione di corrente",
+          "alla corrente",
+          "al campo",
+          "alla resistenza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lenz."
+      },
+      "perche": "Variare la corrente varia il flusso, quindi per Faraday-Lenz il circuito reagisce. Per questo aprire un interruttore in un circuito con induttanza produce una scintilla: Δi/Δt enorme → ε enorme."
+    },
+    {
+      "testo": "<b>Energia nel campo magnetico</b>: <b>U = ½·L·i²</b> (analogo di ½mv² e di ½CV²). Densità: <b>u = B²/(2μ₀)</b>. <b>Circuito RL</b>: all'accensione la corrente cresce come <b>i = (V/R)(1 − e^(−t/τ))</b> con <b>τ = L/R</b>; allo spegnimento decade come e^(−t/τ). Come nell'RC, in 5τ si raggiunge il regime.",
+      "spiegazioni_alternative": [
+        "RC: τ = RC. RL: τ = L/R. Stessa forma esponenziale."
+      ],
+      "esempio_svolto": [
+        "L = 0,2 H, R = 10 Ω",
+        "τ = 0,02 s. Con i = 3 A: U = ½·0,2·9 = <b>0,9 J</b>"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la corrente, l'energia nell'induttore…",
+        "opzioni": [
+          "quadruplica",
+          "raddoppia",
+          "si dimezza",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "U ∝ i²."
+      },
+      "perche": "Il lavoro per far crescere la corrente contro la f.e.m. autoindotta si accumula come energia del campo magnetico, restituita quando la corrente cala."
+    },
+    {
+      "testo": "<b>Trasformatore</b>: due avvolgimenti (primario N₁, secondario N₂) sullo stesso nucleo di ferro. Una tensione alternata nel primario produce un flusso variabile che induce una tensione nel secondario: <b>V₂/V₁ = N₂/N₁</b>. Per un trasformatore ideale (senza perdite) <b>V₁·i₁ = V₂·i₂</b>: se alzi la tensione, la corrente cala. Per questo le linee di trasmissione usano 220-400 kV: perdite R·i² minime. Funziona <b>solo con correnti variabili</b>.",
+      "spiegazioni_alternative": [
+        "Più spire nel secondario = tensione più alta (elevatore). Meno spire = abbassatore (caricabatterie).",
+        "Con una pila (corrente continua) un trasformatore non funziona: serve ΔΦ/Δt."
+      ],
+      "esempio_svolto": [
+        "Primario 1000 spire a 230 V, secondario 50 spire",
+        "V₂ = 230·50/1000 = <b>11,5 V</b>",
+        "Se il secondario eroga 2 A: P = 23 W; i₁ = 23/230 = 0,1 A."
+      ],
+      "prova": {
+        "domanda": "Il trasformatore funziona con…",
+        "opzioni": [
+          "tensione alternata",
+          "tensione continua",
+          "entrambe",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Serve ΔΦ."
+      },
+      "perche": "Il flusso nel nucleo è lo stesso per entrambe le bobine: la f.e.m. per spira è uguale, quindi ε totale è proporzionale a N. La potenza si conserva, non si crea."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L = 2 H, Δi = 3 A in 0,1 s: |ε| (V)",
+      "risposta_numerica": 60,
+      "tolleranza": 0.5,
+      "suggerimento": "LΔi/Δt.",
+      "spiegazione": "60 V."
+    },
+    {
+      "domanda": "L = 0,4 H, i = 5 A: U (J)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "½Li².",
+      "spiegazione": "5 J."
+    },
+    {
+      "domanda": "L = 50 mH, R = 25 Ω: τ (ms)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "L/R.",
+      "spiegazione": "2 ms."
+    },
+    {
+      "domanda": "N₁ = 500, N₂ = 2500, V₁ = 20 V: V₂",
+      "risposta_numerica": 100,
+      "tolleranza": 0.5,
+      "suggerimento": "V₁N₂/N₁.",
+      "spiegazione": "100 V."
+    },
+    {
+      "domanda": "Trasformatore ideale, V₂ = 10 V, i₂ = 3 A, V₁ = 230 V: i₁ (mA)",
+      "risposta_numerica": 130,
+      "tolleranza": 1,
+      "suggerimento": "30/230.",
+      "spiegazione": "130 mA."
+    }
+  ]
+}

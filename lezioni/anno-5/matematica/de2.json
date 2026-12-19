@@ -1,0 +1,126 @@
+{
+  "id": "de2",
+  "titolo": "Regole di derivazione",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Calcolare ogni derivata con il limite sarebbe lunghissimo. Per fortuna bastano poche regole, applicabili a qualsiasi funzione: derivate delle funzioni base, somma, prodotto, quoziente, funzione composta.",
+    "goals": [
+      "Conoscere le derivate fondamentali",
+      "Applicare somma, prodotto e quoziente",
+      "Derivare funzioni composte"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Derivate fondamentali</b>: (costante)′ = 0; (xⁿ)′ = n·xⁿ⁻¹; (sin x)′ = cos x; (cos x)′ = −sin x; (eˣ)′ = eˣ; (ln x)′ = 1/x. Inoltre (c·f)′ = c·f′ e (f + g)′ = f′ + g′.",
+      "spiegazioni_alternative": [
+        "Le derivate base da ricordare: costante → 0; xⁿ → n·xⁿ⁻¹ (l'esponente scende davanti e diminuisce di 1); sin → cos; cos → −sin; eˣ → eˣ; ln x → 1/x. La derivata di una somma è la somma delle derivate."
+      ],
+      "esempio_svolto": [
+        "f(x) = 3x⁴ − 2x² + 5",
+        "f′(x) = 12x³ − 4x."
+      ],
+      "prova": {
+        "domanda": "Derivata di x⁵.",
+        "opzioni": [
+          "5x⁴",
+          "x⁴",
+          "5x",
+          "4x⁵"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(xⁿ)′ = n·xⁿ⁻¹."
+      },
+      "perche": "Nel grafico la curva tratteggiata è la derivata: dove f ha un massimo o un minimo, f′ vale 0.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Prodotto</b>: (f·g)′ = f′g + fg′. <b>Quoziente</b>: (f/g)′ = (f′g − fg′)/g². Non è il prodotto delle derivate: ogni fattore va derivato mantenendo l'altro.",
+      "spiegazioni_alternative": [
+        "Prodotto: deriva un fattore alla volta lasciando l'altro intatto e somma: (fg)′ = f′g + fg′. Quoziente: (f′g − fg′)/g². Non esiste \"la derivata del prodotto è il prodotto delle derivate\"."
+      ],
+      "esempio_svolto": [
+        "f(x) = x · sin x",
+        "f′ = 1 · sin x + x · cos x = <b>sin x + x cos x</b>.",
+        "f(x) = x/(x + 1): f′ = [1·(x + 1) − x·1]/(x + 1)² = <b>1/(x + 1)²</b>."
+      ],
+      "prova": {
+        "domanda": "Derivata di x·eˣ.",
+        "opzioni": [
+          "eˣ + x·eˣ",
+          "eˣ",
+          "x·eˣ",
+          "1 + eˣ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f′g + fg′."
+      },
+      "perche": "Se cambiano entrambi i fattori, la variazione del prodotto ha due contributi: quella dovuta a f e quella dovuta a g."
+    },
+    {
+      "testo": "<b>Funzione composta</b>: [f(g(x))]′ = f′(g(x)) · g′(x). Si deriva la funzione \"esterna\" lasciando intatta la \"interna\", e si moltiplica per la derivata dell'interna.",
+      "spiegazioni_alternative": [
+        "Per una funzione dentro un'altra (come sin(3x)) deriva da fuori a dentro: prima la funzione esterna (con l'interna al suo posto) e poi moltiplica per la derivata dell'interna. Esempio: (sin 3x)′ = cos 3x · 3."
+      ],
+      "esempio_svolto": [
+        "f(x) = sin(x²)",
+        "Esterna: sin, derivata cos. Interna: x², derivata 2x.",
+        "f′ = <b>cos(x²) · 2x</b>.",
+        "f(x) = e^(3x): f′ = 3·e^(3x)."
+      ],
+      "prova": {
+        "domanda": "Derivata di (2x + 1)³.",
+        "opzioni": [
+          "6(2x + 1)²",
+          "3(2x + 1)²",
+          "(2x + 1)²",
+          "2(2x + 1)³"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3(2x + 1)² · 2."
+      },
+      "perche": "È una catena: se g cambia di un fattore a e f cambia di un fattore b rispetto a g, in totale cambia di a·b."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Derivata di 4x³ − x.",
+      "opzioni": [
+        "12x² − 1",
+        "12x³ − 1",
+        "4x² − 1",
+        "12x²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "12x² − 1",
+      "spiegazione": "Derivo ogni termine."
+    },
+    {
+      "domanda": "Derivata di ln x in x = 2.",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "1/x.",
+      "spiegazione": "0,5."
+    },
+    {
+      "domanda": "Derivata di x² · cos x.",
+      "opzioni": [
+        "2x cos x − x² sin x",
+        "2x cos x + x² sin x",
+        "2x sin x − x² cos x",
+        "−2x sin x + x² cos x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2x cos x − x² sin x",
+      "spiegazione": "f′g + fg′."
+    },
+    {
+      "domanda": "Derivata di e^(2x) in x = 0.",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "2·e^(2x).",
+      "spiegazione": "2."
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "Z2ch10",
+  "titolo": "Numero di ossidazione e composti binari",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Un'etichetta dice «solfato di sodio», un'altra «anidride solforosa» e una terza «triossido di zolfo». Sono nomi diversi o la stessa cosa? La nomenclatura è un codice: se conosci le regole, dal nome ricavi la formula e viceversa, senza imparare tutto a memoria.",
+    "goals": [
+      "Calcolare il numero di ossidazione degli atomi in un composto",
+      "Dare nome e formula a ossidi, anidridi, idruri e idracidi",
+      "Scrivere i nomi dei sali binari con le tre nomenclature",
+      "Ricavare la formula dalle cariche e dai prefissi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>numero di ossidazione</b> (n.o.) è la carica che avrebbe un atomo se gli elettroni di legame fossero assegnati all'atomo più elettronegativo. Regole. <b>1</b> Elemento libero: 0 (Na, O₂, S₈). <b>2</b> Ione monoatomico: la sua carica. <b>3</b> La somma dei n.o. è 0 in una molecola neutra, uguale alla carica in uno ione. <b>4</b> Ossigeno −2 (nei perossidi −1); idrogeno +1 (negli idruri dei metalli −1). <b>5</b> Gruppo 1: +1. Gruppo 2: +2. Alluminio: +3. Fluoro: −1.",
+      "esempio_svolto": [
+        "Calcola il n.o. dello zolfo in H₂SO₄.",
+        "H +1 (2 atomi): +2. O −2 (4 atomi): −8.",
+        "Somma zero: 2 + S − 8 = 0.",
+        "S = <b>+6</b>.",
+        "Altri esempi: SO₂ → +4; H₂S → −2; SO₃ → +6."
+      ],
+      "prova": {
+        "domanda": "Qual è il n.o. del carbonio in CO₂?",
+        "opzioni": [
+          "+2",
+          "−4",
+          "+4",
+          "0"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "O è −2 (due atomi: −4), quindi C = +4."
+      },
+      "perche": "Il n.o. non è una carica reale tranne che negli ioni. È un modo di contare gli elettroni e di decidere i nomi."
+    },
+    {
+      "testo": "Gli <b>ossidi</b> sono composti binari dell'ossigeno. Metallo + O: <b>ossidi basici</b>. Non metallo + O: <b>ossidi acidi</b> o anidridi. Tre nomenclature. <b>IUPAC</b> con prefissi (mono, di, tri, tetra, penta...): CO₂ diossido di carbonio, SO₃ triossido di zolfo, P₂O₅ pentaossido di difosforo. <b>Stock</b>, con il n.o. del metallo in numeri romani: Fe₂O₃ ossido di ferro(III). <b>Tradizionale</b>: ossido ferrico (n.o. maggiore) o ferroso (minore); anidride solforica (S +6) e solforosa (S +4).",
+      "spiegazioni_alternative": [
+        "Sono tre lingue per la stessa cosa: IUPAC conta gli atomi, Stock conta la carica del metallo, tradizionale usa i suffissi -oso e -ico."
+      ],
+      "esempio_svolto": [
+        "Dai nome a Fe₂O₃ e SO₂.",
+        "Fe₂O₃: O −2 ·3 = −6, quindi Fe +3. Stock: <b>ossido di ferro(III)</b>. Tradizionale: <b>ossido ferrico</b>. IUPAC: triossido di diferro.",
+        "SO₂: S +4. IUPAC: <b>diossido di zolfo</b>. Tradizionale: <b>anidride solforosa</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è il nome Stock di CuO?",
+        "opzioni": [
+          "Ossido di rame(I)",
+          "Ossido di rame(II)",
+          "Ossido di rame",
+          "Diossido di rame"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "O −2 e il composto è neutro: Cu +2."
+      },
+      "perche": "Il n.o. decide il nome tradizionale: due stati di ossidazione → -oso (minore) e -ico (maggiore). Per gli alogeni (4 stati) si aggiungono ipo- e per-."
+    },
+    {
+      "testo": "Come passare dal nome alla formula. Scrivi gli ioni con le cariche e bilanciale. <b>Ossido di ferro(III)</b>: Fe³⁺ e O²⁻, incrocio: Fe₂O₃. <b>Ossido di sodio</b>: Na⁺ e O²⁻: Na₂O. Per le anidridi si leggono i prefissi: <b>pentaossido di diazoto</b> è N₂O₅ (2 azoto, 5 ossigeno). Esempi tradizionali di anidridi: N₂O₃ anidride nitrosa (N +3), N₂O₅ anidride nitrica (N +5), Cl₂O₇ anidride perclorica (Cl +7).",
+      "esempio_svolto": [
+        "Scrivi la formula dell'ossido di alluminio e quella dell'anidride fosforica (P +5).",
+        "Al³⁺ e O²⁻: incrocio 2 e 3, <b>Al₂O₃</b>.",
+        "P +5 e O −2: servono 2 P (+10) e 5 O (−10): <b>P₂O₅</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula del pentaossido di difosforo?",
+        "opzioni": [
+          "P₂O₅",
+          "P₅O₂",
+          "PO₅",
+          "P₂O₃"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il primo prefisso dà il numero di atomi di fosforo (di = 2), il secondo quelli di ossigeno (penta = 5)."
+      },
+      "perche": "Il metodo dell'incrocio vale per gli ioni. Per i non metalli conta soltanto che la somma dei n.o. sia zero."
+    },
+    {
+      "testo": "<b>Idruri e idracidi</b>. Gli <b>idruri</b> metallici hanno H con n.o. −1: NaH idruro di sodio, CaH₂ idruro di calcio. I composti con H e non metalli hanno spesso <b>nomi comuni</b>: NH₃ ammoniaca, CH₄ metano, H₂O acqua. Gli <b>idracidi</b> sono composti di H con alogeni e zolfo, sciolti in acqua: HF acido fluoridrico, HCl acido cloridrico, HBr acido bromidrico, HI acido iodidrico, H₂S acido solfidrico. Il suffisso è <b>-idrico</b>.",
+      "esempio_svolto": [
+        "Scrivi la formula dell'acido bromidrico e dell'idruro di alluminio.",
+        "Bromidrico: H e Br (gruppo 17, −1): <b>HBr</b>.",
+        "Alluminio +3, idrogeno −1: servono 3 H: <b>AlH₃</b>."
+      ],
+      "prova": {
+        "domanda": "Che nome ha H₂S sciolto in acqua?",
+        "opzioni": [
+          "Acido solfidrico",
+          "Acido solforico",
+          "Acido solforoso",
+          "Idruro di zolfo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli idracidi finiscono in -idrico. Solforico e solforoso sono ossiacidi."
+      },
+      "perche": "Con un metallo l'idrogeno è il più elettronegativo e prende −1. Con un non metallo è +1."
+    },
+    {
+      "testo": "I <b>sali binari</b> sono composti ionici di un metallo con un non metallo. Il nome è «<b>-uro</b> di metallo»: NaCl <b>cloruro</b> di sodio, CaF₂ <b>fluoruro</b> di calcio, Al₂S₃ <b>solfuro</b> di alluminio, MgBr₂ <b>bromuro</b> di magnesio. Se il metallo ha due n.o. si indica: FeCl₂ cloruro di ferro(II) (ferroso), FeCl₃ cloruro di ferro(III) (ferrico). Tra due non metalli si usano i prefissi: CCl₄ <b>tetracloruro</b> di carbonio, PCl₅ pentacloruro di fosforo.",
+      "esempio_svolto": [
+        "Dai nome a Cu₂S e scrivi la formula del cloruro di ferro(III).",
+        "In Cu₂S lo zolfo è S²⁻: due Cu devono dare +2, quindi Cu +1. Nome: <b>solfuro di rame(I)</b> (rameoso).",
+        "Fe³⁺ e Cl⁻: tre Cl per un Fe: <b>FeCl₃</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è il nome di FeCl₂ con la nomenclatura Stock?",
+        "opzioni": [
+          "Cloruro di ferro(III)",
+          "Biscloruro di ferro",
+          "Cloruro di ferro(II)",
+          "Cloruro ferrico"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Due Cl⁻ (−2): Fe è +2. Cloruro ferrico sarebbe FeCl₃."
+      },
+      "perche": "Se il metallo ha più cariche possibili, il nome deve dire quale. Il calcolo è sempre lo stesso: la somma dei n.o. è zero."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Numero di ossidazione di N in HNO₃:",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "H +1, O −2 (3 atomi), somma zero.",
+      "spiegazione": "1 + N − 6 = 0, quindi N = +5."
+    },
+    {
+      "domanda": "Numero di ossidazione di C in CH₄:",
+      "risposta_numerica": -4,
+      "tolleranza": 0.1,
+      "suggerimento": "H è +1 (4 atomi).",
+      "spiegazione": "C + 4 = 0, quindi C = −4."
+    },
+    {
+      "domanda": "Numero di ossidazione di Mn in KMnO₄:",
+      "risposta_numerica": 7,
+      "tolleranza": 0.1,
+      "suggerimento": "K +1, O −2 (4 atomi).",
+      "spiegazione": "1 + Mn − 8 = 0, quindi Mn = +7."
+    },
+    {
+      "domanda": "Come si chiama SO₃ nella nomenclatura tradizionale?",
+      "opzioni": [
+        "Anidride solforosa",
+        "Anidride solforica",
+        "Ossido di zolfo(IV)",
+        "Acido solforico"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Anidride solforica",
+      "spiegazione": "S è +6, il n.o. maggiore: -ica. SO₂ (S +4) è solforosa."
+    },
+    {
+      "domanda": "Formula dell'ossido di ferro(III):",
+      "opzioni": [
+        "Fe₃O₂",
+        "FeO₃",
+        "Fe₂O₅",
+        "Fe₂O₃"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Fe₂O₃",
+      "spiegazione": "2 Fe³⁺ (+6) e 3 O²⁻ (−6)."
+    },
+    {
+      "domanda": "Quale formula corrisponde al triossido di zolfo?",
+      "opzioni": [
+        "S₃O",
+        "S₂O₃",
+        "SO₃",
+        "SO₂"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "SO₃",
+      "spiegazione": "Un solo atomo di zolfo, tre di ossigeno."
+    },
+    {
+      "domanda": "Nome del composto CaH₂:",
+      "opzioni": [
+        "Idruro di calcio",
+        "Acido calcidrico",
+        "Idrossido di calcio",
+        "Calciuro di idrogeno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Idruro di calcio",
+      "spiegazione": "Un metallo legato a H forma un idruro. L'idrossido ha il gruppo OH."
+    },
+    {
+      "domanda": "Quale è il nome del composto Al₂S₃?",
+      "opzioni": [
+        "Solfato di alluminio",
+        "Solfito di alluminio",
+        "Trisolfuro di alluminio",
+        "Solfuro di alluminio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Solfuro di alluminio",
+      "spiegazione": "Un metallo con zolfo (S²⁻) dà un solfuro. Solfato e solfito hanno ossigeno."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-10-b",
+      "type": "problema",
+      "lez": "Z2ch10",
+      "liv": "base",
+      "titolo": "Calcolare il numero di ossidazione",
+      "min": 7,
+      "q": "Calcola il numero di ossidazione dell'elemento indicato. Scrivi il numero con il segno.",
+      "parti": [
+        {
+          "q": "S in SO₂",
+          "sol": {
+            "v": 4
+          },
+          "hint": [
+            "O è −2, la somma è zero."
+          ]
+        },
+        {
+          "q": "N in HNO₃",
+          "sol": {
+            "v": 5
+          },
+          "hint": [
+            "1 + N − 6 = 0."
+          ]
+        },
+        {
+          "q": "C in CH₄",
+          "sol": {
+            "v": -4
+          },
+          "hint": [
+            "H è +1."
+          ],
+          "errs": [
+            {
+              "v": 4,
+              "msg": "Ogni H vale +1, quindi C compensa con −4."
+            }
+          ]
+        },
+        {
+          "q": "Fe in Fe₂O₃",
+          "sol": {
+            "v": 3
+          },
+          "hint": [
+            "Tre O = −6, divisi per due atomi di Fe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-10-m",
+      "type": "completa",
+      "lez": "Z2ch10",
+      "liv": "medio",
+      "titolo": "Dare il nome ai composti binari",
+      "min": 7,
+      "q": "Scrivi il nome. Le maiuscole e gli accenti non contano.",
+      "righe": [
+        "CO₂ (nomenclatura IUPAC): {{t:diossido di carbonio}}.",
+        "Fe₂O₃ (Stock): {{t:ossido di ferro(III)|ossido di ferro (III)|ossido di ferro 3}}.",
+        "NaCl: {{t:cloruro di sodio}}.",
+        "FeCl₂ (Stock): {{t:cloruro di ferro(II)|cloruro di ferro (II)|cloruro di ferro 2}}.",
+        "CaH₂: {{t:idruro di calcio}}.",
+        "SO₃ (tradizionale): {{t:anidride solforica}}."
+      ]
+    },
+    {
+      "id": "esz2ch-10-v",
+      "type": "completa",
+      "lez": "Z2ch10",
+      "liv": "verifica",
+      "titolo": "Dal nome alla formula",
+      "min": 8,
+      "q": "Scrivi la formula. Puoi scrivere i pedici come cifre normali (SO2).",
+      "righe": [
+        "diossido di zolfo: {{t:SO₂|SO2}}",
+        "ossido di alluminio: {{t:Al₂O₃|Al2O3}}",
+        "pentaossido di difosforo: {{t:P₂O₅|P2O5}}",
+        "solfuro di alluminio: {{t:Al₂S₃|Al2S3}}",
+        "acido bromidrico: {{t:HBr}}",
+        "idruro di sodio: {{t:NaH}}"
+      ]
+    },
+    {
+      "id": "esz2ch-10-o",
+      "type": "ordina",
+      "lez": "Z2ch10",
+      "liv": "medio",
+      "titolo": "Zolfo e ossidazione",
+      "q": "Ordina per numero di ossidazione dello zolfo crescente.",
+      "items": [
+        "S in H₂S",
+        "S in S₈",
+        "S in SO₂",
+        "S in SO₃"
+      ],
+      "nota": "−2; 0; +4; +6.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-10-x",
+      "type": "problema",
+      "lez": "Z2ch10",
+      "liv": "verifica",
+      "titolo": "Numeri di ossidazione meno ovvi",
+      "min": 9,
+      "q": "Calcola il numero di ossidazione dell'elemento indicato.",
+      "parti": [
+        {
+          "q": "Mn in KMnO₄",
+          "sol": {
+            "v": 7
+          },
+          "hint": [
+            "K +1, O −2 ×4."
+          ]
+        },
+        {
+          "q": "Cr in K₂Cr₂O₇",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "2 · (+1) + 2 · Cr + 7 · (−2) = 0."
+          ],
+          "svolto": [
+            "2 + 2Cr − 14 = 0, quindi Cr = +6."
+          ]
+        },
+        {
+          "q": "N nello ione NO₃⁻ (la somma vale −1)",
+          "sol": {
+            "v": 5
+          },
+          "hint": [
+            "N + 3 · (−2) = −1."
+          ]
+        },
+        {
+          "q": "S nello ione SO₄²⁻ (la somma vale −2)",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "S − 8 = −2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-10-ap",
+      "type": "aperta",
+      "lez": "Z2ch10",
+      "liv": "medio",
+      "titolo": "Dalla formula al nome",
+      "q": "Spiega come ricavi il nome «ossido di ferro(III)» dalla formula Fe₂O₃.",
+      "parole": [
+        30,
+        80
+      ],
+      "traccia": [
+        "Quale carica ha l'ossigeno?",
+        "Come trovi quella del ferro?"
+      ],
+      "modello": "Nell'ossido l'ossigeno ha numero di ossidazione −2. Ci sono tre atomi di ossigeno, quindi la carica negativa totale è −6. Il composto è neutro, quindi i due atomi di ferro devono dare +6 e ciascuno ha numero di ossidazione +3. Questo valore si scrive in numeri romani tra parentesi: ossido di ferro(III).",
+      "concetti": [
+        {
+          "k": "oss",
+          "nome": "Ossigeno −2",
+          "sin": [
+            "ossigeno ha",
+            "ossigeno è",
+            "meno 2",
+            "meno due"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sei",
+          "nome": "Carica totale −6 (tre atomi)",
+          "sin": [
+            "tre atomi",
+            "3 atomi",
+            "meno 6",
+            "meno sei"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "neu",
+          "nome": "Il composto è neutro",
+          "sin": [
+            "neutro",
+            "somma",
+            "zero"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fer",
+          "nome": "Ferro +3 in numeri romani",
+          "sin": [
+            "numeri romani",
+            "tra parentesi",
+            "ciascuno"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

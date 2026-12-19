@@ -1,0 +1,121 @@
+{
+  "id": "it43",
+  "titolo": "Tempo, spazio, ritmo e stile",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Il tempo di un racconto non è il tempo reale: si possono saltare dieci anni in una riga o dedicare una pagina a un secondo. Questa è una scelta di stile.",
+    "goals": [
+      "Riconoscere analessi e prolessi",
+      "Distinguere tempo della storia e del racconto",
+      "Osservare ambiente e stile"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Tempo della storia</b> (quanto dura) e <b>tempo del racconto</b> (quanto spazio occupa). Il racconto può essere <b>ellissi</b> (salta un periodo), <b>sommario</b> (riassume), <b>scena</b> (dialogo in tempo reale), <b>pausa</b> (la descrizione ferma l'azione). <b>Analessi</b> (flashback): ritorno al passato. <b>Prolessi</b> (flashforward): anticipazione del futuro.",
+      "spiegazioni_alternative": [
+        "Analessi = guardare indietro. Prolessi = guardare avanti. Ellissi = \"salto\": \"Passarono dieci anni\"."
+      ],
+      "esempio_svolto": [
+        "\"Dieci anni dopo, Marta tornò in città.\"",
+        "È un'<b>ellissi</b>: salta dieci anni in poche parole."
+      ],
+      "prova": {
+        "domanda": "Un flashback è un'…",
+        "opzioni": [
+          "analessi",
+          "prolessi",
+          "ellissi",
+          "pausa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ritorno al passato."
+      },
+      "perche": "Più il racconto rallenta, più il momento è importante. Così l'autore guida l'attenzione."
+    },
+    {
+      "testo": "<b>Spazio</b>: i luoghi dove si svolge la storia. Può essere <b>reale</b> o <b>inventato</b>, <b>aperto</b> (campagna) o <b>chiuso</b> (una stanza). Spesso ha un valore simbolico: la tempesta annuncia un dramma, il giardino indica quiete. L'insieme di luogo, epoca e condizioni sociali è l'<b>ambiente</b>.",
+      "prova": {
+        "domanda": "Una stanza chiusa è uno spazio…",
+        "opzioni": [
+          "chiuso",
+          "aperto",
+          "infinito",
+          "irreale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Limitato."
+      },
+      "perche": "Il luogo influenza i personaggi e il clima del racconto: una storia in un bosco nebbioso non ha lo stesso tono di una in una spiaggia."
+    },
+    {
+      "testo": "<b>Stile e linguaggio</b>: lessico semplice o ricercato, frasi brevi (ritmo rapido) o lunghe (ritmo disteso), <b>registro</b> formale o informale, uso di <b>figure retoriche</b> (similitudine, metafora). Un testo di azione usa frasi brevi; uno di riflessione frasi più lunghe.",
+      "spiegazioni_alternative": [
+        "Leggi un brano ad alta voce: frasi corte e punti = ritmo veloce. Frasi lunghe e virgole = ritmo lento."
+      ],
+      "prova": {
+        "domanda": "Frasi brevi e molti punti danno un ritmo…",
+        "opzioni": [
+          "veloce",
+          "lento",
+          "poetico",
+          "assente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Poche pause interne."
+      },
+      "perche": "Lo stile è la \"voce\" dell'autore. Sapere osservarlo permette di dire non solo cosa succede, ma come è scritto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Cinque anni dopo...\" è…",
+      "opzioni": [
+        "un'ellissi",
+        "una pausa",
+        "una scena",
+        "un'analessi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un'ellissi",
+      "spiegazione": "Salto temporale."
+    },
+    {
+      "domanda": "Un flashforward è una…",
+      "opzioni": [
+        "prolessi",
+        "analessi",
+        "ellissi",
+        "scena"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prolessi",
+      "spiegazione": "Anticipa il futuro."
+    },
+    {
+      "domanda": "La descrizione che ferma l'azione è una…",
+      "opzioni": [
+        "pausa",
+        "ellissi",
+        "scena",
+        "sommario"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pausa",
+      "spiegazione": "Tempo del racconto che avanza, storia ferma."
+    },
+    {
+      "domanda": "Il registro informale usa…",
+      "opzioni": [
+        "lessico colloquiale",
+        "parole rare e ricercate",
+        "soltanto parole latine",
+        "solo versi in rima"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lessico colloquiale",
+      "spiegazione": "Linguaggio quotidiano."
+    }
+  ]
+}

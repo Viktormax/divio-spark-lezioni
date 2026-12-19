@@ -1,0 +1,151 @@
+{
+  "id": "gs4",
+  "titolo": "Cilindro, cono e sfera",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Lattine, imbuti, palloni: i solidi rotondi. Le formule sembrano da imparare a memoria, ma sono legate tra loro: Archimede scoprì che cono, sfera e cilindro \"su misura\" stanno nel rapporto 1 : 2 : 3 e volle quella figura sulla sua tomba.",
+    "goals": [
+      "Calcolare volume e superficie di cilindro, cono e sfera",
+      "Usare l'apotema del cono",
+      "Conoscere la relazione di Archimede 1 : 2 : 3"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Cilindro</b>: V = πr²h (area di base per altezza). Superficie laterale = 2πrh (srotolata è un rettangolo 2πr × h). Totale = 2πr(r + h).",
+      "spiegazioni_alternative": [
+        "Taglia il cilindro e srotola la superficie laterale: ottieni un rettangolo con base 2πr (il perimetro del cerchio) e altezza h. Il volume è come per un prisma: area del cerchio per altezza."
+      ],
+      "esempio_svolto": [
+        "Cilindro con r = 3 e h = 5",
+        "V = π · 9 · 5 = <b>45π ≈ 141,4</b>.",
+        "S_lat = 2π · 3 · 5 = 30π.",
+        "S_tot = 2π · 3 · 8 = <b>48π</b>."
+      ],
+      "prova": {
+        "domanda": "Volume di un cilindro con r = 2 e h = 3?",
+        "opzioni": [
+          "12π",
+          "6π",
+          "4π",
+          "18π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "π · 4 · 3 = 12π."
+      },
+      "perche": "È un prisma con base circolare: vale lo stesso principio \"area di base per altezza\". Srotolato, il fianco diventa un rettangolo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Cono</b>: V = (1/3)πr²h. Apotema a = √(r² + h²). Superficie laterale = πra (srotolata è un settore circolare). Totale = πr(a + r).",
+      "spiegazioni_alternative": [
+        "Srotolando la superficie del cono ottieni un settore di cerchio. L'apotema è l'ipotenusa di un triangolo rettangolo con cateti r e h. Il volume è un terzo di quello del cilindro con la stessa base e altezza, come la piramide rispetto al prisma."
+      ],
+      "esempio_svolto": [
+        "Cono con r = 3 e h = 4",
+        "a = √(9 + 16) = 5.",
+        "V = (1/3) · π · 9 · 4 = <b>12π</b>.",
+        "S_lat = π · 3 · 5 = 15π e S_tot = π · 3 · 8 = <b>24π</b>."
+      ],
+      "prova": {
+        "domanda": "r = 6 e h = 8: quanto vale l'apotema?",
+        "opzioni": [
+          "10",
+          "14",
+          "7",
+          "√28"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(36 + 64) = 10."
+      },
+      "perche": "Come per la piramide: un terzo del cilindro con la stessa base e la stessa altezza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Sfera</b>: V = (4/3)πr³ e S = 4πr². La superficie è 4 volte l'area del cerchio massimo.",
+      "approfondimento": "Archimede: un cono di raggio r e altezza 2r, una sfera di raggio r e un cilindro di raggio r e altezza 2r hanno volumi nel rapporto 1 : 2 : 3 (2/3 πr³, 4/3 πr³, 2πr³). Voleva sulla tomba una sfera inscritta in un cilindro.",
+      "spiegazioni_alternative": [
+        "La sfera ha formule da ricordare: V = (4/3)πr³ e S = 4πr². La superficie è esattamente quattro volte l'area di un suo cerchio massimo (quello che passa per il centro)."
+      ],
+      "esempio_svolto": [
+        "Sfera di raggio 3",
+        "V = (4/3)π · 27 = <b>36π</b>.",
+        "S = 4π · 9 = <b>36π</b>."
+      ],
+      "prova": {
+        "domanda": "Se il raggio di una sfera raddoppia, la sua superficie…",
+        "opzioni": [
+          "diventa 4 volte",
+          "raddoppia",
+          "diventa 8 volte",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "S dipende da r²: 2² = 4."
+      },
+      "perche": "Il volume cresce come r³: raddoppiando il raggio il volume diventa 8 volte più grande e la superficie 4 volte.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Solidi di rotazione</b>: ruotando una figura piana attorno a un asse ottieni un solido. Rettangolo → cilindro, triangolo rettangolo (attorno a un cateto) → cono, semicerchio → sfera. Più avanti li calcolerai con il <b>teorema di Guldino</b> o con gli integrali.",
+      "spiegazioni_alternative": [
+        "Un solido di rotazione nasce facendo girare una figura piana attorno a una retta, come un vasaio che modella l'argilla. Un rettangolo che gira diventa un cilindro, un triangolo rettangolo un cono, un semicerchio una sfera."
+      ],
+      "prova": {
+        "domanda": "Un triangolo rettangolo che ruota attorno a un suo cateto genera…",
+        "opzioni": [
+          "un cono",
+          "un cilindro",
+          "una sfera",
+          "una piramide"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ipotenusa descrive la superficie laterale del cono."
+      },
+      "perche": "Il solido è la figura \"spazzata\" durante la rotazione. Riconoscere la figura che ruota aiuta a ritrovare le formule."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Cilindro con r = 1 e h = 5: il volume è kπ. Quanto vale k?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "πr²h.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Apotema di un cono con r = 3 e h = 4",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "√(9 + 16).",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Cono con r = 3 e h = 4: il volume è kπ. Quanto vale k?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "(1/3) · 9 · 4.",
+      "spiegazione": "12."
+    },
+    {
+      "domanda": "Sfera con r = 2: la superficie è kπ. Quanto vale k?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.01,
+      "suggerimento": "4r².",
+      "spiegazione": "16."
+    },
+    {
+      "domanda": "Cono (raggio r, altezza 2r), sfera (raggio r) e cilindro (raggio r, altezza 2r): rapporto dei volumi cono : sfera : cilindro",
+      "opzioni": [
+        "1 : 2 : 3",
+        "1 : 3 : 2",
+        "1 : 1 : 1",
+        "2 : 3 : 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1 : 2 : 3",
+      "spiegazione": "2/3, 4/3 e 2 di πr³."
+    }
+  ]
+}

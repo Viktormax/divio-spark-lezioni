@@ -1,0 +1,129 @@
+{
+  "id": "pg3",
+  "titolo": "Progressioni geometriche",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Metti un chicco di grano sulla prima casella della scacchiera, due sulla seconda, quattro sulla terza, e così via raddoppiando. Alla sessantaquattresima casella servirebbero più chicchi di tutto il grano mai raccolto. È la forza delle progressioni geometriche.",
+    "goals": [
+      "Riconoscere una progressione geometrica e la sua ragione",
+      "Usare aₙ = a₁·qⁿ⁻¹",
+      "Calcolare la somma dei primi n termini",
+      "Capire la somma infinita e l'interesse composto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>progressione geometrica</b> ha un rapporto costante fra due termini consecutivi: aₙ₊₁ = aₙ·q. Il numero <b>q</b> è la <b>ragione</b>. Il termine generale è <b>aₙ = a₁·qⁿ⁻¹</b>. Con a₁ &gt; 0: se q &gt; 1 cresce (sempre più in fretta); se 0 &lt; q &lt; 1 decresce avvicinandosi a 0; se q &lt; 0 i segni si <b>alternano</b>. Ogni termine è la <b>media geometrica</b> dei vicini: aₙ² = aₙ₋₁·aₙ₊₁. I punti (n, aₙ) stanno su una curva esponenziale: la progressione geometrica è una funzione esponenziale sui numeri naturali. Nel simulatore scegli \"Geometrica\" e prova q = 2, 0,5, −1.",
+      "spiegazioni_alternative": [
+        "Geometrica = si moltiplica sempre per lo stesso numero q.",
+        "q > 1: cresce. 0 < q < 1: cala verso 0. q negativo: i segni si alternano."
+      ],
+      "esempio_svolto": [
+        "Termine generale",
+        "2, 6, 18, 54, …: a₁ = 2, q = 3. a₅ = 2·3⁴ = <b>162</b>."
+      ],
+      "prova": {
+        "domanda": "In 2, 6, 18, 54, … la ragione è…",
+        "opzioni": [
+          "3",
+          "4",
+          "2",
+          "6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6/2 = 18/6 = 3."
+      },
+      "perche": "Crescita \"per percentuale costante\" (una popolazione che raddoppia, un capitale che frutta il 3% l'anno, un virus che infetta una persona in più per ogni infetto) è crescita geometrica, cioè esponenziale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Somma dei primi n termini</b> (q ≠ 1): <b>Sₙ = a₁·(qⁿ − 1)/(q − 1)</b>. Se q = 1 i termini sono tutti uguali e Sₙ = n·a₁. Si ottiene moltiplicando la somma per q e sottraendo la somma originale: quasi tutti i termini si annullano. Esempio: 3 + 6 + 12 + … (8 termini): S₈ = 3·(2⁸ − 1)/(2 − 1) = 3·255 = <b>765</b>. Nella leggenda della scacchiera i chicchi totali sono 1 + 2 + 4 + … + 2⁶³ = 2⁶⁴ − 1 ≈ 1,8·10¹⁹, cioè più di 18 miliardi di miliardi.",
+      "spiegazioni_alternative": [
+        "Se q = 2: la somma dei primi n termini è a₁(2ⁿ − 1): poco meno del doppio dell'ultimo.",
+        "Attenzione: la formula non vale se q = 1 (divisione per zero)."
+      ],
+      "esempio_svolto": [
+        "Somma di 8 termini",
+        "a₁ = 3, q = 2, n = 8: S = 3(256 − 1)/1 = <b>765</b>."
+      ],
+      "prova": {
+        "domanda": "Se q = 1 la somma dei primi n termini è…",
+        "opzioni": [
+          "n·a₁",
+          "a₁",
+          "0",
+          "non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono n termini tutti uguali."
+      },
+      "perche": "La somma cresce quasi come l'ultimo termine: in una progressione geometrica con q = 2, l'ultimo termine è già più grande della somma di tutti i precedenti (2ⁿ⁻¹ &gt; 2ⁿ⁻¹ − 1)."
+    },
+    {
+      "testo": "Se |q| &lt; 1 i termini si avvicinano a 0 e anche la <b>somma infinita</b> ha un valore finito: <b>S = a₁/(1 − q)</b>. Per 1 + 1/2 + 1/4 + 1/8 + … si ha S = 1/(1 − 1/2) = <b>2</b>: sommando infiniti numeri, il risultato resta 2. È la soluzione del <b>paradosso di Achille e la tartaruga</b>. Un'altra applicazione è l'<b>interesse composto</b>: un capitale C al tasso annuo r diventa dopo n anni <b>C·(1 + r)ⁿ</b>, una progressione geometrica di ragione 1 + r. Con 1000 € al 3% per 10 anni: 1000·1,03¹⁰ ≈ <b>1343,92 €</b>.",
+      "spiegazioni_alternative": [
+        "Somma infinita solo se |q| < 1. Altrimenti i termini non diventano piccoli e la somma esplode.",
+        "Interesse composto: ogni anno si moltiplica per (1 + tasso)."
+      ],
+      "esempio_svolto": [
+        "Capitale",
+        "500 € al 4% per 5 anni: 500·1,04⁵ = 500·1,2167 ≈ <b>608,33 €</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale 1 + 1/2 + 1/4 + 1/8 + … (infiniti termini)?",
+        "opzioni": [
+          "2",
+          "infinito",
+          "1",
+          "3/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a₁/(1 − q) = 1/(1 − 1/2) = 2."
+      },
+      "perche": "Nell'interesse composto gli interessi producono altri interessi: per questo la crescita, all'inizio lenta, accelera sempre di più. Vale anche al contrario: un debito con interessi cresce nello stesso modo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una progressione geometrica ha a₁ = 2 e q = 3. Quanto vale a₅?",
+      "risposta_numerica": 162,
+      "tolleranza": 0,
+      "suggerimento": "2·3⁴.",
+      "spiegazione": "2·81 = 162."
+    },
+    {
+      "domanda": "a₁ = 3, q = 2, n = 8. Quanto vale S₈?",
+      "risposta_numerica": 765,
+      "tolleranza": 0,
+      "suggerimento": "3·(2⁸ − 1)/(2 − 1).",
+      "spiegazione": "3·255 = 765."
+    },
+    {
+      "domanda": "Con q negativo, i termini di una progressione geometrica…",
+      "opzioni": [
+        "alternano il segno",
+        "sono sempre positivi",
+        "sono tutti uguali",
+        "diminuiscono sempre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "alternano il segno",
+      "spiegazione": "Si moltiplica per un numero negativo a ogni passo."
+    },
+    {
+      "domanda": "Quanto vale la somma infinita 1 + 1/3 + 1/9 + … ? (ragione 1/3)",
+      "risposta_numerica": 1.5,
+      "tolleranza": 0.01,
+      "suggerimento": "a₁/(1 − q) = 1/(1 − 1/3).",
+      "spiegazione": "1/(2/3) = 1,5."
+    },
+    {
+      "domanda": "Un capitale di 1000 € al 3% annuo composto vale dopo 10 anni circa (in €)…",
+      "risposta_numerica": 1344,
+      "tolleranza": 1,
+      "suggerimento": "1000·1,03¹⁰, con 1,03¹⁰ ≈ 1,3439.",
+      "spiegazione": "1000·1,3439 ≈ 1344 €."
+    }
+  ]
+}

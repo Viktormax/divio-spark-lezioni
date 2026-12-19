@@ -1,0 +1,405 @@
+{
+  "id": "Z2sc04",
+  "titolo": "Il tempo delle rocce: stratigrafia, fossili, datazione",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Come facciamo a dire che una roccia ha 300 milioni di anni, se nessuno c'era? Con due strumenti: l'ordine degli strati e il decadimento degli atomi radioattivi, che funzionano come un orologio.",
+    "goals": [
+      "Applicare i principi di Steno e il taglio",
+      "Usare i fossili guida per datare gli strati",
+      "Calcolare un'età con l'emivita",
+      "Leggere la scala dei tempi geologici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Datazione relativa</b>: stabilisce quale evento è prima e quale dopo. Regole: <b>sovrapposizione</b> (in strati non deformati il più basso è il più antico, enunciata da Steno nel 1669), <b>orizzontalità originaria</b> (gli strati si depongono quasi orizzontali), <b>continuità laterale</b>. Poi il <b>principio di intersezione</b>: un filone, una faglia o una intrusione sono <b>più recenti</b> delle rocce che tagliano. Infine le <b>inclusioni</b>: un frammento dentro una roccia è più antico della roccia che lo contiene.",
+      "spiegazioni_alternative": [
+        "Sovrapposizione: sotto è più antico.",
+        "Un filone è più recente delle rocce che taglia."
+      ],
+      "esempio_svolto": [
+        "Uno strato A è tagliato da un dicco, poi coperto da uno strato B. Ordine dal più antico: A, dicco, B.",
+        "Il dicco taglia A ma non B: è più recente di A e più antico di B."
+      ],
+      "prova": {
+        "domanda": "Un dicco di basalto taglia gli strati 1, 2 e 3, ma non lo strato 4 che sta sopra. Che cosa possiamo dire?",
+        "opzioni": [
+          "il dicco è il più antico di tutti gli strati",
+          "il dicco è più recente degli strati 1-3 e più antico di 4",
+          "il dicco è più recente anche dello strato 4 sopra",
+          "non si può dire nulla sulla sua età relativa"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Taglia solo 1-3: si è formato dopo di loro, ma prima del deposito dello strato 4."
+      },
+      "perche": "Una <b>discordanza</b> è una lacuna: strati piegati ed erosi, ricoperti da strati nuovi. Dice che fra i due gruppi è passato tempo non registrato."
+    },
+    {
+      "testo": "I <b>fossili guida</b> datano gli strati e li collegano da una regione all'altra. Sono utili quelli con vita <b>breve</b>, diffusione <b>ampia</b> e abbondanza <b>alta</b>. Esempi: i trilobiti nel Paleozoico, le ammoniti nel Mesozoico, i nummuliti nel Paleogene. Se due strati lontani contengono la stessa ammonite, hanno la stessa età. Un fossile che vive per 100 milioni di anni data male; uno che vive 1 milione data meglio.",
+      "spiegazioni_alternative": [
+        "Fossile guida: vita breve, diffusione ampia.",
+        "Stesso fossile guida = stessa età."
+      ],
+      "esempio_svolto": [
+        "Due strati a 50 km di distanza contengono la stessa ammonite.",
+        "Hanno la stessa età, anche se le rocce sono diverse."
+      ],
+      "prova": {
+        "domanda": "Quale fossile è un buon fossile guida?",
+        "opzioni": [
+          "uno raro, vissuto per 200 milioni di anni",
+          "uno presente in un solo affioramento",
+          "uno trovato solo nelle rocce ignee",
+          "uno molto diffuso, ma vissuto per un tempo breve"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Serve un fossile con vita breve per precisare l'età e diffusione ampia per collegare luoghi lontani."
+      },
+      "perche": "Il principio della successione faunistica: i fossili compaiono in un ordine preciso e irripetibile, perché gli organismi si sono evoluti nel tempo. Lo si scoprì fra la fine del Settecento e l'inizio dell'Ottocento."
+    },
+    {
+      "testo": "<b>Datazione assoluta</b>: dà l'età in anni. Gli isotopi radioattivi decadono a ritmo costante: l'<b>emivita</b> (T½) è il tempo dopo cui ne resta la metà. Dopo n emivite resta (1/2)ⁿ. <b>Carbonio-14</b>: T½ = 5730 anni. Se in un legno resta il 25% del C-14 originale: 2 emivite, <b>11 460 anni</b>. Con il 12,5%: 3 emivite, 17 190 anni. Se resta il 30%: t = 5730 · log₂(1/0,3) ≈ 9950 anni. Non si può usare sui campioni molto antichi: dopo 50 000 anni resta circa lo 0,24%, quasi non misurabile.",
+      "spiegazioni_alternative": [
+        "Dopo n emivite resta (1/2)ⁿ.",
+        "C-14: T½ = 5730 anni, per resti organici fino a circa 50 000 anni."
+      ],
+      "esempio_svolto": [
+        "Resta il 12,5% = 1/8 = (1/2)³: tre emivite.",
+        "3 × 5730 = 17 190 anni."
+      ],
+      "prova": {
+        "domanda": "Un osso conserva il 25% del suo C-14. Quanti anni ha? (T½ = 5730 anni)",
+        "opzioni": [
+          "11 460 anni",
+          "5730 anni",
+          "22 920 anni",
+          "17 190 anni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "25% = (1/2)²: due emivite, 2 × 5730 = 11 460 anni."
+      },
+      "perche": "Il C-14 si forma in atmosfera ed è assorbito dagli organismi finché vivono: alla morte smette di entrare e comincia a decadere. Misura l'età di materia organica, non di rocce."
+    },
+    {
+      "testo": "Per le rocce servono orologi più lenti. <b>Uranio-238 → piombo-206</b>: T½ = 4,468 miliardi di anni. <b>Potassio-40 → argon-40</b>: T½ = 1,25 miliardi di anni. Si misura il rapporto fra isotopo figlio (D) e padre (P). Età: <b>t = T½ · log₂(1 + D/P)</b>. Se D/P = 1: una emivita. Se D/P = 0,5 per U-238: t = 4,468 · log₂(1,5) ≈ <b>2,61 miliardi di anni</b>. Si datano soprattutto le rocce ignee: il minerale si chiude quando cristallizza. Una roccia sedimentaria si data per <b>intervallo</b>, con lave e ceneri che stanno sopra e sotto.",
+      "spiegazioni_alternative": [
+        "t = T½ · log₂(1 + D/P).",
+        "Rocce ignee: datazione diretta. Rocce sedimentarie: per intervallo."
+      ],
+      "esempio_svolto": [
+        "D/P = 1: t = T½ · log₂(2) = T½.",
+        "D/P = 3: t = 2 T½, perché resta 1/4 del padre."
+      ],
+      "prova": {
+        "domanda": "Perché una roccia sedimentaria si data meglio con gli strati di lava o cenere che la racchiudono?",
+        "opzioni": [
+          "perché la lava contiene più carbonio-14 dei sedimenti",
+          "perché i sedimenti non contengono alcun minerale",
+          "perché i grani sedimentari sono più antichi del deposito",
+          "perché le ceneri si formano sempre dopo il deposito"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "I grani vengono da rocce preesistenti: datano l'origine, non il deposito."
+      },
+      "perche": "In un sedimento i grani sono più antichi del sedimento: datarli dà l'età della roccia originaria, non del deposito. Per questo servono livelli vulcanici nelle vicinanze."
+    },
+    {
+      "testo": "La <b>scala dei tempi geologici</b> divide la storia della Terra (4,54 miliardi di anni) in eoni, ere e periodi. Gli ultimi 538,8 milioni di anni sono il <b>Fanerozoico</b>, con fossili abbondanti. Tre ere: <b>Paleozoico</b> (538,8-251,9 milioni di anni fa), <b>Mesozoico</b> (251,9-66) e <b>Cenozoico</b> (da 66 a oggi). I confini fra le ere coincidono con grandi estinzioni. Se la Terra fosse un giorno di 24 ore, il Fanerozoico durerebbe 2 ore e 51 minuti, il Cenozoico solo 21 minuti.",
+      "spiegazioni_alternative": [
+        "Paleozoico, Mesozoico, Cenozoico. Confini: 251,9 e 66 milioni di anni.",
+        "Terra 4,54 miliardi di anni."
+      ],
+      "esempio_svolto": [
+        "Durata del Mesozoico: 251,9 − 66 = 185,9 milioni di anni.",
+        "In 24 ore: 185,9 ÷ 4540 × 24 = 0,98 ore, circa 59 minuti."
+      ],
+      "prova": {
+        "domanda": "In quale era visse la maggior parte dei dinosauri non aviani?",
+        "opzioni": [
+          "Paleozoico",
+          "Cenozoico",
+          "Mesozoico",
+          "Precambriano"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Compaiono nel Triassico e scompaiono 66 milioni di anni fa, alla fine del Mesozoico."
+      },
+      "perche": "La data dei confini viene aggiornata con le misure. Le cifre sono quelle della tabella cronostratigrafica internazionale (ICS) e possono cambiare di poco."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un dicco taglia gli strati A e B ma non C, che sta sopra. Qual è l'ordine dal più antico?",
+      "opzioni": [
+        "A e B, dicco, C",
+        "dicco, A e B, C",
+        "C, dicco, A e B",
+        "A e B, C, dicco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "A e B, dicco, C",
+      "spiegazione": "Il dicco è più recente di ciò che taglia e più antico di ciò che lo ricopre."
+    },
+    {
+      "domanda": "Un legno conserva il 12,5% del suo carbonio-14. Quanti anni ha? (T½ = 5730 anni)",
+      "risposta_numerica": 17190,
+      "tolleranza": 100,
+      "suggerimento": "12,5% = 1/8 = (1/2)³.",
+      "spiegazione": "3 × 5730 = 17 190 anni."
+    },
+    {
+      "domanda": "Quale proprietà non serve a un buon fossile guida?",
+      "opzioni": [
+        "vita breve",
+        "diffusione geografica ampia",
+        "abbondanza elevata",
+        "essere visibile a occhio nudo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "essere visibile a occhio nudo",
+      "spiegazione": "La dimensione non conta per la datazione; contano vita breve, diffusione e abbondanza."
+    },
+    {
+      "domanda": "Quanto vale t = T½ · log₂(1 + D/P) per T½ = 1,25 miliardi di anni e D/P = 3? (miliardi di anni)",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.05,
+      "suggerimento": "1 + 3 = 4, log₂(4) = 2.",
+      "spiegazione": "t = 1,25 · 2 = 2,5 miliardi di anni."
+    },
+    {
+      "domanda": "Perché il carbonio-14 non si usa per datare un granito di 300 milioni di anni?",
+      "opzioni": [
+        "perché il granito non è soggetto a decadimento",
+        "perché ne è rimasto troppo poco e il granito non è organico",
+        "perché il C-14 si forma solo nei graniti e nelle lave",
+        "perché le sue emivite sono troppo lunghe per il granito"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "perché ne è rimasto troppo poco e il granito non è organico",
+      "spiegazione": "Il C-14 serve per resti organici fino a circa 50 000 anni: dopo ne resta troppo poco."
+    },
+    {
+      "domanda": "Durata del Paleozoico: da 538,8 a 251,9 milioni di anni fa. Quanti milioni di anni?",
+      "risposta_numerica": 286.9,
+      "tolleranza": 0.2,
+      "suggerimento": "Sottrai i due confini.",
+      "spiegazione": "538,8 − 251,9 = 286,9 milioni di anni."
+    },
+    {
+      "domanda": "Uno strato di roccia sedimentaria è compreso fra una colata di lava di 210 milioni di anni e una di 200 milioni di anni. Quanti anni ha il deposito?",
+      "opzioni": [
+        "fra 200 e 210 milioni di anni",
+        "più di 210 milioni di anni",
+        "meno di 200 milioni di anni",
+        "esattamente 205 milioni di anni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "fra 200 e 210 milioni di anni",
+      "spiegazione": "Sta sopra la lava più antica e sotto quella più recente: l'età è compresa fra le due."
+    },
+    {
+      "domanda": "In quale ordine, dal più antico al più recente, stanno le ere?",
+      "opzioni": [
+        "Mesozoico, Paleozoico, Cenozoico",
+        "Cenozoico, Mesozoico, Paleozoico",
+        "Paleozoico, Mesozoico, Cenozoico",
+        "Paleozoico, Cenozoico, Mesozoico"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Paleozoico, Mesozoico, Cenozoico",
+      "spiegazione": "Paleozoico (fino a 251,9 Ma), Mesozoico (fino a 66 Ma), Cenozoico (da 66 Ma)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-04a",
+      "type": "problema",
+      "lez": "Z2sc04",
+      "liv": "base",
+      "titolo": "Datazione con il carbonio-14",
+      "q": "L'emivita del carbonio-14 è 5730 anni.",
+      "dati": [
+        "T½ = 5730 anni"
+      ],
+      "parti": [
+        {
+          "q": "Un osso conserva il 25% del C-14. Quanti anni ha?",
+          "sol": {
+            "v": 11460,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "25% = (1/2)²."
+          ],
+          "svolto": [
+            "Due emivite: 2 · 5730 = 11 460 anni."
+          ]
+        },
+        {
+          "q": "Un legno conserva il 6,25% del C-14. Quanti anni ha?",
+          "sol": {
+            "v": 22920,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "6,25% = 1/16."
+          ],
+          "svolto": [
+            "1/16 = (1/2)⁴: 4 · 5730 = 22 920 anni."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Dopo tre emivite quale frazione resta?",
+          "o": [
+            "1/3",
+            "1/6",
+            "1/8",
+            "1/9"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-04b",
+      "type": "ordina",
+      "lez": "Z2sc04",
+      "liv": "medio",
+      "titolo": "La storia di una sezione",
+      "q": "In una sezione ci sono due strati sedimentari (A sotto, B sopra), un dicco e una superficie di erosione sotto lo strato C. Metti gli eventi dal più antico al più recente.",
+      "items": [
+        "Si deposita lo strato A",
+        "Si deposita lo strato B sopra A",
+        "Un dicco di basalto taglia A e B",
+        "L'erosione spiana la superficie",
+        "Si deposita lo strato C sulla superficie erosa"
+      ],
+      "nota": "Il dicco taglia A e B, quindi è più recente; poi l'erosione lo spiana e C lo ricopre."
+    },
+    {
+      "id": "esz2sc-04c",
+      "type": "problema",
+      "lez": "Z2sc04",
+      "liv": "verifica",
+      "titolo": "Età di una roccia con l'uranio-238",
+      "q": "In un minerale il rapporto fra piombo-206 (figlio) e uranio-238 (padre) è D/P = 0,25. L'emivita dell'U-238 è 4,468 miliardi di anni.",
+      "dati": [
+        "t = T½ · log₂(1 + D/P)",
+        "T½ = 4,468 Ga"
+      ],
+      "parti": [
+        {
+          "q": "Quanto vale 1 + D/P?",
+          "sol": {
+            "v": 1.25,
+            "tol": 0.001
+          },
+          "svolto": [
+            "1 + 0,25 = 1,25."
+          ]
+        },
+        {
+          "q": "Qual è l'età in miliardi di anni (log₂ 1,25 = 0,322)?",
+          "sol": {
+            "v": 1.44,
+            "tol": 0.03
+          },
+          "hint": [
+            "4,468 · 0,322."
+          ],
+          "svolto": [
+            "4,468 · 0,322 = 1,44 miliardi di anni."
+          ]
+        },
+        {
+          "q": "Quale percentuale dell'uranio iniziale è ancora presente?",
+          "sol": {
+            "v": 80,
+            "tol": 0.5
+          },
+          "hint": [
+            "Se D/P = 0,25, il padre è 1 parte e il figlio 0,25: totale 1,25."
+          ],
+          "svolto": [
+            "P ÷ (P + D) = 1 ÷ 1,25 = 0,80: 80%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-04ap",
+      "type": "aperta",
+      "lez": "Z2sc04",
+      "liv": "medio",
+      "titolo": "Come si data una roccia",
+      "q": "Spiega come si stabilisce l'età di una roccia: datazione relativa e datazione assoluta.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "Che cosa dice il principio di sovrapposizione?",
+        "Che cos'è l'emivita e come permette di calcolare un'età?"
+      ],
+      "modello": "Con la datazione relativa si stabilisce quale roccia è più antica: in strati non deformati quello più in basso è il più antico, e un filone o una faglia sono più recenti delle rocce che tagliano. I fossili guida permettono di collegare strati lontani. La datazione assoluta usa gli isotopi radioattivi: ogni isotopo decade con un'emivita costante, cioè il tempo in cui ne resta la metà. Misurando il rapporto fra isotopo padre e figlio si calcola l'età in anni, per esempio con l'uranio o con il carbonio-14 per i resti organici.",
+      "concetti": [
+        {
+          "k": "sov",
+          "nome": "Sovrapposizione degli strati",
+          "sin": [
+            "sovrapposizione",
+            "più in basso",
+            "strato inferiore",
+            "più antico"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "fos",
+          "nome": "Fossili guida",
+          "sin": [
+            "fossili guida",
+            "fossile guida",
+            "fossili"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "emi",
+          "nome": "Emivita",
+          "sin": [
+            "emivita",
+            "dimezzamento",
+            "metà"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "iso",
+          "nome": "Isotopi radioattivi",
+          "sin": [
+            "isotop",
+            "radioattiv",
+            "decad"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "rap",
+          "nome": "Rapporto padre/figlio",
+          "sin": [
+            "rapporto",
+            "padre",
+            "figlio"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

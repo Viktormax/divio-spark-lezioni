@@ -1,0 +1,437 @@
+{
+  "id": "Z5sc01",
+  "titolo": "Energia in arrivo, energia in uscita: bilancio radiativo ed effetto serra",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Senza atmosfera la Terra sarebbe un pianeta gelato, a circa −18 °C di media. Per scoprirlo basta una formula di Fisica e un'ipotesi: il pianeta emette tanta energia quanta ne assorbe. Da qui parte tutto il discorso sul clima.",
+    "goals": [
+      "Calcolare la temperatura di equilibrio di un pianeta con la legge di Stefan-Boltzmann",
+      "Usare albedo e costante solare per trovare l'energia assorbita",
+      "Spiegare l'effetto serra come differenza fra temperatura reale e di equilibrio",
+      "Calcolare il forzante radiativo della CO₂ con la formula logaritmica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo (1° anno):</b> l'atmosfera è un miscuglio di gas (azoto 78%, ossigeno 21%) con tracce di gas serra. Ora la trattiamo con numeri. La <b>costante solare</b> è l'energia che il Sole manda su 1 m² perpendicolare ai raggi, alla distanza media della Terra: <b>S ≈ 1361 W/m²</b> (misure da satellite). La Terra intercetta questa energia con la sezione di un disco (πR²) ma la deve distribuire su tutta la sfera (4πR²): in media arriva <b>S/4 ≈ 340 W/m²</b>. Una parte è riflessa: l'<b>albedo</b> medio è <b>a ≈ 0,30</b> (nubi, ghiaccio, deserti riflettono; l'oceano scuro quasi no). Energia assorbita: <b>(1 − a) · S/4 = 0,70 · 340,25 ≈ 238 W/m²</b>.",
+      "spiegazioni_alternative": [
+        "In media: S/4 = 340 W/m². Si assorbe (1 − a) di questo.",
+        "Disco che intercetta, sfera che riceve: il fattore 4 viene da πR² contro 4πR²."
+      ],
+      "esempio_svolto": [
+        "a = 0,30: assorbiti 0,70 · 340,25 = 238,2 W/m².",
+        "a = 0,35: assorbiti 0,65 · 340,25 = 221,2 W/m²."
+      ],
+      "prova": {
+        "domanda": "Perché si divide la costante solare per 4?",
+        "opzioni": [
+          "perché la Terra riceve luce solo per un quarto dell'anno",
+          "il Sole illumina un disco ma l'energia si distribuisce su tutta la sfera",
+          "perché tre quarti della luce sono sempre riflessi dallo spazio",
+          "perché i raggi arrivano con un angolo di 14° rispetto al suolo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Area del disco πR², area della sfera 4πR²: il rapporto è 1/4."
+      },
+      "perche": "L'albedo non è fisso: il ghiaccio fresco riflette circa 0,8, l'oceano aperto circa 0,06. Se il ghiaccio si scioglie, l'albedo scende e si assorbe più energia: è una retroazione."
+    },
+    {
+      "testo": "Ogni corpo caldo emette radiazione. La <b>legge di Stefan-Boltzmann</b> dà la potenza emessa per m²: <b>P = σT⁴</b>, con T in <b>kelvin</b> e σ = 5,67·10⁻⁸ W·m⁻²·K⁻⁴. All'equilibrio, quello che si assorbe è uguale a quello che si emette: <b>(1 − a) · S/4 = σT⁴</b>, quindi <b>T = [(1 − a)·S / (4σ)]^(1/4)</b>. Con i valori di prima: 238,2 / 5,67·10⁻⁸ = 4,20·10⁹ e la radice quarta dà <b>T ≈ 254,6 K = −18,6 °C</b>. È la temperatura di equilibrio: quella che la Terra avrebbe se l'atmosfera fosse trasparente a tutta la radiazione.",
+      "spiegazioni_alternative": [
+        "T = [(1 − a)·S/(4σ)]^(1/4). Kelvin = °C + 273,15.",
+        "Doppia temperatura (in kelvin) = 16 volte la potenza emessa: la dipendenza è con T⁴."
+      ],
+      "esempio_svolto": [
+        "T⁴ = 4,20·10⁹ K⁴ → T = 254,6 K.",
+        "254,6 − 273,15 = −18,6 °C."
+      ],
+      "prova": {
+        "domanda": "Un pianeta raddoppia la sua temperatura assoluta (da 150 K a 300 K). Quante volte aumenta la potenza emessa per m²?",
+        "opzioni": [
+          "2 volte",
+          "4 volte",
+          "8 volte",
+          "16 volte"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "P = σT⁴: 2⁴ = 16."
+      },
+      "perche": "Il Sole (circa 5800 K) emette soprattutto luce visibile; la Terra (circa 255 K) emette soprattutto infrarosso. Questa differenza è ciò che permette ai gas serra di funzionare."
+    },
+    {
+      "testo": "La temperatura media misurata alla superficie è circa <b>288 K (15 °C)</b>. La differenza con l'equilibrio è <b>288 − 254,6 ≈ 33 K</b>: è l'<b>effetto serra naturale</b>. Come funziona. La superficie emette infrarosso; i <b>gas serra</b> (vapore acqueo, CO₂, metano CH₄, protossido di azoto N₂O, ozono) lo assorbono e lo riemettono in tutte le direzioni, anche verso il basso. Visto dallo spazio, la radiazione che esce proviene in media da circa <b>5 km di quota</b>, dove l'aria è fredda (circa 255 K). Più si sale più fa freddo: circa 6,5 K/km. Allora la superficie, 5 km più in basso, è più calda di <b>5 · 6,5 ≈ 32 K</b>. Aggiungere gas serra alza la quota da cui l'energia esce: la superficie si scalda finché l'uscita torna uguale all'entrata.",
+      "spiegazioni_alternative": [
+        "T superficie − T equilibrio ≈ 33 K = effetto serra naturale.",
+        "Quota di emissione ≈ 5 km; gradiente ≈ 6,5 K/km: 5 · 6,5 ≈ 32 K."
+      ],
+      "esempio_svolto": [
+        "288 − 254,6 = 33,4 K.",
+        "Senza gas serra: −18 °C; con gas serra: +15 °C."
+      ],
+      "prova": {
+        "domanda": "Perché i gas serra scaldano la superficie?",
+        "opzioni": [
+          "assorbono infrarosso emesso dalla superficie e ne rimandano parte verso il basso",
+          "riflettono nello spazio la luce visibile del Sole prima che arrivi",
+          "producono calore quando reagiscono con l'ossigeno",
+          "bloccano il vento e impediscono lo scambio di aria"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il meccanismo è l'assorbimento e la riemissione dell'infrarosso, non un tetto di vetro."
+      },
+      "perche": "Azoto e ossigeno, il 99% dell'aria, sono quasi trasparenti all'infrarosso: contano i gas in tracce. L'effetto serra è un fenomeno naturale e necessario; ciò che cambia oggi è la sua intensità."
+    },
+    {
+      "testo": "<b>Tre pianeti con atmosfere diverse.</b> Calcolo con la stessa formula (valori arrotondati, schede planetarie NASA): <b>Venere</b>, 0,72 UA dal Sole, albedo 0,76 (nubi di acido solforico): T di equilibrio ≈ 229 K, ma la superficie è a circa <b>737 K</b>, con atmosfera al 96% di CO₂ e pressione di circa 92 bar. Differenza: ≈ 508 K. <b>Terra</b>: equilibrio 255 K, superficie 288 K, differenza 33 K. <b>Marte</b>: equilibrio ≈ 210 K, superficie media circa 210 K, atmosfera sottilissima (circa 6 hPa): differenza quasi nulla. Venere riceve più energia di noi ma ne assorbe meno, perché è molto riflettente: eppure è il pianeta più caldo del sistema solare. A decidere è la <b>quantità di gas serra</b>.",
+      "spiegazioni_alternative": [
+        "Venere: +508 K di serra. Terra: +33 K. Marte: circa zero.",
+        "Più energia assorbita non basta: conta la composizione dell'atmosfera."
+      ],
+      "esempio_svolto": [
+        "Venere: S = 1361/0,72² ≈ 2600 W/m². Assorbito: 0,24 · 2600/4 ≈ 156 W/m², T eq ≈ 229 K.",
+        "Marte: 1361/1,524² ≈ 586 W/m²; con a = 0,25: T eq ≈ 210 K."
+      ],
+      "prova": {
+        "domanda": "Venere è più calda della Terra soprattutto perché…",
+        "opzioni": [
+          "è più vicina al Sole e assorbe più luce della Terra",
+          "ha un albedo più basso e assorbe quasi tutta la luce",
+          "la sua atmosfera densa di CO₂ ha un effetto serra molto più intenso",
+          "ruota molto più in fretta della Terra"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il suo albedo è alto: assorbe meno luce della Terra. Decide l'effetto serra."
+      },
+      "perche": "Marte ha poca atmosfera e quindi poco effetto serra. Venere ha il caso opposto. La Terra sta in mezzo grazie a una quantità moderata di gas serra, che resta in equilibrio con i cicli del carbonio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Forzante radiativo</b> (ΔF, W/m²) è la variazione del bilancio energetico alla sommità dell'atmosfera causata da un fattore (gas, Sole, aerosol), prima che il sistema reagisca. Per la <b>CO₂</b> la relazione, ricavata da calcoli di trasferimento radiativo, è <b>ΔF ≈ 5,35 · ln(C/C₀)</b>. È <b>logaritmica</b>: ogni raddoppio aggiunge la stessa quantità. Da 280 a 420 ppm: 5,35 · ln(1,5) = <b>2,17 W/m²</b>. Raddoppio (280 → 560 ppm): 5,35 · ln 2 = <b>3,71 W/m²</b>. Se il sistema non avesse retroazioni, la risposta sarebbe circa 3,71/3,2 ≈ <b>1,2 °C</b> per raddoppio. Con le retroazioni (vapore acqueo, ghiaccio, nubi) la <b>sensibilità climatica all'equilibrio</b> stimata dall'IPCC (AR6, 2021) è <b>3 °C</b> (intervallo probabile 2,5-4 °C).",
+      "spiegazioni_alternative": [
+        "ΔF = 5,35 ln(C/C₀). Raddoppio: 3,71 W/m².",
+        "Logaritmo: da 280 a 560 ppm pesa come da 420 a 840."
+      ],
+      "esempio_svolto": [
+        "ln 2 = 0,693; 5,35 · 0,693 = 3,71 W/m².",
+        "Da 420 a 560 ppm: 5,35 · ln(1,333) = 1,54 W/m²."
+      ],
+      "prova": {
+        "domanda": "Perché la formula del forzante della CO₂ contiene un logaritmo?",
+        "opzioni": [
+          "perché la CO₂ si scioglie in mare in proporzione al logaritmo",
+          "perché il Sole emette in modo logaritmico sulla Terra",
+          "perché le bande di assorbimento si saturano: ogni aggiunta pesa un po' meno",
+          "perché i gas serra aumentano sempre in modo esponenziale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Nelle bande già molto assorbenti, altra CO₂ aggiunge effetto, ma sempre meno; la crescita del forzante è lenta (logaritmica)."
+      },
+      "perche": "Storia: Fourier (1824) intuì l'effetto dell'atmosfera, Tyndall (1859) misurò in laboratorio l'assorbimento dell'infrarosso da parte di CO₂ e vapore, Arrhenius (1896) calcolò a mano che un raddoppio avrebbe scaldato di alcuni gradi: allora la sensibilità fu stimata fra 5 e 6 °C."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale l'energia solare media che arriva su 1 m² di Terra (alla sommità dell'atmosfera)?",
+      "opzioni": [
+        "circa 340 W/m²",
+        "circa 1361 W/m²",
+        "circa 238 W/m²",
+        "circa 34 W/m²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "circa 340 W/m²",
+      "spiegazione": "S/4 = 1361/4 ≈ 340 W/m²; 1361 è su una superficie perpendicolare ai raggi; 238 è la parte assorbita."
+    },
+    {
+      "domanda": "Albedo 0,35 e S = 1361 W/m². Quanti W/m² assorbe in media il pianeta? Un decimale.",
+      "risposta_numerica": 221.2,
+      "tolleranza": 0.5,
+      "suggerimento": "(1 − 0,35) · 1361/4.",
+      "spiegazione": "0,65 · 340,25 = 221,2 W/m²."
+    },
+    {
+      "domanda": "La temperatura di equilibrio della Terra è circa 255 K. La temperatura media reale è circa 288 K. Che cosa rappresenta la differenza?",
+      "opzioni": [
+        "l'effetto del buco dell'ozono",
+        "l'errore dei termometri della superficie",
+        "il calore interno dell'intero pianeta",
+        "l'effetto serra naturale"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "l'effetto serra naturale",
+      "spiegazione": "La differenza (circa 33 K) è l'effetto serra naturale; il calore interno pesa circa 0,09 W/m², trascurabile."
+    },
+    {
+      "domanda": "Calcola la temperatura di equilibrio in °C per albedo 0,35 (S = 1361 W/m², σ = 5,67·10⁻⁸). Un decimale.",
+      "risposta_numerica": -23.2,
+      "tolleranza": 0.4,
+      "suggerimento": "T = [0,65 · 1361/(4σ)]^(1/4), poi sottrai 273,15.",
+      "spiegazione": "0,65 · 340,25 = 221,2; /σ = 3,90·10⁹; T = 249,9 K = −23,2 °C. Più riflessione, meno temperatura."
+    },
+    {
+      "domanda": "Marte ha una temperatura di superficie quasi uguale a quella di equilibrio. Perché?",
+      "opzioni": [
+        "perché è più lontano e riceve meno energia della Terra",
+        "ha un'atmosfera molto sottile e quindi quasi nessun effetto serra",
+        "perché la sua atmosfera è ricca di ozono",
+        "perché ruota più lentamente della Terra"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ha un'atmosfera molto sottile e quindi quasi nessun effetto serra",
+      "spiegazione": "Con circa 6 hPa di pressione l'atmosfera marziana trattiene pochissimo infrarosso."
+    },
+    {
+      "domanda": "Quale forzante radiativo (W/m²) corrisponde a un aumento della CO₂ da 280 a 560 ppm? Due decimali.",
+      "risposta_numerica": 3.71,
+      "tolleranza": 0.03,
+      "suggerimento": "5,35 · ln(560/280).",
+      "spiegazione": "5,35 · ln 2 = 3,71 W/m²."
+    },
+    {
+      "domanda": "Con una sensibilità climatica di 3 °C per raddoppio, e un aumento della CO₂ da 280 a 560 ppm, quanto vale la risposta all'equilibrio, secondo la stima centrale IPCC AR6?",
+      "opzioni": [
+        "circa 3 °C",
+        "circa 0,3 °C",
+        "circa 12 °C",
+        "circa 30 °C"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "circa 3 °C",
+      "spiegazione": "La sensibilità all'equilibrio è proprio la risposta a un raddoppio: stima centrale 3 °C, intervallo probabile 2,5-4 °C."
+    },
+    {
+      "domanda": "Venere è più calda di Mercurio, pur essendo più lontana dal Sole. Quale spiegazione è corretta?",
+      "opzioni": [
+        "Venere assorbe più luce solare di Mercurio per la sua superficie scura",
+        "Venere ruota più in fretta di Mercurio e quindi si scalda di più",
+        "la densa atmosfera di CO₂ di Venere produce un fortissimo effetto serra",
+        "il nucleo di Venere emette molto più calore di quello di Mercurio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "la densa atmosfera di CO₂ di Venere produce un fortissimo effetto serra",
+      "spiegazione": "Venere riflette il 76% della luce, ma la CO₂ trattiene il calore. Mercurio non ha atmosfera."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-01a",
+      "type": "problema",
+      "lez": "Z5sc01",
+      "liv": "base",
+      "titolo": "Temperatura di equilibrio della Terra",
+      "q": "La costante solare è S = 1361 W/m² e l'albedo della Terra è a = 0,30. Costante di Stefan-Boltzmann σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+      "dati": [
+        "S = 1361 W/m²",
+        "a = 0,30",
+        "σ = 5,67·10⁻⁸",
+        "assorbito = S(1 − a)/4"
+      ],
+      "parti": [
+        {
+          "q": "Potenza media assorbita per m² di superficie (W/m²).",
+          "sol": {
+            "v": 238.2,
+            "tol": 0.3
+          },
+          "hint": [
+            "Dividi per 4: la Terra intercetta un disco ma ha una superficie sferica."
+          ],
+          "svolto": [
+            "1361 · 0,70 ÷ 4 = 238,2 W/m²."
+          ]
+        },
+        {
+          "q": "Temperatura di equilibrio senza gas serra (K).",
+          "sol": {
+            "v": 254.6,
+            "tol": 0.3
+          },
+          "hint": [
+            "Imposta σT⁴ = potenza assorbita e fai la radice quarta."
+          ],
+          "svolto": [
+            "T⁴ = 238,2 ÷ 5,67·10⁻⁸ = 4,20·10⁹; T = 254,6 K."
+          ]
+        },
+        {
+          "q": "La stessa temperatura in gradi Celsius.",
+          "sol": {
+            "v": -18.6,
+            "tol": 0.3
+          },
+          "hint": [
+            "Sottrai 273,15."
+          ],
+          "svolto": [
+            "254,6 − 273,15 = −18,6 °C."
+          ]
+        },
+        {
+          "q": "Di quanti kelvin la temperatura media reale (288 K) supera quella di equilibrio? È l'effetto serra naturale.",
+          "sol": {
+            "v": 33.4,
+            "tol": 0.4
+          },
+          "hint": [
+            "288 − 254,6."
+          ],
+          "svolto": [
+            "288 − 254,6 = 33,4 K."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-01b",
+      "type": "completa",
+      "lez": "Z5sc01",
+      "liv": "medio",
+      "titolo": "Che cosa fa l'effetto serra",
+      "q": "Completa scegliendo dai menu o scrivendo i numeri.",
+      "righe": [
+        "La Terra emette soprattutto radiazione {{s:visibile|*infrarossa|ultravioletta}}, che i gas serra assorbono e riemettono anche verso il basso.",
+        "Tra i gas serra ci sono {{s:*vapore acqueo e CO₂|azoto e ossigeno|argon e neon}}.",
+        "Senza gas serra la temperatura media sarebbe circa {{n:-18}} °C (si accettano valori vicini).",
+        "Se l'albedo aumenta, la temperatura di equilibrio {{s:aumenta|*diminuisce|non cambia}}.",
+        "Venere ha un effetto serra {{s:debole|*molto forte|assente}}, con atmosfera di CO₂ molto densa."
+      ]
+    },
+    {
+      "id": "esz5sc-01c",
+      "type": "problema",
+      "lez": "Z5sc01",
+      "liv": "verifica",
+      "titolo": "Che cosa cambia se l'albedo sale a 0,35",
+      "q": "Stessi dati dell'esercizio base (S = 1361 W/m², σ = 5,67·10⁻⁸), ma con albedo a = 0,35.",
+      "dati": [
+        "a = 0,35",
+        "S = 1361 W/m²"
+      ],
+      "parti": [
+        {
+          "q": "Potenza media assorbita per m² (W/m²).",
+          "sol": {
+            "v": 221.2,
+            "tol": 0.3
+          },
+          "hint": [
+            "1361 · (1 − 0,35) ÷ 4."
+          ],
+          "svolto": [
+            "1361 · 0,65 ÷ 4 = 221,2 W/m²."
+          ]
+        },
+        {
+          "q": "Temperatura di equilibrio in °C.",
+          "sol": {
+            "v": -23.2,
+            "tol": 0.3
+          },
+          "hint": [
+            "T = (assorbito ÷ σ)^(1/4), poi sottrai 273,15."
+          ],
+          "svolto": [
+            "T = 249,9 K = −23,2 °C."
+          ]
+        },
+        {
+          "q": "Di quanti kelvin cambia rispetto a a = 0,30 (usa il segno: negativo se diminuisce)?",
+          "sol": {
+            "v": -4.7,
+            "tol": 0.3
+          },
+          "hint": [
+            "Confronta −23,2 con −18,6."
+          ],
+          "svolto": [
+            "249,9 − 254,6 = −4,7 K."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa mostra il confronto?",
+          "o": [
+            "la temperatura è molto sensibile all'albedo: +0,05 dà circa −5 K",
+            "l'albedo non influisce sulla temperatura",
+            "l'albedo influisce solo sui poli",
+            "più albedo significa più calore assorbito"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-01ap",
+      "type": "aperta",
+      "lez": "Z5sc01",
+      "liv": "medio",
+      "titolo": "L'effetto serra",
+      "q": "Spiega che cos'è l'effetto serra naturale e perché l'aumento dei gas serra riscalda la superficie.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "Che radiazione arriva dal Sole e quale emette la Terra?",
+        "Che cosa fanno i gas serra?"
+      ],
+      "modello": "Il Sole scalda la Terra con luce soprattutto visibile. La Terra, riscaldata, emette radiazione infrarossa. I gas serra, come vapore acqueo e anidride carbonica, assorbono parte dell'infrarosso e lo riemettono anche verso il basso, riscaldando la superficie. Senza questo effetto naturale la temperatura media sarebbe circa -18 °C invece di 15 °C. Aumentando i gas serra, l'atmosfera trattiene più energia e il bilancio radiativo si sposta: la superficie si scalda finché emette di nuovo quanto assorbe.",
+      "concetti": [
+        {
+          "k": "ir",
+          "nome": "Radiazione infrarossa",
+          "sin": [
+            "infraross"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "gas",
+          "nome": "Gas serra che assorbono",
+          "sin": [
+            "vapore",
+            "anidride carbonica",
+            "co₂",
+            "co2",
+            "gas serra"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "rie",
+          "nome": "Riemissione verso il basso",
+          "sin": [
+            "riemett",
+            "verso il basso",
+            "trattien"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "nat",
+          "nome": "Effetto naturale: -18 e 15 °C",
+          "sin": [
+            "-18",
+            "−18",
+            "15 °c",
+            "naturale"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "bil",
+          "nome": "Bilancio fra assorbito ed emesso",
+          "sin": [
+            "bilancio",
+            "equilibrio",
+            "assorbe",
+            "emette"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

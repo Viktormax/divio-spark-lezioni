@@ -1,0 +1,137 @@
+{
+  "id": "tc1",
+  "titolo": "Temperatura e dilatazione termica",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché i binari hanno piccoli spazi tra le rotaie e i ponti hanno giunti? Perché i materiali si dilatano con il caldo. Prima di capire il calore bisogna chiarire cos'è la temperatura.",
+    "goals": [
+      "Distinguere temperatura e calore",
+      "Convertire tra °C e K",
+      "Calcolare la dilatazione lineare e volumica",
+      "Spiegare l'anomalia dell'acqua"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>temperatura</b> misura quanto sono \"calde\" le cose, a livello microscopico è legata all'<b>energia cinetica media</b> delle molecole. Si misura in <b>°C</b> (0 = ghiaccio fondente, 100 = acqua che bolle) o in <b>kelvin (K)</b>: <b>T(K) = T(°C) + 273,15</b>. Lo zero assoluto (0 K = −273,15 °C) è il limite inferiore: nessuna temperatura può essere più bassa. Il termometro sfrutta la dilatazione di un liquido o la variazione di una proprietà elettrica. <b>Equilibrio termico</b>: due corpi a contatto raggiungono la stessa temperatura.",
+      "spiegazioni_alternative": [
+        "°C → K: aggiungi 273. K → °C: togli 273. Una differenza di 1 °C è uguale a una differenza di 1 K."
+      ],
+      "esempio_svolto": [
+        "Converti 25 °C in kelvin",
+        "T = 25 + 273,15 = <b>298,15 K</b>",
+        "E 0 K in °C: <b>−273,15 °C</b>."
+      ],
+      "prova": {
+        "domanda": "0 K corrisponde a…",
+        "opzioni": [
+          "−273,15 °C",
+          "0 °C",
+          "100 °C",
+          "−100 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Zero assoluto."
+      },
+      "perche": "La scala Kelvin parte dallo zero assoluto: le formule dei gas e dell'energia lavorano con T in kelvin, perché lì la proporzionalità è diretta. Un corpo a 200 K non è \"il doppio più caldo\" di uno a 100 K in °C, lo è in kelvin."
+    },
+    {
+      "testo": "<b>Dilatazione lineare</b>: una sbarra di lunghezza L₀ scaldata di ΔT diventa più lunga di <b>ΔL = λ·L₀·ΔT</b>, con λ il <b>coefficiente di dilatazione lineare</b> (K⁻¹): acciaio 1,2×10⁻⁵, alluminio 2,3×10⁻⁵, vetro 9×10⁻⁶. <b>Dilatazione volumica</b>: ΔV = β·V₀·ΔT con β ≈ 3λ per i solidi. I liquidi si dilatano di più dei solidi (β ≈ 10⁻⁴ K⁻¹); i gas moltissimo.",
+      "spiegazioni_alternative": [
+        "ΔL è proporzionale alla lunghezza e alla variazione di temperatura. Raddoppi uno e raddoppia l'altro, raddoppia l'allungamento."
+      ],
+      "esempio_svolto": [
+        "Binario d'acciaio di 20 m, estate +40 K rispetto all'inverno",
+        "ΔL = 1,2×10⁻⁵ · 20 · 40 = <b>9,6 mm</b>",
+        "Per questo si lasciano giunti."
+      ],
+      "prova": {
+        "domanda": "Se raddoppia la lunghezza iniziale, l'allungamento (stesso ΔT)…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "quadruplica",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔL ∝ L₀."
+      },
+      "perche": "Le molecole vibrano di più e occupano più spazio. Il valore è piccolo ma i materiali sono lunghi: 100 m di acciaio con ΔT = 40 K si allungano di 12 · 10⁻⁶ · 100 · 40 = 4,8 cm."
+    },
+    {
+      "testo": "<b>L'anomalia dell'acqua</b>. L'acqua si comporta in modo inusuale: scaldandola da 0 °C a 4 °C <b>si contrae</b>, ha densità massima a <b>4 °C</b>, poi si dilata. Il ghiaccio (0 °C) è meno denso dell'acqua liquida: galleggia. Per questo i laghi ghiacciano dall'alto: l'acqua a 4 °C resta sul fondo e i pesci sopravvivono.",
+      "spiegazioni_alternative": [
+        "Una bottiglia piena d'acqua nel congelatore si rompe: il ghiaccio occupa circa il 9% in più."
+      ],
+      "esempio_svolto": [
+        "1 L d'acqua a 0 °C diventa ghiaccio. Il volume diventa circa",
+        "1,09 L (densità ≈ 920 kg/m³) → <b>+9%</b>"
+      ],
+      "prova": {
+        "domanda": "L'acqua ha densità massima a…",
+        "opzioni": [
+          "4 °C",
+          "0 °C",
+          "100 °C",
+          "−4 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Anomalia dell'acqua."
+      },
+      "perche": "Nel ghiaccio le molecole formano un reticolo aperto (legami a idrogeno) che occupa più spazio del liquido. Vicino a 0 °C si formano già dei \"grumi\" di struttura ghiacciata, quindi sotto i 4 °C il raffreddamento fa espandere."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "300 K in °C",
+      "risposta_numerica": 26.85,
+      "tolleranza": 0.2,
+      "suggerimento": "T − 273,15.",
+      "spiegazione": "26,85 °C."
+    },
+    {
+      "domanda": "Barra di acciaio 10 m, ΔT = 50 K, λ = 1,2×10⁻⁵: ΔL (mm)",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "λL₀ΔT.",
+      "spiegazione": "6 mm."
+    },
+    {
+      "domanda": "Una differenza di 10 °C equivale a una differenza di…",
+      "opzioni": [
+        "10 K",
+        "283 K",
+        "263 K",
+        "50 K"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "10 K",
+      "spiegazione": "Stessa ampiezza."
+    },
+    {
+      "domanda": "Perché i laghi ghiacciano dall'alto?",
+      "opzioni": [
+        "l'acqua a 4 °C è più densa e scende",
+        "l'aria è più fredda",
+        "il ghiaccio è più pesante",
+        "per le correnti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'acqua a 4 °C è più densa e scende",
+      "spiegazione": "Densità massima a 4 °C."
+    },
+    {
+      "domanda": "Se ΔT raddoppia, ΔL…",
+      "opzioni": [
+        "raddoppia",
+        "quadruplica",
+        "si dimezza",
+        "resta uguale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "raddoppia",
+      "spiegazione": "Lineare."
+    }
+  ]
+}

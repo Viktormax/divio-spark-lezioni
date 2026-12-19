@@ -1,0 +1,131 @@
+{
+  "id": "a4",
+  "titolo": "Parabola e retta",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una retta e una parabola possono incontrarsi in due punti, toccarsi in uno o non incontrarsi mai. Il numero di soluzioni di un sistema ti dice quale caso hai: ritrovi il discriminante.",
+    "goals": [
+      "Risolvere il sistema parabola-retta",
+      "Distinguere secante, tangente ed esterna",
+      "Trovare i punti di intersezione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per trovare i punti in comune metti a sistema le due equazioni e <b>uguaglia le y</b>. Ottieni un'equazione di secondo grado nell'incognita x.",
+      "spiegazioni_alternative": [
+        "È lo stesso metodo del punto di incontro tra due rette, solo che ora esce una quadratica."
+      ],
+      "esempio_svolto": [
+        "Intersezioni di y = x² e y = x + 2",
+        "Uguaglia: x² = x + 2.",
+        "Porta tutto a sinistra: <b>x² − x − 2 = 0</b>.",
+        "Δ = 1 + 8 = 9, x = (1 ± 3)/2: <b>x = 2</b> e <b>x = −1</b>.",
+        "Punti: (2, 4) e (−1, 1)."
+      ],
+      "prova": {
+        "domanda": "Intersezioni di y = x² e y = x + 2 in x =",
+        "opzioni": [
+          "2 e −1",
+          "1 e −2",
+          "2 e 1",
+          "0 e 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x² − x − 2 = 0."
+      },
+      "perche": "In un punto comune x e y sono uguali per le due curve: quindi lo sono anche le espressioni di y."
+    },
+    {
+      "testo": "Il discriminante Δ dell'equazione risolvente dà la posizione: <b>Δ > 0</b> retta <b>secante</b> (due punti), <b>Δ = 0</b> retta <b>tangente</b> (un punto), <b>Δ < 0</b> retta <b>esterna</b> (nessun punto).",
+      "approfondimento": "Questa è l'idea da cui nascono le derivate: la retta tangente ad una curva in un punto è l'unica con un solo punto in comune \"in modo doppio\".",
+      "spiegazioni_alternative": [
+        "Tre risposte possibili di Δ, tre posizioni possibili della retta: secante, tangente, esterna."
+      ],
+      "esempio_svolto": [
+        "Retta y = 2x − 1 e parabola y = x²",
+        "Uguaglia: x² = 2x − 1, cioè x² − 2x + 1 = 0.",
+        "Δ = 4 − 4 = <b>0</b>.",
+        "La retta è <b>tangente</b> in x = 1, cioè nel punto (1, 1)."
+      ],
+      "prova": {
+        "domanda": "Se il sistema parabola-retta dà Δ < 0, la retta è…",
+        "opzioni": [
+          "esterna",
+          "tangente",
+          "secante",
+          "verticale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nessun punto in comune."
+      },
+      "perche": "Tangente vuol dire \"tocca senza attraversare\": due soluzioni che coincidono, quindi Δ = 0."
+    },
+    {
+      "testo": "La retta <b>tangente</b> a una parabola da un punto: imponi che il sistema abbia <b>Δ = 0</b>. Quella condizione determina il parametro incognito (per esempio la pendenza m).",
+      "spiegazioni_alternative": [
+        "Metti il parametro nella retta, ottieni la quadratica e imponi Δ = 0."
+      ],
+      "esempio_svolto": [
+        "Tangente a y = x² con pendenza 2",
+        "Retta y = 2x + q. Uguaglia: x² − 2x − q = 0.",
+        "Δ = 4 + 4q = 0, quindi <b>q = −1</b>.",
+        "La tangente è <b>y = 2x − 1</b>."
+      ],
+      "perche": "È il metodo \"con il discriminante\" per le tangenti, che vedrai nei problemi di maturità prima ancora di conoscere le derivate."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per trovare i punti comuni di una parabola e una retta…",
+      "opzioni": [
+        "si uguagliano le y",
+        "si sommano le equazioni",
+        "si calcola il vertice",
+        "si disegna soltanto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si uguagliano le y",
+      "spiegazione": "Si ottiene un'equazione di secondo grado in x."
+    },
+    {
+      "domanda": "y = x² e y = x + 2: una delle ascisse comuni è…",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "x² − x − 2 = 0.",
+      "spiegazione": "x = 2 oppure x = −1."
+    },
+    {
+      "domanda": "Δ = 0 nell'equazione risolvente significa retta…",
+      "opzioni": [
+        "tangente",
+        "secante",
+        "esterna",
+        "verticale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tangente",
+      "spiegazione": "Un solo punto comune."
+    },
+    {
+      "domanda": "La retta y = 2x − 1 e la parabola y = x² sono…",
+      "opzioni": [
+        "tangenti",
+        "secanti",
+        "esterne",
+        "parallele"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tangenti",
+      "spiegazione": "Δ = 0."
+    },
+    {
+      "domanda": "Tangente a y = x² con pendenza 2: quanto vale q in y = 2x + q?",
+      "risposta_numerica": -1,
+      "tolleranza": 0.01,
+      "suggerimento": "Δ = 4 + 4q = 0.",
+      "spiegazione": "q = −1."
+    }
+  ]
+}

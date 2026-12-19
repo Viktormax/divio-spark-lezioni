@@ -1,0 +1,165 @@
+{
+  "id": "ci1",
+  "titolo": "Equazione della circonferenza",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una circonferenza è l'insieme dei punti a distanza r da un centro. Con Pitagora quella frase diventa un'equazione: tutto il disegno si riassume in una riga.",
+    "goals": [
+      "Scrivere l'equazione dal centro e dal raggio",
+      "Ricavare centro e raggio dalla forma generale",
+      "Riconoscere quando un'equazione non è una circonferenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La circonferenza di <b>centro C(h; k)</b> e <b>raggio r</b> è l'insieme dei punti P(x; y) con CP = r. Per Pitagora la distanza al quadrato è (x − h)² + (y − k)². Quindi: <b>(x − h)² + (y − k)² = r²</b>. Cambia centro e raggio.",
+      "spiegazioni_alternative": [
+        "Con il centro nell'origine tutto si semplifica: <b>x² + y² = r²</b>."
+      ],
+      "esempio_svolto": [
+        "Centro (2; −1), raggio 3",
+        "(x − 2)² + (y + 1)² = 9.",
+        "Attenzione al segno: y − (−1) = y + 1."
+      ],
+      "prova": {
+        "domanda": "Centro (1; 2) e raggio 3: equazione?",
+        "opzioni": [
+          "(x − 1)² + (y − 2)² = 9",
+          "(x + 1)² + (y + 2)² = 9",
+          "(x − 1)² + (y − 2)² = 3",
+          "(x − 1)² + (y − 2)² = 6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il raggio va elevato al quadrato."
+      },
+      "perche": "Spostarsi di x − h in orizzontale e y − k in verticale forma un triangolo rettangolo con ipotenusa CP.",
+      "interattivo": true
+    },
+    {
+      "testo": "Sviluppando i quadrati si ottiene la <b>forma generale</b> <b>x² + y² + αx + βy + γ = 0</b>, con α = −2h, β = −2k, γ = h² + k² − r². Al contrario: <b>centro (−α/2; −β/2)</b> e <b>r² = α²/4 + β²/4 − γ</b>.",
+      "spiegazioni_alternative": [
+        "Sviluppa (x − h)² + (y − k)² = r² e porta tutto a sinistra: ottieni la forma generale. Per tornare indietro leggi i coefficienti di x e y: il centro è metà di ciascuno con segno cambiato. Esempio: x² + y² − 6x + 4y − 3 = 0 ha centro (3; −2)."
+      ],
+      "esempio_svolto": [
+        "x² + y² − 4x + 2y − 4 = 0",
+        "Centro: (4/2; −2/2) = (2; −1).",
+        "r² = 16/4 + 4/4 + 4 = 4 + 1 + 4 = 9.",
+        "Raggio: <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "x² + y² − 6x + 8y = 0 ha centro…",
+        "opzioni": [
+          "(3; −4)",
+          "(−3; 4)",
+          "(6; −8)",
+          "(3; 4)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(−α/2; −β/2) = (3; −4)."
+      },
+      "perche": "Per tornare indietro si \"completa il quadrato\": è la stessa tecnica usata per le equazioni di secondo grado.",
+      "interattivo": true
+    },
+    {
+      "testo": "Non ogni equazione di quella forma è una circonferenza: serve <b>r² &gt; 0</b>. Se r² = 0 è un solo punto, se r² &lt; 0 non c'è nessun punto. Casi utili: γ = 0 → passa per l'origine; r = |h| → tocca l'asse y; r = |k| → tocca l'asse x.",
+      "spiegazioni_alternative": [
+        "Una equazione della forma x² + y² + αx + βy + γ = 0 non è sempre una circonferenza. Calcola r² = α²/4 + β²/4 − γ: se è positivo è una vera circonferenza, se è zero resta un solo punto, se è negativo non c'è nessun punto reale."
+      ],
+      "esempio_svolto": [
+        "x² + y² + 2x + 6y + 20 = 0",
+        "Centro (−1; −3).",
+        "r² = 1 + 9 − 20 = −10 &lt; 0.",
+        "<b>Nessun punto</b>: non è una circonferenza."
+      ],
+      "prova": {
+        "domanda": "x² + y² + 4x − 2y + 6 = 0: che cos'è?",
+        "opzioni": [
+          "Nessun punto (r² = −1)",
+          "Una circonferenza di raggio 1",
+          "Un punto",
+          "Una circonferenza di raggio 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "r² = 4 + 1 − 6 = −1 < 0."
+      },
+      "perche": "Un raggio al quadrato non può essere negativo: dopo il calcolo di r² controlla sempre il segno."
+    },
+    {
+      "testo": "<b>Quando una circonferenza tocca un asse</b>: con centro (h; k) e raggio r, è tangente all'asse x se r = |k| e all'asse y se r = |h|. Per il suo grafico: la distanza dal centro all'asse è proprio il valore assoluto della coordinata.",
+      "spiegazioni_alternative": [
+        "La distanza dal centro all'asse x è |k|, e all'asse y è |h|. La circonferenza tocca l'asse quando il raggio è proprio quella distanza. Esempio: centro (3; 2) e raggio 2 è tangente all'asse x, perché k = 2."
+      ],
+      "esempio_svolto": [
+        "Circonferenza di centro (3; 2) tangente all'asse x",
+        "r = |k| = 2.",
+        "Equazione: <b>(x − 3)² + (y − 2)² = 4</b>."
+      ],
+      "prova": {
+        "domanda": "Centro (4; −3) e tangente all'asse y: raggio?",
+        "opzioni": [
+          "4",
+          "3",
+          "5",
+          "7"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "r = |h| = 4."
+      },
+      "perche": "La distanza di (h; k) dall'asse x è |k|. Se il raggio la raggiunge esattamente, il cerchio sfiora l'asse.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Centro di (x − 3)² + (y + 2)² = 16",
+      "opzioni": [
+        "(3; −2)",
+        "(−3; 2)",
+        "(3; 2)",
+        "(−3; −2)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(3; −2)",
+      "spiegazione": "y + 2 = y − (−2)."
+    },
+    {
+      "domanda": "Raggio di (x − 3)² + (y + 2)² = 16",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Radice di 16.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "Raggio di x² + y² − 6x + 8y − 11 = 0",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "9 + 16 + 11 = 36.",
+      "spiegazione": "r² = 36, quindi r = 6."
+    },
+    {
+      "domanda": "x² + y² − 4x + 6y + 13 = 0 rappresenta…",
+      "opzioni": [
+        "un solo punto",
+        "una circonferenza di raggio 3",
+        "nessun punto",
+        "una circonferenza di raggio 13"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un solo punto",
+      "spiegazione": "r² = 4 + 9 − 13 = 0."
+    },
+    {
+      "domanda": "Centro nell'origine e raggio 5: equazione?",
+      "opzioni": [
+        "x² + y² = 25",
+        "x² + y² = 5",
+        "x + y = 25",
+        "x² + y² = 10"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x² + y² = 25",
+      "spiegazione": "r² = 25."
+    }
+  ]
+}

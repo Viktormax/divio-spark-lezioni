@@ -1,0 +1,221 @@
+{
+  "id": "fz2",
+  "titolo": "Equilibrio del punto materiale e piano inclinato",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un lampadario è fermo: le forze che agiscono su di lui si annullano. Imparare a scrivere questa condizione, componente per componente, serve per cavi, ponti, scale e per il piano inclinato.",
+    "goals": [
+      "Scrivere la condizione di equilibrio",
+      "Risolvere un sistema di cavi",
+      "Scomporre il peso su un piano inclinato",
+      "Trovare quando un corpo scivola"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un punto materiale è in <b>equilibrio</b> se la <b>somma vettoriale delle forze è nulla</b>: <b>ΣF = 0</b>. In componenti: ΣFₓ = 0 e ΣFᵧ = 0. Equilibrio non vuol dire \"fermo\": anche un corpo che si muove a velocità costante è in equilibrio. Se c'è equilibrio, le forze, messe punta-coda, formano un poligono <b>chiuso</b>.",
+      "spiegazioni_alternative": [
+        "Pensa al tiro alla fune pareggiato: le due squadre tirano, ma la corda non si muove."
+      ],
+      "esempio_svolto": [
+        "Un libro fermo sul tavolo",
+        "Forze: peso (verso il basso, 5 N) e normale (verso l'alto, N)",
+        "ΣFᵧ = N − 5 = 0 → <b>N = 5 N</b>"
+      ],
+      "prova": {
+        "domanda": "ΣF = 0 significa che il corpo è…",
+        "opzioni": [
+          "fermo o in moto rettilineo uniforme",
+          "sempre fermo",
+          "in moto accelerato",
+          "in caduta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Accelerazione nulla."
+      },
+      "perche": "Dal primo principio della dinamica: se la risultante è zero, l'accelerazione è zero. È la stessa cosa che dire che nessuna forza \"vince\"."
+    },
+    {
+      "testo": "<b>Peso appeso a due cavi</b>. Una lampada di massa m è sospesa con due cavi che formano un angolo α con l'orizzontale. Ogni cavo ha tensione T. Equilibrio orizzontale: le componenti orizzontali sono uguali e opposte. Equilibrio verticale: <b>2·T·sinα = m·g</b>, quindi <b>T = m·g/(2·sinα)</b>. Più i cavi sono vicini all'orizzontale (α piccolo), più la tensione cresce, e può diventare enorme. Cambia l'angolo nella simulazione.",
+      "spiegazioni_alternative": [
+        "Controllo: a α = 90° (cavi verticali) T = m·g/2: ogni cavo regge metà peso. Torna.",
+        "Per angoli piccoli la tensione esplode: guardala nella simulazione."
+      ],
+      "esempio_svolto": [
+        "m = 10 kg, α = 30°",
+        "T = 98/(2 · 0,5) = <b>98 N</b>",
+        "Con α = 90°: 98/2 = 49 N."
+      ],
+      "prova": {
+        "domanda": "Se i cavi diventano più orizzontali (α diminuisce), la tensione…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta uguale",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "T = mg/(2 sinα)."
+      },
+      "perche": "Per questo una fune orizzontale tesa con un peso al centro non può mai essere perfettamente orizzontale: servirebbe tensione infinita (sin α = 0). Per questo le funivie e i ponti sospesi sono progettati con cavi molto resistenti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Piano inclinato</b> (senza attrito). Un corpo su un piano inclinato di angolo θ ha il peso P = m·g verticale. Si scompone in due componenti rispetto al piano: <b>parallela al piano P∥ = m·g·sinθ</b> (lo fa scendere) e <b>perpendicolare P⊥ = m·g·cosθ</b> (premuta sul piano, bilanciata dalla normale N). Per tenere fermo il corpo serve una forza di <b>m·g·sinθ</b> verso l'alto lungo il piano. Con θ = 0° P∥ = 0; con θ = 90° P∥ = m·g (caduta libera).",
+      "spiegazioni_alternative": [
+        "Disegna il triangolo: l'angolo tra il peso e la perpendicolare al piano è θ. Quindi il coseno va con la perpendicolare, il seno con la parallela.",
+        "Controlla i casi limite: θ = 0 piano orizzontale → nessuna forza lungo il piano → P∥ = 0 = m·g·sin 0 ✓."
+      ],
+      "esempio_svolto": [
+        "m = 10 kg, θ = 30°",
+        "P∥ = 98 · sin 30° = <b>49 N</b>",
+        "P⊥ = 98 · cos 30° ≈ <b>84,9 N</b> (= N)"
+      ],
+      "prova": {
+        "domanda": "La componente del peso lungo il piano è…",
+        "opzioni": [
+          "m g sinθ",
+          "m g cosθ",
+          "m g tanθ",
+          "m g"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lungo il piano: seno."
+      },
+      "perche": "Il piano \"sostiene\" una parte del peso: più è dolce la salita, meno forza serve per salire. È il motivo per cui si usano rampe e tornanti: si allunga il percorso ma si riduce la forza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Piano inclinato con attrito</b>. Con attrito l'equilibrio è possibile finché <b>m·g·sinθ ≤ μs·m·g·cosθ</b>, cioè <b>tanθ ≤ μs</b>. La massa si semplifica: l'angolo massimo a cui un oggetto resta fermo dipende solo dal coefficiente di attrito. Se θ supera arctan(μs) il corpo scivola con un'accelerazione <b>a = g·(sinθ − μd·cosθ)</b>.",
+      "spiegazioni_alternative": [
+        "Perché la massa si semplifica? Perché sia il peso lungo il piano sia l'attrito sono proporzionali a m: pesante o leggero, scivola allo stesso angolo."
+      ],
+      "esempio_svolto": [
+        "μs = 0,5: da che angolo inizia a scivolare?",
+        "tanθ = 0,5 → θ = arctan 0,5 ≈ <b>26,6°</b>"
+      ],
+      "prova": {
+        "domanda": "L'angolo di inizio scivolamento dipende da…",
+        "opzioni": [
+          "μs soltanto",
+          "la massa",
+          "la massa e μs",
+          "l'area di contatto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tanθ = μs."
+      },
+      "perche": "È un modo semplice per misurare μs: si inclina lentamente un piano finché l'oggetto inizia a muoversi e si legge l'angolo. Poi μs = tanθ."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una scatola è appesa a un cavo verticale, massa 4 kg, g = 10. La tensione (N):",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "T = m·g.",
+      "spiegazione": "40 N."
+    },
+    {
+      "domanda": "m = 20 kg, α = 30° sull'orizzontale, due cavi (g = 10). T per cavo (N):",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "T = mg/(2 sinα).",
+      "spiegazione": "200/(2·0,5) = 200."
+    },
+    {
+      "domanda": "P∥ per m = 10 kg, θ = 30°, g = 10 (N):",
+      "risposta_numerica": 50,
+      "tolleranza": 0.5,
+      "suggerimento": "mg sinθ.",
+      "spiegazione": "100 · ½ = 50."
+    },
+    {
+      "domanda": "Se μs = 1, l'angolo massimo di equilibrio è…",
+      "opzioni": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "45°",
+      "spiegazione": "tanθ = 1."
+    },
+    {
+      "domanda": "Su un piano inclinato la normale vale…",
+      "opzioni": [
+        "m g cosθ",
+        "m g sinθ",
+        "m g",
+        "0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "m g cosθ",
+      "spiegazione": "Bilancia P⊥."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-fz2-a",
+      "type": "problema",
+      "lez": "fz2",
+      "liv": "verifica",
+      "titolo": "Piano inclinato senza attrito",
+      "q": "Una cassa di 10 kg è su un piano inclinato di 30° senza attrito (g = 9,8 N/kg).",
+      "dati": [
+        "m = 10 kg",
+        "α = 30°",
+        "g = 9,8 N/kg"
+      ],
+      "incognite": "forza che la tiene ferma e forza premuta sul piano",
+      "parti": [
+        {
+          "q": "Scrivi la componente del peso parallela al piano in funzione di m, g e α (usa «a» per α).",
+          "kind": "formula",
+          "sol": {
+            "f": "m*g*sin(a)"
+          },
+          "hint": [
+            "Il peso si scompone in una componente lungo il piano e una perpendicolare. Quella parallela usa il seno."
+          ],
+          "svolto": [
+            "F∥ = m · g · sin α."
+          ]
+        },
+        {
+          "q": "Quanto vale la forza parallela?",
+          "sol": {
+            "v": 49,
+            "u": "N",
+            "tolRel": 0.005
+          },
+          "svolto": [
+            "F∥ = 10 · 9,8 · sin 30° = 98 · 0,5 = 49 N."
+          ]
+        },
+        {
+          "q": "Quanto vale la forza perpendicolare al piano? (arrotonda all’unità)",
+          "sol": {
+            "v": 85,
+            "u": "N",
+            "tolRel": 0.006
+          },
+          "hint": [
+            "Usa il coseno."
+          ],
+          "errs": [
+            {
+              "v": 49,
+              "msg": "49 N è la componente parallela. Per la perpendicolare serve il coseno."
+            }
+          ],
+          "svolto": [
+            "F⊥ = 98 · cos 30° ≈ 98 · 0,866 ≈ 85 N."
+          ]
+        }
+      ]
+    }
+  ]
+}

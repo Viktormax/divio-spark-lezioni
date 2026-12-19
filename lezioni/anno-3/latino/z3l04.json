@@ -1,0 +1,386 @@
+{
+  "id": "z3l04",
+  "titolo": "Le proposizioni finali",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Perché un generale fa costruire un ponte? La risposta è una proposizione finale.",
+    "goals": [
+      "Riconoscere ut e ne finali",
+      "Riconoscere la relativa finale (qui + congiuntivo)",
+      "Tradurre con «affinché» e «per» + infinito",
+      "Applicare la consecutio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una proposizione <b>finale</b> dice lo <b>scopo</b> dell'azione. In latino si costruisce con <b>ut</b> + congiuntivo (positiva) e <b>ne</b> + congiuntivo (negativa). <i>Caesar pontem facit ut exercitum traducat</i>: «Cesare costruisce un ponte per far passare l'esercito». Si traduce con «per» + infinito quando il soggetto è lo stesso, oppure con «affinché» + congiuntivo quando cambia: <i>Pontem facit ut hostes transeant</i>, «affinché i nemici passino». Prova ad assegnare le etichette alle due proposizioni.",
+      "spiegazioni_alternative": [
+        "Finale = ut / ne + congiuntivo.",
+        "Traduzione: «per» + infinito o «affinché» + congiuntivo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la finale",
+        "Cerca ut + congiuntivo: ut traducat.",
+        "Chiedi: perché costruisce un ponte?",
+        "Risposta: per far passare l'esercito, è uno scopo."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene una finale?",
+        "opzioni": [
+          "Venit cum videt.",
+          "Venit ut videat.",
+          "Venit et videt.",
+          "Venit quod videt."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Ut + congiuntivo (videat) esprime lo scopo: «viene per vedere». Le altre hanno l'indicativo e altri valori."
+      },
+      "perche": "La domanda che aiuta: «Perché lo fa?». Se la risposta è uno scopo, è una finale. Il verbo va al congiuntivo perché lo scopo non è ancora un fatto.",
+      "interattivo": true
+    },
+    {
+      "testo": "La finale <b>negativa</b> si fa con <b>ne</b>, non con <i>ut non</i>: <i>Portas claudit ne hostes intrent</i>, «Chiude le porte perché i nemici non entrino». Dopo <i>ne</i> si usano <i>quis, ullus, umquam, usquam</i> e non <i>aliquis, nemo, numquam</i>: <i>ne quis</i> «affinché nessuno», <i>ne ullus</i> «affinché alcun», <i>ne umquam</i> «affinché mai». <i>Tacet ne quis audiat</i>: «Tace perché nessuno senta». Per aggiungere una seconda finale negativa si usa <i>neve</i> o <i>neu</i>.",
+      "spiegazioni_alternative": [
+        "Finale negativa = ne + congiuntivo.",
+        "Dopo ne: quis, ullus, umquam."
+      ],
+      "esempio_svolto": [
+        "Negare lo scopo",
+        "Portas claudit ne hostes intrent.",
+        "Ne + intrent: «perché non entrino».",
+        "Soggetto nuovo: hostes, quindi «affinché»."
+      ],
+      "prova": {
+        "domanda": "«Tacet ne quis audiat» significa:",
+        "opzioni": [
+          "Tace perché nessuno senta",
+          "Tace perché qualcuno senta",
+          "Non tace perché nessuno senta",
+          "Tace e nessuno sente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ne quis dice «affinché nessuno»: lo scopo è che nessuno senta."
+      },
+      "perche": "La traduzione italiana di ne è «perché non», «affinché non», «per non» + infinito. Non è mai «che non» seguito da indicativo."
+    },
+    {
+      "testo": "La finale ha <b>solo due tempi</b> del congiuntivo, perché lo scopo viene <b>dopo</b> l'azione della reggente. Se la reggente è un tempo principale (presente, futuro) si usa il <b>presente</b>: <i>Venio ut videam</i>. Se la reggente è un tempo storico (imperfetto, perfetto storico, piuccheperfetto) si usa l'<b>imperfetto</b>: <i>Veni ut viderem</i>, «Venni per vedere». Non esistono finali al perfetto o al piuccheperfetto. Muovi il kit: scegli la reggente e guarda il tempo.",
+      "spiegazioni_alternative": [
+        "Reggente principale → presente; storica → imperfetto.",
+        "Niente perfetto o piuccheperfetto nelle finali."
+      ],
+      "esempio_svolto": [
+        "Scegliere il tempo",
+        "Reggente venio (presente): principale.",
+        "Finale: ut videam (presente).",
+        "Reggente veni (storico): ut viderem (imperfetto)."
+      ],
+      "prova": {
+        "domanda": "Dopo «Veniebat» quale congiuntivo ha la finale?",
+        "opzioni": [
+          "Perfetto: ut viderit",
+          "Piuccheperfetto: ut vidisset",
+          "Presente: ut videat",
+          "Imperfetto: ut videret"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Veniebat è un tempo storico: la finale ha l'imperfetto congiuntivo."
+      },
+      "perche": "Questa è la prima applicazione della <i>consecutio temporum</i>: il tempo del congiuntivo non dipende dal significato ma dal tempo della reggente. La regola completa è nel modulo successivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>relativa finale</b> è una relativa con il congiuntivo che esprime scopo: <i>qui, quae, quod</i> + congiuntivo equivale a <i>ut is</i>. Si trova dopo verbi di invio, scelta, ricerca, presenza: <i>Legatos misit qui pacem peterent</i>, «Mandò ambasciatori a chiedere la pace». Con un comparativo si usa <b>quo</b> al posto di ut: <i>Tacet quo facilius audiat</i>, «Tace per sentire più facilmente». Altri modi di esprimere lo scopo (gerundio e gerundivo con <i>ad</i> o <i>causa</i>, il supino in -um) si studiano al 4° anno.",
+      "spiegazioni_alternative": [
+        "Qui + congiuntivo dopo verbi di invio = finale.",
+        "Quo + comparativo = finale."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la relativa finale",
+        "Legatos misit: verbo di invio.",
+        "Qui peterent: qui + imperfetto congiuntivo.",
+        "Significa «a chiedere»."
+      ],
+      "prova": {
+        "domanda": "Che cos'è «qui pacem peterent» in «Legatos misit qui pacem peterent»?",
+        "opzioni": [
+          "Una relativa finale: «a chiedere la pace»",
+          "Una relativa propria: «che chiedevano la pace»",
+          "Una consecutiva: «tali da chiedere la pace»",
+          "Una causale: «perché chiedevano la pace»"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il congiuntivo dopo un verbo di invio dà alla relativa il valore di scopo."
+      },
+      "perche": "Per riconoscerla: il pronome relativo c'è, ma non descrive un nome. Dice a che cosa serve l'invio o la scelta: «a chiedere», «per cercare».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Un passo di Cesare.</b> Gli Elvezi vogliono attraversare la provincia romana (BG I,7). Cesare scrive (passo abbreviato): <i>Legatos ad eum mittunt, qui dicerent sibi esse in animo sine ullo maleficio iter per provinciam facere.</i> Cioè: «Mandano da lui ambasciatori a dire che hanno intenzione di passare per la provincia senza fare alcun danno». La relativa <i>qui dicerent</i> è una <b>relativa finale</b>: i legati sono mandati «a dire». Il verbo <i>mittunt</i> è un presente storico: nella consecutio si comporta da tempo storico, perciò <i>dicerent</i> è all'imperfetto. Dentro la relativa c'è un'infinitiva (<i>sibi esse in animo</i>).",
+      "spiegazioni_alternative": [
+        "Presente storico: consecutio storica (imperfetto).",
+        "Qui dicerent = «a dire»."
+      ],
+      "esempio_svolto": [
+        "Leggere Cesare",
+        "Verbo di invio: mittunt.",
+        "Relativa con congiuntivo: qui dicerent, scopo.",
+        "Imperfetto perché mittunt è un presente storico."
+      ],
+      "prova": {
+        "domanda": "Perché «dicerent» è all'imperfetto?",
+        "opzioni": [
+          "Perché la relativa è sempre all'imperfetto",
+          "Perché indica un fatto anteriore",
+          "Il presente storico vale come tempo storico",
+          "Perché mittunt è un futuro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il presente storico racconta il passato: la consecutio lo tratta come un tempo storico."
+      },
+      "perche": "Il testo è abbreviato rispetto all'originale: nell'originale dopo <i>legatos</i> compare anche <i>nobilissimos civitatis</i>.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si traduce «Portas claudit ne hostes intrent»?",
+      "opzioni": [
+        "Chiude le porte affinché i nemici entrino",
+        "Chiude le porte perché i nemici non entrino",
+        "Chiude le porte tanto che i nemici non entrano",
+        "Chiude le porte, ma i nemici non entrano"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Chiude le porte perché i nemici non entrino",
+      "spiegazione": "Ne + congiuntivo è una finale negativa: «perché non»."
+    },
+    {
+      "domanda": "Che tempo ha la finale in «Veni ut viderem»?",
+      "opzioni": [
+        "Presente congiuntivo, dopo una reggente storica",
+        "Piuccheperfetto, per l'anteriorità",
+        "Imperfetto congiuntivo, dopo una reggente storica",
+        "Perfetto congiuntivo, dopo un perfetto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Imperfetto congiuntivo, dopo una reggente storica",
+      "spiegazione": "Veni è un perfetto storico: la finale va all'imperfetto. Presente e perfetto sarebbero sbagliati."
+    },
+    {
+      "domanda": "Quale frase contiene una relativa finale?",
+      "opzioni": [
+        "Legatos misit qui pacem peterent.",
+        "Vir qui pacem petit venit.",
+        "Pacem petit ut vivat.",
+        "Nemo est qui pacem petat."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Legatos misit qui pacem peterent.",
+      "spiegazione": "Qui + congiuntivo dopo un verbo di invio è finale. La seconda ha ut, la terza è una relativa consecutiva."
+    },
+    {
+      "domanda": "Che cosa vuol dire «ne quis»?",
+      "opzioni": [
+        "affinché nessuno",
+        "perché chi",
+        "affinché qualcuno",
+        "né chi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "affinché nessuno",
+      "spiegazione": "Dopo ne si usa quis: ne quis equivale a «affinché nessuno»."
+    },
+    {
+      "domanda": "In «Tacet quo facilius audiat» quo è:",
+      "opzioni": [
+        "un relativo: «di cui»",
+        "un interrogativo: «dove»",
+        "un finale con il comparativo",
+        "un consecutivo: «così tanto»"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un finale con il comparativo",
+      "spiegazione": "Quo + comparativo sostituisce ut nelle finali: «per sentire più facilmente»."
+    },
+    {
+      "domanda": "Quale traduzione rende bene «Roma muros aedificat ut urbem defendat»?",
+      "opzioni": [
+        "Roma costruisce mura tanto che difende la città",
+        "Roma costruisce mura e difende la città",
+        "Roma costruisce mura per difendere la città",
+        "Roma costruisce mura che la città difende"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Roma costruisce mura per difendere la città",
+      "spiegazione": "Stesso soggetto: «per + infinito». Le altre traduzioni cambiano il valore della proposizione."
+    },
+    {
+      "domanda": "Quanti tempi del congiuntivo può avere una proposizione finale?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Presente e imperfetto.",
+      "spiegazione": "Una finale ha solo il presente (dopo tempo principale) o l'imperfetto (dopo tempo storico)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l04-a",
+      "type": "completa",
+      "lez": "z3l04",
+      "liv": "base",
+      "titolo": "Traduci le finali",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Venit ut videat.</i> «Viene {{r:per vedere|per guardare|affinché veda|perché veda}}.»",
+        "<i>Portas claudit ne hostes intrent.</i> «Chiude le porte {{r:perché i nemici non entrino|affinché i nemici non entrino|perché non entrino i nemici}}.»",
+        "<i>Veni ut viderem.</i> «Venni {{r:per vedere|per guardare|affinché vedessi|perché vedessi}}.»",
+        "<i>Ut videat</i> è una proposizione {{s:*finale|consecutiva|volitiva}}.",
+        "Dopo un tempo storico la finale ha il congiuntivo {{s:presente|*imperfetto|perfetto}}."
+      ],
+      "hint": [
+        "Ut + congiuntivo dice lo scopo.",
+        "Stesso soggetto: «per» + infinito.",
+        "Il tempo storico chiede l'imperfetto."
+      ],
+      "svolto": [
+        "Venit ut videat: scopo, «per vedere».",
+        "Ne + congiuntivo: scopo negativo.",
+        "Veni è un perfetto storico: viderem.",
+        "Ut + congiuntivo = finale.",
+        "Tempo storico → imperfetto."
+      ]
+    },
+    {
+      "id": "esla3-z3l04-b",
+      "type": "problema",
+      "lez": "z3l04",
+      "liv": "medio",
+      "titolo": "Relativa finale",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Legatos misit qui pacem peterent.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Qui pacem peterent» è:",
+          "o": [
+            "una relativa propria",
+            "una causale con quod",
+            "una relativa finale",
+            "una consecutiva con ut"
+          ],
+          "a": 2,
+          "svolto": [
+            "Dopo un verbo di invio, qui + congiuntivo indica lo scopo."
+          ],
+          "hint": [
+            "Che verbo regge la relativa?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Peterent» è:",
+          "o": [
+            "perfetto indicativo di peto, 3ª plurale",
+            "imperfetto congiuntivo di peto, 3ª plurale",
+            "imperfetto indicativo di peto, 3ª plurale",
+            "presente congiuntivo di peto, 3ª plurale"
+          ],
+          "a": 1,
+          "svolto": [
+            "Petere + nt dà peterent: segno -re-."
+          ],
+          "hint": [
+            "Il tempo storico chiede l'imperfetto."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Mandò ambasciatori tanto da chiedere la pace",
+            "Mandò ambasciatori che chiedevano la pace",
+            "Mandò ambasciatori a chiedere la pace",
+            "Mandò ambasciatori e chiese la pace"
+          ],
+          "a": 2,
+          "svolto": [
+            "Qui + congiuntivo finale = «a» + infinito."
+          ],
+          "hint": [
+            "Lo scopo dell'invio."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l04-c",
+      "type": "problema",
+      "lez": "z3l04",
+      "liv": "verifica",
+      "titolo": "Una finale negativa",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Tacet ne quis audiat.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Ne quis» significa:",
+          "o": [
+            "affinché nessuno",
+            "perché chi",
+            "affinché qualcuno",
+            "né chi"
+          ],
+          "a": 0,
+          "svolto": [
+            "Dopo ne si usa quis; ne quis = «che nessuno»."
+          ],
+          "hint": [
+            "Ricorda ne quis, ne umquam."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La proposizione «ne quis audiat» è:",
+          "o": [
+            "una completiva di timore",
+            "una finale negativa",
+            "una volitiva",
+            "una consecutiva negativa"
+          ],
+          "a": 1,
+          "svolto": [
+            "Ne + congiuntivo senza verbi di volontà o di paura: scopo negato."
+          ],
+          "hint": [
+            "Tace per quale scopo?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Non tace perché nessuno senta",
+            "Tace perché qualcuno senta",
+            "Tace perché nessuno senta",
+            "Tace tanto che nessuno sente"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ne quis audiat = «perché nessuno senta»."
+          ],
+          "hint": [
+            "Tacere ha uno scopo."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "lv3",
+  "titolo": "Conservazione dell'energia meccanica",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Sulle montagne russe senza motore il carrello supera la collina più alta solo se ha energia sufficiente. Se si trascura l'attrito, basta un'equazione sola: energia all'inizio = energia alla fine.",
+    "goals": [
+      "Enunciare la conservazione dell'energia meccanica",
+      "Risolvere problemi di discesa e pendolo",
+      "Gestire il caso con attrito",
+      "Calcolare velocità senza conoscere il percorso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Conservazione dell'energia meccanica</b>: se agiscono solo forze conservative (o le altre non compiono lavoro), <b>E = Eₖ + U = costante</b>. Ogni perdita di energia potenziale diventa energia cinetica, e viceversa. Il vantaggio: <b>non serve conoscere la traiettoria</b>, solo stato iniziale e finale. Cadendo da h: <b>½mv² = mgh → v = √(2gh)</b>, indipendente da m e dalla forma del percorso.",
+      "spiegazioni_alternative": [
+        "Metodo: scrivi E = ½mv² + mgh nel punto A e nel punto B, uguagliale, e risolvi per ciò che non sai.",
+        "Su qualunque scivolo liscio, a parità di dislivello, la velocità finale è la stessa."
+      ],
+      "esempio_svolto": [
+        "Sasso lasciato cadere da 20 m (g = 10)",
+        "v = √(2·10·20) = <b>20 m/s</b>",
+        "(lo stesso risultato dell'esempio con v² = 2gh)"
+      ],
+      "prova": {
+        "domanda": "Una discesa liscia di dislivello h dà velocità finale…",
+        "opzioni": [
+          "√(2gh) qualunque sia la forma",
+          "dipende dalla forma",
+          "dipende dalla massa",
+          "g·h"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si conserva l'energia."
+      },
+      "perche": "Segue da W_tot = ΔEₖ e W_conservative = −ΔU: ΔEₖ = −ΔU → Eₖ + U costante. È come un conto in banca con due conti (cinetica e potenziale): i soldi passano da uno all'altro, il totale resta."
+    },
+    {
+      "testo": "<b>Pendolo e montagne russe</b>. Un pendolo lasciato da un'altezza h sopra il punto più basso: nel punto più basso v = √(2gh), cioè tutta l'energia è cinetica; al massimo spostamento è tutta potenziale (v = 0). Sulle montagne russe: la prima collina dev'essere la più alta, perché con l'attrito l'energia meccanica diminuisce. Per fare il giro della morte di raggio R servono in cima almeno v = √(g·R) (la sola gravità fornisce la forza centripeta).",
+      "spiegazioni_alternative": [
+        "In cima al giro: peso e normale puntano verso il centro. Nel caso limite N = 0 e solo il peso fa da forza centripeta."
+      ],
+      "esempio_svolto": [
+        "Giro della morte con R = 5 m. Velocità minima in cima (g = 10)",
+        "v = √(10·5) = <b>7,1 m/s</b>",
+        "Da che altezza (rispetto al fondo) deve partire un carrello su pista liscia? Energia: mg·h = mg·2R + ½mv² → h = 2R + R/2 = <b>12,5 m</b>."
+      ],
+      "prova": {
+        "domanda": "Nel punto più basso del pendolo, l'energia cinetica è…",
+        "opzioni": [
+          "massima",
+          "minima",
+          "nulla",
+          "uguale a quella potenziale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "U minima."
+      },
+      "perche": "In cima al giro della morte la normale può annullarsi: se v è minore, il carrello si stacca dalla pista. La velocità minima viene dal secondo principio: m·g = m·v²/R."
+    },
+    {
+      "testo": "<b>Con attrito</b>. L'energia meccanica diminuisce di una quantità pari al lavoro dell'attrito: <b>E_fin = E_in − f·s</b> (f = forza d'attrito, s = percorso). Esempio: scivolo di altezza h, la velocità finale si ottiene da ½mv² = mgh − f·s. L'energia \"persa\" è energia termica: la somma si conserva. Questo è il primo principio della termodinamica ante litteram.",
+      "spiegazioni_alternative": [
+        "Energia meccanica finale = iniziale − lavoro dell'attrito (in modulo). L'attrito dipende dal percorso, quindi serve la lunghezza del percorso."
+      ],
+      "esempio_svolto": [
+        "Scivolo di 5 m (dislivello 3 m), m = 2 kg, attrito 4 N (g = 10)",
+        "mgh = 60 J; attrito: 4·5 = 20 J",
+        "½mv² = 40 → v² = 40 → <b>v ≈ 6,3 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Con attrito, l'energia meccanica…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "si conserva",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Diventa energia termica."
+      },
+      "perche": "Per sapere quanto calore si è generato basta fare la differenza tra energia meccanica iniziale e finale. Niente processi misteriosi: tutta l'energia è contabilizzata."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Caduta da 5 m (g = 10): velocità a terra (m/s)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "√(2gh).",
+      "spiegazione": "√100."
+    },
+    {
+      "domanda": "Scivolo liscio h = 1,8 m: velocità finale (g=10) (m/s)",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "√(36).",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Pendolo: dal punto alto h = 0,2 m, v nel punto più basso (g = 10) (m/s)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "√(2·10·0,2).",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Velocità minima in cima a un giro di raggio 10 m (g = 10) (m/s)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "√(gR).",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "Scivolo con attrito: la velocità finale rispetto al caso liscio è…",
+      "opzioni": [
+        "minore",
+        "maggiore",
+        "uguale",
+        "nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore",
+      "spiegazione": "Energia dissipata."
+    }
+  ]
+}

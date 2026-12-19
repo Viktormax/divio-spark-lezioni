@@ -1,0 +1,364 @@
+{
+  "id": "Z2sc17",
+  "titolo": "Misurare un ecosistema: campionamento, cattura-ricattura, diversità",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Non puoi contare ogni pianta di un prato né ogni pesce di uno stagno. Eppure i biologi dicono: «In questo stagno vivono circa 500 carpe». Come lo sanno? Con tecniche di campionamento e un po' di proporzioni.",
+    "goals": [
+      "Stimare una densità con quadrati e transetti",
+      "Calcolare una popolazione con cattura-ricattura",
+      "Calcolare un indice di diversità",
+      "Interpretare bioindicatori e ossigeno disciolto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Campionamento</b>. Si misura una parte e si estende al tutto. Con i <b>quadrati</b> (aree quadrate, per esempio 0,25 m²) si contano le piante e si calcola la <b>densità</b> = individui ÷ area. Quattro quadrati da 0,25 m² (area totale 1 m²) con 36 piante: 36 piante/m². Per un prato di 500 m²: stima 36 × 500 = 18 000 piante. Il <b>transetto</b> è una linea che attraversa un ambiente (per esempio dalla riva all'interno): si registrano le specie a intervalli e si vede come cambia la comunità. Il campione deve essere <b>casuale</b>, altrimenti la stima sbaglia.",
+      "spiegazioni_alternative": [
+        "Densità = individui ÷ area. Poi si moltiplica per l'area totale.",
+        "Campione casuale e abbastanza grande."
+      ],
+      "esempio_svolto": [
+        "Un quadrato da 0,5 m² con 12 piante: densità 24 piante/m².",
+        "In 2000 m²: 48 000 piante circa."
+      ],
+      "prova": {
+        "domanda": "In 5 quadrati da 0,2 m² ciascuno (area totale 1 m²) si contano 45 piante. Qual è la densità?",
+        "opzioni": [
+          "9 piante/m²",
+          "225 piante/m²",
+          "45 piante/m²",
+          "4,5 piante/m²"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'area totale è 5 × 0,2 = 1 m²: 45 ÷ 1 = 45."
+      },
+      "perche": "Più quadrati si fanno, più la media è stabile: il caso conta meno. Per questo si ripete il campionamento e si calcola la media."
+    },
+    {
+      "testo": "<b>Cattura-ricattura</b> (metodo di Lincoln-Petersen) per gli animali mobili. Si catturano <b>M</b> animali, si marcano e si liberano. Dopo un po' si catturano <b>C</b> animali: di questi <b>R</b> sono marcati. La proporzione dei marcati nel secondo campione deve essere uguale a quella nella popolazione: R ÷ C = M ÷ N. Quindi <b>N = M · C ÷ R</b>. Esempio: M = 100, C = 60, R = 12: N = 100 · 60 ÷ 12 = <b>500</b>. Con M = 50, C = 40, R = 10: N = 200.",
+      "spiegazioni_alternative": [
+        "N = M·C ÷ R.",
+        "Pochi marcati nel secondo campione: popolazione grande."
+      ],
+      "esempio_svolto": [
+        "Marchi 30 pesci; ne catturi 50 e 5 sono marcati. N = 30·50 ÷ 5 = 300.",
+        "Se i marcati fossero 10: N = 150."
+      ],
+      "prova": {
+        "domanda": "Ne marchi 40; nel secondo campione di 30 animali ce ne sono 6 marcati. Quanti sono, circa, nella popolazione?",
+        "opzioni": [
+          "200",
+          "7",
+          "240",
+          "72"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "N = 40 · 30 ÷ 6 = 200."
+      },
+      "perche": "Condizioni: popolazione chiusa (senza nascite, morti, migrazioni), marchio che non si perde, animali marcati e non marcati con stessa probabilità di cattura. Se i marcati evitano le trappole, N risulta sovrastimata."
+    },
+    {
+      "testo": "<b>Diversità</b>. Due comunità con 4 specie ciascuna possono essere molto diverse. Comunità A: 25, 25, 25, 25 individui. Comunità B: 85, 5, 5, 5. La <b>ricchezza</b> (S = numero di specie) è uguale. La <b>equitabilità</b> (come sono distribuiti gli individui) no. L'<b>indice di Simpson</b>: <b>D = 1 − Σ pᵢ²</b>, dove pᵢ è la proporzione della specie i. A: 1 − 4 × (0,25)² = <b>0,75</b>. B: 1 − (0,85² + 3 × 0,05²) = 1 − 0,73 = <b>0,27</b>. Più D è alto, più la comunità è diversa. L'indice di <b>Shannon</b> (H′ = −Σ pᵢ ln pᵢ) dà 1,39 per A e 0,59 per B.",
+      "spiegazioni_alternative": [
+        "D = 1 − Σp². Valori da 0 (una sola specie) verso 1.",
+        "Ricchezza = quante specie. Equitabilità = quanto sono equilibrate."
+      ],
+      "esempio_svolto": [
+        "Tre specie con 50, 30, 20: p = 0,5; 0,3; 0,2.",
+        "D = 1 − (0,25 + 0,09 + 0,04) = 0,62."
+      ],
+      "prova": {
+        "domanda": "Due comunità hanno lo stesso numero di specie. Quale ha D più alto?",
+        "opzioni": [
+          "quella dominata da una sola specie molto numerosa",
+          "quella con più individui in totale",
+          "sono sempre uguali, a parità di specie",
+          "quella con individui distribuiti in modo equilibrato"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "A parità di S, più equilibrio significa D più alto."
+      },
+      "perche": "Un ambiente dominato da una sola specie è fragile: se quella specie sparisce, il sistema perde quasi tutto. Per questo la diversità è importante, non solo il numero di specie."
+    },
+    {
+      "testo": "<b>Bioindicatori</b>: organismi che, per la loro presenza o assenza, dicono la qualità dell'ambiente. Nei fiumi: i <b>macroinvertebrati</b>. Larve di plecotteri e di efemerotteri vivono solo in acqua pulita e ben ossigenata; i chironomidi rossi e gli oligocheti (vermi) tollerano acque povere di ossigeno. L'Italia usa indici basati sui macroinvertebrati per classificare i fiumi (secondo la direttiva europea sulle acque). Per l'aria: i <b>licheni</b>, sensibili all'inquinamento. <b>Ossigeno disciolto</b>: l'acqua dolce a 1 atm ne contiene al massimo circa 11,3 mg/L a 10 °C, 9,1 mg/L a 20 °C, 7,6 mg/L a 30 °C: <b>più è calda, meno ossigeno</b>. Saturazione = misurato ÷ massimo × 100: con 4,5 mg/L a 20 °C: 49%.",
+      "spiegazioni_alternative": [
+        "Plecotteri, efemerotteri: acqua pulita. Oligocheti, chironomidi: acqua inquinata.",
+        "Acqua calda = meno ossigeno."
+      ],
+      "esempio_svolto": [
+        "Saturazione: 6,0 ÷ 9,1 = 66% (a 20 °C).",
+        "Se la temperatura sale a 30 °C il massimo scende: lo stesso valore di 6,0 mg/L vale 79%."
+      ],
+      "prova": {
+        "domanda": "Un tratto di fiume ospita solo vermi tolleranti e larve di chironomidi. Che cosa suggerisce?",
+        "opzioni": [
+          "acqua molto pulita e ben ossigenata",
+          "acqua povera di ossigeno e inquinata",
+          "acqua fredda e veloce",
+          "acqua povera di nutrienti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli animali sensibili mancano: è un segnale di qualità bassa."
+      },
+      "perche": "Per questo i fiumi con poche piante d'ombra e acqua calda sono più a rischio di morie di pesci: la temperatura riduce l'ossigeno e allo stesso tempo aumenta la richiesta di ossigeno degli animali."
+    },
+    {
+      "testo": "<b>Come non sbagliare</b>. 1) <b>Campione non casuale</b>: contare solo vicino al sentiero (dove le piante sono calpestate) non rappresenta il prato. 2) <b>Un solo campione</b>: non dice quanto varia il dato. 3) <b>Misure non confrontabili</b>: stesso metodo, stesso sforzo, stessa stagione. 4) <b>Confondere correlazione e causa</b>: se dove c'è più acqua ci sono più rane, non è detto che l'acqua sia l'unica causa. 5) <b>Troppe cifre</b>: una stima da campione non ha 6 cifre esatte. Meglio «circa 500 individui, fra 400 e 600».",
+      "spiegazioni_alternative": [
+        "Casuale, ripetuto, confrontabile.",
+        "Scrivi l'intervallo, non solo il numero."
+      ],
+      "esempio_svolto": [
+        "Contare le rane solo di notte vicino alla riva sovrastima rispetto a tutto lo stagno.",
+        "Meglio più punti, distribuiti a caso."
+      ],
+      "prova": {
+        "domanda": "Perché il campione deve essere casuale?",
+        "opzioni": [
+          "per non favorire una parte dell'ambiente",
+          "per riuscire a contare più in fretta",
+          "per avere più individui da contare",
+          "per ridurre il numero di specie"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un campione non casuale può dare una stima sbagliata e non rappresentativa."
+      },
+      "perche": "Scrivere l'incertezza non è debolezza: è il modo di dire quanto fidarsi di un dato. È anche la base di un buon confronto fra due anni di monitoraggio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In 4 quadrati da 0,25 m² si contano in tutto 28 piante. Qual è la densità? (piante/m²)",
+      "risposta_numerica": 28,
+      "tolleranza": 0.5,
+      "suggerimento": "Area totale: 4 × 0,25.",
+      "spiegazione": "28 ÷ 1 = 28 piante/m²."
+    },
+    {
+      "domanda": "Con la densità di 28 piante/m², quante piante in un prato di 300 m²?",
+      "risposta_numerica": 8400,
+      "tolleranza": 10,
+      "suggerimento": "Moltiplica per l'area.",
+      "spiegazione": "28 · 300 = 8400."
+    },
+    {
+      "domanda": "Ne marchi 80; nel secondo campione di 50 ce ne sono 10 marcati. Stima N con N = M·C ÷ R.",
+      "risposta_numerica": 400,
+      "tolleranza": 5,
+      "suggerimento": "80 · 50 ÷ 10.",
+      "spiegazione": "4000 ÷ 10 = 400."
+    },
+    {
+      "domanda": "Una condizione del metodo cattura-ricattura è…",
+      "opzioni": [
+        "animali che evitano sempre le trappole",
+        "marchi che si cancellano col tempo",
+        "popolazione chiusa durante il periodo di studio",
+        "catture solo di individui maschi"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "popolazione chiusa durante il periodo di studio",
+      "spiegazione": "Nascite, morti e migrazioni falsano la stima."
+    },
+    {
+      "domanda": "Comunità con 3 specie: 50, 30, 20 individui. Calcola l'indice di Simpson D = 1 − Σp². (due decimali)",
+      "risposta_numerica": 0.62,
+      "tolleranza": 0.01,
+      "suggerimento": "p = 0,5; 0,3; 0,2.",
+      "spiegazione": "D = 1 − (0,25 + 0,09 + 0,04) = 0,62."
+    },
+    {
+      "domanda": "Quale organismo è indicatore di acqua pulita e ben ossigenata?",
+      "opzioni": [
+        "oligochete",
+        "larva di plecottero",
+        "chironomide rosso",
+        "un batterio filamentoso in massa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "larva di plecottero",
+      "spiegazione": "I plecotteri sono molto sensibili all'inquinamento e alla carenza di ossigeno."
+    },
+    {
+      "domanda": "A 20 °C l'acqua ha al massimo 9,1 mg/L di ossigeno. Con 4,5 mg/L quale saturazione? (%)",
+      "risposta_numerica": 49.5,
+      "tolleranza": 1,
+      "suggerimento": "4,5 ÷ 9,1 × 100.",
+      "spiegazione": "4,5 ÷ 9,1 = 0,495, cioè circa 49%."
+    },
+    {
+      "domanda": "Perché in estate l'ossigeno disciolto in un fiume può scendere?",
+      "opzioni": [
+        "le piante ne producono meno di notte",
+        "la pressione sale",
+        "l'acqua è meno salata",
+        "l'acqua calda ne contiene meno"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "l'acqua calda ne contiene meno",
+      "spiegazione": "La solubilità dei gas diminuisce con la temperatura."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-17a",
+      "type": "problema",
+      "lez": "Z2sc17",
+      "liv": "base",
+      "titolo": "Contare le piante di un prato",
+      "q": "Si usano 6 quadrati da 0,25 m². In totale si contano 42 piante.",
+      "dati": [
+        "6 quadrati da 0,25 m²",
+        "42 piante"
+      ],
+      "parti": [
+        {
+          "q": "Area totale campionata (m²).",
+          "sol": {
+            "v": 1.5,
+            "tol": 0.01
+          },
+          "hint": [
+            "6 · 0,25."
+          ],
+          "svolto": [
+            "1,5 m²."
+          ]
+        },
+        {
+          "q": "Densità (piante/m²).",
+          "sol": {
+            "v": 28,
+            "tol": 0.2
+          },
+          "hint": [
+            "42 ÷ 1,5."
+          ],
+          "svolto": [
+            "28 piante/m²."
+          ]
+        },
+        {
+          "q": "Stima per un prato di 2000 m².",
+          "sol": {
+            "v": 56000,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "28 · 2000."
+          ],
+          "svolto": [
+            "56 000 piante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-17b",
+      "type": "problema",
+      "lez": "Z2sc17",
+      "liv": "medio",
+      "titolo": "Quanti pesci nello stagno",
+      "q": "Si marcano 60 pesci. Dopo una settimana si catturano 45 pesci, di cui 9 marcati.",
+      "dati": [
+        "M = 60",
+        "C = 45",
+        "R = 9",
+        "N = M·C ÷ R"
+      ],
+      "parti": [
+        {
+          "q": "Stima della popolazione N.",
+          "sol": {
+            "v": 300,
+            "tol": 3
+          },
+          "hint": [
+            "60 · 45 ÷ 9."
+          ],
+          "svolto": [
+            "2700 ÷ 9 = 300."
+          ]
+        },
+        {
+          "q": "Se i marcati nel secondo campione fossero 15, quanto sarebbe N?",
+          "sol": {
+            "v": 180,
+            "tol": 2
+          },
+          "hint": [
+            "60 · 45 ÷ 15."
+          ],
+          "svolto": [
+            "2700 ÷ 15 = 180."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se i pesci marcati evitano le reti, la stima è…",
+          "o": [
+            "troppo alta",
+            "troppo bassa",
+            "corretta",
+            "non cambia"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-17c",
+      "type": "problema",
+      "lez": "Z2sc17",
+      "liv": "verifica",
+      "titolo": "Quale comunità è più diversa",
+      "q": "Due comunità con 4 specie. C: 40, 30, 20, 10 individui. D: 70, 10, 10, 10 individui. Indice di Simpson D = 1 − Σp².",
+      "dati": [
+        "C: 40, 30, 20, 10",
+        "D: 70, 10, 10, 10"
+      ],
+      "parti": [
+        {
+          "q": "Indice di Simpson della comunità C (due decimali).",
+          "sol": {
+            "v": 0.7,
+            "tol": 0.01
+          },
+          "hint": [
+            "p = 0,4; 0,3; 0,2; 0,1."
+          ],
+          "svolto": [
+            "1 − (0,16 + 0,09 + 0,04 + 0,01) = 0,70."
+          ]
+        },
+        {
+          "q": "Indice di Simpson della comunità D (due decimali).",
+          "sol": {
+            "v": 0.48,
+            "tol": 0.01
+          },
+          "hint": [
+            "p = 0,7; 0,1; 0,1; 0,1."
+          ],
+          "svolto": [
+            "1 − (0,49 + 0,01 + 0,01 + 0,01) = 0,48."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale comunità è più diversa?",
+          "o": [
+            "la D, perché ha una specie molto abbondante",
+            "la C, perché gli individui sono più equilibrati",
+            "sono uguali: hanno 4 specie",
+            "non si può dire"
+          ],
+          "a": 1
+        }
+      ]
+    }
+  ]
+}

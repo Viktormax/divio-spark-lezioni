@@ -1,0 +1,128 @@
+{
+  "id": "dr1",
+  "titolo": "Momento di una forza e momento d'inerzia",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Per aprire una porta spingi lontano dai cardini, non vicino. Stessa forza, effetto diverso: conta anche dove la applichi. Questa è la dinamica della rotazione.",
+    "goals": [
+      "Definire il momento di una forza τ = r·F·sinθ",
+      "Definire il momento d'inerzia I",
+      "Usare la seconda legge per le rotazioni τ = I·α",
+      "Confrontare il moto traslatorio e rotatorio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>momento di una forza</b> rispetto a un asse è <b>τ = r·F·sinθ</b>, dove r è la distanza dal punto di applicazione all'asse e θ l'angolo tra r e F. Si misura in N·m. È massimo se la forza è perpendicolare al braccio (θ = 90°), nullo se è lungo la direzione del braccio. Con una chiave inglese lunga 0,3 m e una forza di 50 N perpendicolare: τ = 0,3·50 = <b>15 N·m</b>. Con una chiave lunga il doppio, a pari forza, il momento raddoppia: è l'effetto leva. Un momento fa variare la velocità <b>angolare</b> ω, come una forza fa variare la velocità lineare.",
+      "spiegazioni_alternative": [
+        "Momento = forza × braccio, se sono perpendicolari.",
+        "Forza lungo il braccio (θ = 0): momento zero, non fa ruotare."
+      ],
+      "esempio_svolto": [
+        "Altalena",
+        "Un bambino di 30 kg a 2 m dal centro (peso 294 N). Per bilanciarlo, un altro di 60 kg deve stare a 1 m: 294·2 = 588 = 588·1."
+      ],
+      "prova": {
+        "domanda": "Una forza di 50 N perpendicolare a una chiave lunga 0,3 m produce un momento di…",
+        "opzioni": [
+          "15 N·m",
+          "150 N·m",
+          "1,5 N·m",
+          "0,006 N·m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "τ = r·F = 0,3·50 = 15."
+      },
+      "perche": "τ misura la tendenza di una forza a far ruotare. Equilibrio di rotazione: la somma dei momenti è zero (per questo una altalena si bilancia con pesi diversi a distanze diverse)."
+    },
+    {
+      "testo": "Il <b>momento d'inerzia</b> I è la resistenza di un corpo ad aumentare la propria velocità di rotazione: per un punto materiale <b>I = m·r²</b>, in generale I = Σmᵢrᵢ². Dipende dalla massa e da <b>come è distribuita rispetto all'asse</b>: la massa lontana dall'asse conta con il quadrato della distanza. Corpi rigidi, rispetto all'asse per il centro: <b>anello</b> sottile mR²; <b>disco pieno</b> ½mR²; <b>sfera piena</b> 2/5·mR²; <b>asta</b> (asse per il centro, perpendicolare) 1/12·mL²; asta con asse a un estremo 1/3·mL². Un'asta ruota più difficilmente se tenuta per un'estremità: I = 4 volte quello al centro. La <b>seconda legge per le rotazioni</b> è <b>τ = I·α</b>, analoga a F = m·a: τ ↔ F, I ↔ m, α ↔ a.",
+      "spiegazioni_alternative": [
+        "I = m·r². La distanza pesa al quadrato: allontanare la massa fa crescere molto I.",
+        "τ = Iα ↔ F = ma."
+      ],
+      "esempio_svolto": [
+        "Accelerazione angolare",
+        "Disco di 2 kg, R = 0,5 m: I = ½·2·0,25 = 0,25 kg·m². Con τ = 1 N·m: α = 1/0,25 = <b>4 rad/s²</b>."
+      ],
+      "prova": {
+        "domanda": "Un disco di massa 2 kg e raggio 0,5 m ha momento d'inerzia…",
+        "opzioni": [
+          "0,25 kg·m²",
+          "0,5 kg·m²",
+          "1 kg·m²",
+          "0,125 kg·m²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "½·2·0,5² = 0,25."
+      },
+      "perche": "Il momento d'inerzia è la \"massa della rotazione\". Ma a differenza della massa dipende dall'asse: lo stesso oggetto ha momenti diversi se ruota intorno ad assi diversi."
+    },
+    {
+      "testo": "Confronto traslazione-rotazione. <b>Spostamento</b> s ↔ angolo θ; <b>velocità</b> v ↔ ω; <b>accelerazione</b> a ↔ α; <b>massa</b> m ↔ I; <b>forza</b> F ↔ τ; <b>quantità di moto</b> p = mv ↔ <b>momento angolare</b> L = Iω; <b>energia cinetica</b> ½mv² ↔ ½Iω²; <b>lavoro</b> F·s ↔ τ·θ. Il legame tra le due descrizioni, per un punto a distanza r dall'asse: <b>v = ω·r</b> e <b>aₜ = α·r</b>. Una ruota di raggio 0,3 m che ruota a 10 rad/s ha, sul bordo, una velocità lineare di 3 m/s. Il simulatore dei pattinatori che segue usa l'analogia: L = Iω.",
+      "spiegazioni_alternative": [
+        "Tabella gemella: m↔I, F↔τ, a↔α, p↔L, ½mv²↔½Iω².",
+        "v = ωr: i punti più lontani dall'asse vanno più veloci."
+      ],
+      "esempio_svolto": [
+        "Energia di una ruota",
+        "I = 0,25 kg·m² con ω = 10 rad/s: K = ½·0,25·100 = <b>12,5 J</b>."
+      ],
+      "prova": {
+        "domanda": "L'analogo rotazionale della massa m è…",
+        "opzioni": [
+          "il momento d'inerzia I",
+          "il momento τ",
+          "la velocità angolare ω",
+          "il raggio r"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "τ = Iα come F = ma."
+      },
+      "perche": "L'analogia permette di riutilizzare tutto quello che si sa sul moto rettilineo: ogni formula ha il suo \"gemello\" per la rotazione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una forza di 40 N perpendicolare a un braccio di 0,5 m produce un momento (N·m) di…",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "τ = r·F.",
+      "spiegazione": "0,5·40 = 20."
+    },
+    {
+      "domanda": "Il momento d'inerzia di un anello di massa 2 kg e raggio 0,5 m è (kg·m²)…",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.001,
+      "suggerimento": "I = mR².",
+      "spiegazione": "2·0,25 = 0,5."
+    },
+    {
+      "domanda": "Un disco ha I = 0,25 kg·m² e riceve τ = 1 N·m. Quanto vale α (rad/s²)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "α = τ/I.",
+      "spiegazione": "1/0,25 = 4."
+    },
+    {
+      "domanda": "Per un corpo che ruota, la grandezza analoga alla quantità di moto è…",
+      "opzioni": [
+        "il momento angolare L = Iω",
+        "il momento τ",
+        "l'energia cinetica",
+        "la velocità angolare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il momento angolare L = Iω",
+      "spiegazione": "p = mv ↔ L = Iω."
+    },
+    {
+      "domanda": "Una ruota di raggio 0,3 m ruota a 10 rad/s. Qual è la velocità del bordo in m/s?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "v = ωr.",
+      "spiegazione": "10·0,3 = 3 m/s."
+    }
+  ]
+}

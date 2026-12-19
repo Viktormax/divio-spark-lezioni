@@ -1,0 +1,439 @@
+{
+  "id": "z3l19",
+  "titolo": "Quantità, sillaba e scansione",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il verso latino conta la durata, non l’accento. Una sillaba lunga dura il doppio di una breve, e il verso è una successione regolata di lunghe e brevi. Per leggerlo bisogna prima imparare a pesare le sillabe.",
+    "goals": [
+      "Distinguere le sillabe lunghe per natura e per posizione",
+      "Applicare la regola della muta cum liquida",
+      "Riconoscere l’elisione",
+      "Segnare la quantità delle sillabe in un verso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In latino la poesia classica si basa sulla <b>quantità</b>: ogni sillaba è <b>lunga</b> (–) o <b>breve</b> (∪). Una lunga vale <b>2 tempi</b> (<i>morae</i>), una breve <b>1</b>. Il verso è una successione fissa di lunghe e brevi. L’unità di misura è il <b>piede</b>: il <b>dattilo</b> è – ∪ ∪ (4 tempi), lo <b>spondeo</b> è – – (4 tempi). In italiano il verso funziona in modo diverso: si contano le sillabe e si guardano gli accenti. In Italiano 2 hai studiato la metrica italiana: qui cambia il criterio.",
+      "spiegazioni_alternative": [
+        "Lunga = 2 tempi, breve = 1 tempo.",
+        "Dattilo e spondeo valgono 4 tempi: sono intercambiabili."
+      ],
+      "esempio_svolto": [
+        "Calcolare i tempi di un piede",
+        "Dattilo: – ∪ ∪ = 2 + 1 + 1.",
+        "Spondeo: – – = 2 + 2.",
+        "Totale: 4 tempi in tutti e due i casi."
+      ],
+      "prova": {
+        "domanda": "Quanti tempi (morae) vale un dattilo?",
+        "opzioni": [
+          "Sei, come tre lunghe",
+          "Tre, come tre sillabe",
+          "Quattro, come lo spondeo",
+          "Cinque, per la lunga iniziale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il dattilo è – ∪ ∪: 2 + 1 + 1 = 4 tempi, quanto lo spondeo (– –)."
+      },
+      "perche": "Dattilo e spondeo durano uguale: quattro tempi. Per questo si possono sostituire l’uno con l’altro, e il verso resta della stessa lunghezza."
+    },
+    {
+      "testo": "Una sillaba è lunga in due modi. <b>Per natura</b>: contiene una vocale lunga (ā, ē, ī, ō, ū) oppure un <b>dittongo</b> (ae, au, oe). <b>Per posizione</b>: contiene una vocale breve seguita da <b>due consonanti</b>, anche se la seconda sta nella parola dopo; <b>x</b> e <b>z</b> contano come due consonanti. In <i>Trōiae</i> la sillaba <i>Trō</i> è lunga per natura (ō lunga) e <i>iae</i> è lunga per il dittongo. In <i>Arma</i> la sillaba <i>Ar</i> è lunga per posizione: a breve + r + m (traduzione di <i>Arma</i>: «le armi»).",
+      "spiegazioni_alternative": [
+        "Natura: vocale lunga o dittongo.",
+        "Posizione: vocale breve + due consonanti (x e z valgono due)."
+      ],
+      "esempio_svolto": [
+        "Pesare una sillaba",
+        "<i>Ar-</i> in Arma: vocale breve, poi r e m.",
+        "Due consonanti dopo la vocale: lunga per posizione.",
+        "Risposta: lunga (–)."
+      ],
+      "prova": {
+        "domanda": "Perché la sillaba «Ar» di «Arma» è lunga?",
+        "opzioni": [
+          "Per posizione: dopo la a ci sono r e m",
+          "Per natura: la a è sempre lunga",
+          "Per il dittongo ar",
+          "Perché è la prima del verso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La a è breve, ma è seguita da due consonanti (r e m): la sillaba è lunga per posizione."
+      },
+      "perche": "Nel testo latino i macroni (ā, ē…) segnalano la quantità naturale; nei libri di norma non si scrivono e vanno ricordati o cercati nel dizionario.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Muta cum liquida</b>. Una <b>muta</b> (p, b, t, d, c, g) seguita da una <b>liquida</b> (l, r) conta come una consonante sola. La vocale breve davanti a questo gruppo <b>può restare breve</b>: in <i>patris</i> la sillaba <i>pa</i> può essere breve, perché <i>tr</i> si pronuncia insieme (pa-tris). Nei poeti si trova anche la sillaba lunga: la scelta dipende dal verso. La regola vale <b>dentro la stessa parola</b>. Se la muta sta in fondo a una parola e la liquida all’inizio della successiva, la sillaba resta lunga per posizione.",
+      "spiegazioni_alternative": [
+        "Muta + liquida nella stessa parola: la sillaba può restare breve.",
+        "Fra due parole (stat Rōma…) la sillaba è lunga per posizione."
+      ],
+      "esempio_svolto": [
+        "Applicare la regola",
+        "In <i>tenebrae</i> la sillaba <i>ne</i> è seguita da br.",
+        "br è muta + liquida: può restare breve.",
+        "Divisione: te-ne-brae."
+      ],
+      "prova": {
+        "domanda": "In «patris» la sillaba «pa» può restare breve. Perché?",
+        "opzioni": [
+          "Perché «patris» è un genitivo",
+          "Perché «tr» è muta più liquida",
+          "Perché la a è breve per natura sempre",
+          "Perché la r è una vocale"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Muta (t) + liquida (r) contano come una consonante sola: la vocale breve non fa posizione."
+      },
+      "perche": "In pratica: quando trovi muta + liquida, controlla quale quantità serve allo schema del verso. È uno dei pochi casi in cui il metro aiuta a leggere."
+    },
+    {
+      "testo": "<b>Elisione</b>. Una vocale finale (o una vocale + <b>m</b>) davanti a una parola che comincia con vocale, o con <b>h</b> + vocale, <b>cade</b>: non si conta nel verso. Si chiama elisione; il fenomeno simile della metrica italiana si chiama sinalefe. In <i>Ōdī et amō</i> (Cat. 85) la sillaba <i>dī</i> sta davanti a <i>et</i> e cade: <i>Ōd(ī) et amō</i>. Nel kit scegli lo strumento <b>Elisa</b> e tocca la sillaba che cade, poi segna le altre (traduzione del verso: «Odio e amo. Forse mi chiedi perché lo faccio»).",
+      "spiegazioni_alternative": [
+        "Vocale finale (o vocale + m) + vocale o h iniziale: elisione.",
+        "La sillaba elisa non si conta."
+      ],
+      "esempio_svolto": [
+        "Trovare le elisioni in un verso",
+        "Cerca le parole che finiscono per vocale (o vocale + m).",
+        "Guarda se la parola dopo comincia per vocale o h.",
+        "Se sì, la sillaba finale cade: Quārē id → Quār(ē) id."
+      ],
+      "prova": {
+        "domanda": "In «Quārē id faciam» che cosa succede a «rē»?",
+        "opzioni": [
+          "Si legge due volte",
+          "Diventa lunga davanti a «id»",
+          "Diventa breve davanti a «faciam»",
+          "Si elide davanti a «id»"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Rē finisce per vocale e id comincia per vocale: la sillaba finale cade."
+      },
+      "perche": "L’elisione non scompare dal testo: nella scansione la sillaba si segna come «elisa» e non si conta. Il verso ha così una sillaba in meno.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo in cinque passi</b> per segnare un verso. <b>1</b> Cerca le elisioni. <b>2</b> Dividi in sillabe (una vocale o un dittongo per sillaba). <b>3</b> Segna le lunghe per natura. <b>4</b> Segna le lunghe per posizione, anche fra una parola e l’altra. <b>5</b> Controlla che lo schema torni. Qui provi con un verso di Ennio, senza elisioni: <i>Mōribus antīquīs rēs stat Rōmāna virīsque</i> (Enn., Ann. 500 Vahlen; «Lo Stato romano si regge sui costumi antichi e sui suoi uomini»). L’ultima sillaba del verso conta sempre lunga per convenzione.",
+      "spiegazioni_alternative": [
+        "Ordine: elisioni, sillabe, natura, posizione, controllo.",
+        "Somma dell’esametro: 24 tempi."
+      ],
+      "esempio_svolto": [
+        "Applicare il metodo a «rēs stat Rōmāna»",
+        "<i>rēs</i>: ē lunga, lunga per natura.",
+        "<i>stat</i>: a breve + t, poi la R della parola dopo: lunga per posizione.",
+        "<i>Rō-mā-na</i>: ō e ā lunghe, na breve."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo del metodo di scansione?",
+        "opzioni": [
+          "Cercare la cesura",
+          "Contare le parole del verso",
+          "Cercare le elisioni nel verso",
+          "Segnare l’ultima sillaba lunga"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Le elisioni cambiano il numero delle sillabe: vanno trovate prima di dividere e pesare."
+      },
+      "perche": "Il kit controlla la somma dei tempi mentre segni. Se la somma non torna, rivedi le sillabe in cui hai un dubbio: spesso è una lunga per posizione fra due parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale una sillaba lunga rispetto a una breve?",
+      "opzioni": [
+        "Lo stesso",
+        "La metà",
+        "Il triplo",
+        "Il doppio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il doppio",
+      "spiegazione": "Lunga = 2 tempi, breve = 1 tempo."
+    },
+    {
+      "domanda": "Quale sillaba è lunga per natura?",
+      "opzioni": [
+        "Quella con vocale breve e due consonanti",
+        "Quella con un dittongo, come «ae»",
+        "Quella davanti a una vocale",
+        "Quella che finisce per -s"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Quella con un dittongo, come «ae»",
+      "spiegazione": "Dittongo e vocale lunga rendono la sillaba lunga per natura."
+    },
+    {
+      "domanda": "Quale sillaba è lunga per posizione?",
+      "opzioni": [
+        "Una vocale breve seguita da due consonanti",
+        "Una vocale con il macrone",
+        "Una vocale davanti a un’altra vocale",
+        "Un dittongo come «au»"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Una vocale breve seguita da due consonanti",
+      "spiegazione": "La posizione dipende dalle consonanti che seguono la vocale breve."
+    },
+    {
+      "domanda": "Che cosa può succedere con muta + liquida (come «tr» in «patris»)?",
+      "opzioni": [
+        "Le due lettere si elidono",
+        "La vocale diventa un dittongo",
+        "La sillaba precedente è sempre lunga",
+        "La sillaba precedente può restare breve"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La sillaba precedente può restare breve",
+      "spiegazione": "Muta e liquida valgono come una consonante sola: la vocale breve può restare breve."
+    },
+    {
+      "domanda": "In «Ōdī et amō» che cosa è elisa?",
+      "opzioni": [
+        "La sillaba «dī», davanti a «et»",
+        "La sillaba «Ō», all’inizio",
+        "La sillaba «et», davanti a «amō»",
+        "La sillaba «mō», alla fine"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La sillaba «dī», davanti a «et»",
+      "spiegazione": "Dī finisce per vocale e et comincia per vocale: dī cade."
+    },
+    {
+      "domanda": "Come si conta l’ultima sillaba di un verso?",
+      "opzioni": [
+        "Come nella parola",
+        "Elisa",
+        "Lunga, per convenzione",
+        "Sempre breve"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Lunga, per convenzione",
+      "spiegazione": "Nella scansione l’ultima sillaba (anceps) conta lunga."
+    },
+    {
+      "domanda": "Quante sillabe restano dopo l’elisione in «Ōd(ī) et amō»? Le sillabe scritte sono Ō-dī-et-a-mō.",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Cinque sillabe scritte, una cade.",
+      "spiegazione": "Le sillabe scritte sono cinque: dī cade, ne restano quattro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l19-a",
+      "type": "completa",
+      "lez": "z3l19",
+      "liv": "base",
+      "titolo": "Le regole della quantità",
+      "q": "Completa.",
+      "righe": [
+        "Una sillaba lunga vale {{n:2}} tempi e una breve {{n:1}} tempo.",
+        "La vocale lunga o il dittongo rendono la sillaba lunga per {{s:*natura|posizione|accento}}.",
+        "Una vocale breve seguita da due consonanti rende la sillaba lunga per {{s:natura|*posizione|accento}}.",
+        "La lettera x vale come {{n:2}} consonanti.",
+        "La vocale finale che cade davanti a un’altra vocale subisce l’{{t:elisione}}."
+      ],
+      "hint": [
+        "Rileggi la seconda carta della lezione."
+      ]
+    },
+    {
+      "id": "esla3-z3l19-b",
+      "type": "completa",
+      "lez": "z3l19",
+      "liv": "medio",
+      "titolo": "Pesare le sillabe",
+      "q": "Completa.",
+      "righe": [
+        "La parola Aeneadum ha {{n:4}} sillabe.",
+        "Il dittongo ae rende la sillaba {{s:*lunga|breve}}.",
+        "In «Ōdī et amō» la sillaba dī cade per {{t:elisione}}.",
+        "Dopo l’elisione «Ōd(ī) et amō» conta {{n:4}} sillabe.",
+        "In patris la sillaba pa {{s:*può restare breve|è sempre lunga|è sempre breve}}."
+      ],
+      "hint": [
+        "Aeneadum: Ae-ne-a-dum.",
+        "Dopo l’elisione togli una sillaba."
+      ]
+    },
+    {
+      "id": "esla3-z3l19-p",
+      "type": "problema",
+      "lez": "z3l19",
+      "liv": "verifica",
+      "titolo": "Le sillabe di Aen. I,1",
+      "q": "Analizza le sillabe del verso.",
+      "dati": [
+        "Arma virumque canō, Trōiae quī prīmus ab ōrīs"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "La sillaba «Ar» di Arma è…",
+          "o": [
+            "elisa",
+            "lunga per posizione",
+            "lunga per natura",
+            "breve"
+          ],
+          "a": 1,
+          "svolto": [
+            "La a è breve ma è seguita da r e m: lunga per posizione."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La sillaba «iae» di Trōiae è…",
+          "o": [
+            "breve davanti a qui",
+            "elisa davanti a qui",
+            "lunga per il dittongo ae",
+            "lunga per posizione"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ae è un dittongo: lunga per natura. Davanti a qui (consonante) non c’è elisione."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quante sillabe ha il verso, senza elisioni?",
+          "o": [
+            "16",
+            "17",
+            "15",
+            "14"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ar-ma-vi-rum-que-ca-nō-Trō-iae-quī-prī-mus-ab-ō-rīs: 15 sillabe."
+          ]
+        }
+      ],
+      "min": 5
+    },
+    {
+      "id": "esla3-z3l19-ap",
+      "type": "aperta",
+      "lez": "z3l19",
+      "liv": "medio",
+      "titolo": "Quantitativa e accentuativa",
+      "q": "Perché la metrica latina è quantitativa e quella italiana è accentuativa? Spiega la differenza e fai un esempio di verso.",
+      "parole": [
+        50,
+        130
+      ],
+      "modello": "La metrica latina classica si basa sulla quantità: ogni sillaba è lunga o breve, e il verso è una successione regolata di lunghe e brevi. Per esempio l’esametro è fatto di dattili e spondei, e vale sempre 24 tempi. In italiano la durata delle sillabe non è regola del verso: si contano le sillabe e si collocano gli accenti. Nell’endecasillabo, per esempio, l’ultimo accento cade sulla decima sillaba. Per questo il latino si scandisce, mentre l’italiano si conta.",
+      "concetti": [
+        {
+          "k": "qua",
+          "nome": "Quantità: sillabe lunghe e brevi",
+          "sin": [
+            "quantit",
+            "durata",
+            "lunghe e brevi",
+            "lunga",
+            "breve"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "acc",
+          "nome": "Italiano: accenti e sillabe contate",
+          "sin": [
+            "accent",
+            "contano le sillabe",
+            "numero di sillabe",
+            "contare le sillabe",
+            "sillabe contate"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pie",
+          "nome": "Piedi: dattili e spondei",
+          "sin": [
+            "dattil",
+            "spondei",
+            "spondeo",
+            "piedi",
+            "piede"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio: esametro o endecasillabo",
+          "sin": [
+            "esametro",
+            "endecasillabo",
+            "verso",
+            "Virgilio",
+            "Eneide"
+          ],
+          "peso": 2
+        }
+      ],
+      "griglia": [
+        {
+          "k": "cont",
+          "nome": "Contenuto",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Mancano i punti principali",
+            "I punti principali ci sono solo in parte",
+            "Tutti i punti principali, spiegati bene"
+          ],
+          "desc": "Spiega che cosa conta nel verso latino e che cosa nel verso italiano."
+        },
+        {
+          "k": "ter",
+          "nome": "Uso dei termini",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Termini tecnici assenti o sbagliati",
+            "Qualche termine tecnico usato bene",
+            "Termini tecnici usati con precisione"
+          ],
+          "desc": "I nomi di autori, opere e concetti sono quelli della lezione."
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio dal testo latino",
+          "peso": 2,
+          "liv": [
+            "Nessun esempio dal testo",
+            "Esempio citato ma non commentato",
+            "Esempio latino citato e commentato"
+          ],
+          "desc": "Cita un verso o un metro (per esempio l’esametro di Aen. I,1: Arma virumque canō)."
+        },
+        {
+          "k": "for",
+          "nome": "Forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Frasi confuse o senza punteggiatura",
+            "Frasi chiare con qualche errore",
+            "Testo ordinato, corretto, con parole proprie"
+          ],
+          "desc": "Maiuscole, punteggiatura, frasi complete, parole tue."
+        }
+      ],
+      "traccia": [
+        "Che cosa si misura in un verso latino?",
+        "Che cosa si conta in un verso italiano?",
+        "Quale esempio di metro puoi dare?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "id": "Z5sc08",
+  "titolo": "CRISPR-Cas9 e l'editing del genoma",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 2020 il Nobel per la Chimica va a due donne, Emmanuelle Charpentier e Jennifer Doudna, per uno strumento nato come difesa dei batteri contro i virus. Meno di dieci anni dopo la scoperta, una terapia basata su CRISPR è stata approvata per curare malattie del sangue. Come funziona e che cosa non sa ancora fare?",
+    "goals": [
+      "Descrivere il sistema CRISPR nei batteri e come è stato trasformato in uno strumento",
+      "Spiegare ruolo di RNA guida, PAM e Cas9",
+      "Distinguere NHEJ e HDR e il base editing",
+      "Calcolare la probabilità di siti bersaglio e di off-target in un modello semplice"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Un sistema immunitario dei batteri.</b> Nel 1987 il giapponese Yoshizumi Ishino osserva in <i>E. coli</i> strane sequenze ripetute separate da tratti diversi. Nel 2005 Francisco Mojica (Alicante) nota che i tratti diversi (<b>spaziatori</b>) corrispondono a DNA di virus. Nel 2007 Barrangou e Horvath (azienda Danisco, studio sullo yogurt) mostrano con esperimenti che gli spaziatori servono a difendersi: <i>Streptococcus thermophilus</i> resiste ai fagi di cui ha uno spaziatore. È una <b>memoria immunitaria</b>: il batterio conserva un frammento del virus; se rientra lo stesso virus, un RNA guida (crRNA) porta la proteina <b>Cas</b> sul DNA corrispondente e lo taglia.",
+      "spiegazioni_alternative": [
+        "CRISPR = memoria dei virus incontrati. crRNA guida, Cas taglia.",
+        "Ishino 1987 → Mojica 2005 → Barrangou/Horvath 2007 → Jinek 2012."
+      ],
+      "esempio_svolto": [
+        "Dal 1987 al 2012: 25 anni.",
+        "Dal 2012 al Nobel (2020): 8 anni; dal 2012 alla prima terapia (2023): 11 anni."
+      ],
+      "prova": {
+        "domanda": "Nei batteri, a che cosa serve il sistema CRISPR?",
+        "opzioni": [
+          "produrre antibiotici contro altri batteri della stessa specie",
+          "riparare gli errori della replicazione del cromosoma",
+          "difendersi da virus già incontrati, tagliandone il DNA",
+          "regolare la divisione cellulare in base al cibo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È un sistema immunitario adattativo dei procarioti."
+      },
+      "perche": "CRISPR sta per «Clustered Regularly Interspaced Short Palindromic Repeats»: ripetizioni palindrome brevi, raggruppate e separate a intervalli regolari. L'idea nasce dalla curiosità, senza uno scopo applicativo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Lo strumento.</b> Nel 2012 <b>Jinek, Chylinski, Charpentier, Doudna</b> (<i>Science</i>) mostrano che si può usare la proteina <b>Cas9</b> di <i>Streptococcus pyogenes</i> con un singolo <b>RNA guida</b> (sgRNA) programmabile: una parte di circa <b>20 nucleotidi</b> si appaia al DNA bersaglio e l'altra forma l'impalcatura con Cas9. Cas9 taglia entrambi i filamenti, ma solo se accanto al bersaglio c'è una breve sequenza chiamata <b>PAM</b> (per questa Cas9: <b>NGG</b>). Quanti bersagli? NGG compare con probabilità 1/16 per posizione su un filamento, circa ogni 8 basi sui due filamenti: nel genoma umano circa 2 · 3,1·10⁹ / 16 ≈ <b>3,9·10⁸</b> siti. <b>Parafrasi</b> dell'idea del lavoro del 2012: gli autori riconoscono che un RNA doppio può guidare Cas9 in un sito scelto, e che l'RNA si può ridisegnare per cambiare il bersaglio.",
+      "spiegazioni_alternative": [
+        "sgRNA di 20 nt + Cas9 + PAM NGG = taglio in un sito scelto.",
+        "NGG ogni 8 basi circa sui due filamenti."
+      ],
+      "esempio_svolto": [
+        "Sito NGG: 2 · 3,1·10⁹ / 16 = 3,875·10⁸.",
+        "Per cambiare bersaglio basta cambiare la parte di 20 nucleotidi dell'RNA guida."
+      ],
+      "prova": {
+        "domanda": "Perché Cas9 non taglia in un punto qualsiasi del genoma?",
+        "opzioni": [
+          "perché riconosce soltanto i siti di restrizione lunghi sei basi come gli enzimi batterici",
+          "perché serve l'appaiamento con l'RNA guida e la presenza vicina di una sequenza PAM",
+          "perché taglia solo dove il DNA è già rotto da altri enzimi prima del suo arrivo",
+          "perché ha una struttura che cambia da una cellula all'altra e non è prevedibile"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La proteina riconosce la PAM e l'RNA guida verifica la corrispondenza dei circa 20 nt."
+      },
+      "perche": "Prima, per modificare un gene specifico, occorreva costruire una nuova proteina per ogni bersaglio (zinc finger, TALEN). Con CRISPR basta cambiare 20 lettere di RNA: costa meno e richiede meno tempo."
+    },
+    {
+      "testo": "<b>Dopo il taglio: la riparazione.</b> La cellula ripara la rottura a doppio filamento in due modi. <b>NHEJ</b> (giunzione di estremità non omologhe): rapida, imprecisa, causa piccole inserzioni o delezioni; se sono in un esone possono spostare la cornice di lettura e <b>inattivare il gene</b> (<i>knockout</i>). <b>HDR</b> (riparazione per omologia): usa uno stampo di DNA fornito dal ricercatore e permette di <b>correggere o inserire</b> una sequenza precisa, ma è meno efficiente e avviene soprattutto nelle cellule che si dividono. Nuove versioni: il <b>base editing</b> (David Liu, 2016) usa una Cas9 che non taglia, legata a un enzima che converte una base in un'altra (C→T o A→G) senza rottura a doppio filamento; il <b>prime editing</b> (2019) permette piccole inserzioni e correzioni più varie.",
+      "spiegazioni_alternative": [
+        "NHEJ: veloce, errori, knockout. HDR: stampo, modifica precisa, meno efficiente.",
+        "Base editing: cambia una base senza tagliare i due filamenti."
+      ],
+      "esempio_svolto": [
+        "Delezione di 1 base in un esone: spostamento della cornice, proteina interrotta.",
+        "Correzione di una singola lettera: HDR o base editing."
+      ],
+      "prova": {
+        "domanda": "Quale via di riparazione conviene per spegnere un gene?",
+        "opzioni": [
+          "HDR, perché inserisce sempre una copia nuova del gene",
+          "nessuna: Cas9 spegne il gene senza rotture",
+          "la replicazione, che cancella gli esoni",
+          "NHEJ, perché introduce indel che spesso lo inattivano"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "NHEJ è imprecisa: piccole delezioni o inserzioni disattivano il gene."
+      },
+      "perche": "Il genoma di una cellula non resta mai passivo dopo il taglio: sceglie un percorso di riparazione. L'ingegneria genetica consiste in gran parte nel guidare questa scelta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Quanto è precisa?</b> Un RNA guida di 20 nucleotidi può formare 4²⁰ = 1,1·10¹² sequenze diverse: molte più delle 3,1·10⁹ posizioni del genoma umano. In un genoma casuale, un bersaglio perfetto con PAM comparirebbe per caso in 2·3,1·10⁹ / 4²⁰ / 16 ≈ <b>3,5·10⁻⁴</b> posti. Ma Cas9 <b>tollera alcuni mismatch</b>: il modello permette di stimare gli <b>off-target</b>. Il numero di sequenze con al massimo k differenze è Σ C(20,j)·3^j: 61 per k = 1, 1771 per k = 2, 32 551 per k = 3. Siti attesi (modello casuale semplificato): k = 1: 0,02; k = 2: 0,62; k = 3: <b>11,5</b>. Nel DNA vero le sequenze non sono casuali e Cas9 tollera meglio alcune posizioni (quelle lontane dalla PAM): per questo si scelgono guide con pochi quasi-bersagli e si verificano con sequenziamento dell'intero genoma. Altri limiti: consegna alle cellule giuste (vettori virali, nanoparticelle lipidiche), delezioni estese, risposta immunitaria a Cas9.",
+      "spiegazioni_alternative": [
+        "4²⁰ = 1,1·10¹² combinazioni. Con 2-3 mismatch gli off-target salgono molto.",
+        "Σ C(20,j) 3ʲ conta le sequenze con al più k differenze."
+      ],
+      "esempio_svolto": [
+        "k = 2: C(20,2)·9 + 20·3 + 1 = 1710 + 60 + 1 = 1771.",
+        "1771 · 6,2·10⁹ / 4²⁰ / 16 = 0,62."
+      ],
+      "prova": {
+        "domanda": "Perché una guida di 20 nucleotidi può avere comunque off-target?",
+        "opzioni": [
+          "perché il genoma umano contiene solo 20 nucleotidi per ogni gene",
+          "perché la PAM può legarsi in qualsiasi posto senza guida",
+          "perché l'RNA guida cambia sequenza dopo l'ingresso nel nucleo",
+          "perché Cas9 tollera alcune differenze (mismatch) fra guida e DNA"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Cas9 può tagliare anche quando l'appaiamento non è perfetto."
+      },
+      "perche": "Il calcolo non dà l'errore reale: mostra perché una guida di 20 lettere non basta da sola a garantire la specificità e perché servono verifiche sperimentali."
+    },
+    {
+      "testo": "<b>Applicazioni e confini etici.</b> <b>Casgevy</b> (exagamglogene autotemcel) è la prima terapia basata su CRISPR autorizzata: MHRA (Regno Unito) il 15-16 novembre 2023, poi USA (FDA, dicembre 2023) ed Europa (2024) per anemia falciforme e β-talassemia grave trasfusione-dipendente. Si prelevano cellule staminali del sangue del paziente, si modifica in laboratorio un elemento regolatore (il gene <i>BCL11A</i>) per riattivare l'emoglobina fetale, e si reinfondono (editing <b>ex vivo</b>, cellule <b>somatiche</b>: la modifica non si trasmette ai figli). La β-talassemia è molto diffusa in Sardegna (vedi 4° anno): per questo la notizia ha avuto un'eco particolare nell'isola. <b>Linea germinale</b>: nel novembre 2018 il biofisico cinese He Jiankui annuncia la nascita di gemelle con il gene CCR5 modificato in embrioni; la comunità scientifica lo condanna per mancanza di necessità medica, di sicurezza e di trasparenza; fu condannato in Cina a tre anni (dicembre 2019). La Convenzione di Oviedo (1997, art. 13) ammette interventi sul genoma solo per fini preventivi, diagnostici o terapeutici e non per modificare il genoma dei discendenti; in UE il Regolamento 536/2014 vieta le sperimentazioni cliniche che modificano la linea germinale.",
+      "spiegazioni_alternative": [
+        "Somatico: non ereditato (Casgevy). Germinale: ereditato, vietato in sperimentazione clinica UE.",
+        "Terapia ≠ potenziamento."
+      ],
+      "esempio_svolto": [
+        "2012 (strumento) → 2023 (terapia): 11 anni.",
+        "CRISPR ex vivo: si modificano cellule fuori dal corpo e poi si reinfondono."
+      ],
+      "prova": {
+        "domanda": "Perché Casgevy non trasmette le modifiche ai figli?",
+        "opzioni": [
+          "perché Cas9 si degrada prima di arrivare ai gameti del paziente",
+          "perché modifica cellule staminali del sangue (somatiche), non i gameti",
+          "perché le cellule del sangue non hanno DNA modificabile",
+          "perché l'emoglobina fetale non è codificata da geni"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le cellule somatiche non fanno parte della linea germinale."
+      },
+      "perche": "Distinguere somatico e germinale è il primo passo del dibattito. La seconda distinzione è fra <b>terapia</b> (curare una malattia) e <b>potenziamento</b> (migliorare tratti normali), su cui non c'è consenso."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Chi dimostrò per primo, con esperimenti, che gli spaziatori CRISPR proteggono i batteri dai fagi?",
+      "opzioni": [
+        "Jinek e Charpentier (2012)",
+        "Watson e Crick (1953)",
+        "Barrangou e Horvath (2007)",
+        "Ishino e Mojica (1987)"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Barrangou e Horvath (2007)",
+      "spiegazione": "Barrangou, Horvath e colleghi pubblicarono i dati sullo Streptococcus thermophilus nel 2007."
+    },
+    {
+      "domanda": "Che ruolo ha la sequenza PAM?",
+      "opzioni": [
+        "serve a Cas9 per riconoscere il sito dove può tagliare",
+        "è la sequenza che l'RNA guida copia dentro il genoma ospite",
+        "è il punto in cui la ligasi incolla l'inserto",
+        "è l'origine di replicazione del plasmide"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "serve a Cas9 per riconoscere il sito dove può tagliare",
+      "spiegazione": "Senza PAM vicina al bersaglio, Cas9 non taglia."
+    },
+    {
+      "domanda": "Quanti siti NGG (entrambi i filamenti) ha un genoma di 3,1·10⁹ coppie di basi, assumendo sequenze casuali? Esprimi in 10⁸.",
+      "risposta_numerica": 3.9,
+      "tolleranza": 0.1,
+      "suggerimento": "2 · 3,1·10⁹ / 16.",
+      "spiegazione": "3,875·10⁸ ≈ 3,9·10⁸."
+    },
+    {
+      "domanda": "Quale via di riparazione è adatta per correggere con precisione una mutazione, fornendo uno stampo?",
+      "opzioni": [
+        "NHEJ",
+        "HDR",
+        "PCR",
+        "traduzione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "HDR",
+      "spiegazione": "HDR usa uno stampo omologo."
+    },
+    {
+      "domanda": "Quante sequenze di 20 nucleotidi differiscono da una guida in esattamente una base? (3 alternative per ogni posizione)",
+      "risposta_numerica": 60,
+      "tolleranza": 1,
+      "suggerimento": "20 · 3.",
+      "spiegazione": "20 posizioni per 3 alternative = 60 (61 includendo la sequenza esatta)."
+    },
+    {
+      "domanda": "Qual è la differenza fra editing somatico e germinale?",
+      "opzioni": [
+        "il somatico si trasmette ai figli, il germinale no",
+        "il somatico usa CRISPR, il germinale non può usarlo",
+        "il somatico agisce sul DNA, il germinale solo sull'RNA",
+        "il somatico non si trasmette ai figli, il germinale sì"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il somatico non si trasmette ai figli, il germinale sì",
+      "spiegazione": "Gameti ed embrioni portano le modifiche nelle generazioni successive."
+    },
+    {
+      "domanda": "Che cosa fu il caso del 2018 (He Jiankui)?",
+      "opzioni": [
+        "l'annuncio di bambine nate da embrioni modificati, condannato dalla comunità scientifica",
+        "la prima terapia con CRISPR autorizzata su adulti sani come test di sicurezza",
+        "la scoperta della proteina Cas9 in un batterio presente nello yogurt industriale",
+        "la creazione di un'intera specie vegetale ottenuta con il solo base editing"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'annuncio di bambine nate da embrioni modificati, condannato dalla comunità scientifica",
+      "spiegazione": "Fu un esperimento sulla linea germinale senza giustificazione medica, condannato."
+    },
+    {
+      "domanda": "Quale cautela vale per qualunque uso di CRISPR sull'uomo, secondo le norme citate?",
+      "opzioni": [
+        "ogni modifica genetica è ammessa se la persona interessata la richiede per sé",
+        "la normativa europea non si occupa in alcun modo delle terapie geniche",
+        "le modifiche ereditabili alla linea germinale non sono ammesse nella sperimentazione clinica UE",
+        "i divieti valgono soltanto per gli animali di allevamento e per le piante"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "le modifiche ereditabili alla linea germinale non sono ammesse nella sperimentazione clinica UE",
+      "spiegazione": "Reg. UE 536/2014 e Convenzione di Oviedo art. 13."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-08a",
+      "type": "problema",
+      "lez": "Z5sc08",
+      "liv": "base",
+      "titolo": "Quanto è raro un sito bersaglio",
+      "q": "Cas9 richiede una sequenza PAM «NGG» accanto al bersaglio. Il genoma umano diploide ha circa 6,2·10⁹ basi, su due filamenti. La guida ha 20 nucleotidi.",
+      "dati": [
+        "N = qualsiasi base",
+        "NGG: probabilità 1/16 per posizione",
+        "2 filamenti"
+      ],
+      "parti": [
+        {
+          "q": "Siti NGG nel genoma aploide (3,1·10⁹ basi, due filamenti), in milioni.",
+          "sol": {
+            "v": 387.5,
+            "tol": 1
+          },
+          "hint": [
+            "2 · 3,1·10⁹ ÷ 16."
+          ],
+          "svolto": [
+            "2 · 3,1·10⁹ ÷ 16 = 3,875·10⁸: 387,5 milioni."
+          ]
+        },
+        {
+          "q": "Quante sequenze diverse di 20 nucleotidi esistono? (in migliaia di miliardi, 4²⁰ = 1,1·10¹²)",
+          "sol": {
+            "v": 1.1,
+            "tol": 0.01
+          },
+          "hint": [
+            "4²⁰."
+          ],
+          "svolto": [
+            "4²⁰ = 1,0995·10¹²: 1,1 migliaia di miliardi."
+          ]
+        },
+        {
+          "q": "Anni dalla scoperta delle ripetizioni (1987) alla pubblicazione CRISPR-Cas9 programmabile (2012).",
+          "sol": {
+            "v": 25,
+            "tol": 0
+          },
+          "hint": [
+            "Sottrazione."
+          ],
+          "svolto": [
+            "2012 − 1987 = 25 anni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-08b",
+      "type": "completa",
+      "lez": "Z5sc08",
+      "liv": "medio",
+      "titolo": "Come funziona Cas9",
+      "q": "Completa.",
+      "righe": [
+        "Cas9 taglia vicino a una sequenza PAM, che è {{s:*NGG|AUG|TATA}}.",
+        "La parte variabile dell'RNA guida è lunga {{n:20}} nucleotidi.",
+        "La riparazione senza stampo (NHEJ) produce spesso {{s:*piccole inserzioni o delezioni|una correzione sempre perfetta|nessuna modifica}}.",
+        "Per correggere una singola lettera serve uno {{s:*stampo (HDR) oppure un base editor|stampo di RNA ribosomiale|stampo di proteine}}."
+      ]
+    },
+    {
+      "id": "esz5sc-08c",
+      "type": "problema",
+      "lez": "Z5sc08",
+      "liv": "verifica",
+      "titolo": "Sequenze simili alla guida (off-target)",
+      "q": "Per una guida di 20 nucleotidi si contano le varianti con k errori: C(20,k) · 3ᵏ. Si stima il numero atteso di siti casuali simili, in un genoma diploide di 6,2·10⁹ basi, come varianti · 6,2·10⁹ ÷ 4²⁰ ÷ 16.",
+      "dati": [
+        "varianti(k=2) = C(20,2) · 9 + 20 · 3 + 1",
+        "C(20,2) = 190"
+      ],
+      "parti": [
+        {
+          "q": "Varianti con esattamente 2 errori: C(20,2) · 9.",
+          "sol": {
+            "v": 1710,
+            "tol": 0
+          },
+          "hint": [
+            "190 · 9."
+          ],
+          "svolto": [
+            "190 · 9 = 1710."
+          ]
+        },
+        {
+          "q": "Varianti con 0, 1 o 2 errori in totale (1 + 60 + 1710).",
+          "sol": {
+            "v": 1771,
+            "tol": 0
+          },
+          "hint": [
+            "Somma i tre gruppi: 1 + 20 · 3 + 1710."
+          ],
+          "svolto": [
+            "1 + 60 + 1710 = 1771."
+          ]
+        },
+        {
+          "q": "Siti casuali attesi simili alla guida (con al massimo 2 errori), con due decimali.",
+          "sol": {
+            "v": 0.62,
+            "tol": 0.02
+          },
+          "hint": [
+            "1771 · 6,2·10⁹ ÷ 1,0995·10¹² ÷ 16."
+          ],
+          "svolto": [
+            "1771 · 6,2·10⁹ ÷ 1,0995·10¹² = 9,99; ÷ 16 = 0,62."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa implica questo calcolo?",
+          "o": [
+            "servono controlli sperimentali: anche con pochi errori possono esserci siti non voluti",
+            "non esistono mai tagli non voluti",
+            "il genoma ha troppi siti per poter usare CRISPR",
+            "Cas9 taglia solo se la guida è identica"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-08ap",
+      "type": "aperta",
+      "lez": "Z5sc08",
+      "liv": "medio",
+      "titolo": "CRISPR-Cas9: benefici e rischi",
+      "q": "Descrivi come funziona CRISPR-Cas9 e discuti un beneficio e un rischio documentati.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "Che cosa fanno l'RNA guida e la proteina Cas9?",
+        "Che cosa vuol dire modifica non voluta?"
+      ],
+      "modello": "Il sistema CRISPR-Cas9 usa un RNA guida di circa venti nucleotidi che riconosce una sequenza del DNA e porta la proteina Cas9, che taglia entrambi i filamenti vicino a una sequenza PAM. La cellula ripara il taglio e può introdurre piccole delezioni, oppure usare uno stampo per correggere il gene. Un beneficio documentato è la terapia per l'anemia falciforme e la beta-talassemia autorizzata nel 2023. Un rischio sono i tagli non voluti in siti simili, gli off-target, e le modifiche della linea germinale, che si trasmettono ai discendenti e sollevano problemi etici.",
+      "concetti": [
+        {
+          "k": "gui",
+          "nome": "RNA guida",
+          "sin": [
+            "rna guida",
+            "guida"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "cas",
+          "nome": "Cas9 taglia il DNA",
+          "sin": [
+            "cas9",
+            "taglia",
+            "taglio"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "rip",
+          "nome": "Riparazione della cellula",
+          "sin": [
+            "ripara",
+            "riparazione",
+            "delezion"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "ben",
+          "nome": "Beneficio: terapia",
+          "sin": [
+            "anemia",
+            "talassemia",
+            "terapia",
+            "casgevy"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ris",
+          "nome": "Rischio: off-target o germinale",
+          "sin": [
+            "off-target",
+            "non voluti",
+            "germinal",
+            "etic"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

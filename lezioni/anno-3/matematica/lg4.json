@@ -1,0 +1,165 @@
+{
+  "id": "lg4",
+  "titolo": "Disequazioni logaritmiche e applicazioni",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La regola è la stessa delle esponenziali: base maggiore di 1, il verso resta. Base tra 0 e 1, il verso si inverte. E in più bisogna ricordare che l'argomento deve essere positivo.",
+    "goals": [
+      "Risolvere log_a f ≷ log_a g con le condizioni",
+      "Distinguere a > 1 e 0 < a < 1",
+      "Usare logaritmi in un problema reale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per <b>a &gt; 1</b>: <b>log_a f &gt; log_a g ⇔ f &gt; g</b> (con f, g &gt; 0). Per <b>0 &lt; a &lt; 1</b> il verso si inverte. Le condizioni di esistenza fanno sempre parte del sistema.",
+      "spiegazioni_alternative": [
+        "Con base maggiore di 1 il logaritmo cresce: il verso resta uguale. Con base tra 0 e 1 scende: il verso si inverte. Ma prima metti sempre le condizioni di esistenza (argomenti positivi) a sistema con la disequazione."
+      ],
+      "esempio_svolto": [
+        "log₂ (x − 1) < 3",
+        "Esistenza: x − 1 > 0.",
+        "Base 2 > 1: x − 1 < 2³ = 8.",
+        "Soluzione: 0 < x − 1 < 8, cioè <b>1 &lt; x &lt; 9</b>."
+      ],
+      "prova": {
+        "domanda": "log₂ (x + 3) > 1 dà…",
+        "opzioni": [
+          "x > −1",
+          "x > 1",
+          "x > −3",
+          "x < −1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x + 3 > 2."
+      },
+      "perche": "Per a > 1 il logaritmo è crescente, per a < 1 è decrescente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con <b>base minore di 1</b>: <b>log_(1/2) x &gt; 1</b>. Esistenza: x &gt; 0. Poiché la base è minore di 1 il verso si inverte: x &lt; (1/2)¹ = 1/2. Soluzione: <b>0 &lt; x &lt; 1/2</b>.",
+      "spiegazioni_alternative": [
+        "La base 1/2 è minore di 1, quindi il logaritmo scende. Passando dalla disequazione all'argomento il verso si inverte: log_(1/2) x > 1 diventa x < 1/2; insieme a x > 0 dà 0 < x < 1/2."
+      ],
+      "prova": {
+        "domanda": "log_(1/3) x < 2 con x > 0 dà…",
+        "opzioni": [
+          "x > 1/9",
+          "x < 1/9",
+          "x > 9",
+          "x < 9"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Base minore di 1: verso invertito, x > (1/3)² = 1/9."
+      },
+      "perche": "Una funzione decrescente ribalta la disuguaglianza. Si vede dal grafico: per x piccoli, vicino a 0, il logaritmo in base 1/2 è molto grande.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con due logaritmi si impone che <b>entrambi gli argomenti siano positivi</b> e poi si confrontano. Esempio: log₂ (x − 1) &gt; log₂ (3 − x).",
+      "spiegazioni_alternative": [
+        "Per log₂(x − 1) > log₂(3 − x) servono entrambi gli argomenti positivi: x > 1 e x < 3. Poi, con base 2 > 1, confronti gli argomenti: x − 1 > 3 − x, cioè x > 2. Soluzione: 2 < x < 3."
+      ],
+      "esempio_svolto": [
+        "log₂ (x − 1) > log₂ (3 − x)",
+        "Esistenza: x > 1 e x < 3.",
+        "Base 2 > 1: x − 1 > 3 − x, cioè 2x > 4, x > 2.",
+        "Intersezione: <b>2 &lt; x &lt; 3</b>."
+      ],
+      "prova": {
+        "domanda": "log (x) > log (4 − x) con 0 < x < 4 dà…",
+        "opzioni": [
+          "2 < x < 4",
+          "0 < x < 2",
+          "x > 4",
+          "x > 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x > 4 − x, cioè x > 2."
+      },
+      "perche": "Conta il confronto degli argomenti solo se entrambi i logaritmi esistono."
+    },
+    {
+      "testo": "<b>Applicazione</b>: capitale che cresce. Con interesse composto del <b>5%</b> annuo, C(t) = C₀ · 1,05ᵗ. Il capitale raddoppia quando 1,05ᵗ = 2. Si risolve con i logaritmi: <b>t = ln 2 / ln 1,05</b>.",
+      "approfondimento": "La stessa formula descrive il decadimento radioattivo (con base minore di 1) e il tempo di dimezzamento. È il modo in cui si datano i reperti con il carbonio 14.",
+      "spiegazioni_alternative": [
+        "Il logaritmo ti permette di \"tirare giù\" l'incognita dall'esponente. 1,05ᵗ = 2 diventa t = ln 2 / ln 1,05 ≈ 14,2 anni. In generale un capitale cresce in modo esponenziale, per questo servono i logaritmi per i tempi."
+      ],
+      "esempio_svolto": [
+        "ln 2 ≈ 0,693 e ln 1,05 ≈ 0,0488.",
+        "t ≈ 0,693/0,0488 ≈ <b>14,2 anni</b>.",
+        "Regola pratica: con un tasso di r%, il raddoppio avviene in circa 70/r anni (qui 70/5 = 14)."
+      ],
+      "prova": {
+        "domanda": "Con un interesse annuo del 7%, il raddoppio avviene dopo circa…",
+        "opzioni": [
+          "10 anni",
+          "7 anni",
+          "20 anni",
+          "3 anni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "70/7 = 10, oppure ln2/ln1,07 ≈ 10,2."
+      },
+      "perche": "Il tempo è all'esponente, quindi per estrarlo serve proprio il logaritmo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "log₃ x > 2 con x > 0 dà…",
+      "opzioni": [
+        "x > 9",
+        "x > 6",
+        "0 < x < 9",
+        "x > 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x > 9",
+      "spiegazione": "x > 3²."
+    },
+    {
+      "domanda": "log (x − 2) ≤ 1 (base 10) dà…",
+      "opzioni": [
+        "2 < x ≤ 12",
+        "0 < x ≤ 12",
+        "2 < x ≤ 10",
+        "x ≥ 12"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 < x ≤ 12",
+      "spiegazione": "0 < x − 2 ≤ 10."
+    },
+    {
+      "domanda": "log_(1/2) x > 2 con x > 0 dà…",
+      "opzioni": [
+        "0 < x < 1/4",
+        "1/4 < x < 1",
+        "0 < x < 4",
+        "x > 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 < x < 1/4",
+      "spiegazione": "Base minore di 1: x < (1/2)² = 1/4."
+    },
+    {
+      "domanda": "Per quale base il verso della disequazione si inverte?",
+      "opzioni": [
+        "0 < a < 1",
+        "a > 1",
+        "a > 10",
+        "a = 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 < a < 1",
+      "spiegazione": "Il logaritmo è decrescente."
+    },
+    {
+      "domanda": "Quanti anni servono circa per raddoppiare con il 10% annuo? Usa ln 2 / ln 1,1.",
+      "risposta_numerica": 7,
+      "tolleranza": 0.5,
+      "suggerimento": "70/10.",
+      "spiegazione": "ln 2/ln 1,1 ≈ 7,3."
+    }
+  ]
+}

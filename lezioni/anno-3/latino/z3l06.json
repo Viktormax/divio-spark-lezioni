@@ -1,0 +1,456 @@
+{
+  "id": "z3l06",
+  "titolo": "Volitive, verba timendi, quin e quominus: schema decisionale",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un solo ut, quattro funzioni: come si scopre quale?",
+    "goals": [
+      "Riconoscere le completive volitive (impero, persuadeo ut)",
+      "Usare ne e ut dopo timeo",
+      "Riconoscere quin e quominus",
+      "Scegliere con uno schema fra finale, consecutiva e volitiva"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le <b>completive volitive</b> dipendono da verbi di <b>volontà, comando, richiesta, esortazione, decisione</b>: <i>impero, rogo, oro, peto, hortor, moneo, persuadeo, cogo, curo, statuo, decerno, permitto</i>. Costrutto: <b>ut</b> + congiuntivo (negativa: <b>ne</b>). <i>Caesar militibus imperat ut pontem faciant</i>: «Cesare ordina ai soldati di costruire un ponte». <i>Rogo te ne abeas</i>: «Ti prego di non andare via». Si traducono con «di» + infinito o con «che» + congiuntivo. Il verbo <i>impero</i> regge il dativo di chi riceve l'ordine.",
+      "spiegazioni_alternative": [
+        "Verbo di volontà + ut / ne + congiuntivo.",
+        "Traduzione: «di» + infinito."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la volitiva",
+        "Verbo di comando: imperat.",
+        "Ut pontem faciant: contenuto dell'ordine.",
+        "Traduzione: «di costruire»."
+      ],
+      "prova": {
+        "domanda": "Quale verbo regge una completiva volitiva con ut?",
+        "opzioni": [
+          "video",
+          "gaudeo",
+          "scio",
+          "rogo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Rogo esprime richiesta. Video e scio reggono un'infinitiva; gaudeo un quod o un'infinitiva."
+      },
+      "perche": "Attenzione al significato: la volitiva non è uno scopo. Non dice «perché», ma «che cosa si chiede». Il verbo reggente è sempre un verbo di volontà.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Eccezioni.</b> Non tutti i verbi di volontà reggono ut: <b>iubeo</b> («ordino»), <b>veto</b> («vieto»), <b>sino</b> e <b>patior</b> («permetto») reggono l'<b>accusativo + infinito</b>. Così Cesare in BG I,7: <i>pontem, qui erat ad Genavam, iubet rescindi</i>, «ordina che il ponte che era a Ginevra sia tagliato» (infinito passivo). Con <i>impero</i> si direbbe: <i>imperat ut pontem rescindant</i>. Anche <i>volo, nolo, malo</i> reggono l'infinito: <i>Volo venire</i> o <i>Volo te venire</i>.",
+      "spiegazioni_alternative": [
+        "Iubeo, veto, sino, patior + accusativo + infinito.",
+        "Impero, rogo, oro, persuadeo + ut / ne."
+      ],
+      "esempio_svolto": [
+        "Iubeo o impero?",
+        "Iubeo te venire: accusativo + infinito.",
+        "Impero tibi ut venias: dativo + ut + congiuntivo.",
+        "Stesso significato, due costruzioni."
+      ],
+      "prova": {
+        "domanda": "Quale verbo NON regge ut + congiuntivo?",
+        "opzioni": [
+          "impero",
+          "rogo",
+          "iubeo",
+          "persuadeo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Iubeo regge accusativo + infinito. Gli altri verbi di comando e richiesta reggono ut."
+      },
+      "perche": "Per fissarlo: iubeo e veto hanno una costruzione a parte. Con loro non cercare ut: cerca l'infinito."
+    },
+    {
+      "testo": "<b>Verba timendi.</b> Dopo <i>timeo, vereor, metuo</i> («temo») si usa il congiuntivo con una convenzione al contrario: <b>ne</b> = «che» (si teme che accada), <b>ut</b> o <b>ne non</b> = «che non» (si teme che NON accada). <i>Timeo ne veniat</i>: «Temo che venga». <i>Timeo ut veniat</i>: «Temo che non venga». Il <i>ne</i> qui non è una negazione: è l'introduttore. Il tempo segue la consecutio: <i>Timeo ne venerit</i> («temo che sia venuto»).",
+      "spiegazioni_alternative": [
+        "Timeo ne = temo che.",
+        "Timeo ut (o ne non) = temo che non."
+      ],
+      "esempio_svolto": [
+        "Ne o ut dopo timeo",
+        "Timeo ne veniat: ne = «che», paura che venga.",
+        "Timeo ut veniat: ut = «che non», paura che non venga.",
+        "Attenzione: ne qui non nega."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Metuo ut veniat»?",
+        "opzioni": [
+          "Temo di venire",
+          "Ho paura per farlo venire",
+          "Temo che venga",
+          "Temo che non venga"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Dopo i verba timendi ut equivale a «che non»: la paura è che l'evento non si verifichi."
+      },
+      "perche": "Il paradosso è solo apparente. Il latino pensa la paura come un desiderio rovesciato: temere che qualcosa non succeda è come desiderare che succeda, e per questo usa ut."
+    },
+    {
+      "testo": "<b>Quominus e quin.</b> Dopo i verbi di <b>impedimento</b> (<i>impedio, prohibeo, deterreo</i>) si usa <b>quominus</b> + congiuntivo: <i>Tempestas impediebat quominus naves solverent</i>, «La tempesta impediva alle navi di salpare». Dopo i verbi di <b>dubbio negati</b> (<i>non dubito, quis dubitat?</i>) si usa <b>quin</b> + congiuntivo: <i>Non dubito quin veniat</i>, «Non dubito che verrà». Altri casi: <i>facere non possum quin</i> («non posso non»). Entrambe le congiunzioni contengono già la negazione.",
+      "spiegazioni_alternative": [
+        "Impedimento: quominus.",
+        "Dubbio negato: quin."
+      ],
+      "esempio_svolto": [
+        "Quominus o quin?",
+        "Impediebat: verbo di impedimento, quominus.",
+        "Non dubito: dubbio negato, quin.",
+        "Entrambi con il congiuntivo."
+      ],
+      "prova": {
+        "domanda": "Quale congiunzione si usa dopo «Non dubito»?",
+        "opzioni": [
+          "dum",
+          "quominus",
+          "quod",
+          "quin"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Dopo un verbo di dubbio negato si usa quin + congiuntivo."
+      },
+      "perche": "Una regola semplice: quominus dopo impedire, quin dopo dubitare negato. Se il verbo di dubbio non è negato, si usa invece una interrogativa indiretta (num, an)."
+    },
+    {
+      "testo": "<b>Schema decisionale.</b> Un solo <i>ut</i> può avere quattro funzioni. Per scoprirla: 1) c'è un correlativo (tam, ita, tantus)? È una <b>consecutiva</b>. 2) Il verbo reggente è di volontà o richiesta (impero, rogo)? È una <b>volitiva</b>. 3) È un verbo di paura? <b>Timore</b>. 4) Impedimento o dubbio negato? <b>Quominus</b> o <b>quin</b>. 5) Altrimenti, se il senso è «per», è una <b>finale</b>. Prova sullo schema e poi sull'albero del periodo: <i>Caesar militibus imperavit ut pontem rescinderent ne hostes transirent</i>.",
+      "spiegazioni_alternative": [
+        "Correlativo → consecutiva; verbo di volontà → volitiva.",
+        "Verbo di paura → timore; altrimenti → finale."
+      ],
+      "esempio_svolto": [
+        "Due ut-ne in una frase",
+        "Imperavit: verbo di comando, volitiva: ut pontem rescinderent.",
+        "Ne hostes transirent: scopo del taglio, finale.",
+        "La finale dipende dalla volitiva."
+      ],
+      "prova": {
+        "domanda": "«Adeo timuit ut fugeret»: che cos'è «ut fugeret»?",
+        "opzioni": [
+          "Completiva di timore: «temette di fuggire»",
+          "Consecutiva: «tanto... che fuggì»",
+          "Finale: «temette per fuggire»",
+          "Volitiva: «chiese di fuggire»"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Adeo è un correlativo, quindi ut fugeret è consecutivo. Timuit è un trabocchetto: nella frase conta di più il correlativo adeo che il verbo di paura."
+      },
+      "perche": "Un trucco per i casi doppi: la proposizione che dipende da un verbo di volontà è la volitiva; quella che dice «perché» subito dopo è la finale. Possono comparire insieme.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si traduce «Timeo ut veniat»?",
+      "opzioni": [
+        "Temo che venga",
+        "Temo che non venga",
+        "Temo di venire",
+        "Ho paura per farlo venire"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Temo che non venga",
+      "spiegazione": "Dopo timeo ut vale «che non»: si teme che non accada."
+    },
+    {
+      "domanda": "Quale verbo NON regge ut + congiuntivo?",
+      "opzioni": [
+        "rogo",
+        "iubeo",
+        "persuadeo",
+        "impero"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "iubeo",
+      "spiegazione": "Iubeo regge accusativo + infinito; gli altri reggono ut."
+    },
+    {
+      "domanda": "Dopo quale verbo si usa quominus?",
+      "opzioni": [
+        "timeo",
+        "rogo",
+        "impedio",
+        "hortor"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "impedio",
+      "spiegazione": "Quominus segue i verbi di impedimento (impedio, prohibeo, deterreo)."
+    },
+    {
+      "domanda": "«Adeo timuit ut fugeret» contiene:",
+      "opzioni": [
+        "una finale: «per fuggire»",
+        "una completiva di timore: ut = «che non»",
+        "una volitiva: «chiese di fuggire»",
+        "una consecutiva: adeo annuncia l'effetto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "una consecutiva: adeo annuncia l'effetto",
+      "spiegazione": "Adeo è un correlativo: la subordinata è consecutiva, anche se nella reggente c'è un verbo di timore."
+    },
+    {
+      "domanda": "In «Rogo ne abeas» ne introduce:",
+      "opzioni": [
+        "una completiva di timore",
+        "una finale: «perché non»",
+        "una consecutiva negativa",
+        "una volitiva negativa"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "una volitiva negativa",
+      "spiegazione": "Rogo è un verbo di richiesta: ne abeas è la volitiva negativa."
+    },
+    {
+      "domanda": "Come si traduce «Non dubito quin veniat»?",
+      "opzioni": [
+        "Non dubito che verrà",
+        "Non dubito per venire",
+        "Non dubito perché viene",
+        "Dubito che venga"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Non dubito che verrà",
+      "spiegazione": "Dopo un dubbio negato quin + congiuntivo equivale a «che»."
+    },
+    {
+      "domanda": "Fra finale, consecutiva, volitiva e timore: quante usano ne come introduttore o negazione (escludi il timore)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Finale e volitiva usano ne; la consecutiva ut non.",
+      "spiegazione": "Ne è la negazione della finale e della volitiva: due. La consecutiva ha ut non."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l06-a",
+      "type": "ordina",
+      "lez": "z3l06",
+      "liv": "base",
+      "titolo": "Lo schema decisionale",
+      "q": "Metti in ordine le domande dello schema per capire che cos'è un ut.",
+      "items": [
+        "C'è un correlativo (tam, ita, tantus)? Allora è una consecutiva",
+        "Il verbo reggente indica volontà o richiesta? Allora è una volitiva",
+        "Il verbo reggente indica paura? Allora è una completiva di timore",
+        "Il verbo reggente indica impedimento o dubbio negato? Allora è quominus o quin",
+        "Altrimenti, se il senso è «per», è una finale"
+      ],
+      "nota": "Prima si cerca il correlativo: è il segnale più sicuro."
+    },
+    {
+      "id": "esla3-z3l06-b",
+      "type": "completa",
+      "lez": "z3l06",
+      "liv": "medio",
+      "titolo": "Traduci i costrutti",
+      "q": "Completa le traduzioni.",
+      "righe": [
+        "<i>Caesar militibus imperat ut pontem faciant.</i> «Cesare {{r:ordina|comanda}} ai soldati {{r:di costruire|di fare|di edificare}} un ponte.»",
+        "<i>Timeo ne veniat.</i> «{{r:Temo}} che {{r:venga|arrivi}}.»",
+        "<i>Timeo ut veniat.</i> «Temo che {{r:non venga|non arrivi}}.»",
+        "<i>Tempestas impediebat quominus naves solverent.</i> «La tempesta {{r:impediva}} alle navi di {{r:salpare|partire|prendere il mare}}.»",
+        "<i>Non dubito quin veniat.</i> Quin = {{s:*che|affinché non|poiché}}"
+      ],
+      "hint": [
+        "Impero regge ut e il dativo.",
+        "Ut dopo timeo = «che non».",
+        "Quominus dopo impedire."
+      ],
+      "svolto": [
+        "Impero + dativo + ut: «ordina di».",
+        "Timeo ne: «temo che».",
+        "Timeo ut: «temo che non».",
+        "Impediebat quominus: «impediva di».",
+        "Dopo un dubbio negato quin vale «che»."
+      ]
+    },
+    {
+      "id": "esla3-z3l06-c",
+      "type": "problema",
+      "lez": "z3l06",
+      "liv": "verifica",
+      "titolo": "Una volitiva negativa",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Rogo te ne abeas.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Ne abeas» è:",
+          "o": [
+            "una completiva di timore",
+            "una volitiva negativa",
+            "una consecutiva negativa",
+            "una finale negativa"
+          ],
+          "a": 1,
+          "svolto": [
+            "Rogo regge la volitiva con ut o ne."
+          ],
+          "hint": [
+            "Quale verbo regge la subordinata?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Abeas» è:",
+          "o": [
+            "congiuntivo imperfetto di abeo, 2ª singolare",
+            "indicativo presente di abeo, 2ª singolare",
+            "congiuntivo presente di abeo, 2ª singolare",
+            "futuro di abeo, 2ª singolare"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ab-e-as: congiuntivo presente di eo (eam, eas, eat)."
+          ],
+          "hint": [
+            "Il congiuntivo presente di eo è eam, eas."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Temo che tu vada via",
+            "Ti prego perché non vai via",
+            "Ti prego di non andare via",
+            "Ti prego tanto che non vai via"
+          ],
+          "a": 2,
+          "svolto": [
+            "Rogo + ne + congiuntivo: «prego di non»."
+          ],
+          "hint": [
+            "La volitiva si traduce con «di» + infinito."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l06-ap",
+      "type": "aperta",
+      "lez": "z3l06",
+      "liv": "medio",
+      "titolo": "Finale o consecutiva",
+      "q": "Come distinguo una finale da una consecutiva? Porta due esempi latini con la traduzione.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "La finale dice lo scopo, la consecutiva l'effetto. In una finale c'è ut o ne con il congiuntivo e di solito non c'è un correlativo: <i>Venit ut videat</i>, «viene per vedere». In una consecutiva nella reggente c'è un correlativo come tam, ita o tantus e la subordinata ha ut o ut non: <i>Tam fortis est ut omnes eum timeant</i>, «è tanto forte che tutti lo temono». Anche la negazione cambia: ne nella finale, ut non nella consecutiva.",
+      "concetti": [
+        {
+          "k": "sco",
+          "nome": "La finale dice lo scopo",
+          "sin": [
+            "scopo",
+            "fine",
+            "per cui",
+            "finalità"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "eff",
+          "nome": "La consecutiva dice l'effetto o la conseguenza",
+          "sin": [
+            "effetto",
+            "conseguenza",
+            "risultato"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cor",
+          "nome": "Nella consecutiva c'è un correlativo (tam, ita, tantus)",
+          "sin": [
+            "correlativ*",
+            "tam",
+            "ita",
+            "tantus",
+            "talis"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "neg",
+          "nome": "La negazione è ne nella finale e ut non nella consecutiva",
+          "sin": [
+            "ne+ut non",
+            "ut non",
+            "ne e ut non"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ex",
+          "nome": "Esempi con traduzione",
+          "sin": [
+            "viene per vedere",
+            "tanto forte",
+            "per vedere",
+            "tanto... che",
+            "tanto che",
+            "affinché"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini: finale, consecutiva, ut, ne",
+          "sin": [
+            "finale",
+            "consecutiva",
+            "ut",
+            "congiuntivo",
+            "tam"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Che cosa dice la finale?",
+        "Che cosa dice la consecutiva?",
+        "Quale segnale hai nella reggente?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: scopo/effetto, correlativo, negazione",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: finale, consecutiva, correlativo",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempi latini con traduzione",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

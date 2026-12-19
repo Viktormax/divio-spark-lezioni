@@ -1,0 +1,423 @@
+{
+  "id": "Z4m01",
+  "titolo": "Bisezione e formule parametriche",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Ti serve il seno di 22,5° e non c'è nella tabella degli angoli notevoli. Ma 22,5° è la metà di 45°, e di 45° sai tutto. Dimezzare un angolo si può fare: basta leggere la duplicazione al contrario.",
+    "goals": [
+      "Ricavare sin(α/2), cos(α/2) e tan(α/2) dalla duplicazione",
+      "Scegliere il segno dal quadrante di α/2",
+      "Usare t = tan(α/2) per scrivere seno e coseno come frazioni",
+      "Calcolare 15°, 22,5° e 75° in forma esatta"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dalla duplicazione scrivi cos α = 1 − 2sin²(α/2) e cos α = 2cos²(α/2) − 1. Isoli il quadrato e prendi la radice: <b>sin(α/2) = ±√((1 − cos α)/2)</b> e <b>cos(α/2) = ±√((1 + cos α)/2)</b>. Conosci il coseno di α e ottieni seno e coseno della metà.",
+      "spiegazioni_alternative": [
+        "Regola rapida: per il seno della metà usa 1 − cos α, per il coseno della metà usa 1 + cos α. Poi dividi per 2 e fai la radice."
+      ],
+      "esempio_svolto": [
+        "Calcolare sin 22,5° e cos 22,5°",
+        "Metà di α = 45°, con cos 45° = √2/2.",
+        "sin²22,5° = (1 − √2/2)/2 = (2 − √2)/4. cos²22,5° = (1 + √2/2)/2 = (2 + √2)/4.",
+        "22,5° è nel primo quadrante: segni positivi.",
+        "sin 22,5° = <b>√(2 − √2)/2</b> ≈ 0,383 e cos 22,5° = <b>√(2 + √2)/2</b> ≈ 0,924."
+      ],
+      "prova": {
+        "domanda": "Quanto vale cos 22,5°?",
+        "opzioni": [
+          "√(2 − √2)/2",
+          "√(2 + √2)/2",
+          "√2/4",
+          "(2 + √2)/4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "cos²22,5° = (2 + √2)/4 e il coseno nel primo quadrante è positivo: √(2 + √2)/2 ≈ 0,924. (2 + √2)/4 è il quadrato, non il coseno."
+      },
+      "perche": "Seno e coseno di α/2 al quadrato dipendono solo da cos α. La radice ha due segni: quale vale lo decide il quadrante di α/2."
+    },
+    {
+      "testo": "Il segno non lo decide la formula: lo decide l'angolo <b>α/2</b>. Se α sta tra 0° e 360°, la metà sta tra 0° e 180°: il seno di α/2 è <b>sempre positivo</b>. Il coseno di α/2 è positivo se α è minore di 180° e negativo se è maggiore. Sposta P su α = 240°, poi su α/2 = 120°, e confronta i segni.",
+      "esempio_svolto": [
+        "Se cos α = −7/25 e α sta tra 180° e 270°, calcolare sin(α/2), cos(α/2) e tan(α/2)",
+        "α/2 sta tra 90° e 135°: secondo quadrante, seno positivo e coseno negativo.",
+        "sin²(α/2) = (1 + 7/25)/2 = 16/25, quindi sin(α/2) = <b>4/5</b>.",
+        "cos²(α/2) = (1 − 7/25)/2 = 9/25, quindi cos(α/2) = <b>−3/5</b>.",
+        "tan(α/2) = (4/5)/(−3/5) = <b>−4/3</b>.",
+        "Controllo: cos α = cos²(α/2) − sin²(α/2) = 9/25 − 16/25 = −7/25 ✓."
+      ],
+      "prova": {
+        "domanda": "cos α = −7/25, con α tra 90° e 180°. Quanto vale cos(α/2)?",
+        "opzioni": [
+          "−3/5",
+          "3/5",
+          "4/5",
+          "−4/5"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "α/2 sta tra 45° e 90°, primo quadrante: coseno positivo. cos²(α/2) = (1 − 7/25)/2 = 9/25, quindi 3/5."
+      },
+      "perche": "Il quadrante di α/2 è l'unica informazione che serve per il segno. Controlla sempre con cos α = cos²(α/2) − sin²(α/2).",
+      "interattivo": true
+    },
+    {
+      "testo": "Per la tangente non serve scegliere il segno. Dividi seno e coseno di α/2 e moltiplica sopra e sotto per 2cos(α/2) oppure per 2sin(α/2): <b>tan(α/2) = sin α/(1 + cos α) = (1 − cos α)/sin α</b>. Il segno è già dentro sin α.",
+      "esempio_svolto": [
+        "Calcolare tan 22,5° e tan 15°",
+        "tan 22,5°, con α = 45°: (√2/2)/(1 + √2/2) = √2/(2 + √2).",
+        "Razionalizzo: √2(2 − √2)/(4 − 2) = (2√2 − 2)/2 = <b>√2 − 1</b> ≈ 0,414.",
+        "tan 15°, con α = 30°: (1/2)/(1 + √3/2) = 1/(2 + √3) = <b>2 − √3</b> ≈ 0,268."
+      ],
+      "prova": {
+        "domanda": "Quanto vale tan 75°? Usa α = 150°.",
+        "opzioni": [
+          "2 − √3",
+          "2 + √3",
+          "√3 − 1",
+          "1/2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "sin 150°/(1 + cos 150°) = (1/2)/(1 − √3/2) = 1/(2 − √3) = 2 + √3 ≈ 3,73."
+      },
+      "perche": "Il rapporto non cambia se moltiplichi numeratore e denominatore per lo stesso numero. Attenzione al denominatore: sin α/(1 + cos α) non esiste per α = 180°."
+    },
+    {
+      "testo": "Con la bisezione ottieni i valori esatti di 15° e 75°, metà di 30° e di 150°. Escono radicali doppi come √(2 + √3), che si semplificano: <b>√(2 + √3)/2 = (√6 + √2)/4</b>. Per controllare, eleva al quadrato: ((√6 + √2)/4)² = (8 + 2√12)/16 = (2 + √3)/4.",
+      "approfondimento": "Da tenere a portata di mano: sin 15° = (√6 − √2)/4, cos 15° = (√6 + √2)/4, tan 15° = 2 − √3; sin 75° = (√6 + √2)/4, cos 75° = (√6 − √2)/4, tan 75° = 2 + √3. Le coppie 15° e 75° sono complementari, per questo i valori si scambiano.",
+      "esempio_svolto": [
+        "Calcolare sin 75° e cos 75°",
+        "α = 150°, cos 150° = −√3/2. α/2 = 75° è nel primo quadrante.",
+        "sin²75° = (1 + √3/2)/2 = (2 + √3)/4, quindi sin 75° = √(2 + √3)/2 = <b>(√6 + √2)/4</b> ≈ 0,966.",
+        "cos²75° = (1 − √3/2)/2 = (2 − √3)/4, quindi cos 75° = <b>(√6 − √2)/4</b> ≈ 0,259.",
+        "Controllo: sin²75° + cos²75° = (2 + √3 + 2 − √3)/4 = 1 ✓."
+      ],
+      "prova": {
+        "domanda": "Quanto vale sin 15°?",
+        "opzioni": [
+          "(√6 − √2)/4",
+          "(√6 + √2)/4",
+          "√3/4",
+          "(2 − √3)/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin²15° = (1 − √3/2)/2 = (2 − √3)/4. La radice dà √(2 − √3)/2 = (√6 − √2)/4 ≈ 0,259. (2 − √3)/4 è il quadrato."
+      },
+      "perche": "Il radicale doppio non è sbagliato, ma la forma con due radicali semplici è più comoda nei calcoli."
+    },
+    {
+      "testo": "Ponendo <b>t = tan(α/2)</b>, seno, coseno e tangente di α diventano frazioni di t: <b>sin α = 2t/(1 + t²)</b>, <b>cos α = (1 − t²)/(1 + t²)</b>, <b>tan α = 2t/(1 − t²)</b>. Valgono per α diverso da 180° + 360°k, dove tan(α/2) non esiste.",
+      "esempio_svolto": [
+        "Se tan(α/2) = 1/2, trovare sin α e cos α",
+        "sin α = 2 · (1/2)/(1 + 1/4) = 1/(5/4) = <b>4/5</b>.",
+        "cos α = (1 − 1/4)/(1 + 1/4) = (3/4)/(5/4) = <b>3/5</b>.",
+        "Controllo: (4/5)² + (3/5)² = 1 ✓."
+      ],
+      "prova": {
+        "domanda": "Se t = tan(α/2) = 1, quanto vale sin α?",
+        "opzioni": [
+          "1/2",
+          "√2/2",
+          "1",
+          "0"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2 · 1/(1 + 1) = 1. Infatti α = 90°."
+      },
+      "perche": "sin α = 2 sin(α/2)cos(α/2). Dividi sopra e sotto per cos²(α/2) e scrivi 1 = sin² + cos² al denominatore: esce 2t/(t² + 1)."
+    },
+    {
+      "testo": "A cosa servono: trasformano un'equazione lineare in seno e coseno in un'equazione di secondo grado in t. Con t = tan(x/2) scrivi sin x e cos x come frazioni, moltiplichi per 1 + t² e risolvi. Poi torni a x. Controlla a parte x = 180° + 360°k, che la sostituzione non può raggiungere.",
+      "esempio_svolto": [
+        "Risolvere sin x + cos x = 1",
+        "Pongo t = tan(x/2): 2t/(1 + t²) + (1 − t²)/(1 + t²) = 1.",
+        "Moltiplico per 1 + t²: 2t + 1 − t² = 1 + t², cioè 2t − 2t² = 0.",
+        "2t(1 − t) = 0: t = 0 oppure t = 1.",
+        "t = 0 dà x/2 = kπ, quindi <b>x = 2kπ</b>. t = 1 dà x/2 = π/4 + kπ, quindi <b>x = π/2 + 2kπ</b>.",
+        "Caso escluso x = π: sin π + cos π = −1 ≠ 1, non è soluzione."
+      ],
+      "prova": {
+        "domanda": "Con t = tan(x/2), cos x = 0 diventa un'equazione in t. Quale?",
+        "opzioni": [
+          "1 + t² = 0",
+          "2t = 0",
+          "1 − t² = 0",
+          "t² = 2"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "cos x = (1 − t²)/(1 + t²) si annulla quando il numeratore è zero: t = ±1, cioè x = ±π/2 + 2kπ."
+      },
+      "perche": "Il metodo funziona per qualsiasi equazione a sin x + b cos x = c. Il caso escluso va sempre provato a mano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "cos α = 7/25 con α nel primo quadrante. Quanto vale cos(α/2)?",
+      "opzioni": [
+        "4/5",
+        "3/5",
+        "−4/5",
+        "24/25"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "4/5",
+      "spiegazione": "cos²(α/2) = (1 + 7/25)/2 = 16/25. α/2 è nel primo quadrante: +4/5."
+    },
+    {
+      "domanda": "Calcola tan 22,5° con tre decimali.",
+      "risposta_numerica": 0.414,
+      "tolleranza": 0.002,
+      "suggerimento": "tan(α/2) = sin α/(1 + cos α), con α = 45°.",
+      "spiegazione": "(√2/2)/(1 + √2/2) = √2 − 1 ≈ 0,414."
+    },
+    {
+      "domanda": "α = 300°. Che segno hanno sin(α/2) e cos(α/2)?",
+      "opzioni": [
+        "seno negativo e coseno positivo",
+        "seno e coseno entrambi positivi",
+        "seno positivo e coseno negativo",
+        "seno e coseno entrambi negativi"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "seno positivo e coseno negativo",
+      "spiegazione": "α/2 = 150°, secondo quadrante: seno positivo, coseno negativo."
+    },
+    {
+      "domanda": "Per trovare sin 15° Marta scrive sin 15° = √((1 − cos 15°)/2). Dov'è l'errore?",
+      "opzioni": [
+        "Il numeratore deve essere 1 + cos, non 1 − cos",
+        "La radice va tolta: sin 15° = (1 − cos 15°)/2",
+        "Il denominatore deve essere 4 invece di 2",
+        "Nella formula va cos 30°, il doppio di 15°, non cos 15°"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Nella formula va cos 30°, il doppio di 15°, non cos 15°",
+      "spiegazione": "La formula vuole il coseno dell'angolo intero α = 30°: sin 15° = √((1 − cos 30°)/2)."
+    },
+    {
+      "domanda": "Quale formula per tan(α/2) non obbliga a scegliere un segno?",
+      "opzioni": [
+        "±√((1 − cos α)/(1 + cos α))",
+        "sin α/(1 + cos α)",
+        "(1 − cos α)/(1 + cos α)",
+        "±√((1 + cos α)/(1 − cos α))"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "sin α/(1 + cos α)",
+      "spiegazione": "sin α/(1 + cos α) ha il segno già dentro sin α. (1 − cos α)/(1 + cos α) è tan²(α/2), non la tangente."
+    },
+    {
+      "domanda": "Se tan(α/2) = 3/4, quanto vale sin α?",
+      "risposta_numerica": 0.96,
+      "tolleranza": 0.005,
+      "suggerimento": "sin α = 2t/(1 + t²).",
+      "spiegazione": "2 · 0,75/(1 + 0,5625) = 1,5/1,5625 = 0,96 = 24/25."
+    },
+    {
+      "domanda": "Per quale angolo le formule parametriche con t = tan(α/2) non si possono usare?",
+      "opzioni": [
+        "α = 180°",
+        "α = 0°",
+        "α = 270°",
+        "α = 90°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "α = 180°",
+      "spiegazione": "Per α = 180° l'angolo α/2 vale 90° e tan 90° non esiste."
+    },
+    {
+      "domanda": "Con t = tan(x/2), l'equazione sin x + cos x = 1 diventa 2t − 2t² = 0. Quali valori di t?",
+      "opzioni": [
+        "t = 0 oppure t = −1",
+        "t = 1 oppure t = 2",
+        "solo t = 1",
+        "t = 0 oppure t = 1"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "t = 0 oppure t = 1",
+      "spiegazione": "2t(1 − t) = 0: t = 0 oppure t = 1."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m1-01-b",
+      "type": "espressione",
+      "lez": "Z4m01",
+      "liv": "base",
+      "titolo": "Seno al quadrato di 22,5°",
+      "q": "Calcola sin² 22,5° con la formula di bisezione. Una riga per passaggio, fino a un solo numero con i radicali semplificati.",
+      "start": "sin(pi/8)^2",
+      "forma": [
+        "numeroRad"
+      ],
+      "min": 3,
+      "hint": [
+        "sin²(α/2) = (1 − cos α)/2, con α = 45°.",
+        "cos 45° = √2/2.",
+        "Porta tutto allo stesso denominatore."
+      ],
+      "svolto": [
+        {
+          "e": "(1-cos(pi/4))/2",
+          "c": "bisezione con α = 45°"
+        },
+        {
+          "e": "(1-sqrt(2)/2)/2",
+          "c": "cos 45° = √2/2"
+        },
+        {
+          "e": "(2-sqrt(2))/4",
+          "c": "denominatore comune"
+        }
+      ],
+      "errs": [
+        {
+          "e": "(1+cos(pi/4))/2",
+          "msg": "Per il seno al quadrato la formula ha 1 − cos α, non 1 + cos α."
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-01-m",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "Z4m01",
+      "liv": "medio",
+      "titolo": "Equazione con la bisezione",
+      "q": "Risolvi nell’intervallo [0; 2π): sin(x/2) = cos x.",
+      "eq": "sin(x/2)=cos(x)",
+      "int": [
+        "0",
+        "2*pi"
+      ],
+      "intTxt": "[0; 2π)",
+      "sol": [
+        "pi/3",
+        "5*pi/3"
+      ],
+      "hint": [
+        "Scrivi cos x con la duplicazione dell’angolo x/2: cos x = 1 − 2sin²(x/2).",
+        "Poni s = sin(x/2): 2s² + s − 1 = 0.",
+        "Se x sta in [0; 2π), x/2 sta in [0; π): il seno non è negativo."
+      ],
+      "svolto": [
+        "cos x = 1 − 2sin²(x/2), quindi s = 1 − 2s² con s = sin(x/2).",
+        "2s² + s − 1 = 0 dà s = 1/2 oppure s = −1.",
+        "s = −1 è impossibile: x/2 sta in [0; π) e lì il seno non è negativo.",
+        "sin(x/2) = 1/2 dà x/2 = π/6 oppure 5π/6, cioè x = π/3 oppure x = 5π/3."
+      ]
+    },
+    {
+      "id": "esz4m1-01-v",
+      "type": "problema",
+      "lez": "Z4m01",
+      "liv": "verifica",
+      "titolo": "Bisezione, tangente e formule parametriche",
+      "min": 10,
+      "q": "Un angolo α ha cos α = −7/25 e sta tra 180° e 270°.",
+      "dati": [
+        "cos α = −7/25",
+        "180° < α < 270°"
+      ],
+      "parti": [
+        {
+          "q": "Calcola sin α.",
+          "sol": {
+            "v": -0.96,
+            "tol": 0.001
+          },
+          "hint": [
+            "sin²α = 1 − cos²α.",
+            "Terzo quadrante: il seno è negativo."
+          ],
+          "errs": [
+            {
+              "v": 0.96,
+              "msg": "Nel terzo quadrante il seno è negativo."
+            }
+          ],
+          "svolto": [
+            "sin²α = 1 − 49/625 = 576/625, sin α = −24/25 = −0,96."
+          ]
+        },
+        {
+          "q": "Calcola sin(α/2).",
+          "sol": {
+            "v": 0.8,
+            "tol": 0.001
+          },
+          "hint": [
+            "sin²(α/2) = (1 − cos α)/2.",
+            "α/2 sta tra 90° e 135°: il seno è positivo."
+          ],
+          "errs": [
+            {
+              "v": -0.8,
+              "msg": "α/2 sta nel secondo quadrante: il seno è positivo."
+            },
+            {
+              "v": 0.6,
+              "msg": "Per il seno al quadrato la formula ha 1 − cos α: (1 + 7/25)/2 = 16/25."
+            }
+          ],
+          "svolto": [
+            "sin²(α/2) = (1 + 7/25)/2 = 16/25, quindi sin(α/2) = 4/5 = 0,8."
+          ]
+        },
+        {
+          "q": "Calcola cos(α/2).",
+          "sol": {
+            "v": -0.6,
+            "tol": 0.001
+          },
+          "hint": [
+            "cos²(α/2) = (1 + cos α)/2.",
+            "Secondo quadrante: il coseno è negativo."
+          ],
+          "errs": [
+            {
+              "v": 0.6,
+              "msg": "α/2 sta nel secondo quadrante: il coseno è negativo."
+            }
+          ],
+          "svolto": [
+            "cos²(α/2) = (1 − 7/25)/2 = 9/25, quindi cos(α/2) = −3/5 = −0,6."
+          ]
+        },
+        {
+          "q": "Calcola tan(α/2) con la formula sin α/(1 + cos α).",
+          "sol": {
+            "v": -1.3333333333333333,
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Usa sin α = −24/25 e cos α = −7/25."
+          ],
+          "errs": [
+            {
+              "v": -0.75,
+              "msg": "Hai scritto il rapporto rovesciato: la tangente è seno su coseno."
+            }
+          ],
+          "svolto": [
+            "(−24/25)/(1 − 7/25) = (−24/25)/(18/25) = −24/18 = −4/3."
+          ]
+        },
+        {
+          "q": "Con t = tan(α/2) = −4/3, calcola (1 − t²)/(1 + t²): deve essere cos α.",
+          "sol": {
+            "v": -0.28,
+            "tol": 0.001
+          },
+          "hint": [
+            "t² = 16/9."
+          ],
+          "svolto": [
+            "(1 − 16/9)/(1 + 16/9) = (−7/9)/(25/9) = −7/25 = −0,28, come cos α."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "Z4fi10",
+  "titolo": "Mente e corpo: dualismo, passioni, Elisabetta",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Come può la mente, che non ha estensione né peso, muovere il corpo? Nel 1643 una principessa lo chiede a Cartesio in una lettera. La risposta non la convince, e la domanda è ancora aperta.",
+    "goals": [
+      "Spiegare il problema dell'interazione",
+      "Descrivere la ghiandola pineale",
+      "Presentare l'obiezione di Elisabetta di Boemia (1643)",
+      "Elencare le passioni primitive",
+      "Confrontare con la discussione attuale mente-cervello"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se mente e corpo sono due sostanze diverse (una pensa, l'altra occupa spazio), il <b>dualismo</b> ha un problema. Decidi di alzare un braccio (mente) e il braccio si alza (corpo). Uno spillo ti punge (corpo) e senti dolore (mente). Come interagiscono? Questo è il <b>problema dell'interazione</b>.",
+      "prova": {
+        "domanda": "Perché il dualismo cartesiano ha un problema?",
+        "opzioni": [
+          "Non spiega come una sostanza pensante possa muovere un corpo esteso",
+          "Nega del tutto l'esistenza della mente e del pensiero",
+          "Nega l'esistenza del corpo e del mondo materiale",
+          "Non usa la matematica nelle dimostrazioni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Manca il legame fra le due sostanze."
+      },
+      "perche": "Ciò che non occupa spazio non sembra poter spingere ciò che lo occupa."
+    },
+    {
+      "testo": "<b>Elisabetta di Boemia</b> (1618-1680), principessa del Palatinato, legge le <i>Meditazioni</i> e scrive a Cartesio il 16 maggio 1643. La sua è una delle obiezioni più acute. Leggi la parafrasi.",
+      "perche": "L'obiezione è precisa: se muovere significa spingere, serve contatto, e il contatto richiede estensione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Cartesio risponde il 21 maggio 1643: ci sono tre «nozioni primitive», non riducibili l'una all'altra: l'anima, il corpo e l'<b>unione</b> di anima e corpo, che si conosce con la vita di ogni giorno più che con la mente. Nelle <i>Passioni dell'anima</i> (1649) indica anche dove l'anima agisce sul corpo: la <b>ghiandola pineale</b> (epifisi), che pensava unica e al centro del cervello.",
+      "prova": {
+        "domanda": "Che cosa risponde Cartesio a Elisabetta?",
+        "opzioni": [
+          "L'unione di anima e corpo è una nozione primitiva",
+          "Che il corpo non esiste come sostanza reale",
+          "Che l'anima in realtà è fatta di materia sottile",
+          "Che la domanda di Elisabetta è sbagliata e senza senso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Introduce una terza nozione primitiva."
+      },
+      "perche": "Elisabetta non si accontenta e continua a chiedere. Oggi la pineale produce melatonina, ormone legato al sonno, e non ha il ruolo che Cartesio le assegnava."
+    },
+    {
+      "testo": "Nelle <i>Passioni dell'anima</i> (1649) Cartesio spiega le emozioni come effetto dell'unione di mente e corpo. Le passioni primitive sono sei: <b>meraviglia, amore, odio, desiderio, gioia, tristezza</b>. Le altre sono combinazioni. Le passioni non sono da eliminare: ci fanno desiderare ciò che è utile ed evitare ciò che è dannoso. Il compito della ragione è usarle bene.",
+      "esempio_svolto": [
+        "Passioni come segnali",
+        "La tristezza ci avvisa di una perdita.",
+        "La gioia ci avvisa di un bene.",
+        "La ragione valuta se il segnale è affidabile."
+      ],
+      "prova": {
+        "domanda": "Quale non è una delle sei passioni primitive?",
+        "opzioni": [
+          "La meraviglia",
+          "La gioia",
+          "L'amore",
+          "La paura"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La paura è una passione derivata."
+      },
+      "perche": "Per Cartesio il controllo delle passioni è il centro della morale."
+    },
+    {
+      "testo": "Oggi molti studiosi sono scettici verso il dualismo nella forma di Cartesio. Le neuroscienze mostrano che quando pensi o provi un'emozione si attivano aree del cervello. Resta una domanda aperta: l'esperienza soggettiva (come «si sente» il rosso, il dolore) si spiega solo con il cervello? Alcuni dicono di sì, altri no. Il problema nato con Elisabetta e Cartesio è ancora discusso.",
+      "spiegazioni_alternative": [
+        "Monismo materialista: la mente è ciò che fa il cervello. Dualismo: mente e corpo sono due cose diverse."
+      ],
+      "prova": {
+        "domanda": "Quale posizione è un monismo materialista?",
+        "opzioni": [
+          "Mente e corpo sono due sostanze separate",
+          "La mente è ciò che fa il cervello",
+          "Esiste solo la mente",
+          "Il corpo non esiste"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Una sola realtà, materiale."
+      },
+      "perche": "Neutrale: qui si espongono le posizioni, senza sceglierne una."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti anni passano fra le Meditazioni (1641) e le Passioni dell'anima (1649)?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "1649 − 1641.",
+      "spiegazione": "8 anni."
+    },
+    {
+      "domanda": "Chi direbbe: «Se la mente non occupa spazio, come fa a spingere il braccio?»",
+      "opzioni": [
+        "Un filosofo materialista",
+        "Elisabetta di Boemia",
+        "Un filosofo aristotelico",
+        "L'astronomo Tolomeo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Elisabetta di Boemia",
+      "spiegazione": "È l'obiezione della lettera del 1643."
+    },
+    {
+      "domanda": "Quale affermazione su Cartesio è sbagliata?",
+      "opzioni": [
+        "Elencò sei passioni primitive",
+        "Indicò la pineale come sede dell'anima",
+        "Riconobbe l'unione di anima e corpo",
+        "Pensava che le passioni vadano eliminate"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Pensava che le passioni vadano eliminate",
+      "spiegazione": "Le passioni vanno usate, non eliminate."
+    },
+    {
+      "domanda": "Dove collocava Cartesio l'azione dell'anima sul corpo?",
+      "opzioni": [
+        "Nella ghiandola pineale",
+        "Nel cuore pulsante",
+        "Nel fegato umano",
+        "Nella mano destra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nella ghiandola pineale",
+      "spiegazione": "La pineale è unica e al centro del cervello."
+    },
+    {
+      "domanda": "Quale elenco contiene solo passioni primitive?",
+      "opzioni": [
+        "Paura, speranza, ira, gioia, amore, odio",
+        "Gelosia, pietà, ira, amore, tristezza, gioia",
+        "Meraviglia, amore, odio, desiderio, gioia, tristezza",
+        "Orgoglio, invidia, ira, amore, gioia, odio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Meraviglia, amore, odio, desiderio, gioia, tristezza",
+      "spiegazione": "Sono le sei dell'art. 69 delle Passioni."
+    },
+    {
+      "domanda": "Che cosa chiede Elisabetta nella lettera?",
+      "opzioni": [
+        "Se Dio esista",
+        "Come si dimostri un teorema",
+        "Come l'anima muova il corpo",
+        "Che cosa sia la geometria"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Come l'anima muova il corpo",
+      "spiegazione": "È il problema dell'interazione."
+    },
+    {
+      "domanda": "Che cosa sostiene un monista materialista?",
+      "opzioni": [
+        "Che esiste una sola realtà, materiale",
+        "Che esistono due sostanze distinte",
+        "Che esiste solo la mente e nulla di materiale",
+        "Che il cervello non c'è affatto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Che esiste una sola realtà, materiale",
+      "spiegazione": "È la posizione opposta al dualismo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi10-a",
+      "type": "completa",
+      "lez": "Z4fi10",
+      "mod": "fi4car",
+      "liv": "base",
+      "titolo": "Mente e corpo",
+      "q": "Completa.",
+      "righe": [
+        "La sostanza pensante si chiama «res {{t:cogitans}}».",
+        "La sostanza estesa si chiama «res {{t:extensa}}».",
+        "Cartesio colloca il punto d’incontro nella ghiandola {{t:pineale}}.",
+        "La domanda su come mente e corpo interagiscano fu posta nel 1643 da {{s:*Elisabetta di Boemia|Maria Stuarda|Cristina di Svezia}}."
+      ],
+      "nota": "Lettere di Elisabetta, 1643."
+    }
+  ]
+}

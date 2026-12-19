@@ -1,0 +1,375 @@
+{
+  "id": "Z2sc16",
+  "titolo": "Relazioni fra specie: competizione, predazione, simbiosi",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel primo anno hai visto chi mangia chi. In un ecosistema reale c'è molto di più: specie che si contendono lo stesso cibo, che si aiutano, che si imitano e che si sono modellate a vicenda. Darwin riuscì a prevedere l'esistenza di una falena guardando un fiore.",
+    "goals": [
+      "Classificare le relazioni con i segni (+, −, 0)",
+      "Spiegare l'esclusione competitiva e la divisione delle nicchie",
+      "Descrivere le oscillazioni predatore-preda",
+      "Distinguere parassitismo, mutualismo e commensalismo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le relazioni fra due specie si descrivono con i <b>segni</b>: effetto su ciascuna (+ favorita, − danneggiata, 0 nessun effetto).<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Relazione</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Specie A</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Specie B</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Esempio</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">competizione</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">−</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">−</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">due piante che usano la luce</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">predazione</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">+</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">−</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">leone e zebra</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">parassitismo</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">+</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">−</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">zecca e cane</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">mutualismo</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">+</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">+</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ape e fiore</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">commensalismo</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">+</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">0</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">orchidea epifita su un albero</td></tr></table></div>Predazione e parassitismo hanno gli stessi segni: il predatore uccide e mangia la preda subito, il parassita vive a spese dell'ospite, di solito senza ucciderlo in fretta. Il termine <b>simbiosi</b> indica una convivenza stretta e prolungata, di qualsiasi tipo.",
+      "spiegazioni_alternative": [
+        "Competizione (−,−). Predazione e parassitismo (+,−). Mutualismo (+,+). Commensalismo (+,0).",
+        "Simbiosi = convivenza stretta, non solo mutualismo."
+      ],
+      "esempio_svolto": [
+        "Remora attaccata a uno squalo: mangia gli avanzi, lo squalo non ne ha né danno né vantaggio: (+,0).",
+        "Tenia nell'intestino: parassitismo (+,−)."
+      ],
+      "prova": {
+        "domanda": "Un fungo e un albero si scambiano nutrienti: il fungo riceve zuccheri, l'albero acqua e sali minerali. Che relazione è?",
+        "opzioni": [
+          "parassitismo (+,−)",
+          "commensalismo (+,0)",
+          "mutualismo (+,+)",
+          "competizione (−,−)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Entrambi traggono vantaggio: mutualismo. Un esempio sono le micorrize."
+      },
+      "perche": "I segni descrivono l'effetto medio. Una relazione può cambiare con le condizioni: una pianta che aiuta un'altra in un ambiente duro può competere con essa in uno ricco."
+    },
+    {
+      "testo": "<b>Competizione</b>. Nel 1934 il biologo russo <b>Georgy Gause</b> coltivò in provetta due specie di <i>Paramecium</i>. Ciascuna, da sola, cresceva bene. Insieme, con le stesse risorse, <i>P. aurelia</i> aumentava e <i>P. caudatum</i> spariva. È il <b>principio di esclusione competitiva</b>: due specie con la stessa nicchia nello stesso luogo non coesistono a lungo. In natura le specie evitano la competizione con la <b>divisione delle nicchie</b>. Robert MacArthur (1958) osservò cinque specie di silvie (uccelli) negli abeti: ciascuna cercava insetti in una zona diversa dell'albero.",
+      "spiegazioni_alternative": [
+        "Stessa nicchia, stesso luogo: ne resta una.",
+        "Nicchie diverse: coesistenza."
+      ],
+      "esempio_svolto": [
+        "Due specie di silvie sullo stesso abete: una in alto, una in basso.",
+        "Nicchie diverse: ciascuna usa meglio la sua zona."
+      ],
+      "prova": {
+        "domanda": "Quale risultato ottenne Gause con due specie di Paramecium con la stessa nicchia?",
+        "opzioni": [
+          "coesistettero in pari numero a lungo",
+          "una specie prevalse e l'altra scomparve",
+          "si fusero in una specie unica ibrida",
+          "si mangiarono a vicenda"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Nelle stesse condizioni una sola vince: esclusione competitiva."
+      },
+      "perche": "Se le risorse sono abbondanti la competizione si fa sentire meno. Un'altra via per coesistere è la specializzazione: specie vicine tendono a differenziare becco, dimensione o orario di attività."
+    },
+    {
+      "testo": "<b>Predazione e oscillazioni</b>. Nel 1925-1926 Alfred Lotka e Vito Volterra propongono un modello: se i predatori sono pochi, le prede crescono; più prede, più predatori (con un ritardo); troppi predatori fanno calare le prede; senza cibo calano i predatori; e si ricomincia. Le due curve oscillano, con quella dei predatori in ritardo. In forma semplice: variazione delle prede = N·(r − a·P), dove N prede, P predatori, r tasso di crescita delle prede, a mortalità per predatore. Con N = 100, r = 0,5, a = 0,01 e P = 30: 100 · (0,5 − 0,3) = +20. Se P = 50: 0 (equilibrio, P = r/a). Se P = 80: 100 · (0,5 − 0,8) = −30.",
+      "spiegazioni_alternative": [
+        "Più prede → più predatori (in ritardo) → meno prede → meno predatori.",
+        "Equilibrio per P = r/a."
+      ],
+      "esempio_svolto": [
+        "Prede = 100, r = 0,5, a = 0,01, P = 80.",
+        "Variazione = 100 × (0,5 − 0,01 × 80) = 100 × (−0,3) = −30."
+      ],
+      "prova": {
+        "domanda": "Nel modello predatore-preda, dopo l'aumento delle prede, che cosa accade ai predatori?",
+        "opzioni": [
+          "diminuiscono subito",
+          "restano uguali per sempre",
+          "scompaiono",
+          "aumentano con un ritardo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il cibo in più favorisce i predatori, ma con un ritardo dovuto alla riproduzione."
+      },
+      "perche": "Un esempio famoso è il ciclo di circa dieci anni di lepri e linci in Canada, ricavato dai registri di pellicce della Compagnia della Baia di Hudson. I dati mostrano le oscillazioni; i ricercatori discutono quanto pesino i predatori e quanto il cibo."
+    },
+    {
+      "testo": "<b>Parassitismo</b>: il parassita ricava risorse dall'ospite e lo danneggia (zecche, tenie, il protozoo della malaria <i>Plasmodium</i>, trasmesso dalle zanzare <i>Anopheles</i>). <b>Mutualismo</b>: entrambi guadagnano. Esempi: api e fiori (nettare in cambio di impollinazione); <b>micorrize</b> (funghi e radici: la grande maggioranza delle piante terrestri le forma, circa l'80%); batteri <i>Rhizobium</i> nei noduli delle leguminose (azoto in cambio di zuccheri); <b>licheni</b> (fungo + alga o cianobatterio); alghe nei coralli. <b>Commensalismo</b>: una specie ne trae vantaggio, l'altra non è influenzata, come le orchidee che crescono sui rami degli alberi.",
+      "spiegazioni_alternative": [
+        "Parassita: danneggia. Mutualista: aiuta e viene aiutato.",
+        "Licheni: due organismi, un'unica forma di vita."
+      ],
+      "esempio_svolto": [
+        "Una pianta di fagiolo ha noduli con Rhizobium: più azoto, più crescita.",
+        "Il batterio riceve zuccheri e un ambiente protetto."
+      ],
+      "prova": {
+        "domanda": "Quale esempio è un mutualismo?",
+        "opzioni": [
+          "zecca su un cane",
+          "zanzara che punge",
+          "due piante che competono per la luce",
+          "leguminose e batteri Rhizobium nei noduli"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La pianta ottiene azoto, il batterio zuccheri e protezione."
+      },
+      "perche": "Molti mutualismi sono ottenuti con un «prezzo»: la pianta dà zuccheri ai batteri e ai funghi, e li riduce se non riceve niente in cambio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Coevoluzione</b>: due specie in stretto rapporto si influenzano a vicenda nel tempo. Nel 1862 Darwin ricevette un'orchidea del Madagascar, <i>Angraecum sesquipedale</i>, con uno sperone lungo circa 30 cm e il nettare in fondo. Scrisse che doveva esistere una falena con una proboscide altrettanto lunga. Nel 1903 fu descritta la falena <i>Xanthopan morganii</i>, con una proboscide di circa 20-30 cm; fu osservata nell'atto di impollinare solo nel 1992. Un'altra coevoluzione è la «corsa agli armamenti» fra predatore e preda: prede più veloci selezionano predatori più veloci, e così via.",
+      "spiegazioni_alternative": [
+        "Coevoluzione: due specie si modellano a vicenda.",
+        "Fiore con sperone lungo: impollinatore con proboscide lunga."
+      ],
+      "esempio_svolto": [
+        "Prede più veloci: sopravvivono e si riproducono i predatori più veloci.",
+        "Aumentano insieme."
+      ],
+      "prova": {
+        "domanda": "Che cosa illustra la storia dell'orchidea e della falena?",
+        "opzioni": [
+          "la competizione per la luce fra due piante",
+          "la coevoluzione e la capacità di previsione della teoria",
+          "un caso di parassitismo di un insetto sul fiore",
+          "la selezione artificiale operata dall'uomo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Darwin dedusse dalla forma del fiore l'esistenza di un impollinatore specializzato."
+      },
+      "perche": "Darwin non aveva idea della falena: partì dalla forma del fiore e dalla teoria. È un esempio di previsione scientifica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è la relazione fra un'ape e un fiore da cui prende nettare e che impollina?",
+      "opzioni": [
+        "parassitismo",
+        "commensalismo",
+        "mutualismo",
+        "competizione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "mutualismo",
+      "spiegazione": "Entrambi traggono vantaggio."
+    },
+    {
+      "domanda": "I segni (+,−) descrivono…",
+      "opzioni": [
+        "predazione o parassitismo",
+        "mutualismo e commensalismo",
+        "solo la competizione",
+        "le specie neutrali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "predazione o parassitismo",
+      "spiegazione": "Una specie ne trae vantaggio, l'altra danno."
+    },
+    {
+      "domanda": "Che cosa afferma il principio di esclusione competitiva?",
+      "opzioni": [
+        "due specie qualsiasi competono sempre fra loro",
+        "due specie con la stessa nicchia non coesistono a lungo",
+        "la competizione è sempre sfavorevole a entrambe",
+        "le specie con nicchie diverse si escludono"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "due specie con la stessa nicchia non coesistono a lungo",
+      "spiegazione": "Se la nicchia è uguale, una delle due prevale."
+    },
+    {
+      "domanda": "Con N = 100, r = 0,5 e a = 0,01 e P = 30, quanto vale la variazione delle prede N·(r − a·P)?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.5,
+      "suggerimento": "Calcola r − a·P prima.",
+      "spiegazione": "100 · (0,5 − 0,3) = 20."
+    },
+    {
+      "domanda": "Con r = 0,5 e a = 0,01, quanti predatori portano le prede all'equilibrio (P = r/a)?",
+      "risposta_numerica": 50,
+      "tolleranza": 0.5,
+      "suggerimento": "Imposta r − a·P = 0.",
+      "spiegazione": "0,5 ÷ 0,01 = 50."
+    },
+    {
+      "domanda": "Nelle oscillazioni predatore-preda, il picco dei predatori…",
+      "opzioni": [
+        "precede quello delle prede",
+        "coincide con quello delle prede",
+        "non esiste",
+        "segue con un ritardo quello delle prede"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "segue con un ritardo quello delle prede",
+      "spiegazione": "Servono tempo per riprodursi e crescere."
+    },
+    {
+      "domanda": "Un'orchidea che cresce su un ramo senza danneggiare l'albero è un esempio di…",
+      "opzioni": [
+        "commensalismo",
+        "parassitismo",
+        "predazione",
+        "mutualismo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "commensalismo",
+      "spiegazione": "Vantaggio per l'orchidea, nessun effetto sull'albero."
+    },
+    {
+      "domanda": "Quale coppia è un caso di coevoluzione?",
+      "opzioni": [
+        "leone e zebra come specie qualsiasi",
+        "due specie nello stesso periodo",
+        "Angraecum e Xanthopan",
+        "un cane e una zecca per caso"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Angraecum e Xanthopan",
+      "spiegazione": "I due partner si sono modellati a vicenda nel tempo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-16a",
+      "type": "completa",
+      "lez": "Z2sc16",
+      "liv": "base",
+      "titolo": "Classificare le relazioni",
+      "q": "Scegli la relazione.",
+      "righe": [
+        "Leone e zebra: {{s:*predazione|mutualismo|commensalismo}}.",
+        "Ape e fiore che impollina: {{s:predazione|*mutualismo|parassitismo}}.",
+        "Zecca e cane: {{s:*parassitismo|mutualismo|commensalismo}}.",
+        "Orchidea sul ramo di un albero: {{s:mutualismo|*commensalismo|competizione}}.",
+        "Due specie di Paramecium con la stessa nicchia: {{s:*competizione|mutualismo|commensalismo}}."
+      ]
+    },
+    {
+      "id": "esz2sc-16b",
+      "type": "problema",
+      "lez": "Z2sc16",
+      "liv": "medio",
+      "titolo": "Predatori e prede",
+      "q": "Variazione mensile delle prede = N · (r − a · P). N = 200 prede, r = 0,4, a = 0,004.",
+      "dati": [
+        "N = 200",
+        "r = 0,4",
+        "a = 0,004"
+      ],
+      "parti": [
+        {
+          "q": "Variazione con P = 60 predatori.",
+          "sol": {
+            "v": 32,
+            "tol": 0.5
+          },
+          "hint": [
+            "0,4 − 0,004 · 60 = 0,16."
+          ],
+          "svolto": [
+            "200 · 0,16 = +32."
+          ]
+        },
+        {
+          "q": "Variazione con P = 120 predatori.",
+          "sol": {
+            "v": -16,
+            "tol": 0.5
+          },
+          "hint": [
+            "0,4 − 0,004 · 120 = −0,08."
+          ],
+          "svolto": [
+            "200 · (−0,08) = −16."
+          ]
+        },
+        {
+          "q": "Quanti predatori portano all'equilibrio (P = r/a)?",
+          "sol": {
+            "v": 100,
+            "tol": 0.5
+          },
+          "hint": [
+            "Imposta r − a·P = 0."
+          ],
+          "svolto": [
+            "0,4 ÷ 0,004 = 100."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-16c",
+      "type": "ordina",
+      "lez": "Z2sc16",
+      "liv": "verifica",
+      "titolo": "Il ciclo predatore-preda",
+      "q": "Ordina le fasi di un ciclo, a partire da pochi predatori.",
+      "items": [
+        "Le prede aumentano perché i predatori sono pochi",
+        "I predatori aumentano perché hanno più cibo (con ritardo)",
+        "Le prede diminuiscono perché i predatori sono molti",
+        "I predatori diminuiscono per mancanza di cibo",
+        "Le prede possono aumentare di nuovo"
+      ],
+      "nota": "Le due curve oscillano e quella dei predatori segue con ritardo quella delle prede."
+    },
+    {
+      "id": "esz2sc-16ap",
+      "type": "aperta",
+      "lez": "Z2sc16",
+      "liv": "medio",
+      "titolo": "Nicchie e coesistenza",
+      "q": "Spiega perché due specie con la stessa nicchia nello stesso luogo non possono coesistere a lungo, e come fanno le specie simili a vivere insieme.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "Che cosa dimostrò l'esperimento di Gause?",
+        "Che cos'è la divisione delle nicchie?"
+      ],
+      "modello": "Se due specie usano le stesse risorse nello stesso luogo, quella più efficiente aumenta e l'altra viene esclusa: è il principio di esclusione competitiva, mostrato da Gause con due specie di Paramecium. Le specie simili riescono a coesistere se dividono le risorse, cioè occupano nicchie diverse: per esempio cercano il cibo in parti diverse dell'albero, in orari diversi o con becchi di dimensioni diverse. Così la competizione si riduce.",
+      "concetti": [
+        {
+          "k": "nic",
+          "nome": "Nicchia ecologica",
+          "sin": [
+            "nicchia",
+            "nicchie"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "esc",
+          "nome": "Esclusione competitiva",
+          "sin": [
+            "esclusione",
+            "esclusa",
+            "scompare",
+            "prevale"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "gau",
+          "nome": "Esperimento di Gause",
+          "sin": [
+            "gause",
+            "paramecium"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ris",
+          "nome": "Risorse divise",
+          "sin": [
+            "risorse",
+            "dividono",
+            "divisione"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "com",
+          "nome": "Competizione",
+          "sin": [
+            "competizion"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

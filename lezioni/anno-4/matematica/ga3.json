@@ -1,0 +1,140 @@
+{
+  "id": "ga3",
+  "titolo": "Il piano",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un tavolo, una parete, il piano di un tetto: ogni piano nello spazio ha una equazione lineare con tre incognite. Il vettore che gli sta \"perpendicolare\" ne racconta tutta la direzione.",
+    "goals": [
+      "Scrivere l'equazione di un piano e riconoscerne il vettore normale",
+      "Calcolare la distanza di un punto da un piano",
+      "Trovare il piano per tre punti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un piano ha equazione <b>ax + by + cz + d = 0</b>. Il vettore <b>n = (a; b; c)</b> è perpendicolare al piano: è la sua <b>normale</b>. Un piano per il punto P₀ con normale n ha equazione <b>a(x − x₀) + b(y − y₀) + c(z − z₀) = 0</b>.",
+      "spiegazioni_alternative": [
+        "Il piano è definito da un punto e da un vettore normale, cioè perpendicolare. I coefficienti a, b, c dell'equazione sono proprio le componenti della normale. Esempio: piano per l'origine con normale (1;2;3): x + 2y + 3z = 0."
+      ],
+      "esempio_svolto": [
+        "Piano per P₀(1; 2; 3) con normale (2; −1; 1)",
+        "2(x − 1) − (y − 2) + (z − 3) = 0.",
+        "Sviluppo: 2x − 2 − y + 2 + z − 3 = 0.",
+        "<b>2x − y + z − 3 = 0</b>."
+      ],
+      "prova": {
+        "domanda": "Il piano 3x − 2y + z = 5 ha normale…",
+        "opzioni": [
+          "(3; −2; 1)",
+          "(3; 2; 1)",
+          "(5; 0; 0)",
+          "(1; 1; 1)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I coefficienti di x, y, z."
+      },
+      "perche": "Un punto P sta sul piano se il vettore P₀P è perpendicolare alla normale: il loro prodotto scalare deve essere zero. Questa condizione è esattamente l'equazione."
+    },
+    {
+      "testo": "Due piani sono <b>paralleli</b> se hanno normali proporzionali, <b>perpendicolari</b> se le normali hanno prodotto scalare zero. La <b>distanza di P₀ dal piano</b> è <b>|ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)</b>, come per la distanza punto-retta nel piano.",
+      "spiegazioni_alternative": [
+        "Due piani sono paralleli se le normali puntano nella stessa direzione (proporzionali), perpendicolari se le normali sono perpendicolari (prodotto scalare zero). La distanza punto-piano è la stessa formula punto-retta con una componente in più."
+      ],
+      "esempio_svolto": [
+        "Distanza di P(1; 2; 3) dal piano 2x − y + 2z − 4 = 0",
+        "Numeratore: |2 − 2 + 6 − 4| = 2.",
+        "Denominatore: √(4 + 1 + 4) = 3.",
+        "<b>Distanza = 2/3</b>."
+      ],
+      "prova": {
+        "domanda": "Distanza dell'origine dal piano x + 2y + 2z − 9 = 0.",
+        "opzioni": [
+          "3",
+          "9",
+          "1",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "|−9| / √(1 + 4 + 4) = 9/3 = 3."
+      },
+      "perche": "Dividere per il modulo della normale significa proiettare su una direzione di lunghezza 1: il numerone al numeratore diventa una vera distanza."
+    },
+    {
+      "testo": "<b>Piano per tre punti</b> A, B, C non allineati: calcola i vettori AB e AC, poi il loro <b>prodotto vettoriale</b>: è la normale. Poi usi un punto per scrivere l'equazione.",
+      "spiegazioni_alternative": [
+        "Per tre punti A, B, C prendi due vettori nel piano (AB e AC) e fai il prodotto vettoriale: è perpendicolare a entrambi, quindi è la normale del piano. Poi usa la formula del piano con la normale e un punto."
+      ],
+      "esempio_svolto": [
+        "A(1; 0; 0), B(0; 1; 0), C(0; 0; 1)",
+        "AB = (−1; 1; 0) e AC = (−1; 0; 1).",
+        "AB × AC = (1; 1; 1).",
+        "Piano: (x − 1) + y + z = 0, cioè <b>x + y + z − 1 = 0</b>."
+      ],
+      "prova": {
+        "domanda": "Tre punti sull'asse x: A(1; 0; 0), B(2; 0; 0), C(3; 0; 0). Perché non danno un piano?",
+        "opzioni": [
+          "Sono allineati",
+          "Hanno z nulla",
+          "Hanno y nulla",
+          "Sono troppi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tre punti allineati stanno su infiniti piani."
+      },
+      "perche": "AB e AC stanno sul piano, quindi il loro prodotto vettoriale, perpendicolare a entrambi, è perpendicolare al piano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Piano per l'origine con normale (1; 1; 1).",
+      "opzioni": [
+        "x + y + z = 0",
+        "x + y + z = 1",
+        "x = y = z",
+        "x + y = z"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x + y + z = 0",
+      "spiegazione": "Passa per O, quindi d = 0."
+    },
+    {
+      "domanda": "Distanza di P(1; 1; 1) dal piano z = 4.",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "|1 − 4| / 1.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "I piani x + y + z = 1 e 2x + 2y + 2z = 7 sono…",
+      "opzioni": [
+        "paralleli",
+        "perpendicolari",
+        "coincidenti",
+        "incidenti obliqui"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "paralleli",
+      "spiegazione": "Normali proporzionali, termini noti diversi."
+    },
+    {
+      "domanda": "Normali (1; 2; 3) e (3; 0; −1): i piani sono perpendicolari?",
+      "opzioni": [
+        "Sì",
+        "No",
+        "Sono paralleli",
+        "Coincidono"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sì",
+      "spiegazione": "3 + 0 − 3 = 0."
+    },
+    {
+      "domanda": "Distanza di P(1; 2; 3) dal piano 2x − y + 2z − 4 = 0.",
+      "risposta_numerica": 0.667,
+      "tolleranza": 0.01,
+      "suggerimento": "|2 − 2 + 6 − 4| / 3.",
+      "spiegazione": "2/3."
+    }
+  ]
+}

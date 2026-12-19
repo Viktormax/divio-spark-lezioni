@@ -1,0 +1,244 @@
+{
+  "id": "Z4fi02",
+  "titolo": "Dal cosmo chiuso all'universo infinito: Cusano e Bruno",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Se l'universo non ha confini, non ha nemmeno un centro, e la Terra non è al centro di nulla. Lo pensa un vescovo-filosofo nel 1440; lo sostiene un ex frate domenicano nel 1584 e finisce sul rogo nel 1600.",
+    "goals": [
+      "Spiegare la dotta ignoranza di Cusano",
+      "Spiegare l'universo infinito e i mondi innumerevoli in Bruno",
+      "Distinguere magia naturale e scienza",
+      "Ricostruire il processo e il rogo (17 febbraio 1600) senza semplificazioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel cosmo di Aristotele (lezione del terzo anno) la Terra è ferma al centro e tutto finisce con l'ultima sfera, quella delle stelle fisse. Oltre, non c'è nulla. Un cosmo così è come una stanza: ha pareti, un centro, un «sopra» e un «sotto». Cusano e Bruno chiedono: e se non avesse pareti?",
+      "prova": {
+        "domanda": "Che cosa succede al «centro» se l'universo non ha confini?",
+        "opzioni": [
+          "Non si può più indicare un centro unico",
+          "Il centro coincide con il Sole",
+          "Il centro resta la Terra",
+          "Il centro diventa la Luna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Senza confini non c'è un centro privilegiato."
+      },
+      "perche": "Se non ci sono pareti non c'è nemmeno un centro privilegiato: ogni punto può essere considerato centro."
+    },
+    {
+      "testo": "<b>Nicola Cusano</b> (1401-1464), vescovo e poi cardinale, scrive nel 1440 <i>La dotta ignoranza</i>. La mente misura per confronto, ma l'infinito non si confronta con nulla. Quindi il sapere più alto è riconoscere di non poterlo afferrare: è la <b>dotta ignoranza</b>. Il mondo, per lui, non ha un centro né un confine definiti: il centro è «dappertutto» e la circonferenza «in nessun luogo».",
+      "spiegazioni_alternative": [
+        "Un poligono con più lati si avvicina al cerchio, ma non coincide mai con esso. Lo stesso per l'infinito: ci si avvicina, non lo si misura."
+      ],
+      "prova": {
+        "domanda": "Perché per Cusano l'ignoranza è «dotta»?",
+        "opzioni": [
+          "Perché rifiuta di studiare e di leggere i libri",
+          "Perché si fida soltanto dei sensi e dell'esperienza",
+          "Perché conosce i limiti del sapere davanti all'infinito",
+          "Perché la insegnano soltanto nelle università"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Sapere di non poter afferrare l'infinito è una forma alta di sapere."
+      },
+      "perche": "Non è scetticismo: l'ignoranza è «dotta» perché conosce i propri limiti. Solo Dio è infinito in senso pieno; il mondo è «senza confini». Cusano scrive anche che la Terra non è ferma al centro: è un astro fra gli altri."
+    },
+    {
+      "testo": "<b>Giordano Bruno</b> (Nola, 1548) va oltre. Nei dialoghi scritti a Londra nel 1584, tra cui <i>L'infinito, universo e mondi</i>, sostiene che l'universo è davvero infinito e pieno di mondi. Le stelle sono altri soli, e intorno ad altri soli girano altre terre.",
+      "perche": "Bruno non ha osservazioni a sostegno: Galileo userà il cannocchiale venticinque anni dopo (1609). Il suo argomento è filosofico: se la causa è infinita, l'effetto non può essere finito.",
+      "interattivo": true
+    },
+    {
+      "testo": "Bruno e molti pensatori del Rinascimento coltivano la <b>magia naturale</b>: la natura è viva e piena di forze nascoste (simpatie e antipatie) che un sapiente può imparare a usare. La <b>scienza</b> moderna sceglie un'altra via: misura, ripete gli esperimenti, usa la matematica. Il confine non è netto: anche Newton si interessò di alchimia.",
+      "esempio_svolto": [
+        "Due modi di studiare la calamita",
+        "Magia naturale: la calamita attira il ferro perché c'è una «simpatia» fra i due.",
+        "Scienza: misuro la forza a varie distanze e cerco una regola che valga sempre.",
+        "La prima spiega con una qualità nascosta, la seconda con misure controllabili."
+      ],
+      "prova": {
+        "domanda": "Quale caratteristica distingue la scienza moderna dalla magia naturale?",
+        "opzioni": [
+          "Il disinteresse per lo studio della natura",
+          "L'uso esclusivo di libri antichi e di commenti",
+          "La convinzione che la natura sia viva e animata",
+          "Il controllo con misure ed esperimenti ripetibili"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La scienza chiede prove che altri possano ripetere."
+      },
+      "perche": "Il criterio decisivo è il controllo: ripetibile da altri, con misure."
+    },
+    {
+      "testo": "Bruno viaggia per l'Europa: Ginevra, Tolosa, Parigi, Londra, Praga, Francoforte. Nel 1591 accetta l'invito di un nobile veneziano, Giovanni Mocenigo, che nel 1592 lo denuncia all'Inquisizione. Portato a Roma nel 1593, dopo circa sette anni di processo rifiuta di ritrattare e il <b>17 febbraio 1600</b> è bruciato in Campo de' Fiori. Le accuse riguardano soprattutto la teologia.",
+      "prova": {
+        "domanda": "Perché sarebbe sbagliato dire che Bruno fu condannato «per aver difeso Copernico»?",
+        "opzioni": [
+          "Bruno non conosceva le teorie di Copernico",
+          "Le accuse riguardavano soprattutto la teologia",
+          "Il processo riguardò soltanto accuse di magia",
+          "Bruno fu assolto in appello dopo pochi mesi"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il processo fu soprattutto teologico: l'eliocentrismo era solo una parte."
+      },
+      "perche": "Bruno difese anche l'eliocentrismo, ma le accuse riguardavano la pluralità dei mondi, punti della dottrina cristiana e altro. Gli storici discutono ancora il peso dei diversi capi d'accusa: «martire della scienza» è una semplificazione.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa significa «dotta ignoranza» per Cusano?",
+      "opzioni": [
+        "Rifiutare ogni studio e ogni lettura dei libri",
+        "Riconoscere che l'infinito non si può misurare",
+        "Ignorare i classici e le opere degli antichi",
+        "Credere a ciò che si legge senza ragionare"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Riconoscere che l'infinito non si può misurare",
+      "spiegazione": "È sapere dove arriva il proprio sapere."
+    },
+    {
+      "domanda": "Chi direbbe: «Più studio l'universo, più capisco che ciò che non so è immenso»?",
+      "opzioni": [
+        "Tolomeo",
+        "Un copista medievale",
+        "Un astrologo di corte",
+        "Cusano"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cusano",
+      "spiegazione": "È lo spirito della dotta ignoranza."
+    },
+    {
+      "domanda": "Quale affermazione su Bruno è sbagliata?",
+      "opzioni": [
+        "Fu condannato solo per aver sostenuto l'eliocentrismo",
+        "Sostenne l'infinità dell'universo e dei mondi",
+        "Scrisse opere in italiano durante il soggiorno a Londra",
+        "Fu bruciato a Roma il 17 febbraio 1600"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Fu condannato solo per aver sostenuto l'eliocentrismo",
+      "spiegazione": "Le accuse erano soprattutto teologiche."
+    },
+    {
+      "domanda": "Qual è la differenza tra Cusano e Bruno sull'infinito?",
+      "opzioni": [
+        "Per Cusano l'universo è un cosmo chiuso e finito, per Bruno è aperto e senza centro",
+        "Per Bruno solo Dio è infinito, mentre l'universo ha un confine",
+        "Per Cusano solo Dio è infinito in senso pieno, per Bruno lo è anche l'universo",
+        "Nessuna: i due autori dicono esattamente la stessa cosa"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Per Cusano solo Dio è infinito in senso pieno, per Bruno lo è anche l'universo",
+      "spiegazione": "Bruno porta l'infinito anche nel mondo."
+    },
+    {
+      "domanda": "Bruno pubblica L'infinito nel 1584; Galileo usa il cannocchiale nel 1609. Quanti anni passano?",
+      "risposta_numerica": 25,
+      "tolleranza": 0.5,
+      "suggerimento": "1609 − 1584.",
+      "spiegazione": "1609 − 1584 = 25."
+    },
+    {
+      "domanda": "Un guaritore dice che una pianta cura il fegato perché è «simpatica» al fegato. Quale approccio è scientifico?",
+      "opzioni": [
+        "Credere al guaritore perché è un esperto riconosciuto",
+        "Citare un libro antico che parla della pianta",
+        "Somministrarla a due gruppi e misurare le differenze",
+        "Chiedere il parere a un cortigiano di fiducia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Somministrarla a due gruppi e misurare le differenze",
+      "spiegazione": "La scienza controlla con misure e confronto."
+    },
+    {
+      "domanda": "Quale sequenza di date è corretta?",
+      "opzioni": [
+        "1440 Cusano, 1584 Bruno a Londra, 1600 rogo",
+        "1584 Cusano, 1440 Bruno, 1600 rogo",
+        "1600 Cusano, 1584 Bruno, 1440 rogo",
+        "1440 rogo, 1584 Cusano, 1600 Bruno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1440 Cusano, 1584 Bruno a Londra, 1600 rogo",
+      "spiegazione": "La dotta ignoranza è del 1440, i dialoghi di Bruno del 1584, il rogo del 1600."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi02-a",
+      "type": "completa",
+      "lez": "Z4fi02",
+      "mod": "fi4uma",
+      "liv": "base",
+      "titolo": "Cusano e Bruno",
+      "q": "Completa.",
+      "righe": [
+        "Per Cusano la nostra conoscenza dell’infinito è una «dotta {{t:ignoranza}}».",
+        "Bruno sostiene che l’universo è {{s:*infinito|limitato|chiuso}} e che esistono {{s:*molti mondi|un solo mondo|due soli mondi}}.",
+        "Bruno fu denunciato a Venezia nel {{n:1592}} e bruciato a Roma nel {{n:1600}}.",
+        "Tra la denuncia e il rogo passarono {{n:8}} anni."
+      ],
+      "nota": "1600 − 1592 = 8."
+    },
+    {
+      "id": "esfi4-z4fi02-b",
+      "type": "problema",
+      "lez": "Z4fi02",
+      "mod": "fi4uma",
+      "liv": "medio",
+      "titolo": "Chi sostiene che cosa?",
+      "q": "Attribuisci le tesi.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Chi parla di «dotta ignoranza»?",
+          "o": [
+            "Giordano Bruno",
+            "Nicola Cusano",
+            "Niccolò Copernico",
+            "Lorenzo Valla"
+          ],
+          "a": 1,
+          "svolto": [
+            "È la formula di Cusano: sapere di non poter afferrare l’infinito."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Chi sostiene che l’universo è infinito e popolato da innumerevoli mondi?",
+          "o": [
+            "Aristotele",
+            "Giordano Bruno",
+            "Tolomeo",
+            "Pico della Mirandola"
+          ],
+          "a": 1,
+          "svolto": [
+            "È la tesi cosmologica di Bruno."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa distingue la magia naturale dalla scienza moderna?",
+          "o": [
+            "Usa già esperimenti controllati e leggi matematiche universali",
+            "Rifiuta ogni osservazione della natura",
+            "Nasce dopo Newton",
+            "Cerca forze nascoste ma non usa misure ed esperimenti controllati"
+          ],
+          "a": 3,
+          "svolto": [
+            "La magia naturale cerca simpatie e forze occulte, senza il metodo sperimentale."
+          ]
+        }
+      ]
+    }
+  ]
+}

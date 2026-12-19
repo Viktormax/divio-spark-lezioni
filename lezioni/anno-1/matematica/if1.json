@@ -1,0 +1,132 @@
+{
+  "id": "if1",
+  "titolo": "Algoritmi e diagrammi di flusso",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una ricetta, le istruzioni di un mobile, il cambio di una gomma: sono algoritmi. Sapere scomporre un problema in passi chiari è la base della programmazione e del ragionamento matematico.",
+    "goals": [
+      "Definire un algoritmo",
+      "Rappresentarlo con un diagramma di flusso",
+      "Usare sequenza, scelta e ripetizione",
+      "Eseguire a mano un algoritmo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>algoritmo</b> è una sequenza finita di istruzioni non ambigue che, a partire da dati in <b>ingresso</b>, produce un risultato in <b>uscita</b> e termina sempre. Esempio: \"dati due numeri, scrivi il maggiore\". Proprietà: <b>finitezza</b> (termina), <b>non ambiguità</b> (ogni passo è chiaro), <b>generalità</b> (vale per tutti i dati dello stesso tipo). Una ricetta senza quantità non è un buon algoritmo: è ambigua.",
+      "spiegazioni_alternative": [
+        "Se un amico può eseguire le istruzioni senza chiederti nulla, il tuo algoritmo è abbastanza preciso."
+      ],
+      "esempio_svolto": [
+        "Algoritmo: maggiore tra a e b",
+        "1. leggi a, b.  2. se a > b scrivi a, altrimenti scrivi b.",
+        "Con a = 7, b = 12: scrive <b>12</b>."
+      ],
+      "prova": {
+        "domanda": "Un algoritmo deve…",
+        "opzioni": [
+          "terminare in un numero finito di passi",
+          "durare per sempre",
+          "avere istruzioni vaghe",
+          "funzionare per un solo dato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Finitezza."
+      },
+      "perche": "Il computer esegue alla lettera: non capisce \"quanto basta\". Per questo l'algoritmo deve essere preciso quanto serve a una macchina. Scriverlo costringe a capire il problema."
+    },
+    {
+      "testo": "<b>Strutture di controllo</b>: <b>sequenza</b> (un'istruzione dopo l'altra), <b>selezione</b> (<i>se</i> condizione <i>allora</i> … <i>altrimenti</i> …) e <b>iterazione</b> (<i>ripeti finché</i> / <i>per</i> n volte). Nel <b>diagramma di flusso</b>: ovale = inizio/fine, parallelogramma = ingresso/uscita, rettangolo = azione, rombo = decisione (due uscite: sì/no). Con queste tre strutture si scrive qualunque programma.",
+      "spiegazioni_alternative": [
+        "Ciclo: ripeti queste istruzioni finché la condizione è vera. Attenzione a far cambiare qualcosa nel ciclo, altrimenti non finisce mai."
+      ],
+      "esempio_svolto": [
+        "Somma dei numeri da 1 a 4",
+        "S = 0, i = 1. Finché i ≤ 4: S = S + i; i = i + 1.",
+        "Passaggi: S = 1, 3, 6, <b>10</b>."
+      ],
+      "prova": {
+        "domanda": "Nel diagramma di flusso la decisione si rappresenta con…",
+        "opzioni": [
+          "un rombo",
+          "un ovale",
+          "un rettangolo",
+          "una freccia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Due uscite sì/no."
+      },
+      "perche": "Tutto ciò che un computer fa è combinare scelte e ripetizioni su dati. Il diagramma rende visibile il percorso dei dati: aiuta a trovare i punti in cui l'algoritmo si \"incaglia\"."
+    },
+    {
+      "testo": "<b>Eseguire e testare</b>. Si prova l'algoritmo a mano con una <b>tabella di traccia</b> (una colonna per variabile) e con casi particolari: dati uguali, zero, numeri negativi. Esempio: massimo di tre numeri a, b, c. M = a; se b > M allora M = b; se c > M allora M = c; scrivi M. Con (4; 9; 6) la traccia dà M = 4 → 9 → 9: risultato 9. Un algoritmo non provato su casi limite spesso contiene un errore (<b>bug</b>).",
+      "spiegazioni_alternative": [
+        "Trace table: scrivi i valori di ogni variabile dopo ogni istruzione."
+      ],
+      "esempio_svolto": [
+        "Algoritmo: conta i multipli di 3 tra 1 e 10",
+        "Ripeti per n da 1 a 10: se n divisibile per 3, C = C + 1. Risultato <b>3</b> (3, 6, 9)."
+      ],
+      "prova": {
+        "domanda": "Per scoprire un bug conviene provare l'algoritmo con…",
+        "opzioni": [
+          "casi limite (zero, negativi, uguali)",
+          "un solo caso comodo",
+          "nessun caso",
+          "solo numeri grandi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Casi limite."
+      },
+      "perche": "Eseguire passo-passo svela dove la tua mente \"completa\" ciò che il testo non dice. I bug nascono quasi sempre dai casi limite non considerati."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "S=0; per i da 1 a 5: S = S + i. Alla fine S vale",
+      "risposta_numerica": 15,
+      "tolleranza": 0.05,
+      "suggerimento": "1+2+3+4+5.",
+      "spiegazione": "15."
+    },
+    {
+      "domanda": "P=1; per i da 1 a 4: P = P·i. P vale",
+      "risposta_numerica": 24,
+      "tolleranza": 0.05,
+      "suggerimento": "4!",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "Il rombo del diagramma di flusso indica…",
+      "opzioni": [
+        "una decisione",
+        "l'inizio",
+        "un'uscita",
+        "un ciclo infinito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una decisione",
+      "spiegazione": "Sì/no."
+    },
+    {
+      "domanda": "Quante volte viene eseguito \"ripeti per i da 3 a 8\"?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.05,
+      "suggerimento": "8 − 3 + 1.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Un algoritmo che non termina mai…",
+      "opzioni": [
+        "non è un algoritmo",
+        "è il migliore",
+        "è veloce",
+        "è generale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non è un algoritmo",
+      "spiegazione": "Manca la finitezza."
+    }
+  ]
+}

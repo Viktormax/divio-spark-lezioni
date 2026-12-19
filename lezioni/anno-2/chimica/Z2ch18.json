@@ -1,0 +1,479 @@
+{
+  "id": "Z2ch18",
+  "titolo": "Reagente limitante e resa",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Un panino richiede 2 fette di pane e 1 di prosciutto. Hai 10 fette di pane e 3 di prosciutto: fai 3 panini e ti avanzano 4 fette di pane. Il prosciutto «limita» la produzione. In chimica succede sempre, perché è raro mescolare reagenti in proporzioni perfette. E di solito non si ottiene tutto quello che il calcolo promette.",
+    "goals": [
+      "Individuare il reagente limitante dividendo le moli per i coefficienti",
+      "Calcolare quanto prodotto si forma e quanto reagente avanza",
+      "Calcolare la resa teorica e la resa percentuale",
+      "Spiegare perché la resa reale è inferiore al 100%"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>reagente limitante</b> è quello che finisce per primo e decide quanto prodotto si forma. L'altro è in <b>eccesso</b>. Metodo: <b>1</b> converti in moli. <b>2</b> Dividi le moli di ogni reagente per il suo coefficiente. <b>3</b> Il valore più <b>piccolo</b> indica il limitante. N₂ + 3 H₂ → 2 NH₃ con 2,0 mol di N₂ e 4,5 mol di H₂. N₂: 2,0/1 = 2,0. H₂: 4,5/3 = 1,5. Il più piccolo è H₂: <b>limitante</b>.",
+      "spiegazioni_alternative": [
+        "Panini: pane 10/2 = 5, prosciutto 3/1 = 3. Il minimo (3) vale per il prosciutto."
+      ],
+      "esempio_svolto": [
+        "Con 2,0 mol di N₂ e 4,5 mol di H₂: quanto NH₃ si forma e che cosa avanza?",
+        "H₂ limitante: 4,5 mol di H₂ → 4,5 · 2/3 = <b>3,0 mol</b> di NH₃.",
+        "N₂ consumato: 4,5/3 = 1,5 mol.",
+        "N₂ rimasto: 2,0 − 1,5 = 0,5 mol, cioè 0,5 · 28,0 = <b>14,0 g</b>."
+      ],
+      "prova": {
+        "domanda": "Si hanno 3,0 mol di H₂ e 3,0 mol di O₂ per 2 H₂ + O₂ → 2 H₂O. Quale è il limitante?",
+        "opzioni": [
+          "H₂",
+          "O₂",
+          "Nessuno",
+          "Dipende dalla massa molare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "H₂: 3,0/2 = 1,5. O₂: 3,0/1 = 3,0. Il valore minore è H₂."
+      },
+      "perche": "Dividere per il coefficiente porta tutti i reagenti sulla stessa scala, «quante volte la ricetta». Il più piccolo dei valori è quello che finisce prima."
+    },
+    {
+      "testo": "Se i dati sono in <b>grammi</b>, prima convertili in moli. 2 H₂ + O₂ → 2 H₂O con 5,0 g di H₂ (M = 2,0) e 32,0 g di O₂ (M = 32,0). n(H₂) = 2,5 mol e n(O₂) = 1,0 mol. H₂: 2,5/2 = 1,25. O₂: 1,0/1 = 1,0. Il limitante è <b>O₂</b>. H₂O: 1,0 · 2 = 2,0 mol = <b>36,0 g</b>. H₂ usato: 2,0 mol. Avanzano 0,5 mol = <b>1,0 g</b>. Non è il reagente con meno grammi a limitare: qui l'O₂ pesa di più dell'H₂ ma finisce prima.",
+      "esempio_svolto": [
+        "2 Al + 3 Cl₂ → 2 AlCl₃. Si fanno reagire 10,8 g di Al e 21,3 g di Cl₂ (M: Al 27,0; Cl₂ 71,0; AlCl₃ 133,5). Quanto AlCl₃ si forma?",
+        "n(Al) = 10,8/27,0 = 0,400 mol. n(Cl₂) = 21,3/71,0 = 0,300 mol.",
+        "Al: 0,400/2 = 0,200. Cl₂: 0,300/3 = 0,100. Limitante: <b>Cl₂</b>.",
+        "AlCl₃: 0,300 · 2/3 = 0,200 mol = 0,200 · 133,5 = <b>26,7 g</b>.",
+        "Al avanzato: 0,400 − 0,200 = 0,200 mol = 5,40 g."
+      ],
+      "prova": {
+        "domanda": "Si mescolano 4,0 g di H₂ e 4,0 g di O₂ (2 H₂ + O₂ → 2 H₂O). Il limitante è…",
+        "opzioni": [
+          "H₂",
+          "Tutti e due",
+          "Nessuno",
+          "O₂"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "H₂: 2,0 mol, 2,0/2 = 1,0. O₂: 0,125 mol, 0,125/1 = 0,125. Il minimo è O₂."
+      },
+      "perche": "Il limitante dà il prodotto: tutti i calcoli successivi partono da lui. L'altro dà solo il resto che avanza."
+    },
+    {
+      "testo": "<b>Resa teorica</b>: la massima quantità di prodotto che si otterrebbe se tutto il limitante reagisse. <b>Resa effettiva</b>: quella ottenuta davvero in laboratorio. <b>Resa percentuale = (effettiva / teorica) · 100</b>. 50,0 g di CaCO₃ danno una resa teorica di 28,0 g di CaO. Se se ne raccolgono 25,2 g: 25,2/28,0 · 100 = <b>90,0%</b>. La resa non supera mai il 100%.",
+      "esempio_svolto": [
+        "Dall'esempio dell'alluminio la resa teorica è 26,7 g di AlCl₃. In laboratorio se ne pesano 24,0 g. Resa?",
+        "Resa % = 24,0 / 26,7 · 100.",
+        "= <b>89,9%</b>.",
+        "Quanto si perde: 26,7 − 24,0 = 2,7 g."
+      ],
+      "prova": {
+        "domanda": "Resa teorica 40,0 g, ottenuti 30,0 g. La resa percentuale è…",
+        "opzioni": [
+          "133%",
+          "75,0%",
+          "25,0%",
+          "30,0%"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "30,0/40,0 · 100 = 75,0%."
+      },
+      "perche": "La resa percentuale dice quanto il processo è efficiente. Dipende dalle perdite, non dalla stechiometria."
+    },
+    {
+      "testo": "Perché la resa effettiva è minore della teorica: <b>1</b> la reazione è <b>reversibile</b> e si ferma prima della fine. <b>2</b> Ci sono <b>reazioni secondarie</b> che consumano reagenti. <b>3</b> Parte del prodotto resta sulle pareti, nei filtri, nell'acqua. <b>4</b> I reagenti <b>non sono puri</b>. Per questo le industrie cercano rese alte e riciclano i reagenti. Se qualcuno misura una resa di 105%, il prodotto è bagnato o contiene impurità: bisogna asciugarlo e ripesare.",
+      "esempio_svolto": [
+        "Un campione dà 31,0 g invece dei 28,0 g teorici. Che cosa pensi?",
+        "Resa: 31,0/28,0 · 100 = 111%, impossibile.",
+        "La massa in più non può venire dalla reazione.",
+        "Probabilmente il solido contiene acqua o impurità: va asciugato e ripesato."
+      ],
+      "prova": {
+        "domanda": "Quale può essere un motivo di una resa inferiore al 100%?",
+        "opzioni": [
+          "La reazione crea atomi nuovi dal nulla",
+          "Parte del prodotto si perde nei filtri",
+          "Il limitante è presente in eccesso",
+          "Il prodotto pesa più dei reagenti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le perdite meccaniche sono una causa tipica. Le altre opzioni sono impossibili."
+      },
+      "perche": "La conservazione della massa non permette di ottenere più di quanto è possibile. Una resa oltre il 100% segnala un errore di misura o di purificazione."
+    },
+    {
+      "testo": "Problema completo. 2 Al + 3 Cl₂ → 2 AlCl₃. Dati: 5,40 g di Al e 21,3 g di Cl₂. Resa effettiva 19,0 g. <b>1</b> Moli: Al 5,40/27,0 = 0,200; Cl₂ 21,3/71,0 = 0,300. <b>2</b> Divisione per i coefficienti: Al 0,100; Cl₂ 0,100. Sono uguali: le quantità sono in proporzione perfetta, nessun eccesso. <b>3</b> AlCl₃: 0,200 mol, cioè 0,200 · 133,5 = 26,7 g (resa teorica). <b>4</b> Resa: 19,0 / 26,7 = <b>71,2%</b>.",
+      "esempio_svolto": [
+        "Che cosa significa che le due divisioni danno lo stesso valore?",
+        "Quanto serve di ogni reagente è esattamente quanto c'è.",
+        "Nessun reagente avanza.",
+        "Il limitante è, in un certo senso, tutti e due."
+      ],
+      "prova": {
+        "domanda": "Se le due divisioni per i coefficienti danno lo stesso numero…",
+        "opzioni": [
+          "Il primo reagente è in eccesso",
+          "La resa percentuale è sempre 100%",
+          "Non si forma alcun prodotto",
+          "I reagenti finiscono insieme"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Le quantità sono nel rapporto dell'equazione. La resa dipende poi da quanto prodotto si ottiene davvero."
+      },
+      "perche": "Quando il rapporto è uguale a quello dei coefficienti, i reagenti sono «stechiometrici»: i reagenti finiscono insieme."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "N₂ + 3 H₂ → 2 NH₃ con 1,0 mol di N₂ e 2,4 mol di H₂. Quante moli di NH₃ si formano?",
+      "risposta_numerica": 1.6,
+      "tolleranza": 0.02,
+      "suggerimento": "H₂: 2,4/3 = 0,80 < N₂: 1,0. Limitante H₂.",
+      "spiegazione": "2,4 · 2/3 = 1,6 mol."
+    },
+    {
+      "domanda": "Con i dati della domanda precedente, quanti grammi di N₂ (M = 28,0) avanzano?",
+      "risposta_numerica": 5.6,
+      "tolleranza": 0.1,
+      "suggerimento": "N₂ usato: 2,4/3 mol.",
+      "spiegazione": "Usato 0,80 mol, avanza 0,20 mol: 0,20 · 28,0 = 5,6 g."
+    },
+    {
+      "domanda": "2 Mg + O₂ → 2 MgO con 4,86 g di Mg e 2,40 g di O₂. Qual è il limitante (M: Mg 24,3; O₂ 32,0)?",
+      "opzioni": [
+        "O₂",
+        "Mg",
+        "Nessuno",
+        "Non si può dire"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "O₂",
+      "spiegazione": "Mg: 0,200 mol, 0,200/2 = 0,100. O₂: 0,0750 mol, 0,0750/1 = 0,0750. Il valore minore è O₂."
+    },
+    {
+      "domanda": "Resa teorica 26,7 g, effettiva 24,0 g. Resa percentuale:",
+      "risposta_numerica": 89.9,
+      "tolleranza": 0.2,
+      "suggerimento": "24,0/26,7 · 100.",
+      "spiegazione": "24,0/26,7 = 0,899."
+    },
+    {
+      "domanda": "50,0 g di CaCO₃ danno teoricamente 28,0 g di CaO. Se la resa è 85,0%, quanti grammi si ottengono?",
+      "risposta_numerica": 23.8,
+      "tolleranza": 0.1,
+      "suggerimento": "28,0 · 0,850.",
+      "spiegazione": "28,0 · 0,850 = 23,8 g."
+    },
+    {
+      "domanda": "Quale resa percentuale è fisicamente impossibile in una sintesi?",
+      "opzioni": [
+        "98%",
+        "45%",
+        "112%",
+        "100%"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "112%",
+      "spiegazione": "Non si può ottenere più di quanto prevede la resa teorica."
+    },
+    {
+      "domanda": "Per individuare il limitante si confrontano…",
+      "opzioni": [
+        "le masse in grammi dei reagenti",
+        "le masse molari dei reagenti",
+        "i volumi dei recipienti usati",
+        "moli divise per il coefficiente"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "moli divise per il coefficiente",
+      "spiegazione": "Solo le moli, normalizzate sui coefficienti, dicono quale reagente finisce prima."
+    },
+    {
+      "domanda": "2 H₂ + O₂ → 2 H₂O con 3,0 mol di H₂ e 3,0 mol di O₂. Quante moli di acqua si formano?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "H₂ limitante: 3,0/2 = 1,5 contro 3,0 di O₂.",
+      "spiegazione": "Dal limitante H₂: 3,0 mol di acqua (rapporto 1 : 1)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-18-b",
+      "type": "problema",
+      "lez": "Z2ch18",
+      "liv": "base",
+      "titolo": "Ammoniaca con idrogeno scarso",
+      "min": 7,
+      "q": "N₂ + 3 H₂ → 2 NH₃. Si mescolano 3,0 mol di N₂ e 6,0 mol di H₂. M(N₂) = 28,0 g/mol.",
+      "dati": [
+        "N₂: 3,0 mol",
+        "H₂: 6,0 mol"
+      ],
+      "parti": [
+        {
+          "q": "Quale reagente è il limitante?",
+          "kind": "scelta",
+          "o": [
+            "N₂",
+            "Nessuno",
+            "H₂"
+          ],
+          "a": 2,
+          "hint": [
+            "H₂: 6,0/3 = 2,0. N₂: 3,0/1 = 3,0."
+          ]
+        },
+        {
+          "q": "Quante moli di NH₃ si formano?",
+          "sol": {
+            "v": 4,
+            "u": "mol",
+            "tol": 0.04
+          },
+          "hint": [
+            "Rapporto H₂ : NH₃ = 3 : 2."
+          ]
+        },
+        {
+          "q": "Quante moli di N₂ avanzano?",
+          "sol": {
+            "v": 1,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "hint": [
+            "Usate: 2,0 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di N₂ avanzano?",
+          "sol": {
+            "v": 28,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "1,0 mol · 28,0 g/mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-18-m",
+      "type": "problema",
+      "lez": "Z2ch18",
+      "liv": "medio",
+      "titolo": "Sodio e cloro",
+      "min": 9,
+      "q": "2 Na + Cl₂ → 2 NaCl. Si fanno reagire 4,6 g di sodio e 3,55 g di cloro. Masse molari: Na 23,0; Cl₂ 71,0; NaCl 58,5 g/mol.",
+      "dati": [
+        "M(Na) = 23,0 g/mol",
+        "M(Cl₂) = 71,0 g/mol",
+        "M(NaCl) = 58,5 g/mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di Na?",
+          "sol": {
+            "v": 0.2,
+            "u": "mol",
+            "tolRel": 0.01
+          }
+        },
+        {
+          "q": "Quante moli di Cl₂?",
+          "sol": {
+            "v": 0.05,
+            "u": "mol",
+            "tolRel": 0.01
+          }
+        },
+        {
+          "q": "Quale reagente è limitante?",
+          "kind": "scelta",
+          "o": [
+            "Cl₂",
+            "Na",
+            "Nessuno"
+          ],
+          "a": 0,
+          "hint": [
+            "Na: 0,20/2 = 0,10. Cl₂: 0,050/1 = 0,050."
+          ]
+        },
+        {
+          "q": "Quanti grammi di NaCl si formano?",
+          "sol": {
+            "v": 5.85,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "0,100 mol di NaCl."
+          ]
+        },
+        {
+          "q": "Quanti grammi di Na avanzano?",
+          "sol": {
+            "v": 2.3,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Usate 0,100 mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-18-v",
+      "type": "problema",
+      "lez": "Z2ch18",
+      "liv": "verifica",
+      "titolo": "La resa nella produzione del ferro",
+      "min": 10,
+      "q": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. Si trattano 159,6 g di Fe₂O₃ con CO in eccesso. Masse molari: Fe₂O₃ 159,6; Fe 55,8 g/mol.",
+      "dati": [
+        "M(Fe₂O₃) = 159,6 g/mol",
+        "M(Fe) = 55,8 g/mol",
+        "CO in eccesso"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di Fe₂O₃?",
+          "sol": {
+            "v": 1,
+            "u": "mol",
+            "tol": 0.01
+          }
+        },
+        {
+          "q": "Quanto ferro si ottiene teoricamente?",
+          "sol": {
+            "v": 111.6,
+            "u": "g",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "2 mol di Fe per ogni mole di Fe₂O₃."
+          ]
+        },
+        {
+          "q": "Se si raccolgono 100,4 g, quale è la resa percentuale?",
+          "sol": {
+            "v": 90,
+            "u": "%",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "effettiva/teorica · 100."
+          ],
+          "svolto": [
+            "100,4/111,6 = 0,900."
+          ]
+        },
+        {
+          "q": "Con una resa dell'85,0%, quanti grammi si otterrebbero?",
+          "sol": {
+            "v": 94.9,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "111,6 · 0,850."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-18-o",
+      "type": "ordina",
+      "lez": "Z2ch18",
+      "liv": "medio",
+      "titolo": "Trovare il reagente limitante",
+      "q": "Ordina i passaggi.",
+      "items": [
+        "Scrivi l'equazione bilanciata",
+        "Converti i grammi di ogni reagente in moli",
+        "Dividi le moli di ogni reagente per il suo coefficiente",
+        "Il valore più piccolo indica il limitante",
+        "Calcola il prodotto a partire dal limitante"
+      ],
+      "nota": "Il resto dell'altro reagente si ricava per differenza.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-18-ap",
+      "type": "aperta",
+      "lez": "Z2ch18",
+      "liv": "medio",
+      "titolo": "Panini e reagenti",
+      "q": "Un panino richiede 2 fette di pane e 1 di prosciutto. Hai 10 fette di pane e 3 di prosciutto. Usa l'esempio per spiegare il reagente limitante e come si individua in una reazione.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Quale ingrediente finisce per primo?",
+        "Come si confrontano le quantità in chimica?"
+      ],
+      "modello": "Con 10 fette di pane si potrebbero fare 5 panini, ma con 3 fette di prosciutto se ne fanno solo 3. Il prosciutto è il limitante: finisce per primo e decide quanti panini si fanno. Il pane è in eccesso e ne avanzano 4 fette. In chimica si convertono le masse in moli e si divide ogni numero di moli per il coefficiente dell'equazione. Il valore più piccolo indica il reagente limitante.",
+      "concetti": [
+        {
+          "k": "lim",
+          "nome": "Il limitante finisce per primo",
+          "sin": [
+            "limitante",
+            "finisce per primo",
+            "finisce prima",
+            "si esaurisce"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "ecc",
+          "nome": "L'altro è in eccesso e avanza",
+          "sin": [
+            "eccesso",
+            "avanza",
+            "avanzano"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "dec",
+          "nome": "Decide quanto prodotto si forma",
+          "sin": [
+            "decide",
+            "quanti panini",
+            "quanto prodotto",
+            "quanto se ne fa"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "coe",
+          "nome": "Si dividono le moli per i coefficienti",
+          "sin": [
+            "coefficient",
+            "dividi",
+            "divide",
+            "dividendo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "min",
+          "nome": "Il valore più piccolo",
+          "sin": [
+            "più piccolo",
+            "minimo",
+            "minore"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

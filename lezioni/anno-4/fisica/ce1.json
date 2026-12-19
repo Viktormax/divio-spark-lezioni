@@ -1,0 +1,138 @@
+{
+  "id": "ce1",
+  "titolo": "Carica elettrica e legge di Coulomb",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Strofini un pettine e attira pezzetti di carta. La forza elettrica è alla base di atomi, chimica e di tutta l'elettronica: è miliardi di miliardi di volte più forte della gravità.",
+    "goals": [
+      "Descrivere la carica e la sua conservazione",
+      "Distinguere conduttori e isolanti",
+      "Applicare la legge di Coulomb",
+      "Confrontare forza elettrica e gravitazionale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Esistono due tipi di <b>carica</b>: positiva e negativa. Cariche dello stesso segno si respingono, di segno opposto si attraggono. La carica si misura in <b>coulomb (C)</b>; la carica elementare è <b>e = 1,6×10⁻¹⁹ C</b> (un protone +e, un elettrone −e). La carica è <b>quantizzata</b> (multipla di e) e si <b>conserva</b>: non si crea né si distrugge, si sposta. Strofinando un pettine di plastica si trasferiscono elettroni dai capelli al pettine.",
+      "spiegazioni_alternative": [
+        "Carico negativamente = ha elettroni in più. Positivamente = ne ha in meno.",
+        "1 C è una carica enorme: sono circa 6×10¹⁸ elettroni. Si usano µC e nC."
+      ],
+      "esempio_svolto": [
+        "Quanti elettroni in eccesso in 1 nC?",
+        "N = 10⁻⁹/1,6×10⁻¹⁹ ≈ <b>6,3×10⁹</b> elettroni"
+      ],
+      "prova": {
+        "domanda": "Un corpo diventa positivo quando…",
+        "opzioni": [
+          "perde elettroni",
+          "guadagna protoni",
+          "guadagna elettroni",
+          "crea carica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo gli elettroni si spostano."
+      },
+      "perche": "Un corpo è neutro quando ha tante cariche positive quanto negative. Si carica per eccesso o difetto di elettroni: i protoni sono bloccati nei nuclei, quindi si muovono solo gli elettroni."
+    },
+    {
+      "testo": "<b>Legge di Coulomb</b>: la forza tra due cariche puntiformi è <b>F = k·|q₁·q₂|/r²</b>, con <b>k = 9×10⁹ N·m²/C²</b> (in funzione di ε₀: k = 1/(4πε₀), ε₀ = 8,85×10⁻¹² C²/(N·m²)). La direzione è lungo la retta che le congiunge; è repulsiva per cariche concordi, attrattiva per discordi. Come la gravitazione, va come 1/r². Provala con la simulazione.",
+      "spiegazioni_alternative": [
+        "Entrambe le cariche subiscono la stessa forza (terzo principio), anche se una è molto più grande.",
+        "Con segni opposti usa il valore assoluto per il modulo e il segno per dire attrazione o repulsione."
+      ],
+      "esempio_svolto": [
+        "q₁ = 3 µC, q₂ = −2 µC, r = 0,3 m",
+        "F = 9×10⁹·3×10⁻⁶·2×10⁻⁶/0,09 = <b>0,6 N</b> (attrattiva)"
+      ],
+      "prova": {
+        "domanda": "Distanza dimezzata, la forza…",
+        "opzioni": [
+          "quadruplica",
+          "raddoppia",
+          "si dimezza",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1/r²."
+      },
+      "perche": "Raddoppiando la distanza la forza diventa un quarto (la stessa legge dell'inverso del quadrato vista in gravitazione): l'effetto si \"diluisce\" sulla superficie di una sfera, che cresce come r².",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Elettrica vs gravitazionale</b>. Per due protoni: F_el/F_grav = ke²/(Gm²) ≈ <b>10³⁶</b>. La gravità domina nell'universo solo perché i corpi sono quasi neutri e la gravità è sempre attrattiva. <b>Principio di sovrapposizione</b>: con più cariche la forza su una è la somma vettoriale delle singole forze di Coulomb. <b>Conduttori</b> (metalli): cariche libere di muoversi. <b>Isolanti</b>: no. Un corpo si carica per strofinio, contatto o <b>induzione</b> (avvicinando un corpo carico senza toccare).",
+      "spiegazioni_alternative": [
+        "La gravità è debolissima, ma vince sulle grandi scale perché non esistono \"masse negative\"."
+      ],
+      "esempio_svolto": [
+        "Tre cariche in linea: forze su q con direzioni opposte, 2 N a destra e 5 N a sinistra",
+        "Risultante: <b>3 N verso sinistra</b>."
+      ],
+      "prova": {
+        "domanda": "La forza risultante su una carica tra più cariche è…",
+        "opzioni": [
+          "la somma vettoriale",
+          "la somma dei moduli",
+          "la maggiore",
+          "la media"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sovrapposizione."
+      },
+      "perche": "Per questo la polarizzazione fa attrarre i pezzettini di carta anche se neutri: le cariche si spostano leggermente, e la parte più vicina è più attratta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "q₁=q₂=1 µC, r = 0,1 m: F (N)",
+      "risposta_numerica": 0.9,
+      "tolleranza": 0.02,
+      "suggerimento": "9e9·1e-12/0,01.",
+      "spiegazione": "0,9."
+    },
+    {
+      "domanda": "Distanza ×3, la forza…",
+      "opzioni": [
+        "diventa 1/9",
+        "diventa 1/3",
+        "triplica",
+        "resta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diventa 1/9",
+      "spiegazione": "1/r²."
+    },
+    {
+      "domanda": "Elettroni in 2 µC (×10¹³)",
+      "risposta_numerica": 1.25,
+      "tolleranza": 0.02,
+      "suggerimento": "2e-6/1,6e-19.",
+      "spiegazione": "1,25×10¹³."
+    },
+    {
+      "domanda": "Due cariche concordi…",
+      "opzioni": [
+        "si respingono",
+        "si attraggono",
+        "non interagiscono",
+        "si annullano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si respingono",
+      "spiegazione": "Concordi."
+    },
+    {
+      "domanda": "La carica elettrica…",
+      "opzioni": [
+        "si conserva",
+        "si crea in strofinio",
+        "si distrugge",
+        "è continua"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si conserva",
+      "spiegazione": "Conservazione."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "id": "ing1",
+  "titolo": "Present simple: abitudini e fatti",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "I get up at seven. The sun rises in the east. Il present simple serve per ciò che succede di solito e per i fatti che non cambiano.",
+    "goals": [
+      "Formare affermativa, negativa e domanda",
+      "Usare la -s della terza persona",
+      "Usare avverbi di frequenza",
+      "Rispondere con le short answers"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Affermativa.</b> Si usa la forma base del verbo; con <b>he/she/it</b> si aggiunge <b>-s</b>: I work, she works. Verbi in -o, -ch, -sh, -ss, -x: <b>-es</b> (go → goes, watch → watches, fix → fixes). Verbi in consonante + y: <b>-ies</b> (study → studies); vocale + y: solo -s (play → plays). <b>Have</b> → has. <b>Si usa</b> per abitudini (I walk to school), fatti (Water boils at 100°C), orari (The train leaves at 8). <b>Avverbi di frequenza</b>: always, usually, often, sometimes, never; stanno <b>prima del verbo</b> ma <b>dopo to be</b>: She often reads. He is never late.",
+      "spiegazioni_alternative": [
+        "He/she/it → -s.",
+        "Avverbio prima del verbo, dopo to be."
+      ],
+      "esempio_svolto": [
+        "Trasforma",
+        "I study at night → She studies at night. They go → He goes."
+      ],
+      "prova": {
+        "domanda": "Completa: \"She ___ English every day.\"",
+        "opzioni": [
+          "studies",
+          "study",
+          "studys",
+          "is study"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Consonante + y → -ies."
+      },
+      "perche": "La -s della terza persona è l'errore più comune: ricordarsi che si aggiunge solo all'affermativa, non a negative e domande."
+    },
+    {
+      "testo": "<b>Negativa e domanda.</b> Si usa l'ausiliare <b>do/does</b>. Negativa: <b>do not (don't)</b> / <b>does not (doesn't)</b> + verbo base: I don't like fish. She doesn't work here. Domanda: <b>Do/Does</b> + soggetto + verbo base: Do you play tennis? Does he live in Rome? Short answers: Yes, I do. / No, I don't. Yes, she does. / No, she doesn't. Con la parola interrogativa: <b>Where does he live?</b> Dopo does la -s <b>sparisce</b> dal verbo.",
+      "spiegazioni_alternative": [
+        "Do/does + verbo base.",
+        "Does she work? Yes, she does."
+      ],
+      "esempio_svolto": [
+        "Costruisci",
+        "He plays football → He doesn't play football. Does he play football?"
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Does she like pizza?",
+          "Does she likes pizza?",
+          "Do she like pizza?",
+          "She does like pizza?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Does + verbo base."
+      },
+      "perche": "L'ausiliare porta la -s: non va ripetuta sul verbo (Does she work? non Does she works?)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "He ___ to school by bus.",
+      "opzioni": [
+        "goes",
+        "go",
+        "gos",
+        "going"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "goes",
+      "spiegazione": "go → goes."
+    },
+    {
+      "domanda": "They ___ like coffee.",
+      "opzioni": [
+        "don't",
+        "doesn't",
+        "aren't",
+        "isn't"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "don't",
+      "spiegazione": "They → don't."
+    },
+    {
+      "domanda": "___ your sister play the piano?",
+      "opzioni": [
+        "Does",
+        "Do",
+        "Is",
+        "Has"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Does",
+      "spiegazione": "She → does."
+    },
+    {
+      "domanda": "Posizione corretta:",
+      "opzioni": [
+        "She is always late.",
+        "She always is late.",
+        "Always she is late.",
+        "She is late always."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "She is always late.",
+      "spiegazione": "Dopo to be."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen1-ing1-a",
+      "type": "completa",
+      "lez": "ing1",
+      "liv": "base",
+      "titolo": "Present simple",
+      "q": "Completa con la forma giusta del verbo.",
+      "righe": [
+        "She {{t:goes}} to school by bus.",
+        "He {{t:has}} breakfast at seven.",
+        "My parents {{t:don’t|don't|do not}} work on Sunday.",
+        "{{t:Does}} she like pizza?",
+        "Tom {{t:watches}} TV every evening."
+      ]
+    },
+    {
+      "id": "esen1-ing1-b",
+      "type": "completa",
+      "lez": "ing1",
+      "liv": "base",
+      "titolo": "Correggi la frase",
+      "q": "Ogni frase ha un errore. Riscrivila correttamente.",
+      "righe": [
+        "She go to school at eight. → {{r:She goes to school at eight}}",
+        "He don’t like fish. → {{r:He doesn’t like fish|He does not like fish|He doesn't like fish}}",
+        "My brother have a dog. → {{r:My brother has a dog}}"
+      ]
+    },
+    {
+      "id": "esen1-ord-a",
+      "type": "ordina",
+      "lez": "ing1",
+      "liv": "base",
+      "titolo": "Ordine delle parole",
+      "q": "Metti in ordine per formare una frase: «Lei fa sempre colazione alle sette».",
+      "items": [
+        "She",
+        "always",
+        "has",
+        "breakfast",
+        "at seven"
+      ]
+    },
+    {
+      "id": "esen1-ing1-ap",
+      "type": "aperta",
+      "lez": "ing1",
+      "liv": "medio",
+      "titolo": "My school day",
+      "q": "Write 40-70 words about a normal school day (present simple). Say what time you get up, what you do at school and in the evening.",
+      "parole": [
+        40,
+        75
+      ],
+      "traccia": [
+        "Use at least three time expressions (at seven, then, after school...).",
+        "Remember the -s with he / she / it."
+      ],
+      "modello": "I get up at seven o’clock and I have breakfast with my family. Then I walk to school with my friend Luca. Lessons start at eight and finish at one. After school I have lunch at home and I do my homework. In the evening I watch TV or I play football with my brother. I go to bed at ten.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: you describe the whole day",
+          "peso": 3,
+          "auto": "concetti",
+          "desc": "Morning, school, afternoon, evening."
+        },
+        {
+          "k": "gra",
+          "nome": "Grammar: present simple and word order",
+          "peso": 3,
+          "liv": [
+            "Many mistakes",
+            "Some mistakes",
+            "Mostly correct"
+          ],
+          "desc": "Valuta tu: verbi alla forma giusta, -s con he/she/it, ordine delle parole."
+        },
+        {
+          "k": "les",
+          "nome": "Vocabulary and linking words",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Very few words",
+            "Some useful words",
+            "Varied words and connectors (then, after, in the evening)"
+          ]
+        },
+        {
+          "k": "len",
+          "nome": "Length",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Spelling and punctuation",
+          "peso": 1,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "mor",
+          "nome": "Getting up and breakfast",
+          "sin": [
+            "get up",
+            "gets up",
+            "wake up",
+            "wake",
+            "breakfast"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sch",
+          "nome": "Going to school / lessons",
+          "sin": [
+            "school",
+            "lessons",
+            "classes",
+            "walk to",
+            "go to school"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "aft",
+          "nome": "Afternoon: lunch / homework",
+          "sin": [
+            "lunch",
+            "homework",
+            "study",
+            "afternoon"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "eve",
+          "nome": "Evening: free time and bed",
+          "sin": [
+            "evening",
+            "dinner",
+            "TV",
+            "football",
+            "bed",
+            "sleep",
+            "play"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "t1",
+          "nome": "Time expressions",
+          "sin": [
+            "o’clock",
+            "at seven",
+            "at eight",
+            "at one",
+            "at ten",
+            "at six",
+            "at nine",
+            "at half past",
+            "at 7",
+            "at 8"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "t2",
+          "nome": "Linking words",
+          "sin": [
+            "then",
+            "after",
+            "after school",
+            "in the evening",
+            "in the morning",
+            "finally",
+            "later"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "I goes",
+            "I has",
+            "I does",
+            "you goes",
+            "we goes",
+            "they goes"
+          ],
+          "msg": "Con I, you, we, they il verbo non prende la -s: I go, they go."
+        },
+        {
+          "sin": [
+            "she go",
+            "he go",
+            "she have",
+            "he have",
+            "she do",
+            "he do",
+            "she play",
+            "he play",
+            "she get",
+            "he get"
+          ],
+          "msg": "Con he, she, it il verbo prende la -s: she goes, he has."
+        }
+      ]
+    }
+  ]
+}

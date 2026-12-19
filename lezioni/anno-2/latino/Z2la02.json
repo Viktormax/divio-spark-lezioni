@@ -1,0 +1,254 @@
+{
+  "id": "Z2la02",
+  "titolo": "Il perfetto passivo e la concordanza del participio",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Urbs capta est». «Pueri vocati sunt». Sono verbi al passato, ma a scuola capita di tradurre «è presa» al posto di «fu presa». Un'unica regola evita l'errore: il participio ha un tempo, e il tempo non è quello di «est».",
+    "goals": [
+      "Costruire il perfetto passivo (participio + sum)",
+      "Concordare il participio con il soggetto",
+      "Riconoscere i participi dell'enunciato irregolari",
+      "Distinguere perfetto, piuccheperfetto e futuro anteriore passivi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>perfetto passivo</b> si forma con due elementi: il <b>participio perfetto</b> (quarta voce dell'enunciato) e <b>sum al presente</b>. Il participio funziona come un aggettivo e <b>concorda con il soggetto</b>. «Amatus sum» = «sono stato amato». «Amata est» = «è stata amata». «Amati sumus» = «siamo stati amati». Attenzione: <b>est</b> da solo è presente, ma con il participio il tempo è <b>passato</b>. Il tempo di sum dice solo come si colloca il fatto: presente (perfetto), imperfetto (piuccheperfetto: <i>amatus eram</i>), futuro (futuro anteriore: <i>amatus ero</i>).",
+      "spiegazioni_alternative": [
+        "Perfetto passivo = participio perfetto + sum (presente).",
+        "Participio e soggetto concordano in genere e numero (e caso: nominativo)."
+      ],
+      "esempio_svolto": [
+        "Costruire «le lettere furono scritte»",
+        "Verbo: scribo, scripsi, scriptum: participio scriptus, -a, -um.",
+        "Soggetto: litterae (femminile plurale).",
+        "Risultato: <b>litterae scriptae sunt</b>."
+      ],
+      "prova": {
+        "domanda": "Quale forma significa «sono stati chiamati»?",
+        "opzioni": [
+          "vocabuntur",
+          "vocaverunt",
+          "vocati erant",
+          "vocati sunt"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Participio plurale maschile + sunt (presente di sum) = perfetto passivo. vocati erant sarebbe «erano stati chiamati»."
+      },
+      "perche": "Come in italiano «è stato lodato»: anche lì l'ausiliare è al presente e il tempo è un passato prossimo. In latino cambia solo l'ausiliare: sum invece di «essere».",
+      "interattivo": true
+    },
+    {
+      "testo": "La concordanza si vede bene con una tabella. Il participio <b>vocatus</b> cambia come un aggettivo della 1ª classe: -us (m), -a (f), -um (n), al plurale -i, -ae, -a. «<b>Puer vocatus est</b>» (il ragazzo fu chiamato). «<b>Puella vocata est</b>». «<b>Templum aedificatum est</b>» (il tempio fu costruito). «<b>Pueri vocati sunt</b>». Se i soggetti sono maschile e femminile insieme («pueri et puellae») il participio va al maschile plurale: <i>vocati sunt</i>. Sbagliare la desinenza del participio fa sbagliare il soggetto: guarda sempre il genere.",
+      "spiegazioni_alternative": [
+        "Singolare: -us, -a, -um; plurale: -i, -ae, -a.",
+        "Soggetti misti (maschile e femminile): participio maschile plurale."
+      ],
+      "esempio_svolto": [
+        "Scegliere la forma di «vocatus» per «le città»",
+        "«Urbes» è femminile plurale.",
+        "Il participio al femminile plurale è -ae.",
+        "Forma: <b>urbes vocatae sunt</b>."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta per «la città fu presa»?",
+        "opzioni": [
+          "Urbs captus est",
+          "Urbs capta est",
+          "Urbs capti sunt",
+          "Urbs captum est"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "urbs è femminile singolare: il participio deve essere captA. captus (m) e captum (n) non concordano."
+      },
+      "perche": "Il participio perfetto si declina come bonus: -us, -a, -um. Se sai già bonus, sai già vocatus.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per formare il participio devi leggere la <b>quarta voce</b> dell'enunciato. Quella regolare è <b>-atus, -itus, -tus</b>. Molti verbi frequenti sono irregolari: <b>facio</b> → factus; <b>dico</b> → dictus; <b>duco</b> → ductus; <b>scribo</b> → scriptus; <b>mitto</b> → missus; <b>capio</b> → captus; <b>video</b> → visus; <b>vinco</b> → victus; <b>do</b> → datus; <b>fero</b> → latus. Per questo non basta riconoscere «-tus»: bisogna conoscere il verbo. Con il participio, la persona che agisce si esprime con <b>a/ab + ablativo</b> (complemento d'agente): «Caesar <b>a militibus</b> laudatus est».",
+      "spiegazioni_alternative": [
+        "Agente = a/ab + ablativo; causa o mezzo = ablativo semplice.",
+        "Il participio perfetto è sempre passivo (nei verbi non deponenti)."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Gallia a Caesare victa est»",
+        "Verbo: victa est, perfetto passivo di vinco (victus, -a, -um).",
+        "Soggetto: Gallia. Agente: a Caesare.",
+        "Traduzione: «La Gallia fu vinta da Cesare»."
+      ],
+      "prova": {
+        "domanda": "Qual è il participio perfetto di «mitto, misi, missum»?",
+        "opzioni": [
+          "mittitus",
+          "misus",
+          "missus",
+          "mittus"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La quarta voce è missum: il participio è missus, -a, -um."
+      },
+      "perche": "Quando incontri un participio sconosciuto, togli la desinenza (-us, -a, -um) e prova a riconoscere il verbo: scriptus → scribo, ductus → duco, visus → video.",
+      "interattivo": true
+    },
+    {
+      "testo": "Ricapitoliamo con una frase: «<b>Urbs ab hostibus capta est</b>». Ordine di lavoro: 1) il verbo, <b>capta est</b>: perfetto passivo di capio (captus, -a, -um), 3ª singolare, femminile perché il soggetto è urbs. 2) Soggetto: <b>urbs</b>, nominativo. 3) Complemento d'agente: <b>ab hostibus</b>. Traduzione: «La città fu presa dai nemici». Per le frasi più lunghe il metodo non cambia: prima il verbo, poi il soggetto con cui concorda il participio.",
+      "spiegazioni_alternative": [
+        "Prima il verbo, poi il soggetto, poi l'agente.",
+        "Controlla sempre genere e numero del participio."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Pueri a magistro vocati sunt»",
+        "vocati sunt: perfetto passivo, plurale maschile.",
+        "a magistro: complemento d'agente.",
+        "«I ragazzi furono chiamati dal maestro»."
+      ],
+      "prova": {
+        "domanda": "«Templa a Romanis aedificata sunt» significa:",
+        "opzioni": [
+          "I Romani costruirono i templi",
+          "I templi costruiscono i Romani",
+          "I Romani costruiranno i templi",
+          "I templi furono costruiti dai Romani"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "aedificata sunt è perfetto passivo plurale neutro (templa). L'agente è a Romanis. Soggetto: i templi."
+      },
+      "perche": "Se il participio e il soggetto non concordano, probabilmente stai leggendo un participio congiunto (lo vedrai nella lezione sul participio) e non un perfetto passivo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Litterae scriptae sunt» significa:",
+      "opzioni": [
+        "Le lettere erano scritte",
+        "Le lettere furono scritte",
+        "Le lettere scriveranno",
+        "Le lettere scrivono"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Le lettere furono scritte",
+      "spiegazione": "scriptae sunt è perfetto passivo plurale femminile. «Erano scritte» sarebbe scriptae erant."
+    },
+    {
+      "domanda": "Quale forma concorda con «puella»?",
+      "opzioni": [
+        "vocatus est",
+        "vocata est",
+        "vocatum est",
+        "vocati sunt"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "vocata est",
+      "spiegazione": "puella è femminile singolare: participio in -a e verbo singolare."
+    },
+    {
+      "domanda": "Come si traduce «Caesar a militibus laudatus est»?",
+      "opzioni": [
+        "Cesare fu lodato dai soldati",
+        "Cesare lodò i soldati",
+        "Cesare è lodato dai soldati",
+        "I soldati furono lodati da Cesare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cesare fu lodato dai soldati",
+      "spiegazione": "a militibus è il complemento d'agente. Il soggetto è Caesar, perfetto passivo."
+    },
+    {
+      "domanda": "Quale di queste forme è un piuccheperfetto passivo?",
+      "opzioni": [
+        "vocatus erat",
+        "vocatus erit",
+        "vocaverat",
+        "vocatus est"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "vocatus erat",
+      "spiegazione": "Participio + erat (imperfetto di sum) = piuccheperfetto passivo: «era stato chiamato». vocaverat è piuccheperfetto attivo."
+    },
+    {
+      "domanda": "Quante di queste forme sono perfetto passivo: amatus est, amat, laudatae sunt, regitur, factum erat, missi sunt, dixit, visa est?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Cerca participio + est/sunt (presente di sum).",
+      "spiegazione": "amatus est, laudatae sunt, missi sunt, visa est (4). factum erat è piuccheperfetto passivo."
+    },
+    {
+      "domanda": "Qual è il participio perfetto di «duco, duxi, ductum»?",
+      "opzioni": [
+        "ducitus",
+        "duxitus",
+        "ductus",
+        "duxus"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "ductus",
+      "spiegazione": "Il participio si ricava dalla quarta voce: ductum → ductus, -a, -um."
+    },
+    {
+      "domanda": "«Epistula ab amico scripta est». Chi ha scritto la lettera?",
+      "opzioni": [
+        "Il destinatario: amico è un dativo",
+        "La lettera: epistula è il soggetto e scrive",
+        "L'amico: ab amico è il complemento d'agente",
+        "Nessuno: manca l'agente"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L'amico: ab amico è il complemento d'agente",
+      "spiegazione": "ab amico = da parte dell'amico. Epistula è soggetto passivo, non agente."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-02-a",
+      "type": "completa",
+      "lez": "Z2la02",
+      "liv": "base",
+      "titolo": "Concordanza del participio",
+      "q": "Completa il participio perfetto con la desinenza giusta.",
+      "righe": [
+        "Puer vocat{{t:us}} est. (il ragazzo fu chiamato)",
+        "Puella vocat{{t:a}} est. (la ragazza fu chiamata)",
+        "Pueri vocat{{t:i}} sunt. (i ragazzi furono chiamati)",
+        "Litterae script{{t:ae}} sunt. (le lettere furono scritte)",
+        "Templum aedificat{{t:um}} est. (il tempio fu costruito)"
+      ],
+      "hint": [
+        "Maschile -us, femminile -a, neutro -um; plurale -i, -ae, -a."
+      ]
+    },
+    {
+      "id": "esz2la-02-b",
+      "type": "completa",
+      "lez": "Z2la02",
+      "liv": "medio",
+      "titolo": "Il perfetto passivo in frase",
+      "q": "Analizza e traduci.",
+      "righe": [
+        "<b>Urbs ab hostibus capta est.</b> «capta» concorda con {{t:urbs}}.",
+        "Traduci: {{r:La città fu presa dai nemici|La città è stata presa dai nemici}}",
+        "<b>Gallia a Caesare victa est.</b>",
+        "Traduci: {{r:La Gallia fu vinta da Cesare|La Gallia è stata vinta da Cesare}}",
+        "<b>Pueri a magistro vocati sunt.</b>",
+        "Traduci: {{r:I ragazzi furono chiamati dal maestro|I ragazzi sono stati chiamati dal maestro|I fanciulli furono chiamati dal maestro}}"
+      ]
+    },
+    {
+      "id": "esz2la-02-c",
+      "type": "ordina",
+      "lez": "Z2la02",
+      "liv": "verifica",
+      "titolo": "Costruire un perfetto passivo",
+      "q": "Ordina i passi per tradurre «Templa a Romanis aedificata sunt».",
+      "items": [
+        "Trovo il verbo: «aedificata sunt», participio e sum al presente",
+        "Riconosco il tempo: perfetto passivo, plurale neutro",
+        "Trovo il soggetto che concorda con il participio: «templa»",
+        "Riconosco il complemento d'agente: «a Romanis»",
+        "Traduco: «I templi furono costruiti dai Romani»"
+      ],
+      "nota": "Prima il verbo, poi il soggetto con cui concorda il participio."
+    }
+  ]
+}

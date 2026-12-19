@@ -1,0 +1,90 @@
+{
+  "id": "ing4",
+  "titolo": "Raccontare al passato",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Last weekend I... Per raccontare serve unire frasi con connettivi e distinguere ciò che è successo da ciò che c'era sullo sfondo.",
+    "goals": [
+      "Raccontare una sequenza di eventi",
+      "Usare i connettivi",
+      "Usare was/were + -ing come sfondo",
+      "Scrivere un breve racconto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Connettivi</b>: first, then, after that, later, finally, when, while, because, so, but. Esempio: <i>Last Saturday I got up late. Then I had breakfast and went to the beach. After that I met my friends. Finally we ate a pizza.</i> <b>Past continuous</b> (was/were + -ing) per l'azione <b>in corso</b> sullo sfondo, interrotta da un'azione breve nel past simple: I <b>was walking</b> home when it <b>started</b> to rain. <b>While</b> + continuous (azione lunga), <b>when</b> + simple (azione breve). Schema: sfondo → continuous; evento → simple.",
+      "spiegazioni_alternative": [
+        "Sfondo: was/were + -ing. Evento: past simple.",
+        "While + lungo, when + breve."
+      ],
+      "esempio_svolto": [
+        "Completa",
+        "While I (study), my phone (ring). → While I was studying, my phone rang."
+      ],
+      "prova": {
+        "domanda": "I ___ TV when you called.",
+        "opzioni": [
+          "was watching",
+          "watched",
+          "watch",
+          "am watching"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Azione in corso interrotta."
+      },
+      "perche": "Un racconto fluido combina sequenze (simple) e sfondo (continuous), come in italiano imperfetto + passato prossimo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "When she arrived, we ___ dinner.",
+      "opzioni": [
+        "were having",
+        "was having",
+        "are having",
+        "have had"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "were having",
+      "spiegazione": "Sfondo."
+    },
+    {
+      "domanda": "I ___ the keys while I was running.",
+      "opzioni": [
+        "lost",
+        "was losing",
+        "lose",
+        "loses"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lost",
+      "spiegazione": "Evento breve."
+    },
+    {
+      "domanda": "Connettivo di sequenza:",
+      "opzioni": [
+        "then",
+        "because",
+        "but",
+        "or"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "then",
+      "spiegazione": "Dopo."
+    },
+    {
+      "domanda": "They ___ when the phone rang.",
+      "opzioni": [
+        "were sleeping",
+        "was sleeping",
+        "are sleeping",
+        "have slept"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "were sleeping",
+      "spiegazione": "Azione lunga."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "y3m8",
+  "titolo": "Python: funzioni, liste e problemi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando un programma cresce, si divide in pezzi con un nome: le funzioni. Quando i dati sono tanti, si mettono in una lista. Con queste due idee si scrivono programmi veri: calcolare un MCD con Euclide, cercare i numeri perfetti, approssimare una radice, collaudare un programma.",
+    "goals": [
+      "Definire e chiamare funzioni con parametri e return",
+      "Usare le liste: indici, append, scorrimento, somma e massimo",
+      "Tradurre in codice problemi di matematica (MCD, divisori, bisezione)",
+      "Collaudare un programma con casi di prova e casi limite"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>funzione</b> raggruppa istruzioni sotto un nome: <code>def area(base, altezza):</code> e poi il corpo rientrato. I <b>parametri</b> sono i dati in ingresso; <b>return</b> restituisce il risultato e termina la funzione. Si <b>chiama</b> scrivendo il nome con i valori: <code>area(6, 5)</code>. Le variabili create dentro la funzione sono <b>locali</b>: esistono solo durante la chiamata. Nel simulatore, durante la chiamata compare la tabella delle variabili locali.",
+      "spiegazioni_alternative": [
+        "Funzione = macchinetta con nome: metti dentro i parametri, esce il risultato. Puoi usarla quante volte vuoi senza riscrivere il codice."
+      ],
+      "esempio_svolto": [
+        "Che cosa stampa il programma e perché stampa un solo numero nell'ultima riga?",
+        "area(6, 5): base 6, altezza 5 → 6 · 5 / 2 = 15.0 → a = 15.0, e stampa Area = 15.0.",
+        "Ultima riga: area(10, 3) = 15.0 e area(2, 2) = 2.0.",
+        "Poiché area <b>restituisce</b> il valore, le due chiamate possono essere sommate: <b>17.0</b>."
+      ],
+      "prova": {
+        "domanda": "Se una funzione non contiene return, che cosa restituisce?",
+        "opzioni": [
+          "None",
+          "0",
+          "Una stringa vuota",
+          "Un errore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una funzione senza return restituisce None: è il \"valore nullo\" di Python."
+      },
+      "perche": "La differenza tra <b>print</b> e <b>return</b> è fondamentale: print mostra un valore sullo schermo, return lo \"restituisce\" a chi ha chiamato la funzione, che può usarlo in altri calcoli (<code>area(10, 3) + area(2, 2)</code>). Una funzione senza return restituisce <b>None</b>, cioè \"niente\".",
+      "interattivo": true
+    },
+    {
+      "testo": "Una <b>lista</b> raccoglie più valori in ordine: <code>voti = [6, 8, 7, 5, 9]</code>. Gli <b>indici partono da 0</b>: <code>voti[0]</code> è 6, <code>voti[-1]</code> è l'ultimo. <code>len(voti)</code> dà il numero di elementi; <code>voti.append(10)</code> aggiunge in fondo; <code>sum(voti)</code>, <code>min</code>, <code>max</code> sono funzioni già pronte. Per scorrere: <code>for v in voti:</code>. L'algoritmo del <b>massimo</b>: parti dal primo elemento e aggiornalo ogni volta che ne trovi uno più grande.",
+      "spiegazioni_alternative": [
+        "Scrivi la lista con gli indici sotto: [6, 8, 7, 5, 9] e 0, 1, 2, 3, 4. Ti accorgi subito che il quinto elemento ha indice 4."
+      ],
+      "esempio_svolto": [
+        "Traccia il programma sulla lista dei voti.",
+        "Somma: 6 + 8 + 7 + 5 + 9 = 35; media = 35/5 = <b>7.0</b>.",
+        "Massimo: parte da 6; 8 &gt; 6 → 8; 7, 5 no; 9 &gt; 8 → <b>9</b>.",
+        "append(10) aggiunge in fondo: la lista diventa [6, 8, 7, 5, 9, 10], di <b>6</b> elementi."
+      ],
+      "prova": {
+        "domanda": "Se <code>v = [4, 9, 2]</code>, quanto vale <code>v[1] + v[-1]</code>?",
+        "opzioni": [
+          "13",
+          "11",
+          "6",
+          "15"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "v[1] = 9 e v[-1] = 2: la somma è 11."
+      },
+      "perche": "Partire da 0 sembra strano, ma funziona: l'indice è \"di quante posizioni sei lontano dall'inizio\". L'ultimo elemento di una lista di 5 ha indice 4, e <code>voti[5]</code> dà IndexError (errore classico \"per uno\").",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>L'algoritmo di Euclide</b> calcola il MCD con i resti: MCD(a; b) = MCD(b; a mod b), finché il resto è 0. Per (48; 18): 48 = 2·18 + 12 → (18; 12); 18 = 1·12 + 6 → (12; 6); 12 = 2·6 + 0 → (6; 0): MCD = 6. In Python il cuore è <code>a, b = b, a % b</code> dentro un while che gira finché b ≠ 0. È molto più veloce della scomposizione in fattori per numeri grandi.",
+      "spiegazioni_alternative": [
+        "Il MCD di 48 e 18 è la lunghezza del più grande quadrato che ricopre esattamente un rettangolo 48 × 18: togli quadrati 18×18 finché ne resta uno 18 × 12, poi 12 × 6, poi 6 × 6."
+      ],
+      "esempio_svolto": [
+        "Esegui MCD(252; 105) con Euclide e conta i giri del while.",
+        "252 = 2·105 + 42 → (105; 42): giro 1.",
+        "105 = 2·42 + 21 → (42; 21): giro 2.",
+        "42 = 2·21 + 0 → (21; 0): giro 3. <b>MCD = 21</b>, in <b>3 giri</b>.",
+        "Controllo: 252 = 21·12 e 105 = 21·5, e 12 e 5 sono primi tra loro ✓."
+      ],
+      "prova": {
+        "domanda": "MCD(36; 24) con Euclide si ottiene con la sequenza di coppie…",
+        "opzioni": [
+          "(36; 24) → (12; 24) → (12; 12)",
+          "(36; 24) → (24; 12) → (12; 0)",
+          "(36; 24) → (24; 36) → (12; 0)",
+          "(36; 24) → (24; 12) → (6; 0)"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "36 mod 24 = 12, poi 24 mod 12 = 0: MCD = 12."
+      },
+      "perche": "Perché funziona: ogni divisore comune di a e b divide anche il resto r = a − q·b, e viceversa; quindi la coppia (b; r) ha gli stessi divisori comuni di (a; b), ma è più \"piccola\". Il resto diminuisce a ogni giro, perciò dopo un numero finito di passi arriva a 0.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Funzioni che usano cicli</b>: la funzione <code>somma_divisori(n)</code> somma i divisori propri di n (quelli minori di n). Un numero è <b>perfetto</b> se è uguale alla somma dei suoi divisori propri: 6 = 1 + 2 + 3, 28 = 1 + 2 + 4 + 7 + 14. Con un secondo ciclo che prova tutti gli n da 2 a 500 si trovano 6, 28 e 496: i soli numeri perfetti minori di 500. Chiamare una funzione da un ciclo è il modo naturale di costruire programmi in pezzi.",
+      "spiegazioni_alternative": [
+        "Nel simulatore osserva la tabella \"Dentro somma_divisori()\": s e d cambiano a ogni giro, mentre la tabella globale mostra n."
+      ],
+      "esempio_svolto": [
+        "Calcola somma_divisori(12) e dì se 12 è perfetto.",
+        "Divisori propri di 12: 1, 2, 3, 4, 6.",
+        "Somma: 1 + 2 + 3 + 4 + 6 = <b>16</b>.",
+        "16 ≠ 12: 12 non è perfetto (è un numero \"abbondante\": 16 &gt; 12)."
+      ],
+      "prova": {
+        "domanda": "Quale numero è perfetto?",
+        "opzioni": [
+          "12",
+          "20",
+          "28",
+          "24"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "1 + 2 + 4 + 7 + 14 = 28."
+      },
+      "perche": "Spezzare in funzioni significa risolvere un problema alla volta: prima \"come si calcola la somma dei divisori?\", poi \"come uso questa funzione per cercare i perfetti?\". Ciascun pezzo si collauda da solo (somma_divisori(6) deve dare 6).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Simulare e approssimare</b>. Con un ciclo si costruiscono tabelle di valori e si approssimano numeri. La <b>bisezione</b> per √7 (vista nella lezione sui reali) diventa: <code>m = (a + b) / 2</code>; se <code>m * m &lt; 7</code> allora <code>a = m</code>, altrimenti <code>b = m</code>. Dopo 7 passi l'intervallo è largo 1/128 = 0,0078125. Un'altra applicazione: la tabella dello spazio di caduta libera s = ½ g t² per t = 0, 1, …, 5 s: 0; 4,9; 19,6; 44,1; 78,4; 122,5 m.",
+      "spiegazioni_alternative": [
+        "Con il simulatore cambia 7 in un altro numero e osserva come cambia l'intervallo finale: la larghezza dopo k passi dipende solo da k, non dal numero."
+      ],
+      "esempio_svolto": [
+        "Dopo 5 passi della bisezione per √7 su [2; 3], quanto vale l'estremo superiore b?",
+        "Passo 1: m = 2,5 (6,25 &lt; 7) → a = 2,5. Passo 2: m = 2,75 (7,56 &gt; 7) → b = 2,75.",
+        "Passo 3: m = 2,625 → a = 2,625. Passo 4: m = 2,6875 → b = 2,6875.",
+        "Passo 5: m = 2,65625 (7,056 &gt; 7) → b = <b>2,65625</b>.",
+        "Intervallo [2,625; 2,65625], largo 1/32; √7 = 2,6457… ci sta dentro."
+      ],
+      "prova": {
+        "domanda": "Con la bisezione ogni passo…",
+        "opzioni": [
+          "dimezza la larghezza dell'intervallo",
+          "aggiunge una cifra decimale esatta",
+          "raddoppia la larghezza",
+          "non cambia la larghezza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A ogni passo si scarta metà dell'intervallo, quindi la larghezza si dimezza."
+      },
+      "perche": "Il computer non è \"intelligente\", è velocissimo: la bisezione è un metodo lento per un essere umano ma immediato per il computer. Eseguire la stessa tabella in un foglio di calcolo o in Python dà lo stesso risultato: cambia solo lo strumento.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Collaudare un programma</b>. Si scelgono <b>casi di prova</b> di cui si conosce il risultato (es. MCD(12; 8) = 4), <b>casi limite</b> (lista vuota, un solo elemento, zero, numeri uguali, negativi) e si confronta il risultato con il valore atteso. Se non coincide, si traccia il programma. Il programma \"media di una lista\" funziona per [4; 8; 6] (6.0) ma per la lista vuota divide per zero: il caso limite svela l'errore.",
+      "spiegazioni_alternative": [
+        "Una regola pratica: per ogni funzione prova tre casi, uno tipico, uno limite (vuoto, zero) e uno sbagliato (che dovrebbe dare errore)."
+      ],
+      "esempio_svolto": [
+        "Collauda media([4, 8, 6]) e media([]) e correggi la funzione.",
+        "media([4, 8, 6]): s = 18, len = 3 → 6.0 ✓.",
+        "media([]): len(lista) = 0 → ZeroDivisionError alla riga del return.",
+        "Correzione: <code>if len(lista) == 0: return None</code> prima del calcolo (oppure 0), poi stampare un messaggio."
+      ],
+      "prova": {
+        "domanda": "Quale caso di prova è più utile per collaudare una funzione \"massimo di una lista\"?",
+        "opzioni": [
+          "un solo elemento o elementi uguali",
+          "una lista ordinata in modo crescente",
+          "una lista con numeri molto grandi",
+          "una lista con tre numeri positivi distinti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I casi limite (un elemento, elementi uguali) svelano gli errori nascosti."
+      },
+      "perche": "Un programma che funziona sui casi normali non è per questo corretto: i difetti vivono nei casi limite. Collaudare è parte del lavoro di chi programma quanto scrivere il codice. In matematica è lo stesso: un controesempio basta per smentire una \"regola\" che sembrava vera.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa stampa?<br><code>def f(x):<br>&nbsp;&nbsp;&nbsp;&nbsp;return x * x + 1<br>print(f(f(2)))</code>",
+      "risposta_numerica": 26,
+      "tolleranza": 0.01,
+      "suggerimento": "Calcola prima f(2), poi applica f a quel risultato.",
+      "spiegazione": "f(2) = 5, f(5) = 26."
+    },
+    {
+      "domanda": "Quanti giri compie il while per calcolare MCD(252; 105) con Euclide?<br><code>a = 252<br>b = 105<br>giri = 0<br>while b != 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;a, b = b, a % b<br>&nbsp;&nbsp;&nbsp;&nbsp;giri += 1<br>print(giri)</code>",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Traccia le coppie (a; b) a ogni giro.",
+      "spiegazione": "(252; 105) → (105; 42) → (42; 21) → (21; 0): tre giri."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>v = [4, 9, 2, 7]<br>for i in range(len(v)):<br>&nbsp;&nbsp;&nbsp;&nbsp;v[i] = v[i] * 2<br>print(sum(v))</code>",
+      "risposta_numerica": 44,
+      "tolleranza": 0.01,
+      "suggerimento": "Il ciclo raddoppia ogni elemento della lista.",
+      "spiegazione": "8 + 18 + 4 + 14 = 44."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>v = [5, 3, 8]<br>v.append(v[0] + v[2])<br>print(v[-1] * len(v))</code>",
+      "risposta_numerica": 52,
+      "tolleranza": 0.01,
+      "suggerimento": "Dopo append la lista ha quattro elementi.",
+      "spiegazione": "5 + 8 = 13 aggiunto in fondo; v[-1] · len(v) = 13 · 4 = 52."
+    },
+    {
+      "domanda": "Che cosa stampano le ultime due righe?<br><code>def f(x):<br>&nbsp;&nbsp;&nbsp;&nbsp;print(x * 2)<br>y = f(3)<br>print(y)</code>",
+      "opzioni": [
+        "6 poi 6",
+        "None poi 6",
+        "6 poi None",
+        "6 poi 0"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "6 poi None",
+      "spiegazione": "La funzione stampa 6 ma non restituisce nulla: y vale None."
+    },
+    {
+      "domanda": "Quanti numeri perfetti ci sono tra 2 e 499?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Sono 6, 28 e un altro che finisce per 6.",
+      "spiegazione": "I perfetti minori di 500 sono 6, 28 e 496."
+    },
+    {
+      "domanda": "Bisezione per √7 su [2; 3]: quanto vale b dopo 5 passi?<br><code>a = 2.0<br>b = 3.0<br>for passo in range(5):<br>&nbsp;&nbsp;&nbsp;&nbsp;m = (a + b) / 2<br>&nbsp;&nbsp;&nbsp;&nbsp;if m * m &lt; 7:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a = m<br>&nbsp;&nbsp;&nbsp;&nbsp;else:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b = m<br>print(b)</code>",
+      "risposta_numerica": 2.65625,
+      "tolleranza": 0.0001,
+      "suggerimento": "Traccia i punti medi 2,5, 2,75, 2,625, 2,6875, 2,65625.",
+      "spiegazione": "Dopo il quinto passo b = 2,65625."
+    },
+    {
+      "domanda": "Spazio di caduta libera dopo 4 s (g = 9,8 m/s²), in metri:",
+      "risposta_numerica": 78.4,
+      "tolleranza": 0.01,
+      "suggerimento": "s = ½ · g · t².",
+      "spiegazione": "0,5 · 9,8 · 16 = 78,4."
+    },
+    {
+      "domanda": "Quanto vale somma_divisori(12) (somma dei divisori minori di 12)?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.01,
+      "suggerimento": "I divisori propri di 12 sono 1, 2, 3, 4, 6.",
+      "spiegazione": "1 + 2 + 3 + 4 + 6 = 16."
+    }
+  ]
+}

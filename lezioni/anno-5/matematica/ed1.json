@@ -1,0 +1,125 @@
+{
+  "id": "ed1",
+  "titolo": "Che cos'è un'equazione differenziale",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un'equazione algebrica ha per soluzioni dei numeri. Un'equazione differenziale ha per soluzioni delle <b>funzioni</b>: descrive come cambia una grandezza, e tu ricostruisci l'andamento nel tempo.",
+    "goals": [
+      "Riconoscere un'equazione differenziale",
+      "Capire soluzione generale e particolare",
+      "Risolvere equazioni del tipo y′ = f(x)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'<b>equazione differenziale</b> lega una funzione y(x) alle sue derivate. L'<b>ordine</b> è quello della derivata più alta. Esempio: y′ = 2x (primo ordine). Le soluzioni sono infinite, una per ogni costante: la <b>soluzione generale</b>; fissando una condizione iniziale si ottiene una <b>soluzione particolare</b>.",
+      "spiegazioni_alternative": [
+        "Un'equazione differenziale è un'equazione che contiene una funzione sconosciuta e le sue derivate, e la soluzione è una funzione. Esempio: y′ = 2x dice \"la pendenza è 2x in ogni punto\", e la soluzione è y = x² + c. Ogni c è una curva diversa."
+      ],
+      "esempio_svolto": [
+        "y′ = 2x",
+        "Integro: <b>y = x² + c</b> (soluzione generale).",
+        "Con y(0) = 3: c = 3, quindi <b>y = x² + 3</b>."
+      ],
+      "prova": {
+        "domanda": "y′ = 6x²: la soluzione generale è…",
+        "opzioni": [
+          "y = 2x³ + c",
+          "y = 12x",
+          "y = 6x³ + c",
+          "y = x⁶ + c"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Integro 6x²."
+      },
+      "perche": "Descrivere come qualcosa cambia (velocità, crescita) è più facile che descrivere il suo valore. L'equazione differenziale è la \"regola del cambiamento\"."
+    },
+    {
+      "testo": "Le equazioni <b>a variabili separabili</b> hanno la forma <b>y′ = g(x)·h(y)</b>. Si separano le variabili (tutte le y a sinistra con dy, tutte le x a destra con dx) e si integra: ∫ dy/h(y) = ∫ g(x) dx.",
+      "spiegazioni_alternative": [
+        "Se l'equazione è del tipo y′ = g(x)·h(y), metti da una parte tutto ciò che contiene y (con dy) e dall'altra tutto ciò che contiene x (con dx), poi integri entrambi i lati. Esempio: y′ = 2y → dy/y = 2 dx → ln|y| = 2x + c."
+      ],
+      "esempio_svolto": [
+        "y′ = x·y, con y &gt; 0",
+        "dy/y = x dx.",
+        "ln y = x²/2 + c, cioè <b>y = C·e^(x²/2)</b>."
+      ],
+      "prova": {
+        "domanda": "y′ = y (y &gt; 0): la soluzione generale è…",
+        "opzioni": [
+          "y = C·eˣ",
+          "y = x + C",
+          "y = ln x",
+          "y = C/x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "dy/y = dx."
+      },
+      "perche": "È come portare i termini da una parte e dall'altra, ma con gli integrali."
+    },
+    {
+      "testo": "<b>Problema di Cauchy</b>: equazione differenziale più condizione iniziale y(x₀) = y₀. Ha una soluzione, in genere unica: l'unica curva della famiglia che passa per il punto dato.",
+      "spiegazioni_alternative": [
+        "Un'equazione differenziale ha una famiglia di soluzioni (una per ogni costante). La condizione iniziale sceglie quale curva ti interessa: quella che passa per un punto dato. Per trovarla, sostituisci il punto e calcola la costante."
+      ],
+      "esempio_svolto": [
+        "y′ = 3x², y(1) = 5",
+        "y = x³ + c; y(1) = 1 + c = 5, c = 4.",
+        "<b>y = x³ + 4</b>."
+      ],
+      "prova": {
+        "domanda": "y′ = 2, y(0) = 1. Quanto vale y(3)?",
+        "opzioni": [
+          "7",
+          "6",
+          "2",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y = 2x + 1."
+      },
+      "perche": "La condizione iniziale fissa la costante: sai come parte il fenomeno, e l'equazione dice come prosegue."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "y′ = 4x³: soluzione generale.",
+      "opzioni": [
+        "y = x⁴ + c",
+        "y = 12x²",
+        "y = 4x⁴ + c",
+        "y = x³ + c"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = x⁴ + c",
+      "spiegazione": "Integro 4x³."
+    },
+    {
+      "domanda": "y′ = cos x con y(0) = 2. Quanto vale y(π/2)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "y = sin x + c, c = 2.",
+      "spiegazione": "1 + 2 = 3."
+    },
+    {
+      "domanda": "L'ordine di y″ + y = 0 è…",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Derivata più alta.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Una soluzione particolare si ottiene da…",
+      "opzioni": [
+        "la condizione iniziale",
+        "il dominio",
+        "la derivata seconda",
+        "un limite"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la condizione iniziale",
+      "spiegazione": "Fissa la costante."
+    }
+  ]
+}

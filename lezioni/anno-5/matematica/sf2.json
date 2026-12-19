@@ -1,0 +1,122 @@
+{
+  "id": "sf2",
+  "titolo": "Massimi, minimi e crescenza",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La derivata prima sa dove la funzione sale e scende. Basta cercare gli zeri di f′, studiare il segno, e hai trovato massimi e minimi.",
+    "goals": [
+      "Trovare i punti stazionari",
+      "Classificarli con il segno di f′",
+      "Cercare massimo e minimo su un intervallo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Punti stazionari</b>: si risolve f′(x) = 0. Poi si studia il segno di f′: se passa da + a − si ha un <b>massimo relativo</b>; da − a +, un <b>minimo relativo</b>; se non cambia segno, un flesso a tangente orizzontale.",
+      "spiegazioni_alternative": [
+        "Dove f′ = 0 la tangente è orizzontale: punti candidati a massimo, minimo o flesso. Per decidere guarda il segno di f′ prima e dopo: + poi − = massimo (cima di collina), − poi + = minimo (fondo di valle), se non cambia = flesso."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ − 3x",
+        "f′ = 3x² − 3 = 0 per x = ±1.",
+        "f′ &gt; 0 per x &lt; −1, &lt; 0 in (−1, 1), &gt; 0 per x &gt; 1.",
+        "<b>Massimo in x = −1 (f = 2); minimo in x = 1 (f = −2)</b>."
+      ],
+      "prova": {
+        "domanda": "f′ passa da − a + in x₀: x₀ è un…",
+        "opzioni": [
+          "minimo relativo",
+          "massimo relativo",
+          "flesso",
+          "zero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La funzione scende e poi sale."
+      },
+      "perche": "Se la funzione sale e poi scende, in mezzo c'è un massimo, e lì la tangente è orizzontale (pendenza zero).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Massimo e minimo assoluti su [a, b]</b> (Weierstrass): si confrontano i valori di f nei punti stazionari interni e agli estremi a e b. Il più grande è il massimo assoluto, il più piccolo il minimo.",
+      "spiegazioni_alternative": [
+        "Sull'intervallo chiuso confronti il valore di f nei punti stazionari e agli estremi: il più alto è il massimo assoluto, il più basso il minimo. Un massimo può trovarsi anche ai bordi, non solo dove f′ = 0."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ − 3x su [0, 2]",
+        "Stazionario interno: x = 1, f(1) = −2. Estremi: f(0) = 0, f(2) = 2.",
+        "<b>Minimo assoluto −2 (x = 1); massimo assoluto 2 (x = 2)</b>."
+      ],
+      "prova": {
+        "domanda": "Per trovare il massimo assoluto su [a, b] si confrontano…",
+        "opzioni": [
+          "i punti stazionari e gli estremi",
+          "solo gli estremi",
+          "solo i punti stazionari",
+          "gli zeri di f"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il massimo può essere in uno dei due tipi di punto."
+      },
+      "perche": "Il massimo assoluto può essere in un punto stazionario oppure sul bordo dell'intervallo."
+    },
+    {
+      "testo": "<b>Problemi di ottimizzazione</b>: scrivi la quantità da rendere massima o minima come funzione di una sola variabile, derivi, trovi il punto stazionario e verifichi che sia il massimo o minimo cercato.",
+      "spiegazioni_alternative": [
+        "Un problema di massimo/minimo: scrivi la grandezza da ottimizzare come funzione di una sola variabile, derivi, imponi f′ = 0, e controlli (segno di f′ o valori agli estremi). Esempio: rettangolo di perimetro fisso e area massima è il quadrato."
+      ],
+      "esempio_svolto": [
+        "Un recinto rettangolare con 40 m di rete: area massima?",
+        "Lati x e 20 − x: A(x) = x(20 − x) = 20x − x².",
+        "A′ = 20 − 2x = 0: x = 10. <b>Quadrato 10 × 10, area 100 m²</b>."
+      ],
+      "prova": {
+        "domanda": "Rettangolo di perimetro 24: area massima.",
+        "opzioni": [
+          "36",
+          "32",
+          "40",
+          "24"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Quadrato 6 × 6."
+      },
+      "perche": "È l'uso più concreto della derivata: ottimizzare costi, aree, tempi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f(x) = x² − 6x: x del minimo?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "f′ = 2x − 6.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "f(x) = −x² + 4x: valore massimo?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "x = 2, f(2) = −4 + 8.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "f′ non cambia segno in x₀ con f′(x₀) = 0: x₀ è…",
+      "opzioni": [
+        "un flesso a tangente orizzontale",
+        "un massimo relativo della funzione",
+        "un minimo relativo della funzione",
+        "un asintoto verticale della funzione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un flesso a tangente orizzontale",
+      "spiegazione": "Es. x³ in 0."
+    },
+    {
+      "domanda": "Rettangolo di perimetro 40: area massima.",
+      "risposta_numerica": 100,
+      "tolleranza": 0.01,
+      "suggerimento": "Quadrato 10 × 10.",
+      "spiegazione": "100."
+    }
+  ]
+}

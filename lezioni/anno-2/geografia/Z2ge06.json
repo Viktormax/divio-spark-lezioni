@@ -1,0 +1,381 @@
+{
+  "id": "Z2ge06",
+  "titolo": "Il territorio fragile: terremoti, vulcani, frane e alluvioni",
+  "anno": 2,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Il 6 aprile 2009, alle 3:32 di notte, a L'Aquila la terra trema per pochi secondi. È un terremoto di magnitudo 6,3. L'Italia è un Paese bellissimo e geologicamente giovane, e questo ha un prezzo: bisogna sapere dove sono i rischi per proteggersi.",
+    "goals": [
+      "Spiegare perché l'Italia è soggetta a terremoti e a vulcani",
+      "Distinguere magnitudo e intensità di un terremoto",
+      "Confrontare Etna e Vesuvio",
+      "Riconoscere le cause del rischio idrogeologico e i comportamenti sicuri"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'Italia si trova fra due grandi <b>placche</b>: la <b>africana</b> e la <b>euroasiatica</b>, che si avvicinano di pochi millimetri all'anno. Questo sforzo si scarica lungo le <b>faglie</b>, soprattutto nell'Appennino e in Friuli. Un terremoto si misura con la <b>magnitudo</b> (energia liberata: scala Richter o momento) e con l'<b>intensità</b> (effetti nei luoghi: scala Mercalli). Ogni <b>unità</b> di magnitudo corrisponde a circa <b>32 volte più energia</b> (10<sup>1,5</sup>).",
+      "spiegazioni_alternative": [
+        "Magnitudo = energia (un numero). Intensità = danni percepiti (cambia da luogo a luogo).",
+        "+1 di magnitudo = circa 32 volte l'energia; +2 = circa 1.000 volte."
+      ],
+      "esempio_svolto": [
+        "Confronto di energia",
+        "Dati: terremoto M 5 e terremoto M 7.",
+        "Differenza: 7 − 5 = 2 unità.",
+        "Energia: 32 × 32 = 1.024; con la formula esatta 10<sup>3</sup> = 1.000.",
+        "Un M 7 libera circa 1.000 volte l'energia di un M 5."
+      ],
+      "prova": {
+        "domanda": "Un terremoto M 6 e uno M 7: quante volte è maggiore l'energia del secondo?",
+        "opzioni": [
+          "Circa 2",
+          "Circa 1.000",
+          "Circa 32",
+          "Circa 10"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Una unità di magnitudo corrisponde a circa 32 volte più energia."
+      },
+      "perche": "La magnitudo è un solo numero per tutto il terremoto. L'intensità cambia da luogo a luogo: vicino all'epicentro è più alta, lontano è più bassa."
+    },
+    {
+      "testo": "L'Italia ha avuto terremoti molto gravi: <b>Messina e Reggio Calabria, 1908</b> (magnitudo circa 7,1: decine di migliaia di vittime), <b>Irpinia 1980</b> (magnitudo circa 6,9, circa 2.900 morti), <b>L'Aquila 2009</b> (circa 309 morti), <b>Emilia 2012</b> (27 morti), <b>Amatrice e Norcia 2016</b> (circa 299 morti). Il paese è diviso in zone di pericolosità sismica: la <b>Sardegna</b> è fra le aree a pericolosità più bassa. Le norme per costruire in modo antisismico sono molto cambiate dopo ogni terremoto.",
+      "spiegazioni_alternative": [
+        "Un terremoto forte in un'area poco costruita fa pochi danni. Uno più debole sotto edifici fragili ne fa molti."
+      ],
+      "esempio_svolto": [
+        "Anni fra due terremoti",
+        "Quanti anni passano fra Irpinia (1980) e L'Aquila (2009)?",
+        "2009 − 1980 = 29.",
+        "Passano 29 anni."
+      ],
+      "prova": {
+        "domanda": "Quale terremoto avviene nel 1980?",
+        "opzioni": [
+          "Messina",
+          "Irpinia",
+          "L'Aquila",
+          "Emilia"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il terremoto dell'Irpinia è del 23 novembre 1980."
+      },
+      "perche": "Il numero dei morti dipende non solo dalla magnitudo, ma anche da come sono costruite le case, da quanto sono densamente abitate le città e dall'ora in cui avviene il terremoto.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'Italia ha <b>vulcani attivi</b>: l'<b>Etna</b> (circa 3.300 m, il più alto vulcano attivo d'Europa, con eruzioni frequenti), lo <b>Stromboli</b> (attività quasi continua), <b>Vulcano</b>. Il <b>Vesuvio</b> (circa 1.280 m) è quiescente dal 1944 ma è molto pericoloso, perché ai suoi piedi vivono centinaia di migliaia di persone. I <b>Campi Flegrei</b> hanno una caldera con il <b>bradisismo</b>, un lento sollevamento e abbassamento del suolo. Nel 79 d.C. il Vesuvio seppellì Pompei ed Ercolano.",
+      "spiegazioni_alternative": [
+        "Etna = vulcano attivo, spesso lava. Vesuvio = quiescente, rischio esplosivo.",
+        "Quiescente = dormiente. Spento = non più in grado di eruttare."
+      ],
+      "prova": {
+        "domanda": "Quale vulcano ha eruttato l'ultima volta nel 1944?",
+        "opzioni": [
+          "Lo Stromboli",
+          "Vulcano",
+          "Il Vesuvio",
+          "L'Etna"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'ultima eruzione del Vesuvio è del 1944."
+      },
+      "perche": "Per la sicurezza conta quanto un vulcano è pericoloso, ma anche quante persone vivono vicino. Per questo si pianificano vie di fuga e piani di evacuazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>rischio idrogeologico</b> riguarda <b>frane</b> e <b>alluvioni</b>. Dipende dai versanti ripidi e dalle rocce fragili, ma anche dalle scelte umane: case costruite in riva ai fiumi, cemento che impedisce all'acqua di assorbirsi, versanti abbandonati. Secondo ISPRA (2021), circa il <b>94 %</b> dei comuni italiani è in area a rischio di frane, alluvioni o erosione costiera. Casi noti: Sarno (1998), Olbia (2013, ciclone Cleopatra).",
+      "spiegazioni_alternative": [
+        "Frana = versante che scivola. Alluvione = acqua che esce dall'alveo.",
+        "Più cemento = meno suolo che assorbe = più acqua che scorre in superficie."
+      ],
+      "prova": {
+        "domanda": "Quale scelta riduce il rischio di alluvione?",
+        "opzioni": [
+          "Costruire dentro l'alveo del fiume",
+          "Tagliare tutti gli alberi dei versanti",
+          "Coprire il corso d'acqua con cemento",
+          "Non costruire vicino al fiume"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Lasciare spazio al fiume riduce i danni quando arriva una piena."
+      },
+      "perche": "Il rischio dipende da tre cose: quanto è forte l'evento, quanto è esposta la popolazione, quanto sono fragili gli edifici. Possiamo agire sulle ultime due.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come comportarsi in caso di <b>terremoto</b>. <b>Durante</b>: ripararsi sotto un tavolo robusto o vicino a un muro portante, lontano da finestre e mobili che cadono; non usare l'ascensore. <b>Dopo</b>: uscire con calma dall'edificio e riunirsi in uno spazio aperto, lontano da edifici e linee elettriche; non rientrare. Il «triangolo della vita» è un <b>falso mito</b>. In caso di <b>alluvione</b>: salire ai piani alti, non usare l'auto nelle strade allagate.",
+      "spiegazioni_alternative": [
+        "Terremoto: riparati, esci con calma, spazio aperto.",
+        "Alluvione: sali, non andare in auto nelle strade allagate."
+      ],
+      "prova": {
+        "domanda": "Durante un terremoto, in casa, che cosa è corretto fare?",
+        "opzioni": [
+          "Usare l'ascensore",
+          "Mettersi vicino a una finestra",
+          "Correre sulle scale durante la scossa",
+          "Ripararsi sotto un tavolo robusto"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Un tavolo robusto protegge dalla caduta di oggetti. Ascensore e finestre sono pericolosi."
+      },
+      "perche": "Conoscere i comportamenti sicuri riduce il panico. Le regole sono semplici e servono davvero."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale coppia di placche è la causa principale della sismicità italiana?",
+      "opzioni": [
+        "Antartica e sudamericana",
+        "Africana ed euroasiatica",
+        "Pacifica e nordamericana",
+        "Indiana e australiana"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Africana ed euroasiatica",
+      "spiegazione": "L'Italia si trova al margine fra placca africana e placca euroasiatica."
+    },
+    {
+      "domanda": "Un terremoto di magnitudo 7 libera quante volte l'energia di uno di magnitudo 6 (circa)?",
+      "risposta_numerica": 32,
+      "tolleranza": 1,
+      "suggerimento": "Ogni unità = circa 32 volte.",
+      "spiegazione": "10<sup>1,5</sup> ≈ 31,6, quindi circa 32 volte."
+    },
+    {
+      "domanda": "Quale scala misura gli effetti di un terremoto in un luogo?",
+      "opzioni": [
+        "La scala Beaufort, vento",
+        "La scala Richter, magnitudo",
+        "La scala Mercalli, intensità",
+        "La scala Kelvin, temperatura"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La scala Mercalli, intensità",
+      "spiegazione": "L'intensità si misura con la scala Mercalli, la magnitudo con la scala Richter o con il momento sismico."
+    },
+    {
+      "domanda": "Il terremoto dell'Irpinia è del 1980, quello di L'Aquila del 2009. Quanti anni passano?",
+      "risposta_numerica": 29,
+      "tolleranza": 0.1,
+      "suggerimento": "2009 − 1980.",
+      "spiegazione": "2009 − 1980 = 29 anni."
+    },
+    {
+      "domanda": "Quale vulcano è attivo con eruzioni frequenti?",
+      "opzioni": [
+        "Il Monte Amiata",
+        "I Colli Euganei",
+        "L'Etna",
+        "Il Vesuvio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L'Etna",
+      "spiegazione": "L'Etna ha eruzioni frequenti; il Vesuvio è quiescente dal 1944."
+    },
+    {
+      "domanda": "Perché il cemento aumenta il rischio di alluvione?",
+      "opzioni": [
+        "Perché scalda l'acqua piovana",
+        "Perché l'acqua non si assorbe",
+        "Perché fa nascere più pioggia",
+        "Perché cancella i fiumi vicini"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché l'acqua non si assorbe",
+      "spiegazione": "Su una superficie impermeabile l'acqua scorre in superficie e arriva più in fretta ai fiumi."
+    },
+    {
+      "domanda": "Secondo ISPRA (2021) circa il 94 % dei comuni italiani è in area a rischio idrogeologico. Su 7.900 comuni, quanti sono (arrotonda)?",
+      "risposta_numerica": 7426,
+      "tolleranza": 60,
+      "suggerimento": "7.900 × 0,94.",
+      "spiegazione": "7.900 × 0,94 = 7.426 comuni circa."
+    },
+    {
+      "domanda": "Dopo una forte scossa, in un edificio, che cosa è corretto fare?",
+      "opzioni": [
+        "Restare vicino alle finestre",
+        "Uscire con calma verso uno spazio aperto",
+        "Rientrare subito a prendere gli oggetti",
+        "Salire sul tetto della casa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Uscire con calma verso uno spazio aperto",
+      "spiegazione": "Dopo la scossa si esce e si va in uno spazio aperto, lontano da edifici."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ge-06-a",
+      "type": "ordina",
+      "lez": "Z2ge06",
+      "liv": "base",
+      "titolo": "Grandi terremoti italiani",
+      "q": "Ordina dal più antico al più recente.",
+      "items": [
+        "Messina e Reggio Calabria",
+        "Irpinia",
+        "L’Aquila",
+        "Emilia",
+        "Amatrice e Norcia"
+      ],
+      "nota": "1908, 1980, 2009, 2012, 2016."
+    },
+    {
+      "id": "esz2ge-06-c",
+      "type": "completa",
+      "lez": "Z2ge06",
+      "liv": "base",
+      "titolo": "Rischi del territorio",
+      "q": "Completa.",
+      "righe": [
+        "L’Italia sta al margine fra la placca africana e quella {{t:euroasiatica}}.",
+        "La {{s:*magnitudo|intensità|densità}} misura l’energia liberata da un terremoto.",
+        "L’{{t:Etna}} è il più alto vulcano attivo d’Europa.",
+        "Il Vesuvio è quiescente dal {{n:1944}}.",
+        "Il {{s:*rischio idrogeologico|rischio sismico|rischio vulcanico}} riguarda frane e alluvioni."
+      ]
+    },
+    {
+      "id": "esz2ge-06-p",
+      "type": "problema",
+      "lez": "Z2ge06",
+      "liv": "medio",
+      "titolo": "Energia e comuni a rischio",
+      "q": "Ogni unità di magnitudo corrisponde a circa 31,6 volte più energia (10^1,5).",
+      "min": 7,
+      "dati": [
+        "Comuni italiani: circa 7.900",
+        "Comuni in aree a rischio (ISPRA 2021): circa 94 %"
+      ],
+      "parti": [
+        {
+          "q": "Quante volte un terremoto M 7 libera più energia di uno M 5?",
+          "sol": {
+            "v": 1000,
+            "tolRel": 0.02
+          },
+          "hint": [
+            "Due unità: 31,6 × 31,6."
+          ],
+          "errs": [
+            {
+              "v": 63,
+              "msg": "Hai sommato 31,6 + 31,6: le unità si moltiplicano."
+            }
+          ],
+          "svolto": [
+            "10^(1,5 × 2) = 10^3 = 1.000."
+          ]
+        },
+        {
+          "q": "Quante volte un M 6,5 libera più energia di un M 5,5?",
+          "sol": {
+            "v": 31.6,
+            "tolRel": 0.03
+          },
+          "hint": [
+            "È una sola unità di differenza."
+          ],
+          "svolto": [
+            "10^1,5 ≈ 31,6."
+          ]
+        },
+        {
+          "q": "Quanti comuni sono in area a rischio (arrotonda all’intero)?",
+          "sol": {
+            "v": 7426,
+            "tol": 60
+          },
+          "hint": [
+            "7.900 × 0,94."
+          ],
+          "svolto": [
+            "7.900 × 0,94 = 7.426 comuni."
+          ]
+        },
+        {
+          "q": "Quanti comuni NON sono in area a rischio (intero)?",
+          "sol": {
+            "v": 474,
+            "tol": 15
+          },
+          "hint": [
+            "7.900 − 7.426."
+          ],
+          "svolto": [
+            "7.900 − 7.426 = 474."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ge-06-ap",
+      "type": "aperta",
+      "lez": "Z2ge06",
+      "liv": "verifica",
+      "titolo": "Il rischio idrogeologico",
+      "q": "Spiega perché il rischio idrogeologico in Italia dipende anche dalle scelte umane e indica due misure di prevenzione.",
+      "parole": [
+        60,
+        140
+      ],
+      "traccia": [
+        "Che cosa sono frane e alluvioni?",
+        "Quali azioni umane aumentano il rischio?",
+        "Che cosa si può fare?"
+      ],
+      "modello": "Frane e alluvioni dipendono dai versanti ripidi, dalle rocce fragili e dalle piogge intense, ma anche dalle scelte umane. Costruire vicino ai fiumi o sui versanti, coprire il suolo con il cemento e abbandonare i boschi aumentano il rischio. Per ridurlo servono la manutenzione di argini e versanti e regole che impediscano di costruire nelle aree pericolose.",
+      "concetti": [
+        {
+          "k": "fra",
+          "nome": "Frane e alluvioni",
+          "sin": [
+            "frane",
+            "alluvioni",
+            "frana",
+            "alluvione"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ver",
+          "nome": "Versanti ripidi, rocce fragili o piogge intense",
+          "sin": [
+            "versanti",
+            "rocce fragili",
+            "piogge intense",
+            "pendii"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cem",
+          "nome": "Cemento o costruzioni nei luoghi pericolosi",
+          "sin": [
+            "cemento",
+            "costruire vicino",
+            "costruzioni",
+            "aree pericolose",
+            "impermeabil"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pre",
+          "nome": "Prevenzione e manutenzione",
+          "sin": [
+            "manutenzione",
+            "prevenzione",
+            "regole",
+            "argini"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

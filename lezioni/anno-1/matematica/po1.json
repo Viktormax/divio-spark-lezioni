@@ -1,0 +1,195 @@
+{
+  "id": "po1",
+  "titolo": "Monomi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "3a²b è un monomio: un numero e delle lettere moltiplicate. I monomi sono i mattoncini dell'algebra: con loro impari a calcolare con le lettere come con i numeri.",
+    "goals": [
+      "Riconoscere coefficiente e parte letterale, e il grado",
+      "Sommare monomi simili",
+      "Moltiplicare e dividere monomi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>monomio</b> è un prodotto di un numero (<b>coefficiente</b>) per lettere con esponenti (<b>parte letterale</b>). Il <b>grado</b> è la somma degli esponenti: −5x²y ha coefficiente −5, parte letterale x²y e grado 3. Due monomi sono <b>simili</b> se hanno la stessa parte letterale.",
+      "spiegazioni_alternative": [
+        "Un monomio è un numero per delle lettere con esponenti, come 3x²y. Il grado è la somma degli esponenti (qui 3). Monomi simili hanno la stessa parte letterale e si possono sommare, come tre mele più due mele."
+      ],
+      "prova": {
+        "domanda": "Qual è il grado di 4a²b³?",
+        "opzioni": [
+          "5",
+          "6",
+          "2",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 + 3."
+      },
+      "perche": "Le lettere stanno per numeri qualunque. Il coefficiente dice \"quante volte\", la parte letterale \"di che cosa\", come \"3 matite\" e \"5 matite\"."
+    },
+    {
+      "testo": "Si possono <b>sommare solo monomi simili</b>: si sommano i coefficienti e si lascia uguale la parte letterale. 3x² + 5x² = 8x². Invece 3x² + 5x non si può ridurre.",
+      "spiegazioni_alternative": [
+        "Sommare monomi è come sommare oggetti dello stesso tipo: 3 mele + 5 mele = 8 mele. Ma 3 mele + 5 pere non si riduce. Quindi 3x² + 5x² = 8x² e 3x² + 5x resta com'è."
+      ],
+      "esempio_svolto": [
+        "4ab − 7ab + 2a²b",
+        "I primi due sono simili: 4ab − 7ab = −3ab.",
+        "2a²b ha parte letterale diversa: resta così.",
+        "<b>−3ab + 2a²b</b>."
+      ],
+      "prova": {
+        "domanda": "2x²y + 3x²y = ?",
+        "opzioni": [
+          "5x²y",
+          "5x⁴y²",
+          "6x²y",
+          "5xy"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo i coefficienti si sommano."
+      },
+      "perche": "3 volte x² e 5 volte x² sono 8 volte x². Ma x² e x sono oggetti diversi, come metri quadrati e metri: non si sommano."
+    },
+    {
+      "testo": "<b>Prodotto</b>: moltiplichi i coefficienti e <b>sommi gli esponenti</b> delle stesse lettere. <b>Quoziente</b>: dividi i coefficienti e <b>sottrai gli esponenti</b>. <b>Potenza</b>: elevi il coefficiente e <b>moltiplichi gli esponenti</b>.",
+      "spiegazioni_alternative": [
+        "Nel prodotto moltiplichi i numeri e sommi gli esponenti (x²·x³ = x⁵). Nel quoziente dividi i numeri e sottrai gli esponenti. Nella potenza elevi il numero e moltiplichi gli esponenti. Esempio: (2x²)³ = 8x⁶."
+      ],
+      "esempio_svolto": [
+        "(3a²b) · (−2ab³)",
+        "Coefficienti: 3 · (−2) = −6.",
+        "a: 2 + 1 = 3. b: 1 + 3 = 4.",
+        "<b>−6a³b⁴</b>."
+      ],
+      "prova": {
+        "domanda": "(2x²)³ = ?",
+        "opzioni": [
+          "8x⁶",
+          "6x⁵",
+          "8x⁵",
+          "2x⁶"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2³ = 8 e 2 · 3 = 6."
+      },
+      "perche": "Sono le proprietà delle potenze applicate lettera per lettera: x² · x³ = x⁵, x⁵ ÷ x² = x³, (x²)³ = x⁶."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Grado di −3x²y³z.",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "2 + 3 + 1.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "5ab − 2ab + ab = ?",
+      "opzioni": [
+        "4ab",
+        "3ab",
+        "8ab",
+        "4a²b²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "4ab",
+      "spiegazione": "5 − 2 + 1 = 4."
+    },
+    {
+      "domanda": "(4x³) ÷ (2x) = ?",
+      "opzioni": [
+        "2x²",
+        "2x³",
+        "6x²",
+        "8x⁴"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2x²",
+      "spiegazione": "4/2 = 2 e 3 − 1 = 2."
+    },
+    {
+      "domanda": "(−a²b)² = ?",
+      "opzioni": [
+        "a⁴b²",
+        "−a⁴b²",
+        "a²b²",
+        "−a²b²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a⁴b²",
+      "spiegazione": "Il quadrato rende positivo il segno."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-po1-a",
+      "type": "espressione",
+      "lez": "po1",
+      "liv": "base",
+      "titolo": "Prodotto di due monomi",
+      "q": "Calcola il prodotto e riducilo a monomio.",
+      "start": "(2x^2y)(-3xy^3)",
+      "forma": "ridotta",
+      "hint": [
+        "Moltiplica prima i coefficienti, poi le lettere uguali.",
+        "Con la stessa base gli esponenti si sommano."
+      ],
+      "svolto": [
+        {
+          "e": "2*(-3)*x^(2+1)*y^(1+3)",
+          "c": "moltiplico i coefficienti e sommo gli esponenti delle stesse lettere"
+        },
+        {
+          "e": "-6x^3y^4",
+          "c": "scrivo il monomio ridotto"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "-6x^2y^3",
+          "msg": "Nel prodotto di potenze con la stessa base gli esponenti si sommano, non si moltiplicano."
+        },
+        {
+          "e": "6x^3y^4",
+          "msg": "Controlla il segno: un coefficiente positivo per uno negativo dà un risultato negativo."
+        }
+      ]
+    },
+    {
+      "id": "esm1-po1-b",
+      "type": "espressione",
+      "lez": "po1",
+      "liv": "medio",
+      "titolo": "Potenza e quoziente di monomi",
+      "q": "Riduci a un solo monomio (le lettere sono diverse da zero).",
+      "start": "(3a^2b)^3:(9ab^2)",
+      "forma": "ridotta",
+      "hint": [
+        "Eleva al cubo ogni fattore: coefficiente e lettere.",
+        "Nel quoziente si dividono i coefficienti e si sottraggono gli esponenti."
+      ],
+      "svolto": [
+        {
+          "e": "27a^6b^3:(9ab^2)",
+          "c": "elevo al cubo ogni fattore"
+        },
+        {
+          "e": "3a^5b",
+          "c": "divido i coefficienti e sottraggo gli esponenti"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "9a^5b",
+          "msg": "Il coefficiente 3 elevato al cubo fa 27, non 9: la potenza vale anche per il numero."
+        }
+      ]
+    }
+  ]
+}

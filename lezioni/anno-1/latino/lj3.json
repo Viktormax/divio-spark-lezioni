@@ -1,0 +1,145 @@
+{
+  "id": "lj3",
+  "titolo": "Aggettivi possessivi e funzioni dell'aggettivo",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "\"Mio\", \"tuo\", \"suo\" in latino sono aggettivi della 1ª classe, e \"suo\" ha una regola precisa: si riferisce al soggetto.",
+    "goals": [
+      "Declinare meus, tuus, suus, noster, vester",
+      "Distinguere suus da eius",
+      "Riconoscere attributo e predicato",
+      "Tradurre frasi complete"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>possessivi</b> sono aggettivi della 1ª classe: <b>meus, mea, meum</b> (mio), <b>tuus, tua, tuum</b> (tuo), <b>suus, sua, suum</b> (suo), <b>noster, nostra, nostrum</b> (nostro), <b>vester, vestra, vestrum</b> (vostro). Concordano con la <b>cosa posseduta</b>, non con il possessore: <b>filius meus</b> (mio figlio), <b>filia mea</b>. Il vocativo maschile singolare di meus è <b>mi</b>: <b>mi fili!</b> Il possessivo si omette spesso se il possessore è ovvio: <b>patrem amo</b> (amo (mio) padre).",
+      "spiegazioni_alternative": [
+        "Se il possessore è la 1ª o 2ª persona, usa meus/tuus. Per la 3ª persona c'è un problema: sceglierai tra suus ed eius."
+      ],
+      "esempio_svolto": [
+        "<b>Librum meum lego.</b> Leggo il mio libro.",
+        "<b>Amicus tuus venit.</b> Il tuo amico viene."
+      ],
+      "prova": {
+        "domanda": "\"Mea domus\" è…",
+        "opzioni": [
+          "la mia casa",
+          "il mio padrone",
+          "le mie case (acc.)",
+          "le tue case"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f. nom. sing."
+      },
+      "perche": "L'italiano concorda \"mio/mia\" col nome posseduto, e il latino fa lo stesso. Quindi \"il suo libro\" può essere liber suus, liber eius, a seconda di chi possiede."
+    },
+    {
+      "testo": "<b>Suus (riflessivo) e eius (non riflessivo)</b>. <b>Suus, -a, -um</b> si riferisce al <b>soggetto della frase</b>: <b>Marcus suum librum legit</b> (Marco legge il proprio libro). Quando il possessore non è il soggetto, si usa il genitivo del pronome: <b>Marcus librum eius legit</b> (Marco legge il libro di lui, di un altro: <b>eius</b> sing., <b>eorum</b> plur.). In italiano ambiguo (\"legge il suo libro\"): in latino la scelta è obbligata.",
+      "spiegazioni_alternative": [
+        "Regola: se il possessore coincide col soggetto, suus. Altrimenti eius/eorum (invariabili)."
+      ],
+      "esempio_svolto": [
+        "<b>Pater filium suum laudat.</b> Il padre loda suo figlio (il proprio).",
+        "<b>Pater filium eius laudat.</b> Il padre loda il figlio di lui (di un altro)."
+      ],
+      "prova": {
+        "domanda": "\"Puella suam matrem amat\": la madre è…",
+        "opzioni": [
+          "la madre della ragazza stessa",
+          "la madre di un'altra",
+          "la madre di nessuno",
+          "la madre del lettore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "suus = soggetto."
+      },
+      "perche": "Il latino distingue con precisione il possesso riflessivo da quello non riflessivo, mentre l'italiano deve affidarsi al contesto. È uno dei tratti più eleganti della lingua."
+    },
+    {
+      "testo": "<b>Attributo e predicato</b>. <b>Attributivo</b>: l'aggettivo accompagna il nome senza verbo: <b>puella bona</b> (la buona ragazza). <b>Parte nominale del predicato</b>: con <b>sum</b> l'aggettivo completa il verbo: <b>puella bona est</b> (la ragazza è buona). La concordanza è uguale. Con <b>sum</b> l'aggettivo è in nominativo e concorda col soggetto. Ordine tipico: <b>Puella bona est</b> / <b>Bona puella est</b>: equivalente. Per tradurre: individua il verbo; se è sum, l'aggettivo è la parte nominale del predicato. Con altri verbi l'aggettivo può essere <b>predicativo del soggetto</b>: <b>Servi laeti veniunt</b> (I servi vengono lieti). <b>Pueri laeti sunt</b> (I ragazzi sono lieti), <b>Agricola laetus est</b>.",
+      "spiegazioni_alternative": [
+        "Se vedi un aggettivo nominativo + est/sunt, è la parte nominale del predicato: \"è ...\"."
+      ],
+      "esempio_svolto": [
+        "<b>Dominus noster bonus est.</b> Il nostro padrone è buono.",
+        "<b>Villae pulchrae sunt.</b> Le ville sono belle."
+      ],
+      "prova": {
+        "domanda": "\"Servi laeti sunt\": \"laeti\" è…",
+        "opzioni": [
+          "parte nominale",
+          "attributo di servi",
+          "avverbio di modo",
+          "vocativo plurale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con sunt l'aggettivo è la parte nominale del predicato."
+      },
+      "perche": "La differenza tra \"la buona ragazza\" e \"la ragazza è buona\" non si vede nella forma dell'aggettivo, ma nella presenza del verbo. In latino è esattamente come in italiano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il possessivo \"tuus\" concorda con…",
+      "opzioni": [
+        "la cosa posseduta",
+        "il possessore",
+        "il soggetto",
+        "l'oggetto del verbo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la cosa posseduta",
+      "spiegazione": "Sempre."
+    },
+    {
+      "domanda": "Vocativo di \"meus filius\":",
+      "opzioni": [
+        "mi fili",
+        "meus filius",
+        "mee fili",
+        "meus fili"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "mi fili",
+      "spiegazione": "Mi."
+    },
+    {
+      "domanda": "Come si traduce \"il padre loda il figlio di lui\" (un altro)?",
+      "opzioni": [
+        "Pater filium eius laudat",
+        "Pater filium suum laudat",
+        "Pater filium meum laudat",
+        "Pater filius suus laudat"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Pater filium eius laudat",
+      "spiegazione": "eius."
+    },
+    {
+      "domanda": "In \"Mater filiam suam amat\", \"suam\" si riferisce a…",
+      "opzioni": [
+        "mater",
+        "filiam",
+        "un'altra donna",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "mater",
+      "spiegazione": "Soggetto."
+    },
+    {
+      "domanda": "\"Domus nostra pulchra est\": \"pulchra\" è…",
+      "opzioni": [
+        "parte nominale",
+        "attributo di domus",
+        "un nome",
+        "un verbo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "parte nominale",
+      "spiegazione": "Con est: parte nominale del predicato."
+    }
+  ]
+}

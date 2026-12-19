@@ -1,0 +1,145 @@
+{
+  "id": "gc1",
+  "titolo": "Strumenti e prime costruzioni: asse e bisettrice",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Il disegno geometrico non si fa a occhio: con riga e compasso ogni costruzione è esatta. Se segui i passi nell'ordine, il risultato è perfetto anche se non sai disegnare.",
+    "goals": [
+      "Conoscere gli strumenti e i tipi di linea",
+      "Costruire l'asse di un segmento e trovare il punto medio",
+      "Costruire la bisettrice di un angolo",
+      "Capire perché le costruzioni funzionano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Gli strumenti.</b> Servono: <b>riga</b> (o squadre) per i segmenti, <b>compasso</b> per le circonferenze e gli archi, matita (<b>H o HB</b>, ben appuntita: più dura = linea più sottile) e gomma. Regola d'oro: il compasso ha due soli compiti, <b>tracciare circonferenze</b> e <b>riportare distanze</b>. Nel disegno tecnico si usano <b>linee diverse</b>: tratto <b>continuo grosso</b> per i contorni visibili, <b>continuo sottile</b> per le linee di costruzione e di misura, <b>tratteggio</b> per ciò che è nascosto, <b>tratto e punto</b> per gli assi di simmetria. Le linee di costruzione si lasciano sempre visibili ma leggere: dimostrano che hai costruito e non disegnato a occhio.",
+      "spiegazioni_alternative": [
+        "Compasso = fa cerchi e porta distanze. Riga = fa linee dritte. Punto.",
+        "Linea grossa = contorno vero. Linea sottile = costruzione. Tratteggio = nascosto."
+      ],
+      "esempio_svolto": [
+        "Cosa uso?",
+        "Devo copiare un segmento di 4,7 cm: apro il compasso sul segmento originale e lo riporto sulla riga, senza leggere i centimetri."
+      ],
+      "prova": {
+        "domanda": "Le linee di costruzione si disegnano…",
+        "opzioni": [
+          "sottili, e si lasciano visibili",
+          "grosse, e si cancellano",
+          "tratteggiate",
+          "non si disegnano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Mostrano il procedimento."
+      },
+      "perche": "Un disegno geometrico è un ragionamento visibile. Le linee sottili di costruzione sono la \"dimostrazione\" del risultato, e per questo non vanno cancellate."
+    },
+    {
+      "testo": "<b>Asse di un segmento e punto medio.</b> L'<b>asse</b> di un segmento AB è la retta perpendicolare ad AB che passa per il suo punto medio: ogni suo punto è alla stessa distanza da A e da B. Costruzione: apri il compasso <b>più della metà di AB</b>; punta in A e traccia un arco sopra e sotto; con <b>la stessa apertura</b> punta in B e traccia un altro arco; i due archi si incrociano in P e Q; unisci P e Q. Il punto M dove PQ taglia AB è il <b>punto medio</b>. Perché funziona: P e Q sono alla stessa distanza da A e da B, quindi stanno sull'asse; due punti bastano per tracciare la retta. Usa il simulatore, figura \"Asse di un segmento\", e avanza un passo alla volta.",
+      "spiegazioni_alternative": [
+        "Apertura più di metà: se è meno, gli archi non si incontrano.",
+        "Non cambiare l'apertura tra l'arco in A e quello in B: è l'errore più comune."
+      ],
+      "esempio_svolto": [
+        "Dividere in 4 parti",
+        "Costruisci l'asse di AB e ottieni M. Poi costruisci l'asse di AM e di MB: AB resta diviso in 4 parti uguali."
+      ],
+      "prova": {
+        "domanda": "Costruendo l'asse di AB, l'apertura del compasso deve essere…",
+        "opzioni": [
+          "maggiore di metà di AB, uguale per i due archi",
+          "esattamente AB, diversa per i due archi",
+          "minore di metà di AB",
+          "qualsiasi, purché diversa tra i due archi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Altrimenti gli archi non si incrociano o i punti non sono equidistanti."
+      },
+      "perche": "Con questa sola costruzione ottieni tre cose: il punto medio, la perpendicolare e il centro di una circonferenza che passa per due punti. Sarà la base di quasi tutte le altre.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Bisettrice di un angolo.</b> La <b>bisettrice</b> divide un angolo in due angoli uguali. Costruzione: punta il compasso nel vertice O e traccia un arco che incontri i due lati in P e Q; poi punta in P e traccia un arco all'interno dell'angolo; con la stessa apertura punta in Q e traccia un altro arco: si incrociano in R; la semiretta OR è la bisettrice. Perché funziona: i triangoli OPR e OQR hanno i tre lati uguali (OP = OQ, PR = QR, OR in comune), quindi gli angoli in O sono uguali. La stessa idea serve per <b>dimezzare un angolo retto</b> (45°) e quindi per costruire l'ottagono. Prova la figura \"Bisettrice\".",
+      "spiegazioni_alternative": [
+        "Tre archi: uno dal vertice, due dai punti P e Q. Poi unisci O con il punto d'incontro.",
+        "Funziona perché i due triangoli costruiti hanno lati uguali."
+      ],
+      "esempio_svolto": [
+        "Angolo di 45°",
+        "Costruisci un angolo retto con l'asse di un segmento e poi la sua bisettrice: ottieni 45°."
+      ],
+      "prova": {
+        "domanda": "La bisettrice divide un angolo in…",
+        "opzioni": [
+          "due angoli uguali",
+          "due angoli retti",
+          "tre angoli uguali",
+          "un angolo e il suo supplementare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È la definizione."
+      },
+      "perche": "Dimezzare un angolo con riga e compasso è uno dei \"mattoni\" del disegno geometrico: l'ottagono, il dodecagono e molte figure partono da qui.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per costruire l'asse di AB, l'apertura del compasso deve essere…",
+      "opzioni": [
+        "maggiore della metà di AB",
+        "minore della metà di AB",
+        "esattamente metà di AB",
+        "indifferente"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "maggiore della metà di AB",
+      "spiegazione": "Gli archi devono incrociarsi."
+    },
+    {
+      "domanda": "Il punto M, dove l'asse incontra AB, è…",
+      "opzioni": [
+        "il punto medio",
+        "il vertice",
+        "il centro del cerchio",
+        "la bisettrice"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il punto medio",
+      "spiegazione": "Divide AB in parti uguali."
+    },
+    {
+      "domanda": "La bisettrice di un angolo retto forma angoli di…",
+      "risposta_numerica": 45,
+      "tolleranza": 0,
+      "suggerimento": "90 diviso 2.",
+      "spiegazione": "90° / 2 = 45°."
+    },
+    {
+      "domanda": "Una linea tratteggiata nel disegno tecnico indica…",
+      "opzioni": [
+        "ciò che è nascosto",
+        "un asse di simmetria",
+        "il contorno visibile",
+        "la quota"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ciò che è nascosto",
+      "spiegazione": "Il tratto e punto è l'asse."
+    },
+    {
+      "domanda": "Con una matita più dura (H) la linea è…",
+      "opzioni": [
+        "più sottile e chiara",
+        "più grossa e scura",
+        "uguale",
+        "più sbavata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "più sottile e chiara",
+      "spiegazione": "Più dura = tratto fine."
+    }
+  ]
+}

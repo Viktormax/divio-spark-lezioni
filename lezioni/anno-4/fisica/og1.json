@@ -1,0 +1,126 @@
+{
+  "id": "og1",
+  "titolo": "Luce, riflessione e specchi",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La luce viaggia in linea retta, rimbalza sugli specchi e disegna le ombre. Con due regole semplici si capisce come si formano le immagini nello specchio di casa.",
+    "goals": [
+      "Descrivere la propagazione rettilinea della luce",
+      "Enunciare le leggi della riflessione",
+      "Costruire l'immagine in uno specchio piano",
+      "Usare l'equazione degli specchi sferici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La luce nel vuoto viaggia a <b>c = 299 792 458 m/s ≈ 3×10⁸ m/s</b> e nei mezzi trasparenti si propaga in <b>linea retta</b> (raggi). Questo spiega le ombre e le eclissi. <b>Riflessione</b>: il raggio incidente, quello riflesso e la normale stanno sullo stesso piano e <b>l'angolo di incidenza è uguale a quello di riflessione</b> (misurati dalla normale). Una superficie liscia dà riflessione speculare (specchio), una ruvida riflessione diffusa (per questo vediamo gli oggetti da ogni lato).",
+      "spiegazioni_alternative": [
+        "Gli angoli si misurano sempre dalla normale (la perpendicolare alla superficie), non dalla superficie."
+      ],
+      "esempio_svolto": [
+        "Quanto impiega la luce del Sole ad arrivare? (1,5×10¹¹ m)",
+        "t = 1,5×10¹¹/3×10⁸ = <b>500 s ≈ 8 min 20 s</b>"
+      ],
+      "prova": {
+        "domanda": "Un raggio incide con 35° rispetto alla normale. L'angolo di riflessione è…",
+        "opzioni": [
+          "35°",
+          "55°",
+          "70°",
+          "0°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Uguale all'incidenza."
+      },
+      "perche": "Dal principio di Fermat: la luce segue il cammino che richiede il tempo minimo. Tra tutti i percorsi che toccano lo specchio, quello con angoli uguali è il più breve. Un anno luce è la distanza percorsa dalla luce in un anno: 9,46×10¹⁵ m."
+    },
+    {
+      "testo": "<b>Specchio piano</b>: l'immagine è <b>virtuale</b> (i raggi sembrano provenire da lì, ma non ci passano), <b>diritta</b>, della <b>stessa grandezza</b> e <b>simmetrica</b> rispetto allo specchio: dista dallo specchio quanto l'oggetto (d′ = −d). Per vederti tutto intero basta uno specchio alto metà di te. L'inversione destra-sinistra è in realtà un'inversione avanti-dietro.",
+      "spiegazioni_alternative": [
+        "Metà altezza: i raggi dai tuoi occhi ai tuoi piedi e alla testa incidono sullo specchio in punti che distano la metà dell'altezza, indipendentemente dalla distanza."
+      ],
+      "esempio_svolto": [
+        "Sei a 2 m da uno specchio",
+        "L'immagine è a 2 m dietro, quindi a <b>4 m</b> da te."
+      ],
+      "prova": {
+        "domanda": "L'immagine in uno specchio piano è…",
+        "opzioni": [
+          "virtuale e diritta",
+          "reale e capovolta",
+          "virtuale e capovolta",
+          "reale e diritta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dietro lo specchio."
+      },
+      "perche": "Ogni punto emette raggi che, riflessi, sembrano divergere da un punto simmetrico dietro lo specchio: il cervello li interpreta come luce che viene da lì."
+    },
+    {
+      "testo": "<b>Specchi sferici</b>. Concavo: converge i raggi paralleli nel <b>fuoco F</b> a distanza <b>f = R/2</b> (R = raggio di curvatura). Equazione: <b>1/f = 1/d + 1/d′</b>; ingrandimento <b>m = −d′/d</b>. Oggetto oltre il centro: immagine reale, capovolta, rimpicciolita; tra F e C: reale, capovolta, ingrandita; dentro F: virtuale, diritta, ingrandita (specchio per il trucco, riflettori, telescopi). Il <b>convesso</b> (f &lt; 0) dà sempre immagini virtuali, diritte, rimpicciolite (specchietti retrovisori).",
+      "spiegazioni_alternative": [
+        "d′ positivo = immagine reale (davanti); negativo = virtuale (dietro). m negativo = capovolta."
+      ],
+      "esempio_svolto": [
+        "Specchio concavo f = 10 cm, oggetto a 30 cm",
+        "1/d′ = 1/10 − 1/30 = 2/30 → d′ = <b>15 cm</b>",
+        "m = −15/30 = <b>−0,5</b> (capovolta, metà)."
+      ],
+      "prova": {
+        "domanda": "Il fuoco di uno specchio sferico di raggio R sta a…",
+        "opzioni": [
+          "R/2",
+          "R",
+          "2R",
+          "R/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f = R/2."
+      },
+      "perche": "Per raggi vicini all'asse (approssimazione parassiale) ogni raggio parallelo passa per F dopo la riflessione. Un convesso allarga il campo visivo: per questo \"gli oggetti sono più vicini di quanto appaiono\"."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Luce Luna → Terra (3,84×10⁸ m): tempo (s)",
+      "risposta_numerica": 1.28,
+      "tolleranza": 0.03,
+      "suggerimento": "d/c.",
+      "spiegazione": "1,28 s."
+    },
+    {
+      "domanda": "Sei a 3 m dallo specchio: distanza dalla tua immagine (m)",
+      "risposta_numerica": 6,
+      "tolleranza": 0.05,
+      "suggerimento": "2d.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Specchio concavo f = 12 cm, d = 36 cm: d′ (cm)",
+      "risposta_numerica": 18,
+      "tolleranza": 0.2,
+      "suggerimento": "1/f − 1/d.",
+      "spiegazione": "18."
+    },
+    {
+      "domanda": "Stesso caso: ingrandimento m",
+      "risposta_numerica": -0.5,
+      "tolleranza": 0.02,
+      "suggerimento": "−d′/d.",
+      "spiegazione": "−0,5."
+    },
+    {
+      "domanda": "Lo specchietto retrovisore convesso dà immagini…",
+      "opzioni": [
+        "virtuali, diritte, rimpicciolite",
+        "reali, capovolte, rimpicciolite",
+        "virtuali, capovolte, ingrandite",
+        "reali, diritte, ingrandite"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "virtuali, diritte, rimpicciolite",
+      "spiegazione": "f < 0."
+    }
+  ]
+}

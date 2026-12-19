@@ -1,0 +1,132 @@
+{
+  "id": "tc2",
+  "titolo": "Calore e calorimetria",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un caffè bollente in una tazza da 40 °C: si raffredda e la tazza si scalda. Il calore è energia che passa da un corpo all'altro, e si può calcolare con precisione.",
+    "goals": [
+      "Definire calore e distinguerlo dalla temperatura",
+      "Usare Q = m·c·ΔT",
+      "Risolvere miscele con equilibrio termico",
+      "Capire cos'è la capacità termica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>calore</b> è energia che <b>passa</b> da un corpo a temperatura maggiore a uno a temperatura minore. Si misura in joule (J) (anche caloria: 1 cal = 4,186 J). Il calore NON è \"contenuto\" nei corpi (quello è energia interna): è energia in transito. Per scaldare una massa m di ΔT serve <b>Q = m·c·ΔT</b>, con <b>c</b> il <b>calore specifico</b> (J/(kg·K)): acqua 4186, ghiaccio 2100, alluminio 900, ferro 450, rame 390.",
+      "spiegazioni_alternative": [
+        "c = quanta energia serve per alzare di 1 K la temperatura di 1 kg. Acqua: tanta, metallo: poca.",
+        "Capacità termica C = m·c (J/K): vale per l'oggetto intero."
+      ],
+      "esempio_svolto": [
+        "Scaldare 2 kg d'acqua da 20 °C a 80 °C",
+        "Q = 2·4186·60 ≈ <b>502 kJ</b>",
+        "Con una resistenza da 2 kW: ≈ 250 s (circa 4 min)."
+      ],
+      "prova": {
+        "domanda": "Quale materiale si scalda più in fretta a parità di calore e massa?",
+        "opzioni": [
+          "quello con c minore",
+          "quello con c maggiore",
+          "l'acqua",
+          "dipende dal colore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔT = Q/(mc)."
+      },
+      "perche": "L'acqua ha un calore specifico altissimo: per questo il mare scalda e raffredda lentamente, mitigando il clima costiero. Il metallo si scalda in fretta perché c è piccolo."
+    },
+    {
+      "testo": "<b>Equilibrio termico di una miscela</b>. Mescolando due corpi isolati, il calore ceduto dal più caldo è uguale a quello assorbito dal più freddo: <b>m₁c₁(T₁ − T_e) = m₂c₂(T_e − T₂)</b>. Si risolve per T_e: <b>T_e = (m₁c₁T₁ + m₂c₂T₂)/(m₁c₁ + m₂c₂)</b>. Con lo stesso liquido, è la media pesata sulle masse. Il <b>calorimetro</b> (recipiente isolato) serve a misurare c di una sostanza con questo metodo.",
+      "spiegazioni_alternative": [
+        "Controllo: T_e deve cadere tra T₂ e T₁. Se no, hai sbagliato un segno."
+      ],
+      "esempio_svolto": [
+        "300 g d'acqua a 80 °C + 200 g d'acqua a 20 °C",
+        "T_e = (300·80 + 200·20)/500 = <b>56 °C</b>"
+      ],
+      "prova": {
+        "domanda": "Mescoli due masse uguali d'acqua a 20 e 60 °C. T_e =",
+        "opzioni": [
+          "40 °C",
+          "20 °C",
+          "60 °C",
+          "80 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Media."
+      },
+      "perche": "È la conservazione dell'energia: nulla esce dal sistema isolato. T_e sta sempre tra le due temperature iniziali, più vicina a quella del corpo con maggiore capacità termica."
+    },
+    {
+      "testo": "<b>Misurare c con un calorimetro</b>. Si scalda un blocco metallico (m, T₁), lo si immerge in acqua nel calorimetro (m_a, T_a) e si misura T_e. Allora: m·c·(T₁ − T_e) = m_a·c_a·(T_e − T_a) → c = m_a·c_a·(T_e − T_a)/(m·(T₁ − T_e)). In pratica si deve considerare anche la capacità termica del recipiente.",
+      "spiegazioni_alternative": [
+        "Tutto il calore perso dal blocco finisce nell'acqua e nel recipiente. Se trascuri il recipiente, ottieni c più piccolo del vero."
+      ],
+      "esempio_svolto": [
+        "Blocco 0,5 kg a 100 °C in 1 kg d'acqua a 20 °C → T_e = 25 °C",
+        "c = 1·4186·5/(0,5·75) ≈ <b>558 J/(kg·K)</b>"
+      ],
+      "prova": {
+        "domanda": "Il calorimetro è un recipiente…",
+        "opzioni": [
+          "isolato",
+          "di metallo conduttore",
+          "aperto",
+          "sottovuoto assoluto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per evitare scambi."
+      },
+      "perche": "È il metodo storico di Joule e di Black. L'incertezza viene soprattutto dalle perdite di calore verso l'esterno: per questo si usano pareti isolanti (come il thermos)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "m = 1 kg d'acqua, ΔT = 10 K, c = 4186: Q (kJ)",
+      "risposta_numerica": 41.86,
+      "tolleranza": 0.2,
+      "suggerimento": "mcΔT/1000.",
+      "spiegazione": "41,86."
+    },
+    {
+      "domanda": "400 g a 90 °C + 100 g a 15 °C (acqua): T_e (°C)",
+      "risposta_numerica": 75,
+      "tolleranza": 0.5,
+      "suggerimento": "media pesata.",
+      "spiegazione": "75."
+    },
+    {
+      "domanda": "Per un blocco di ferro (c = 450) di 2 kg, ΔT = 100 K: Q (kJ)",
+      "risposta_numerica": 90,
+      "tolleranza": 0.5,
+      "suggerimento": "2·450·100.",
+      "spiegazione": "90 kJ."
+    },
+    {
+      "domanda": "Il calore è…",
+      "opzioni": [
+        "energia in transito",
+        "temperatura",
+        "contenuto nei corpi",
+        "una forza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "energia in transito",
+      "spiegazione": "Passa da caldo a freddo."
+    },
+    {
+      "domanda": "Acqua di mare vs sabbia: a parità di calore, si scalda di più…",
+      "opzioni": [
+        "la sabbia",
+        "il mare",
+        "uguale",
+        "dipende dal sale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la sabbia",
+      "spiegazione": "c minore."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "y3c9",
+  "titolo": "Molarità, diluizioni e solubilità",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "La concentrazione che usano i chimici è la molarità: moli di soluto per litro di soluzione. Collega la bilancia alla stechiometria. In più, c'è un limite alla quantità di soluto che si può sciogliere: la solubilità, che dipende dalla temperatura.",
+    "goals": [
+      "Calcolare e usare la molarità M = n/V",
+      "Preparare e diluire soluzioni con C₁V₁ = C₂V₂",
+      "Leggere e usare una curva di solubilità",
+      "Distinguere soluzione insatura, satura e sovrasatura"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Molarità</b>: <b>M = n/V</b> (mol/L), con V volume della <b>soluzione</b> in litri. 5,85 g di NaCl (M = 58,5 g/mol) in 500 mL: n = 0,100 mol; M = 0,100/0,500 = <b>0,200 mol/L</b>. Per preparare 250 mL di NaOH 0,10 M servono n = 0,10 · 0,250 = 0,025 mol → m = 0,025 · 40,0 = <b>1,0 g</b>. Procedura: si pesa il soluto, si scioglie in poca acqua nel matraccio, si porta a volume con acqua fino al segno.",
+      "esempio_svolto": [
+        "5,85 g di NaCl in 500 mL di soluzione (58,5 g/mol): molarità. E per 250 mL di NaOH 0,10 M quanti g?",
+        "n = 5,85/58,5 = 0,100 mol → M = <b>0,200 mol/L</b>.",
+        "NaOH 0,10 M, 250 mL: n = 0,025 mol; m = 0,025 · 40,0 = <b>1,0 g</b>."
+      ],
+      "prova": {
+        "domanda": "Una soluzione 0,50 M contiene in 2,0 L…",
+        "opzioni": [
+          "1,0 mol",
+          "0,25 mol",
+          "0,50 mol",
+          "4,0 mol"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n = M · V = 0,50 · 2,0."
+      },
+      "perche": "Con la molarità si conoscono direttamente le moli: V·M = n. È per questo che le reazioni in soluzione si descrivono con la molarità. L'acqua si aggiunge fino a volume, non \"250 mL di acqua\" (altrimenti il volume della soluzione cambia).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Diluizione</b>: aggiungendo solvente le moli di soluto non cambiano: <b>M₁·V₁ = M₂·V₂</b>. Si prelevano 50 mL di soluzione 2,0 M e si portano a 250 mL: M₂ = 2,0 · 50/250 = <b>0,40 M</b>. Quanti mL di HCl 12 M servono per preparare 500 mL di soluzione 0,10 M? V₁ = M₂V₂/M₁ = 0,10 · 500/12 = <b>4,2 mL</b>. Fattore di diluizione = V₂/V₁ = 5 nel primo caso. Sicurezza: si versa l'acido nell'acqua, mai il contrario.",
+      "esempio_svolto": [
+        "50 mL di soluzione 2,0 M vengono portati a 250 mL. Concentrazione finale. Poi quanti mL di HCl 12 M servono per 500 mL di soluzione 0,10 M?",
+        "M₂ = 2,0 · 50/250 = <b>0,40 M</b>.",
+        "V₁ = 0,10 · 500/12 = <b>4,17 mL</b> (≈ 4,2 mL)."
+      ],
+      "prova": {
+        "domanda": "Se una soluzione si diluisce 10 volte, la molarità…",
+        "opzioni": [
+          "diventa 10 volte",
+          "diventa 1/10",
+          "resta uguale",
+          "diventa la metà"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Stessa quantità di soluto in un volume 10 volte maggiore."
+      },
+      "perche": "La diluizione è la conservazione delle moli di soluto. Il volume V₁ è piccolo rispetto al volume finale: si prende poco concentrato e molta acqua, perciò serve una pipetta di precisione."
+    },
+    {
+      "testo": "<b>Solubilità</b>. Solubilità = massa massima di soluto che si scioglie in 100 g di solvente a una data temperatura. Una soluzione è <b>insatura</b> se contiene meno del massimo, <b>satura</b> se ne contiene il massimo, <b>sovrasatura</b> se ne contiene di più (instabile). Per la maggior parte dei solidi la solubilità <b>aumenta</b> con T (KNO₃: 13,3 g/100 g a 0 °C, 110 g a 60 °C, 246 g a 100 °C); per il NaCl cresce pochissimo (35,7 → 39,2 g/100 g); per i gas diminuisce con T. Usa la simulazione per leggere i valori.",
+      "esempio_svolto": [
+        "100 g di acqua con 80 g di KNO₃ a 40 °C. La soluzione è satura? A che temperatura lo diventa?",
+        "Solubilità a 40 °C: 63,9 g/100 g: 80 &gt; 63,9 → sovrasatura (o con precipitato di 16,1 g).",
+        "A 50 °C la solubilità è 85,5: scaldando, i 80 g si sciolgono tutti a circa <b>47,5 °C</b> (interpolando tra 40 e 50 °C)."
+      ],
+      "prova": {
+        "domanda": "Per il KNO₃ la solubilità al crescere di T…",
+        "opzioni": [
+          "aumenta molto",
+          "diminuisce",
+          "resta uguale",
+          "aumenta pochissimo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Da 13,3 a 246 g/100 g tra 0 e 100 °C."
+      },
+      "perche": "La solubilità dà una proprietà utile: si purifica un solido sciogliendolo a caldo e raffreddando. Se due solidi hanno curve diverse (KNO₃ ripida, NaCl piatta), si separano per cristallizzazione frazionata.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Raffreddamento di una soluzione satura</b>. 250 g di acqua saturi di KNO₃ a 80 °C contengono 2,5 · 169 = 422,5 g di sale. A 20 °C ne possono restare in soluzione 2,5 · 31,6 = 79,0 g: precipitano <b>343,5 g</b> (2,5 · (169 − 31,6)). Con il NaCl, nello stesso intervallo da 100 a 20 °C, per 100 g di acqua precipitano solo 39,2 − 35,9 = 3,3 g. Per questo il sale marino si ricava per evaporazione del solvente e non per raffreddamento.",
+      "esempio_svolto": [
+        "250 g di acqua satura di KNO₃ a 80 °C (169 g/100 g) si raffreddano a 20 °C (31,6 g/100 g). Massa di sale che cristallizza.",
+        "Per 100 g di acqua: 169 − 31,6 = 137,4 g.",
+        "Per 250 g: 137,4 · 2,5 = <b>343,5 g</b>."
+      ],
+      "prova": {
+        "domanda": "Raffreddando da 100 a 20 °C una soluzione satura di NaCl precipita…",
+        "opzioni": [
+          "quasi tutto il sale",
+          "pochissimo sale",
+          "la metà del sale",
+          "nessun sale ma acqua"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La solubilità cambia solo da 39,2 a 35,9."
+      },
+      "perche": "Il metodo: massa di soluto disciolta alla temperatura iniziale − massa disciolta massima alla temperatura finale = massa che precipita. Si lavora sempre per 100 g di solvente e poi si scala."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) usare il volume dell'acqua invece di quello della soluzione; (2) invertire M₁V₁ = M₂V₂; (3) mescolare mL e L; (4) leggere la solubilità per 100 mL invece di 100 g di solvente; (5) pensare che la solubilità valga per tutti i soluti allo stesso modo (gas e sali si comportano all'opposto); (6) dimenticare la massa molare: n = m/M. Controllo: la molarità dell'acqua salata fisiologica (9 g/L, NaCl 58,5 g/mol) è 9/58,5 = <b>0,154 M</b>: valore realistico per un liquido corporeo.",
+      "esempio_svolto": [
+        "La soluzione fisiologica è 9,0 g/L di NaCl. Molarità e moli in 500 mL.",
+        "M = 9,0/58,5 = <b>0,154 mol/L</b>.",
+        "n = 0,154 · 0,500 = <b>0,077 mol</b> ≈ 4,5 g."
+      ],
+      "prova": {
+        "domanda": "Quanti grammi di NaOH (40,0 g/mol) servono per 500 mL di soluzione 0,20 M?",
+        "opzioni": [
+          "40 g",
+          "4,0 g",
+          "0,40 g",
+          "8,0 g"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "n = 0,20 · 0,500 = 0,10 mol; m = 4,0 g."
+      },
+      "perche": "Un buon controllo: M · V in litri deve dare un numero di moli compatibile con la massa pesata (n · M = m)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "5,85 g di NaCl (58,5 g/mol) in 500 mL di soluzione: molarità (mol/L):",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.002,
+      "suggerimento": "M = n/V con V in litri.",
+      "spiegazione": "0,100/0,500 = 0,200."
+    },
+    {
+      "domanda": "Quanti g di NaOH (40,0 g/mol) per 250 mL di soluzione 0,10 M?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "n = M·V.",
+      "spiegazione": "0,025 · 40,0 = 1,00."
+    },
+    {
+      "domanda": "50 mL di soluzione 2,0 M vengono portati a 250 mL. Molarità finale:",
+      "risposta_numerica": 0.4,
+      "tolleranza": 0.005,
+      "suggerimento": "M₁V₁ = M₂V₂.",
+      "spiegazione": "2,0 · 50/250 = 0,40."
+    },
+    {
+      "domanda": "Quanti mL di HCl 12 M servono per preparare 500 mL di soluzione 0,10 M?",
+      "risposta_numerica": 4.17,
+      "tolleranza": 0.05,
+      "suggerimento": "V₁ = M₂V₂/M₁.",
+      "spiegazione": "0,10 · 500/12 = 4,17."
+    },
+    {
+      "domanda": "250 g di acqua satura di KNO₃ a 80 °C (169 g/100 g) si raffreddano a 20 °C (31,6 g/100 g). Massa (g) che precipita:",
+      "risposta_numerica": 343.5,
+      "tolleranza": 1,
+      "suggerimento": "Differenza per 100 g, poi scala.",
+      "spiegazione": "137,4 · 2,5 = 343,5."
+    },
+    {
+      "domanda": "Soluzione fisiologica 9,0 g/L di NaCl (58,5 g/mol): molarità (mol/L, tre decimali):",
+      "risposta_numerica": 0.154,
+      "tolleranza": 0.002,
+      "suggerimento": "n = m/M per 1 L.",
+      "spiegazione": "9,0/58,5 = 0,154."
+    },
+    {
+      "domanda": "Quante moli di soluto contengono 750 mL di soluzione 0,40 M?",
+      "risposta_numerica": 0.3,
+      "tolleranza": 0.003,
+      "suggerimento": "n = M·V.",
+      "spiegazione": "0,40 · 0,750 = 0,30."
+    },
+    {
+      "domanda": "Una soluzione con più soluto di quello massimo alla temperatura data è…",
+      "opzioni": [
+        "insatura",
+        "sovrasatura",
+        "satura",
+        "molto diluita"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "sovrasatura",
+      "spiegazione": "È instabile: il soluto in eccesso precipita."
+    },
+    {
+      "domanda": "Quale affermazione sulla solubilità dei solidi in acqua è generalmente vera?",
+      "opzioni": [
+        "diminuisce con la temperatura",
+        "non dipende da T",
+        "aumenta con la temperatura",
+        "dipende solo dalla pressione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "aumenta con la temperatura",
+      "spiegazione": "In generale cresce con T (con eccezioni come il NaCl, quasi costante)."
+    }
+  ]
+}

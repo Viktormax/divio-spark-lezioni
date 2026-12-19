@@ -1,0 +1,193 @@
+{
+  "id": "y3f4",
+  "titolo": "Moti in più fasi: problemi di cinematica",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un'auto accelera, viaggia, frena. Uno studente corre dietro a un autobus. Nei problemi reali il moto è composto da più tratti e bisogna combinarli con ordine. Qui il grafico velocità-tempo diventa lo strumento principale: l'area vale lo spostamento.",
+    "goals": [
+      "Leggere e costruire grafici velocità-tempo a tratti",
+      "Calcolare spostamento (area), accelerazione (pendenza) e velocità media su più fasi",
+      "Calcolare spazio e tempo di frenata includendo il tempo di reazione",
+      "Risolvere problemi di inseguimento impostando un'equazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Grafico v-t a tratti</b>. Pendenza del grafico = accelerazione; <b>area</b> sotto il grafico = spostamento. Un'auto accelera da 0 a 20 m/s in 8 s, mantiene la velocità per 30 s, frena fino a fermarsi in 5 s. Fasi: a₁ = 20/8 = <b>2,5 m/s²</b>; a₃ = −20/5 = <b>−4 m/s²</b>. Spostamento = area del trapezio = 20 · (30 + (8 + 5)/2) = 20 · 36,5 = <b>730 m</b>. Tempo totale 43 s; <b>velocità media 730/43 = 17,0 m/s</b>. Varia i parametri nella simulazione.",
+      "esempio_svolto": [
+        "Auto: 0 → 20 m/s in 8 s, 30 s a velocità costante, frenata in 5 s. Spostamento totale e velocità media.",
+        "Accelerazione: s₁ = ½·20·8 = 80 m. Tratto costante: 20·30 = 600 m. Frenata: ½·20·5 = 50 m.",
+        "Totale: 80 + 600 + 50 = <b>730 m</b> in 43 s.",
+        "v media = 730/43 ≈ <b>17,0 m/s</b> (≈ 61 km/h)."
+      ],
+      "prova": {
+        "domanda": "Nel grafico v-t un tratto orizzontale significa…",
+        "opzioni": [
+          "moto uniforme (a = 0)",
+          "auto ferma",
+          "accelerazione costante diversa da 0",
+          "inversione del moto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Velocità costante = accelerazione nulla; ferma sarebbe v = 0."
+      },
+      "perche": "La velocità media non è la media aritmetica delle velocità, ma spostamento totale/tempo totale. Qui 17,0 m/s, non (0 + 20 + 0)/3. Le fasi lunghe pesano di più.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Fasi con grafico lineare: equazioni</b>. In un tratto con accelerazione costante a: v = v₀ + a·t e s = v₀·t + ½·a·t²; senza il tempo: <b>v² = v₀² + 2·a·Δs</b>. Frenata da 25 m/s con a = −6,0 m/s²: tempo 25/6 = 4,17 s; spazio 25²/(2·6) = <b>52,1 m</b>. Ricorda: i segni. Una decelerazione ha a negativo nel verso del moto.",
+      "esempio_svolto": [
+        "Un'auto a 25 m/s (90 km/h) frena con a = −6,0 m/s². Tempo e spazio di arresto.",
+        "t = 25/6,0 = <b>4,17 s</b>.",
+        "Δs = v₀²/(2|a|) = 625/12 = <b>52,1 m</b>.",
+        "Con 50 m/s (180 km/h): 2500/12 = 208 m, quattro volte tanto."
+      ],
+      "prova": {
+        "domanda": "Se la velocità iniziale raddoppia e la decelerazione è la stessa, lo spazio di frenata…",
+        "opzioni": [
+          "raddoppia",
+          "diventa 4 volte",
+          "resta uguale",
+          "diventa 8 volte"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Δs = v₀²/(2|a|): v₀ al quadrato."
+      },
+      "perche": "La formula senza tempo mette in evidenza un fatto importante: <b>lo spazio di frenata è proporzionale al quadrato della velocità</b>. Raddoppiare la velocità quadruplica lo spazio."
+    },
+    {
+      "testo": "<b>Il tempo di reazione</b>. Prima che i freni inizino a lavorare, il guidatore ha un tempo di reazione tr ≈ 0,8 s, durante il quale l'auto procede a velocità costante. Distanza totale d = v·tr + v²/(2|a|). Con v = 25 m/s, tr = 0,8 s e a = −6,0 m/s²: d = 20 + 52,1 = <b>72,1 m</b>. Se il guidatore è distratto (tr = 2 s): 50 + 52,1 = 102 m. La parte di reazione cresce linearmente con la velocità, la frenata con il quadrato.",
+      "esempio_svolto": [
+        "Auto a 90 km/h, tr = 0,8 s, a = −6,0 m/s². Distanza totale di arresto; e se la strada è bagnata (a = −3,0 m/s²)?",
+        "Reazione: 25 · 0,8 = 20 m.",
+        "Asciutto: 20 + 625/12 = <b>72,1 m</b>.",
+        "Bagnato: 20 + 625/6 = <b>124,2 m</b>."
+      ],
+      "prova": {
+        "domanda": "Quale tratto della distanza d'arresto non dipende dall'aderenza della strada?",
+        "opzioni": [
+          "lo spazio di frenata",
+          "nessuno dei due",
+          "lo spazio di reazione",
+          "entrambi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Durante la reazione i freni non agiscono."
+      },
+      "perche": "È il motivo per cui la distanza di sicurezza dipende dalla velocità e dalle condizioni della strada: su fondo bagnato |a| scende a circa 3-4 m/s² e lo spazio di frenata raddoppia."
+    },
+    {
+      "testo": "<b>Inseguimenti</b>. Si scrivono le due leggi orarie con la stessa origine e si impone l'uguaglianza delle posizioni. Un'auto A viaggia a 10 m/s costanti e si trova 100 m davanti a una moto B ferma che parte con a = 2,0 m/s². Posizioni (origine in B): x_A = 100 + 10t; x_B = ½·2·t² = t². Incontro: t² = 100 + 10t → t² − 10t − 100 = 0 → t = 5 + √125 ≈ <b>16,2 s</b> (l'altra soluzione, negativa, non ha senso fisico). Posizione: x = 16,18² ≈ <b>262 m</b>. Velocità di B al raggiungimento: 2 · 16,18 = 32,4 m/s.",
+      "esempio_svolto": [
+        "A: 10 m/s costanti, 100 m davanti a B, ferma. B parte con a = 2,0 m/s². Dopo quanto tempo la raggiunge? Dove?",
+        "x_A = 100 + 10t; x_B = t².",
+        "t² − 10t − 100 = 0 → t = 5 + √125 = <b>16,18 s</b>.",
+        "x = t² = <b>261,8 m</b> dalla posizione iniziale di B."
+      ],
+      "prova": {
+        "domanda": "L'equazione t² − 10t − 100 = 0 ha due radici; si accetta quella…",
+        "opzioni": [
+          "positiva",
+          "negativa",
+          "la più piccola",
+          "entrambe"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il tempo fisico è maggiore di 0."
+      },
+      "perche": "L'equazione di secondo grado dà due soluzioni: si sceglie quella con t > 0 e si controlla che nell'intervallo il moto sia quello supposto (nessuno ha già finito la fase)."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) usare s = ½at² quando la velocità iniziale non è nulla; (2) mescolare km/h e m/s; (3) calcolare la velocità media come media delle velocità; (4) dimenticare il tempo di reazione; (5) usare lo stesso zero dei tempi per fasi diverse senza controllarlo; (6) segno sbagliato dell'accelerazione in frenata. Controllo veloce: il grafico v-t deve essere continuo e l'area deve coincidere con lo spazio del problema.",
+      "esempio_svolto": [
+        "Un treno parte da fermo con a = 0,50 m/s² per 40 s, poi viaggia a velocità costante per 2,0 min. Spostamento totale.",
+        "Velocità raggiunta: 0,50 · 40 = 20 m/s. Primo tratto: ½·0,50·40² = <b>400 m</b>.",
+        "Secondo tratto: 20 · 120 = <b>2400 m</b>.",
+        "Totale: <b>2800 m</b> in 160 s (17,5 m/s di media)."
+      ],
+      "prova": {
+        "domanda": "La velocità media di un'auto che fa 100 km a 50 km/h e poi altri 100 km a 100 km/h è…",
+        "opzioni": [
+          "75 km/h",
+          "70 km/h",
+          "80 km/h",
+          "66,7 km/h"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Tempo: 2 + 1 = 3 h per 200 km → 66,7 km/h."
+      },
+      "perche": "Un grafico v-t fatto a mano prima di calcolare protegge dagli errori di fase: se i tratti non si raccordano, qualche dato è stato interpretato male."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Auto: da 0 a 20 m/s in 8 s. Accelerazione (m/s²):",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.01,
+      "suggerimento": "a = Δv/Δt.",
+      "spiegazione": "20/8 = 2,5."
+    },
+    {
+      "domanda": "Stessa auto: 8 s di accelerazione, 30 s a velocità costante, 5 s di frenata. Spostamento totale (m):",
+      "risposta_numerica": 730,
+      "tolleranza": 0.5,
+      "suggerimento": "Area del trapezio nel grafico v-t.",
+      "spiegazione": "80 + 600 + 50 = 730."
+    },
+    {
+      "domanda": "Velocità media sull'intero percorso (m/s, un decimale):",
+      "risposta_numerica": 17,
+      "tolleranza": 0.1,
+      "suggerimento": "Spostamento totale / tempo totale (43 s).",
+      "spiegazione": "730/43 = 16,98."
+    },
+    {
+      "domanda": "Un'auto a 25 m/s frena con a = −6,0 m/s². Spazio di frenata (m):",
+      "risposta_numerica": 52.1,
+      "tolleranza": 0.2,
+      "suggerimento": "v₀²/(2|a|).",
+      "spiegazione": "625/12 = 52,08."
+    },
+    {
+      "domanda": "Distanza d'arresto con tempo di reazione 0,8 s (stessi dati) in m:",
+      "risposta_numerica": 72.1,
+      "tolleranza": 0.2,
+      "suggerimento": "Somma lo spazio di reazione e di frenata.",
+      "spiegazione": "20 + 52,08 = 72,08."
+    },
+    {
+      "domanda": "Sullo stesso asfalto bagnato (a = −3,0 m/s²), distanza d'arresto da 25 m/s con tr = 0,8 s (m):",
+      "risposta_numerica": 124.2,
+      "tolleranza": 0.5,
+      "suggerimento": "Lo spazio di frenata raddoppia.",
+      "spiegazione": "20 + 625/6 = 124,17."
+    },
+    {
+      "domanda": "Inseguimento: A a 10 m/s, 100 m avanti a B ferma che parte con 2,0 m/s². Istante dell'incontro (s):",
+      "risposta_numerica": 16.18,
+      "tolleranza": 0.05,
+      "suggerimento": "t² − 10t − 100 = 0.",
+      "spiegazione": "t = 5 + √125 = 16,18."
+    },
+    {
+      "domanda": "Nel grafico v-t, lo spostamento è…",
+      "opzioni": [
+        "l'area sotto il grafico",
+        "la pendenza",
+        "il valore massimo di v",
+        "la media delle velocità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'area sotto il grafico",
+      "spiegazione": "Spostamento = ∫ v dt, cioè l'area."
+    },
+    {
+      "domanda": "Un'auto passa da 90 km/h a 54 km/h in 5 s con accelerazione costante. Valore assoluto di a (m/s²):",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Converti in m/s prima.",
+      "spiegazione": "25 m/s → 15 m/s: Δv = 10; 10/5 = 2."
+    }
+  ]
+}

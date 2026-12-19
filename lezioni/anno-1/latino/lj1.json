@@ -1,0 +1,146 @@
+{
+  "id": "lj1",
+  "titolo": "Aggettivi della prima classe: bonus, bona, bonum",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "In latino l'aggettivo concorda col nome in genere, numero e caso: non solo in genere e numero come in italiano.",
+    "goals": [
+      "Declinare bonus, bona, bonum",
+      "Applicare la concordanza",
+      "Riconoscere gli aggettivi della 1ª classe",
+      "Tradurre sintagmi nome + aggettivo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli <b>aggettivi della 1ª classe</b> seguono la 2ª declinazione al maschile e neutro (-us, -a, -um) e la 1ª al femminile. <b>bonus, bona, bonum</b> (buono): m. bonus, boni, bono, bonum, bone, bono; f. bona, bonae, bonae, bonam, bona, bona; n. bonum, boni, bono, bonum, bonum, bono; plur. boni/bonae/bona, bonorum/bonarum/bonorum, bonis, bonos/bonas/bona, ... Il dizionario li dà: <b>bonus, -a, -um</b>.",
+      "spiegazioni_alternative": [
+        "Procedura: trova il nome, scopri il suo genere e il suo caso, poi dai all'aggettivo la stessa forma (non necessariamente la stessa desinenza!). Es.: <b>agricola bonus</b> (agricola è m., 1ª decl.; l'aggettivo prende la forma maschile)."
+      ],
+      "esempio_svolto": [
+        "<b>Puella bona</b>: una buona ragazza (f. sing. nom.).",
+        "<b>Servorum bonorum</b>: dei buoni servi (m. gen. plur.).",
+        "<b>Bona dona</b>: buoni doni (n. plur.)."
+      ],
+      "prova": {
+        "domanda": "\"Puellae bonae\" può essere…",
+        "opzioni": [
+          "nominativo plurale femminile",
+          "accusativo plurale",
+          "nominativo singolare maschile",
+          "ablativo singolare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-ae con bonae: nom. plur. f. (o gen./dat. sing. f.)."
+      },
+      "perche": "In italiano \"buono/buona/buoni/buone\" cambia solo per genere e numero. In latino cambia anche il caso: per questo ogni aggettivo ha tutta la declinazione del nome che accompagna."
+    },
+    {
+      "testo": "<b>Concordanza</b>: l'aggettivo ha lo stesso <b>genere, numero e caso</b> del nome, ma non sempre la stessa desinenza. <b>Agricola bonus</b>: agricola è 1ª decl. m., l'aggettivo è 2ª → bonus. <b>Poeta magnus</b> (un grande poeta). <b>Nauta fortis</b> (3ª classe, più avanti). Accordo di più nomi: se i nomi sono di genere diverso, l'aggettivo si accorda al più vicino o al maschile.",
+      "spiegazioni_alternative": [
+        "Controlla sempre: \"nome m. sing. nominativo? aggettivo m. sing. nominativo (-us)\"."
+      ],
+      "esempio_svolto": [
+        "<b>Poetae magni</b> (nom. plur. m.): i grandi poeti.",
+        "<b>Agricolam bonum video.</b> Vedo il buon contadino."
+      ],
+      "prova": {
+        "domanda": "\"Magnus\" accompagna un nome…",
+        "opzioni": [
+          "maschile singolare nominativo",
+          "femminile singolare",
+          "neutro plurale",
+          "maschile accusativo plurale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-us nom."
+      },
+      "perche": "La desinenza dell'aggettivo dipende dalla sua classe, non da quella del nome. Così si possono avere \"desinenze diverse\" con significato concordato: è la fonte di errore più frequente nei compiti."
+    },
+    {
+      "testo": "<b>Vocabolario degli aggettivi 1ª classe</b>: <b>bonus</b> (buono), <b>malus</b> (cattivo), <b>magnus</b> (grande), <b>parvus</b> (piccolo), <b>multus</b> (molto), <b>longus</b> (lungo), <b>latus</b> (largo), <b>altus</b> (alto/profondo), <b>novus</b> (nuovo), <b>antiquus</b> (antico), <b>clarus</b> (famoso/chiaro), <b>validus</b> (forte), <b>laetus</b> (lieto). <b>Posizione</b>: normalmente dopo il nome, ma <b>bonus, malus, magnus, parvus, multus</b> stanno spesso prima: <b>magna villa</b>.",
+      "spiegazioni_alternative": [
+        "Mai tradurre l'ordine: guarda la concordanza."
+      ],
+      "esempio_svolto": [
+        "<b>Magnas silvas vident.</b> Vedono grandi boschi.",
+        "<b>Multi pueri laborant.</b> Molti ragazzi lavorano."
+      ],
+      "prova": {
+        "domanda": "Accusativo plurale di \"bonus servus\":",
+        "opzioni": [
+          "bonos servos",
+          "bonum servum",
+          "boni servi",
+          "bonis servis"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "m. acc. plur."
+      },
+      "perche": "In latino l'ordine non è fisso, ma tende a essere nome + aggettivo (come in italiano) quando l'aggettivo distingue; prima del nome quando enfatizza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Genitivo singolare di \"bona puella\":",
+      "opzioni": [
+        "bonae puellae",
+        "boni puellae",
+        "bonarum puellarum",
+        "bonum puellam"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "bonae puellae",
+      "spiegazione": "f. gen. sing."
+    },
+    {
+      "domanda": "Nominativo plurale neutro di \"magnum donum\":",
+      "opzioni": [
+        "magna dona",
+        "magni doni",
+        "magnae donae",
+        "magnos dona"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "magna dona",
+      "spiegazione": "Neutro pl. in -a."
+    },
+    {
+      "domanda": "Traduci \"Parvam villam\".",
+      "opzioni": [
+        "una piccola villa (acc.)",
+        "una piccola villa (nom.)",
+        "piccole ville",
+        "le piccole ville"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una piccola villa (acc.)",
+      "spiegazione": "f. acc. sing."
+    },
+    {
+      "domanda": "Accusativo plurale femminile di \"bonus, -a, -um\":",
+      "opzioni": [
+        "bonas",
+        "bonos",
+        "bona",
+        "bonis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "bonas",
+      "spiegazione": "1ª decl."
+    },
+    {
+      "domanda": "Un aggettivo concorda col nome in…",
+      "opzioni": [
+        "genere, numero e caso",
+        "solo numero e genere",
+        "solo genere e persona",
+        "solo caso e numero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "genere, numero e caso",
+      "spiegazione": "Tutte e tre."
+    }
+  ]
+}

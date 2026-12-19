@@ -1,0 +1,293 @@
+{
+  "id": "mr1",
+  "titolo": "Velocità e moto rettilineo uniforme",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Dire \"l'auto va veloce\" non basta: veloce rispetto a cosa, in che direzione, da dove a dove? La cinematica comincia da qui: dare un numero preciso a ciò che vediamo muoversi.",
+    "goals": [
+      "Scegliere un sistema di riferimento e leggere posizione e spostamento",
+      "Calcolare e convertire la velocità",
+      "Usare la legge oraria e i grafici del moto uniforme",
+      "Risolvere un incontro tra due mobili"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per dire dove si trova un oggetto serve un <b>sistema di riferimento</b>: un'origine (lo zero), un asse e un verso positivo. Su una strada dritta basta una retta con lo zero, per esempio, al casello. La <b>posizione</b> x è la coordinata di quel punto. Lo <b>spostamento</b> è Δx = x₂ − x₁: <b>dove sei arrivato meno dove eri</b>, con il segno. Non è la strada percorsa: se vai al bar e torni a casa lo spostamento è 0, ma i metri camminati sono tanti.",
+      "spiegazioni_alternative": [
+        "Pensa al GPS: devi dare un punto di partenza e una direzione, sennò \"a 3 km\" non ti dice dove andare. L'origine e il verso dell'asse sono come il \"punto zero\" e la \"direzione positiva\" che scegli tu.",
+        "Spostamento = freccia dritta dalla partenza all'arrivo. Distanza percorsa = lunghezza del percorso vero. Andata e ritorno: freccia di lunghezza zero, percorso lungo."
+      ],
+      "esempio_svolto": [
+        "Parti da x = 2 m e arrivi a x = 14 m, poi torni a x = 6 m",
+        "Primo tratto: Δx = 14 − 2 = <b>+12 m</b>.",
+        "Secondo tratto: Δx = 6 − 14 = <b>−8 m</b> (va indietro).",
+        "Spostamento totale = 6 − 2 = <b>+4 m</b>; distanza percorsa = 12 + 8 = <b>20 m</b>."
+      ],
+      "prova": {
+        "domanda": "Vai da x = 3 m a x = 15 m e torni a x = 3 m. Lo spostamento totale è…",
+        "opzioni": [
+          "0 m",
+          "24 m",
+          "12 m",
+          "−12 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Parti e finisci nello stesso punto: Δx = 3 − 3 = 0, anche se hai percorso 24 m."
+      },
+      "perche": "Il moto è sempre \"relativo\": un passeggero è fermo rispetto al treno e a 100 km/h rispetto al binario. Senza dire qual è il riferimento, la frase \"si muove\" non ha significato fisico. Il segno dello spostamento serve a ricordare il verso: positivo = verso l'asse positivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>velocità media</b> dice quanto spostamento ottieni per ogni secondo: <b>v = Δx / Δt</b>. L'unità SI è il <b>m/s</b>. Il segno indica il verso: v &lt; 0 vuol dire che ti muovi nel verso contrario all'asse. Per passare da <b>km/h a m/s</b> si divide per 3,6, perché 1 km = 1000 m e 1 h = 3600 s: 1000/3600 = 1/3,6.",
+      "spiegazioni_alternative": [
+        "Ordini di grandezza utili: una persona che cammina fa circa 1,4 m/s (5 km/h), un ciclista circa 5 m/s (18 km/h), un'auto in autostrada circa 33 m/s (120 km/h).",
+        "La velocità è \"quanti metri guadagni in un secondo\". Se v = 5 m/s, dopo 1 s sei 5 m più avanti, dopo 2 s 10 m, e così via: ogni secondo la stessa porzione."
+      ],
+      "esempio_svolto": [
+        "Converti 90 km/h in m/s",
+        "90 / 3,6 = <b>25 m/s</b>.",
+        "Controllo: 25 m/s × 3,6 = 90 km/h.",
+        "In 4 s l'auto percorre 25 × 4 = <b>100 m</b>: la lunghezza di un campo da calcio."
+      ],
+      "prova": {
+        "domanda": "Δx = −20 m in Δt = 5 s. La velocità media è…",
+        "opzioni": [
+          "−4 m/s",
+          "4 m/s",
+          "−100 m/s",
+          "25 m/s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "−20 / 5 = −4 m/s: il segno meno dice che va indietro."
+      },
+      "perche": "Ricordare \"÷ 3,6\" senza capirlo porta a sbagliare verso: da km/h a m/s il numero <b>diminuisce</b> (i metri sono piccoli, i secondi pochi), da m/s a km/h <b>aumenta</b>. 10 m/s sono 36 km/h: è la velocità di un ciclista veloce.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>moto rettilineo uniforme (MRU)</b> è il moto su una retta a velocità <b>costante</b>. \"Costante\" significa: in tempi uguali percorri spazi uguali. Nella simulazione, i puntini segnano la posizione a ogni secondo e sono <b>equidistanti</b>. Se la velocità è v, la posizione dopo un tempo t è: <b>x(t) = x₀ + v·t</b> (legge oraria).",
+      "spiegazioni_alternative": [
+        "Come una scala mobile che sale a passo costante: ogni secondo sali della stessa quantità. Dopo 10 s sei salito 10 volte di più che dopo 1 s.",
+        "Se non capisci x₀, prova a mettere v = 0: la formula dà x = x₀, cioè \"resto dove sono partito\". Poi aggiungi il movimento."
+      ],
+      "esempio_svolto": [
+        "Un ciclista parte da x₀ = 10 m a 5 m/s",
+        "x(6) = 10 + 5 · 6 = <b>40 m</b>",
+        "Dopo 1 min (60 s): x = 10 + 300 = <b>310 m</b>"
+      ],
+      "prova": {
+        "domanda": "x₀ = 10 m, v = 5 m/s. Posizione dopo 6 s?",
+        "opzioni": [
+          "40 m",
+          "30 m",
+          "16 m",
+          "60 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10 + 5 · 6 = 40."
+      },
+      "perche": "La formula nasce dalla definizione di velocità: v = (x − x₀)/t, quindi x − x₀ = v·t. È una funzione \"lineare\": raddoppiando il tempo raddoppia lo spazio percorso. Il termine x₀ ricorda da dove sei partito: senza di esso la formula direbbe che parti sempre da 0.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Grafico spazio-tempo</b> (x in funzione di t): nel MRU è una <b>retta</b>, e la sua <b>pendenza</b> è la velocità (Δx/Δt). Più la retta è ripida, più il corpo è veloce; se scende, v è negativa; orizzontale significa fermo. <b>Grafico velocità-tempo</b>: una retta orizzontale; l'<b>area</b> del rettangolo sotto la retta è v·t, cioè lo <b>spostamento</b>. Prova a variare v₀ nella simulazione e osserva i due grafici.",
+      "spiegazioni_alternative": [
+        "Leggi un grafico con due domande: \"cosa c'è sull'asse orizzontale?\" (il tempo) e \"cosa c'è sull'asse verticale?\" (la posizione o la velocità). Poi guarda se la linea sale, scende o resta piatta.",
+        "Pendenza = quanto sale la retta per ogni unità orizzontale. Nel grafico x-t \"sale di molti metri in poco tempo\" significa velocità alta."
+      ],
+      "esempio_svolto": [
+        "Una retta passa per (0 s, 2 m) e (4 s, 14 m)",
+        "Pendenza = (14 − 2)/(4 − 0) = <b>3 m/s</b>",
+        "Legge oraria: x = 2 + 3t."
+      ],
+      "prova": {
+        "domanda": "Nel grafico spazio-tempo del MRU, una retta più ripida significa…",
+        "opzioni": [
+          "velocità maggiore",
+          "posizione iniziale maggiore",
+          "tempo più lungo",
+          "accelerazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La pendenza è la velocità."
+      },
+      "perche": "I grafici sono lo stesso fatto raccontato in due modi. L'area sotto v(t) vale \"velocità × tempo\", che è esattamente la formula dello spostamento: questa idea (area = spostamento) tornerà nel moto accelerato e in tutta la fisica.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Attenzione alla velocità media.</b> Non è la media delle velocità! Va 60 km a 30 km/h e torni a 60 km/h. Media aritmetica: 45 km/h. Ma il percorso totale è 120 km e il tempo è 2 h + 1 h = 3 h, quindi la velocità media vera è 120/3 = <b>40 km/h</b>. Hai passato più tempo alla velocità bassa, che pesa di più.",
+      "spiegazioni_alternative": [
+        "Se un corridore va a 10 km/h per 1 h e a 20 km/h per 1 h (stesso tempo), la media è 15 km/h: 30 km in 2 h. Ma se corre 10 km a 10 km/h e 10 km a 20 km/h (stesso spazio) i tempi sono 1 h e 0,5 h: 20 km in 1,5 h = 13,3 km/h.",
+        "Regola di sicurezza: scrivi sempre \"Δx totale\" e \"Δt totale\" prima di dividere."
+      ],
+      "esempio_svolto": [
+        "Vai a Cagliari: 30 km a 60 km/h, poi 30 km a 90 km/h",
+        "Tempi: 30/60 = 0,5 h; 30/90 = 0,33 h → totale 0,83 h",
+        "v media = 60 / 0,83 = <b>72 km/h</b> (non 75)."
+      ],
+      "prova": {
+        "domanda": "Dai 120 km a 40 km/h e ritorni 120 km a 120 km/h. La media NON è 80 km/h. Quanto vale?",
+        "opzioni": [
+          "60 km/h",
+          "80 km/h",
+          "70 km/h",
+          "100 km/h"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "240 km in 3 h + 1 h = 4 h → 60 km/h."
+      },
+      "perche": "La definizione è sempre <b>spostamento totale / tempo totale</b>. Le velocità si possono mediare solo se i tempi sono uguali, non se sono uguali gli spazi."
+    },
+    {
+      "testo": "<b>Incontri</b>: due mobili si incontrano nell'istante in cui hanno la <b>stessa posizione</b>: x_A(t) = x_B(t). Si ottiene un'equazione in t. Se vanno uno verso l'altro le velocità si \"sommano\"; se uno insegue l'altro conta la <b>differenza</b> delle velocità. Prova nella simulazione: A parte da 0 a 6 m/s, B parte da 60 m e viene indietro (vB = −4).",
+      "spiegazioni_alternative": [
+        "Metodo in 3 passi: 1) scrivi x_A(t); 2) scrivi x_B(t) con il segno giusto di v; 3) metti x_A = x_B e ricava t, poi sostituisci per trovare dove.",
+        "Se si avvicinano di 6 m/s e di 4 m/s, la distanza tra loro si riduce di 10 m ogni secondo. Con 60 m di distanza: 60/10 = 6 s. È lo stesso risultato dell'equazione, ma ragionando."
+      ],
+      "esempio_svolto": [
+        "A: x = 6t. B: x = 60 − 4t.",
+        "6t = 60 − 4t → 10t = 60 → <b>t = 6 s</b>",
+        "Posizione: x = 6 · 6 = <b>36 m</b> (controllo: 60 − 4·6 = 36 ✓)"
+      ],
+      "prova": {
+        "domanda": "A: x = 4t; B: x = 20 + 2t (stesso verso). Si incontrano a…",
+        "opzioni": [
+          "t = 10 s",
+          "t = 5 s",
+          "t = 20 s",
+          "t = 2 s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4t = 20 + 2t → 2t = 20 → t = 10 s."
+      },
+      "perche": "Il segno di vB decide tutto: nella legge oraria di B, x_B = x₀B + vB·t, la velocità negativa significa che la posizione diminuisce. Quando i due si incontrano hanno lo stesso x, quindi basta eguagliare le due leggi orarie.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una persona cammina da x = 0 a x = 50 m e poi torna a x = 20 m. Qual è lo spostamento?",
+      "opzioni": [
+        "+20 m",
+        "+80 m",
+        "−30 m",
+        "+50 m"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "+20 m",
+      "spiegazione": "Posizione finale − iniziale = 20 − 0 = 20 m. Il percorso è invece 50 + 30 = 80 m."
+    },
+    {
+      "domanda": "72 km/h in m/s:",
+      "risposta_numerica": 20,
+      "tolleranza": 0.1,
+      "suggerimento": "Dividi per 3,6.",
+      "spiegazione": "72/3,6 = 20."
+    },
+    {
+      "domanda": "v = 12 m/s per 8 s: spostamento in metri.",
+      "risposta_numerica": 96,
+      "tolleranza": 0.1,
+      "suggerimento": "x = v · t.",
+      "spiegazione": "12 · 8 = 96 m."
+    },
+    {
+      "domanda": "Nel grafico v-t di un MRU, lo spostamento è…",
+      "opzioni": [
+        "l'area sotto la retta",
+        "la pendenza",
+        "il valore iniziale",
+        "non si legge"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'area sotto la retta",
+      "spiegazione": "Area del rettangolo = v · t."
+    },
+    {
+      "domanda": "Andata a 30 km/h e ritorno a 60 km/h sullo stesso tratto: la velocità media è…",
+      "opzioni": [
+        "40 km/h",
+        "45 km/h",
+        "30 km/h",
+        "60 km/h"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "40 km/h",
+      "spiegazione": "Spostamento totale / tempo totale = 2d / (d/30 + d/60) = 40 km/h."
+    },
+    {
+      "domanda": "Due auto: A parte da x = 0 con 25 m/s; B parte da x = 100 m con 15 m/s (stesso verso). Dopo quanti secondi A raggiunge B?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "25t = 100 + 15t.",
+      "spiegazione": "10t = 100 → t = 10 s."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-mr1-a",
+      "type": "problema",
+      "lez": "mr1",
+      "liv": "base",
+      "titolo": "Auto in autostrada",
+      "q": "Un’auto viaggia a velocità costante di 72 km/h.",
+      "dati": [
+        "v = 72 km/h"
+      ],
+      "parti": [
+        {
+          "q": "Esprimi la velocità in m/s.",
+          "sol": {
+            "v": 20,
+            "u": "m/s"
+          },
+          "hint": [
+            "Dividi per 3,6."
+          ],
+          "errs": [
+            {
+              "v": 259.2,
+              "msg": "Hai moltiplicato per 3,6: per passare da km/h a m/s si divide."
+            }
+          ],
+          "svolto": [
+            "72 / 3,6 = 20 m/s."
+          ]
+        },
+        {
+          "q": "Quanto tempo impiega a percorrere 15 km? Scrivi il risultato in secondi.",
+          "sol": {
+            "v": 750,
+            "u": "s"
+          },
+          "hint": [
+            "t = s / v, con distanza e velocità nelle stesse unità."
+          ],
+          "svolto": [
+            "15 000 m / 20 m/s = 750 s (12,5 minuti)."
+          ]
+        },
+        {
+          "q": "Quanti metri percorre in 5 minuti?",
+          "sol": {
+            "v": 6000,
+            "u": "m"
+          },
+          "hint": [
+            "5 minuti = 300 s."
+          ],
+          "errs": [
+            {
+              "v": 100,
+              "msg": "Hai usato 5 s: ricorda di convertire 5 minuti in secondi."
+            }
+          ],
+          "svolto": [
+            "s = v · t = 20 · 300 = 6000 m."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "y1l14",
+  "titolo": "Altri complementi (2): vantaggio, fine, partitivo; apposizione e predicativo",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il dativo e il genitivo hanno usi che l'italiano distribuisce tra molte preposizioni. In più: quando un nome è accanto a un altro, è apposizione o predicativo? La differenza si vede nella traduzione.",
+    "goals": [
+      "Riconoscere dativo di vantaggio, svantaggio e fine",
+      "Usare l'ablativo con careo e abundo",
+      "Riconoscere il genitivo partitivo e ex/de + ablativo",
+      "Distinguere apposizione, predicativo e parte nominale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>dativo</b> non indica solo il termine. <b>Dativo di vantaggio</b> e di <b>svantaggio</b>: indica la persona a favore o a danno della quale avviene l'azione. <i>Pater pueris libros emit</i>: «Il padre compra libri per i ragazzi.» <i>Hostibus insidias paravit</i>: «Preparò insidie ai danni dei nemici.» Il significato del verbo dice se è vantaggio o svantaggio. <b>Dativo di fine</b>: indica lo scopo, in genere con nomi astratti: <i>auxilio venire</i> («venire in aiuto»), <i>praesidio esse</i> («essere di difesa»). Spesso si accompagna a un secondo dativo, di vantaggio: <b>Caesar auxilio sociis venit</b>, «Cesare venne in aiuto agli alleati» (<i>auxilio</i> = dativo di fine; <i>sociis</i> = dativo di vantaggio). Attenzione: nella 2ª declinazione il dativo e l'ablativo singolare sono uguali (<i>auxilio</i> può essere anche ablativo): decide la costruzione. Se <i>sociis</i> dipende da <i>venit</i> e c'è una persona che riceve l'aiuto, <i>auxilio</i> è di fine.",
+      "approfondimento": "Il doppio dativo è molto frequente nei testi di storia: <i>Hoc mihi curae est</i> («Questo mi sta a cuore»), <i>Hoc nobis usui est</i> («Questo ci è utile»). Dativo di fine e dativo di vantaggio vanno resi insieme con una sola espressione italiana.",
+      "spiegazioni_alternative": [
+        "Per chi? → dativo di vantaggio. Contro chi? → svantaggio. A che scopo? → dativo di fine.",
+        "Doppio dativo: auxilio sociis venit; hoc mihi curae est."
+      ],
+      "esempio_svolto": [
+        "Tradurre Pueris libros emit pater",
+        "pueris: dativo plurale, vantaggio. libros: oggetto. emit: perfetto di emo (emi), 3ª sing.",
+        "pater: nominativo, soggetto, dopo il verbo.",
+        "Traduzione: «Il padre comprò libri per i ragazzi.»"
+      ],
+      "prova": {
+        "domanda": "In «Caesar auxilio sociis venit» che funzione ha «auxilio»?",
+        "opzioni": [
+          "Ablativo di mezzo: con l'aiuto degli alleati",
+          "Dativo di fine: Cesare viene in aiuto",
+          "Ablativo di causa: a causa dell'aiuto",
+          "Genitivo: dell'aiuto"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "auxilio è dativo di fine (scopo) e sociis è dativo di vantaggio. L'ablativo di mezzo è possibile in teoria, ma lascerebbe sociis senza funzione."
+      },
+      "perche": "L'italiano rende il vantaggio con «per» e il fine con «a, per, in»: due funzioni diverse, che in latino sono spesso lo stesso caso. Per questo la traduzione richiede una scelta: chiediti «per chi?» (vantaggio) e «a che scopo?» (fine).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Privazione</b> e <b>abbondanza</b>: i verbi che indicano mancanza o ricchezza reggono l'<b>ablativo semplice</b>. <b>careo, carere</b> («mancare di»): <i>Pueri cibo carent</i>, «I ragazzi sono privi di cibo.» <b>abundo, abundare</b> («abbondare di»): <i>Terra frugibus abundat</i>, «La terra abbonda di frutti». Il <b>genitivo partitivo</b> indica l'insieme da cui si prende una parte e dipende da nomi, avverbi o pronomi che indicano quantità: <b>pars militum</b> («una parte dei soldati»), <b>nemo militum</b> («nessuno dei soldati»), <b>satis pecuniae</b> («abbastanza denaro»). Con i <b>numerali</b> e con i pronomi come <b>quidam</b> («un certo»), invece del genitivo si usa <b>ex / de + ablativo</b>: <b>unus ex militibus</b> («uno dei soldati»). Esempio: <b>Pars militum in castris mansit.</b> «Una parte dei soldati rimase nell'accampamento.» <i>pars</i> è soggetto, <i>militum</i> è il genitivo partitivo.",
+      "approfondimento": "Un'avvertenza sul numero: con <i>unus</i> e i numerali si preferisce <i>ex</i> + ablativo (<i>unus ex militibus</i>), ma nei testi poetici si trova anche il genitivo. Con <i>multi</i> il latino scrive più spesso <i>multi milites</i> («molti soldati») che <i>multi militum</i>: è una costruzione normale e non richiede il partitivo.",
+      "spiegazioni_alternative": [
+        "careo, abundo + ablativo (privazione, abbondanza).",
+        "pars, nemo, satis + genitivo partitivo. unus ex militibus: numerale + ex + ablativo."
+      ],
+      "esempio_svolto": [
+        "Tradurre Nemo militum timuit",
+        "nemo: soggetto. militum: genitivo partitivo («dei soldati»).",
+        "timuit: perfetto di timeo (timui), 3ª singolare.",
+        "Traduzione: «Nessuno dei soldati ebbe paura.»"
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Pueri cibo carent»?",
+        "opzioni": [
+          "I ragazzi non desiderano cibo",
+          "I ragazzi hanno molto cibo",
+          "I ragazzi sono privi di cibo",
+          "Il ragazzo è privo di cibo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "careo + ablativo = «mancare di»: «sono privi di cibo». Le altre rovesciano il senso o cambiano il numero."
+      },
+      "perche": "Il partitivo è il «di» italiano più semplice da riconoscere: «una parte di», «nessuno di». Il latino lo esprime con il genitivo, perché è un legame fra due nomi (come la specificazione) ma più preciso: il primo nome indica la quantità, il secondo l'insieme.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Apposizione</b>: un nome che spiega un altro nome e ha lo <b>stesso caso</b>. <i>Roma, urbs magna, ...</i>; <i>Cicero, consul Romanus, ...</i>. L'apposizione non completa il verbo: si può togliere e la frase regge. <b>Predicativo del soggetto</b>: un nome o un aggettivo che completa un verbo <b>passivo</b> di nomina, elezione, giudizio: <b>Caesar consul creatus est</b>, «Cesare fu eletto console» (con verbi come <i>creor, appellor, habeor</i>, «sono creato, chiamato, considerato»). <b>Predicativo dell'oggetto</b>: lo stesso, con il verbo attivo: <b>Cives Caesarem consulem creaverunt</b>, «I cittadini elessero Cesare console». Con il verbo <b>sum</b> non si parla di predicativo: l'aggettivo o il nome è la <b>parte nominale del predicato</b> (<i>Caesar consul est</i>, <i>urbs magna est</i>). Con altri verbi non di nomina, un aggettivo può essere predicativo del soggetto («tornarono lieti»): è la stessa funzione già vista nella lezione sugli aggettivi di 2ª classe.",
+      "approfondimento": "La stessa regola vale per l'italiano: «Eleggemmo Marco presidente» (predicativo dell'oggetto), «Marco, il presidente, parlò» (apposizione). In molti manuali di latino predicativo e apposizione sono trattati insieme: se il tuo manuale li chiama in modo diverso, controlla se il nome è necessario al verbo.",
+      "spiegazioni_alternative": [
+        "Apposizione = informazione aggiunta (si toglie). Predicativo = completa il verbo (non si toglie).",
+        "sum + nome/aggettivo = parte nominale del predicato, non predicativo."
+      ],
+      "esempio_svolto": [
+        "Classificare consul in tre frasi",
+        "<i>Caesar, consul Romanus, in Galliam venit.</i> consul = apposizione di Caesar.",
+        "<i>Caesar consul creatus est.</i> consul = predicativo del soggetto (con creatus est).",
+        "<i>Caesar consul est.</i> consul = parte nominale del predicato (con sum)."
+      ],
+      "prova": {
+        "domanda": "In «Cives Caesarem consulem creaverunt» che funzione ha «consulem»?",
+        "opzioni": [
+          "Predicativo del soggetto",
+          "Apposizione di cives",
+          "Parte nominale del predicato",
+          "Predicativo dell'oggetto"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "consulem concorda con l'oggetto Caesarem (accusativo) e completa creaverunt: predicativo dell'oggetto. Non c'è sum, quindi non è parte nominale."
+      },
+      "perche": "La differenza tra apposizione e predicativo è funzionale: l'apposizione dà un'informazione in più (si può togliere), il predicativo è necessario al verbo. In «Cesare fu eletto console» senza console la frase non dice quale carica: è predicativo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si traduce «Pueris libros emit pater»?",
+      "opzioni": [
+        "Il padre compra libri per i ragazzi",
+        "I ragazzi comprano libri per il padre",
+        "Il padre ha comprato i libri dei ragazzi",
+        "I libri del padre sono dei ragazzi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il padre compra libri per i ragazzi",
+      "spiegazione": "pueris è dativo di vantaggio, libros oggetto, pater soggetto. (Emit può anche essere perfetto: «comprò»; il significato resta.)"
+    },
+    {
+      "domanda": "Traduci «Pueri cibo carent».",
+      "opzioni": [
+        "I ragazzi desiderano il cibo",
+        "I ragazzi sono privi di cibo",
+        "I ragazzi hanno cibo",
+        "Il ragazzo è privo di cibo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "I ragazzi sono privi di cibo",
+      "spiegazione": "careo + ablativo = mancare di. L'ablativo cibo è privazione; carent è 3ª plurale."
+    },
+    {
+      "domanda": "Traduci «Nemo militum timuit».",
+      "opzioni": [
+        "Nessun soldato è temuto",
+        "Il soldato non teme nessuno",
+        "Nessuno dei soldati ebbe paura",
+        "I soldati non ebbero nulla"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Nessuno dei soldati ebbe paura",
+      "spiegazione": "nemo è soggetto, militum è genitivo partitivo, timuit è perfetto di timeo."
+    },
+    {
+      "domanda": "Come si traduce «Terra frugibus abundat»?",
+      "opzioni": [
+        "I frutti abbondano della terra",
+        "La terra è priva di frutti",
+        "La terra era abbondante di frutti",
+        "La terra abbonda di frutti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La terra abbonda di frutti",
+      "spiegazione": "abundo regge l'ablativo di abbondanza: frugibus è ablativo plurale (qui non dativo) e il verbo è presente. «Priva di» sarebbe careo."
+    },
+    {
+      "domanda": "In «Caesar auxilio sociis venit; pueris libros emit pater; hostibus insidias paravit», quante parole sono dativi? (Nel primo caso auxilio e sociis sono entrambi dativi.)",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Conta auxilio, sociis, pueris, hostibus.",
+      "spiegazione": "auxilio, sociis, pueris, hostibus: 4 dativi."
+    },
+    {
+      "domanda": "Nelle tre frasi «Cives Caesarem consulem creaverunt», «Caesar consul est», «Caesar, consul Romanus, venit», in quante «consul» ha la funzione di predicativo?",
+      "risposta_numerica": 1,
+      "tolleranza": 0,
+      "suggerimento": "Con sum non si parla di predicativo; con l'apposizione il nome si può togliere.",
+      "spiegazione": "Solo nella prima (predicativo dell'oggetto). Nella seconda è parte nominale del predicato (con sum), nella terza è apposizione."
+    }
+  ]
+}

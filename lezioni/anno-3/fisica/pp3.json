@@ -1,0 +1,131 @@
+{
+  "id": "pp3",
+  "titolo": "Cicli e rendimento",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un motore deve funzionare ciclicamente: riportare il gas allo stato iniziale, ripetutamente, trasformando in lavoro parte del calore. Quanto ne può trasformare?",
+    "goals": [
+      "Descrivere un ciclo termodinamico",
+      "Calcolare lavoro netto come area del ciclo",
+      "Definire il rendimento",
+      "Applicare il primo principio al ciclo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un <b>ciclo</b> il gas torna allo stato iniziale: <b>ΔU = 0</b>, quindi <b>Q_netto = L_netto</b>. Nel piano p–V il lavoro netto è l'<b>area racchiusa</b> dal ciclo: percorso orario → L &gt; 0 (motore); antiorario → L &lt; 0 (frigorifero). Una <b>macchina termica</b> assorbe calore Q_c da una sorgente calda, cede Q_f a una fredda e produce lavoro L = Q_c − Q_f.",
+      "spiegazioni_alternative": [
+        "Ciclo = anello chiuso sul piano p–V. L'area dentro è il lavoro che esce a ogni giro."
+      ],
+      "esempio_svolto": [
+        "In un ciclo un gas assorbe 1000 J e cede 700 J",
+        "L = 1000 − 700 = <b>300 J</b>"
+      ],
+      "prova": {
+        "domanda": "In un ciclo, la variazione di energia interna è…",
+        "opzioni": [
+          "0",
+          "Q",
+          "L",
+          "positiva"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stato iniziale = finale."
+      },
+      "perche": "Non si può trasformare tutto il calore in lavoro in modo ciclico: serve sempre una sorgente fredda dove scaricare calore (secondo principio). Per questo le centrali hanno torri di raffreddamento."
+    },
+    {
+      "testo": "<b>Rendimento</b> di una macchina termica: <b>η = L/Q_c = 1 − Q_f/Q_c</b>, sempre &lt; 1 (cioè &lt; 100%). Un motore a benzina ha η ≈ 25–30%, un diesel 35–45%, una centrale a ciclo combinato 55–60%. Il resto del calore va disperso. Un <b>frigorifero</b> ha invece un'efficienza (COP) = Q_f/L, che può essere &gt; 1: sposta più calore di quanto lavoro consumi.",
+      "spiegazioni_alternative": [
+        "Dei 100 J di benzina che bruci, ne escono ~30 come lavoro e ~70 come calore dal radiatore e dallo scarico."
+      ],
+      "esempio_svolto": [
+        "Motore: assorbe 2000 J, produce 500 J",
+        "η = 500/2000 = <b>25%</b>",
+        "Calore ceduto: 1500 J."
+      ],
+      "prova": {
+        "domanda": "Il rendimento di una macchina termica è sempre…",
+        "opzioni": [
+          "minore di 1",
+          "uguale a 1",
+          "maggiore di 1",
+          "negativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Q_f > 0."
+      },
+      "perche": "Ogni ciclo deve scaricare calore: Q_f &gt; 0, quindi η &lt; 1 strettamente. Il rendimento dice quanto di ciò che \"pago\" (combustibile) diventa utile (lavoro)."
+    },
+    {
+      "testo": "<b>Il ciclo di un motore</b>. Il ciclo Otto (motore a benzina) è composto da 2 adiabatiche e 2 isocore; il ciclo Diesel ha un'isobara al posto di un'isocora. Il rendimento teorico dipende dal rapporto di compressione: per Otto η = 1 − 1/r^(γ−1). Con r = 8 e γ = 1,4, η ≈ 56% (ideale): quello reale è la metà, per attriti e perdite di calore.",
+      "spiegazioni_alternative": [
+        "Il rendimento reale è sempre molto inferiore a quello del ciclo ideale."
+      ],
+      "esempio_svolto": [
+        "Otto con r = 9, γ = 1,4",
+        "η = 1 − 1/9^0,4 = 1 − 0,415 = <b>58,5%</b> (ideale)"
+      ],
+      "prova": {
+        "domanda": "Aumentando il rapporto di compressione, il rendimento ideale…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta uguale",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "η = 1 − r^(1−γ)."
+      },
+      "perche": "Comprimere di più alza la temperatura di combustione e quindi il rendimento, ma oltre un limite il carburante si autoaccende (detonazione). Per questo si usa benzina a numero di ottano alto nei motori sportivi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Assorbe 800 J e cede 600 J: lavoro (J)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "Qc − Qf.",
+      "spiegazione": "200."
+    },
+    {
+      "domanda": "η con L = 300 J e Q_c = 1200 J (%)",
+      "risposta_numerica": 25,
+      "tolleranza": 0.5,
+      "suggerimento": "L/Qc.",
+      "spiegazione": "25."
+    },
+    {
+      "domanda": "Un ciclo percorso in senso orario nel piano p–V ha lavoro…",
+      "opzioni": [
+        "positivo",
+        "negativo",
+        "nullo",
+        "pari a Q_f"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "positivo",
+      "spiegazione": "Motore."
+    },
+    {
+      "domanda": "Rendimento di 100%?",
+      "opzioni": [
+        "impossibile",
+        "possibile con ottimi materiali",
+        "ottenibile a 0 K",
+        "già raggiunto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "impossibile",
+      "spiegazione": "Q_f > 0."
+    },
+    {
+      "domanda": "η = 1 − Q_f/Q_c: se Q_f = 0,6 Q_c, η (%)",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "1 − 0,6.",
+      "spiegazione": "40."
+    }
+  ]
+}

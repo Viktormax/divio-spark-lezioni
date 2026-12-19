@@ -1,0 +1,605 @@
+{
+  "id": "Z4m06",
+  "titolo": "Grafici derivati e modelli periodici",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "A Cagliari a giugno il sole sta sopra l'orizzonte quasi 15 ore, a dicembre meno di 9 ore e mezzo. In mezzo il numero di ore di luce sale e scende come un'onda. Con quattro dati si scrive la formula che lo prevede per ogni giorno dell'anno.",
+    "goals": [
+      "Disegnare |f(x)|, f(|x|) e [f(x)]²",
+      "Scrivere a sin x + b cos x come R sin(x + φ)",
+      "Costruire y = A sin(bx + c) + d da dati reali",
+      "Leggere periodo, ampiezza e sfasamento da una tabella"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due trasformazioni semplici. <b>y = |f(x)|</b>: dove f è negativa, il grafico si <b>ribalta</b> sopra l'asse x; il resto non cambia. <b>y = f(|x|)</b>: si tiene la parte con x ≥ 0 e la si <b>copia specchiata</b> a sinistra, così il grafico è simmetrico rispetto all'asse y. Guarda il seno e immagina le due operazioni.",
+      "esempio_svolto": [
+        "Descrivere y = |sin x| e y = sin|x|",
+        "|sin x|: le arcate sotto l'asse si ribaltano in alto. I valori stanno tra 0 e 1 e il periodo diventa π.",
+        "sin|x|: per x ≥ 0 coincide con sin x. Per x negativo vale sin(−x) = −sin x: è lo specchio.",
+        "|sin x| è periodica, sin|x| è pari ma non periodica."
+      ],
+      "prova": {
+        "domanda": "Qual è il periodo di y = |sin x|?",
+        "opzioni": [
+          "2π",
+          "π",
+          "π/2",
+          "1"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Ribaltando le arcate negative, la forma tra 0 e π si ripete subito: periodo π."
+      },
+      "perche": "Il valore assoluto agisce sui valori di y, f(|x|) agisce sui valori di x. Il primo ribalta in verticale, il secondo specchia in orizzontale.",
+      "interattivo": true
+    },
+    {
+      "testo": "Elevare al quadrato rende tutto non negativo, come il valore assoluto. Per il seno la duplicazione dà una sorpresa: <b>sin²x = (1 − cos 2x)/2</b> e <b>cos²x = (1 + cos 2x)/2</b>. Sono sinusoidi attorno alla retta y = 1/2, con ampiezza 1/2 e periodo π. Nel grafico leggi y = 0,5 cos(2x) + 0,5: è proprio cos²x.",
+      "esempio_svolto": [
+        "Descrivere y = sin²x",
+        "sin²x = (1 − cos 2x)/2 = −(1/2)cos 2x + 1/2.",
+        "Ampiezza 1/2, retta centrale y = 1/2, periodo 2π/2 = π.",
+        "Valori da 1/2 − 1/2 = 0 a 1/2 + 1/2 = <b>1</b>: il grafico non scende mai sotto l'asse x."
+      ],
+      "prova": {
+        "domanda": "Tra quali valori oscilla y = cos²x?",
+        "opzioni": [
+          "−1 e 1",
+          "−1/2 e 1/2",
+          "0 e 1",
+          "0 e 2"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "cos²x = (1 + cos 2x)/2 va da (1 − 1)/2 = 0 a (1 + 1)/2 = 1."
+      },
+      "perche": "sin²x ha periodo π perché sin(x + π) = −sin x e il segno sparisce al quadrato.",
+      "interattivo": true
+    },
+    {
+      "testo": "Sommare un seno e un coseno della stessa x dà ancora una sinusoide: <b>a sin x + b cos x = R sin(x + φ)</b>, con <b>R = √(a² + b²)</b>, cos φ = a/R e sin φ = b/R. R è la nuova ampiezza, φ lo sfasamento. Lo hai usato per risolvere equazioni; qui serve per disegnare e trovare massimi e minimi. Nel grafico y = 2 sin(x + π/4) è √2 sin x + √2 cos x: R = √(2 + 2) = 2.",
+      "spiegazioni_alternative": [
+        "Se a è negativo, φ non è arctan(b/a): guarda i segni di cos φ e sin φ. Per −sin x + cos x: R = √2, cos φ = −√2/2, sin φ = √2/2, quindi φ = 3π/4."
+      ],
+      "esempio_svolto": [
+        "Scrivere 3 sin x + 4 cos x come R sin(x + φ) e trovarne il massimo",
+        "R = √(9 + 16) = 5.",
+        "cos φ = 3/5 e sin φ = 4/5: φ = arctan(4/3) ≈ 0,927 rad ≈ 53,1°.",
+        "3 sin x + 4 cos x = <b>5 sin(x + 0,927)</b>.",
+        "Il massimo è 5, raggiunto per x + φ = π/2: x ≈ 1,571 − 0,927 = 0,644 rad.",
+        "Controllo in x = 0: 4 e 5 sin(0,927) = 5 · 0,8 = 4 ✓."
+      ],
+      "prova": {
+        "domanda": "Qual è il massimo di y = 3 sin x + 4 cos x?",
+        "opzioni": [
+          "7",
+          "12",
+          "1",
+          "5"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "R = √(9 + 16) = 5: il massimo è R, non a + b."
+      },
+      "perche": "La somma di due onde con la stessa frequenza è un'onda con la stessa frequenza. Cambiano ampiezza e fase, non il periodo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per costruire y = A sin(bx + c) + d da dati reali servono quattro dati: <b>massimo, minimo, periodo e un istante del massimo</b>. Da qui: A = (max − min)/2, d = (max + min)/2, b = 2π/periodo. Per la fase scrivi y = A sin(b(t − t₀)) + d, dove t₀ è l'istante in cui l'onda attraversa il valore medio salendo: un quarto di periodo prima del massimo.",
+      "esempio_svolto": [
+        "Ore di luce a Cagliari (circa 39° N): massimo 14,9 h il giorno 172 (21 giugno), minimo 9,4 h il giorno 355 (21 dicembre). Trovare il modello.",
+        "A = (14,9 − 9,4)/2 = 2,75 h.",
+        "d = (14,9 + 9,4)/2 = 12,15 h.",
+        "Periodo 365 giorni: b = 2π/365 ≈ 0,0172 rad/giorno.",
+        "Il massimo cade al giorno 172: t₀ = 172 − 365/4 ≈ 81.",
+        "<b>L(t) = 2,75 sin(0,0172 (t − 81)) + 12,15</b>.",
+        "Controllo: L(172) ≈ 14,9 h ✓. L(265) ≈ 12,1 h, vicino all'equinozio d'autunno ✓."
+      ],
+      "prova": {
+        "domanda": "Una stanza oscilla tra 18 °C e 26 °C. Quanto valgono A e d?",
+        "opzioni": [
+          "A = 8, d = 22",
+          "A = 4, d = 8",
+          "A = 4, d = 22",
+          "A = 22, d = 4"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "A = (26 − 18)/2 = 4 e d = (26 + 18)/2 = 22."
+      },
+      "perche": "I dati vengono dalla formula astronomica dell'alba e del tramonto; il modello sinusoidale li approssima con un errore di pochi minuti."
+    },
+    {
+      "testo": "Da una tabella di valori si leggono i parametri in quattro mosse: massimo e minimo danno A e d; due massimi consecutivi (o massimo e minimo, che distano mezzo periodo) danno il periodo, quindi b = 2π/T; un massimo dà la fase, perché lì b·x + c = π/2. Controlla sempre con un punto della tabella. Nel grafico imposta A = 3 e d = 2: l'onda va da −1 a 5.",
+      "esempio_svolto": [
+        "Tabella: x = 0, 1, …, 12; y = −0,6; 0,5; 2,0; 3,5; 4,6; 5,0; 4,6; 3,5; 2,0; 0,5; −0,6; −1,0; −0,6. Trovare il modello.",
+        "Massimo 5,0 e minimo −1,0: A = (5 + 1)/2 = 3 e d = (5 − 1)/2 = 2.",
+        "Dal massimo (x = 5) al minimo (x = 11) passano 6 unità: mezzo periodo. T = 12, b = 2π/12 = π/6.",
+        "Massimo in x = 5: (π/6) · 5 + c = π/2, quindi c = π/2 − 5π/6 = −π/3.",
+        "<b>y = 3 sin(πx/6 − π/3) + 2</b>.",
+        "Controllo in x = 2: 3 sin 0 + 2 = 2 ✓ (in tabella y(2) = 2,0)."
+      ],
+      "prova": {
+        "domanda": "In una tabella due massimi consecutivi sono in t = 3 e t = 15. Quanto vale b?",
+        "opzioni": [
+          "π/12",
+          "π/6",
+          "2π/15",
+          "6π"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il periodo è 15 − 3 = 12, quindi b = 2π/12 = π/6."
+      },
+      "perche": "Ampiezza e valore medio vengono da massimo e minimo; periodo e fase dai punti dove la tabella tocca il massimo. Quattro dati, quattro parametri.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il periodo di y = |cos x|?",
+      "opzioni": [
+        "2π",
+        "π/2",
+        "4π",
+        "π"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "π",
+      "spiegazione": "Il valore assoluto ribalta le arcate negative: la forma si ripete ogni π."
+    },
+    {
+      "domanda": "La funzione y = f(|x|) è sempre…",
+      "opzioni": [
+        "pari: simmetrica rispetto all'asse y",
+        "dispari: simmetrica rispetto all'origine",
+        "periodica, con lo stesso periodo di f",
+        "non negativa, come il valore assoluto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pari: simmetrica rispetto all'asse y",
+      "spiegazione": "f(|−x|) = f(|x|): il grafico è simmetrico rispetto all'asse y. La non negatività riguarda |f(x)|."
+    },
+    {
+      "domanda": "Quanto vale R in sin x − cos x = R sin(x + φ)? Due decimali.",
+      "risposta_numerica": 1.41,
+      "tolleranza": 0.01,
+      "suggerimento": "R = √(a² + b²), con a = 1 e b = −1.",
+      "spiegazione": "R = √(1 + 1) = √2 ≈ 1,41."
+    },
+    {
+      "domanda": "−sin x + cos x = √2 sin(x + φ), con φ tra 0 e 2π. Quanto vale φ?",
+      "opzioni": [
+        "π/4",
+        "5π/4",
+        "3π/4",
+        "7π/4"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "3π/4",
+      "spiegazione": "cos φ = −1/√2 e sin φ = 1/√2: secondo quadrante, φ = 3π/4."
+    },
+    {
+      "domanda": "Dalla tabella di un fenomeno periodico i massimi sono in t = 3 e t = 15. Quanto vale b? Due decimali.",
+      "risposta_numerica": 0.52,
+      "tolleranza": 0.01,
+      "suggerimento": "b = 2π/periodo.",
+      "spiegazione": "T = 12 e b = 2π/12 = π/6 ≈ 0,52."
+    },
+    {
+      "domanda": "Marco ha una tabella con massimo 9 e minimo 1 e scrive y = 9 sin(bx + c) + 1. Dov'è l'errore?",
+      "opzioni": [
+        "Deve essere A = 9 e d = 5, perché 9 è il massimo",
+        "Deve essere A = 4 e d = 5, da metà differenza e media",
+        "Deve essere A = 5 e d = 4, scambiando i due valori",
+        "Va bene così: A è il massimo e d il minimo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Deve essere A = 4 e d = 5, da metà differenza e media",
+      "spiegazione": "A = (9 − 1)/2 = 4 e d = (9 + 1)/2 = 5. Così l'onda va da 1 a 9."
+    },
+    {
+      "domanda": "y = sin²x ha lo stesso grafico di…",
+      "opzioni": [
+        "(1 + cos 2x)/2",
+        "cos 2x/2",
+        "1 − cos 2x",
+        "(1 − cos 2x)/2"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "(1 − cos 2x)/2",
+      "spiegazione": "Dalla duplicazione cos 2x = 1 − 2sin²x si ricava sin²x = (1 − cos 2x)/2."
+    },
+    {
+      "domanda": "Per y = 3 sin(πx/6 − π/3) + 2, in quale x ≥ 0 si trova il primo massimo?",
+      "opzioni": [
+        "x = 5",
+        "x = 3",
+        "x = 2",
+        "x = 6"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = 5",
+      "spiegazione": "πx/6 − π/3 = π/2 dà x = 5. In x = 2 l'argomento vale 0: l'onda attraversa il valore medio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m1-06-b",
+      "type": "espressione",
+      "lez": "Z4m06",
+      "liv": "base",
+      "titolo": "Un solo seno",
+      "q": "Scrivi √2 sin x + √2 cos x come R sin(x + φ). Una riga per passaggio.",
+      "start": "sqrt(2)*sin(x)+sqrt(2)*cos(x)",
+      "forma": [
+        "ris"
+      ],
+      "ris": "2*sin(x+pi/4)",
+      "min": 2,
+      "hint": [
+        "R = √(a² + b²) con a = b = √2.",
+        "Raccogli R: restano cos φ = √2/2 e sin φ = √2/2.",
+        "φ = π/4."
+      ],
+      "svolto": [
+        {
+          "e": "2*(sqrt(2)/2*sin(x)+sqrt(2)/2*cos(x))",
+          "c": "R = √(2 + 2) = 2, lo raccolgo"
+        },
+        {
+          "e": "2*(sin(x)*cos(pi/4)+cos(x)*sin(pi/4))",
+          "c": "√2/2 = cos 45° = sin 45°"
+        },
+        {
+          "e": "2*sin(x+pi/4)",
+          "c": "formula di addizione"
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-06-m",
+      "type": "aperta",
+      "lez": "Z4m06",
+      "liv": "medio",
+      "titolo": "Il periodo di sin²x",
+      "q": "Il grafico di y = sin²x si ripete ogni π e non ogni 2π. Spiega perché usando la duplicazione e dì tra quali valori oscilla.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Come si scrive sin²x con cos 2x?",
+        "Quanto valgono minimo e massimo?"
+      ],
+      "modello": "Dalla duplicazione cos 2x = 1 − 2 sin²x si ricava sin²x = (1 − cos 2x)/2. Il coseno di 2x ha periodo π, quindi anche sin²x si ripete ogni π. Il valore minimo è 0 e il massimo è 1: il grafico oscilla attorno alla retta y = 1/2 con ampiezza 1/2.",
+      "concetti": [
+        {
+          "k": "dup",
+          "nome": "Formula di duplicazione",
+          "sin": [
+            "duplicazione",
+            "cos 2x",
+            "cos(2x)",
+            "1 − cos",
+            "(1-cos"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "per",
+          "nome": "cos 2x ha periodo π",
+          "sin": [
+            "periodo π",
+            "periodo di π",
+            "ogni π",
+            "periodo pi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "val",
+          "nome": "Valori tra 0 e 1",
+          "sin": [
+            "tra 0 e 1",
+            "da 0 a 1",
+            "minimo 0",
+            "massimo 1",
+            "0 e 1"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cen",
+          "nome": "Retta centrale y = 1/2, ampiezza 1/2",
+          "sin": [
+            "1/2",
+            "0,5",
+            "metà"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-06-v",
+      "type": "problema",
+      "lez": "Z4m06",
+      "liv": "verifica",
+      "titolo": "Modello delle ore di luce",
+      "min": 10,
+      "q": "A Cagliari le ore di luce valgono al massimo 14,9 h il giorno 172 e al minimo 9,4 h il giorno 355. Il periodo è di 365 giorni. Costruisci L(t) = A sin(b(t − t₀)) + d.",
+      "dati": [
+        "massimo 14,9 h (giorno 172)",
+        "minimo 9,4 h (giorno 355)",
+        "periodo 365 giorni"
+      ],
+      "parti": [
+        {
+          "q": "Calcola l’ampiezza A.",
+          "sol": {
+            "v": 2.75,
+            "u": "h",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "A = (max − min)/2."
+          ],
+          "errs": [
+            {
+              "v": 5.5,
+              "msg": "5,5 è la differenza tra massimo e minimo: l’ampiezza è la metà."
+            }
+          ],
+          "svolto": [
+            "A = (14,9 − 9,4)/2 = 2,75 h."
+          ]
+        },
+        {
+          "q": "Calcola il valore medio d.",
+          "sol": {
+            "v": 12.15,
+            "u": "h",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "d = (max + min)/2."
+          ],
+          "svolto": [
+            "d = (14,9 + 9,4)/2 = 12,15 h."
+          ]
+        },
+        {
+          "q": "Calcola b, in rad/giorno.",
+          "sol": {
+            "v": 0.0172,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "b = 2π/periodo."
+          ],
+          "errs": [
+            {
+              "v": 365,
+              "msg": "Il periodo è 365: b = 2π/365."
+            }
+          ],
+          "svolto": [
+            "b = 2π/365 ≈ 0,0172 rad/giorno."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi L(t) con t₀ = 81, usando pi e decimali con il punto.",
+          "sol": {
+            "f": "2.75*sin(2*pi/365*(t-81))+12.15"
+          },
+          "hint": [
+            "Metti insieme A, b, t₀ e d."
+          ],
+          "svolto": [
+            "L(t) = 2,75 sin(2π(t − 81)/365) + 12,15."
+          ]
+        },
+        {
+          "q": "Quante ore di luce prevede il modello al giorno 265?",
+          "sol": {
+            "v": 12.08,
+            "u": "h",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "t − 81 = 184."
+          ],
+          "svolto": [
+            "L(265) = 2,75 sin(2π · 184/365) + 12,15 ≈ 12,08 h."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-gf-x1",
+      "type": "problema",
+      "lez": "Z4m06",
+      "liv": "verifica",
+      "titolo": "Esame del modulo: la marea",
+      "min": 12,
+      "q": "In un porto il livello dell’acqua (dati d’esempio) ha minimo 0,4 m alle 3,0 e massimo 2,4 m alle 9,2 (ore decimali). Si ripete ogni 12,4 h. Modello: h(t) = A sin(b(t − t₀)) + d.",
+      "dati": [
+        "minimo 0,4 m a t = 3,0 h",
+        "massimo 2,4 m a t = 9,2 h",
+        "periodo 12,4 h"
+      ],
+      "parti": [
+        {
+          "q": "Ampiezza A.",
+          "sol": {
+            "v": 1,
+            "u": "m",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "(max − min)/2"
+          ],
+          "svolto": [
+            "(2,4 − 0,4)/2 = 1,0 m."
+          ]
+        },
+        {
+          "q": "Livello medio d.",
+          "sol": {
+            "v": 1.4,
+            "u": "m",
+            "tolRel": 0.005
+          },
+          "svolto": [
+            "(2,4 + 0,4)/2 = 1,4 m."
+          ]
+        },
+        {
+          "q": "Il periodo da min a max è mezzo periodo. Verifica: quanto vale 2 · (9,2 − 3,0), in ore?",
+          "sol": {
+            "v": 12.4,
+            "u": "h",
+            "tolRel": 0.003
+          },
+          "svolto": [
+            "2 · 6,2 = 12,4 h."
+          ]
+        },
+        {
+          "q": "Calcola b, in rad/h, tre decimali.",
+          "sol": {
+            "v": 0.5067,
+            "tolRel": 0.005
+          },
+          "hint": [
+            "b = 2π/12,4"
+          ],
+          "svolto": [
+            "b = 2π/12,4 ≈ 0,507 rad/h."
+          ]
+        },
+        {
+          "q": "Il massimo cade a t = 9,2 h, un quarto di periodo dopo t₀. Quanto vale t₀, in ore?",
+          "sol": {
+            "v": 6.1,
+            "u": "h",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Un quarto di periodo = 3,1 h."
+          ],
+          "svolto": [
+            "t₀ = 9,2 − 3,1 = 6,1 h."
+          ]
+        },
+        {
+          "q": "Livello previsto a t = 8,0 h, in metri, due decimali.",
+          "sol": {
+            "v": 2.22,
+            "u": "m",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "h = 1,4 + sin(0,5067 · 1,9)."
+          ],
+          "svolto": [
+            "1,4 + sin(0,9627) = 1,4 + 0,8206 ≈ 2,22 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-gf-x2",
+      "type": "problema",
+      "lez": "Z4m06",
+      "liv": "verifica",
+      "titolo": "Esame del modulo: grafici derivati e angolo aggiunto",
+      "min": 12,
+      "q": "Considera y = 3 sin x + 4 cos x.",
+      "parti": [
+        {
+          "q": "Calcola R in 3 sin x + 4 cos x = R sin(x + φ).",
+          "sol": {
+            "v": 5,
+            "tol": 0.01
+          },
+          "errs": [
+            {
+              "v": 7,
+              "msg": "R non è a + b: R = √(a² + b²)."
+            }
+          ],
+          "svolto": [
+            "R = √(9 + 16) = 5."
+          ]
+        },
+        {
+          "q": "Calcola φ, in radianti, tre decimali.",
+          "sol": {
+            "v": 0.9273,
+            "u": "rad",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "cos φ = 3/5 e sin φ = 4/5."
+          ],
+          "errs": [
+            {
+              "v": 0.6435,
+              "msg": "0,644 è l’angolo con tangente 3/4: qui tan φ = b/a = 4/3."
+            }
+          ],
+          "svolto": [
+            "φ = arctan(4/3) ≈ 0,927."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi y come R sin(x + φ) con φ espresso con arctan.",
+          "sol": {
+            "f": "5*sin(x+atan(4/3))"
+          },
+          "svolto": [
+            "y = 5 sin(x + arctan(4/3))."
+          ]
+        },
+        {
+          "q": "Valore minimo di y.",
+          "sol": {
+            "v": -5,
+            "tol": 0.01
+          },
+          "svolto": [
+            "Il minimo è −R = −5."
+          ]
+        },
+        {
+          "q": "Primo x > 0 in cui y è massimo, in radianti, tre decimali.",
+          "sol": {
+            "v": 0.6435,
+            "tolRel": 0.003
+          },
+          "hint": [
+            "x + φ = π/2."
+          ],
+          "svolto": [
+            "x = π/2 − 0,9273 ≈ 0,644."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il grafico di y = sin|x| è…",
+          "o": [
+            "simmetrico rispetto all’asse y",
+            "simmetrico rispetto all’origine",
+            "periodico di periodo 2π"
+          ],
+          "a": 0,
+          "svolto": [
+            "f(|x|) è sempre pari."
+          ]
+        }
+      ]
+    }
+  ]
+}

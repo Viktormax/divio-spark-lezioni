@@ -1,0 +1,124 @@
+{
+  "id": "cg4",
+  "titolo": "Rette notevoli e punti notevoli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "In ogni triangolo ci sono quattro punti speciali: baricentro, incentro, circocentro, ortocentro. Si ottengono incrociando bisettrici, mediane, assi e altezze. Qui impari a riconoscerli e a ricordare cosa è cosa.",
+    "goals": [
+      "Distinguere mediana, bisettrice, altezza, asse",
+      "Associare ogni retta al suo punto notevole",
+      "Usare le proprietà dell'asse e della bisettrice"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un triangolo: la <b>mediana</b> va da un vertice al punto medio del lato opposto. La <b>bisettrice</b> divide a metà un angolo. L'<b>altezza</b> va da un vertice perpendicolarmente al lato opposto. L'<b>asse</b> di un lato è la perpendicolare passante per il suo punto medio.",
+      "spiegazioni_alternative": [
+        "Mediana: dal vertice al punto medio del lato opposto. Bisettrice: divide a metà l'angolo. Altezza: dal vertice perpendicolare al lato opposto. Asse: perpendicolare al lato nel suo punto medio. Ognuna è una linea speciale con una proprietà ben precisa."
+      ],
+      "prova": {
+        "domanda": "Quale retta unisce un vertice con il punto medio del lato opposto?",
+        "opzioni": [
+          "La mediana",
+          "L'altezza",
+          "La bisettrice",
+          "L'asse"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per definizione."
+      },
+      "perche": "Sono quattro tipi di rette con compiti diversi. Un modo per ricordarle: mediana = punto medio, bisettrice = angolo, altezza = perpendicolare, asse = perpendicolare nel punto medio."
+    },
+    {
+      "testo": "Le tre rette dello stesso tipo si incontrano in un punto: le <b>mediane</b> nel <b>baricentro</b> (centro di gravità), le <b>bisettrici</b> nell'<b>incentro</b> (centro della circonferenza inscritta), gli <b>assi</b> nel <b>circocentro</b> (centro della circonferenza circoscritta), le <b>altezze</b> nell'<b>ortocentro</b>.",
+      "spiegazioni_alternative": [
+        "Il baricentro divide ciascuna mediana in due parti, quella dal vertice è il doppio dell'altra."
+      ],
+      "prova": {
+        "domanda": "Il centro della circonferenza circoscritta è l'incontro di…",
+        "opzioni": [
+          "gli assi dei lati",
+          "le bisettrici",
+          "le mediane",
+          "le altezze"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Equidistante dai tre vertici."
+      },
+      "perche": "Ogni punto ha una proprietà: la bisettrice è l'insieme dei punti equidistanti dai due lati dell'angolo, quindi l'incentro è equidistante da tutti e tre i lati. L'asse è il luogo dei punti equidistanti da due punti, quindi il circocentro è equidistante dai tre vertici."
+    },
+    {
+      "testo": "In un triangolo <b>equilatero</b> le quattro rette (mediana, bisettrice, altezza, asse) coincidono, quindi <b>i quattro punti coincidono</b>. Nel triangolo <b>rettangolo</b> il circocentro è il punto medio dell'ipotenusa.",
+      "spiegazioni_alternative": [
+        "Nel triangolo equilatero tutte le linee speciali coincidono. Nel triangolo rettangolo il circocentro è il punto medio dell'ipotenusa: per questo la mediana relativa all'ipotenusa è metà dell'ipotenusa."
+      ],
+      "esempio_svolto": [
+        "Triangolo rettangolo con cateti 6 e 8",
+        "Ipotenusa = 10.",
+        "Il circocentro è il punto medio dell'ipotenusa: raggio circoscritto <b>5</b>."
+      ],
+      "prova": {
+        "domanda": "Triangolo rettangolo con ipotenusa 13. Il raggio della circonferenza circoscritta è…",
+        "opzioni": [
+          "6,5",
+          "13",
+          "3,25",
+          "26"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Metà ipotenusa."
+      },
+      "perche": "Nel triangolo rettangolo, la circonferenza circoscritta ha per diametro l'ipotenusa (l'angolo retto alla circonferenza insiste su una semicirconferenza)."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Le tre mediane si incontrano nel…",
+      "opzioni": [
+        "baricentro",
+        "incentro",
+        "circocentro",
+        "ortocentro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "baricentro",
+      "spiegazione": "Centro di gravità."
+    },
+    {
+      "domanda": "Il centro della circonferenza inscritta è…",
+      "opzioni": [
+        "l'incentro",
+        "il baricentro",
+        "il circocentro",
+        "l'ortocentro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'incentro",
+      "spiegazione": "Incontro delle bisettrici."
+    },
+    {
+      "domanda": "Triangolo rettangolo con ipotenusa 10: raggio circoscritto?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "Metà.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Nel triangolo equilatero i quattro punti…",
+      "opzioni": [
+        "coincidono",
+        "sono distinti",
+        "sono tre",
+        "sono sulla base"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "coincidono",
+      "spiegazione": "Tutte le rette notevoli coincidono."
+    }
+  ]
+}

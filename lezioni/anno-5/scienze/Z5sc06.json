@@ -1,0 +1,335 @@
+{
+  "id": "Z5sc06",
+  "titolo": "Tagliare e incollare il DNA: enzimi di restrizione, plasmidi, clonaggio",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 1973 due gruppi californiani inseriscono un gene in un plasmide e lo fanno copiare da un batterio. Due anni dopo, a Asilomar, i ricercatori stessi si riuniscono e chiedono regole prima di continuare. Le biotecnologie moderne nascono con un esperimento e con una discussione sui rischi.",
+    "goals": [
+      "Spiegare come gli enzimi di restrizione riconoscono e tagliano il DNA",
+      "Calcolare quanti siti e quanti frammenti ci si aspetta",
+      "Descrivere i passaggi del clonaggio in un plasmide",
+      "Spiegare perché per le proteine umane si usa il cDNA"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo.</b> Il DNA è un polimero di nucleotidi (A, T, G, C), con due filamenti antiparalleli complementari (A-T, G-C); i geni si trascrivono in mRNA che si traduce in proteine (3° e 4° anno). Le <b>endonucleasi di restrizione</b> sono enzimi dei batteri che tagliano il DNA dei virus (batteriofagi) in punti precisi. Riconoscono sequenze brevi, di solito <b>palindrome</b> (si leggono uguali sui due filamenti, nel senso 5'→3'): <b>EcoRI</b> riconosce <b>GAATTC</b> e taglia fra G e A, lasciando estremità sporgenti «coesive» (AATT). Arber, Nathans e Smith ricevono il Nobel per la Medicina nel 1978. Quanti siti ci si aspetta? Una sequenza di 6 basi ha probabilità (1/4)⁶ = <b>1/4096</b> di comparire in una posizione data. In un genoma casuale di 4,6 milioni di basi (circa quanto <i>E. coli</i>): 4,6·10⁶/4096 ≈ <b>1123 siti</b>.",
+      "spiegazioni_alternative": [
+        "Sito di 6 basi: probabilità 1/4096. Sito di 4 basi: 1/256.",
+        "Lineare con n siti: n + 1 frammenti. Circolare: n frammenti."
+      ],
+      "esempio_svolto": [
+        "λ tagliato con EcoRI: 6 frammenti (21 226, 7421, 5804, 5643, 4878, 3530 bp), somma 48 502.",
+        "Genoma di 3,1·10⁹ basi, sito di 6 basi: circa 757 000 siti attesi."
+      ],
+      "prova": {
+        "domanda": "Un plasmide circolare ha 3 siti EcoRI. Quanti frammenti produce il taglio completo?",
+        "opzioni": [
+          "3 frammenti",
+          "2 frammenti",
+          "4 frammenti",
+          "6 frammenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "In un cerchio il numero di frammenti è uguale al numero di tagli."
+      },
+      "perche": "Il DNA reale non è casuale. Il fago lambda (48 502 paia di basi) avrebbe 11,8 siti EcoRI attesi, ne ha solo 5: i fagi hanno evoluto sequenze in cui evitano i siti dei loro batteri ospiti."
+    },
+    {
+      "testo": "<b>Il clonaggio, passo per passo.</b> Un <b>vettore</b> è una molecola di DNA capace di replicarsi in una cellula e di portare un inserto. Il più usato è il <b>plasmide</b>: piccolo anello di DNA batterico, indipendente dal cromosoma, con un'origine di replicazione, un gene di resistenza a un antibiotico e un sito di clonaggio multiplo. Passi: (1) si taglia il plasmide e il DNA con il gene da clonare con lo <b>stesso enzima</b>, così le estremità coesive sono compatibili; (2) la <b>DNA ligasi</b> incolla l'inserto nel plasmide (legame fosfodiesterico); (3) si introducono i plasmidi nei batteri (<b>trasformazione</b>: shock termico a 42 °C o elettroporazione); (4) si seleziona con l'antibiotico: crescono solo i batteri che hanno preso un plasmide; (5) si controlla chi ha l'inserto (<b>screening</b>, per esempio con il test blu/bianco su gel con X-gal).",
+      "spiegazioni_alternative": [
+        "Taglio, ligazione, trasformazione, selezione, screening.",
+        "Antibiotico: selezione di chi ha il plasmide, non di chi ha l'inserto."
+      ],
+      "esempio_svolto": [
+        "Plasmide pUC19: 2686 bp; con un inserto di 1500 bp: 4186 bp.",
+        "Colonie bianche: plasmide con inserto (il gene lacZ è interrotto)."
+      ],
+      "prova": {
+        "domanda": "Che cosa distingue i batteri trasformati con il plasmide da quelli che non lo hanno preso?",
+        "opzioni": [
+          "sono più grandi e si vedono con il microscopio ottico",
+          "non hanno più il cromosoma e quindi si dividono più in fretta",
+          "producono luce che permette di riconoscerli di notte",
+          "resistono all'antibiotico perché il plasmide porta il gene di resistenza"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il gene di resistenza permette di selezionare le cellule trasformate sul terreno con antibiotico."
+      },
+      "perche": "Uno stesso enzima genera estremità identiche su vettore e inserto: è come due pezzi di puzzle con la stessa forma. Senza questa compatibilità la ligasi non unisce in modo efficiente.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I batteri come fabbriche.</b> Un batterio come <i>E. coli</i> può dividersi ogni 20 minuti con cibo abbondante. In teoria, una cellula in 8 ore (24 generazioni) diventa 2²⁴ = <b>16,8 milioni</b> di cellule, e ogni cellula copia il plasmide. Così un gene si moltiplica e può produrre la sua proteina. Un problema: i geni umani hanno <b>introni</b>, i batteri non sanno rimuoverli. La soluzione è il <b>cDNA</b> (DNA complementare): si parte dall'mRNA maturo (senza introni) e con la <b>trascrittasi inversa</b>, enzima dei retrovirus (scoperto da Temin e Baltimore, Nobel 1975), si costruisce il DNA corrispondente. Il gene deve anche avere un promotore batterico per essere espresso. Per proteine complesse, con modificazioni (glicosilazione), si usano lieviti o cellule di mammifero in coltura.",
+      "spiegazioni_alternative": [
+        "Batteri: crescita esponenziale, 2ⁿ. Introni assenti nel cDNA.",
+        "mRNA maturo → trascrittasi inversa → cDNA."
+      ],
+      "esempio_svolto": [
+        "24 generazioni: 2²⁴ = 16 777 216.",
+        "Un gene con introni di 20 000 bp può avere un cDNA di 1000 bp."
+      ],
+      "prova": {
+        "domanda": "Perché per esprimere un gene umano in un batterio si usa il cDNA?",
+        "opzioni": [
+          "perché il cDNA è più stabile del DNA e resiste ai virus",
+          "perché il batterio non rimuove gli introni e il cDNA non li contiene",
+          "perché il batterio non può leggere il codice genetico dell'uomo",
+          "perché il cDNA ha un'elica più corta e quindi si replica meglio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il cDNA deriva dall'mRNA già maturo: ha solo esoni."
+      },
+      "perche": "Il codice genetico è praticamente universale: un batterio può leggere un gene umano. È una delle prove più dirette di un'origine comune dei viventi."
+    },
+    {
+      "testo": "<b>Un caso di scienza che si autoregola.</b> Nel 1972 Paul Berg crea la prima molecola ricombinante; nel 1973 Stanley Cohen e Herbert Boyer (con Chang e Helling) mostrano che un plasmide ricombinante funziona in <i>E. coli</i>. Nel 1974 un gruppo di scienziati, guidato da Berg, pubblica una lettera su <i>Science</i> che chiede una sospensione volontaria di alcuni esperimenti, in attesa di capire i rischi. Nel febbraio 1975 a <b>Asilomar</b> (California) circa 140 persone (biologi, medici, giuristi) discutono; raccomandano di proseguire con <b>contenimento fisico e biologico</b> proporzionato al rischio, e di non fare alcuni esperimenti. Oggi in UE l'uso confinato di microrganismi geneticamente modificati è regolato (direttiva 2009/41/CE). <b>Parafrasi</b> del senso della lettera del 1974: gli autori riconoscono che le nuove tecniche offrono molte possibilità, ma che non si conoscono ancora i possibili pericoli, e quindi chiedono prudenza e valutazione.",
+      "spiegazioni_alternative": [
+        "1973 primo plasmide ricombinante. 1975 Asilomar: regole prima di andare avanti.",
+        "Livelli di biosicurezza BSL 1-4."
+      ],
+      "esempio_svolto": [
+        "Dal 1973 al 1975: due anni fra esperimento e conferenza.",
+        "UE: direttiva 2009/41/CE sull'uso confinato di microrganismi GM."
+      ],
+      "prova": {
+        "domanda": "Che cosa fu Asilomar (1975)?",
+        "opzioni": [
+          "un incontro di scienziati che definì precauzioni per la ricerca sul DNA ricombinante",
+          "il laboratorio dove fu creato il primo organismo transgenico",
+          "una legge dello Stato della California contro la biologia molecolare",
+          "il primo brevetto per un enzima di restrizione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Fu una conferenza in cui i ricercatori stessi proposero regole di sicurezza."
+      },
+      "perche": "Dopo Asilomar nascono i livelli di biosicurezza (BSL 1-4) e il principio di valutare il rischio caso per caso. È un modello ripreso per CRISPR e per il dibattito sugli OGM."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale sequenza è palindroma nel senso usato per gli enzimi di restrizione?",
+      "opzioni": [
+        "GATTAC",
+        "GAGGTC",
+        "GAATTC",
+        "GCCAAC"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "GAATTC",
+      "spiegazione": "Il filamento complementare di GAATTC, letto 5'→3', è ancora GAATTC."
+    },
+    {
+      "domanda": "Quanti siti EcoRI (6 basi) si attendono in un genoma casuale di 4,1·10⁶ basi? Arrotonda all'intero.",
+      "risposta_numerica": 1001,
+      "tolleranza": 10,
+      "suggerimento": "(1/4096) per posizione: 4,1·10⁶/4096.",
+      "spiegazione": "4 100 000/4096 = 1001 circa."
+    },
+    {
+      "domanda": "Un DNA lineare viene tagliato in 4 punti da EcoRI. Quanti frammenti si ottengono?",
+      "opzioni": [
+        "3 frammenti",
+        "5 frammenti",
+        "4 frammenti",
+        "8 frammenti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "5 frammenti",
+      "spiegazione": "Lineare: n tagli → n + 1 frammenti."
+    },
+    {
+      "domanda": "Qual è il ruolo della DNA ligasi nel clonaggio?",
+      "opzioni": [
+        "taglia il plasmide in un sito preciso della sequenza",
+        "introduce il plasmide nel batterio attraverso la membrana",
+        "copia il gene in molti frammenti in provetta con calore",
+        "unisce inserto e vettore ricostruendo i legami fosfodiesterici"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "unisce inserto e vettore ricostruendo i legami fosfodiesterici",
+      "spiegazione": "La ligasi è la «colla» del DNA."
+    },
+    {
+      "domanda": "Perché si seleziona con un antibiotico dopo la trasformazione?",
+      "opzioni": [
+        "per far morire tutti i batteri tranne quelli che hanno perso il cromosoma",
+        "per tagliare il DNA estraneo all'interno di ogni cellula trasformata",
+        "per fare in modo che il plasmide si replichi più velocemente",
+        "per far crescere solo i batteri che hanno acquisito il plasmide con il gene di resistenza"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "per far crescere solo i batteri che hanno acquisito il plasmide con il gene di resistenza",
+      "spiegazione": "Il gene di resistenza sul plasmide permette la selezione."
+    },
+    {
+      "domanda": "Un batterio si divide ogni 20 minuti. Quante cellule (in milioni) da una sola dopo 6 ore, in condizioni ideali? Arrotonda a un decimale.",
+      "risposta_numerica": 0.3,
+      "tolleranza": 0.05,
+      "suggerimento": "6 ore = 18 generazioni: 2¹⁸.",
+      "spiegazione": "2¹⁸ = 262 144 cellule: 0,3 milioni."
+    },
+    {
+      "domanda": "Perché per un gene umano da esprimere in batteri serve il cDNA?",
+      "opzioni": [
+        "perché il cDNA contiene più geni dell'originale",
+        "perché evita gli introni, che il batterio non sa rimuovere",
+        "perché i batteri leggono il DNA solo da destra a sinistra",
+        "perché il DNA umano è troppo lungo e non entra nel plasmide"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "perché evita gli introni, che il batterio non sa rimuovere",
+      "spiegazione": "Il cDNA deriva dall'mRNA maturo, senza introni."
+    },
+    {
+      "domanda": "Che cosa distingue la conferenza di Asilomar (1975) da una normale riunione scientifica?",
+      "opzioni": [
+        "vi fu presentata la prima terapia genica approvata sull'uomo dalle autorità sanitarie",
+        "vi fu deciso il divieto assoluto di ogni ricerca sul DNA in tutti i laboratori",
+        "i ricercatori discussero i rischi della propria ricerca e proposero regole di sicurezza",
+        "vi venne firmato il primo contratto di vendita di un gene fra due industrie"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "i ricercatori discussero i rischi della propria ricerca e proposero regole di sicurezza",
+      "spiegazione": "Fu un caso di autoregolazione: cautela e contenimento proporzionati."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-06a",
+      "type": "problema",
+      "lez": "Z5sc06",
+      "liv": "base",
+      "titolo": "Quanti siti di taglio ci si aspetta",
+      "q": "Un enzima di restrizione riconosce una sequenza di n basi. Se le basi sono distribuite a caso, la probabilità di un sito in una posizione è (1/4)ⁿ.",
+      "dati": [
+        "4ⁿ = frequenza media di un sito ogni 4ⁿ basi",
+        "E. coli: 4,6 Mb",
+        "genoma umano: 3,1 Gb"
+      ],
+      "parti": [
+        {
+          "q": "Ogni quante basi, in media, compare un sito di 6 basi (4⁶)?",
+          "sol": {
+            "v": 4096,
+            "tol": 0
+          },
+          "hint": [
+            "4 · 4 · 4 · 4 · 4 · 4."
+          ],
+          "svolto": [
+            "4⁶ = 4096."
+          ]
+        },
+        {
+          "q": "Siti attesi nel genoma di E. coli (4,6·10⁶ basi) per un sito di 6 basi.",
+          "sol": {
+            "v": 1123,
+            "tol": 2
+          },
+          "hint": [
+            "4 600 000 ÷ 4096."
+          ],
+          "svolto": [
+            "4 600 000 ÷ 4096 = 1123."
+          ]
+        },
+        {
+          "q": "Siti attesi nel genoma umano (3,1·10⁹ basi), in migliaia.",
+          "sol": {
+            "v": 757,
+            "tol": 2
+          },
+          "hint": [
+            "3,1·10⁹ ÷ 4096."
+          ],
+          "svolto": [
+            "3,1·10⁹ ÷ 4096 = 756 836: circa 757 mila."
+          ]
+        },
+        {
+          "q": "Ogni quante basi compare un sito di 4 basi (4⁴)?",
+          "sol": {
+            "v": 256,
+            "tol": 0
+          },
+          "hint": [
+            "4⁴."
+          ],
+          "svolto": [
+            "4⁴ = 256."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-06b",
+      "type": "ordina",
+      "lez": "Z5sc06",
+      "liv": "medio",
+      "titolo": "Passi del clonaggio",
+      "q": "Ordina i passi del clonaggio di un gene in un plasmide.",
+      "items": [
+        "Si taglia il plasmide e il DNA con il gene con lo stesso enzima di restrizione",
+        "Si mescolano i frammenti e la ligasi salda il gene nel plasmide",
+        "Si introduce il plasmide ricombinante nei batteri (trasformazione)",
+        "Si selezionano le colonie con un antibiotico e si identificano quelle con l'inserto"
+      ],
+      "nota": "Il taglio con lo stesso enzima produce estremità compatibili («appiccicose»)."
+    },
+    {
+      "id": "esz5sc-06c",
+      "type": "problema",
+      "lez": "Z5sc06",
+      "liv": "verifica",
+      "titolo": "Dimensioni di plasmidi e frammenti",
+      "q": "Il plasmide pUC19 ha 2686 paia di basi (bp). Il DNA del fago λ (48 502 bp) tagliato con EcoRI dà sei frammenti: 21 226, 7421, 5804, 5643, 4878 e 3530 bp.",
+      "dati": [
+        "pUC19: 2686 bp",
+        "inserto: 1500 bp"
+      ],
+      "parti": [
+        {
+          "q": "Dimensione del plasmide con un inserto di 1500 bp (bp).",
+          "sol": {
+            "v": 4186,
+            "tol": 0
+          },
+          "hint": [
+            "Somma."
+          ],
+          "svolto": [
+            "2686 + 1500 = 4186 bp."
+          ]
+        },
+        {
+          "q": "Somma dei sei frammenti di λ (bp).",
+          "sol": {
+            "v": 48502,
+            "tol": 0
+          },
+          "hint": [
+            "Devono riprodurre il genoma intero."
+          ],
+          "svolto": [
+            "21 226 + 7421 + 5804 + 5643 + 4878 + 3530 = 48 502 bp."
+          ]
+        },
+        {
+          "q": "Un batterio si divide ogni 20 minuti. Quante cellule discendono da una sola dopo 24 generazioni (8 ore)? Dai il risultato in milioni.",
+          "sol": {
+            "v": 16.8,
+            "tol": 0.1
+          },
+          "hint": [
+            "2²⁴."
+          ],
+          "svolto": [
+            "2²⁴ = 16 777 216: circa 16,8 milioni."
+          ]
+        }
+      ]
+    }
+  ]
+}

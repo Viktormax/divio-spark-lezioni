@@ -1,0 +1,108 @@
+{
+  "id": "geo3",
+  "titolo": "Tempo e clima: elementi e fattori",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Il tempo è ciò che accade oggi; il clima è ciò che accade in media in trent'anni. Perché a Cagliari non nevica quasi mai e a Cortina sì?",
+    "goals": [
+      "Distinguere tempo e clima",
+      "Conoscere elementi e fattori climatici",
+      "Descrivere la circolazione atmosferica",
+      "Collegare le fasce climatiche alla latitudine"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Tempo meteorologico</b>: stato dell'atmosfera in un luogo in un momento. <b>Clima</b>: media dei valori su un periodo lungo (almeno 30 anni). <b>Elementi del clima</b> (le cose che si misurano): temperatura, precipitazioni, pressione, umidità, vento. <b>Fattori del clima</b> (ciò che li determina): <b>latitudine</b> (più alta = meno raggi diretti, più freddo), <b>altitudine</b> (circa -0,65 °C ogni 100 m), <b>distanza dal mare</b> (il mare è un regolatore termico: inverni più miti, estati meno calde), <b>correnti marine</b> (la Corrente del Golfo scalda l'Europa nord-occidentale), <b>rilievi</b> (versante sopravento piovoso, sottovento secco). Esempio: da 0 a 1000 m la temperatura scende circa 6,5 °C.",
+      "spiegazioni_alternative": [
+        "Elementi = misura. Fattori = cause.",
+        "Altitudine: -0,65 °C ogni 100 m."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "A livello del mare 20 °C: a 1500 m → 20 - 15 × 0,65 = circa 10,3 °C."
+      ],
+      "prova": {
+        "domanda": "Quale è un fattore e non un elemento del clima?",
+        "opzioni": [
+          "La latitudine",
+          "La temperatura",
+          "Le precipitazioni",
+          "Il vento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli elementi sono grandezze misurate."
+      },
+      "perche": "Clima e tempo si confondono: un inverno freddo non smentisce il riscaldamento globale, perché è un dato di tempo, non di clima."
+    },
+    {
+      "testo": "<b>Circolazione e fasce.</b> L'Equatore riceve più calore: l'aria sale, forma nubi e piogge (zona di convergenza intertropicale). Scendendo verso i tropici l'aria è secca: qui sono i grandi <b>deserti</b> (Sahara, Arabia). Le fasce climatiche: <b>calda</b> (tra i tropici, circa 23°27' N e S), <b>temperate</b> (tra i tropici e i circoli polari, 66°33'), <b>fredde</b> (oltre i circoli polari). L'Italia è in fascia temperata, con clima <b>mediterraneo</b> sulle coste (estate calda e secca, inverno mite e piovoso). Gli <b>alisei</b> soffiano verso l'equatore; i <b>monsoni</b> cambiano direzione con le stagioni (importanti in India). L'inclinazione dell'asse terrestre (circa 23,4°) causa le stagioni.",
+      "spiegazioni_alternative": [
+        "Tropici 23°27'. Circoli polari 66°33'.",
+        "Stagioni = inclinazione, non distanza."
+      ],
+      "esempio_svolto": [
+        "Collega",
+        "Sahara a 20-30° N: aria discendente, secca. Foresta amazzonica sull'equatore: ascendente e umida."
+      ],
+      "prova": {
+        "domanda": "Le stagioni dipendono da…",
+        "opzioni": [
+          "l'inclinazione dell'asse terrestre",
+          "la distanza dal Sole",
+          "le macchie solari",
+          "la Luna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Circa 23,4° di inclinazione."
+      },
+      "perche": "L'inclinazione dell'asse, non la distanza dal Sole, spiega le stagioni: in gennaio la Terra è un po' più vicina al Sole, ma da noi è inverno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Clima si calcola su un periodo di almeno…",
+      "opzioni": [
+        "30 anni",
+        "1 anno",
+        "10 anni",
+        "un mese"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "30 anni",
+      "spiegazione": "Convenzione dell'OMM."
+    },
+    {
+      "domanda": "Salendo di 1000 m la temperatura scende circa (°C):",
+      "risposta_numerica": 6.5,
+      "tolleranza": 0.5,
+      "suggerimento": "0,65 ogni 100 m.",
+      "spiegazione": "6,5 °C."
+    },
+    {
+      "domanda": "Il clima mediterraneo ha…",
+      "opzioni": [
+        "estati calde e secche, inverni miti",
+        "piogge abbondanti tutto l'anno",
+        "inverni gelidi con neve persistente",
+        "estati fresche e molto piovose"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "estati calde e secche, inverni miti",
+      "spiegazione": "Tipico delle coste."
+    },
+    {
+      "domanda": "I tropici sono a circa…",
+      "opzioni": [
+        "23°27' N e S",
+        "45° N e S",
+        "66° N e S",
+        "0°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "23°27' N e S",
+      "spiegazione": "Coincide con l'inclinazione dell'asse."
+    }
+  ]
+}

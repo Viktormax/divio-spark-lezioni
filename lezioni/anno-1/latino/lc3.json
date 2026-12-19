@@ -1,0 +1,144 @@
+{
+  "id": "lc3",
+  "titolo": "Termine, specificazione e frasi complete",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Ultimi due complementi di base: \"di chi?\" e \"a chi?\". Poi metti insieme tutto in frasi complete.",
+    "goals": [
+      "Usare il genitivo di specificazione",
+      "Usare il dativo di termine",
+      "Riconoscere il dativo di possesso",
+      "Tradurre frasi con più complementi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Specificazione</b> (di chi? di che cosa?): <b>genitivo</b>: <i>villa domini</i> (la villa del padrone), <i>amor patriae</i> (l'amore per la patria), <i>copia aquae</i> (abbondanza d'acqua). <b>Termine</b> (a chi? a che cosa?): <b>dativo</b>: <i>do librum puero</i> (do il libro al ragazzo). Il dativo si usa con verbi di dare, dire, mostrare, giovare, nuocere (<i>nocere, parcere, credere, placere, favere</i>, che reggono il dativo anche se in italiano sono transitivi: <i>Pueri magistro parent</i>, i ragazzi obbediscono al maestro).",
+      "spiegazioni_alternative": [
+        "Se la frase ha tre elementi (chi, cosa, a chi), il dativo è il destinatario."
+      ],
+      "esempio_svolto": [
+        "<b>Domina servis cibum dat.</b> La padrona dà il cibo ai servi.",
+        "<b>Amor patriae omnes movet.</b> L'amore per la patria commuove tutti."
+      ],
+      "prova": {
+        "domanda": "\"Puellae\" in \"Rosam puellae dat\":",
+        "opzioni": [
+          "dativo",
+          "genitivo",
+          "nominativo plurale",
+          "accusativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Due oggetti: dat. di termine."
+      },
+      "perche": "Il genitivo e il dativo sono casi \"interni\": il primo lega un nome a un altro, il secondo indica il destinatario dell'azione. In italiano usiamo \"di\" e \"a\"."
+    },
+    {
+      "testo": "<b>Dativo di possesso</b>: <b>sum + dativo</b> = avere. <i>Mihi est liber</i> (letteralmente \"a me c'è un libro\" = ho un libro); <i>Puellae sunt multae rosae</i> (la ragazza ha molte rose). Il nome posseduto è il soggetto (nominativo). Diverso da <b>habeo</b> (ho), che richiede l'accusativo: <i>Librum habeo</i>. Il dativo di possesso mette in evidenza la persona a cui qualcosa appartiene.",
+      "spiegazioni_alternative": [
+        "Se vedi est/sunt con un dativo, prova prima la traduzione \"ha / hanno\"."
+      ],
+      "esempio_svolto": [
+        "<b>Nautae navis est.</b> Il marinaio ha una nave.",
+        "<b>Mihi sunt duo filii.</b> Ho due figli."
+      ],
+      "prova": {
+        "domanda": "\"Servo est equus\" =",
+        "opzioni": [
+          "Il servo ha un cavallo",
+          "Il servo è un cavallo",
+          "Il cavallo è del servo",
+          "Il servo ha cavalli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dativo di possesso."
+      },
+      "perche": "Il latino esprime il possesso con un costrutto \"esserci a qualcuno\": un'idea diversa da \"avere\". Per questo il nome è nominativo, non accusativo."
+    },
+    {
+      "testo": "<b>Frasi complete</b>. (1) <b>Agricola cum filiis in agro laborat.</b> Il contadino lavora nel campo con i figli. (2) <b>Dominus servo magnum donum dat.</b> Il padrone dà un grande dono al servo. (3) <b>Romam ex Graecia cum magna copia librorum veniunt.</b> Vengono a Roma dalla Grecia con una grande quantità di libri. (4) <b>Nautae procellam timent, itaque in portu manent.</b> I marinai temono la tempesta e perciò restano nel porto. <b>Metodo</b>: verbo, soggetto, oggetto, complementi, controllo di concordanza e di senso.",
+      "spiegazioni_alternative": [
+        "Se una frase non ha senso, ricontrolla casi e concordanze, non il vocabolario."
+      ],
+      "esempio_svolto": [
+        "<b>Magister pueris fabulam narrat.</b> Il maestro racconta una storia ai ragazzi."
+      ],
+      "prova": {
+        "domanda": "\"Fabulam\" in \"Magister fabulam narrat\" è…",
+        "opzioni": [
+          "accusativo (oggetto)",
+          "nominativo",
+          "dativo",
+          "genitivo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Oggetto."
+      },
+      "perche": "L'ordine di lettura (verbo, soggetto, oggetto, poi complementi) rende ordinata anche una frase lunga: con l'esercizio diventa un automatismo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Il libro del maestro\":",
+      "opzioni": [
+        "liber magistri",
+        "liber magistro",
+        "liber magistrum",
+        "liber a magistro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "liber magistri",
+      "spiegazione": "Genitivo."
+    },
+    {
+      "domanda": "\"Do l'acqua alla ragazza\":",
+      "opzioni": [
+        "do aquam puellae",
+        "do aqua puellam",
+        "do aquae puella",
+        "do aquam puellam"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "do aquam puellae",
+      "spiegazione": "Dativo."
+    },
+    {
+      "domanda": "Con \"nocere\" (nuocere) la persona danneggiata è…",
+      "opzioni": [
+        "al dativo",
+        "all'accusativo",
+        "al genitivo",
+        "al nominativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "al dativo",
+      "spiegazione": "Dativo."
+    },
+    {
+      "domanda": "\"Mihi sunt multi libri\" =",
+      "opzioni": [
+        "Ho molti libri",
+        "Sono molti libri",
+        "I libri hanno me",
+        "Mi danno libri"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ho molti libri",
+      "spiegazione": "Possesso."
+    },
+    {
+      "domanda": "\"Cum filiis\" è…",
+      "opzioni": [
+        "compagnia",
+        "mezzo",
+        "agente",
+        "causa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "compagnia",
+      "spiegazione": "cum + abl."
+    }
+  ]
+}

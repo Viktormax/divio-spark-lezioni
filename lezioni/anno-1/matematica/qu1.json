@@ -1,0 +1,120 @@
+{
+  "id": "qu1",
+  "titolo": "Rette parallele",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Due rette sono parallele se non si incontrano mai. Basta un'idea per riconoscerle: tagliarle con una terza retta e guardare gli angoli che si formano.",
+    "goals": [
+      "Riconoscere angoli alterni e corrispondenti",
+      "Applicare il criterio di parallelismo",
+      "Usare la somma degli angoli di un triangolo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due rette tagliate da una <b>trasversale</b> formano otto angoli. <b>Corrispondenti</b>: stessa posizione (es. in alto a sinistra) nei due incroci. <b>Alterni interni</b>: tra le due rette, da parti opposte della trasversale.",
+      "spiegazioni_alternative": [
+        "Una retta che ne taglia altre due (trasversale) forma otto angoli. Corrispondenti: nella stessa posizione ai due incroci. Alterni interni: dentro le due rette, uno da una parte e uno dall'altra della trasversale. Se le due rette sono parallele, questi angoli sono uguali."
+      ],
+      "prova": {
+        "domanda": "Angoli alterni interni con rette parallele sono…",
+        "opzioni": [
+          "uguali",
+          "supplementari",
+          "complementari",
+          "retti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Teorema delle parallele."
+      },
+      "perche": "Sono gli stessi nomi che usi nei problemi. Se le rette sono parallele, queste coppie di angoli sono uguali."
+    },
+    {
+      "testo": "<b>Criterio di parallelismo</b>: se due rette tagliate da una trasversale formano angoli alterni interni uguali (o corrispondenti uguali), allora sono parallele. Vale anche il contrario: se sono parallele, quegli angoli sono uguali. Per un punto fuori da una retta passa <b>una sola</b> parallela (quinto postulato di Euclide).",
+      "spiegazioni_alternative": [
+        "Parallele e angoli sono collegati: parallele ⇒ angoli alterni interni uguali, e viceversa. Per un punto fuori da una retta passa una sola parallela: è il quinto postulato di Euclide."
+      ],
+      "esempio_svolto": [
+        "Due rette con trasversale: alterni interni di 65° e 65°",
+        "Sono uguali: le rette sono <b>parallele</b>.",
+        "Se i corrispondenti fossero 65° e 70° non lo sarebbero."
+      ],
+      "prova": {
+        "domanda": "Per un punto fuori da una retta passano parallele alla retta…",
+        "opzioni": [
+          "una sola",
+          "infinite",
+          "due",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Postulato delle parallele."
+      },
+      "perche": "È il fondamento della geometria euclidea. Su una sfera, per esempio, vale una regola diversa."
+    },
+    {
+      "testo": "<b>Somma degli angoli interni</b>: di un triangolo è 180°, di un quadrilatero 360°, di un poligono con n lati (n − 2) · 180°. Si dimostra con le parallele: la parallela a un lato per il vertice opposto mostra i tre angoli sulla stessa retta.",
+      "spiegazioni_alternative": [
+        "La somma degli angoli interni di un triangolo è 180°. Per un poligono di n lati si divide in n − 2 triangoli: somma = (n − 2) · 180°. Esempio: un esagono ha 4 · 180° = 720°."
+      ],
+      "esempio_svolto": [
+        "Esagono (n = 6)",
+        "(6 − 2) · 180° = <b>720°</b>.",
+        "Un esagono regolare ha angoli di 720° / 6 = 120°."
+      ],
+      "prova": {
+        "domanda": "Somma degli angoli interni di un pentagono.",
+        "opzioni": [
+          "540°",
+          "360°",
+          "720°",
+          "180°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(5 − 2) · 180°."
+      },
+      "perche": "Una retta piatta fa 180°. I tre angoli del triangolo si possono \"spostare\" su una retta usando gli alterni interni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Rette parallele tagliate da una trasversale: i corrispondenti sono…",
+      "opzioni": [
+        "uguali",
+        "supplementari",
+        "complementari",
+        "sempre 90°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uguali",
+      "spiegazione": "Teorema delle parallele."
+    },
+    {
+      "domanda": "Pentagono: somma angoli interni?",
+      "risposta_numerica": 540,
+      "tolleranza": 0.01,
+      "suggerimento": "(5 − 2) · 180°.",
+      "spiegazione": "540°."
+    },
+    {
+      "domanda": "Angolo interno di un ottagono regolare?",
+      "risposta_numerica": 135,
+      "tolleranza": 0.01,
+      "suggerimento": "(8 − 2) · 180° / 8.",
+      "spiegazione": "135°."
+    },
+    {
+      "domanda": "Due rette perpendicolari alla stessa retta sono…",
+      "opzioni": [
+        "parallele",
+        "incidenti",
+        "coincidenti",
+        "perpendicolari tra loro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "parallele",
+      "spiegazione": "Corrispondenti entrambi di 90°."
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "id": "Z4fi29",
+  "titolo": "Critica della ragion pratica: dovere e imperativo categorico",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Posso fare una promessa che so già di non mantenere? Kant propone un test molto semplice: che cosa succederebbe se tutti facessero lo stesso? Da questa domanda nasce una delle teorie morali più influenti della storia.",
+    "goals": [
+      "Distinguere imperativo ipotetico e categorico",
+      "Enunciare le formule dell'imperativo categorico",
+      "Applicare il test a casi concreti",
+      "Spiegare formalismo e rigorismo",
+      "Spiegare i postulati della ragion pratica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dopo aver limitato la ragione teorica, Kant si chiede che cosa dobbiamo fare. L'unica cosa buona senza condizioni è la <b>volontà buona</b>: agire per <b>dovere</b>, cioè per rispetto della legge morale e non per vantaggio o per inclinazione. Un commerciante onesto solo per non perdere clienti agisce <b>conformemente</b> al dovere; chi è onesto perché è giusto agisce <b>per</b> dovere. Solo il secondo caso ha valore morale.",
+      "spiegazioni_alternative": [
+        "Conforme al dovere = faccio la cosa giusta per convenienza. Per dovere = la faccio perché è giusta."
+      ],
+      "esempio_svolto": [
+        "Due negozianti",
+        "A restituisce il resto giusto per non perdere i clienti: conforme al dovere.",
+        "B lo restituisce perché è onesto: per dovere.",
+        "Per Kant solo B agisce moralmente."
+      ],
+      "prova": {
+        "domanda": "Quando un'azione ha valore morale per Kant?",
+        "opzioni": [
+          "Quando produce un risultato utile a molti",
+          "Quando è compiuta per rispetto del dovere",
+          "Quando fa piacere a chi la compie",
+          "Quando è approvata dall'autorità"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Conta il motivo, non il vantaggio o il risultato."
+      },
+      "perche": "Per Kant il valore morale sta nel motivo dell'azione, non nel risultato. Le conseguenze possono dipendere dalla fortuna; l'intenzione dipende da noi."
+    },
+    {
+      "testo": "I comandi della ragione sono <b>imperativi</b>. L'imperativo <b>ipotetico</b> vale a una condizione: «se vuoi passare l'esame, studia». L'imperativo <b>categorico</b> vale sempre e senza condizioni: «non mentire», qualunque cosa tu voglia. Solo il secondo è morale. Non dice che cosa fare in particolare, ma la <b>forma</b> che deve avere ogni massima: per questo la teoria di Kant è detta <b>formale</b>.",
+      "spiegazioni_alternative": [
+        "Ipotetico = «se vuoi X, fai Y». Categorico = «fai Y», senza «se»."
+      ],
+      "esempio_svolto": [
+        "Classifica",
+        "«Se vuoi dimagrire, mangia meno»: ipotetico.",
+        "«Se vuoi un buon voto, studia»: ipotetico.",
+        "«Non uccidere»: categorico, vale a prescindere dai desideri."
+      ],
+      "prova": {
+        "domanda": "Quale è un imperativo categorico?",
+        "opzioni": [
+          "Se vuoi essere ricco, risparmia",
+          "Se hai fame, mangia qualcosa",
+          "Se vuoi vincere, allenati con costanza",
+          "Non tradire la fiducia di chi si affida a te"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Non ha condizioni: vale sempre."
+      },
+      "perche": "Un imperativo ipotetico dipende da un desiderio: se non lo hai, non ti obbliga. Una legge morale non può dipendere dai desideri: deve valere per tutti."
+    },
+    {
+      "testo": "L'imperativo categorico ha più formule. <b>Universalizzazione</b>: agisci soltanto secondo una massima che puoi volere diventi legge universale. <b>Umanità</b>: tratta l'umanità, in te e negli altri, sempre anche come fine e mai solo come mezzo. <b>Autonomia</b>: la volontà dà a sé stessa la legge, non la riceve da altri. Leggi la seconda formula (parafrasi).",
+      "spiegazioni_alternative": [
+        "Persona = fine (dignità). Cosa = mezzo (prezzo)."
+      ],
+      "esempio_svolto": [
+        "Fine o solo mezzo?",
+        "Chiedi indicazioni a un passante: lo usi, ma rispettando la sua libertà.",
+        "Gli mentì per farti accompagnare: lo tratti solo come mezzo.",
+        "La seconda azione viola la formula."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa trattare una persona «solo come mezzo»?",
+        "opzioni": [
+          "Chiederle un aiuto che accetta volentieri",
+          "Servirsene ignorando la sua libertà e i suoi fini",
+          "Pagarla per un lavoro concordato",
+          "Lavorare insieme a lei a uno scopo comune"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il limite è la mancanza di rispetto per l'altro come soggetto libero."
+      },
+      "perche": "La formula dell'umanità spiega perché è sbagliato ingannare o sfruttare: si tratta la persona come cosa. Ma non vieta di collaborare: fare un acquisto è usare qualcuno come mezzo, purché senza dimenticare che è anche un fine.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il test funziona in tre passi. 1. Formula la <b>massima</b>: «quando ho bisogno di soldi, prometto di restituirli sapendo che non lo farò». 2. <b>Universalizzala</b>: tutti fanno così. 3. Verifica se ci sono <b>contraddizioni</b>: se tutti facessero promesse false, nessuno crederebbe più alle promesse e la promessa non esisterebbe. La massima distrugge ciò su cui si fonda: è contraddittoria. Provala con l'esercizio.",
+      "spiegazioni_alternative": [
+        "Massima → tutti la seguono → contraddizione? Se sì, è proibita."
+      ],
+      "esempio_svolto": [
+        "Il test passo per passo",
+        "Massima: «mento quando mi conviene».",
+        "Universalizzata: tutti mentono quando conviene.",
+        "Nessuno si fiderebbe più di nessuno, la menzogna non funzionerebbe: contraddizione."
+      ],
+      "prova": {
+        "domanda": "Perché la promessa falsa non supera il test?",
+        "opzioni": [
+          "Perché è vietata dalla legge dello Stato",
+          "Perché si rischia di essere scoperti",
+          "Nessuno crederebbe più alle promesse",
+          "Perché fa soffrire sempre qualcuno"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La massima distrugge la pratica su cui conta."
+      },
+      "perche": "Il test non dice «è vietato perché fa male». Dice: «non può essere una legge per tutti senza autodistruggersi». È un criterio di coerenza."
+    },
+    {
+      "testo": "Il <b>formalismo</b> di Kant ha critiche. Un esempio: se un assassino bussa e chiede dove si nasconde il tuo amico, devi dire la verità? Benjamin Constant, e poi molti altri, osservano che sembra assurdo. Kant, in uno scritto del 1797, risponde che mentire è sempre sbagliato (<b>rigorismo</b>). Molti studiosi pensano che la sua teoria possa permettere eccezioni; il dibattito è aperto.",
+      "spiegazioni_alternative": [
+        "Formalismo = conta la forma della regola, non il contenuto o l'effetto. Rigorismo = nessuna eccezione."
+      ],
+      "esempio_svolto": [
+        "Due risposte al caso",
+        "Kant (secondo lo scritto del 1797): dire la verità è un dovere assoluto.",
+        "Critici: meglio mentire per salvare una vita.",
+        "Il dibattito ruota sul peso delle conseguenze."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa che la morale di Kant è «formale»?",
+        "opzioni": [
+          "Indica la forma di ogni massima",
+          "Impone cerimonie e rituali da seguire",
+          "Si basa sulle conseguenze di ogni azione",
+          "Dipende dalle usanze di ciascun popolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'imperativo categorico è un criterio, non un elenco di azioni."
+      },
+      "perche": "Il caso mostra il limite di una morale di regole assolute: non pesa le conseguenze. Mostra anche il suo pregio: protegge le persone da calcoli utilitaristici che le sacrificano."
+    },
+    {
+      "testo": "Se la legge morale ci obbliga, dobbiamo poter agire. Kant formula tre <b>postulati</b> della ragion pratica: la <b>libertà</b> (se devo, posso), l'<b>immortalità dell'anima</b> (per avvicinarsi alla santità serve un tempo infinito) e <b>Dio</b> (che garantisce l'accordo tra virtù e felicità). Non sono conoscenze, ma presupposti della morale. Nella conclusione Kant ricorda due cose che riempiono l'animo di ammirazione: il <b>cielo stellato</b> sopra di me e la <b>legge morale</b> in me.",
+      "spiegazioni_alternative": [
+        "Postulati = libertà, immortalità dell'anima, Dio. Servono perché la morale abbia senso."
+      ],
+      "esempio_svolto": [
+        "Perché la libertà è un postulato",
+        "Se devo fare una cosa, vuol dire che posso farla.",
+        "Se non fossi libero, il dovere sarebbe senza senso.",
+        "Quindi la libertà è una condizione della morale."
+      ],
+      "prova": {
+        "domanda": "Che cosa sono i postulati della ragion pratica?",
+        "opzioni": [
+          "Prove scientifiche dell'esistenza di Dio",
+          "Esperimenti sulle azioni umane",
+          "Regole di comportamento sociale",
+          "Presupposti necessari della morale"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Non si dimostrano, ma la morale li richiede."
+      },
+      "perche": "La seconda Critica salva ciò che la prima aveva escluso dalla conoscenza: libertà, anima e Dio tornano come condizioni della vita morale, non come oggetti di dimostrazione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è la differenza fra imperativo ipotetico e categorico?",
+      "opzioni": [
+        "Il primo vale solo per i nobili, il secondo per tutti",
+        "Il primo vale a una condizione, il secondo sempre",
+        "Il primo vale in Stato, il secondo in famiglia",
+        "Il primo è religioso, il secondo è laico"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il primo vale a una condizione, il secondo sempre",
+      "spiegazione": "L'ipotetico ha un «se», il categorico no."
+    },
+    {
+      "domanda": "Quale è un imperativo ipotetico?",
+      "opzioni": [
+        "Non tradire un'amicizia",
+        "Mantieni sempre le promesse",
+        "Tratta ogni persona come un fine",
+        "Se vuoi guarire, prendi la medicina"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Se vuoi guarire, prendi la medicina",
+      "spiegazione": "Ha la forma «se vuoi X, fai Y»."
+    },
+    {
+      "domanda": "Chi direbbe: «Agisci come se la tua massima dovesse diventare legge universale»?",
+      "opzioni": [
+        "Hume",
+        "Kant",
+        "Hobbes",
+        "Spinoza"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Kant",
+      "spiegazione": "È la formula dell'universalizzazione."
+    },
+    {
+      "domanda": "Quali sono i postulati della ragion pratica?",
+      "opzioni": [
+        "Libertà, immortalità dell'anima, Dio",
+        "Spazio, tempo, causa e sostanza",
+        "Vita, libertà, proprietà privata",
+        "Verità, bellezza, bene e giustizia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Libertà, immortalità dell'anima, Dio",
+      "spiegazione": "Sono i presupposti della morale."
+    },
+    {
+      "domanda": "Quale frase su Kant è sbagliata?",
+      "opzioni": [
+        "Valuta il motivo per cui si agisce",
+        "Parla di dignità delle persone",
+        "Giudica un'azione dalle sue conseguenze utili",
+        "Chiede che la massima sia universalizzabile"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Giudica un'azione dalle sue conseguenze utili",
+      "spiegazione": "Kant valuta il motivo e la forma, non le conseguenze."
+    },
+    {
+      "domanda": "Un amico ti chiede di dire che è malato per saltare scuola. Applichi il test: la massima «dico il falso quando mi conviene» universalizzata…",
+      "opzioni": [
+        "Funziona bene: tutti si fidano di tutti",
+        "È indifferente: non cambia nulla",
+        "Si autodistrugge: nessuno crederebbe più a nessuno",
+        "È utile: aumenta la felicità"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Si autodistrugge: nessuno crederebbe più a nessuno",
+      "spiegazione": "Se tutti mentissero, la fiducia verrebbe meno e la menzogna perderebbe efficacia."
+    },
+    {
+      "domanda": "Quanti sono i postulati della ragion pratica?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Libertà, anima, Dio.",
+      "spiegazione": "Sono tre."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi29-a",
+      "type": "problema",
+      "lez": "Z4fi29",
+      "liv": "base",
+      "titolo": "Ipotetico o categorico",
+      "q": "Classifica ogni comando.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Se vuoi superare l’esame, studia.»",
+          "o": [
+            "imperativo categorico",
+            "imperativo ipotetico",
+            "nessun imperativo"
+          ],
+          "a": 1,
+          "hint": [
+            "C’è un «se»."
+          ],
+          "svolto": [
+            "Ipotetico: vale a una condizione."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Non mentire, qualunque cosa tu voglia.»",
+          "o": [
+            "imperativo ipotetico",
+            "imperativo categorico",
+            "giudizio analitico"
+          ],
+          "a": 1,
+          "hint": [
+            "Vale senza condizioni."
+          ],
+          "svolto": [
+            "Categorico."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Se vuoi essere ricco, risparmia.»",
+          "o": [
+            "imperativo ipotetico",
+            "imperativo categorico",
+            "legge morale"
+          ],
+          "a": 0,
+          "hint": [
+            "Dipende da un desiderio."
+          ],
+          "svolto": [
+            "Ipotetico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi29-b",
+      "type": "ordina",
+      "lez": "Z4fi29",
+      "liv": "medio",
+      "titolo": "Il test dell’imperativo",
+      "q": "Ordina i passi del test dell’imperativo categorico.",
+      "items": [
+        "Formula la massima della tua azione",
+        "Immagina che tutti agiscano secondo quella massima",
+        "Controlla se nasce una contraddizione",
+        "Se c’è contraddizione, l’azione è vietata"
+      ],
+      "hint": [
+        "La massima viene prima della verifica."
+      ],
+      "svolto": [
+        "Massima, universalizzazione, controllo della contraddizione, verdetto."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi29-c",
+      "type": "completa",
+      "lez": "Z4fi29",
+      "liv": "medio",
+      "titolo": "Le formule dell’imperativo",
+      "q": "Collega ogni formula al suo contenuto.",
+      "righe": [
+        "Formula dell’{{s:*universalizzazione|umanità|autonomia}}: agisci secondo una massima che puoi volere come legge universale.",
+        "Formula dell’{{s:universalizzazione|*umanità|autonomia}}: tratta la persona sempre anche come fine e mai solo come mezzo.",
+        "Formula dell’{{s:universalizzazione|umanità|*autonomia}}: la volontà dà a sé stessa la legge.",
+        "Per Kant le persone hanno {{s:*dignità|prezzo|utilità}}."
+      ],
+      "hint": [
+        "Fine/mezzo: umanità."
+      ],
+      "svolto": [
+        "Universalizzazione, umanità, autonomia; le persone hanno dignità."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi29-ap",
+      "type": "aperta",
+      "lez": "Z4fi29",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "L’imperativo categorico con un esempio",
+      "q": "Spiega che cos’è l’imperativo categorico e applicalo a un esempio.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa lo distingue dall’ipotetico?",
+        "Che cos’è una massima?",
+        "Quale esempio puoi fare?"
+      ],
+      "modello": "L’imperativo categorico è il comando morale che vale sempre, senza condizioni, ed esprime il dovere. Chiede di agire secondo una massima che si possa volere come legge universale. Per esempio la massima «prometto sapendo di non mantenere» non supera il test: se tutti la seguissero nessuno crederebbe più alle promesse e si avrebbe una contraddizione. Per questo la promessa falsa è vietata. La volontà è autonoma, perché dà a sé stessa la legge.",
+      "concetti": [
+        {
+          "k": "dov",
+          "nome": "Dovere, comando senza condizioni",
+          "sin": [
+            "dovere",
+            "senza condizioni",
+            "sempre",
+            "incondizionat"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "uni",
+          "nome": "Universalità",
+          "sin": [
+            "universal",
+            "tutti",
+            "legge universale"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "mas",
+          "nome": "Massima",
+          "sin": [
+            "massima"
+          ],
+          "les": true,
+          "peso": 2
+        },
+        {
+          "k": "aut",
+          "nome": "Autonomia della volontà",
+          "sin": [
+            "autonom",
+            "dà a sé stessa",
+            "si dà la legge"
+          ],
+          "les": true,
+          "peso": 2
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene Kant",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Il comando vale sempre ed è universale."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi e applichi un esempio",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Applico il test a un esempio"
+          ],
+          "desc": "Valuta tu."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Massima, universalità, autonomia."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

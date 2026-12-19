@@ -1,0 +1,122 @@
+{
+  "id": "si3",
+  "titolo": "Problemi con i sistemi",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Molti problemi hanno due incognite naturali: due numeri, due prezzi, due velocità. Il metodo è sempre lo stesso: due incognite, due equazioni, un controllo.",
+    "goals": [
+      "Tradurre un testo in un sistema",
+      "Scegliere il metodo di risoluzione",
+      "Verificare nel contesto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Esempio</b>: 2 caffè e 1 cornetto costano 4,50 euro; 1 caffè e 2 cornetti costano 4,80. Quanto costano caffè (c) e cornetto (k)? Il sistema è 2c + k = 4,50 e c + 2k = 4,80.",
+      "spiegazioni_alternative": [
+        "Il sistema è 2c + k = 4,50 e c + 2k = 4,80. Moltiplica la seconda per 2: 2c + 4k = 9,60. Sottrai la prima: 3k = 5,10, k = 1,70. Poi dalla prima: 2c = 4,50 − 1,70 = 2,80, quindi c = 1,40."
+      ],
+      "esempio_svolto": [
+        "Dalla prima k = 4,50 − 2c.",
+        "Nella seconda: c + 9 − 4c = 4,80, quindi −3c = −4,20, <b>c = 1,40</b>.",
+        "k = 4,50 − 2,80 = <b>1,70</b>.",
+        "Controllo: 1,40 + 3,40 = 4,80. Torna."
+      ],
+      "prova": {
+        "domanda": "Quanto costa un caffè se 2 caffè + 1 cornetto = 4,50 e il cornetto costa 1,70?",
+        "opzioni": [
+          "1,40",
+          "1,50",
+          "1,30",
+          "2,80"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(4,50 − 1,70)/2."
+      },
+      "perche": "Ogni acquisto è una equazione: quantità per prezzo, sommate. Le incognite sono i prezzi unitari."
+    },
+    {
+      "testo": "<b>Problemi di cifre</b>: un numero di due cifre si scrive 10d + u (d decine, u unità). Scambiando le cifre diventa 10u + d.",
+      "spiegazioni_alternative": [
+        "Un numero di due cifre con d decine e u unità vale 10d + u. Se scambi le cifre vale 10u + d. Esempio: 47 = 10·4 + 7; scambiato 74 = 10·7 + 4."
+      ],
+      "esempio_svolto": [
+        "La somma delle cifre è 9 e scambiandole il numero aumenta di 27.",
+        "d + u = 9, (10u + d) − (10d + u) = 27, cioè 9u − 9d = 27, u − d = 3.",
+        "u = 6, d = 3: il numero è <b>36</b>.",
+        "Controllo: 63 − 36 = 27. Torna."
+      ],
+      "prova": {
+        "domanda": "Un numero con d decine e u unità vale…",
+        "opzioni": [
+          "10d + u",
+          "d + u",
+          "d · u",
+          "10u + d"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le decine pesano 10."
+      },
+      "perche": "La notazione posizionale vale: ogni cifra pesa in base alla sua posizione."
+    },
+    {
+      "testo": "<b>Problemi di miscugli e percentuali</b>: la quantità totale è la somma delle parti; la sostanza totale è la somma delle sostanze delle parti. Da qui due equazioni.",
+      "spiegazioni_alternative": [
+        "Nei miscugli la quantità totale è la somma delle quantità e la sostanza totale è la somma delle sostanze. Due equazioni in due incognite: ad esempio litri totali e litri di sostanza pura."
+      ],
+      "esempio_svolto": [
+        "Mescolo x litri di latte intero (3,6% di grassi) e y di scremato (0,5%) per ottenere 10 litri al 2%.",
+        "x + y = 10 e 0,036x + 0,005y = 0,2.",
+        "Dalla prima y = 10 − x: 0,031x = 0,15, <b>x ≈ 4,8 litri</b> e y ≈ 5,2 litri."
+      ],
+      "prova": {
+        "domanda": "Mescolando x litri e y litri si ottengono 10 litri: l'equazione sul volume è…",
+        "opzioni": [
+          "x + y = 10",
+          "x · y = 10",
+          "x − y = 10",
+          "x/y = 10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Somma dei volumi."
+      },
+      "perche": "Due bilanci: uno sul volume (o sul peso), uno sulla sostanza disciolta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Penna + quaderno = 5 euro, quaderno = penna + 3. Quanto costa la penna?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "p + p + 3 = 5.",
+      "spiegazione": "1 euro."
+    },
+    {
+      "domanda": "In un parcheggio ci sono 15 veicoli tra auto e moto, 50 ruote. Quante auto?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "a + m = 15, 4a + 2m = 50.",
+      "spiegazione": "a = 10, m = 5."
+    },
+    {
+      "domanda": "Numero di due cifre con somma 7 e cifra delle decine uguale al doppio di quella delle unità più uno: d = 2u + 1. Quanto vale?",
+      "risposta_numerica": 52,
+      "tolleranza": 0.01,
+      "suggerimento": "d + u = 7 e d = 2u + 1: 3u = 6.",
+      "spiegazione": "u = 2, d = 5: 52."
+    },
+    {
+      "domanda": "Cosa controlli alla fine?",
+      "opzioni": [
+        "La soluzione nelle equazioni e nel testo",
+        "Solo che funzioni nella prima equazione",
+        "Solo che il risultato sia un numero positivo",
+        "Niente: il sistema è già risolto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La soluzione nelle equazioni e nel testo",
+      "spiegazione": "Il testo contiene vincoli che il sistema può non vedere."
+    }
+  ]
+}

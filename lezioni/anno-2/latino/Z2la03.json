@@ -1,0 +1,293 @@
+{
+  "id": "Z2la03",
+  "titolo": "Perfetto storico, perfetto logico e ordine dei fatti",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un racconto è una catena: prima accade una cosa, poi un'altra. In latino la catena si legge dai tempi del verbo. Se sbagli il tempo, sbagli anche l'ordine in cui è andata la storia.",
+    "goals": [
+      "Distinguere perfetto storico e perfetto logico",
+      "Usare l'imperfetto per lo sfondo e il perfetto per i fatti",
+      "Collocare piuccheperfetto e futuro anteriore",
+      "Tradurre il rapporto tra due fatti con il tempo giusto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il perfetto latino ha <b>due usi</b>. <b>Perfetto storico</b>: racconta un fatto passato concluso, si traduce con il passato remoto: «Hannibal Alpes superavit» = «Annibale superò le Alpi». <b>Perfetto logico</b> (o resultativo): descrive un fatto passato che ha un effetto sul presente: «Litteras scripsi» = «Ho scritto la lettera» (ora è scritta). Si traduce di solito con il passato prossimo. In latino la forma è la stessa: decide il <b>contesto</b>. Frasi di racconto → remoto; frasi che parlano del presente → prossimo.",
+      "spiegazioni_alternative": [
+        "Racconto storico = remoto; fatto con effetti sul presente = prossimo.",
+        "In versione, usa il remoto quando il testo è una narrazione lontana."
+      ],
+      "esempio_svolto": [
+        "Scegliere il tempo per «Vidi et gavisus sum»",
+        "Due azioni concluse, una dopo l'altra.",
+        "Racconto personale con effetto: «Ho visto e mi sono rallegrato».",
+        "Anche «Vidi e mi rallegrai» è accettabile."
+      ],
+      "prova": {
+        "domanda": "In una narrazione storica, «Romani urbem ceperunt» si traduce meglio con:",
+        "opzioni": [
+          "I Romani prendevano la città",
+          "I Romani presero la città",
+          "I Romani prenderanno la città",
+          "I Romani prendono la città"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È un fatto concluso nel passato: passato remoto. Mai imperfetto, presente o futuro."
+      },
+      "perche": "Succede anche in italiano: «Ieri vidi Marco» (racconto) e «Ho visto Marco» (ora lo so). Il latino ha una sola forma per entrambe."
+    },
+    {
+      "testo": "In un racconto latino i verbi hanno due <b>funzioni</b>. Il <b>perfetto</b> porta avanti la storia (azioni, una dopo l'altra). L'<b>imperfetto</b> descrive lo sfondo (che cosa accadeva, che cosa si faceva abitualmente). Esempio: «Pueri in horto <b>ludebant</b>. Subito pater <b>venit</b>, et pueri domum <b>cucurrerunt</b>.» Traduzione: «I ragazzi giocavano nell'orto. All'improvviso il padre arrivò, e i ragazzi corsero a casa.» <i>Ludebant</i> è lo sfondo; <i>venit</i> e <i>cucurrerunt</i> sono i fatti. In questa frase <i>venit</i> è perfetto proprio perché si trova insieme a <i>cucurrerunt</i>.",
+      "spiegazioni_alternative": [
+        "Imperfetto = sfondo e abitudini; perfetto = fatti in sequenza.",
+        "Un perfetto spesso arriva dopo un 'subito' (subito, repente, tum)."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Sol lucebat; nautae navem paraverunt»",
+        "lucebat: imperfetto di luceo, sfondo: «il sole splendeva».",
+        "paraverunt: perfetto di paro, azione: «prepararono».",
+        "«Il sole splendeva; i marinai prepararono la nave»."
+      ],
+      "prova": {
+        "domanda": "«Nubes erant, sed pueri in agro laboraverunt». Quale verbo è lo sfondo?",
+        "opzioni": [
+          "laboraverunt: «lavorarono»",
+          "erant: «c'erano nuvole»",
+          "in agro: «nel campo»",
+          "pueri: «i ragazzi»"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "erant è imperfetto di sum: descrive la situazione. laboraverunt è il fatto concluso."
+      },
+      "perche": "Pensa a un film: l'imperfetto è la scena, il perfetto è l'azione che si muove. Rispetta questa differenza quando traduci."
+    },
+    {
+      "testo": "Alcuni fatti accadono <b>prima</b> di altri. Il latino usa il <b>piuccheperfetto</b> per un fatto concluso prima di un altro fatto <b>passato</b>. «Cum Caesar venit, hostes fugerant» = «Quando Cesare arrivò, i nemici erano già fuggiti». Per un fatto concluso prima di un altro fatto <b>futuro</b> usa il <b>futuro anteriore</b>. «Ubi hostes fugerint, urbem intrabimus» = «Quando i nemici saranno fuggiti, entreremo in città». Per tradurre bene, chiediti sempre: questo fatto è accaduto prima o dopo l'altro?",
+      "spiegazioni_alternative": [
+        "Piuccheperfetto = prima di un passato. Futuro anteriore = prima di un futuro.",
+        "Postquam e ubi (appena) vogliono il perfetto indicativo."
+      ],
+      "esempio_svolto": [
+        "Ordinare gli eventi di «Postquam hostes fugerunt, Romani castra posuerunt»",
+        "Prima: i nemici fuggirono (postquam + perfetto).",
+        "Dopo: i Romani posero l'accampamento.",
+        "Postquam = «dopo che»."
+      ],
+      "prova": {
+        "domanda": "«Romani, qui urbem ceperant, laeti erant». Il fatto più antico è:",
+        "opzioni": [
+          "Non si può dire",
+          "La presa della città (ceperant)",
+          "La gioia dei Romani (laeti erant)",
+          "Si svolgono insieme"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ceperant è piuccheperfetto: azione conclusa prima dell'imperfetto erant. I Romani erano lieti perché avevano preso la città."
+      },
+      "perche": "Il futuro anteriore in italiano suona un po' letterario: spesso lo traduci con il futuro semplice («quando i nemici fuggiranno»), ma devi capire che è anteriore.",
+      "interattivo": true
+    },
+    {
+      "testo": "Mettiamo in ordine i tempi con un quadro. <b>Vocabat</b> (imperfetto): «chiamava», sfondo. <b>Vocavit</b> (perfetto): «chiamò / ha chiamato», fatto concluso. <b>Vocaverat</b> (piuccheperfetto): «aveva chiamato», prima di un altro passato. <b>Vocabit</b> (futuro semplice): «chiamerà». <b>Vocaverit</b> (futuro anteriore): «avrà chiamato», prima di un altro futuro. Se in una frase compaiono due verbi, guarda il rapporto: sono contemporanei, uno precede o uno segue?",
+      "spiegazioni_alternative": [
+        "Anteriore: tema del perfetto + -era-/-er-.",
+        "Se vedi iam (già) con il piuccheperfetto, l'anteriorità è sicura."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Cum pueri venerunt, magister iam discesserat»",
+        "venerunt: perfetto, i ragazzi arrivarono.",
+        "discesserat: piuccheperfetto: il maestro era già partito.",
+        "«Quando i ragazzi arrivarono, il maestro era già partito»."
+      ],
+      "prova": {
+        "domanda": "Quale verbo esprime «avrà chiamato»?",
+        "opzioni": [
+          "vocaverit",
+          "vocabit",
+          "vocaverat",
+          "vocavit"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "vocaverit = tema del perfetto + -erit: futuro anteriore. vocabit è futuro semplice."
+      },
+      "perche": "Il quadro è semplice: passato (imperfetto, perfetto, piuccheperfetto) e futuro (semplice, anteriore). I tempi anteriori sono quelli con il tema del perfetto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Cum hostes venerunt, Caesar iam discesserat». Che cosa accadde per primo?",
+      "opzioni": [
+        "L'arrivo dei nemici",
+        "Le due azioni sono contemporanee",
+        "Non è indicato",
+        "La partenza di Cesare"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La partenza di Cesare",
+      "spiegazione": "discesserat è piuccheperfetto: azione conclusa prima di venerunt."
+    },
+    {
+      "domanda": "Quale forma esprime un fatto compiuto prima di un altro fatto futuro?",
+      "opzioni": [
+        "venerat",
+        "venerit",
+        "venit",
+        "veniet"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "venerit",
+      "spiegazione": "venerit è futuro anteriore: tema del perfetto + -erit. venerat è passato."
+    },
+    {
+      "domanda": "Nella frase «Sol lucebat et nautae in nave laborabant» i verbi sono:",
+      "opzioni": [
+        "Futuri: annunciano",
+        "Piuccheperfetti: azioni anteriori",
+        "Imperfetti: descrivono lo sfondo",
+        "Perfetti: raccontano i fatti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Imperfetti: descrivono lo sfondo",
+      "spiegazione": "lucebat e laborabant hanno il segno -ba-: imperfetto, scena e abitudine."
+    },
+    {
+      "domanda": "«Postquam Caesar venit, hostes fugerunt» si traduce:",
+      "opzioni": [
+        "Dopo che Cesare arriverà, i nemici fuggiranno",
+        "Dopo che Cesare arrivò, i nemici fuggono",
+        "Dopo che Cesare arrivò, i nemici fuggirono",
+        "Mentre Cesare arrivava, i nemici fuggivano"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Dopo che Cesare arrivò, i nemici fuggirono",
+      "spiegazione": "Postquam vuole il perfetto: due fatti passati, uno dopo l'altro."
+    },
+    {
+      "domanda": "Quale coppia è corretta?",
+      "opzioni": [
+        "vocaverat: «avrà chiamato»; vocabat: «chiamerà»",
+        "vocaverat: «chiamerà»; vocabat: «chiamò»",
+        "vocaverat: «aveva chiamato»; vocabat: «chiamava»",
+        "vocaverat: «chiamava»; vocabat: «aveva chiamato»"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "vocaverat: «aveva chiamato»; vocabat: «chiamava»",
+      "spiegazione": "-erat = piuccheperfetto; -bat = imperfetto."
+    },
+    {
+      "domanda": "Nella frase «Pueri ludebant; subito pater venit et pueri cucurrerunt» quanti sono i verbi al perfetto?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Conta i verbi che portano avanti la storia, non quello di sfondo.",
+      "spiegazione": "venit e cucurrerunt sono perfetti (2). ludebant è imperfetto."
+    },
+    {
+      "domanda": "«Ubi te viderit, laetus erit». Qual è il rapporto tra i due fatti?",
+      "opzioni": [
+        "Prima vedrà, poi sarà lieto (futuro anteriore)",
+        "Prima sarà lieto, poi vedrà, in ordine inverso",
+        "I due fatti sono contemporanei e passati",
+        "Il primo verbo è un presente semplice"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Prima vedrà, poi sarà lieto (futuro anteriore)",
+      "spiegazione": "viderit = futuro anteriore (video, vidi). «Quando l'avrà visto, sarà lieto»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-03-a",
+      "type": "completa",
+      "lez": "Z2la03",
+      "liv": "base",
+      "titolo": "Imperfetto, perfetto, piuccheperfetto",
+      "q": "Scegli il tempo e traduci.",
+      "righe": [
+        "<b>vocabat</b> è {{s:*imperfetto|perfetto semplice|piuccheperfetto}}: {{r:chiamava}}",
+        "<b>vocavit</b> è {{s:imperfetto|*perfetto semplice|piuccheperfetto}}: {{r:chiamò|ha chiamato}}",
+        "<b>vocaverat</b> è {{s:imperfetto|perfetto semplice|*piuccheperfetto}}: {{r:aveva chiamato}}",
+        "<b>vocabit</b> è {{s:*futuro semplice|perfetto semplice|futuro anteriore}}: {{r:chiamerà}}",
+        "<b>vocaverit</b> è {{s:futuro semplice|perfetto semplice|*futuro anteriore}}: {{r:avrà chiamato}}"
+      ]
+    },
+    {
+      "id": "esz2la-03-b",
+      "type": "completa",
+      "lez": "Z2la03",
+      "liv": "medio",
+      "titolo": "L'ordine dei fatti",
+      "q": "Rispondi: quale azione accade prima?",
+      "righe": [
+        "<b>Postquam hostes fugerunt, Romani castra posuerunt.</b> Prima: {{s:*la fuga dei nemici|la costruzione dell'accampamento}}.",
+        "<b>Cum Caesar venit, hostes iam fugerant.</b> Prima: {{s:l'arrivo di Cesare|*la fuga dei nemici}}.",
+        "<b>Ubi hostes fugerint, urbem intrabimus.</b> Il verbo «fugerint» è al {{s:presente semplice|perfetto semplice|*futuro anteriore}}.",
+        "Traduci: «Pueri in horto ludebant. Subito pater venit.» {{r:I ragazzi giocavano nell'orto. All'improvviso il padre arrivò|I ragazzi giocavano nell'orto. Improvvisamente il padre arrivò|I ragazzi giocavano nell'orto. Subito il padre arrivò|I ragazzi giocavano nell'orto. All'improvviso il padre venne}}"
+      ]
+    },
+    {
+      "id": "esz2la-03-ap",
+      "type": "aperta",
+      "lez": "Z2la03",
+      "liv": "medio",
+      "titolo": "Imperfetto e perfetto in un racconto",
+      "q": "In un racconto latino, che differenza c'è tra il perfetto e l'imperfetto? Fai un esempio.",
+      "parole": [
+        30,
+        90
+      ],
+      "modello": "Il perfetto racconta i fatti che fanno avanzare la storia, uno dopo l'altro, e si traduce con il passato remoto o prossimo. L'imperfetto descrive lo sfondo, che cosa accadeva o si faceva abitualmente. Per esempio: «Pueri ludebant; subito pater venit». Ludebant è lo sfondo, venit è il fatto.",
+      "concetti": [
+        {
+          "k": "per",
+          "nome": "Perfetto: fatti concreti",
+          "sin": [
+            "perfetto",
+            "fatti",
+            "azioni",
+            "racconta"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "imp",
+          "nome": "Imperfetto: sfondo o abitudine",
+          "sin": [
+            "imperfetto",
+            "sfondo",
+            "descrive",
+            "abitudine",
+            "abituale"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio",
+          "sin": [
+            "ludebant",
+            "venit",
+            "esempio",
+            "per esempio",
+            "pueri"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "rem",
+          "nome": "Traduzione italiana",
+          "sin": [
+            "remoto",
+            "prossimo",
+            "passato"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ],
+      "errori": []
+    }
+  ]
+}

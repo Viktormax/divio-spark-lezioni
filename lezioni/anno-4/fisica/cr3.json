@@ -1,0 +1,132 @@
+{
+  "id": "cr3",
+  "titolo": "Circuiti RC e conduzione nei materiali",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un condensatore non si carica all'istante: il tempo dipende da R e C. È il principio dei timer, dei flash, dei filtri e dei lampeggiatori.",
+    "goals": [
+      "Descrivere carica e scarica di un condensatore",
+      "Usare la costante di tempo τ = RC",
+      "Descrivere conduttori, semiconduttori e superconduttori",
+      "Conoscere i rischi elettrici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un circuito <b>RC</b> (resistenza e condensatore in serie con generatore V) la carica avviene in modo esponenziale: <b>V_C(t) = V·(1 − e^(−t/τ))</b>, con <b>τ = R·C</b> (costante di tempo). In τ raggiunge il 63% di V, in 3τ il 95%, in 5τ il 99%. Scarica: <b>V_C = V₀·e^(−t/τ)</b>. Cambia R e C nella simulazione.",
+      "spiegazioni_alternative": [
+        "τ è il \"tempo caratteristico\": dopo 5τ si considera completata la carica.",
+        "R grande = corrente piccola = carica lenta. C grande = serve più carica = carica lenta."
+      ],
+      "esempio_svolto": [
+        "R = 10 kΩ, C = 100 µF",
+        "τ = 10⁴·10⁻⁴ = <b>1 s</b>",
+        "Dopo 3 s: 95% di V."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando R, il tempo di carica…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "τ = RC."
+      },
+      "perche": "Alla partenza ΔV_R è massima, quindi la corrente è alta e il condensatore si carica in fretta. Man mano che V_C sale, la corrente cala: l'approccio è sempre più lento. Da qui l'esponenziale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Scarica e usi</b>. Dopo la carica, staccando il generatore e chiudendo su R, il condensatore si scarica con lo stesso τ. Applicazioni: <b>temporizzatori</b> (555), <b>flash</b>, <b>filtri</b>, <b>pacemaker</b>, tastiere capacitive. L'energia ½CV² è dissipata come calore in R, indipendentemente dal valore di R.",
+      "spiegazioni_alternative": [
+        "Scarica: V₀ → V₀/e dopo τ (circa 37%)."
+      ],
+      "esempio_svolto": [
+        "τ = 2 s, V₀ = 10 V",
+        "Dopo 2 s: 3,7 V. Dopo 4 s: 1,35 V."
+      ],
+      "prova": {
+        "domanda": "Dopo τ in scarica, la tensione residua è circa…",
+        "opzioni": [
+          "37% di V₀",
+          "63% di V₀",
+          "50% di V₀",
+          "0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "e⁻¹ = 0,37."
+      },
+      "perche": "Il risultato è sorprendente ma vero: durante la carica, metà dell'energia del generatore (QV) va nel condensatore (½QV) e metà è dissipata in R, qualunque sia R."
+    },
+    {
+      "testo": "<b>Materiali</b>. <b>Conduttori</b> (metalli): molti elettroni liberi, ρ piccola, cresce con T. <b>Isolanti</b>: pochi portatori. <b>Semiconduttori</b> (Si, Ge): pochi portatori ma la resistività <i>cala</i> con T e con il drogaggio: base di diodi e transistor. <b>Superconduttori</b>: sotto una temperatura critica la resistenza è esattamente zero. <b>Sicurezza</b>: gli effetti dipendono dalla corrente nel corpo (circa 30 mA possono essere pericolosi): interruttori differenziali e messa a terra.",
+      "spiegazioni_alternative": [
+        "Metalli: più caldo = più resistenza. Semiconduttori: più caldo = meno resistenza."
+      ],
+      "esempio_svolto": [
+        "Il differenziale scatta quando la corrente di dispersione supera circa 30 mA: protegge dal contatto accidentale."
+      ],
+      "prova": {
+        "domanda": "Il silicio, un semiconduttore, scaldandolo ha resistività che…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "resta",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Più portatori."
+      },
+      "perche": "Nei semiconduttori il calore libera più elettroni (più portatori), e il guadagno supera l'aumento degli urti; nei metalli i portatori sono già tanti e prevalgono gli urti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "R = 5 kΩ, C = 20 µF: τ (ms)",
+      "risposta_numerica": 100,
+      "tolleranza": 1,
+      "suggerimento": "RC.",
+      "spiegazione": "0,1 s."
+    },
+    {
+      "domanda": "C a V = 12 V, dopo 5τ carica ≈ (V)",
+      "risposta_numerica": 11.9,
+      "tolleranza": 0.1,
+      "suggerimento": "99%.",
+      "spiegazione": "11,9 V."
+    },
+    {
+      "domanda": "τ = 2 s, V₀ = 20 V scarica: dopo 2 s (V)",
+      "risposta_numerica": 7.4,
+      "tolleranza": 0.2,
+      "suggerimento": "20·0,368.",
+      "spiegazione": "7,36."
+    },
+    {
+      "domanda": "Per un timer più lungo si usa…",
+      "opzioni": [
+        "R e C maggiori",
+        "R minore",
+        "C minore",
+        "V maggiore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "R e C maggiori",
+      "spiegazione": "τ = RC."
+    },
+    {
+      "domanda": "Superconduttore: la resistenza sotto T critica è…",
+      "opzioni": [
+        "nulla",
+        "piccola",
+        "costante",
+        "negativa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nulla",
+      "spiegazione": "Zero."
+    }
+  ]
+}

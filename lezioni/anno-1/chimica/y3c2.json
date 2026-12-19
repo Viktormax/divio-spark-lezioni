@@ -1,0 +1,198 @@
+{
+  "id": "y3c2",
+  "titolo": "Passaggi di stato, diagrammi di stato e calorimetria",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Scaldare il ghiaccio non fa sempre aumentare la temperatura: durante la fusione la temperatura si ferma. Qui capisci perché, impari a leggere un diagramma di stato e a calcolare quanta energia serve per portare una sostanza da uno stato a un altro.",
+    "goals": [
+      "Interpretare curve di riscaldamento e diagrammi di stato P-T",
+      "Calcolare il calore di riscaldamento Q = m·c·ΔT e il calore latente Q = m·L",
+      "Risolvere problemi di equilibrio termico con più fasi",
+      "Spiegare sublimazione, punto triplo e punto critico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Curva di riscaldamento</b>. Scaldando ghiaccio a potenza costante la temperatura sale, poi <b>si ferma a 0 °C</b> durante la fusione, risale fino a 100 °C, si ferma di nuovo durante l'ebollizione, e infine il vapore si scalda. Nei tratti obliqui l'energia aumenta l'energia cinetica delle particelle (la temperatura cresce); nei tratti piatti serve a rompere i legami tra le particelle (energia potenziale), non a scaldare. Il tratto di ebollizione è molto più lungo di quello di fusione: servono 2260 J/g contro 334 J/g.",
+      "esempio_svolto": [
+        "Acqua: calore latente di fusione 334 J/g e di vaporizzazione 2260 J/g. Confronta le due energie per 100 g.",
+        "Fusione: 100 · 334 = 33 400 J.",
+        "Vaporizzazione: 100 · 2260 = 226 000 J.",
+        "Rapporto: 226 000/33 400 ≈ <b>6,8</b>: evaporare costa quasi 7 volte più che fondere."
+      ],
+      "prova": {
+        "domanda": "Durante la fusione del ghiaccio a pressione ambiente, fornendo calore la temperatura…",
+        "opzioni": [
+          "resta 0 °C",
+          "sale lentamente",
+          "scende",
+          "sale a 100 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il calore rompe i legami del solido; T resta costante finché c'è solido."
+      },
+      "perche": "La temperatura misura l'energia cinetica media delle particelle; il calore latente cambia solo la loro organizzazione. Per questo una pentola d'acqua che bolle resta a 100 °C anche se alzi la fiamma: cambia solo la velocità con cui evapora."
+    },
+    {
+      "testo": "<b>Calorimetria</b>. Calore per riscaldare: <b>Q = m·c·ΔT</b> (c = calore specifico; acqua liquida c = 4,18 J/(g·K), ghiaccio 2,09, vapore 2,01). Calore per cambiare stato: <b>Q = m·L</b>. Esempio: 100 g di ghiaccio a 0 °C diventano acqua a 20 °C: Q = 100·334 + 100·4,18·20 = 33 400 + 8360 = <b>41 760 J</b>. Da −10 °C a vapore a 100 °C: 2090 + 33 400 + 41 800 + 226 000 = <b>303 290 J</b>. Con c in J/(g·K) la massa va in grammi e ΔT in K o °C (stessa differenza).",
+      "esempio_svolto": [
+        "Calore per portare 100 g di ghiaccio da −10 °C a vapore a 100 °C.",
+        "Ghiaccio −10 → 0 °C: 100 · 2,09 · 10 = <b>2090 J</b>.",
+        "Fusione: 100 · 334 = <b>33 400 J</b>.",
+        "Acqua 0 → 100 °C: 100 · 4,18 · 100 = <b>41 800 J</b>.",
+        "Vaporizzazione: 100 · 2260 = <b>226 000 J</b>. Totale <b>303 290 J ≈ 3,0·10⁵ J</b>."
+      ],
+      "prova": {
+        "domanda": "Quale tratto richiede più energia per 100 g d'acqua?",
+        "opzioni": [
+          "fusione a 0 °C",
+          "riscaldamento di 0→100 °C",
+          "tutti uguali",
+          "vaporizzazione a 100 °C"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "226 000 J contro 33 400 J e 41 800 J."
+      },
+      "perche": "Per problemi con più fasi si scrive una riga per ogni tratto (riscaldamento o passaggio) e si somma. Un grafico di T in funzione del calore aiuta a non saltare nessun pezzo."
+    },
+    {
+      "testo": "<b>Equilibrio termico con cambiamento di stato</b>. Se si mescolano corpi a temperature diverse, il calore ceduto dal più caldo è uguale a quello assorbito dal più freddo: ΣQ = 0. Esempio: 150 g di acqua a 40 °C su 50 g di ghiaccio a 0 °C. Calore massimo cedibile raffreddando l'acqua fino a 0 °C: 150·4,18·40 = 25 080 J. Per fondere tutto il ghiaccio: 50·334 = 16 700 J: ne avanzano 8380 J che scaldano i 200 g totali: ΔT = 8380/(200·4,18) = <b>10,0 °C</b>. Temperatura finale 10 °C. Se i J cedibili fossero stati meno di 16 700 J, la temperatura finale sarebbe 0 °C con del ghiaccio rimasto.",
+      "esempio_svolto": [
+        "150 g di acqua a 40 °C versati su 50 g di ghiaccio a 0 °C. Temperatura finale.",
+        "Calore cedibile fino a 0 °C: 150 · 4,18 · 40 = 25 080 J.",
+        "Fusione di tutto il ghiaccio: 50 · 334 = 16 700 J → bastano.",
+        "Resto 8380 J scaldano 200 g: ΔT = 8380/(200 · 4,18) = <b>10,0 °C</b>."
+      ],
+      "prova": {
+        "domanda": "Se il calore cedibile dall'acqua calda è minore di quello per fondere tutto il ghiaccio, la temperatura finale è…",
+        "opzioni": [
+          "maggiore di 0 °C",
+          "minore di 0 °C",
+          "100 °C, in ebollizione",
+          "0 °C, con ghiaccio"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il ghiaccio non si fonde del tutto e il sistema resta a 0 °C."
+      },
+      "perche": "La prima domanda è sempre: bastano i joule dell'acqua calda per fondere tutto il ghiaccio? Se sì, T finale &gt; 0 °C; se no, T finale = 0 °C. Il bilancio dei joule risponde."
+    },
+    {
+      "testo": "<b>Diagramma di stato (P-T)</b>. Le curve separano solido, liquido e aeriforme. Sono tre: fusione (S-L), vaporizzazione (L-V), sublimazione (S-V). Si incontrano nel <b>punto triplo</b>, dove coesistono i tre stati (acqua: 0,01 °C e 0,006 atm; CO₂: −56,6 °C e 5,11 atm). La curva L-V finisce nel <b>punto critico</b> (acqua 374 °C, 218 atm; CO₂ 31 °C, 73 atm): oltre, non c'è più distinzione tra liquido e gas (fluido supercritico). La CO₂ a 1 atm sublima a −78,5 °C: non esiste CO₂ liquida a pressione ambiente. Nell'acqua la curva di fusione ha pendenza negativa: aumentando la pressione il ghiaccio fonde. Usa la simulazione per cambiare T e P.",
+      "esempio_svolto": [
+        "Nel diagramma dell'acqua porta il punto a −5 °C e 1 atm e poi riscaldalo fino a 25 °C.",
+        "A −5 °C e 1 atm: <b>solido</b>.",
+        "A 0 °C attraversa la curva di fusione: <b>liquido</b>.",
+        "Quindi a 1 atm l'acqua fonde a 0 °C e bolle a 100 °C."
+      ],
+      "prova": {
+        "domanda": "Nel diagramma della CO₂, a 1 atm e −80 °C la CO₂ è…",
+        "opzioni": [
+          "liquida",
+          "gassosa",
+          "solida",
+          "supercritica"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "A 1 atm la sublimazione avviene a −78,5 °C: a −80 °C è solido."
+      },
+      "perche": "Il diagramma dice quale stato è stabile in ogni condizione. Cambiando solo la pressione si può far bollire l'acqua a 70 °C (in montagna, o sottovuoto) oppure impedirle di bollire a 120 °C (pentola a pressione).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) sommare Q = m·c·ΔT anche durante il passaggio di stato (qui T non cambia); (2) usare c dell'acqua per ghiaccio e vapore, che hanno c diversi; (3) mescolare kJ e J; (4) dimenticare che i tratti di passaggio di stato non dipendono da ΔT; (5) confondere calore e temperatura. Il calore si misura in joule, la temperatura in kelvin o °C. Controllo: Q positivo = energia assorbita; negativo = ceduta.",
+      "esempio_svolto": [
+        "Quanti kJ per portare 2,0 kg di acqua da 20 °C a 100 °C?",
+        "Q = 2000 · 4,18 · 80 = 668 800 J ≈ <b>6,7·10² kJ</b> (2 cifre).",
+        "Con una potenza di 2000 W: t = 668 800/2000 ≈ <b>334 s ≈ 5,6 min</b>."
+      ],
+      "prova": {
+        "domanda": "Con 1 J si scalda di più…",
+        "opzioni": [
+          "1 kg di acqua",
+          "1 g di acqua",
+          "1 L di acqua",
+          "tutti ugualmente"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ΔT = Q/(m·c): minore è la massa, maggiore è ΔT."
+      },
+      "perche": "Il calore è energia in transito; la temperatura è una misura dell'agitazione. Due corpi con la stessa temperatura non scambiano calore; con masse diverse possono contenere energie molto diverse."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Calore (J) per fondere 100 g di ghiaccio a 0 °C (L = 334 J/g):",
+      "risposta_numerica": 33400,
+      "tolleranza": 1,
+      "suggerimento": "Q = m·L.",
+      "spiegazione": "100 · 334."
+    },
+    {
+      "domanda": "Calore (J) per scaldare 100 g di acqua da 0 °C a 100 °C (c = 4,18 J/(g·K)):",
+      "risposta_numerica": 41800,
+      "tolleranza": 5,
+      "suggerimento": "Q = m·c·ΔT.",
+      "spiegazione": "100 · 4,18 · 100."
+    },
+    {
+      "domanda": "Calore (J) per portare 100 g di ghiaccio a 0 °C in acqua a 20 °C:",
+      "risposta_numerica": 41760,
+      "tolleranza": 5,
+      "suggerimento": "Prima la fusione, poi il riscaldamento.",
+      "spiegazione": "33 400 + 8360."
+    },
+    {
+      "domanda": "Calore totale (J) per portare 100 g di ghiaccio da −10 °C a vapore a 100 °C (c ghiaccio 2,09; L fusione 334; c acqua 4,18; L vaporizzazione 2260):",
+      "risposta_numerica": 303290,
+      "tolleranza": 20,
+      "suggerimento": "Quattro tratti: ghiaccio, fusione, acqua, vaporizzazione.",
+      "spiegazione": "2090 + 33 400 + 41 800 + 226 000 = 303 290."
+    },
+    {
+      "domanda": "150 g di acqua a 40 °C su 50 g di ghiaccio a 0 °C. Temperatura finale (°C):",
+      "risposta_numerica": 10,
+      "tolleranza": 0.2,
+      "suggerimento": "Verifica prima se il calore dell'acqua basta a fondere tutto il ghiaccio.",
+      "spiegazione": "Restano 8380 J: ΔT = 8380/(200 · 4,18) = 10,02."
+    },
+    {
+      "domanda": "Quanti minuti servono a una resistenza da 2000 W per portare 2,0 kg d'acqua da 20 °C a 100 °C? (arrotonda a 0,1)",
+      "risposta_numerica": 5.6,
+      "tolleranza": 0.1,
+      "suggerimento": "Q = m·c·ΔT, poi t = Q/P.",
+      "spiegazione": "668 800/2000 = 334 s = 5,6 min."
+    },
+    {
+      "domanda": "Nel diagramma di stato, il punto in cui coesistono solido, liquido e vapore è il punto…",
+      "opzioni": [
+        "triplo",
+        "critico",
+        "di ebollizione",
+        "di fusione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "triplo",
+      "spiegazione": "Per definizione il punto triplo."
+    },
+    {
+      "domanda": "La CO₂ solida a 1 atm, scaldata, passa direttamente a gas. Il fenomeno si chiama…",
+      "opzioni": [
+        "fusione",
+        "condensazione",
+        "sublimazione",
+        "brinamento"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "sublimazione",
+      "spiegazione": "Solido → aeriforme."
+    },
+    {
+      "domanda": "Rapporto tra calore di vaporizzazione e di fusione per la stessa massa d'acqua (2260/334, un decimale):",
+      "risposta_numerica": 6.8,
+      "tolleranza": 0.1,
+      "suggerimento": "Dividi i due valori.",
+      "spiegazione": "2260/334 = 6,77."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "p1",
+  "titolo": "Il teorema con i quadrati",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un falegname controlla che un angolo sia retto con la regola 3-4-5: segna 3 metri su un lato, 4 sull'altro, e la diagonale deve misurare esattamente 5. Perché funziona? È il teorema di Pitagora, uno dei risultati più usati di tutta la matematica.",
+    "goals": [
+      "Riconoscere cateti e ipotenusa",
+      "Spiegare cosa dice il teorema usando le aree dei quadrati",
+      "Capire perché non vale a + b = c"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un triangolo rettangolo i due lati che formano l'angolo retto sono i <b>cateti</b>. Il lato opposto all'angolo retto è l'<b>ipotenusa</b>, sempre il più lungo. Disegna un quadrato su ciascun lato: l'area dei due quadrati sui cateti, sommata, è uguale all'area del quadrato sull'ipotenusa.",
+      "approfondimento": "Il teorema è noto da oltre 3500 anni: tavolette babilonesi (Plimpton 322) elencano già terne pitagoriche. Esistono centinaia di dimostrazioni diverse, tra cui una del presidente americano James Garfield.",
+      "spiegazioni_alternative": [
+        "Pensa a delle piastrelle quadrate da 1 × 1. Quelle che servono per coprire i due quadrati piccoli sono esattamente tante quante servono per coprire il quadrato grande.",
+        "Immagina di riempire i due quadrati piccoli di vernice e di versarla nel quadrato grande: lo riempie senza avanzi e senza mancanze."
+      ],
+      "prova": {
+        "domanda": "Cateti 3 e 4. Quanto vale l'area del quadrato sull'ipotenusa?",
+        "opzioni": [
+          "25",
+          "7",
+          "12",
+          "49"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9 + 16 = 25."
+      },
+      "perche": "Perché compaiono i quadrati? L'area di un quadrato è lato × lato, cioè il lato elevato al quadrato. Il teorema parla di aree, non di lunghezze: per questo vedi a², b², c² e non somme semplici.",
+      "interattivo": true
+    },
+    {
+      "testo": "In formula: <b>a² + b² = c²</b>, dove c è l'ipotenusa. Vale solo nei triangoli <b>rettangoli</b>. Cambia i cateti con i cursori e controlla che la somma torni sempre.",
+      "approfondimento": "Vale anche il contrario: se in un triangolo a² + b² = c², allora è rettangolo. Se a² + b² > c² il triangolo è acutangolo, se a² + b² < c² è ottusangolo.",
+      "spiegazioni_alternative": [
+        "Regola pratica: prendi il lato più lungo. Eleva tutti i lati al quadrato e guarda se i due piccoli sommano il grande."
+      ],
+      "esempio_svolto": [
+        "Il triangolo 5, 12, 13 è rettangolo?",
+        "Il lato più lungo è 13: sarebbe l'ipotenusa.",
+        "Calcola 5² + 12² = 25 + 144 = <b>169</b>.",
+        "Calcola 13² = <b>169</b>. Sono uguali: il triangolo è rettangolo."
+      ],
+      "prova": {
+        "domanda": "Un triangolo ha lati 6, 8, 10. È rettangolo?",
+        "opzioni": [
+          "Sì, perché 36 + 64 = 100",
+          "No, perché 6 + 8 ≠ 10",
+          "No, perché 10 è troppo lungo",
+          "Non si può sapere"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6² + 8² = 36 + 64 = 100 = 10²."
+      },
+      "perche": "Non puoi sommare le lunghezze: 3 + 4 = 7, ma la diagonale misura 5. La diagonale \"taglia la strada\" rispetto al percorso a L. Il teorema dice di quanto, ma con le aree.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le <b>terne pitagoriche</b> sono tre numeri interi che rispettano la formula: 3-4-5, 5-12-13, 8-15-17, 7-24-25. Ogni multiplo di una terna è ancora una terna: 6-8-10, 9-12-15…",
+      "approfondimento": "Le terne sono infinite. Una formula per generarle: per m > n, i tre numeri sono (m² − n², 2mn, m² + n²). Con m = 2 e n = 1 ottieni 3-4-5. Con m = 3 e n = 2 ottieni 5-12-13.",
+      "spiegazioni_alternative": [
+        "Riconoscile come facce note. Vedi un 3 e un 4? Sospetta 5. Vedi 5 e 12? Sospetta 13. Vedi 6 e 8? È il doppio di 3-4, quindi il terzo è 10."
+      ],
+      "prova": {
+        "domanda": "Cateti 9 e 12. Quanto vale l'ipotenusa?",
+        "opzioni": [
+          "15",
+          "21",
+          "18",
+          "13"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9-12 è 3 volte 3-4, quindi l'ipotenusa è 3 · 5 = 15."
+      },
+      "perche": "Servono perché nei compiti i numeri sono scelti proprio così, per avere risultati interi. Se riconosci una terna, risparmi tutti i calcoli."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L'ipotenusa di un triangolo rettangolo è…",
+      "opzioni": [
+        "il lato opposto all'angolo retto, il più lungo",
+        "uno dei lati che formano l'angolo retto",
+        "il lato più corto",
+        "la somma dei cateti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il lato opposto all'angolo retto, il più lungo",
+      "spiegazione": "È il lato di fronte all'angolo retto e il più lungo."
+    },
+    {
+      "domanda": "Cateti 5 e 12. Quanto vale l'area del quadrato sull'ipotenusa?",
+      "opzioni": [
+        "169",
+        "17",
+        "60",
+        "119"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "169",
+      "spiegazione": "25 + 144 = 169."
+    },
+    {
+      "domanda": "Il teorema di Pitagora vale…",
+      "opzioni": [
+        "in tutti i triangoli",
+        "solo nei triangoli rettangoli",
+        "solo nei triangoli isosceli",
+        "solo nei triangoli equilateri"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "solo nei triangoli rettangoli",
+      "spiegazione": "Serve l'angolo retto."
+    },
+    {
+      "domanda": "Cateti 6 e 8. Quanto vale l'ipotenusa?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "√(36 + 64).",
+      "spiegazione": "√100 = 10."
+    },
+    {
+      "domanda": "Un triangolo ha lati 7, 24, 25. È rettangolo?",
+      "opzioni": [
+        "Sì, perché 49 + 576 = 625",
+        "No, perché 7 + 24 ≠ 25",
+        "No, perché 25 è dispari",
+        "Dipende dagli angoli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sì, perché 49 + 576 = 625",
+      "spiegazione": "7² + 24² = 625 = 25²."
+    }
+  ]
+}

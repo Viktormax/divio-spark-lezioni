@@ -1,0 +1,146 @@
+{
+  "id": "ast1",
+  "titolo": "La preistoria: grotte, megaliti e nuraghi",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Prima della scrittura le persone dipingevano, scolpivano e costruivano. Nessun libro ci racconta perché, quindi le opere sono la fonte: bisogna leggerle come indizi.",
+    "goals": [
+      "Distinguere Paleolitico e Neolitico nell'arte",
+      "Descrivere pitture rupestri e statuette",
+      "Riconoscere megaliti, dolmen e nuraghi",
+      "Usare un metodo per leggere un'opera"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Come si legge un'opera.</b> Prima di studiarla, si risponde a quattro domande: <b>Che cos'è?</b> (tipo, tecnica, materiale) · <b>Chi, quando, dove?</b> (autore o civiltà, data, luogo) · <b>Che cosa rappresenta e a che cosa serve?</b> (soggetto e funzione) · <b>Come è fatta?</b> (forma, proporzioni, colori, composizione). Applicalo a ogni immagine di questo corso. La <b>scheda opera</b> nell'immagine raccoglie i dati essenziali.",
+      "spiegazioni_alternative": [
+        "Quattro domande: che cos'è, chi-quando-dove, soggetto e funzione, com'è fatta.",
+        "Se manca un dato, scrivi \"non noto\": è un'informazione anche quella."
+      ],
+      "esempio_svolto": [
+        "Applicalo",
+        "Statuetta di calcare alta 11 cm, ritrovata in Austria, circa 25.000 anni fa, donna dalle forme molto piene: Venere di Willendorf. Funzione ipotizzata: simbolo di fertilità (è un'ipotesi, non una certezza)."
+      ],
+      "prova": {
+        "domanda": "Quale domanda NON fa parte della lettura di un'opera?",
+        "opzioni": [
+          "Quanto costerebbe oggi?",
+          "Che cos'è?",
+          "Chi, quando, dove?",
+          "Che cosa rappresenta e a che cosa serve?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le quattro domande riguardano materiale, contesto, soggetto e forma."
+      },
+      "perche": "Per l'arte antica spesso mancano nomi e testi. Un metodo ordinato permette di ricavare informazioni da ciò che si vede, esattamente come fa uno storico con una fonte.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Paleolitico</b> (età della pietra antica, fino a circa 10.000 anni a.C.): gruppi di cacciatori-raccoglitori nomadi. L'arte: <b>pitture rupestri</b> nelle grotte (Altamira in Spagna, Lascaux in Francia) con animali realizzati con ocra, carbone, ossidi e talvolta soffiando il colore con ossa cave; e <b>statuette femminili</b> (Venere di Willendorf, circa 25.000 anni a.C.). Gli animali sono resi con grande naturalismo, sfruttando le sporgenze della roccia per dare volume. Le interpretazioni sono ipotesi: riti di caccia, magia propiziatoria, racconto. Niente è sicuro.",
+      "spiegazioni_alternative": [
+        "Paleolitico = nomadi, caccia, grotte, animali, statuette.",
+        "I colori sono minerali e carbone: ocra gialla/rossa, nero di carbone."
+      ],
+      "esempio_svolto": [
+        "Ricostruzione",
+        "Ocra rossa polverizzata, mescolata con grasso o acqua, applicata con le dita o soffiata sulla roccia attorno a una mano: nasce la \"mano in negativo\"."
+      ],
+      "prova": {
+        "domanda": "Le pitture rupestri paleolitiche rappresentano soprattutto…",
+        "opzioni": [
+          "animali",
+          "paesaggi",
+          "scene di città",
+          "ritratti di re"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Bisonti, cavalli, tori: gli animali cacciati."
+      },
+      "perche": "Le grotte sono dipinte in zone buie e lontane dall'ingresso: non erano decorazioni da vivere. Questo è un indizio che sostiene l'ipotesi di un uso rituale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Neolitico</b> (da circa 10.000 anni fa): agricoltura e villaggi stabili. Nascono la ceramica, l'architettura e i <b>megaliti</b> (\"grandi pietre\"): il <b>menhir</b> (pietra infissa verticalmente), il <b>dolmen</b> (due o più menhir verticali con una lastra orizzontale, tomba o altare), il <b>cromlech</b> (cerchio di menhir). <b>Stonehenge</b> (Inghilterra, costruito in più fasi tra circa 3000 e 1500 a.C.) è un cromlech con <b>triliti</b> (due pilastri e un architrave): l'asse principale è allineato con il sorgere del sole al solstizio d'estate. In <b>Sardegna</b> la civiltà nuragica (dal II millennio a.C.) costruì i <b>nuraghi</b>: torri a tronco di cono con camere coperte da falsa cupola (<i>tholos</i>), fatte di grandi blocchi di pietra a secco. <b>Su Nuraxi di Barumini</b> è patrimonio UNESCO (1997). I <b>bronzetti nuragici</b> sono piccole statue di guerrieri, arcieri e capitribù.",
+      "spiegazioni_alternative": [
+        "Menhir = pietra in piedi. Dolmen = due pietre in piedi + una sopra. Cromlech = cerchio di menhir.",
+        "Nuraghe = torre di pietra a secco, tipica della Sardegna."
+      ],
+      "esempio_svolto": [
+        "Architettura a secco",
+        "\"A secco\" vuol dire senza malta: i blocchi sono tenuti insieme dal loro peso e dall'incastro."
+      ],
+      "prova": {
+        "domanda": "Un dolmen è…",
+        "opzioni": [
+          "una struttura con pietre verticali e una lastra orizzontale",
+          "un cerchio di pietre",
+          "una grotta dipinta",
+          "una torre a tronco di cono"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tombe o altari megalitici."
+      },
+      "perche": "Stonehenge e i nuraghi mostrano che una società senza scrittura poteva coordinare centinaia di persone per costruire opere enormi, con conoscenze astronomiche e ingegneristiche.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Le pitture di Altamira e Lascaux risalgono al…",
+      "opzioni": [
+        "Paleolitico",
+        "Neolitico",
+        "Medioevo",
+        "periodo romano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Paleolitico",
+      "spiegazione": "Cacciatori-raccoglitori, oltre 15.000 anni fa."
+    },
+    {
+      "domanda": "Che cos'è un menhir?",
+      "opzioni": [
+        "Una pietra eretta verticalmente",
+        "Una tomba a camera sotterranea",
+        "Una torre nuragica a tronco di cono",
+        "Una pittura rupestre su parete"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Una pietra eretta verticalmente",
+      "spiegazione": "Megalite verticale."
+    },
+    {
+      "domanda": "I nuraghi sono tipici di…",
+      "opzioni": [
+        "Sardegna",
+        "Egitto",
+        "Grecia",
+        "Inghilterra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sardegna",
+      "spiegazione": "Civiltà nuragica."
+    },
+    {
+      "domanda": "La Venere di Willendorf è alta circa (cm)…",
+      "risposta_numerica": 11,
+      "tolleranza": 1,
+      "suggerimento": "Una statuetta da tenere in mano.",
+      "spiegazione": "Circa 11 cm."
+    },
+    {
+      "domanda": "Perché l'interpretazione delle pitture rupestri è un'ipotesi?",
+      "opzioni": [
+        "Non esistono testi scritti che la spieghino",
+        "Perché sono state dipinte da poco tempo",
+        "Perché sono troppo rovinate per vederle",
+        "Perché sono state ridipinte più volte"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Non esistono testi scritti che la spieghino",
+      "spiegazione": "Siamo prima della scrittura."
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "id": "Z2ch05",
+  "titolo": "Le proprietà periodiche",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nella tavola le proprietà non sono messe a caso: crescono o calano seguendo righe e colonne. Il sodio si taglia con il coltello e brucia nell'acqua, il cloro è un gas velenoso. Eppure sono vicini di casa. Che cosa cambia da sinistra a destra?",
+    "goals": [
+      "Prevedere l'andamento del raggio atomico nella tavola",
+      "Spiegare l'energia di ionizzazione e dedurre da essa gli elettroni di valenza",
+      "Usare l'elettronegatività per confrontare elementi",
+      "Collegare le tendenze al carattere metallico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due idee spiegano tutto. Scendendo in un gruppo si aggiunge un <b>livello</b>: l'atomo è più grande. Andando verso destra in un periodo il livello è lo stesso ma i <b>protoni aumentano</b>: il nucleo attira di più gli elettroni e l'atomo si stringe. Gli elettroni interni <b>schermano</b> la carica del nucleo, quelli dello stesso livello schermano poco.",
+      "spiegazioni_alternative": [
+        "Più protoni significa una calamita più forte: gli elettroni dello stesso livello vengono tirati più vicino."
+      ],
+      "esempio_svolto": [
+        "Perché il sodio è più grande del cloro, pur essendo nello stesso periodo?",
+        "Entrambi hanno elettroni nel livello 3.",
+        "Na ha 11 protoni, Cl ne ha 17: la carica positiva che attira il livello 3 è maggiore in Cl.",
+        "Il livello 3 si stringe: Na circa 186 pm, Cl circa 99 pm."
+      ],
+      "prova": {
+        "domanda": "Quale atomo è più grande?",
+        "opzioni": [
+          "Sodio",
+          "Litio",
+          "Potassio",
+          "Sono uguali"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "K, Na e Li sono nel gruppo 1. Il potassio ha più livelli (4) ed è il più grande."
+      },
+      "perche": "Scendi nel gruppo: più livelli, più grande. Vai a destra nel periodo: più cariche nel nucleo, più piccolo."
+    },
+    {
+      "testo": "<b>Raggio atomico</b> (pm, 1 pm = 10⁻¹² m). Gruppo 1: Li 152, Na 186, K 227, Rb 248, Cs 265. Periodo 3: Na 186, Mg 160, Al 143, Si 118, P 110, S 103, Cl 99. Nel gruppo cresce di circa 40-50 pm a ogni livello, nel periodo cala tra sinistra e destra del 45% circa. Gli <b>ioni</b> cambiano: un catione è più piccolo dell'atomo (perde il livello esterno), un anione è più grande (più elettroni che si respingono).",
+      "esempio_svolto": [
+        "Calcola di quanto cala il raggio da Na a Cl.",
+        "Na = 186 pm, Cl = 99 pm.",
+        "Differenza: 186 − 99 = 87 pm.",
+        "In percentuale: 87/186 ≈ <b>47%</b>.",
+        "Na⁺ è molto più piccolo di Na: ha perso tutto il livello 3."
+      ],
+      "prova": {
+        "domanda": "Quale particella è più grande?",
+        "opzioni": [
+          "Cl",
+          "Ar",
+          "Sono uguali",
+          "Cl⁻"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Cl⁻ ha 18 elettroni attirati da 17 protoni: è più grande di Cl, che ne ha 17."
+      },
+      "perche": "I valori variano un po' da fonte a fonte, ma la tendenza è sempre la stessa. Per questo ci interessa il confronto, non il numero esatto."
+    },
+    {
+      "testo": "L'<b>energia di ionizzazione</b> è l'energia per strappare un elettrone a un atomo allo stato gassoso. Più è piccola, più l'atomo perde facilmente elettroni. <b>Cala scendendo</b> in un gruppo (elettrone più lontano) e <b>cresce verso destra</b> in un periodo. Valori in kJ/mol: Li 520, Na 496, K 419; Li 520, C 1086, F 1681, Ne 2081. Per questo i metalli alcalini perdono un elettrone facilmente e i gas nobili quasi mai.",
+      "esempio_svolto": [
+        "Le energie di ionizzazione successive del sodio sono 496, 4562 e 6910 kJ/mol. Quanti elettroni di valenza ha?",
+        "Il primo elettrone costa 496.",
+        "Il secondo costa 4562, cioè più di 9 volte tanto: c'è un grande salto.",
+        "Il salto compare dopo 1 elettrone: ne ha <b>1 di valenza</b>. Gli altri sono più vicini al nucleo."
+      ],
+      "prova": {
+        "domanda": "Quale elemento ha la più bassa energia di ionizzazione?",
+        "opzioni": [
+          "Li",
+          "Na",
+          "Cs",
+          "F"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il cesio è in fondo al gruppo 1: l'elettrone esterno è lontano e debolmente attratto."
+      },
+      "perche": "Dopo gli elettroni di valenza si passa a un livello interno, molto più vicino al nucleo e molto più difficile da strappare. Il salto lo mostra."
+    },
+    {
+      "testo": "L'<b>elettronegatività</b> misura quanto un atomo, in un legame, attira a sé gli elettroni condivisi (scala di Pauling, da circa 0,7 a 4,0). Il fluoro è il più elettronegativo (3,98). Cresce verso destra e verso l'alto. Valori: Na 0,93; Mg 1,31; Al 1,61; Si 1,90; P 2,19; S 2,58; Cl 3,16. H 2,20, C 2,55, N 3,04, O 3,44, F 3,98. I gas nobili non hanno valori significativi.",
+      "esempio_svolto": [
+        "Metti in ordine crescente di elettronegatività Cl, Na, S, F.",
+        "Na è un metallo alcalino: il più basso (0,93).",
+        "S e Cl sono nel periodo 3: S 2,58 e Cl 3,16.",
+        "F è in alto nel gruppo 17: 3,98.",
+        "Ordine: <b>Na < S < Cl < F</b>."
+      ],
+      "prova": {
+        "domanda": "Quale elemento è più elettronegativo?",
+        "opzioni": [
+          "Azoto",
+          "Ossigeno",
+          "Carbonio",
+          "Idrogeno"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "O 3,44 > N 3,04 > C 2,55 > H 2,20."
+      },
+      "perche": "È una proprietà della coppia atomo-legame, non dell'atomo isolato. Servirà per capire se un legame è polare e verso quale atomo."
+    },
+    {
+      "testo": "Riassunto. Verso destra e verso l'alto: <b>aumentano</b> energia di ionizzazione ed elettronegatività, <b>diminuisce</b> il raggio. Verso sinistra e verso il basso accade il contrario. Il <b>carattere metallico</b> (tendenza a perdere elettroni) segue le stesse tendenze rovesciate: massimo in basso a sinistra (Cs, Fr), minimo in alto a destra (F, O). Da qui la reattività: i metalli alcalini sono tanto più reattivi quanto più si scende, gli alogeni quanto più si sale.",
+      "spiegazioni_alternative": [
+        "Frecce nella tavola: due frecce verso destra-alto per «attrae elettroni» e due frecce opposte per «li cede»."
+      ],
+      "esempio_svolto": [
+        "Confronta Mg e Ca in reattività con l'acqua.",
+        "Stesso gruppo 2. Ca è sotto Mg.",
+        "Ca ha raggio maggiore e energia di ionizzazione minore.",
+        "Perde gli elettroni più facilmente: <b>Ca è più reattivo di Mg</b>."
+      ],
+      "prova": {
+        "domanda": "Quale è il metallo più reattivo tra Li, Na e K?",
+        "opzioni": [
+          "K",
+          "Li",
+          "Na",
+          "Sono uguali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il potassio è più in basso: perde l'elettrone più facilmente e reagisce più violentemente."
+      },
+      "perche": "La stessa spiegazione (livelli e carica del nucleo) regge tutte le tendenze. Cambia solo la proprietà."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale atomo ha il raggio minore?",
+      "opzioni": [
+        "Cl",
+        "Na",
+        "Mg",
+        "Al"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cl",
+      "spiegazione": "Sono tutti nel periodo 3: il raggio cala verso destra. Cl è l'ultimo."
+    },
+    {
+      "domanda": "Quale ha la maggiore energia di ionizzazione?",
+      "opzioni": [
+        "Li",
+        "Be",
+        "Ne",
+        "C"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Ne",
+      "spiegazione": "Ne è in fondo al periodo 2: energia circa 2081 kJ/mol."
+    },
+    {
+      "domanda": "Per un elemento le energie di ionizzazione successive sono 738, 1451, 7733 kJ/mol. Quanti elettroni di valenza ha?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Cerca il grande salto.",
+      "spiegazione": "Il salto è tra la seconda e la terza: due elettroni di valenza. È il magnesio."
+    },
+    {
+      "domanda": "Di quanto, in pm, il raggio di K (227) supera quello di Na (186)?",
+      "risposta_numerica": 41,
+      "tolleranza": 0.5,
+      "suggerimento": "Differenza.",
+      "spiegazione": "227 − 186 = 41 pm, circa un livello in più."
+    },
+    {
+      "domanda": "Quale coppia è ordinata per elettronegatività crescente?",
+      "opzioni": [
+        "Cl < P < Na",
+        "Na < P < Cl",
+        "P < Na < Cl",
+        "Na < Cl < P"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Na < P < Cl",
+      "spiegazione": "0,93 < 2,19 < 3,16."
+    },
+    {
+      "domanda": "Perché cresce l'energia di ionizzazione da sinistra a destra in un periodo?",
+      "opzioni": [
+        "Gli atomi hanno più livelli di energia",
+        "Gli atomi diventano via via più grandi",
+        "Diminuisce il numero di neutroni",
+        "Il nucleo ha più protoni e attira di più"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il nucleo ha più protoni e attira di più",
+      "spiegazione": "Stesso livello, carica nucleare crescente: più difficile strappare un elettrone."
+    },
+    {
+      "domanda": "Il raggio dello ione Mg²⁺ rispetto all'atomo Mg è…",
+      "opzioni": [
+        "maggiore, perché ha più carica positiva",
+        "uguale, perché il nucleo non cambia",
+        "minore, perché ha perso il livello 3",
+        "maggiore, perché ha più elettroni"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "minore, perché ha perso il livello 3",
+      "spiegazione": "Perde i due elettroni del livello 3: restano 10 elettroni, tutti nei livelli 1-2."
+    },
+    {
+      "domanda": "Differenza di elettronegatività tra Cl (3,16) e H (2,20):",
+      "risposta_numerica": 0.96,
+      "tolleranza": 0.02,
+      "suggerimento": "Sottrai il valore più piccolo dal più grande.",
+      "spiegazione": "3,16 − 2,20 = 0,96."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-05-b",
+      "type": "completa",
+      "lez": "Z2ch05",
+      "liv": "base",
+      "titolo": "Tendenze periodiche",
+      "min": 5,
+      "q": "Scegli.",
+      "righe": [
+        "Lungo un periodo da sinistra a destra il raggio atomico {{s:aumenta|*diminuisce}}.",
+        "Scendendo in un gruppo il raggio atomico {{s:*aumenta|diminuisce}}.",
+        "L'energia di ionizzazione cresce {{s:*da sinistra a destra|da destra a sinistra}} in un periodo.",
+        "L'elemento più elettronegativo è il {{s:*fluoro|cesio|sodio}}."
+      ]
+    },
+    {
+      "id": "esz2ch-05-m",
+      "type": "problema",
+      "lez": "Z2ch05",
+      "liv": "medio",
+      "titolo": "Le energie di ionizzazione del magnesio",
+      "min": 7,
+      "q": "Energie di ionizzazione successive del magnesio: 738, 1451 e 7733 kJ/mol.",
+      "dati": [
+        "E₁ = 738 kJ/mol",
+        "E₂ = 1451 kJ/mol",
+        "E₃ = 7733 kJ/mol"
+      ],
+      "parti": [
+        {
+          "q": "Di quante volte E₃ supera E₂ (un decimale)?",
+          "sol": {
+            "v": 5.3,
+            "tol": 0.1
+          },
+          "hint": [
+            "7733/1451."
+          ],
+          "svolto": [
+            "7733/1451 ≈ 5,3."
+          ]
+        },
+        {
+          "q": "Quanti elettroni di valenza ha il magnesio?",
+          "sol": {
+            "v": 2
+          },
+          "hint": [
+            "Il grande salto avviene dopo il secondo elettrone."
+          ],
+          "errs": [
+            {
+              "v": 3,
+              "msg": "Il salto grande compare prima del terzo elettrone: i valenza sono due."
+            }
+          ]
+        },
+        {
+          "q": "Quanta energia in totale (kJ/mol) per ottenere Mg²⁺?",
+          "sol": {
+            "v": 2189,
+            "u": "kJ/mol",
+            "tolRel": 0.002
+          },
+          "hint": [
+            "Somma le prime due energie."
+          ],
+          "svolto": [
+            "738 + 1451 = 2189."
+          ]
+        },
+        {
+          "q": "Quale ione forma di solito il magnesio?",
+          "kind": "testo",
+          "sol": [
+            "Mg²⁺",
+            "Mg2+",
+            "Mg^2+"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-05-e",
+      "type": "espressione",
+      "lez": "Z2ch05",
+      "liv": "medio",
+      "titolo": "Quanto cala il raggio da Na a Cl",
+      "q": "Il raggio di Na è 186 pm e quello di Cl 99 pm. Calcola di quanto cala, in percentuale del raggio di Na. Scrivi il risultato come frazione irriducibile (vale circa 46,8).",
+      "start": "(186-99)/186*100",
+      "forma": [
+        "numero"
+      ],
+      "min": 2,
+      "hint": [
+        "Calcola la differenza dei raggi.",
+        "Dividi per 186 e moltiplica per 100.",
+        "Semplifica la frazione ottenuta."
+      ],
+      "svolto": [
+        {
+          "e": "87/186*100",
+          "c": "differenza 186 − 99 = 87"
+        },
+        {
+          "e": "1450/31",
+          "c": "87/186 si semplifica in 29/62; per 100 dà 2900/62 = 1450/31, circa 46,8%"
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-05-v",
+      "type": "problema",
+      "lez": "Z2ch05",
+      "liv": "verifica",
+      "titolo": "Sodio e cloro",
+      "min": 8,
+      "q": "Elettronegatività di Pauling: Na 0,93; Cl 3,16; H 2,20. Raggi atomici: Na 186 pm; Cl 99 pm.",
+      "dati": [
+        "Na 0,93",
+        "Cl 3,16",
+        "H 2,20"
+      ],
+      "parti": [
+        {
+          "q": "Differenza di elettronegatività tra Cl e Na.",
+          "sol": {
+            "v": 2.23,
+            "tol": 0.02
+          },
+          "hint": [
+            "Sottrai il più piccolo dal più grande."
+          ]
+        },
+        {
+          "q": "Che legame prevedi tra Na e Cl?",
+          "kind": "scelta",
+          "o": [
+            "Covalente apolare",
+            "Covalente polare",
+            "Metallico",
+            "Ionico"
+          ],
+          "a": 3
+        },
+        {
+          "q": "Differenza di elettronegatività tra Cl e H.",
+          "sol": {
+            "v": 0.96,
+            "tol": 0.02
+          },
+          "hint": [
+            "3,16 − 2,20."
+          ]
+        },
+        {
+          "q": "Differenza tra i raggi di Na e Cl.",
+          "sol": {
+            "v": 87,
+            "u": "pm",
+            "tol": 1
+          },
+          "hint": [
+            "186 − 99."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-05-o",
+      "type": "ordina",
+      "lez": "Z2ch05",
+      "liv": "base",
+      "titolo": "Elettronegatività crescente",
+      "q": "Ordina gli elementi dal meno al più elettronegativo.",
+      "items": [
+        "Na",
+        "Mg",
+        "Si",
+        "S",
+        "Cl"
+      ],
+      "nota": "Valori: Na 0,93; Mg 1,31; Si 1,90; S 2,58; Cl 3,16.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-05-ap",
+      "type": "aperta",
+      "lez": "Z2ch05",
+      "liv": "medio",
+      "titolo": "Perché il raggio cala lungo il periodo",
+      "q": "Spiega perché, in un periodo, il raggio atomico diminuisce da sinistra a destra.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Che cosa resta uguale e che cosa cambia nel nucleo?",
+        "Che cosa succede all'attrazione verso gli elettroni?"
+      ],
+      "modello": "In un periodo gli elettroni esterni stanno nello stesso livello. Andando verso destra il numero di protoni nel nucleo aumenta. La carica positiva è maggiore e attira con più forza gli elettroni. Il livello si stringe e l'atomo diventa più piccolo.",
+      "concetti": [
+        {
+          "k": "liv",
+          "nome": "Stesso livello esterno",
+          "sin": [
+            "stesso livello",
+            "stesso numero di livelli",
+            "lo stesso livello"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pro",
+          "nome": "Più protoni",
+          "sin": [
+            "protoni",
+            "carica nucleare",
+            "carica positiva"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "att",
+          "nome": "Attrazione maggiore sugli elettroni",
+          "sin": [
+            "attira",
+            "attrae",
+            "attrazione"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pic",
+          "nome": "Atomo più piccolo",
+          "sin": [
+            "più piccolo",
+            "si stringe",
+            "diminuisce",
+            "minore"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

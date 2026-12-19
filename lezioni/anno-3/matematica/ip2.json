@@ -1,0 +1,166 @@
+{
+  "id": "ip2",
+  "titolo": "Fuochi ed eccentricità",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Due ellissi con gli stessi semiassi hanno gli stessi fuochi e la stessa forma. Ma quanto è \"schiacciata\" un'ellisse? C'è un numero che lo dice: l'eccentricità.",
+    "goals": [
+      "Calcolare i fuochi",
+      "Calcolare l'eccentricità e interpretarla",
+      "Risolvere il sistema retta-ellisse"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I fuochi sono a distanza <b>c</b> dal centro con <b>c² = a² − b²</b> (quando a &gt; b): F₁(−c; 0) e F₂(c; 0). Cambia a e b: più sono diversi, più i fuochi si allontanano dal centro.",
+      "spiegazioni_alternative": [
+        "I fuochi sono due punti speciali sull'asse lungo, a distanza c dal centro, dove c² = a² − b². Più l'ellisse è schiacciata (a e b molto diversi) più i fuochi si spostano verso i vertici."
+      ],
+      "esempio_svolto": [
+        "x²/25 + y²/9 = 1",
+        "c² = 25 − 9 = 16, c = 4.",
+        "Fuochi: <b>(−4; 0) e (4; 0)</b>.",
+        "Controllo con (0; 3): dista 5 da ciascun fuoco e 5 + 5 = 10 = 2a."
+      ],
+      "prova": {
+        "domanda": "a = 13 e b = 12: quanto vale c?",
+        "opzioni": [
+          "5",
+          "1",
+          "25",
+          "√313"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "169 − 144 = 25."
+      },
+      "perche": "Il vertice (0; b) deve rispettare la definizione: dista dai fuochi √(c² + b²), e la somma 2√(c² + b²) vale 2a. Da qui a² = b² + c².",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>eccentricità</b> è <b>e = c/a</b>, un numero tra 0 e 1. Se e è vicino a 0 l'ellisse è quasi una circonferenza (e = 0 è proprio la circonferenza), se è vicino a 1 è molto schiacciata.",
+      "approfondimento": "Le orbite dei pianeti sono ellissi con il Sole in un fuoco (prima legge di Keplero). Per la Terra e ≈ 0,017: è quasi una circonferenza.",
+      "spiegazioni_alternative": [
+        "L'eccentricità e = c/a misura quanto l'ellisse è schiacciata. Se e è vicino a 0 i fuochi quasi coincidono col centro e la figura è quasi un cerchio; se e è vicino a 1 è molto allungata."
+      ],
+      "esempio_svolto": [
+        "x²/25 + y²/9 = 1: e = c/a = 4/5 = <b>0,8</b>"
+      ],
+      "prova": {
+        "domanda": "e = 0 significa che l'ellisse è…",
+        "opzioni": [
+          "una circonferenza",
+          "un segmento",
+          "una retta",
+          "una parabola"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "c = 0, i fuochi coincidono con il centro."
+      },
+      "perche": "Misura quanto i fuochi sono lontani dal centro rispetto alla grandezza dell'ellisse. Fuochi vicini al centro, forma rotonda.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se <b>b &gt; a</b> l'ellisse è allungata in verticale: i fuochi stanno sull'asse y, con <b>c² = b² − a²</b> e <b>e = c/b</b>. Il denominatore più grande indica la direzione lunga.",
+      "spiegazioni_alternative": [
+        "Il denominatore più grande indica l'asse lungo. Se il termine più grande è sotto y², l'ellisse è verticale e i fuochi stanno sull'asse y, con c² = b² − a²."
+      ],
+      "esempio_svolto": [
+        "x²/9 + y²/25 = 1",
+        "a = 3, b = 5: b > a, fuochi sull'asse y.",
+        "c² = 25 − 9 = 16, c = 4: fuochi <b>(0; ±4)</b>.",
+        "e = 4/5."
+      ],
+      "prova": {
+        "domanda": "x²/4 + y²/16 = 1: dove stanno i fuochi?",
+        "opzioni": [
+          "sull'asse y",
+          "sull'asse x",
+          "nell'origine",
+          "su y = x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "16 > 4."
+      },
+      "perche": "Il semiasse più lungo è sempre quello che contiene i fuochi.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Retta ed ellisse</b> si trattano come retta e circonferenza: sistema, sostituzione, Δ. Δ &gt; 0 secante, Δ = 0 tangente, Δ &lt; 0 esterna.",
+      "spiegazioni_alternative": [
+        "Retta ed ellisse: metti a sistema, sostituisci y e studia il Δ dell'equazione risultante. Δ > 0 due intersezioni, Δ = 0 tangente, Δ < 0 nessuna intersezione."
+      ],
+      "esempio_svolto": [
+        "x²/4 + y² = 1 e y = x + 1",
+        "Sostituisco: x²/4 + (x + 1)² = 1; moltiplico per 4: x² + 4x² + 8x + 4 = 4.",
+        "5x² + 8x = 0, quindi x = 0 oppure x = −8/5.",
+        "Punti: <b>(0; 1)</b> e <b>(−1,6; −0,6)</b>.",
+        "Controllo: 2,56/4 + 0,36 = 0,64 + 0,36 = 1."
+      ],
+      "prova": {
+        "domanda": "Una retta e un'ellisse con Δ = 0 sono…",
+        "opzioni": [
+          "tangenti",
+          "secanti",
+          "esterne",
+          "coincidenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un solo punto in comune."
+      },
+      "perche": "Ancora un'equazione di secondo grado: 2, 1 o 0 soluzioni, e dunque 2, 1 o 0 punti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "x²/25 + y²/16 = 1: quanto vale c?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "25 − 16 = 9.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "x²/25 + y²/16 = 1: eccentricità?",
+      "opzioni": [
+        "3/5",
+        "5/3",
+        "3/4",
+        "4/5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3/5",
+      "spiegazione": "e = 3/5 = 0,6."
+    },
+    {
+      "domanda": "x²/9 + y²/25 = 1: fuochi in…",
+      "opzioni": [
+        "(0; ±4)",
+        "(±4; 0)",
+        "(0; ±5)",
+        "(±5; 0)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(0; ±4)",
+      "spiegazione": "b > a, c² = 16."
+    },
+    {
+      "domanda": "L'eccentricità di un'ellisse è sempre…",
+      "opzioni": [
+        "minore di 1",
+        "maggiore di 1",
+        "uguale a 1",
+        "negativa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore di 1",
+      "spiegazione": "c < a."
+    },
+    {
+      "domanda": "x² + 4y² = 4 e y = 1: quanti punti in comune?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "La retta è tangente in (0; 1).",
+      "spiegazione": "x² = 0: un solo punto."
+    }
+  ]
+}

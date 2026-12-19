@@ -1,0 +1,135 @@
+{
+  "id": "lg3",
+  "titolo": "Equazioni logaritmiche",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il metodo in tre mosse: condizioni di esistenza, trasformazione, controllo. Chi salta la prima mossa trova soluzioni che non esistono.",
+    "goals": [
+      "Scrivere sempre le condizioni di esistenza",
+      "Risolvere log_a f = log_a g e log_a f = k",
+      "Controllare le soluzioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due forme fondamentali. <b>log_a f = k</b> si risolve con la definizione: <b>f = aᵏ</b>. <b>log_a f = log_a g</b> si risolve uguagliando gli argomenti: <b>f = g</b>. Prima di tutto si scrivono le condizioni: f &gt; 0 (e g &gt; 0).",
+      "spiegazioni_alternative": [
+        "Ci sono due tipi: se il logaritmo è uguale a un numero, usa la definizione (log₂ f = 3 → f = 2³ = 8). Se ci sono due logaritmi uguali, uguaglia gli argomenti (log f = log g → f = g). In entrambi i casi controlla prima che gli argomenti siano positivi."
+      ],
+      "esempio_svolto": [
+        "log₂ (x + 1) = 3",
+        "Condizione: x + 1 > 0, quindi x > −1.",
+        "x + 1 = 2³ = 8, quindi x = 7.",
+        "7 > −1: <b>accettabile</b>."
+      ],
+      "prova": {
+        "domanda": "log₃ x = 2 dà…",
+        "opzioni": [
+          "x = 9",
+          "x = 6",
+          "x = 8",
+          "x = 2/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x = 3²."
+      },
+      "perche": "La funzione logaritmo è iniettiva come l'esponenziale: due argomenti diversi danno logaritmi diversi."
+    },
+    {
+      "testo": "Con più logaritmi, si riuniscono con le proprietà e poi si usa la definizione. Le <b>condizioni di esistenza</b> vanno scritte sull'equazione <b>originale</b>, prima di sommare i logaritmi, perché le proprietà possono estendere il dominio.",
+      "spiegazioni_alternative": [
+        "Prima scrivi le condizioni di esistenza guardando i logaritmi dell'equazione di partenza, poi unisci i logaritmi con le proprietà. Le soluzioni trovate vanno controllate: scarta quelle che rendono un argomento negativo."
+      ],
+      "esempio_svolto": [
+        "log x + log (x − 3) = 1 (base 10)",
+        "Condizioni: x > 0 e x − 3 > 0, quindi x > 3.",
+        "log [x(x − 3)] = 1, quindi x² − 3x = 10, cioè x² − 3x − 10 = 0.",
+        "Soluzioni x = 5 oppure x = −2.",
+        "x = −2 non rispetta x > 3: scartata. <b>Soluzione: x = 5</b>."
+      ],
+      "prova": {
+        "domanda": "Perché si scarta x = −2 nell'esempio?",
+        "opzioni": [
+          "Non soddisfa x > 3",
+          "È negativo e basta",
+          "Non è intero",
+          "Non è un quadrato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'argomento log(−2) non esiste."
+      },
+      "perche": "log(x(x − 3)) esiste anche per x negativi con x(x − 3) > 0, mentre log x + log(x − 3) richiede x > 0 e x > 3."
+    },
+    {
+      "testo": "<b>Equazioni esponenziali con il logaritmo</b>: se non si può ridurre alla stessa base, si usa il logaritmo. <b>aˣ = b ⇒ x = log_a b</b>.",
+      "spiegazioni_alternative": [
+        "Se un esponenziale non si riduce alla stessa base, applica il logaritmo: 3ˣ = 7 diventa x = log₃ 7 = ln 7 / ln 3 ≈ 1,77."
+      ],
+      "esempio_svolto": [
+        "3ˣ = 7",
+        "x = log₃ 7 = ln 7 / ln 3 ≈ 1,946/1,099 ≈ <b>1,77</b>.",
+        "Controllo: 3¹ = 3 e 3² = 9, e 7 sta nel mezzo."
+      ],
+      "prova": {
+        "domanda": "2ˣ = 10: x vale circa…",
+        "opzioni": [
+          "3,32",
+          "5",
+          "2,5",
+          "10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ln 10 / ln 2 ≈ 3,32."
+      },
+      "perche": "È la definizione stessa di logaritmo, letta al contrario."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "log₂ x = 4: x vale…",
+      "risposta_numerica": 16,
+      "tolleranza": 0.01,
+      "suggerimento": "x = 2⁴.",
+      "spiegazione": "16."
+    },
+    {
+      "domanda": "log (x − 1) = log 5: x vale…",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "x − 1 = 5.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Condizione di esistenza di log (2x − 6)",
+      "opzioni": [
+        "x > 3",
+        "x > 6",
+        "x < 3",
+        "x ≠ 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x > 3",
+      "spiegazione": "2x − 6 > 0."
+    },
+    {
+      "domanda": "log₃ (x + 2) + log₃ x = 1: quale valore è accettabile?",
+      "opzioni": [
+        "x = 1",
+        "x = −3",
+        "x = −2",
+        "x = 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = 1",
+      "spiegazione": "x² + 2x = 3 dà x = 1 o x = −3. Solo 1 > 0."
+    },
+    {
+      "domanda": "5ˣ = 25·5: x vale…",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "25·5 = 5³.",
+      "spiegazione": "3."
+    }
+  ]
+}

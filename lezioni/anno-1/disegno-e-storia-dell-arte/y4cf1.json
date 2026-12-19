@@ -1,0 +1,172 @@
+{
+  "id": "y4cf1",
+  "titolo": "Egitto e Mesopotamia a confronto: leggere le opere",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Due grandi civiltà, due fiumi (il Nilo e il Tigri con l'Eufrate), due architetture di potere: la piramide e la ziqqurat. Metterle a confronto fa capire che cosa vuol dire leggere un'opera: ogni scelta di materiale, forma e immagine ha una ragione.",
+    "goals": [
+      "Applicare una scheda guida di lettura a opere di civiltà diverse",
+      "Confrontare piramide e ziqqurat per funzione, forma e materiale",
+      "Confrontare le convenzioni di rappresentazione egizie e mesopotamiche",
+      "Collegare ambiente, materiali e stile"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Il metodo del confronto.</b> Si scelgono due opere, si applica a entrambe la stessa scheda guida e si confrontano le risposte punto per punto. Scheda: 1) <b>Che cos'è?</b> Tipo, materiale, tecnica. 2) <b>Dove e quando?</b> 3) <b>Funzione e soggetto?</b> 4) <b>Come è fatta?</b> Forma, proporzioni, composizione. 5) <b>Che cosa ci dice?</b> Che valori o che potere esprime. Nelle immagini qui sotto confronta la <b>piramide di Cheope</b> (Giza, circa 2560 a.C., calcare) con la <b>ziqqurat di Ur</b> (circa 2100 a.C., mattoni di argilla). <b>Funzione</b>: la piramide è una <b>tomba</b>, per la vita ultraterrena del faraone; la ziqqurat è la <b>casa del dio</b> della città, salita solo dai sacerdoti. <b>Forma</b>: la piramide ha quattro facce lisce che convergono in un vertice, con pendenza di circa 52°; la ziqqurat ha terrazze sovrapposte, rampe e un piccolo santuario in cima. <b>Materiale</b>: la valle del Nilo ha calcare e granito in abbondanza; la Mesopotamia è una pianura alluvionale con argilla, ma poca pietra e poco legno: da qui i mattoni. <b>Dimensioni</b>: Cheope ha una base di circa 230 m di lato e un'altezza originaria di circa 146 m; la base della ziqqurat di Ur, secondo i dati della lezione sulla Mesopotamia, è di circa 62 × 43 m. L'area della base della piramide (230² = 52 900 m²) è circa 20 volte quella della ziqqurat (62 · 43 = 2666 m²).",
+      "spiegazioni_alternative": [
+        "Piramide = tomba, calcare, facce lisce. Ziqqurat = tempio, mattoni, terrazze e rampe.",
+        "Un confronto numerico: area base Cheope / area base Ur ≈ 20."
+      ],
+      "esempio_svolto": [
+        "Calcolo dell'inclinazione",
+        "Cheope: altezza 146 m, semibase 115 m. tan θ = 146 / 115 ≈ 1,27 → θ ≈ 51,8°. È l'inclinazione delle facce rispetto alla base."
+      ],
+      "prova": {
+        "domanda": "Quale affermazione sulla piramide e sulla ziqqurat è corretta?",
+        "opzioni": [
+          "Sono entrambe tombe reali",
+          "Sono entrambe in pietra squadrata",
+          "Una è una tomba, l'altra un tempio",
+          "La ziqqurat era una fortezza"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La diversa funzione spiega le diverse forme e l'uso dello spazio."
+      },
+      "perche": "La differenza di funzione spiega la differenza di forma. Un edificio per salire (la ziqqurat, con rampe per i sacerdoti) non ha lo stesso aspetto di uno che serve a chiudersi per sempre (la piramide, con un ingresso che veniva sigillato).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>L'immagine del potere.</b> Egitto e Mesopotamia raccontano il potere con linguaggi diversi. <b>Egitto</b>: la figura umana segue una <b>convenzione fissa</b>: testa di profilo con occhio visto di fronte, spalle e busto frontali, gambe di profilo. Ogni parte è mostrata dal punto di vista che la rende più riconoscibile: non è incapacità, è un codice. Le figure sono <b>frontali</b>, ferme e simmetriche, e la loro grandezza indica il rango; il racconto è in <b>registri</b> (fasce) accompagnato da <b>geroglifici</b>. <b>Mesopotamia</b>: lo <b>Stendardo di Ur</b> (circa 2600-2400 a.C.) racconta in registri sovrapposti guerra e banchetto; il re è più grande degli altri (<b>proporzione gerarchica</b>). Nel rilievo <b>assiro</b> il <b>lamassu</b>, toro alato con testa umana, ha cinque zampe: visto di fronte ne ha due che stanno ferme, visto di lato ne ha quattro in cammino; chi guarda ha sempre una visione completa. Tutte e due le civiltà usano i registri e la gerarchia delle dimensioni; cambia l'accento: l'Egitto insiste sull'eternità e sulla fissità, la Mesopotamia più spesso sull'azione, la guerra e la legge scritta (Stele di Hammurabi).",
+      "spiegazioni_alternative": [
+        "Egitto: canone fisso (testa di profilo, occhio e busto frontali), eternità.",
+        "Mesopotamia: registri, proporzione gerarchica, azione e legge."
+      ],
+      "esempio_svolto": [
+        "Una convenzione",
+        "Figura egizia: occhio visto di fronte, anche se la testa è di profilo. Il significato: l'occhio è il tratto che meglio identifica un volto; il codice privilegia la chiarezza alla verosimiglianza."
+      ],
+      "prova": {
+        "domanda": "Nel rilievo assiro il lamassu ha cinque zampe perché",
+        "opzioni": [
+          "appaia completo da due lati",
+          "è un errore dell'artista",
+          "rappresenta cinque divinità",
+          "serve a reggere meglio il peso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il rilievo è pensato per due punti di vista: davanti sembra fermo, di lato in cammino."
+      },
+      "perche": "Non c'è un modo «giusto» di rappresentare: l'arte antica non cerca l'illusione del vero ma la chiarezza del messaggio. Per questo la regola è «mostra ciò che serve a riconoscere e a ordinare».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Materiali e simboli.</b> Il materiale è già un messaggio. La <b>Porta di Ishtar</b> (Babilonia, circa 575 a.C., sotto Nabucodonosor II) è rivestita di <b>mattoni smaltati blu</b> con file di animali in rilievo: tori (simbolo del dio Adad), draghi (sirrush, simbolo di Marduk) e leoni (Ishtar). Il blu intenso richiama il lapislazzuli, pietra preziosa che veniva dall'Afghanistan. Ma qui è argilla cotta e smaltata: l'effetto di ricchezza si ottiene con la tecnica, in un paese senza pietra. La <b>maschera di Tutankhamon</b> (circa 1323 a.C., scoperta da Howard Carter nel 1922) è invece fatta di <b>oro</b> massiccio (circa 10 kg) con inserti di lapislazzuli, quarzo, ossidiana e pasta vitrea: l'oro per gli Egizi è la carne degli dèi, incorruttibile. La maschera è <b>frontale</b>, simmetrica, con occhi fissi e il copricapo regale (nemes) e gli attributi del faraone: uraeus (cobra) e avvoltoio. Due opere dal grande effetto, due modi di ottenerlo. Il confronto mostra che la ricchezza dei materiali (oro) è una scelta del potere, la tecnica (smalto) una risposta all'ambiente.",
+      "spiegazioni_alternative": [
+        "Porta di Ishtar: mattoni smaltati blu, animali sacri, argilla cotta.",
+        "Tutankhamon: oro, lapislazzuli, frontalità, simmetria."
+      ],
+      "esempio_svolto": [
+        "Leggi gli attributi",
+        "Tutankhamon: nemes a righe, barba posticcia, uraeus e avvoltoio sulla fronte. Servono a indicare che è il faraone, dio in terra e protetto dalle dee dell'Alto e del Basso Egitto."
+      ],
+      "prova": {
+        "domanda": "Perché la Porta di Ishtar è rivestita di mattoni smaltati?",
+        "opzioni": [
+          "Perché in Babilonia il colore era vietato",
+          "Perché il lapislazzuli abbondava lì",
+          "Perché era la tomba del re",
+          "L'argilla smaltata dà un effetto prezioso"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Lo smalto trasforma un materiale povero in una superficie vivace e resistente."
+      },
+      "perche": "Il materiale risponde a due domande: che cosa c'è nel territorio e che cosa vuole dire chi commissiona. Un Egitto ricco d'oro lo usa per l'eternità; una Mesopotamia povera di pietra inventa lo smalto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Cheope ha base quadrata di lato circa 230 m; la ziqqurat di Ur ha base di circa 62 × 43 m. Quante volte è più grande l'area della base di Cheope? (un decimale)",
+      "risposta_numerica": 19.8,
+      "tolleranza": 0.2,
+      "suggerimento": "Calcola le due aree e fai il rapporto.",
+      "spiegazione": "230² = 52 900 m²; 62 · 43 = 2666 m²; 52 900 / 2666 ≈ 19,8."
+    },
+    {
+      "domanda": "La Grande Piramide ha altezza 146 m e semibase 115 m. Quanto vale, in gradi, l'inclinazione delle facce? (tan θ = altezza / semibase)",
+      "risposta_numerica": 51.8,
+      "tolleranza": 0.5,
+      "suggerimento": "Calcola 146/115 e poi usa l'arcotangente.",
+      "spiegazione": "146/115 ≈ 1,2696; arctan ≈ 51,8°."
+    },
+    {
+      "domanda": "Un disegno rappresenta la base della ziqqurat di Ur (circa 62 m) in scala 1:200. Quanti cm è lunga sul foglio?",
+      "risposta_numerica": 31,
+      "tolleranza": 0.1,
+      "suggerimento": "Dividi 62 m per 200 e converti in cm.",
+      "spiegazione": "62 m / 200 = 0,31 m = 31 cm."
+    },
+    {
+      "domanda": "Un'opera mostra figure frontali, ferme e simmetriche, con testa di profilo ma occhio frontale, in fasce orizzontali con geroglifici. Con ogni probabilità è",
+      "opzioni": [
+        "assira",
+        "egizia",
+        "greca arcaica",
+        "etrusca"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "egizia",
+      "spiegazione": "Testa di profilo con occhio frontale e registri con geroglifici sono caratteri egizi."
+    },
+    {
+      "domanda": "Nel confronto piramide-ziqqurat, la differenza di forma si spiega soprattutto con",
+      "opzioni": [
+        "la diversa altezza dei faraoni",
+        "la diversa funzione, tomba contro tempio",
+        "il diverso colore dei mattoni",
+        "l'assenza del Sole in Mesopotamia"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "la diversa funzione, tomba contro tempio",
+      "spiegazione": "Una è fatta per custodire un morto, l'altra per accedere a un santuario in cima."
+    },
+    {
+      "domanda": "La proporzione gerarchica nello Stendardo di Ur significa che",
+      "opzioni": [
+        "le figure sono tutte uguali",
+        "i soldati sono più alti del re",
+        "le scene si leggono dall'alto",
+        "il re è più grande degli altri"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il re è più grande degli altri",
+      "spiegazione": "La dimensione indica l'importanza del personaggio, non la sua statura reale."
+    },
+    {
+      "domanda": "Per l'Egitto, l'uso dell'oro nella maschera di Tutankhamon esprime",
+      "opzioni": [
+        "l'idea di eternità e di natura divina",
+        "la povertà di materiali",
+        "un'influenza della Grecia classica",
+        "un oggetto per la vita quotidiana"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'idea di eternità e di natura divina",
+      "spiegazione": "L'oro non si altera: è il materiale degli dèi."
+    },
+    {
+      "domanda": "Perché in Mesopotamia i templi sono costruiti con mattoni di argilla e non con la pietra?",
+      "opzioni": [
+        "Perché la pietra era vietata dalla religione",
+        "Perché l'argilla è più preziosa dell'oro",
+        "La pianura alluvionale ha molta argilla e poca pietra",
+        "Perché i mattoni non si rompono mai"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La pianura alluvionale ha molta argilla e poca pietra",
+      "spiegazione": "Il materiale locale determina la tecnica costruttiva: l'argilla era disponibile ovunque."
+    }
+  ]
+}

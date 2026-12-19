@@ -1,0 +1,115 @@
+{
+  "id": "ch22",
+  "titolo": "I passaggi di stato",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il ghiaccio si scioglie, l'acqua bolle, il vetro del bagno si appanna. Sono tutti passaggi di stato: la sostanza cambia aspetto ma resta la stessa.",
+    "goals": [
+      "Nominare i sei passaggi di stato",
+      "Capire perché la temperatura sosta",
+      "Leggere una curva di riscaldamento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Passaggi: <b>fusione</b> (solido → liquido), <b>solidificazione</b> (liquido → solido), <b>evaporazione</b> o ebollizione (liquido → aeriforme), <b>condensazione</b> (aeriforme → liquido), <b>sublimazione</b> (solido → aeriforme, come la naftalina o il ghiaccio secco), <b>brinamento</b> o deposizione (aeriforme → solido, come la brina). Sono <b>trasformazioni fisiche</b>: la composizione non cambia.",
+      "spiegazioni_alternative": [
+        "Ricordati coppie: fusione ↔ solidificazione, evaporazione ↔ condensazione, sublimazione ↔ brinamento. Ogni andata ha un ritorno."
+      ],
+      "prova": {
+        "domanda": "Dal solido all'aeriforme senza passare dal liquido si chiama…",
+        "opzioni": [
+          "sublimazione",
+          "fusione",
+          "evaporazione",
+          "brinamento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Esempio: ghiaccio secco."
+      },
+      "perche": "L'acqua resta H₂O in tutti e tre gli stati: cambia solo il modo in cui le molecole sono disposte."
+    },
+    {
+      "testo": "Durante un passaggio di stato <b>la temperatura resta costante</b> anche se si fornisce calore: l'energia serve a rompere i legami tra le particelle, non ad accelerarle. Questo calore è il <b>calore latente</b>. L'acqua pura fonde a <b>0 °C</b> e bolle a <b>100 °C</b> (a 1 atm). Una sostanza pura ha punti di fusione e di ebollizione definiti, un miscuglio no.",
+      "spiegazioni_alternative": [
+        "Mentre il ghiaccio fonde nel bicchiere, la temperatura resta 0 °C finché c'è ancora ghiaccio, anche se la stanza è calda."
+      ],
+      "prova": {
+        "domanda": "Mentre l'acqua bolle a 1 atm, la temperatura…",
+        "opzioni": [
+          "resta 100 °C",
+          "sale ancora",
+          "scende",
+          "diventa 0 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sosta durante il passaggio."
+      },
+      "perche": "Per questo il punto di fusione si usa come \"carta d'identità\": se il valore non coincide con quello della sostanza, il campione non è puro."
+    },
+    {
+      "testo": "<b>Curva di riscaldamento</b>: grafico temperatura-tempo. Ha tratti inclinati (la sostanza si scalda in un solo stato) e tratti <b>orizzontali</b> (soste: fusione ed ebollizione). Per l'acqua: ghiaccio sale fino a 0 °C → sosta (fusione) → acqua sale fino a 100 °C → sosta (ebollizione) → vapore sale. Il tratto orizzontale dell'ebollizione è più lungo, perché il calore latente di vaporizzazione è maggiore.",
+      "spiegazioni_alternative": [
+        "Disegna a mano tre salite e due piattaforme. Le salite sono i tre stati, le piattaforme i due passaggi."
+      ],
+      "prova": {
+        "domanda": "Un tratto orizzontale nella curva di riscaldamento indica…",
+        "opzioni": [
+          "un passaggio di stato",
+          "un errore di misura",
+          "il raffreddamento",
+          "una reazione chimica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La temperatura sosta."
+      },
+      "perche": "Il grafico condensa tutto ciò che hai visto: dove sale c'è riscaldamento, dove è piatto c'è un passaggio di stato."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La brina è un caso di…",
+      "opzioni": [
+        "brinamento",
+        "sublimazione",
+        "fusione",
+        "ebollizione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "brinamento",
+      "spiegazione": "Vapore → solido."
+    },
+    {
+      "domanda": "Durante la fusione del ghiaccio la temperatura…",
+      "opzioni": [
+        "resta a 0 °C",
+        "sale",
+        "scende",
+        "è 100 °C"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "resta a 0 °C",
+      "spiegazione": "Calore latente di fusione."
+    },
+    {
+      "domanda": "I passaggi di stato sono trasformazioni…",
+      "opzioni": [
+        "fisiche",
+        "chimiche",
+        "nucleari",
+        "irreversibili"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "fisiche",
+      "spiegazione": "Non cambia la sostanza."
+    },
+    {
+      "domanda": "Qual è il punto di ebollizione dell'acqua a 1 atm?",
+      "risposta_numerica": 100,
+      "tolleranza": 0.5,
+      "suggerimento": "In °C.",
+      "spiegazione": "100 °C."
+    }
+  ]
+}

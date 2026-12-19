@@ -1,0 +1,126 @@
+{
+  "id": "co1",
+  "titolo": "Funzioni continue",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una funzione continua si disegna senza staccare la penna dal foglio. Dire \"continua\" in matematica è più preciso: il limite in un punto deve coincidere con il valore della funzione.",
+    "goals": [
+      "Definire la continuità in un punto",
+      "Riconoscere le funzioni continue",
+      "Classificare le discontinuità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "f è <b>continua in a</b> se: f è definita in a, il limite per x → a esiste, e <b>lim f(x) = f(a)</b>. Una funzione è continua se lo è in ogni punto del suo dominio. Polinomi, esponenziali, seno e coseno sono continue ovunque; le funzioni razionali e i logaritmi nel loro dominio.",
+      "spiegazioni_alternative": [
+        "Una funzione è continua in un punto se puoi tracciarne il grafico senza staccare la penna. Formalmente: esiste f(a), esiste il limite, e coincidono. Polinomi, seno, coseno, esponenziali sono continue ovunque."
+      ],
+      "esempio_svolto": [
+        "f(x) = x² + 1 in a = 2",
+        "Limite: 5. Valore: f(2) = 5.",
+        "Coincidono: <b>continua</b>."
+      ],
+      "prova": {
+        "domanda": "Una funzione è continua in a se il limite…",
+        "opzioni": [
+          "coincide con f(a)",
+          "esiste sempre",
+          "vale 0",
+          "vale +∞"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È la definizione."
+      },
+      "perche": "Il valore e il limite devono dire la stessa cosa: se il grafico \"salta\" o ha un buco, sono diversi."
+    },
+    {
+      "testo": "<b>Tipi di discontinuità</b>: di <b>prima specie</b> (salto): i limiti laterali esistono finiti ma diversi. Di <b>seconda specie</b>: almeno un limite laterale è infinito o non esiste (es. 1/x in 0). <b>Eliminabile</b>: il limite esiste finito ma non coincide con f(a) (il \"buco\").",
+      "spiegazioni_alternative": [
+        "Discontinuità di prima specie: il grafico fa un salto (limiti laterali finiti ma diversi). Seconda specie: va verso ∞ o oscilla. Eliminabile: c'è un buco, il limite esiste ma il valore in quel punto è diverso o manca."
+      ],
+      "esempio_svolto": [
+        "f(x) = |x|/x in x = 0",
+        "Da destra 1, da sinistra −1: due valori finiti diversi.",
+        "<b>Discontinuità di prima specie</b> (salto di 2)."
+      ],
+      "prova": {
+        "domanda": "1/x in x = 0 ha una discontinuità di…",
+        "opzioni": [
+          "seconda specie",
+          "prima specie",
+          "terza specie",
+          "eliminabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il limite è infinito."
+      },
+      "perche": "1/x ha un asintoto verticale: seconda specie. Il segno ha un salto: prima specie. (x² − 1)/(x − 1) ha un buco: eliminabile, basta ridefinire f(1) = 2.",
+      "interattivo": true
+    },
+    {
+      "testo": "La continuità si conserva con le operazioni: somma, prodotto, quoziente (dove il denominatore non si annulla) e <b>composizione</b> di funzioni continue sono continue. Per questo quasi tutte le funzioni \"normali\" sono continue nel loro dominio.",
+      "spiegazioni_alternative": [
+        "Se sommi, moltiplichi o componi funzioni continue, ottieni funzioni continue (per il quoziente, dove il denominatore è diverso da zero). Per questo le funzioni \"normali\" sono continue dove sono definite."
+      ],
+      "prova": {
+        "domanda": "sin(x²) è continua?",
+        "opzioni": [
+          "Sì, in tutto R",
+          "No",
+          "Solo per x > 0",
+          "Solo in 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Composizione di funzioni continue."
+      },
+      "perche": "È la ragione per cui tanti limiti si calcolano per sostituzione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f(x) = 1/(x − 3) è continua in…",
+      "opzioni": [
+        "ogni x ≠ 3",
+        "ogni x",
+        "solo x > 3",
+        "solo x = 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ogni x ≠ 3",
+      "spiegazione": "Continua nel suo dominio."
+    },
+    {
+      "domanda": "Un salto tra due valori finiti è una discontinuità di…",
+      "opzioni": [
+        "prima specie",
+        "seconda specie",
+        "eliminabile",
+        "nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prima specie",
+      "spiegazione": "Limiti laterali finiti e diversi."
+    },
+    {
+      "domanda": "f(x) = (x² − 4)/(x − 2) per x ≠ 2. Quanto deve valere f(2) per renderla continua?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Il limite per x → 2.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "Il quoziente di due funzioni continue è continuo…",
+      "opzioni": [
+        "dove il denominatore non si annulla",
+        "sempre, anche dove il denominatore è zero",
+        "mai, per nessun valore di x",
+        "solo nel punto x = 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dove il denominatore non si annulla",
+      "spiegazione": "Non si divide per zero."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "id": "Z5ch04",
+  "titolo": "Il benzene e gli aromatici",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Anni dopo, Kekulé raccontò di aver intuito la forma del benzene sognando un serpente che si morde la coda. Aneddoto o no, la struttura ad anello fu una svolta. Il benzene però non si comporta come un alchene con tre doppi legami. Perché?",
+    "goals": [
+      "Descrivere il benzene con la risonanza e la delocalizzazione degli elettroni π",
+      "Spiegare la stabilità aromatica con i dati di idrogenazione",
+      "Scrivere la sostituzione elettrofila (alogenazione, nitrazione)",
+      "Nominare i derivati del benzene e le posizioni orto, meta, para"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>benzene</b> ha formula <b>C₆H₆</b>: sei C ad anello, planare, ognuno sp² (120°) con un H. Per Kekulé i legami sono alternati (singolo, doppio). Ma i dati dicono che <b>i sei legami C–C sono tutti uguali</b>, lunghi 0,139 nm (tra singolo 0,154 e doppio 0,134 nm). La struttura vera è un <b>ibrido di risonanza</b> tra due forme: i sei elettroni π sono <b>delocalizzati</b> in una nuvola sopra e sotto l'anello. Si disegna con un esagono e un cerchio, o con le due forme di Kekulé unite da una freccia a doppia punta.",
+      "esempio_svolto": [
+        "Perché il benzene non ha legami singoli e doppi distinti?",
+        "Se li avesse, ci sarebbero due lunghezze di legame diverse.",
+        "Le misure mostrano una sola lunghezza, intermedia: 0,139 nm.",
+        "Gli elettroni π non appartengono a una coppia di C, ma a tutto l'anello.",
+        "Le due strutture di Kekulé non sono due molecole: sono due descrizioni della stessa."
+      ],
+      "prova": {
+        "domanda": "Quanti elettroni π sono delocalizzati nel benzene?",
+        "opzioni": [
+          "3",
+          "6",
+          "4",
+          "12"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sei C, ciascuno con un elettrone p: sei elettroni π nella nuvola."
+      },
+      "perche": "La risonanza non è un andirivieni tra due forme. Esiste una sola molecola, la cui descrizione richiede più disegni."
+    },
+    {
+      "testo": "Il benzene è molto stabile. Si vede dall'idrogenazione. Il cicloesene (un solo doppio legame) libera circa <b>120 kJ/mol</b> con H₂. Con tre doppi legami «isolati» ci si aspetterebbe 3 · 120 = 360 kJ/mol. Il benzene ne libera solo circa <b>208 kJ/mol</b>. La differenza, circa <b>150 kJ/mol</b>, è l'<b>energia di risonanza</b>: l'energia che il benzene ha in meno, e che dovrebbe «pagare» per perdere l'aromaticità. Per questo non dà le addizioni degli alcheni.",
+      "esempio_svolto": [
+        "Calcola l'energia di risonanza del benzene dai dati.",
+        "Idrogenazione attesa per 3 doppi legami: 3 · 120 = 360 kJ/mol.",
+        "Idrogenazione misurata: 208 kJ/mol.",
+        "Differenza: 360 − 208 = <b>152 kJ/mol</b>.",
+        "Il benzene è più stabile di circa 150 kJ/mol rispetto alla struttura immaginaria con tre doppi legami."
+      ],
+      "prova": {
+        "domanda": "Perché il benzene non decolora l'acqua di bromo?",
+        "opzioni": [
+          "Si perderebbe l'aromaticità",
+          "Non contiene carbonio nell'anello",
+          "Il bromo non reagisce con nulla",
+          "È saturo, come gli alcani lineari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'addizione rompe la nuvola π delocalizzata, che dà molta stabilità: il benzene preferisce altre strade."
+      },
+      "perche": "I valori sono dati di manuale arrotondati. L'idea conta: la delocalizzazione abbassa l'energia della molecola."
+    },
+    {
+      "testo": "Il benzene reagisce per <b>sostituzione elettrofila</b>: un H dell'anello è sostituito da un gruppo, e l'anello aromatico resta intatto. Serve un catalizzatore.<br><b>Alogenazione</b>: C₆H₆ + Br₂ → C₆H₅Br + HBr (con FeBr₃).<br><b>Nitrazione</b>: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (con H₂SO₄ concentrato): <b>nitrobenzene</b>.<br><b>Alchilazione</b> (Friedel-Crafts): attacca un gruppo alchilico all'anello.<br>Confronto: un alchene con Br₂ dà <b>addizione</b>; il benzene dà <b>sostituzione</b>.",
+      "esempio_svolto": [
+        "Quanto bromobenzene (C₆H₅Br) si ottiene da 39 g di benzene con eccesso di Br₂, se la resa è 100%? (C 12, H 1, Br 80)",
+        "Massa molare del benzene: 6·12 + 6 = 78 g/mol. Moli: 39 / 78 = 0,50 mol.",
+        "C₆H₆ + Br₂ → C₆H₅Br + HBr: 1 mol di benzene dà 1 mol di bromobenzene.",
+        "Massa molare del bromobenzene: 72 + 5 + 80 = 157 g/mol.",
+        "Massa: 0,50 · 157 = <b>78,5 g</b>."
+      ],
+      "prova": {
+        "domanda": "Quale prodotto si forma dalla nitrazione del benzene?",
+        "opzioni": [
+          "Nitrobenzene C₆H₅NO₂",
+          "Cicloesano",
+          "Benzoato di sodio",
+          "Esanitrobenzene"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un H dell'anello è sostituito da un gruppo –NO₂: C₆H₅NO₂ (oltre ad acqua)."
+      },
+      "perche": "Nella sostituzione per ogni molecola di prodotto organico se ne forma anche una piccola (HBr, H₂O). Nell'addizione il prodotto contiene tutti gli atomi dei reagenti."
+    },
+    {
+      "testo": "<b>Nomi.</b> Alcuni derivati hanno nomi d'uso: <b>toluene</b> (metilbenzene, C₇H₈), <b>fenolo</b> (idrossibenzene), <b>anilina</b> (amminobenzene), <b>stirene</b> (vinilbenzene). Con due sostituenti si indica la posizione: <b>orto</b> (o-, 1,2), <b>meta</b> (m-, 1,3), <b>para</b> (p-, 1,4). Gli xileni sono i dimetilbenzeni C₈H₁₀: <b>o-xilene</b>, <b>m-xilene</b>, <b>p-xilene</b>. Il <b>naftalene</b> (C₁₀H₈) ha due anelli condensati.",
+      "esempio_svolto": [
+        "Quanti isomeri ha il dimetilbenzene (xilene)?",
+        "Due metili su un esagono: posizioni 1,2 / 1,3 / 1,4.",
+        "1,2 = orto; 1,3 = meta; 1,4 = para.",
+        "Altre posizioni sono equivalenti a queste per simmetria: 1,5 è 1,3 e 1,6 è 1,2.",
+        "Gli isomeri sono <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "Come si chiama il benzene con due gruppi –CH₃ sugli atomi 1 e 4?",
+        "opzioni": [
+          "o-xilene",
+          "m-xilene",
+          "p-xilene",
+          "toluene"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Le posizioni 1,4 sono opposte sull'anello: para."
+      },
+      "perche": "Orto, meta e para sono tre isomeri di posizione: hanno la stessa formula, ma proprietà (come il punto di fusione) diverse."
+    },
+    {
+      "testo": "<b>Aromatici e salute.</b> Il benzene è <b>cancerogeno</b> per l'uomo (classificato dall'IARC nel gruppo 1): per questo la benzina ne può contenere solo una piccola quantità (in UE, al massimo l'1% in volume). Gli <b>idrocarburi policiclici aromatici</b> (IPA) si formano in combustioni incomplete, come fumo e carne bruciacchiata alla griglia; il benzo[a]pirene è nel gruppo 1 dell'IARC.<br>Gli anelli aromatici sono anche negli esseri viventi: amminoacidi come la <b>fenilalanina</b>, le <b>basi azotate</b> del DNA.",
+      "esempio_svolto": [
+        "Perché si dice che una molecola è «aromatica» anche se molti aromatici non profumano?",
+        "Il nome nasce dall'Ottocento: i primi composti isolati avevano odori caratteristici.",
+        "Oggi «aromatico» indica una struttura: anello planare con elettroni π delocalizzati.",
+        "Il benzene ha un odore dolciastro, ma è tossico: non si annusa per riconoscerlo."
+      ],
+      "prova": {
+        "domanda": "Quale classe di sostanze si forma con la combustione incompleta di materiale organico ed è presente nel fumo?",
+        "opzioni": [
+          "Alcani lineari lunghi",
+          "Idrocarburi policiclici",
+          "Zuccheri semplici e amidi",
+          "Gas nobili e idrogeno"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli IPA derivano dalla combustione incompleta di materiali organici."
+      },
+      "perche": "Il nome è un residuo storico. La definizione chimica riguarda la struttura elettronica e non l'odore."
+    },
+    {
+      "testo": "<b>Per il colloquio: collegamenti.</b><br>• <b>Italiano</b>: Primo Levi, nel <i>Sistema periodico</i>, dedica un capitolo al carbonio e al suo ciclo.<br>• <b>Storia</b>: il carbone, i catrami e i coloranti sintetici accompagnano la seconda rivoluzione industriale.<br>• <b>Biologia</b>: gli anelli aromatici si ritrovano nelle basi azotate e negli amminoacidi aromatici.<br>• <b>Educazione civica</b>: la riduzione del benzene nei carburanti è una scelta di salute pubblica.",
+      "esempio_svolto": [
+        "Scegli un collegamento e scrivi due frasi di raccordo.",
+        "Esempio: «Il benzene mostra come una struttura (risonanza) spieghi proprietà osservate (stabilità).»",
+        "Poi aggiungi una disciplina: «La stessa idea di unità di fenomeni diversi guida la fisica quantistica»."
+      ],
+      "prova": {
+        "domanda": "Quale affermazione sul benzene è corretta?",
+        "opzioni": [
+          "Ha tre legami doppi isolati",
+          "È saturo",
+          "Dà addizione con Br₂ come gli alcheni",
+          "Ha sei legami C–C tutti uguali"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La delocalizzazione rende uguali tutti i legami C–C: 0,139 nm."
+      },
+      "perche": "Un buon collegamento ha tre parti: un fatto di chimica, un fatto dell'altra materia, e il filo che li lega."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è la massa molare del benzene C₆H₆ (C 12, H 1), in g/mol?",
+      "risposta_numerica": 78,
+      "tolleranza": 0.1,
+      "suggerimento": "6 · 12 + 6.",
+      "spiegazione": "72 + 6 = 78 g/mol."
+    },
+    {
+      "domanda": "Quanti isomeri ha il dimetilbenzene?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "Orto, meta, para.",
+      "spiegazione": "Posizioni 1,2, 1,3 e 1,4: tre isomeri."
+    },
+    {
+      "domanda": "Qual è il tipo di reazione tipico del benzene?",
+      "opzioni": [
+        "Addizione al doppio legame",
+        "Combustione parziale a CO",
+        "Sostituzione elettrofila",
+        "Idrolisi del legame C–C"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Sostituzione elettrofila",
+      "spiegazione": "Il benzene mantiene l'anello aromatico e sostituisce un H."
+    },
+    {
+      "domanda": "Quanti kJ/mol vale l'energia di risonanza del benzene, se l'idrogenazione attesa è 360 e quella misurata è 208?",
+      "risposta_numerica": 152,
+      "tolleranza": 1,
+      "suggerimento": "Fai la differenza.",
+      "spiegazione": "360 − 208 = 152 kJ/mol."
+    },
+    {
+      "domanda": "Quale angolo di legame hanno i C del benzene?",
+      "opzioni": [
+        "120°",
+        "109,5°",
+        "180°",
+        "90°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "120°",
+      "spiegazione": "I C sono sp² e planari."
+    },
+    {
+      "domanda": "Quante moli di bromobenzene si ottengono da 2,0 mol di benzene con eccesso di Br₂ e resa 100%?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "Rapporto 1 : 1.",
+      "spiegazione": "Un benzene dà un bromobenzene: 2,0 mol."
+    },
+    {
+      "domanda": "Quale sostanza è il metilbenzene?",
+      "opzioni": [
+        "Fenolo",
+        "Anilina",
+        "Stirene",
+        "Toluene"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Toluene",
+      "spiegazione": "Il toluene è C₆H₅–CH₃."
+    },
+    {
+      "domanda": "Perché la lunghezza dei legami C–C del benzene (0,139 nm) sta tra quelle di singolo e di doppio?",
+      "opzioni": [
+        "Alternano singolo e doppio in fretta",
+        "Gli elettroni π sono delocalizzati",
+        "Il benzene contiene legami ionici",
+        "Contiene tre legami tripli"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Gli elettroni π sono delocalizzati",
+      "spiegazione": "La delocalizzazione rende ogni legame intermedio: non esistono legami singoli e doppi separati."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-04-b",
+      "type": "problema",
+      "lez": "Z5ch04",
+      "liv": "base",
+      "titolo": "Massa e moli del benzene",
+      "min": 5,
+      "q": "Hai 39 g di benzene C₆H₆.",
+      "dati": [
+        "C 12; H 1"
+      ],
+      "parti": [
+        {
+          "q": "Qual è la massa molare del benzene?",
+          "sol": {
+            "v": 78,
+            "u": "g/mol"
+          },
+          "svolto": [
+            "72 + 6 = 78 g/mol."
+          ]
+        },
+        {
+          "q": "Quante moli sono 39 g?",
+          "sol": {
+            "v": 0.5,
+            "u": "mol"
+          },
+          "svolto": [
+            "39 / 78 = 0,50 mol."
+          ]
+        },
+        {
+          "q": "Quanti elettroni π ha una molecola?",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "Uno per ogni C dell'anello."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-04-m",
+      "type": "completa",
+      "lez": "Z5ch04",
+      "liv": "medio",
+      "titolo": "Nomi e posizioni",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Il metilbenzene si chiama {{t:toluene}}.",
+        "L'idrossibenzene si chiama {{t:fenolo}}.",
+        "Due sostituenti sugli atomi 1 e 2 sono in posizione {{s:*orto|meta|para}}.",
+        "Due sostituenti sugli atomi 1 e 4 sono in posizione {{s:orto|meta|*para}}.",
+        "Il benzene dà {{s:addizione|*sostituzione|polimerizzazione}} con il bromo, in presenza di FeBr₃."
+      ]
+    },
+    {
+      "id": "esz5ch-04-v",
+      "type": "problema",
+      "lez": "Z5ch04",
+      "liv": "verifica",
+      "titolo": "Nitrazione del benzene",
+      "min": 8,
+      "q": "Si nitrano 15,6 g di benzene: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (H₂SO₄ come catalizzatore).",
+      "dati": [
+        "C 12; H 1; N 14; O 16"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di benzene?",
+          "sol": {
+            "v": 0.2,
+            "u": "mol"
+          },
+          "svolto": [
+            "15,6 / 78 = 0,20 mol."
+          ]
+        },
+        {
+          "q": "Qual è la massa molare del nitrobenzene?",
+          "sol": {
+            "v": 123,
+            "u": "g/mol"
+          },
+          "hint": [
+            "6 · 12 + 5 + 14 + 32."
+          ],
+          "svolto": [
+            "72 + 5 + 14 + 32 = 123 g/mol."
+          ]
+        },
+        {
+          "q": "Qual è la massa teorica di nitrobenzene?",
+          "sol": {
+            "v": 24.6,
+            "u": "g"
+          },
+          "svolto": [
+            "0,20 · 123 = 24,6 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi si ottengono con una resa dell'80%?",
+          "sol": {
+            "v": 19.7,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "24,6 · 0,80."
+          ],
+          "svolto": [
+            "24,6 · 0,80 = 19,68 ≈ 19,7 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-04-o",
+      "type": "ordina",
+      "lez": "Z5ch04",
+      "liv": "medio",
+      "titolo": "Energia di risonanza",
+      "q": "Ordina i passaggi per ricavare l'energia di risonanza del benzene dai dati di idrogenazione.",
+      "items": [
+        "Misuro l'idrogenazione del cicloesene: circa 120 kJ/mol",
+        "Calcolo il valore atteso per tre doppi legami isolati: 3 · 120 = 360 kJ/mol",
+        "Misuro l'idrogenazione del benzene: circa 208 kJ/mol",
+        "Faccio la differenza: 360 − 208 = 152 kJ/mol",
+        "Concludo che il benzene è più stabile di circa 150 kJ/mol"
+      ],
+      "nota": "La differenza misura quanto la delocalizzazione stabilizza la molecola.",
+      "min": 4
+    },
+    {
+      "id": "esz5ch-04-ap",
+      "type": "aperta",
+      "lez": "Z5ch04",
+      "liv": "medio",
+      "titolo": "Sostituzione e non addizione",
+      "q": "Spiega perché il benzene dà reazioni di sostituzione e non di addizione, a differenza degli alcheni.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa sono gli elettroni π nel benzene?",
+        "Che cosa si perderebbe con un'addizione?"
+      ],
+      "modello": "Nel benzene i sei elettroni π sono delocalizzati su tutto l'anello e ciò dà molta stabilità, chiamata aromaticità. Con un'addizione l'anello perderebbe la delocalizzazione e la molecola diventerebbe meno stabile. Il benzene dà quindi reazioni di sostituzione: sostituisce un atomo di idrogeno con un altro gruppo, per esempio con il bromo o con il gruppo nitro, e così mantiene intatto l'anello aromatico. Gli alcheni, che non hanno questa stabilità, danno addizione.",
+      "concetti": [
+        {
+          "k": "del",
+          "nome": "Elettroni π delocalizzati",
+          "sin": [
+            "delocalizz",
+            "risonanza",
+            "elettroni π",
+            "nuvola"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "stab",
+          "nome": "Stabilità aromatica",
+          "sin": [
+            "stabil",
+            "aromatic"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "add",
+          "nome": "L'addizione distruggerebbe l'anello",
+          "sin": [
+            "addizion",
+            "perderebbe",
+            "distrugg"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sost",
+          "nome": "Sostituzione di un H",
+          "sin": [
+            "sostituzione",
+            "sostituisce",
+            "sostituire"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

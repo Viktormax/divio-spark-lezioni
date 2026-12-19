@@ -1,0 +1,117 @@
+{
+  "id": "ing2",
+  "titolo": "Present continuous e confronto",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Look! It's raining. Ora, in questo momento: il present continuous. E la differenza con il present simple è la parte che confonde.",
+    "goals": [
+      "Formare il present continuous",
+      "Usarlo per azioni in corso",
+      "Distinguere simple e continuous",
+      "Riconoscere i verbi di stato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Forma</b>: <b>to be</b> (am/is/are) + <b>verbo-ing</b>. I am reading. She is studying. They are playing. Negativa: I'm not reading, she isn't studying. Domanda: Is she studying? Are they playing? Scrittura: <b>-e</b> cade (make → making); consonante raddoppiata se breve (run → running, sit → sitting); <b>-ie → -ying</b> (lie → lying). Si usa per azioni <b>in corso ora</b> (I'm writing an email), <b>temporanee</b> (He's staying with a friend this week) e <b>programmi futuri</b> già decisi (We're meeting at six). Parole spia: now, at the moment, today, this week, look!, listen!.",
+      "spiegazioni_alternative": [
+        "am/is/are + -ing.",
+        "Spia: now, at the moment, look!"
+      ],
+      "esempio_svolto": [
+        "Scrivi la forma",
+        "run → running, make → making, lie → lying, study → studying."
+      ],
+      "prova": {
+        "domanda": "\"Sta piovendo\" si dice…",
+        "opzioni": [
+          "It's raining.",
+          "It rains.",
+          "It is rain.",
+          "It does rain."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Azione in corso."
+      },
+      "perche": "In italiano \"sto facendo\" è spesso presente: in inglese per l'azione in corso si usa obbligatoriamente il continuous."
+    },
+    {
+      "testo": "<b>Simple o continuous?</b> <b>Simple</b>: abitudini e fatti (She plays tennis on Mondays). <b>Continuous</b>: azione in corso o temporanea (She is playing tennis now). Esempi a confronto: I live in Cagliari (stabile) / I'm living with my aunt this month (temporaneo). Alcuni verbi di <b>stato</b> non si usano normalmente nel continuous: <b>know, like, love, hate, want, need, understand, believe, have</b> (nel senso di possedere). Si dice I want a pizza, non I'm wanting. <b>Have</b> in senso di azione ammette il continuous: I'm having lunch (sto pranzando).",
+      "spiegazioni_alternative": [
+        "Abitudine = simple. Ora/temporaneo = continuous.",
+        "Verbi di stato: mai -ing (want, like, know)."
+      ],
+      "esempio_svolto": [
+        "Scegli",
+        "She ___ (work) every day. → works. Be quiet: he ___ (sleep). → is sleeping."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "I want a new phone.",
+          "I'm wanting a new phone.",
+          "I do wanting a phone.",
+          "I wants a phone."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Want è un verbo di stato."
+      },
+      "perche": "Chiedersi \"è un'abitudine o sta succedendo ora?\" risolve quasi sempre la scelta del tempo."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Right now, they ___ football.",
+      "opzioni": [
+        "are playing",
+        "is playing",
+        "have played",
+        "does play"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "are playing",
+      "spiegazione": "Azione in corso."
+    },
+    {
+      "domanda": "Forma -ing di \"sit\":",
+      "opzioni": [
+        "sitting",
+        "siting",
+        "sittting",
+        "sitng"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sitting",
+      "spiegazione": "Raddoppia la t."
+    },
+    {
+      "domanda": "I ___ the answer.",
+      "opzioni": [
+        "know",
+        "am knowing",
+        "knowing",
+        "knows"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "know",
+      "spiegazione": "Verbo di stato."
+    },
+    {
+      "domanda": "She usually walks, but today she ___ the bus.",
+      "opzioni": [
+        "is taking",
+        "takes",
+        "take",
+        "taking"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "is taking",
+      "spiegazione": "Situazione temporanea."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "y2geo6",
+  "titolo": "Crescita della popolazione e migrazioni: simulare i flussi",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Una popolazione cambia per due motivi: nascite e morti da un lato, arrivi e partenze dall'altro. In questa lezione imparerai a combinarli con un simulatore e a capire perché «crescere» non vuol dire sempre «avere molti figli».",
+    "goals": [
+      "Calcolare saldo naturale e saldo migratorio",
+      "Usare la regola del 70 per il tempo di raddoppio",
+      "Distinguere cause e tipi di migrazione",
+      "Collegare le migrazioni a invecchiamento e sviluppo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>tassi</b> si calcolano per mille abitanti all'anno (‰). <b>Natalità</b> = nati / popolazione × 1000; <b>mortalità</b> = morti / popolazione × 1000. <b>Saldo naturale</b> = natalità − mortalità. <b>Saldo migratorio</b> = immigrati − emigrati (sempre per mille). <b>Crescita totale</b> = saldo naturale + saldo migratorio. Un tasso di 10 ‰ equivale a 1 % annuo. La <b>regola del 70</b>: tempo di raddoppio (anni) ≈ 70 / tasso di crescita in %. Prova a cambiare i valori: può succedere che un saldo migratorio positivo compensi un saldo naturale negativo.",
+      "approfondimento": "Casi limite. La regola del 70 vale per tassi piccoli e costanti; per tassi alti o variabili è solo un'approssimazione. Un tasso negativo significa popolazione in calo: non ha senso il «tempo di raddoppio» ma si può calcolare il tempo di dimezzamento con la stessa regola. La natalità e il numero medio di figli per donna (fecondità) sono diversi: un paese può avere natalità bassa perché ha pochi giovani anche con una fecondità media. Errore tipico: sommare tassi in % e in ‰ senza convertirli.",
+      "spiegazioni_alternative": [
+        "Saldo naturale = natalità − mortalità. Saldo migratorio = immigrati − emigrati.",
+        "Regola del 70: anni di raddoppio ≈ 70 ÷ tasso di crescita (%)."
+      ],
+      "esempio_svolto": [
+        "Calcola la crescita totale",
+        "Dati (per mille): natalità 18, mortalità 8, immigrati 3, emigrati 5.",
+        "Saldo naturale: 18 − 8 = +10 ‰.",
+        "Saldo migratorio: 3 − 5 = −2 ‰.",
+        "Crescita totale: +8 ‰ = 0,8 % annuo. Raddoppio: 70 / 0,8 ≈ 88 anni."
+      ],
+      "prova": {
+        "domanda": "Natalità 9 ‰, mortalità 11 ‰, immigrati 7 ‰, emigrati 1 ‰. Qual è la crescita totale?",
+        "opzioni": [
+          "+8 ‰",
+          "+4 ‰",
+          "−2 ‰",
+          "+6 ‰"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Saldo naturale = 9 − 11 = −2; saldo migratorio = 7 − 1 = +6; totale = +4 ‰."
+      },
+      "perche": "Il simulatore mostra che la crescita ha due motori indipendenti. Alcuni paesi europei hanno saldo naturale negativo ma crescono (o calano meno) grazie ai migranti; altri hanno molte nascite ma anche emigrazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Le migrazioni</b>. Per <b>durata</b>: stagionali, temporanee, definitive. Per <b>motivo</b>: economico (lavoro), familiare, di studio, forzato (guerre, persecuzioni, disastri). Una persona è <b>rifugiata</b> (secondo la Convenzione di Ginevra del 1951) se fugge da un paese per un fondato timore di persecuzione legata a razza, religione, nazionalità, appartenenza a un gruppo sociale o opinione politica. Chi chiede protezione e non ha ancora ricevuto una risposta è un <b>richiedente asilo</b>. La maggior parte dei migranti si sposta all'interno del proprio paese o della propria regione: lo spostamento verso l'Europa riguarda una parte piccola.",
+      "approfondimento": "Casi limite. Molte migrazioni hanno motivi misti: la siccità può causare crisi economica e instabilità. Il termine «migrante climatico» non è giuridicamente definito dalla Convenzione di Ginevra. Anche emigrare per studio è un fenomeno rilevante, soprattutto verso i paesi sviluppati. Errore tipico: pensare che i flussi vadano soprattutto dai paesi poveri a quelli ricchi: gran parte dei rifugiati è accolta in paesi vicini ai luoghi di crisi, spesso a basso o medio reddito. Le cifre variano di anno in anno e vanno verificate su fonti aggiornate (ad esempio UNHCR).",
+      "spiegazioni_alternative": [
+        "Rifugiato = persecuzione, protezione internazionale. Migrante economico = lavoro.",
+        "Cause: push (espulsione) e pull (attrazione), come per l'urbanizzazione."
+      ],
+      "esempio_svolto": [
+        "Classifica i casi",
+        "1) Un ingegnere si trasferisce in Germania per uno stipendio migliore: migrazione economica.",
+        "2) Una famiglia lascia la città dove è in corso un conflitto: possibile richiesta d'asilo.",
+        "3) Un bracciante arriva per tre mesi per la raccolta: migrazione stagionale."
+      ],
+      "prova": {
+        "domanda": "Quale definizione è più corretta?",
+        "opzioni": [
+          "Un rifugiato è chi si sposta solo per cercare un lavoro migliore",
+          "Un rifugiato è chiunque cambi città",
+          "Un rifugiato è chi viaggia per turismo",
+          "Un rifugiato fugge da una persecuzione e ha diritto a chiedere protezione"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La Convenzione di Ginevra definisce il rifugiato come chi ha un fondato timore di persecuzione."
+      },
+      "perche": "Distinguere i tipi di migrazione serve a capire i diritti, le cause e le politiche. Confondere un rifugiato con un migrante economico significa ignorare la differenza giuridica e umana.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Conseguenze</b>. Nei paesi di <b>arrivo</b>: manodopera, popolazione più giovane (in paesi che invecchiano), nuove culture, ma anche tensioni sociali e pressione sui servizi. Nei paesi di <b>partenza</b>: <b>rimesse</b> (denaro inviato alle famiglie, che in molti paesi pesa più degli aiuti), ma anche perdita di persone giovani e qualificate (<i>fuga di cervelli</i>). Per <b>invecchiamento</b> si intende la crescita della quota di anziani: in Italia, con natalità bassa e speranza di vita alta, il saldo naturale è negativo da anni e la popolazione cala se i migranti non compensano. La piramide delle età (vista in precedenza) mostra tutto questo.",
+      "approfondimento": "Casi limite. Le rimesse in alcuni paesi superano il 10 % del PIL, ma restano soggette a costi di trasferimento. Gli effetti sull'occupazione dei residenti dipendono dai settori e dai tempi: gli studi non sempre concordano. L'invecchiamento non si risolve con le sole migrazioni: i migranti stessi invecchiano e il loro contributo dipende dall'inserimento nel lavoro. Errore tipico: giudizi netti («le migrazioni portano solo vantaggi/svantaggi») senza dati.",
+      "spiegazioni_alternative": [
+        "Rimesse = soldi inviati a casa dai migranti.",
+        "Fuga di cervelli = emigrazione di persone molto qualificate."
+      ],
+      "esempio_svolto": [
+        "Calcola l'effetto",
+        "Un paese ha 40 milioni di abitanti; natalità 8 ‰, mortalità 12 ‰, immigrati 6 ‰, emigrati 1 ‰.",
+        "Saldo naturale: −4 ‰; saldo migratorio: +5 ‰; totale +1 ‰ (0,1 %).",
+        "In un anno: 40.000.000 × 0,001 = 40.000 persone in più.",
+        "Senza migranti il paese perderebbe 160.000 abitanti all'anno."
+      ],
+      "prova": {
+        "domanda": "Quale effetto è tipico di un paese con forte emigrazione di giovani qualificati?",
+        "opzioni": [
+          "Fuga di cervelli",
+          "Aumento delle nascite",
+          "Calo delle rimesse",
+          "Riduzione della povertà garantita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La perdita di giovani qualificati è un problema tipico dei paesi di partenza."
+      },
+      "perche": "Le migrazioni influiscono sull'economia e sulla demografia in entrambi i versanti. Un'analisi equilibrata considera sia i vantaggi sia i problemi per ciascuno.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Natalità 18 ‰, mortalità 8 ‰, immigrati 3 ‰, emigrati 5 ‰. Quanti anni servono circa a raddoppiare con la regola del 70? (Arrotonda all'unità)",
+      "risposta_numerica": 88,
+      "tolleranza": 1,
+      "suggerimento": "Crescita totale = 8 ‰ = 0,8 %. Poi 70 / 0,8.",
+      "spiegazione": "Saldo naturale +10, migratorio −2, totale +8 ‰ = 0,8 %; 70 / 0,8 = 87,5 ≈ 88 anni."
+    },
+    {
+      "domanda": "Una popolazione di 20 milioni cresce dell'1 % annuo (in 10 anni, arrotonda a 1 decimale in milioni).",
+      "risposta_numerica": 22.1,
+      "tolleranza": 0.1,
+      "suggerimento": "20 × 1,01 elevato alla decima.",
+      "spiegazione": "20 × 1,01¹⁰ ≈ 20 × 1,1046 = 22,09 milioni."
+    },
+    {
+      "domanda": "Un paese di 50 milioni di abitanti ha 600.000 nati in un anno. Qual è la natalità in ‰?",
+      "risposta_numerica": 12,
+      "tolleranza": 0,
+      "suggerimento": "600.000 / 50.000.000 × 1000.",
+      "spiegazione": "600.000 / 50.000.000 = 0,012 = 12 ‰."
+    },
+    {
+      "domanda": "Un paese ha saldo naturale −3 ‰. Quale saldo migratorio, almeno, serve per mantenere stabile la popolazione?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Il totale deve essere 0.",
+      "spiegazione": "−3 + 3 = 0: serve un saldo migratorio di +3 ‰."
+    },
+    {
+      "domanda": "Quale dei seguenti è un esempio di migrazione forzata?",
+      "opzioni": [
+        "Un giovane che parte per un master all'estero",
+        "Un lavoratore che accetta un trasferimento",
+        "Una coppia che cambia città per il clima",
+        "Una famiglia che fugge da una zona di guerra"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Una famiglia che fugge da una zona di guerra",
+      "spiegazione": "Fuggire da un conflitto non è una scelta libera: migrazione forzata."
+    },
+    {
+      "domanda": "Che cosa sono le rimesse?",
+      "opzioni": [
+        "I prestiti che gli Stati si concedono tra loro",
+        "Il denaro che i migranti inviano alle famiglie d'origine",
+        "Le tasse pagate dai migranti nel paese di arrivo",
+        "I permessi di soggiorno rilasciati ai migranti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il denaro che i migranti inviano alle famiglie d'origine",
+      "spiegazione": "Sono trasferimenti privati di denaro dei migranti alle proprie famiglie."
+    }
+  ]
+}

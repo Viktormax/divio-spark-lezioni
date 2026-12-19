@@ -6,12 +6,14 @@ Spark insegna anche un metodo: sessioni brevi, un passo alla volta, errori spieg
 
 ## Stato
 
-Il repository è appena nato. Le lezioni arriveranno dopo la revisione dei testi: oggi è vuoto di proposito.
+Prima pubblicazione di tutte le lezioni. Sono bozze: la revisione è in corso e chiunque può segnalare errori aprendo una issue.
 
-## Cosa trovi (quando sarà pieno)
+L'elenco completo è in [`lezioni/INDICE.md`](lezioni/INDICE.md).
 
-- una cartella per anno e per materia dentro `lezioni/`
-- ogni lezione in un file di testo leggibile, con schede, quiz e soluzioni spiegate
+## Cosa trovi
+
+- una cartella per anno e per materia dentro `lezioni/` (`lezioni/anno-1/matematica/…`)
+- ogni lezione in un file JSON leggibile, con schede, quiz e soluzioni spiegate (alcuni testi contengono semplici tag HTML come `<b>`)
 
 ## Licenza
 

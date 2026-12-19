@@ -1,0 +1,290 @@
+{
+  "id": "Z2la08",
+  "titolo": "Relativo, interrogativi e indefiniti",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Chi viene?» «Che cosa vuoi?» «Qualcuno è entrato.» Nelle conversazioni la metà delle parole è fatta di pronomi. In latino sono tre famiglie legate da una radice comune: qu-.",
+    "goals": [
+      "Tradurre il relativo scegliendo caso e antecedente",
+      "Riconoscere il nesso relativo",
+      "Usare quis/quid e gli avverbi interrogativi",
+      "Riconoscere gli indefiniti principali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>relativo</b> è <b>qui, quae, quod</b>. Regola: <b>genere e numero</b> li prende dall'<b>antecedente</b> (il nome a cui si riferisce); il <b>caso</b> dalla propria funzione nella relativa. «Puella <b>quam</b> vides, soror mea est»: quam è femminile singolare (puella) e accusativo (oggetto di vides): «La ragazza che vedi è mia sorella». «Liber <b>quem</b> legis bonus est»: quem è maschile singolare accusativo. «Milites <b>qui</b> urbem defendunt fortes sunt»: qui è maschile plurale nominativo (soggetto di defendunt). Per tradurre: 1) trova l'antecedente; 2) trova la funzione del relativo (soggetto? oggetto?); 3) traduci «che» o «il quale».",
+      "spiegazioni_alternative": [
+        "Genere e numero: dall'antecedente; caso: dal verbo della relativa.",
+        "Relativo soggetto → nominativo; oggetto → accusativo."
+      ],
+      "esempio_svolto": [
+        "Scegliere il relativo per «i libri che leggo»",
+        "Antecedente: libri (maschile plurale).",
+        "Funzione: oggetto di lego → accusativo plurale maschile.",
+        "<b>quos</b>: «libri quos lego»."
+      ],
+      "prova": {
+        "domanda": "In «Pueri quos vides fortes sunt», «quos» è:",
+        "opzioni": [
+          "Nominativo plurale maschile, soggetto",
+          "Accusativo plurale maschile, oggetto di vides",
+          "Accusativo singolare femminile",
+          "Genitivo plurale"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Antecedente pueri (m. pl.). In quos vides, il relativo è oggetto del verbo vides."
+      },
+      "perche": "Cinque passi veloci: antecedente, genere, numero, funzione, traduzione. Non serve altro.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un uso tipico del latino è il <b>nesso relativo</b>: all'inizio di una frase nuova, il relativo vale come un dimostrativo e si traduce «egli», «lo», «questo» (e: «e questo, e lui»). «Caesar venit. <b>Quem</b> milites laudaverunt.» = «Cesare arrivò. I soldati <b>lo</b> lodarono.» (quem = et eum). «Romani urbem ceperunt. <b>Quae</b> res omnes terruit.» = «I Romani presero la città. <b>E questo fatto</b> spaventò tutti.» Si riconosce perché la frase con il relativo non ha un antecedente <b>dentro</b> di sé. In italiano non si traduce con «che», ma con un pronome o un dimostrativo.",
+      "spiegazioni_alternative": [
+        "Relativo a inizio frase = «egli, lui, questo» (et is, et hic).",
+        "Quae res = e questo fatto."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il nesso relativo in «Pueri venerunt. Quos pater laudavit.»",
+        "Il relativo «quos» è all'inizio della seconda frase.",
+        "Antecedente: pueri (frase precedente).",
+        "«I ragazzi vennero. Il padre li lodò.»"
+      ],
+      "prova": {
+        "domanda": "«Quibus rebus auditis, Caesar discessit» significa (nesso relativo):",
+        "opzioni": [
+          "Con le quali cose, Cesare ascoltò",
+          "Cesare udì le cose e partì",
+          "Cesare partì con quelle cose",
+          "Udite queste cose, Cesare partì"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "quibus rebus auditis = ablativo assoluto con nesso relativo: «dopo aver udito queste cose». Lo studierai tra poco."
+      },
+      "perche": "Se alla fine non riesci a trovare l'antecedente nella stessa frase, cercalo nella frase prima: stai incontrando un nesso relativo."
+    },
+    {
+      "testo": "Gli <b>interrogativi</b>. <b>Quis? quid?</b> (pronome) = «chi? che cosa?». <b>Qui? quae? quod?</b> (aggettivo) = «quale? che?». «<b>Quis</b> venit?» = «Chi viene?» «<b>Quid</b> facis?» = «Che cosa fai?» «<b>Qui</b> puer venit?» = «Quale ragazzo viene?» Poi gli avverbi: <b>ubi?</b> (dove), <b>quo?</b> (verso dove), <b>unde?</b> (da dove), <b>cur?</b> (perché), <b>quando?</b> (quando), <b>quomodo?</b> (come), <b>quot?</b> (quanti), <b>quantus?</b> (quanto grande). La domanda semplice termina con <b>-ne</b> sulla prima parola: «<b>Amasne</b> me?» = «Mi ami?» Con <b>nonne</b> ci si aspetta «sì» («Nonne vides?» = «Non vedi forse?»); con <b>num</b> ci si aspetta «no» («Num dormis?» = «Per caso dormi?»).",
+      "spiegazioni_alternative": [
+        "quis/quid = pronome; qui/quae/quod = aggettivo.",
+        "ubi dove; quo verso dove; unde da dove; qua per dove."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Quo it Marcus?»",
+        "<b>Quo</b>: «verso dove?» (moto a luogo).",
+        "Verbo: it, presente di eo, «va».",
+        "«Dove va Marco?»"
+      ],
+      "prova": {
+        "domanda": "«Nonne amicum vides?» si aspetta come risposta:",
+        "opzioni": [
+          "No",
+          "Forse",
+          "Dipende dall'amico",
+          "Sì"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "nonne introduce una domanda che attende la risposta «sì»."
+      },
+      "perche": "-ne è un piccolo suffisso: in italiano non si traduce, e basta il punto interrogativo. Nonne e num anticipano la risposta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli <b>indefiniti</b> sono tanti, ma si imparano a gruppi. <b>Aliquis, aliqua, aliquid</b> = «qualcuno, qualcosa». <b>Quidam, quaedam, quoddam</b> = «un certo (che conosco ma non dico)». <b>Quisque</b> = «ciascuno». <b>Quisquam</b> = «alcuno» (frasi negative e dubbie). <b>Nemo</b> = «nessuno» (persone); <b>nihil</b> = «niente»; <b>nullus</b> = «nessun». <b>Omnis</b> = «ogni, tutto»; <b>totus</b> = «tutto intero». Dopo <b>si, nisi, ne, num</b> cade «ali-»: «<b>si quis</b> venit» = «se qualcuno viene»; «<b>ne quis</b> veniat» = «che nessuno venga». Con <b>alius... alius</b> = «uno... un altro», <b>alii... alii</b> = «alcuni... altri»: «<b>Alii</b> dormiunt, <b>alii</b> laborant.»",
+      "spiegazioni_alternative": [
+        "aliquis = qualcuno; quidam = un tale; quisque = ciascuno; nemo = nessuno.",
+        "si quis, ne quis, nisi quis: aliquis perde ali-."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Si quis venit, me vocate»",
+        "<b>Si quis</b>: «se qualcuno».",
+        "<b>Vocate</b>: imperativo plurale: «chiamate».",
+        "«Se qualcuno viene, chiamatemi»."
+      ],
+      "prova": {
+        "domanda": "«Nemo venit» significa:",
+        "opzioni": [
+          "Ciascuno viene",
+          "Qualcuno viene",
+          "Nessuno viene",
+          "Nessuno è venuto ieri"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "nemo = nessuno; il verbo è un presente: «viene»."
+      },
+      "perche": "Il trucco «si quis»: ali- sparisce dopo si, nisi, ne, num. «Si aliquis» sarebbe un errore.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In «Puella quam vides, soror mea est» il relativo «quam» è:",
+      "opzioni": [
+        "Maschile singolare accusativo",
+        "Femminile singolare accusativo",
+        "Neutro singolare nominativo",
+        "Femminile plurale nominativo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Femminile singolare accusativo",
+      "spiegazione": "Antecedente puella (f. sing.). Funzione: oggetto di vides, quindi accusativo."
+    },
+    {
+      "domanda": "«Milites qui urbem defendunt» significa:",
+      "opzioni": [
+        "I soldati difesero la città",
+        "Quali soldati difendono la città",
+        "I soldati che la città difende",
+        "I soldati che difendono la città"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "I soldati che difendono la città",
+      "spiegazione": "qui è soggetto della relativa: maschile plurale nominativo."
+    },
+    {
+      "domanda": "«Quid agis?» significa:",
+      "opzioni": [
+        "Perché lo fai?",
+        "Che cosa fai?",
+        "Chi sei?",
+        "Dove vai?"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Che cosa fai?",
+      "spiegazione": "quid è il neutro di quis: «che cosa»."
+    },
+    {
+      "domanda": "Quale pronome latino è corretto per «Se qualcuno parla, ascolto»?",
+      "opzioni": [
+        "si nemo loquitur, audio",
+        "si quisque loquitur, audio",
+        "si aliquis loquitur, audio",
+        "si quis loquitur, audio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "si quis loquitur, audio",
+      "spiegazione": "Dopo si, ali- cade: si quis."
+    },
+    {
+      "domanda": "«Num dormis?» si aspetta la risposta:",
+      "opzioni": [
+        "Forse",
+        "No",
+        "Sì",
+        "Nessuna"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "num introduce una domanda con risposta negativa attesa."
+    },
+    {
+      "domanda": "Quante di queste parole sono avverbi interrogativi: ubi, quo, nemo, cur, quidam, unde, omnis, quando?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Gli avverbi interrogativi: dove, verso dove, perché, da dove, quando.",
+      "spiegazione": "ubi, quo, cur, unde, quando (5). Le altre sono pronomi o aggettivi."
+    },
+    {
+      "domanda": "«Caesar venit. Quem milites laudaverunt» (nesso relativo). Traduzione:",
+      "opzioni": [
+        "Cesare arrivò. I soldati lodarono colui che vennero",
+        "Cesare che i soldati lodarono arrivò",
+        "Cesare arrivò. I soldati lo lodarono",
+        "Cesare arrivò; chi lodarono i soldati?"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Cesare arrivò. I soldati lo lodarono",
+      "spiegazione": "Il relativo a inizio frase vale «et eum»: «e lo» / «lo»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-08-a",
+      "type": "completa",
+      "lez": "Z2la08",
+      "liv": "base",
+      "titolo": "Il relativo",
+      "q": "Completa il relativo con la forma giusta.",
+      "righe": [
+        "Puella {{s:quae|*quam|quod}} vides soror mea est.",
+        "Liber {{s:*quem|quam|quod}} legis bonus est.",
+        "Milites {{s:*qui|quos|quae}} urbem defendunt fortes sunt.",
+        "Pueri {{s:qui|*quos|quorum}} vides fortes sunt."
+      ]
+    },
+    {
+      "id": "esz2la-08-b",
+      "type": "completa",
+      "lez": "Z2la08",
+      "liv": "medio",
+      "titolo": "Interrogativi e indefiniti",
+      "q": "Completa con la parola giusta.",
+      "righe": [
+        "«Chi viene?» → {{t:quis}} venit?",
+        "«Verso dove va Marco?» → {{t:quo}} it Marcus?",
+        "«Se qualcuno viene» → si {{t:quis}} venit",
+        "«Nessuno viene» → {{t:nemo}} venit",
+        "«Alcuni... altri...»: {{t:alii}} dormiunt, alii laborant."
+      ]
+    },
+    {
+      "id": "esz2la-08-ap",
+      "type": "aperta",
+      "lez": "Z2la08",
+      "liv": "medio",
+      "titolo": "Il relativo e il suo antecedente",
+      "q": "Spiega come si scelgono genere, numero e caso del pronome relativo «qui, quae, quod». Fai un esempio.",
+      "parole": [
+        30,
+        100
+      ],
+      "modello": "Il relativo prende genere e numero dall'antecedente, cioè dal nome a cui si riferisce, e il caso dalla funzione che ha nella proposizione relativa. Per esempio in «Puella quam vides soror mea est» quam è femminile singolare come puella, ed è accusativo perché è l'oggetto di vides.",
+      "concetti": [
+        {
+          "k": "ant",
+          "nome": "Antecedente",
+          "sin": [
+            "antecedente"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "gn",
+          "nome": "Genere e numero dall'antecedente",
+          "sin": [
+            "genere",
+            "numero"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "caso",
+          "nome": "Caso dalla funzione",
+          "sin": [
+            "caso",
+            "funzione",
+            "oggetto",
+            "soggetto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio",
+          "sin": [
+            "puella",
+            "quam",
+            "liber",
+            "quem",
+            "esempio",
+            "per esempio"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": []
+    }
+  ]
+}

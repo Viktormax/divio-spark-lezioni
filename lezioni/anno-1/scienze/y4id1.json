@@ -1,0 +1,177 @@
+{
+  "id": "y4id1",
+  "titolo": "Le acque continentali: fiumi, laghi, falde e ghiacciai",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Il Po porta al mare circa 1500 metri cubi d'acqua ogni secondo. Dove nasce quell'acqua? Dalla pioggia, dalla neve, dai ghiacciai, dalle falde. Per gestire l'acqua dolce, il 3% di tutta quella del pianeta, bisogna saper fare i conti.",
+    "goals": [
+      "Descrivere bacino idrografico, regime e corso di un fiume e calcolare la portata",
+      "Spiegare l'origine e la stratificazione termica dei laghi",
+      "Distinguere porosità e permeabilità e descrivere le falde e il carsismo",
+      "Calcolare il bilancio di massa di un ghiacciaio e prevedere gli effetti della fusione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>bacino idrografico</b> è il territorio da cui un fiume e i suoi affluenti raccolgono l'acqua; lo <b>spartiacque</b> è la linea che lo separa dai bacini vicini. Il <b>regime</b> di un fiume è la variazione della portata nell'anno: <b>pluviale</b> (segue le piogge), <b>nivale</b> o <b>glaciale</b> (alimentato da neve o ghiacciai, con massimi in primavera-estate), <b>misto</b>. Il Po, con regime misto, è il più lungo fiume italiano (652 km). I fiumi sardi hanno invece regime <b>torrentizio</b>: portata molto variabile, piene in autunno e inverno, magre quasi totali in estate. Il più lungo è il Tirso (circa 150 km). La <b>portata</b> è il volume d'acqua che attraversa una sezione nell'unità di tempo: <b>Q = A · v</b>, con A area della sezione (m²) e v velocità media (m/s); si misura in m³/s. Se Q aumenta, aumentano la sezione (il livello sale) e la velocità: in piena entrambe crescono e Q può moltiplicarsi di varie volte. Il corso: nel <b>tratto montano</b> prevale l'<b>erosione</b> (valli a V, forte pendenza), nel <b>medio</b> il trasporto, nel <b>tratto di pianura</b> la <b>deposizione</b> (meandri, argini naturali). Alla foce il fiume forma un <b>delta</b> (se i sedimenti si depositano più in fretta di quanto il mare li porti via, come il Po) o un <b>estuario</b>. L'urbanizzazione impermeabilizza il suolo, aumenta il ruscellamento e rende le piene più rapide e pericolose.",
+      "spiegazioni_alternative": [
+        "Q = A · v (m³/s). Un giorno = 86 400 s.",
+        "Montagna: erosione. Pianura: deposito. Foce: delta o estuario."
+      ],
+      "esempio_svolto": [
+        "Calcolo di portata",
+        "Sezione larga 20 m e profonda 2 m, v = 1,5 m/s. A = 40 m²; Q = 40 · 1,5 = 60 m³/s. In un giorno: 60 · 86 400 = 5 184 000 m³, cioè circa 5,2 milioni di m³."
+      ],
+      "prova": {
+        "domanda": "Quale fiume italiano ha un regime misto, alimentato da piogge, neve e ghiacciai?",
+        "opzioni": [
+          "Il Tirso",
+          "Il Coghinas",
+          "Il Flumendosa",
+          "Il Po"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I fiumi sardi hanno regime torrentizio, senza apporto nivale o glaciale importante."
+      },
+      "perche": "Q = A · v ha un'implicazione importante: se raddoppiano sia la sezione sia la velocità, la portata diventa quattro volte più grande, non il doppio. Per questo una piena fa tanto danno.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Laghi.</b> Un lago occupa una depressione; l'origine può essere <b>glaciale</b> (laghi alpini), <b>tettonica</b>, <b>vulcanica</b> (nei crateri), di <b>sbarramento</b> (frana o diga), <b>carsica</b> o <b>costiera</b> (lagune). In Sardegna l'unico lago naturale è quello di Baratz; gli altri sono invasi artificiali. Nei laghi profondi delle zone temperate in estate l'acqua si dispone in strati: <b>epilimnio</b> (superficie, calda), <b>termoclino</b> (brusco calo di temperatura), <b>ipolimnio</b> (fondo, freddo, di solito povero di ossigeno). In autunno e primavera i laghi si rimescolano e l'ossigeno raggiunge il fondo. Per l'anomalia dell'acqua (densità massima a 4 °C) in inverno il ghiaccio galleggia e sotto l'acqua resta liquida. <b>Acque sotterranee.</b> Le piogge che si infiltrano riempiono lo spazio dei pori delle rocce. La <b>porosità</b> è la percentuale di vuoti; la <b>permeabilità</b> è la capacità di lasciar passare l'acqua. Non coincidono: l'argilla ha molti pori ma sono piccolissimi e comunicano poco, quindi è <b>impermeabile</b>; sabbie, ghiaie e rocce fratturate sono permeabili. Uno strato permeabile che contiene acqua è un <b>acquifero</b>; la <b>falda freatica</b> è la superficie superiore della zona satura, libera di salire e scendere; una <b>falda artesiana</b> è compresa fra due strati impermeabili e si trova in pressione. L'acqua riemerge nelle <b>sorgenti</b> o è estratta dai pozzi. Se si pompa troppa acqua dolce vicino alla costa, l'acqua marina avanza nel sottosuolo (<b>intrusione salina</b>) e il pozzo diventa salato. Nei calcari l'acqua con CO₂ scioglie la roccia (CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂): è il <b>carsismo</b>, che scava grotte e doline (la Grotta di Nettuno, a Capo Caccia).",
+      "spiegazioni_alternative": [
+        "Porosità = vuoti. Permeabilità = passaggio dell'acqua.",
+        "Freatica = libera. Artesiana = in pressione fra strati impermeabili."
+      ],
+      "esempio_svolto": [
+        "Scegli il materiale",
+        "Per un buon acquifero: sabbia o ghiaia (permeabili). Per fermare l'acqua, uno strato di argilla (impermeabile ma porosa)."
+      ],
+      "prova": {
+        "domanda": "Quale materiale è molto poroso ma poco permeabile?",
+        "opzioni": [
+          "L'argilla",
+          "La ghiaia",
+          "La sabbia grossolana",
+          "Il calcare fratturato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I pori dell'argilla sono minuscoli e poco connessi: trattiene l'acqua e non la lascia passare."
+      },
+      "perche": "Capire la differenza fra porosità e permeabilità evita un errore frequente: un terreno molto «spugnoso», come l'argilla, può trattenere l'acqua e non cederla."
+    },
+    {
+      "testo": "<b>Ghiacciai.</b> La neve che non si scioglie in estate si compatta in <b>firn</b> e poi in <b>ghiaccio</b>. Il ghiacciaio scorre lentamente verso valle sotto il proprio peso. Nella zona di <b>accumulo</b> (in alto) la neve che cade supera quella che fonde; nella zona di <b>ablazione</b> (in basso) è il contrario. Il <b>bilancio di massa</b> è: accumulo − ablazione, in un anno, espresso come spessore d'acqua. Se è negativo il ghiacciaio arretra. Moltiplicando lo spessore d'acqua per l'area si ottiene il volume d'acqua guadagnato o perso. I ghiacciai <b>vallivi</b> (alpini) scavano valli a <b>U</b>, <b>circhi</b> e depositano <b>morene</b>; le <b>calotte glaciali</b> (Antartide, Groenlandia) coprono continenti. L'Antartide contiene circa il 90% del ghiaccio terrestre. Una domanda spesso sbagliata: se si sciogliesse il ghiaccio <b>marino</b> galleggiante, il livello del mare non cambierebbe in modo apprezzabile (principio di Archimede: il ghiaccio galleggiante sposta già una massa d'acqua pari alla propria). Alza invece il livello il ghiaccio <b>sulla terraferma</b>: la fusione completa della Groenlandia lo alzerebbe di circa 7 metri. A questo si aggiunge la <b>dilatazione termica</b> dell'acqua più calda. Dall'Ottocento i ghiacciai alpini hanno perso gran parte del loro volume.",
+      "spiegazioni_alternative": [
+        "Bilancio = accumulo − ablazione. Negativo: il ghiacciaio si ritira.",
+        "Ghiaccio marino: non alza il livello. Ghiaccio di terra: lo alza."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Un ghiacciaio di 10 km² ha accumulo 1,2 m e ablazione 1,5 m d'acqua equivalente. Bilancio −0,3 m. Volume perso: 0,3 m · 10 000 000 m² = 3 000 000 m³ d'acqua in un anno."
+      ],
+      "prova": {
+        "domanda": "Quale fusione fa salire il livello del mare?",
+        "opzioni": [
+          "Quella del ghiaccio marino galleggiante",
+          "Quella dei cubetti in un bicchiere",
+          "Quella delle calotte glaciali sulla terraferma",
+          "Nessuna, mai"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il ghiaccio marino sposta già la propria massa d'acqua; quello sulla terra aggiunge acqua nuova."
+      },
+      "perche": "Lo scioglimento del ghiaccio sul mare è come un cubetto che si scioglie in un bicchiere: il livello non cambia. Il livello sale se si aggiunge acqua che era «fuori» dal bicchiere, cioè quella dei ghiacciai continentali."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un fiume ha una sezione larga 25 m e profonda in media 3 m (rettangolare), con velocità media di 1,2 m/s. Qual è la portata, in m³/s?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.5,
+      "suggerimento": "Prima l'area della sezione, poi moltiplica per la velocità.",
+      "spiegazione": "A = 25 · 3 = 75 m²; Q = 75 · 1,2 = 90 m³/s."
+    },
+    {
+      "domanda": "Un fiume ha portata costante di 60 m³/s. Quanti milioni di m³ d'acqua trasporta in un giorno?",
+      "risposta_numerica": 5.184,
+      "tolleranza": 0.01,
+      "suggerimento": "Un giorno ha 86 400 secondi.",
+      "spiegazione": "60 · 86 400 = 5 184 000 m³, cioè 5,184 milioni."
+    },
+    {
+      "domanda": "In una piena la sezione di un fiume passa da 40 m² a 90 m² e la velocità da 1,5 m/s a 2,5 m/s. Di quante volte aumenta la portata?",
+      "risposta_numerica": 3.75,
+      "tolleranza": 0.05,
+      "suggerimento": "Calcola le due portate e fai il rapporto.",
+      "spiegazione": "Prima: 40 · 1,5 = 60 m³/s. Dopo: 90 · 2,5 = 225 m³/s. 225 / 60 = 3,75."
+    },
+    {
+      "domanda": "Un ghiacciaio di 10 km² ha un accumulo di 1,2 m e un'ablazione di 1,5 m d'acqua equivalente in un anno. Quanti milioni di m³ d'acqua perde? (1 km² = 1 000 000 m²)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "Bilancio = accumulo − ablazione, poi moltiplica per l'area in m².",
+      "spiegazione": "Bilancio −0,3 m; 0,3 · 10 000 000 m² = 3 000 000 m³ = 3 milioni."
+    },
+    {
+      "domanda": "Se si sciogliesse tutto il ghiaccio marino galleggiante dell'Artico, il livello del mare",
+      "opzioni": [
+        "salirebbe come per i ghiacciai continentali",
+        "scenderebbe di molto",
+        "salirebbe di oltre un metro",
+        "non cambierebbe in modo apprezzabile"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "non cambierebbe in modo apprezzabile",
+      "spiegazione": "Il ghiaccio galleggiante sposta già una massa d'acqua pari alla propria (Archimede)."
+    },
+    {
+      "domanda": "In estate, in un lago profondo di clima temperato, l'acqua più fredda e povera di ossigeno si trova",
+      "opzioni": [
+        "in superficie, nell'epilimnio",
+        "sul fondo, nell'ipolimnio",
+        "nel termoclino, a metà strada",
+        "è la stessa dappertutto"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "sul fondo, nell'ipolimnio",
+      "spiegazione": "L'acqua superficiale si scalda e galleggia; l'acqua profonda non si mescola finché il lago non si rimescola in autunno."
+    },
+    {
+      "domanda": "Un pozzo vicino al mare produce acqua sempre più salata. La causa più probabile è",
+      "opzioni": [
+        "l'aumento della portata del Po",
+        "la fusione del permafrost",
+        "l'intrusione salina",
+        "la formazione di un delta"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "l'intrusione salina",
+      "spiegazione": "Pompando troppa acqua dolce si abbassa la falda e l'acqua marina avanza nel sottosuolo."
+    },
+    {
+      "domanda": "Le grotte e le doline dei rilievi calcarei si formano per",
+      "opzioni": [
+        "dissoluzione della roccia in acqua con CO₂",
+        "azione erosiva di un ghiacciaio",
+        "deposito di sedimenti da parte di un fiume",
+        "fusione della roccia calcarea"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dissoluzione della roccia in acqua con CO₂",
+      "spiegazione": "È il carsismo: il carbonato di calcio si scioglie in acqua ricca di anidride carbonica."
+    },
+    {
+      "domanda": "Una valle con sezione a U è con ogni probabilità stata scavata da",
+      "opzioni": [
+        "un ghiacciaio",
+        "un fiume di montagna",
+        "il vento",
+        "un lago carsico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un ghiacciaio",
+      "spiegazione": "I fiumi scavano valli a V; i ghiacciai le allargano e le arrotondano a U."
+    }
+  ]
+}

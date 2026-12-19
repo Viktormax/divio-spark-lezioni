@@ -1,0 +1,339 @@
+{
+  "id": "Z5sc07",
+  "titolo": "Leggere e copiare il DNA: PCR, elettroforesi, sequenziamento",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un tampone, poche ore, e un test dice se c'è un virus: ciò che si cerca sono poche molecole fra miliardi. Lo strumento si chiama PCR: fotocopia un tratto di DNA più di un miliardo di volte in meno di due ore.",
+    "goals": [
+      "Descrivere le tre fasi della PCR e calcolare l'amplificazione",
+      "Leggere un gel di elettroforesi e stimare le dimensioni dei frammenti",
+      "Spiegare il sequenziamento di Sanger e le tecnologie di nuova generazione",
+      "Calcolare la copertura e interpretare un profilo del DNA"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>PCR</b> (reazione a catena della polimerasi, Kary Mullis, 1983; Nobel 1993) amplifica un tratto di DNA scelto. Servono: lo stampo, due <b>primer</b> (brevi oligonucleotidi di 18-25 basi che delimitano il tratto), i nucleotidi, una DNA polimerasi <b>termostabile</b> (Taq, da <i>Thermus aquaticus</i>) e un termociclatore. Un ciclo: <b>denaturazione</b> a 94-95 °C (i filamenti si separano); <b>annealing</b> a 50-65 °C (i primer si appaiano); <b>estensione</b> a 72 °C (la polimerasi allunga). A ogni ciclo il numero di copie raddoppia: dopo <b>n</b> cicli ci sono <b>2ⁿ</b> copie per ogni stampo iniziale. Dopo 30 cicli: 2³⁰ = <b>1,07·10⁹</b>. Se l'efficienza per ciclo è 90% (si moltiplica per 1,9): 1,9³⁰ = <b>2,3·10⁸</b>. La temperatura di appaiamento dei primer si stima con la regola di Wallace: <b>Tm = 2(A+T) + 4(G+C)</b>.",
+      "spiegazioni_alternative": [
+        "Denaturazione 94-95 °C; annealing 50-65 °C; estensione 72 °C.",
+        "n cicli → 2ⁿ copie (efficienza 100%)."
+      ],
+      "esempio_svolto": [
+        "10 cicli: 2¹⁰ = 1024. 20 cicli: 2²⁰ = 1 048 576.",
+        "Primer AGCTTGCAGGTCCATTGACA (20 basi): A+T = 10, G+C = 10, Tm = 2·10 + 4·10 = 60 °C."
+      ],
+      "prova": {
+        "domanda": "Perché nella PCR si usa una polimerasi termostabile come la Taq?",
+        "opzioni": [
+          "perché resiste ai 94-95 °C della denaturazione e non va aggiunta a ogni ciclo",
+          "perché lavora meglio a 4 °C, quando la provetta viene conservata in frigorifero",
+          "perché copia direttamente l'RNA senza bisogno della trascrittasi inversa",
+          "perché è l'unica polimerasi che riesce a usare i primer all'interno della provetta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una polimerasi normale si denaturerebbe a 95 °C."
+      },
+      "perche": "Per i test diagnostici (come per SARS-CoV-2) si parte da RNA: prima la trascrittasi inversa fa il cDNA (RT-PCR); in tempo reale (qPCR) un segnale fluorescente conta i cicli necessari: meno cicli, più virus all'inizio."
+    },
+    {
+      "testo": "<b>Elettroforesi su gel.</b> Il DNA ha carica negativa (gruppi fosfato). In un gel di agarosio sottoposto a un campo elettrico, i frammenti migrano verso il polo <b>positivo</b>. La forza è F = qE, ma il gel opera come un setaccio: i frammenti <b>più corti</b> si muovono più in fretta e arrivano più lontano. La distanza percorsa è circa proporzionale al <b>logaritmo della dimensione</b>: su un grafico semilogaritmico i punti di una «scala» di riferimento stanno su una retta. Esempio di scala (dati di esercizio): <div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">dimensione (bp)</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">10 000</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">5000</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">3000</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2000</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1500</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1000</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">500</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">distanza (mm)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">12</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">17,5</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">22</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">25</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">27</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">30,5</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">36</td></tr></table></div> Una banda sconosciuta a 20 mm sta fra 5000 (17,5 mm) e 3000 (22 mm). Interpolando sul logaritmo: log₁₀ N = log₁₀ 5000 + (20 − 17,5)/(22 − 17,5) · (log₁₀ 3000 − log₁₀ 5000) = 3,576, quindi N ≈ <b>3760 bp</b>.",
+      "spiegazioni_alternative": [
+        "Più corto = più lontano. Distanza ∝ −log(dimensione).",
+        "Il DNA va verso il polo positivo."
+      ],
+      "esempio_svolto": [
+        "Banda a 20 mm: interpolazione dà circa 3760 bp.",
+        "Banda a 36 mm: 500 bp (la più lontana)."
+      ],
+      "prova": {
+        "domanda": "In un'elettroforesi del DNA, quale frammento arriva più lontano dal pozzetto?",
+        "opzioni": [
+          "il più lungo",
+          "il più corto",
+          "quello con più guanina",
+          "tutti arrivano alla stessa distanza"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il gel ostacola di più i frammenti lunghi."
+      },
+      "perche": "Il DNA si vede con un colorante fluorescente che si intercala fra le basi. Un frammento circolare superavvolto e uno lineare della stessa lunghezza migrano in modo diverso: la forma conta."
+    },
+    {
+      "testo": "<b>Sequenziare.</b> Il <b>metodo di Sanger</b> (1977; Nobel 1980) usa <b>dideossinucleotidi</b> marcati con fluorescenza, senza il gruppo OH in 3': quando la polimerasi ne incorpora uno, la sintesi si ferma. Si ottengono frammenti di tutte le lunghezze, ciascuno con l'ultima base marcata; li si separa per elettroforesi (oggi capillare) e si legge la sequenza dal colore. Il <b>Progetto Genoma Umano</b> (1990-2003, con la prima bozza pubblicata nel 2001) usò Sanger: circa 2,7 miliardi di dollari. Le tecnologie di <b>nuova generazione</b> (NGS, per esempio Illumina) leggono milioni di frammenti brevi (circa 150 basi) in parallelo. Le tecnologie a letture lunghe (nanopori) leggono frammenti di decine di migliaia di basi. Il genoma umano ha circa <b>3,1·10⁹ basi</b> (il primo genoma completo, T2T, è del 2022); oggi un genoma si sequenzia per poche centinaia di dollari.",
+      "spiegazioni_alternative": [
+        "Sanger: terminatori di catena. NGS: milioni di letture corte in parallelo.",
+        "Genoma umano ≈ 3,1·10⁹ basi."
+      ],
+      "esempio_svolto": [
+        "30× di copertura di 3,1·10⁹: 93 miliardi di basi lette.",
+        "Con letture da 150 basi: 6,2·10⁸ letture."
+      ],
+      "prova": {
+        "domanda": "Perché nel sequenziamento di Sanger la sintesi si ferma?",
+        "opzioni": [
+          "perché la temperatura scende sotto i 50 °C in quel preciso punto del filamento",
+          "perché la polimerasi riconosce lì un sito di restrizione della sequenza",
+          "perché il filamento stampo termina in quel punto e non può proseguire",
+          "perché i dideossinucleotidi non hanno il gruppo OH in 3' per aggiungere altre basi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Senza OH in 3' non si forma il legame con il nucleotide successivo."
+      },
+      "perche": "Il sequenziamento non legge una molecola intera: le letture si allineano a un genoma di riferimento o si assemblano. Servono quindi molte letture sovrapposte: la copertura."
+    },
+    {
+      "testo": "<b>Copertura.</b> «Copertura 30×» significa che ogni base è letta in media 30 volte. Nel modello più semplice (letture distribuite a caso) la frazione di genoma <b>non coperta</b> a copertura media <i>c</i> è <b>e⁻ᶜ</b> (Lander e Waterman). Con 1×: 37% non letto; 5×: 0,67%; 10×: 4,5·10⁻⁵; <b>30×: 9,4·10⁻¹⁴</b>. In pratica contano anche gli errori di lettura e le regioni ripetitive. <b>Impronta genetica.</b> Le sequenze ripetute in tandem (<b>STR</b>, per esempio GATA ripetuto n volte) variano molto fra persone. Il metodo (Jeffreys, 1984-85) misura la lunghezza di 13-20 loci STR con PCR ed elettroforesi capillare. Se in ogni locus la combinazione di alleli di una persona ha frequenza del 5% (ipotesi illustrativa), la probabilità di coincidenza casuale su 13 loci indipendenti è 0,05¹³ = <b>1,2·10⁻¹⁷</b>. <b>Attenzione</b>: «probabilità di coincidenza casuale di 1 su 10 miliardi» non è «probabilità che l'imputato sia innocente di 1 su 10 miliardi» (errore del procuratore). Servono anche le altre prove e la corretta gestione del campione.",
+      "spiegazioni_alternative": [
+        "Frazione non coperta = e⁻ᶜ. 30× → quasi zero.",
+        "STR: ripetizioni brevi variabili; più loci, meno coincidenze."
+      ],
+      "esempio_svolto": [
+        "e⁻⁵ = 0,0067; e⁻¹⁰ = 4,5·10⁻⁵.",
+        "0,05¹³ = 1,22·10⁻¹⁷."
+      ],
+      "prova": {
+        "domanda": "«La probabilità che un altro individuo abbia questo profilo è 1 su 10 miliardi». Questa frase significa che…",
+        "opzioni": [
+          "il profilo è raro, ma da solo non dimostra la colpevolezza di una persona",
+          "la persona è colpevole con probabilità 99,99999999%",
+          "nessun'altra persona al mondo può avere quel profilo",
+          "il test non può dare risultati sbagliati per errore di laboratorio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La rarità del profilo non dice nulla sul contesto: servono altre prove."
+      },
+      "perche": "I dati genetici sono dati particolari: in UE il GDPR (art. 9) ne limita il trattamento. L'impronta genetica può identificare anche parenti non coinvolti."
+    },
+    {
+      "testo": "<b>Genomica.</b> Il genoma umano ha circa 3,1 miliardi di paia di basi e circa 20 000 geni che codificano proteine: le regioni codificanti sono meno del 2%. Due persone differiscono in circa lo 0,1% delle basi (alcuni milioni di varianti). Il resto contiene sequenze regolatrici, geni per RNA, ripetizioni e DNA di funzione non nota; il progetto ENCODE (2012) ha attribuito attività biochimica a gran parte del genoma, e il significato di «funzionale» è ancora discusso. Le applicazioni: diagnosi di malattie rare, farmacogenomica (la dose di un farmaco secondo il genotipo), sorveglianza delle varianti di virus e batteri, studi di ecologia (DNA ambientale). In Italia il sequenziamento dei neonati e le diagnosi prenatali seguono norme specifiche e richiedono consenso informato.",
+      "spiegazioni_alternative": [
+        "Geni: circa 20 000. Codificante: meno del 2%. Differenza fra due persone: circa 0,1%.",
+        "Farmacogenomica: farmaco e dose in base al genotipo."
+      ],
+      "esempio_svolto": [
+        "0,1% di 3,1·10⁹ = 3,1 milioni di basi diverse.",
+        "2% di 3,1·10⁹ = 62 milioni di basi codificanti (al massimo)."
+      ],
+      "prova": {
+        "domanda": "Quale frazione approssimata del genoma umano codifica proteine?",
+        "opzioni": [
+          "circa il 50%",
+          "circa il 98%",
+          "meno del 2%",
+          "circa il 20%"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Gran parte del genoma è non codificante per proteine."
+      },
+      "perche": "Più dati non significano risposte automatiche: spesso si trova una variante di significato incerto. Il lavoro del consulente genetista è spiegare che cosa si sa e che cosa no."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In una PCR con efficienza 100%, quante copie si ottengono da una molecola dopo 20 cicli? Esprimi in milioni.",
+      "risposta_numerica": 1.05,
+      "tolleranza": 0.02,
+      "suggerimento": "2²⁰.",
+      "spiegazione": "2²⁰ = 1 048 576, circa 1,05 milioni."
+    },
+    {
+      "domanda": "In quale fase della PCR i primer si legano ai filamenti singoli?",
+      "opzioni": [
+        "denaturazione, a 94-95 °C",
+        "estensione, a 72 °C",
+        "annealing, a 50-65 °C",
+        "trasformazione, a 42 °C"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "annealing, a 50-65 °C",
+      "spiegazione": "L'appaiamento dei primer avviene nella fase intermedia, a temperatura più bassa."
+    },
+    {
+      "domanda": "Primer ATGCCGTAGCTTAGCCGATC (20 basi): quanto vale la Tm secondo la regola di Wallace, in °C?",
+      "risposta_numerica": 62,
+      "tolleranza": 1,
+      "suggerimento": "Conta A+T e G+C: Tm = 2(A+T) + 4(G+C).",
+      "spiegazione": "A+T = 9, G+C = 11: 2·9 + 4·11 = 62 °C."
+    },
+    {
+      "domanda": "In un gel di agarosio, il DNA si muove verso il polo positivo perché…",
+      "opzioni": [
+        "ha carica negativa per i gruppi fosfato",
+        "ha carica positiva per le sue basi azotate",
+        "è attratto dal colorante fluorescente aggiunto",
+        "le basi azotate sono neutre e quindi galleggiano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ha carica negativa per i gruppi fosfato",
+      "spiegazione": "I fosfati danno carica negativa: il DNA va verso l'anodo."
+    },
+    {
+      "domanda": "Due bande a 22 mm e a 30,5 mm sulla stessa scala. Quale contiene frammenti più lunghi?",
+      "opzioni": [
+        "quella a 30,5 mm",
+        "sono uguali perché sul gel conta solo la quantità",
+        "non si può dire senza conoscere la sequenza",
+        "quella a 22 mm"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "quella a 22 mm",
+      "spiegazione": "Distanza minore significa frammenti più lunghi."
+    },
+    {
+      "domanda": "Quale frazione del genoma resta non coperta con una copertura media di 5×, secondo e⁻ᶜ? Esprimi in percento con due decimali.",
+      "risposta_numerica": 0.67,
+      "tolleranza": 0.02,
+      "suggerimento": "e⁻⁵.",
+      "spiegazione": "e⁻⁵ = 0,00674: 0,67%."
+    },
+    {
+      "domanda": "Con 13 loci STR indipendenti e frequenza di combinazione del 5% per locus, la probabilità di coincidenza casuale è…",
+      "opzioni": [
+        "circa 10⁻³",
+        "circa 10⁻¹⁷",
+        "circa 0,05",
+        "circa 10⁻⁶"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "circa 10⁻¹⁷",
+      "spiegazione": "0,05¹³ = 1,2·10⁻¹⁷."
+    },
+    {
+      "domanda": "Che cosa distingue il sequenziamento di nuova generazione da quello di Sanger?",
+      "opzioni": [
+        "legge milioni di frammenti brevi in parallelo",
+        "legge una sola molecola per volta con grande precisione",
+        "non usa la DNA polimerasi per leggere le basi",
+        "serve solo per sequenziare l'RNA e non il DNA"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "legge milioni di frammenti brevi in parallelo",
+      "spiegazione": "NGS: parallelizzazione massiva, letture brevi (circa 150 basi), costo molto più basso."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-07a",
+      "type": "problema",
+      "lez": "Z5sc07",
+      "liv": "base",
+      "titolo": "Crescita esponenziale in PCR",
+      "q": "In ogni ciclo di PCR le copie, nel caso ideale, raddoppiano.",
+      "dati": [
+        "N = 2ⁿ",
+        "efficienza reale 90%: N = 1,9ⁿ"
+      ],
+      "parti": [
+        {
+          "q": "Copie dopo 10 cicli (da una molecola).",
+          "sol": {
+            "v": 1024,
+            "tol": 0
+          },
+          "hint": [
+            "2¹⁰."
+          ],
+          "svolto": [
+            "2¹⁰ = 1024."
+          ]
+        },
+        {
+          "q": "Copie dopo 30 cicli ideali, in miliardi.",
+          "sol": {
+            "v": 1.07,
+            "tol": 0.01
+          },
+          "hint": [
+            "2³⁰ = 1,07·10⁹."
+          ],
+          "svolto": [
+            "2³⁰ = 1 073 741 824: 1,07 miliardi."
+          ]
+        },
+        {
+          "q": "Copie dopo 30 cicli con efficienza 90% (1,9³⁰), in milioni.",
+          "sol": {
+            "v": 230,
+            "tol": 2
+          },
+          "hint": [
+            "1,9³⁰."
+          ],
+          "svolto": [
+            "1,9³⁰ = 2,30·10⁸ = 230 milioni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-07b",
+      "type": "completa",
+      "lez": "Z5sc07",
+      "liv": "medio",
+      "titolo": "Gel, primer e Tm",
+      "q": "Completa. Regola di Wallace per il primer: Tm = 2 · (A + T) + 4 · (G + C).",
+      "righe": [
+        "Il DNA ha carica {{s:*negativa|positiva|neutra}} e nel gel migra verso il polo {{s:*positivo|negativo}}.",
+        "I frammenti più piccoli migrano {{s:*più|meno}} lontano dei grandi.",
+        "Un primer con 10 A+T e 10 G+C ha Tm = {{n:60}} °C.",
+        "Un primer con 14 A+T e 10 G+C ha Tm = {{n:68}} °C."
+      ]
+    },
+    {
+      "id": "esz5sc-07c",
+      "type": "problema",
+      "lez": "Z5sc07",
+      "liv": "verifica",
+      "titolo": "Quante basi servono per sequenziare un genoma",
+      "q": "Si vuole sequenziare un genoma umano (3,1·10⁹ basi) con copertura 30×, con letture da 150 basi. La probabilità che una base non sia coperta è e^(−c).",
+      "dati": [
+        "3,1·10⁹ basi",
+        "copertura 30×",
+        "letture 150 basi",
+        "e⁻¹⁰ = 4,54·10⁻⁵"
+      ],
+      "parti": [
+        {
+          "q": "Basi totali da leggere (miliardi).",
+          "sol": {
+            "v": 93,
+            "tol": 0.2
+          },
+          "hint": [
+            "30 · 3,1·10⁹."
+          ],
+          "svolto": [
+            "30 · 3,1·10⁹ = 9,3·10¹⁰: 93 miliardi."
+          ]
+        },
+        {
+          "q": "Numero di letture da 150 basi (milioni).",
+          "sol": {
+            "v": 620,
+            "tol": 2
+          },
+          "hint": [
+            "9,3·10¹⁰ ÷ 150."
+          ],
+          "svolto": [
+            "9,3·10¹⁰ ÷ 150 = 6,2·10⁸: 620 milioni."
+          ]
+        },
+        {
+          "q": "Con copertura 10× quante basi restano scoperte in tutto il genoma? (e⁻¹⁰ · 3,1·10⁹)",
+          "sol": {
+            "v": 140740,
+            "tol": 600
+          },
+          "hint": [
+            "4,54·10⁻⁵ · 3,1·10⁹."
+          ],
+          "svolto": [
+            "4,54·10⁻⁵ · 3,1·10⁹ = 140 740 basi."
+          ]
+        }
+      ]
+    }
+  ]
+}

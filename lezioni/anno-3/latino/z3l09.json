@@ -1,0 +1,308 @@
+{
+  "id": "z3l09",
+  "titolo": "Causali e concessive",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Benché sia tardi, poiché è tardi: due frasi, due modi.",
+    "goals": [
+      "Riconoscere quod, quia, quoniam",
+      "Distinguere causale oggettiva e soggettiva (ragione altrui)",
+      "Riconoscere quamquam, quamvis, licet, etsi",
+      "Scegliere il modo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Causali con l'indicativo.</b> <b>Quod</b>, <b>quia</b> («perché») e <b>quoniam</b> («poiché, dal momento che») introducono una causa <b>reale e oggettiva</b>: l'autore la dà come un fatto. <i>Gaudeo quod venisti</i>: «Sono lieto perché sei venuto». <i>Quoniam hoc scis, tace</i>: «Poiché sai questo, taci». Altre forme: <i>propterea quod</i>, <i>quando</i> e <i>quandoquidem</i> («dato che»). In tutti questi casi il verbo è all'indicativo e il tempo italiano è lo stesso del latino.",
+      "spiegazioni_alternative": [
+        "Quod, quia, quoniam + indicativo: causa reale.",
+        "Quoniam = «poiché, dal momento che»."
+      ],
+      "esempio_svolto": [
+        "Causa reale",
+        "Quod venisti: il fatto è certo.",
+        "Quoniam hoc scis: la ragione è un fatto.",
+        "Indicativo e traduzione diretta."
+      ],
+      "prova": {
+        "domanda": "Quale modo regge di norma «quia» con causa reale?",
+        "opzioni": [
+          "Indicativo",
+          "Infinito",
+          "Participio",
+          "Congiuntivo imperfetto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La causa reale e oggettiva si esprime con l'indicativo."
+      },
+      "perche": "La causa oggettiva è quella che l'autore afferma in prima persona. Il congiuntivo entra solo quando la causa è presentata come pensiero di altri."
+    },
+    {
+      "testo": "<b>Causale soggettiva.</b> Con il <b>congiuntivo</b> <i>quod</i> presenta una ragione <b>attribuita ad altri</b>, non asserita dall'autore. <i>Socrates accusatus est quod iuventutem corrumperet</i>: «Socrate fu accusato perché, a dire loro, corrompeva i giovani». Il congiuntivo prende le distanze: l'autore non garantisce che sia vero. Si usa anche <b>non quod ... sed quia</b> («non perché ... ma perché»): <i>Hoc facio non quod timeam, sed quia amicum amo</i>: «Faccio questo non perché io abbia paura, ma perché voglio bene all'amico». Il cum causale (con il congiuntivo) è nella lezione sul cum.",
+      "spiegazioni_alternative": [
+        "Quod + congiuntivo: causa di altri.",
+        "Non quod + congiuntivo, sed quia + indicativo."
+      ],
+      "esempio_svolto": [
+        "Causa riferita",
+        "Accusatus est quod corrumperet: causa dichiarata dagli accusatori.",
+        "Non quod timeam: causa scartata.",
+        "Sed quia amo: la vera ragione, indicativo."
+      ],
+      "prova": {
+        "domanda": "Perché «Socrates accusatus est quod iuventutem corrumperet» ha il congiuntivo?",
+        "opzioni": [
+          "È l'accusa altrui, non un fatto certo",
+          "La reggente è al perfetto",
+          "Quod regge sempre il congiuntivo",
+          "Dipende da una consecutiva"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il congiuntivo prende le distanze: la causa è il pensiero degli accusatori."
+      },
+      "perche": "Traduzione: spesso basta «perché (a quanto dicono)», «con il pretesto che», oppure l'imperfetto italiano."
+    },
+    {
+      "testo": "<b>Concessive.</b> <b>Quamquam</b> («benché») regge l'<b>indicativo</b> e presenta un fatto reale: <i>Quamquam pauci erant, fortiter pugnaverunt</i>. <b>Quamvis</b> («per quanto») regge il <b>congiuntivo</b>: <i>Quamvis pauci essent, fortiter pugnaverunt</i>. <b>Licet</b> («sebbene, ammesso che») regge il congiuntivo senza consecutio: <i>Licet pauci sint, vincent</i>. <b>Etsi</b> e <b>etiamsi</b> («anche se») hanno l'indicativo o il congiuntivo secondo il senso. Nella reggente spesso c'è <i>tamen</i>: «tuttavia».",
+      "spiegazioni_alternative": [
+        "Quamquam + indicativo; quamvis e licet + congiuntivo.",
+        "Etsi: «anche se»; tamen nella reggente."
+      ],
+      "esempio_svolto": [
+        "Tradurre le concessive",
+        "Quamquam erant: fatto reale, indicativo.",
+        "Quamvis essent: concessione, congiuntivo.",
+        "Licet sint: «ammesso che siano»."
+      ],
+      "prova": {
+        "domanda": "Quale congiunzione concessiva regge di norma il congiuntivo?",
+        "opzioni": [
+          "quamquam",
+          "quia",
+          "quamvis",
+          "etsi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Quamvis regge il congiuntivo. Quamquam ed etsi hanno di norma l'indicativo; quia è una causale."
+      },
+      "perche": "In italiano «benché» e «sebbene» vogliono il congiuntivo: la traduzione è sempre «fossero» o «siano». Il modo latino cambia, il modo italiano resta."
+    },
+    {
+      "testo": "<b>Tabella.</b> Guarda il valore e il modo delle congiunzioni che hai incontrato: la tabella le mette in colonna. Un'indicazione per memorizzare: <b>quamquam</b> è «benché» con fatto reale (indicativo); <b>quamvis</b> e <b>licet</b> sono concessioni «possibili» (congiuntivo). Le causali con indicativo (quod, quia, quoniam) sono oggettive; quod con il congiuntivo e cum causale sono soggettive. Nelle frasi di prova rispondi a due domande: «Perché?» (causa) e «Benché?» (concessione).",
+      "spiegazioni_alternative": [
+        "Causali oggettive: indicativo.",
+        "Concessive: quamquam indicativo; quamvis e licet congiuntivo."
+      ],
+      "esempio_svolto": [
+        "Provare i due significati",
+        "«Poiché è tardi»: causale.",
+        "«Benché sia tardi»: concessiva.",
+        "Il contesto sceglie."
+      ],
+      "prova": {
+        "domanda": "Quale congiunzione NON è causale?",
+        "opzioni": [
+          "quoniam",
+          "quod",
+          "licet",
+          "quia"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Licet è concessiva («sebbene»). Quia, quoniam e quod sono causali."
+      },
+      "perche": "Quando una frase ti sembra ambigua, prova a sostituire la congiunzione con «perché» e con «benché»: solo una delle due ha senso.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale congiunzione concessiva regge di norma il congiuntivo?",
+      "opzioni": [
+        "etsi",
+        "quamquam",
+        "quamvis",
+        "quia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "quamvis",
+      "spiegazione": "Quamvis regge il congiuntivo. Quamquam ed etsi hanno di norma l'indicativo."
+    },
+    {
+      "domanda": "«Quod» + congiuntivo indica:",
+      "opzioni": [
+        "una ragione certa dell'autore",
+        "una ragione attribuita ad altri",
+        "una concessione",
+        "una finalità"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "una ragione attribuita ad altri",
+      "spiegazione": "Il congiuntivo prende le distanze: la causa è il pensiero di altri."
+    },
+    {
+      "domanda": "Come si traduce «Quamquam pauci erant, fortiter pugnaverunt»?",
+      "opzioni": [
+        "Perché erano pochi, combatterono con coraggio",
+        "Benché fossero pochi, combatterono con coraggio",
+        "Poiché erano pochi, combatterono con coraggio",
+        "Se erano pochi, combatterono con coraggio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Benché fossero pochi, combatterono con coraggio",
+      "spiegazione": "Quamquam è concessiva: «benché»."
+    },
+    {
+      "domanda": "Quale congiunzione NON è causale?",
+      "opzioni": [
+        "quoniam",
+        "quod",
+        "quia",
+        "licet"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "licet",
+      "spiegazione": "Licet significa «sebbene»: è concessiva."
+    },
+    {
+      "domanda": "Perché «Socrates accusatus est quod iuventutem corrumperet» ha il congiuntivo?",
+      "opzioni": [
+        "La reggente è al perfetto",
+        "È l'accusa altrui, non un fatto certo",
+        "Quod regge sempre il congiuntivo",
+        "Dipende da una consecutiva"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "È l'accusa altrui, non un fatto certo",
+      "spiegazione": "Il congiuntivo prende le distanze dalla causa."
+    },
+    {
+      "domanda": "In «Licet pauci sint, vincent» licet significa:",
+      "opzioni": [
+        "è lecito che (come verbo)",
+        "poiché",
+        "affinché",
+        "ammesso che, sebbene"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "ammesso che, sebbene",
+      "spiegazione": "Qui licet è una congiunzione concessiva: «ammesso che»."
+    },
+    {
+      "domanda": "Quante di queste congiunzioni reggono il congiuntivo nell'uso classico: quamquam, quamvis, licet, etsi, quod (causa oggettiva), quia?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Cerca la concessione 'possibile'.",
+      "spiegazione": "Quamvis e licet reggono il congiuntivo; le altre hanno l'indicativo (quod oggettivo e quia)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l09-a",
+      "type": "ordina",
+      "lez": "z3l09",
+      "liv": "base",
+      "titolo": "Come scegliere il modo",
+      "q": "Metti in ordine i passi per scegliere il modo in una causale o in una concessiva.",
+      "items": [
+        "Leggi la congiunzione: quod, quia, quoniam, quamquam, quamvis, licet",
+        "Decidi se la frase dà una causa o una concessione: «perché» o «benché»",
+        "Controlla se la causa è dell'autore o di altri: reale o riferita",
+        "Scegli il modo: indicativo o congiuntivo",
+        "Traduci con «perché, poiché» o con «benché»"
+      ],
+      "nota": "Prima il significato, poi il modo."
+    },
+    {
+      "id": "esla3-z3l09-b",
+      "type": "completa",
+      "lez": "z3l09",
+      "liv": "medio",
+      "titolo": "Traduci le causali e le concessive",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Gaudeo quod venisti.</i> «Sono lieto {{r:perché}} sei {{r:venuto|arrivato}}.»",
+        "<i>Quamvis pauci essent, vicerunt.</i> «{{r:Benché|Sebbene|Per quanto}} fossero pochi, {{r:vinsero}}.»",
+        "<i>Quoniam hoc scis, tace.</i> «{{r:Poiché|Dal momento che|Dato che}} sai questo, taci.»",
+        "<i>Licet pauci sint, vincent.</i> «{{r:Sebbene|Benché|Ammesso che}} siano pochi, vinceranno.»",
+        "Quale non è concessiva? {{s:quamquam|*quia|etsi}}"
+      ],
+      "hint": [
+        "Quoniam è causale.",
+        "Licet è concessiva."
+      ],
+      "svolto": [
+        "Quod + indicativo: causa reale.",
+        "Quamvis + congiuntivo: «benché».",
+        "Quoniam: «poiché».",
+        "Licet + congiuntivo: «sebbene».",
+        "Quia è causale."
+      ]
+    },
+    {
+      "id": "esla3-z3l09-c",
+      "type": "problema",
+      "lez": "z3l09",
+      "liv": "verifica",
+      "titolo": "Una causale soggettiva",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Socrates accusatus est quod iuventutem corrumperet.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Corrumperet» è:",
+          "o": [
+            "presente congiuntivo di corrumpo, 3ª singolare",
+            "perfetto indicativo di corrumpo, 3ª singolare",
+            "imperfetto congiuntivo di corrumpo, 3ª singolare",
+            "imperfetto indicativo di corrumpo, 3ª singolare"
+          ],
+          "a": 2,
+          "svolto": [
+            "Corrumpere + t: segno -re-."
+          ],
+          "hint": [
+            "Cerca il segno -re-."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Quod corrumperet» è:",
+          "o": [
+            "una causale soggettiva, la ragione degli accusatori",
+            "una concessiva",
+            "una causale oggettiva, la ragione dell'autore",
+            "una finale"
+          ],
+          "a": 0,
+          "svolto": [
+            "Quod + congiuntivo: causa attribuita ad altri."
+          ],
+          "hint": [
+            "Di chi è il pensiero?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Socrate accusò perché corrompeva i giovani",
+            "Socrate fu accusato benché corrompesse i giovani",
+            "Socrate fu accusato perché, a dire loro, corrompeva i giovani",
+            "Socrate fu accusato affinché corrompesse i giovani"
+          ],
+          "a": 2,
+          "svolto": [
+            "Il congiuntivo si rende con «secondo gli accusatori»."
+          ],
+          "hint": [
+            "Le due parti sono causa e conseguenza."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "id": "Z2sc11",
+  "titolo": "Due caratteri e la regola del prodotto",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Mendel non si fermò a un carattere alla volta. Si chiese: la forma del seme e il suo colore viaggiano insieme o in modo indipendente? La risposta si trova contando quattro tipi di piselli e confrontando i numeri con un calcolo di probabilità.",
+    "goals": [
+      "Ricavare i gameti di un doppio eterozigote",
+      "Costruire e leggere un quadrato di Punnett 4×4",
+      "Usare la regola del prodotto per le probabilità",
+      "Riconoscere i casi in cui l'assortimento indipendente non vale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due caratteri: forma del seme (<b>R</b> liscio, <b>r</b> rugoso) e colore (<b>Y</b> giallo, <b>y</b> verde). Incrocio di due linee pure: RRYY × rryy. Tutta la F1 è RrYy: lisci e gialli. Che gameti produce RrYy? Ogni gamete riceve <b>un allele per ogni gene</b>, e le coppie si separano <b>in modo indipendente</b>: <b>RY, Ry, rY, ry</b>, ciascuno con probabilità 1/4. Con n geni eterozigoti: 2ⁿ tipi di gameti. È la <b>terza legge di Mendel</b> (assortimento indipendente).",
+      "spiegazioni_alternative": [
+        "RrYy → gameti RY, Ry, rY, ry.",
+        "2ⁿ gameti con n geni eterozigoti."
+      ],
+      "esempio_svolto": [
+        "AaBbCc produce 2³ = 8 tipi di gameti.",
+        "AaBB ne produce solo 2: AB e aB."
+      ],
+      "prova": {
+        "domanda": "Quali gameti produce un individuo AaBb (geni indipendenti)?",
+        "opzioni": [
+          "AB, Ab, aB, ab",
+          "Aa e Bb",
+          "AB e ab soltanto",
+          "AA, aa, BB, bb"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ogni gamete ha un allele per gene: quattro combinazioni equiprobabili."
+      },
+      "perche": "È lo stesso fenomeno che hai visto nella meiosi I: le coppie di omologhi si orientano a caso, indipendentemente l'una dall'altra."
+    },
+    {
+      "testo": "F1 × F1: RrYy × RrYy. Quadrato 4 × 4 con 16 caselle:<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RY</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Ry</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rY</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ry</th></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RY</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RRYY</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RRYy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RrYY</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RrYy</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Ry</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RRYy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RRyy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RrYy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Rryy</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rY</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RrYY</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RrYy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rrYY</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rrYy</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ry</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RrYy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Rryy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rrYy</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">rryy</td></tr></table></div>Fenotipi: <b>9</b> lisci gialli (R_Y_), <b>3</b> lisci verdi (R_yy), <b>3</b> rugosi gialli (rrY_), <b>1</b> rugoso verde (rryy). Rapporto <b>9:3:3:1</b>.",
+      "spiegazioni_alternative": [
+        "9 liscio-giallo : 3 liscio-verde : 3 rugoso-giallo : 1 rugoso-verde.",
+        "16 caselle, 4 fenotipi."
+      ],
+      "esempio_svolto": [
+        "Conta le caselle R_Y_: 9.",
+        "Solo rryy è doppio recessivo: 1 su 16."
+      ],
+      "prova": {
+        "domanda": "Nel quadrato di RrYy × RrYy, quante caselle su 16 sono rugose e verdi?",
+        "opzioni": [
+          "3",
+          "4",
+          "9",
+          "1"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Serve rr e yy: una sola casella, rryy."
+      },
+      "perche": "Il trattino basso (R_) significa «R più qualsiasi altro allele»: RR o Rr, che danno lo stesso fenotipo."
+    },
+    {
+      "testo": "Per non disegnare ogni volta 16 caselle, si usa la <b>regola del prodotto</b>: per eventi <b>indipendenti</b> si moltiplicano le probabilità. Probabilità di liscio: 3/4. Di giallo: 3/4. Liscio <b>e</b> giallo: 3/4 × 3/4 = <b>9/16</b>. Liscio e verde: 3/4 × 1/4 = 3/16. Rugoso e verde: 1/4 × 1/4 = 1/16. La <b>regola della somma</b>: per eventi che si escludono si sommano. Liscio (giallo <b>o</b> verde): 9/16 + 3/16 = 12/16 = 3/4, come previsto.",
+      "spiegazioni_alternative": [
+        "E → moltiplica. O → somma.",
+        "Ogni gene si calcola da solo."
+      ],
+      "esempio_svolto": [
+        "AaBb × AaBb: probabilità di A_bb.",
+        "3/4 × 1/4 = 3/16."
+      ],
+      "prova": {
+        "domanda": "Nell'incrocio AaBb × AaBb, qual è la probabilità di un figlio aabb?",
+        "opzioni": [
+          "1/4",
+          "1/16",
+          "1/8",
+          "3/16"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "aa: 1/4. bb: 1/4. Insieme: 1/4 × 1/4 = 1/16."
+      },
+      "perche": "Con tre geni (AaBbCc × AaBbCc) i fenotipi dominanti per tutti sono (3/4)³ = 27/64. Il quadrato avrebbe 64 caselle, ma il calcolo si fa in un riga."
+    },
+    {
+      "testo": "Confronto con i dati di Mendel (F2 di RrYy × RrYy): 556 semi.<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Fenotipo</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Atteso (9:3:3:1)</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Osservato</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">liscio giallo</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">312,75</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">315</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rugoso giallo</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">104,25</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">101</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">liscio verde</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">104,25</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">108</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">rugoso verde</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">34,75</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">32</td></tr></table></div>L'atteso si calcola così: 556 × 9/16 = 312,75, 556 × 3/16 = 104,25, 556 × 1/16 = 34,75. I numeri osservati sono molto vicini, ma non uguali. Si può verificare con un test statistico (il chi quadrato). Se i numeri fossero troppo lontani si penserebbe a un errore del modello. Qui il modello funziona.",
+      "spiegazioni_alternative": [
+        "Atteso = totale × frazione.",
+        "Piccole differenze sono normali: dipendono dal caso."
+      ],
+      "esempio_svolto": [
+        "Rugoso verde: 556 ÷ 16 = 34,75, osservati 32.",
+        "Differenza: 2,75, normale per questo campione."
+      ],
+      "prova": {
+        "domanda": "Su 800 piante di RrYy × RrYy, quante rugose-verdi ti aspetti?",
+        "opzioni": [
+          "50",
+          "100",
+          "150",
+          "450"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "800 ÷ 16 = 50."
+      },
+      "perche": "Il chi quadrato qui vale circa 0,47, con 3 gradi di libertà: un valore molto basso, cioè nessuna differenza significativa."
+    },
+    {
+      "testo": "Il <b>test cross a due caratteri</b>: RrYy × rryy. Il doppio recessivo dà solo gameti ry. I figli rivelano i gameti dell'altro genitore: RY, Ry, rY, ry, in rapporto <b>1:1:1:1</b>. Se compaiono in rapporti diversi, per esempio molti RY e ry e pochi Ry e rY, i due geni sono probabilmente <b>associati</b>, cioè vicini sullo stesso cromosoma. Il crossing-over li separa solo di rado. Dagli anni 1910 Thomas Hunt Morgan e il suo gruppo lo mostrarono nel moscerino della frutta (<i>Drosophila</i>).",
+      "spiegazioni_alternative": [
+        "1:1:1:1 = geni indipendenti.",
+        "Rapporti diversi = geni associati (vicini sullo stesso cromosoma)."
+      ],
+      "esempio_svolto": [
+        "Test cross: 25 RY, 24 Ry, 26 rY, 25 ry. Circa 1:1:1:1: indipendenti.",
+        "Test cross: 45 RY, 5 Ry, 6 rY, 44 ry: associati."
+      ],
+      "prova": {
+        "domanda": "In un test cross a due caratteri i figli sono 45 RY, 5 Ry, 6 rY, 44 ry. Che cosa suggerisce?",
+        "opzioni": [
+          "geni indipendenti su cromosomi diversi",
+          "un errore sistematico del recessivo",
+          "geni associati sullo stesso cromosoma",
+          "dominanza incompleta fra gli alleli"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Con indipendenza ci si aspetta circa 25 per classe. Qui le classi parentali sono molto più numerose."
+      },
+      "perche": "Mendel non incontrò caratteri associati, probabilmente perché i geni dei suoi sette caratteri sono lontani sullo stesso cromosoma o su cromosomi diversi. Il pisello ha solo 7 coppie di cromosomi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti tipi di gameti produce AaBbCc?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "2 per ogni gene.",
+      "spiegazione": "2³ = 8."
+    },
+    {
+      "domanda": "Su 160 figli di AaBb × AaBb, quanti ti aspetti con fenotipo dominante per entrambi i caratteri (A_B_)?",
+      "risposta_numerica": 90,
+      "tolleranza": 1,
+      "suggerimento": "160 × 9/16.",
+      "spiegazione": "160 · 9/16 = 90."
+    },
+    {
+      "domanda": "Quale rapporto fenotipico dà RrYy × RrYy?",
+      "opzioni": [
+        "3:1",
+        "9:3:3:1",
+        "1:1:1:1",
+        "1:2:1"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "9:3:3:1",
+      "spiegazione": "Due geni indipendenti, entrambi eterozigoti."
+    },
+    {
+      "domanda": "Quale rapporto dà il test cross RrYy × rryy (geni indipendenti)?",
+      "opzioni": [
+        "9:3:3:1",
+        "3:1",
+        "1:1",
+        "1:1:1:1"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "1:1:1:1",
+      "spiegazione": "Il doppio recessivo produce solo gameti ry: i figli mostrano i quattro gameti dell'altro genitore."
+    },
+    {
+      "domanda": "Probabilità (in %) di un figlio A_bb nell'incrocio AaBb × AaBb? (3/4 × 1/4)",
+      "risposta_numerica": 18.75,
+      "tolleranza": 0.5,
+      "suggerimento": "Moltiplica le due probabilità.",
+      "spiegazione": "3/4 · 1/4 = 3/16 = 18,75%."
+    },
+    {
+      "domanda": "Probabilità, nell'incrocio AaBbCc × AaBbCc, di un figlio con fenotipo dominante per tutti e tre i geni? (in %)",
+      "risposta_numerica": 42.2,
+      "tolleranza": 0.5,
+      "suggerimento": "(3/4)³.",
+      "spiegazione": "27/64 = 0,4219, cioè 42,2%."
+    },
+    {
+      "domanda": "Se in un test cross a due caratteri le due classi parentali sono molto più numerose delle altre, i due geni sono probabilmente…",
+      "opzioni": [
+        "su cromosomi diversi",
+        "entrambi dominanti",
+        "localizzati nel mitocondrio",
+        "associati sullo stesso cromosoma"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "associati sullo stesso cromosoma",
+      "spiegazione": "I geni vicini si ereditano insieme: il crossing-over li separa raramente."
+    },
+    {
+      "domanda": "Quale evento della meiosi spiega l'assortimento indipendente?",
+      "opzioni": [
+        "duplicazione del DNA durante la fase S del ciclo",
+        "orientamento casuale delle coppie di omologhi in metafase I",
+        "separazione dei cromatidi in anafase II",
+        "dissoluzione della membrana nucleare in profase"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "orientamento casuale delle coppie di omologhi in metafase I",
+      "spiegazione": "Ogni coppia si orienta indipendentemente dalle altre: i geni su cromosomi diversi si assortiscono a caso."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-11a",
+      "type": "problema",
+      "lez": "Z2sc11",
+      "liv": "base",
+      "titolo": "AaBb × AaBb con 320 figli",
+      "q": "Due geni indipendenti, A e B dominanti. Incrocio AaBb × AaBb, 320 figli.",
+      "dati": [
+        "9:3:3:1",
+        "320 figli"
+      ],
+      "parti": [
+        {
+          "q": "Quanti figli A_B_ ti aspetti?",
+          "sol": {
+            "v": 180,
+            "tol": 0.1
+          },
+          "hint": [
+            "9/16 di 320."
+          ],
+          "svolto": [
+            "320 · 9/16 = 180."
+          ]
+        },
+        {
+          "q": "Quanti figli A_bb?",
+          "sol": {
+            "v": 60,
+            "tol": 0.1
+          },
+          "hint": [
+            "3/16."
+          ],
+          "svolto": [
+            "320 · 3/16 = 60."
+          ]
+        },
+        {
+          "q": "Quanti figli aabb?",
+          "sol": {
+            "v": 20,
+            "tol": 0.1
+          },
+          "hint": [
+            "1/16."
+          ],
+          "svolto": [
+            "320 ÷ 16 = 20."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-11b",
+      "type": "completa",
+      "lez": "Z2sc11",
+      "liv": "medio",
+      "titolo": "Rapporto 9:3:3:1",
+      "q": "Completa il conteggio delle 16 caselle e la regola del prodotto.",
+      "righe": [
+        "A_B_: {{n:9}} caselle su 16",
+        "A_bb: {{n:3}} caselle su 16",
+        "aaB_: {{n:3}} caselle su 16",
+        "aabb: {{n:1}} casella su 16",
+        "P(A_) = 3/4 e P(B_) = 3/4, quindi P(A_B_) = {{e:9/16}}"
+      ]
+    },
+    {
+      "id": "esz2sc-11c",
+      "type": "problema",
+      "lez": "Z2sc11",
+      "liv": "verifica",
+      "titolo": "Tre geni indipendenti",
+      "q": "Incrocio AaBbCc × AaBbCc. I tre geni sono indipendenti e le lettere maiuscole sono dominanti.",
+      "dati": [
+        "AaBbCc × AaBbCc"
+      ],
+      "parti": [
+        {
+          "q": "Quanti tipi di gameti produce AaBbCc?",
+          "sol": {
+            "v": 8,
+            "tol": 0.1
+          },
+          "svolto": [
+            "2³ = 8."
+          ]
+        },
+        {
+          "q": "Quanti genotipi diversi possono avere i figli?",
+          "sol": {
+            "v": 27,
+            "tol": 0.1
+          },
+          "hint": [
+            "Tre genotipi possibili per ogni gene."
+          ],
+          "svolto": [
+            "3³ = 27."
+          ]
+        },
+        {
+          "q": "Quanti fenotipi diversi?",
+          "sol": {
+            "v": 8,
+            "tol": 0.1
+          },
+          "hint": [
+            "Due fenotipi per gene."
+          ],
+          "svolto": [
+            "2³ = 8."
+          ]
+        },
+        {
+          "q": "Probabilità (%) di un figlio A_B_C_ (due cifre decimali).",
+          "sol": {
+            "v": 42.19,
+            "tol": 0.1
+          },
+          "hint": [
+            "(3/4)³."
+          ],
+          "svolto": [
+            "27/64 = 0,4219: 42,19%."
+          ]
+        },
+        {
+          "q": "Probabilità (%) di un figlio aabbcc (due cifre decimali).",
+          "sol": {
+            "v": 1.56,
+            "tol": 0.05
+          },
+          "hint": [
+            "(1/4)³."
+          ],
+          "svolto": [
+            "1/64 = 1,56%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-11ap",
+      "type": "aperta",
+      "lez": "Z2sc11",
+      "liv": "medio",
+      "titolo": "Spiegare un quadrato di Punnett",
+      "q": "Spiega come si usa il quadrato di Punnett per prevedere i figli di due piante eterozigote Aa × Aa, e che cosa significa il rapporto 3:1.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "Quali gameti producono i genitori?",
+        "Che cosa dice il 3:1: una certezza o una probabilità?"
+      ],
+      "modello": "Ogni genitore Aa produce due tipi di gameti, A e a, con uguale probabilità. Si mettono sui lati del quadrato e nelle quattro caselle si scrivono i genotipi dei figli: AA, Aa, Aa, aa. I genotipi sono nel rapporto 1:2:1, i fenotipi 3 dominanti e 1 recessivo. Il rapporto 3:1 è una probabilità per ogni figlio, non una certezza: in pochi figli il risultato può essere diverso, con molti figli si avvicina al valore atteso.",
+      "concetti": [
+        {
+          "k": "gam",
+          "nome": "Gameti",
+          "sin": [
+            "gameti",
+            "gamete"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "gen",
+          "nome": "Genotipi 1:2:1",
+          "sin": [
+            "1:2:1",
+            "genotipi",
+            "genotipo"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "fen",
+          "nome": "Fenotipo 3:1",
+          "sin": [
+            "3:1",
+            "fenotipo",
+            "fenotipi"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "pro",
+          "nome": "Probabilità e non certezza",
+          "sin": [
+            "probabilit",
+            "certezza",
+            "atteso"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "cas",
+          "nome": "Quattro caselle",
+          "sin": [
+            "quattro caselle",
+            "4 caselle",
+            "caselle"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

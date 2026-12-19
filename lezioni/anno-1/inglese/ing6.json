@@ -1,0 +1,90 @@
+{
+  "id": "ing6",
+  "titolo": "Descrivere e confrontare persone e luoghi",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Descrivere bene vuol dire scegliere gli aggettivi giusti e confrontare con precisione. Applichiamo comparativi e superlativi a testi veri.",
+    "goals": [
+      "Descrivere aspetto e carattere",
+      "Confrontare due città",
+      "Scrivere un paragrafo breve",
+      "Usare too e enough"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Aspetto</b>: tall, short, slim, fair/dark hair, brown eyes. <b>Carattere</b>: friendly, shy, funny, lazy, hard-working, generous. <b>Luoghi</b>: crowded, quiet, noisy, dangerous, safe, modern, ancient. Schema di confronto: <i>Rome is bigger and busier than Cagliari, but Cagliari is quieter and nearer to the sea. Rome is the most visited city in Italy.</i> <b>Too</b> = troppo (negativo): It's too hot. <b>Enough</b> = abbastanza: dopo l'aggettivo (old enough), prima del nome (enough money). Dire un'opinione: I think / In my opinion.",
+      "spiegazioni_alternative": [
+        "Too = troppo, enough = abbastanza.",
+        "I think / In my opinion + frase."
+      ],
+      "esempio_svolto": [
+        "Scrivi",
+        "Tre frasi che confrontano la tua città con un'altra, usando bigger/quieter/the best."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "He is old enough to drive.",
+          "He is enough old to drive.",
+          "He is too enough old.",
+          "He enough is old."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Enough dopo l'aggettivo."
+      },
+      "perche": "Un testo descrittivo ha tre parti: presentazione, confronto con un'altra persona o luogo, giudizio finale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "It's ___ cold to swim today.",
+      "opzioni": [
+        "too",
+        "enough",
+        "very enough",
+        "so enough"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "too",
+      "spiegazione": "Troppo freddo."
+    },
+    {
+      "domanda": "We haven't got ___ money.",
+      "opzioni": [
+        "enough",
+        "too",
+        "enoughly",
+        "much enough"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "enough",
+      "spiegazione": "Prima del nome."
+    },
+    {
+      "domanda": "Sardinia is ___ than Sicily in area.",
+      "opzioni": [
+        "smaller",
+        "more small",
+        "smallest",
+        "small"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "smaller",
+      "spiegazione": "Breve."
+    },
+    {
+      "domanda": "She is the ___ person I know.",
+      "opzioni": [
+        "kindest",
+        "kinder",
+        "most kinder",
+        "more kind"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "kindest",
+      "spiegazione": "Superlativo."
+    }
+  ]
+}

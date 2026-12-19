@@ -1,0 +1,141 @@
+{
+  "id": "es2",
+  "titolo": "Equazioni esponenziali",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "2ˣ = 32. Quale x? Il metodo è semplice: scrivere entrambi i membri come potenze della stessa base. Se non si può, c'è il logaritmo, che vedremo dopo.",
+    "goals": [
+      "Ridurre alla stessa base",
+      "Usare una sostituzione per le equazioni di secondo grado in aˣ",
+      "Capire quando un'equazione esponenziale non ha soluzioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Poiché la funzione aˣ è <b>iniettiva</b> (ogni valore si ottiene una sola volta), vale: <b>aᶠ = aᵍ ⇔ f = g</b>. Perciò si cerca di scrivere i due membri con la <b>stessa base</b> e si uguagliano gli esponenti. Muovi il livello y e leggi dove la curva lo incontra.",
+      "spiegazioni_alternative": [
+        "Se due potenze con la stessa base sono uguali, anche gli esponenti lo sono, perché la curva esponenziale non tocca mai lo stesso valore due volte. Prova a riscrivere entrambi i membri come potenze della stessa base. Esempio: 4ˣ = 8 diventa 2²ˣ = 2³, quindi 2x = 3."
+      ],
+      "esempio_svolto": [
+        "2ˣ = 32",
+        "32 = 2⁵, quindi x = 5.",
+        "9ˣ = 27",
+        "9 = 3² e 27 = 3³: 3²ˣ = 3³, quindi 2x = 3 e <b>x = 3/2</b>."
+      ],
+      "prova": {
+        "domanda": "4ˣ = 8: quanto vale x?",
+        "opzioni": [
+          "3/2",
+          "2",
+          "1/2",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2²ˣ = 2³, quindi 2x = 3."
+      },
+      "perche": "Una retta orizzontale taglia il grafico di aˣ al massimo in un punto, perché la funzione sale (o scende) sempre.",
+      "interattivo": true
+    },
+    {
+      "testo": "Equazioni con <b>due termini diversi</b>, come 4ˣ − 3·2ˣ + 2 = 0: si riscrive 4ˣ = (2ˣ)² e si pone <b>t = 2ˣ</b>. Si risolve l'equazione in t e poi si torna indietro: ricorda che <b>t &gt; 0</b> sempre.",
+      "spiegazioni_alternative": [
+        "Se vedi due potenze della stessa base con esponenti uno doppio dell'altro, sostituisci t = 2ˣ. Esempio: 4ˣ = (2ˣ)² = t². Risolvi l'equazione in t e poi cerca x con 2ˣ = t. Scarta le soluzioni t ≤ 0, perché un esponenziale è sempre positivo."
+      ],
+      "esempio_svolto": [
+        "4ˣ − 3·2ˣ + 2 = 0",
+        "t = 2ˣ: t² − 3t + 2 = 0, quindi t = 1 oppure t = 2.",
+        "2ˣ = 1 dà x = 0. 2ˣ = 2 dà x = 1.",
+        "Soluzioni: <b>x = 0 e x = 1</b>."
+      ],
+      "prova": {
+        "domanda": "Con t = 3ˣ, l'equazione 9ˣ − 4·3ˣ + 3 = 0 diventa…",
+        "opzioni": [
+          "t² − 4t + 3 = 0",
+          "t − 4t + 3 = 0",
+          "t² + 4t + 3 = 0",
+          "2t − 4 = 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9ˣ = (3ˣ)²."
+      },
+      "perche": "Dopo la sostituzione diventa un'equazione di secondo grado nota. Ogni valore di t positivo dà una soluzione in x."
+    },
+    {
+      "testo": "<b>Quando non ci sono soluzioni</b>: aˣ è sempre positivo, quindi 2ˣ = −3 è impossibile. Se il numero positivo non è una potenza semplice della base, come 2ˣ = 5, la soluzione esiste ma si scrive con un <b>logaritmo</b>: x = log₂5 ≈ 2,32. Con il livello a 5 vedi proprio quel punto.",
+      "spiegazioni_alternative": [
+        "Un esponenziale vale sempre più di zero, quindi 2ˣ = −3 è impossibile. Se il numero è positivo ma non è una potenza facile (2ˣ = 5), la soluzione esiste ma serve il logaritmo: x = log₂ 5 ≈ 2,32."
+      ],
+      "esempio_svolto": [
+        "2ˣ = −3",
+        "Il primo membro è sempre positivo.",
+        "<b>Impossibile</b>."
+      ],
+      "prova": {
+        "domanda": "3ˣ = 0 ha soluzioni?",
+        "opzioni": [
+          "Nessuna",
+          "x = 0",
+          "x = 1",
+          "Infinite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una potenza di 3 non è mai zero."
+      },
+      "perche": "2² = 4 e 2³ = 8: il 5 sta in mezzo, quindi l'esponente è tra 2 e 3. Il logaritmo è il nome di quell'esponente.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2ˣ = 64: x vale…",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "64 = 2⁶.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "3ˣ = 1/9: x vale…",
+      "risposta_numerica": -2,
+      "tolleranza": 0.01,
+      "suggerimento": "1/9 = 3⁻².",
+      "spiegazione": "−2."
+    },
+    {
+      "domanda": "25ˣ = 5: x vale…",
+      "opzioni": [
+        "1/2",
+        "2",
+        "5",
+        "1/5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/2",
+      "spiegazione": "5²ˣ = 5¹."
+    },
+    {
+      "domanda": "4ˣ − 5·2ˣ + 4 = 0 ha soluzioni…",
+      "opzioni": [
+        "x = 0 e x = 2",
+        "x = 1 e x = 4",
+        "x = 0 e x = 4",
+        "nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = 0 e x = 2",
+      "spiegazione": "t² − 5t + 4 = 0 dà t = 1, 4: x = 0, 2."
+    },
+    {
+      "domanda": "5ˣ = −1 ha…",
+      "opzioni": [
+        "nessuna soluzione",
+        "x = 0",
+        "x = −1",
+        "due soluzioni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nessuna soluzione",
+      "spiegazione": "Una potenza di base positiva è sempre positiva."
+    }
+  ]
+}

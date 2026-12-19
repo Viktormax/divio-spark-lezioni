@@ -1,0 +1,413 @@
+{
+  "id": "Z5sc18",
+  "titolo": "Ossigeno, eucarioti e animali: le grandi transizioni",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Per circa due miliardi di anni la Terra ebbe quasi solo microbi. Poi, in poche tappe, comparvero l'atmosfera con ossigeno, le cellule con nucleo e mitocondri, gli animali. Ogni passaggio cambiò le regole del gioco per tutti: capire le transizioni significa leggere la storia della vita come storia del pianeta.",
+    "goals": [
+      "Collocare nel tempo le grandi transizioni e calcolare durate e proporzioni",
+      "Spiegare la Grande Ossidazione e le sue prove",
+      "Spiegare l'endosimbiosi e le prove nei mitocondri",
+      "Descrivere Ediacarano, Cambriano e la colonizzazione delle terre emerse"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b> (Z5sc14: fotosintesi; Z5sc12-13: respirazione). I <b>cianobatteri</b> compiono la fotosintesi ossigenica: dall'acqua ricavano elettroni e liberano O₂. Le prime tracce sicure di O₂ libero in atmosfera risalgono a circa <b>2,4 miliardi di anni fa</b>: è la <b>Grande Ossidazione</b> (GOE), che dura da circa 2,4 a 2,0 miliardi di anni fa. <b>Prove</b>: (1) le <b>formazioni di ferro bandato</b> (BIF) di 3,8-1,8 miliardi di anni: il ferro disciolto negli oceani si ossida e precipita; (2) i <b>«letti rossi»</b> continentali (ossidi di ferro) più recenti di circa 2,3 miliardi di anni; (3) la scomparsa del <b>frazionamento indipendente dalla massa</b> degli isotopi dello zolfo (segno di un'atmosfera con poco O₂ prima del GOE). <b>Conseguenze</b>: l'ossigeno fu un veleno per molti anaerobi (una «crisi»); si formò lo strato di ozono; la respirazione aerobica, che rende circa 15 volte più ATP della fermentazione (32 contro 2 per glucosio), rese possibili organismi più grandi e attivi. L'ossigeno oggi è circa il 21% dell'aria; non salì in modo semplice: si discute di livelli ancora bassi per centinaia di milioni di anni, e di un nuovo aumento nel Neoproterozoico.",
+      "spiegazioni_alternative": [
+        "GOE: 2,4-2,0 Ga; prove: ferro bandato, letti rossi, isotopi dello zolfo.",
+        "Respirazione aerobica: 32 ATP, fermentazione: 2 ATP."
+      ],
+      "esempio_svolto": [
+        "32/2 = 16 volte più ATP, in valore teorico (circa 15 nei valori misurati).",
+        "O₂ attuale: circa 21% dell'aria."
+      ],
+      "prova": {
+        "domanda": "Che cosa mostrano le formazioni di ferro bandato?",
+        "opzioni": [
+          "che gli oceani erano già ricchi di ossigeno da 4 miliardi di anni",
+          "che il ferro disciolto nei mari si ossidò e precipitò con l'O₂ dei cianobatteri",
+          "che il ferro è caduto sulla Terra con i meteoriti in grande quantità",
+          "che i vulcani sottomarini producevano ossidi di ferro in gran quantità"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il ferro ferroso è solubile, quello ferrico no: precipita quando compare O₂."
+      },
+      "perche": "Gli organismi hanno cambiato l'atmosfera: la vita non è solo un effetto dell'ambiente, ma ne è una causa. Il caso del GOE si collega alle reti di retroazione del sistema Terra (Z5sc23)."
+    },
+    {
+      "testo": "<b>Eucarioti ed endosimbiosi.</b> Gli eucarioti hanno nucleo, organuli e cellule di grandi dimensioni. Comparsi forse tra 2,1 e 1,6 miliardi di anni fa (i fossili più chiari hanno circa 1,6-1,0 miliardi di anni; stime molto discusse). Lynn Margulis (1967, 1981) propose la <b>teoria endosimbiontica</b>: i <b>mitocondri</b> derivano da batteri aerobi (alfa-proteobatteri), i <b>cloroplasti</b> da cianobatteri, inglobati da una cellula ospite e rimasti all'interno. <b>Prove</b>: (1) doppia membrana; (2) DNA proprio, circolare come nei batteri (mtDNA umano: <b>16 569</b> paia di basi, <b>37 geni</b> = 13 proteine + 22 tRNA + 2 rRNA); (3) ribosomi di tipo batterico; (4) si dividono per scissione binaria; (5) gli alberi filogenetici collocano i geni mitocondriali vicino agli alfa-proteobatteri. Molti geni sono passati nel nucleo: nell'uomo il mitocondrio ha circa 1100-1500 proteine, di cui solo 13 codificate dal suo DNA. L'ospite, secondo i dati genomici più recenti (2015-2017), apparteneva ai <b>Asgard</b>, un gruppo di Archaea: gli eucarioti sono quindi una <b>chimera</b>. Un'ipotesi, discussa, è che il mitocondrio sia stato la chiave per un grande aumento di energia disponibile per gene (Lane e Martin, 2010).",
+      "spiegazioni_alternative": [
+        "Mitocondrio ← alfa-proteobatterio; cloroplasto ← cianobatterio.",
+        "mtDNA umano: 16 569 bp; 37 geni (13 + 22 + 2)."
+      ],
+      "esempio_svolto": [
+        "13 + 22 + 2 = 37 geni.",
+        "Solo 13 proteine su circa 1100-1500 sono codificate nel mtDNA: circa l'1%."
+      ],
+      "prova": {
+        "domanda": "Quale fatto è una prova dell'origine batterica dei mitocondri?",
+        "opzioni": [
+          "sono presenti in tutte le cellule procariotiche viventi",
+          "hanno una sola membrana semplice come i lisosomi",
+          "hanno un DNA circolare proprio e ribosomi di tipo batterico",
+          "non hanno alcun DNA e usano solo quello nucleare"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "DNA circolare, ribosomi simili ai batterici, doppia membrana, divisione binaria."
+      },
+      "perche": "Gli eucarioti nascono dalla collaborazione fra due linee diverse: è un caso in cui l'evoluzione procede per fusione, non solo per divergenza. Per questo l'albero della vita ha una rete alla base.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Verso gli animali.</b> Dopo la <b>glaciazione criogeniana</b> (circa 720-635 milioni di anni fa, forse con fasi di ghiaccio fino a basse latitudini: ipotesi «Terra palla di neve», discussa nella durata e nell'estensione) compaiono nell'<b>Ediacarano</b> (circa 635-539 Ma) organismi pluricellulari di forme strane (<i>Dickinsonia</i>, <i>Charnia</i>), per lo più senza scheletro. Nel <b>Cambriano</b> (da circa 539 Ma) compaiono in tempi geologicamente brevi (circa 20-25 milioni di anni) quasi tutti i grandi piani corporei degli animali con gli scheletri mineralizzati: la <b>«esplosione cambriana»</b>. Una durata di 25 Ma è circa lo <b>0,55%</b> dei 4540 Ma della storia della Terra. Le cause sono discusse: aumento di ossigeno, geni dello sviluppo (Hox, evo-devo), predazione (corsa agli armamenti), ecologia. Siti: Burgess Shale (Canada), Chengjiang (Cina). La spiegazione non è unica e i fossili ediacarani mostrano che la storia è più graduale di quanto dica il nome «esplosione».",
+      "spiegazioni_alternative": [
+        "Ediacarano 635-539 Ma; Cambriano da 539 Ma.",
+        "25/4540 = 0,55%."
+      ],
+      "esempio_svolto": [
+        "25/4540 · 100 = 0,551%.",
+        "635 − 539 = 96 milioni di anni di Ediacarano."
+      ],
+      "prova": {
+        "domanda": "Perché l'«esplosione cambriana» si chiama così?",
+        "opzioni": [
+          "perché in tempi geologicamente brevi compaiono molti piani corporei con scheletro",
+          "perché i fossili cambriani sono stati distrutti da un'esplosione",
+          "perché nel Cambriano comparve la prima forma di vita sulla Terra",
+          "perché gli animali comparvero in un solo anno di tempo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rapida in scala geologica, ma non istantanea."
+      },
+      "perche": "«Esplosione» è relativa alla scala dei tempi geologici: 25 milioni di anni sono tantissimi per una generazione umana e pochissimi su 4,5 miliardi."
+    },
+    {
+      "testo": "<b>Terre emerse.</b> Circa 470-430 milioni di anni fa piccole piante simili alle briofite colonizzano i continenti (spore fossili dall'Ordoviciano); nel <b>Devoniano</b> (419-359 Ma) compaiono le foreste e le prime piante con semi. Le piante cambiano il clima: le radici favoriscono l'alterazione delle rocce e lo stoccaggio di carbonio, con un probabile calo di CO₂ (Z5sc23). Nel <b>Carbonifero</b> (359-299 Ma) grandi foreste e depositi di carbone: la nostra energia fossile è luce solare immagazzinata allora. Gli artropodi sono i primi animali sulla terra; i <b>tetrapodi</b> escono dall'acqua nel Devoniano (<i>Tiktaalik</i>, circa 375 Ma, scoperto nel 2004 a seguito di una previsione sul tipo di rocce e sull'età: un esempio di scienza che prevede e trova). Sono transizioni a più passaggi: pinne carnose → arti → polmoni → uovo amniotico (che libera dall'acqua la riproduzione, 320 Ma circa). <b>Collegamento</b>: gran parte del carbone che bruciamo nasce da foreste di circa 300 milioni di anni fa: in pochi secoli restituiamo all'atmosfera il carbonio accumulato in decine di milioni di anni.",
+      "spiegazioni_alternative": [
+        "Piante: 470-430 Ma; foreste: Devoniano; carbone: Carbonifero.",
+        "Tiktaalik, circa 375 Ma: transizione pesci-tetrapodi."
+      ],
+      "esempio_svolto": [
+        "Carbonifero: 359 − 299 = 60 milioni di anni.",
+        "Devoniano: 419 − 359 = 60 milioni di anni."
+      ],
+      "prova": {
+        "domanda": "Che cosa è il Tiktaalik?",
+        "opzioni": [
+          "il più antico dinosauro carnivoro conosciuto in assoluto",
+          "un fossile intermedio fra pesci e tetrapodi, di circa 375 Ma",
+          "un'alga fossile del Carbonifero molto ricca di carbonio",
+          "il più antico mammifero comparso sulla terraferma emersa"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Rinvenuto nel 2004 in Canada."
+      },
+      "perche": "Vedere il carbone come «foresta fossile» collega biologia, geologia ed energia: il bilancio del carbonio non conosce confini di materia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale gruppo di organismi produsse l'ossigeno della Grande Ossidazione?",
+      "opzioni": [
+        "le piante vascolari",
+        "le alghe brune",
+        "gli animali marini",
+        "i cianobatteri"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "i cianobatteri",
+      "spiegazione": "Fotosintesi ossigenica dei cianobatteri."
+    },
+    {
+      "domanda": "Quante volte più ATP rende la respirazione aerobica (32) rispetto alla fermentazione (2) per molecola di glucosio?",
+      "risposta_numerica": 16,
+      "tolleranza": 0.01,
+      "suggerimento": "32/2.",
+      "spiegazione": "32/2 = 16."
+    },
+    {
+      "domanda": "Quale NON è una prova della teoria endosimbiontica?",
+      "opzioni": [
+        "i mitocondri sono presenti anche nei batteri",
+        "i mitocondri hanno DNA circolare proprio",
+        "i mitocondri hanno ribosomi di tipo batterico",
+        "i mitocondri si dividono per scissione binaria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i mitocondri sono presenti anche nei batteri",
+      "spiegazione": "I batteri non hanno mitocondri: sono i mitocondri che derivano da batteri."
+    },
+    {
+      "domanda": "Il DNA mitocondriale umano contiene 13 geni per proteine, 22 per tRNA e 2 per rRNA. Quanti geni in tutto?",
+      "risposta_numerica": 37,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma.",
+      "spiegazione": "13 + 22 + 2 = 37."
+    },
+    {
+      "domanda": "L'esplosione cambriana dura circa 25 milioni di anni. Quale percentuale rappresenta su 4540 milioni di anni?",
+      "risposta_numerica": 0.55,
+      "tolleranza": 0.02,
+      "suggerimento": "25/4540 · 100.",
+      "spiegazione": "0,55%."
+    },
+    {
+      "domanda": "Quale tipo di ospite hanno indicato i dati genomici recenti per l'origine degli eucarioti?",
+      "opzioni": [
+        "un cianobatterio fotosintetico",
+        "un virus gigante a DNA",
+        "un archeo del gruppo Asgard",
+        "un'alga rossa pluricellulare"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un archeo del gruppo Asgard",
+      "spiegazione": "Gli Asgard condividono geni con gli eucarioti."
+    },
+    {
+      "domanda": "Che cosa distingue il Cambriano dal periodo precedente?",
+      "opzioni": [
+        "la comparsa dei primi organismi viventi sulla Terra",
+        "la scomparsa totale dei cianobatteri nei mari",
+        "la comparsa di molti piani corporei con scheletri mineralizzati",
+        "la nascita degli oceani per la prima volta"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "la comparsa di molti piani corporei con scheletri mineralizzati",
+      "spiegazione": "Vita animale già presente nell'Ediacarano, ma senza scheletri."
+    },
+    {
+      "domanda": "Quale evento biologico del Devoniano modificò il ciclo del carbonio?",
+      "opzioni": [
+        "la diffusione di foreste con radici profonde",
+        "la comparsa dei primi dinosauri carnivori",
+        "la comparsa dei primi uccelli e dei mammiferi",
+        "la scomparsa dei cianobatteri dagli oceani"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la diffusione di foreste con radici profonde",
+      "spiegazione": "Radici e alterazione delle rocce."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-18a",
+      "type": "problema",
+      "lez": "Z5sc18",
+      "liv": "base",
+      "titolo": "Numeri delle grandi transizioni",
+      "q": "Alcuni conteggi dalla lezione.",
+      "dati": [
+        "respirazione 32 ATP, fermentazione 2 ATP",
+        "mtDNA: 13 proteine, 22 tRNA, 2 rRNA",
+        "Cambriano: 25 Ma su 4540 Ma",
+        "Ediacarano 635-539 Ma"
+      ],
+      "parti": [
+        {
+          "q": "Quante volte più ATP rende la respirazione aerobica?",
+          "sol": {
+            "v": 16,
+            "tol": 0
+          },
+          "hint": [
+            "32 ÷ 2."
+          ],
+          "svolto": [
+            "16."
+          ]
+        },
+        {
+          "q": "Geni del DNA mitocondriale umano.",
+          "sol": {
+            "v": 37,
+            "tol": 0
+          },
+          "hint": [
+            "13 + 22 + 2."
+          ],
+          "svolto": [
+            "37."
+          ]
+        },
+        {
+          "q": "Percentuale di storia della Terra occupata da 25 Ma (due decimali).",
+          "sol": {
+            "v": 0.55,
+            "tol": 0.01
+          },
+          "hint": [
+            "25 ÷ 4540 · 100."
+          ],
+          "svolto": [
+            "0,55%."
+          ]
+        },
+        {
+          "q": "Durata dell'Ediacarano (milioni di anni).",
+          "sol": {
+            "v": 96,
+            "tol": 0
+          },
+          "hint": [
+            "635 − 539."
+          ],
+          "svolto": [
+            "96 Ma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-18b",
+      "type": "completa",
+      "lez": "Z5sc18",
+      "liv": "medio",
+      "titolo": "Ossigeno ed endosimbiosi",
+      "q": "Completa.",
+      "righe": [
+        "La Grande Ossidazione ebbe luogo circa {{n:2,4}} miliardi di anni fa.",
+        "Il mitocondrio deriva da un {{s:*alfa-proteobatterio|cianobatterio|archeo}}.",
+        "Il cloroplasto deriva da un {{s:alfa-proteobatterio|*cianobatterio|archeo}}.",
+        "Una prova dell'endosimbiosi è il {{s:*DNA circolare proprio dell'organulo|nucleo del mitocondrio|cromosoma lineare del cloroplasto}}."
+      ]
+    },
+    {
+      "id": "esz5sc-18c",
+      "type": "problema",
+      "lez": "Z5sc18",
+      "liv": "verifica",
+      "titolo": "Mitocondri e foreste",
+      "q": "Il mitocondrio umano contiene circa 1100-1500 proteine, di cui 13 codificate dal suo DNA. Il Devoniano dura da 419 a 359 Ma, il Carbonifero da 359 a 299 Ma.",
+      "dati": [
+        "13 proteine nel mtDNA",
+        "1100-1500 totali"
+      ],
+      "parti": [
+        {
+          "q": "Percentuale di proteine codificate dal mtDNA se il totale è 1100 (due decimali).",
+          "sol": {
+            "v": 1.18,
+            "tol": 0.02
+          },
+          "hint": [
+            "13 ÷ 1100 · 100."
+          ],
+          "svolto": [
+            "1,18%."
+          ]
+        },
+        {
+          "q": "Percentuale se il totale è 1500.",
+          "sol": {
+            "v": 0.87,
+            "tol": 0.02
+          },
+          "hint": [
+            "13 ÷ 1500 · 100."
+          ],
+          "svolto": [
+            "0,87%."
+          ]
+        },
+        {
+          "q": "Durata del Carbonifero (Ma).",
+          "sol": {
+            "v": 60,
+            "tol": 0
+          },
+          "hint": [
+            "359 − 299."
+          ],
+          "svolto": [
+            "60 Ma."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa implicano questi numeri?",
+          "o": [
+            "la maggior parte dei geni mitocondriali è passata al nucleo",
+            "il mitocondrio ha un genoma più grande del nucleo",
+            "i mitocondri non hanno geni propri",
+            "tutte le proteine mitocondriali sono codificate dal mtDNA"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-18ap",
+      "type": "aperta",
+      "lez": "Z5sc18",
+      "liv": "medio",
+      "titolo": "La teoria endosimbiontica",
+      "q": "Spiega la teoria endosimbiontica e indica tre prove a suo sostegno.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "Da quali batteri derivano mitocondri e cloroplasti?",
+        "Che cosa hanno in comune con i batteri?"
+      ],
+      "modello": "Secondo la teoria endosimbiontica, proposta da Lynn Margulis, i mitocondri derivano da batteri aerobi, gli alfa-proteobatteri, e i cloroplasti da cianobatteri, inglobati da una cellula ospite e rimasti al suo interno. Le prove sono varie: hanno una doppia membrana, un proprio DNA circolare come quello dei batteri, ribosomi di tipo batterico e si dividono per scissione binaria. Inoltre i loro geni sono più simili a quelli dei batteri che a quelli del nucleo. Molti geni sono poi passati nel nucleo.",
+      "concetti": [
+        {
+          "k": "mar",
+          "nome": "Margulis",
+          "sin": [
+            "margulis"
+          ],
+          "peso": 1,
+          "les": true
+        },
+        {
+          "k": "bat",
+          "nome": "Origine batterica",
+          "sin": [
+            "batteri",
+            "proteobatter",
+            "cianobatter"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dna",
+          "nome": "DNA proprio circolare",
+          "sin": [
+            "dna",
+            "circolare"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "rib",
+          "nome": "Ribosomi batterici",
+          "sin": [
+            "ribosom"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sci",
+          "nome": "Scissione binaria",
+          "sin": [
+            "scissione",
+            "dividono"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mem",
+          "nome": "Doppia membrana",
+          "sin": [
+            "doppia membrana"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

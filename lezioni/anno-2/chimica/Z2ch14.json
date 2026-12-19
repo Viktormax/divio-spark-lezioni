@@ -1,0 +1,348 @@
+{
+  "id": "Z2ch14",
+  "titolo": "Bilanciare le equazioni",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Un bilanciere aiuta chi lavora in cucina: se la ricetta dice 2 uova ogni 200 g di farina e hai 3 uova, devi cambiare le quantità. Bilanciare un'equazione è la stessa cosa. All'inizio sembra un rompicapo, ma con un ordine preciso quasi tutte le equazioni si risolvono in pochi passi.",
+    "goals": [
+      "Bilanciare per tentativi seguendo un ordine fisso",
+      "Trattare gli ioni poliatomici come un blocco",
+      "Bilanciare le combustioni di idrocarburi e del glucosio",
+      "Usare il metodo algebrico quando i tentativi si bloccano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Metodo per tentativi, in ordine. <b>1</b> Scrivi la reazione con formule corrette. <b>2</b> Parti dall'elemento che compare in meno sostanze (di solito un metallo o il carbonio). <b>3</b> Lascia per ultimi <b>H e O</b>, se compaiono in più composti, e gli elementi liberi (Fe, O₂, H₂). <b>4</b> Se un pedice è diverso nei due lati, usa il minimo comune multiplo. <b>5</b> Se serve un coefficiente frazionario, moltiplica tutto per il denominatore. <b>6</b> Controlla ogni elemento e che i coefficienti siano i più piccoli interi possibili.",
+      "spiegazioni_alternative": [
+        "Quando un elemento ha pedici diversi nei due lati (2 e 3), il minimo comune multiplo (6) ti dà subito i coefficienti."
+      ],
+      "esempio_svolto": [
+        "Bilancia Fe + O₂ → Fe₂O₃.",
+        "Ferro e ossigeno compaiono una volta per lato. L'ossigeno ha pedici diversi: 2 a sinistra, 3 a destra.",
+        "Minimo comune multiplo di 2 e 3: 6. Servono 3 O₂ e 2 Fe₂O₃.",
+        "Ora il ferro libero: 2 · 2 = 4 a destra, quindi 4 Fe a sinistra.",
+        "<b>4 Fe + 3 O₂ → 2 Fe₂O₃</b>. Controllo: Fe 4 = 4, O 6 = 6."
+      ],
+      "prova": {
+        "domanda": "Bilanciando N₂ + H₂ → NH₃ i coefficienti sono…",
+        "opzioni": [
+          "1, 1, 1",
+          "2, 3, 1",
+          "1, 2, 2",
+          "1, 3, 2"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "N₂ + 3 H₂ → 2 NH₃: N 2 = 2, H 6 = 6."
+      },
+      "perche": "L'ossigeno e l'idrogeno compaiono spesso in più composti: se li bilanci per primi, poi devi rifare tutto."
+    },
+    {
+      "testo": "Se un gruppo poliatomico (SO₄, PO₄, OH, NO₃) compare uguale nei due lati, <b>trattalo come un blocco</b>. Ca(OH)₂ + H₃PO₄ → Ca₃(PO₄)₂ + H₂O. Il calcio: 3 a destra, quindi 3 Ca(OH)₂. Il fosfato: 2 a destra, quindi 2 H₃PO₄. Poi l'acqua: H a sinistra = 3 · 2 + 2 · 3 = 12, quindi 6 H₂O. Equazione: <b>3 Ca(OH)₂ + 2 H₃PO₄ → Ca₃(PO₄)₂ + 6 H₂O</b>. Controllo di O: 6 + 8 = 14 e 8 + 6 = 14.",
+      "esempio_svolto": [
+        "Bilancia Al(OH)₃ + H₂SO₄ → Al₂(SO₄)₃ + H₂O.",
+        "Al: 2 a destra, quindi 2 Al(OH)₃.",
+        "SO₄: 3 a destra, quindi 3 H₂SO₄.",
+        "H a sinistra: 2 · 3 + 3 · 2 = 12, quindi 6 H₂O.",
+        "<b>2 Al(OH)₃ + 3 H₂SO₄ → Al₂(SO₄)₃ + 6 H₂O</b>. O: 6 + 12 = 18 e 12 + 6 = 18."
+      ],
+      "prova": {
+        "domanda": "Quanti H₂O servono in 2 NaOH + H₂SO₄ → Na₂SO₄ + ? H₂O?",
+        "opzioni": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli H a sinistra sono 2 + 2 = 4, quindi 2 H₂O (4 H, e O: 2 + 4 = 6 = 4 + 2)."
+      },
+      "perche": "Contare il blocco intero evita di contare separatamente S e O e di sbagliare. Gli ioni restano gli stessi prima e dopo."
+    },
+    {
+      "testo": "<b>Combustione</b> di un idrocarburo: idrocarburo + O₂ → CO₂ + H₂O. Ordine: prima C (diventa CO₂), poi H (diventa H₂O), per ultimo O. Propano: C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. O: 10 = 6 + 4. Se gli O a destra sono dispari serve un coefficiente frazionario: C₂H₆ + 7/2 O₂ → 2 CO₂ + 3 H₂O. Si moltiplica per 2: <b>2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O</b>. Glucosio: <b>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O</b>, che è la respirazione cellulare.",
+      "esempio_svolto": [
+        "Bilancia la combustione del butano, C₄H₁₀.",
+        "C: 4 → 4 CO₂. H: 10 → 5 H₂O.",
+        "O a destra: 8 + 5 = 13, quindi O₂: 13/2.",
+        "Moltiplico tutto per 2: <b>2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O</b>.",
+        "Controllo: C 8, H 20, O 26 = 16 + 10."
+      ],
+      "prova": {
+        "domanda": "Qual è il coefficiente di O₂ in C₃H₈ + ? O₂ → 3 CO₂ + 4 H₂O?",
+        "opzioni": [
+          "3",
+          "5",
+          "7",
+          "10"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli O a destra sono 6 + 4 = 10, quindi 5 molecole di O₂."
+      },
+      "perche": "Il frazionario è un passaggio: i coefficienti finali sono sempre interi. Ogni molecola d'ossigeno è biatomica, quindi 13/2 O₂ sono 13 atomi."
+    },
+    {
+      "testo": "Quando i tentativi si bloccano, usa il <b>metodo algebrico</b>. Assegna una lettera a ogni coefficiente e scrivi un'equazione per ogni elemento. Esempio: a Al + b H₂SO₄ → c Al₂(SO₄)₃ + d H₂. Al: a = 2c. S: b = 3c. O: 4b = 12c (uguale a quella di S). H: 2b = 2d. Poni c = 1: a = 2, b = 3, d = 3. Risultato: <b>2 Al + 3 H₂SO₄ → Al₂(SO₄)₃ + 3 H₂</b>. Si pone uguale a 1 il coefficiente più complicato e se escono frazioni si moltiplica.",
+      "esempio_svolto": [
+        "Con il metodo algebrico bilancia Fe₂O₃ + CO → Fe + CO₂.",
+        "Lettere: a Fe₂O₃ + b CO → c Fe + d CO₂.",
+        "Fe: 2a = c. C: b = d. O: 3a + b = 2d.",
+        "Poni a = 1: c = 2. Da O: 3 + b = 2b, quindi b = 3, d = 3.",
+        "<b>Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂</b>."
+      ],
+      "prova": {
+        "domanda": "In a Al + b HCl → c AlCl₃ + d H₂ ponendo c = 1, quanto vale b?",
+        "opzioni": [
+          "1",
+          "2",
+          "6",
+          "3"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Cl: b = 3c = 3. Poi H: 2d = b e d = 3/2: moltiplicando per 2 si ottiene 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂."
+      },
+      "perche": "Il metodo algebrico trasforma il rompicapo in un piccolo sistema. Funziona sempre, ma serve solo per le equazioni difficili."
+    },
+    {
+      "testo": "Errori tipici. <b>1</b> Cambiare i pedici. <b>2</b> Dimenticare di moltiplicare i coefficienti per tutti gli atomi del gruppo tra parentesi. <b>3</b> Lasciare frazioni o coefficienti con fattore comune (4 H₂ + 2 O₂ → 4 H₂O si riduce a 2, 1, 2). <b>4</b> Non rifare il conteggio finale su ogni elemento. <b>5</b> Dimenticare che O₂, H₂, N₂, Cl₂ sono molecole biatomiche. Nelle reazioni tra ioni va conservata anche la <b>carica</b>: Zn + Cu²⁺ → Zn²⁺ + Cu ha carica +2 da entrambe le parti.",
+      "esempio_svolto": [
+        "Qual è l'errore in 2 H₂ + 2 O₂ → 2 H₂O?",
+        "Conto: H 4 = 4. O: 4 a sinistra, 2 a destra. Non è bilanciata.",
+        "Con O₂ ho 4 atomi: per bilanciare O ne servono 2 a sinistra, quindi 1 O₂.",
+        "Corretta: <b>2 H₂ + O₂ → 2 H₂O</b>."
+      ],
+      "prova": {
+        "domanda": "L'equazione 4 H₂ + 2 O₂ → 4 H₂O è…",
+        "opzioni": [
+          "bilanciata ma non ridotta ai minimi",
+          "non bilanciata nei coefficienti",
+          "corretta e già ridotta ai minimi",
+          "impossibile da scrivere"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli atomi tornano, ma i coefficienti hanno il fattore comune 2: la forma giusta è 2, 1, 2."
+      },
+      "perche": "Il conteggio finale è la sola prova: scrivi due colonne, una per lato, e metti uno spunto su ogni elemento."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Somma dei coefficienti in 2 H₂ + O₂ → 2 H₂O:",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "2 + 1 + 2.",
+      "spiegazione": "2 + 1 + 2 = 5."
+    },
+    {
+      "domanda": "Coefficiente di H₂O in Ca(OH)₂ + H₃PO₄ → Ca₃(PO₄)₂ + H₂O, bilanciata (Ca(OH)₂ ha coefficiente 3):",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "Conta gli H a sinistra: 3·2 + 2·3.",
+      "spiegazione": "H = 12, quindi 6 H₂O."
+    },
+    {
+      "domanda": "Quale è la combustione bilanciata dell'etano?",
+      "opzioni": [
+        "C₂H₆ + 3 O₂ → 2 CO₂ + 3 H₂O",
+        "C₂H₆ + 7 O₂ → 2 CO₂ + 3 H₂O",
+        "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
+        "2 C₂H₆ + 5 O₂ → 4 CO₂ + 6 H₂O"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O",
+      "spiegazione": "C 4 = 4, H 12 = 12, O 14 = 8 + 6."
+    },
+    {
+      "domanda": "Coefficiente di O₂ nella combustione di C₆H₁₂O₆ (glucosio) che dà 6 CO₂ + 6 H₂O:",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "O a destra: 12 + 6 = 18, meno 6 dal glucosio.",
+      "spiegazione": "18 − 6 = 12 atomi di O da O₂, cioè 6 molecole."
+    },
+    {
+      "domanda": "Bilanciando Fe₂O₃ + CO → Fe + CO₂, quante moli di CO servono per 1 mol di Fe₂O₃?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "O: 3 + b = 2b.",
+      "spiegazione": "Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂."
+    },
+    {
+      "domanda": "Quale scelta rende l'equazione Zn + Cu²⁺ → Zn²⁺ + Cu corretta anche per la carica?",
+      "opzioni": [
+        "Serve un coefficiente 2 davanti a Cu²⁺",
+        "Serve un coefficiente 2 davanti a Zn",
+        "Non si può verificare la carica",
+        "Già bilanciata: +2 da entrambe le parti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Già bilanciata: +2 da entrambe le parti",
+      "spiegazione": "A sinistra Zn è neutro e Cu²⁺ vale +2; a destra Zn²⁺ vale +2 e Cu 0."
+    },
+    {
+      "domanda": "Perché 4 H₂ + 2 O₂ → 4 H₂O non è la forma finale?",
+      "opzioni": [
+        "Gli atomi non tornano da un lato",
+        "Manca l'indicazione dello stato fisico",
+        "I coefficienti hanno un fattore comune",
+        "H₂O non è una sostanza reale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I coefficienti hanno un fattore comune",
+      "spiegazione": "Si divide per 2: 2 H₂ + O₂ → 2 H₂O."
+    },
+    {
+      "domanda": "Coefficiente di AlCl₃ in 2 Al + 6 HCl → ? AlCl₃ + 3 H₂:",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Conta gli Al.",
+      "spiegazione": "2 Al a sinistra, quindi 2 AlCl₃. Cl: 6 = 2 · 3."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-14-b",
+      "type": "completa",
+      "lez": "Z2ch14",
+      "liv": "base",
+      "titolo": "Bilancia le equazioni semplici",
+      "min": 6,
+      "q": "Scrivi i coefficienti (anche 1).",
+      "righe": [
+        "{{n:2}} H₂ + {{n:1}} O₂ → {{n:2}} H₂O",
+        "{{n:1}} N₂ + {{n:3}} H₂ → {{n:2}} NH₃",
+        "{{n:2}} Mg + {{n:1}} O₂ → {{n:2}} MgO",
+        "{{n:1}} Zn + {{n:2}} HCl → {{n:1}} ZnCl₂ + {{n:1}} H₂"
+      ]
+    },
+    {
+      "id": "esz2ch-14-m",
+      "type": "completa",
+      "lez": "Z2ch14",
+      "liv": "medio",
+      "titolo": "Gruppi poliatomici e combustioni",
+      "min": 9,
+      "q": "Scrivi i coefficienti (anche 1).",
+      "righe": [
+        "{{n:3}} Ca(OH)₂ + {{n:2}} H₃PO₄ → {{n:1}} Ca₃(PO₄)₂ + {{n:6}} H₂O",
+        "{{n:2}} Al + {{n:3}} H₂SO₄ → {{n:1}} Al₂(SO₄)₃ + {{n:3}} H₂",
+        "{{n:1}} C₃H₈ + {{n:5}} O₂ → {{n:3}} CO₂ + {{n:4}} H₂O",
+        "{{n:2}} NaOH + {{n:1}} H₂SO₄ → {{n:1}} Na₂SO₄ + {{n:2}} H₂O"
+      ]
+    },
+    {
+      "id": "esz2ch-14-v",
+      "type": "completa",
+      "lez": "Z2ch14",
+      "liv": "verifica",
+      "titolo": "Equazioni più difficili",
+      "min": 11,
+      "q": "Scrivi i coefficienti (anche 1).",
+      "righe": [
+        "{{n:2}} C₄H₁₀ + {{n:13}} O₂ → {{n:8}} CO₂ + {{n:10}} H₂O",
+        "{{n:1}} Fe₂O₃ + {{n:3}} CO → {{n:2}} Fe + {{n:3}} CO₂",
+        "{{n:1}} C₆H₁₂O₆ + {{n:6}} O₂ → {{n:6}} CO₂ + {{n:6}} H₂O",
+        "{{n:2}} Na₃PO₄ + {{n:3}} CaCl₂ → {{n:1}} Ca₃(PO₄)₂ + {{n:6}} NaCl",
+        "{{n:2}} KClO₃ → {{n:2}} KCl + {{n:3}} O₂"
+      ]
+    },
+    {
+      "id": "esz2ch-14-s",
+      "type": "equazione",
+      "sub": "sist",
+      "lez": "Z2ch14",
+      "liv": "verifica",
+      "titolo": "Il metodo algebrico per l'etano",
+      "min": 8,
+      "q": "a C₂H₆ + b O₂ → c CO₂ + d H₂O. Gli atomi di C danno c = 2a, quelli di H danno d = 3a, quelli di O danno 2b = 2c + d. Poni a = 2 e scrivi la quaterna (a; b; c; d).",
+      "sistema": [
+        "a=2",
+        "c=2*a",
+        "d=3*a",
+        "2*b=2*c+d"
+      ],
+      "vars": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "sol": [
+        [
+          2,
+          7,
+          4,
+          6
+        ]
+      ],
+      "hint": [
+        "Con a = 2 trovi subito c e d.",
+        "Poi calcola b dall'equazione dell'ossigeno."
+      ],
+      "svolto": [
+        "a = 2, c = 4, d = 6.",
+        "2b = 8 + 6 = 14, quindi b = 7.",
+        "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O."
+      ]
+    },
+    {
+      "id": "esz2ch-14-ap",
+      "type": "aperta",
+      "lez": "Z2ch14",
+      "liv": "medio",
+      "titolo": "Frazioni nei coefficienti",
+      "q": "Bilanciando la combustione dell'etano si ottiene il coefficiente 7/2 per O₂. Spiega come ci si comporta e perché la forma finale non ha frazioni.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa significa un coefficiente frazionario?",
+        "Che cosa si fa per eliminarlo?"
+      ],
+      "modello": "Una frazione come 7/2 compare perché gli atomi di ossigeno a destra sono un numero dispari, mentre O₂ ne porta due alla volta. Per eliminare la frazione si moltiplicano tutti i coefficienti per il denominatore, cioè per 2. Si ottiene 2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O, con coefficienti interi. Una molecola non si può dividere a metà, quindi i coefficienti finali sono interi e i più piccoli possibili.",
+      "concetti": [
+        {
+          "k": "dis",
+          "nome": "Ossigeno dispari a destra, O₂ ha due atomi",
+          "sin": [
+            "dispari",
+            "due atomi",
+            "biatomic",
+            "2 atomi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mol",
+          "nome": "Si moltiplica per il denominatore",
+          "sin": [
+            "moltiplic",
+            "denominatore",
+            "per 2"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "int",
+          "nome": "Coefficienti interi",
+          "sin": [
+            "interi",
+            "intero"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "min",
+          "nome": "I più piccoli possibili",
+          "sin": [
+            "più piccoli",
+            "minimi",
+            "piccoli"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

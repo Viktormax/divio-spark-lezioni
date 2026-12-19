@@ -1,0 +1,143 @@
+{
+  "id": "li2",
+  "titolo": "Il futuro semplice",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il futuro latino ha due facce: -bo, -bis… per le prime due coniugazioni, -am, -es… per le altre. Attenzione, perché alcune forme coincidono con altri tempi.",
+    "goals": [
+      "Formare il futuro delle quattro coniugazioni",
+      "Coniugare ero",
+      "Evitare la confusione con presente e congiuntivo",
+      "Tradurre con il futuro italiano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>1ª e 2ª coniugazione</b>: tema + <b>-bo, -bis, -bit, -bimus, -bitis, -bunt</b>: <b>amabo</b>, amabis, amabit, amabimus, amabitis, amabunt; <b>monebo</b>, monebis, monebit... <b>3ª, 4ª, mista</b>: tema + <b>-am, -es, -et, -emus, -etis, -ent</b>: <b>regam</b>, reges, reget, regemus, regetis, regent; <b>audiam</b>, audies, audiet...; <b>capiam</b>, capies... <b>Sum</b>: <b>ero, eris, erit, erimus, eritis, erunt</b>.",
+      "spiegazioni_alternative": [
+        "Regola pratica: se il verbo ha vocale tematica a o e (ama-, mone-), usa -bo/-bis; altrimenti -am/-es."
+      ],
+      "esempio_svolto": [
+        "<b>Amabo</b> (amerò), <b>docebimus</b> (insegneremo), <b>regent</b> (governeranno), <b>audies</b> (ascolterai), <b>capiet</b> (prenderà)."
+      ],
+      "prova": {
+        "domanda": "\"Docebit\" =",
+        "opzioni": [
+          "insegnerà",
+          "insegna",
+          "insegnava",
+          "insegnerai"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-bit."
+      },
+      "perche": "Il futuro nasce da due strategie diverse: la prima è un antico verbo \"essere\" aggiunto al tema (-bo), la seconda usa una forma di congiuntivo che ha preso significato di futuro (-am, -es)."
+    },
+    {
+      "testo": "<b>Il futuro di sum</b>: <b>ero, eris, erit, erimus, eritis, erunt</b>. <b>Cras Romae ero.</b> Domani sarò a Roma. <b>Bona regina eris.</b> Sarai una buona regina. Le particelle <b>cras</b> (domani), <b>mox</b> (presto), <b>postea</b> (poi), <b>olim</b> (un giorno, in futuro; anche \"un tempo\") accompagnano il futuro. Il futuro latino è molto simile all'italiano; ricorda però che nelle subordinate temporali e condizionali si usa il futuro anche dove l'italiano preferisce il presente: <i>Si venies, gaudebo</i> (Se verrai, mi rallegrerò).",
+      "spiegazioni_alternative": [
+        "Leggi il tempo: \"erit\" = sarà; \"est\" = è; \"erat\" = era."
+      ],
+      "esempio_svolto": [
+        "<b>Mox pueri aderunt.</b> Presto i ragazzi saranno presenti."
+      ],
+      "prova": {
+        "domanda": "\"Erimus\" =",
+        "opzioni": [
+          "saremo",
+          "eravamo",
+          "siamo",
+          "sarete"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1ª plur. futuro."
+      },
+      "perche": "In latino si dice con precisione quando l'azione avviene: se la principale è futura, anche la subordinata (\"se verrai\") è futura. In italiano usiamo il presente (\"se vieni\"), quindi traduci con cura."
+    },
+    {
+      "testo": "<b>Distinguere i tempi</b>. <b>Amat</b> (presente), <b>amabat</b> (imperfetto), <b>amabit</b> (futuro): la stessa persona (3ª sing.) con tre tempi. Confronto 1ª-2ª: amabo (futuro) / amabam (imperfetto) / amo (presente). 3ª: regit (pres.) / regebat (imp.) / reget (fut.). Attenzione: <b>reges</b> è sia \"tu governerai\" (3ª fut. 2ª sing.) sia \"re\" (accusativo plurale di rex): solo il contesto decide. E <b>regam</b> = \"governerò\", mentre <b>rego</b> = \"governo\".",
+      "spiegazioni_alternative": [
+        "Se in una frase c'è già un nominativo (soggetto) e il verbo appare in -es, controlla se \"reges\" è nome o verbo."
+      ],
+      "esempio_svolto": [
+        "<b>Rex regem regit.</b> Il re governa un re (due forme diverse).",
+        "<b>Reges populos regent.</b> I re governeranno i popoli: reges è soggetto, regent è verbo futuro."
+      ],
+      "prova": {
+        "domanda": "\"Audiet\" è…",
+        "opzioni": [
+          "futuro 3ª sing.",
+          "presente 3ª sing.",
+          "imperfetto 3ª sing.",
+          "futuro 2ª sing."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-iet."
+      },
+      "perche": "Il futuro di 3ª, 4ª coincide con alcune forme del congiuntivo presente (che studierai più avanti) e con il nominativo di nomi: serve prestare attenzione alla frase."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Futuro 1ª sing. di \"amo\":",
+      "opzioni": [
+        "amabo",
+        "amam",
+        "amabam",
+        "amebo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "amabo",
+      "spiegazione": "-bo."
+    },
+    {
+      "domanda": "Futuro 1ª sing. di \"rego\":",
+      "opzioni": [
+        "regam",
+        "regebo",
+        "regebam",
+        "rego"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "regam",
+      "spiegazione": "-am."
+    },
+    {
+      "domanda": "\"Monebunt\" =",
+      "opzioni": [
+        "ammoniranno",
+        "ammoniscono",
+        "ammonivano",
+        "ammonirono"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ammoniranno",
+      "spiegazione": "-bunt."
+    },
+    {
+      "domanda": "\"Erunt\" =",
+      "opzioni": [
+        "saranno",
+        "erano",
+        "sono",
+        "saremo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "saranno",
+      "spiegazione": "Futuro 3ª plur."
+    },
+    {
+      "domanda": "Futuro 2ª sing. di \"audio\":",
+      "opzioni": [
+        "audies",
+        "audibis",
+        "audis",
+        "audiebas"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "audies",
+      "spiegazione": "-es."
+    }
+  ]
+}

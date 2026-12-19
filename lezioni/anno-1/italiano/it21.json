@@ -1,0 +1,147 @@
+{
+  "id": "it21",
+  "titolo": "Nome, articolo e aggettivo",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Per analizzare una frase bisogna sapere di che cosa è fatta. Le parti del discorso sono come i mattoncini: nome, articolo, aggettivo, verbo, e le parti che non cambiano.",
+    "goals": [
+      "Riconoscere il nome e le sue classi",
+      "Distinguere articoli e aggettivi",
+      "Fare l'analisi grammaticale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>nome</b> indica persone, animali, cose, idee. Può essere <b>comune</b> (città) o <b>proprio</b> (Roma); <b>concreto</b> (tavolo) o <b>astratto</b> (libertà); <b>individuale</b> (soldato) o <b>collettivo</b> (esercito); ha <b>genere</b> (maschile, femminile) e <b>numero</b> (singolare, plurale). Alcuni nomi sono <b>invariabili</b> (città, caffè) o hanno plurali irregolari (uomo → uomini).",
+      "spiegazioni_alternative": [
+        "Test del nome: puoi metterci l'articolo davanti? \"Il tavolo\", \"la libertà\": sì, è un nome. \"Il correre\": nome derivato da verbo, ma \"correre\" in sé è verbo."
+      ],
+      "esempio_svolto": [
+        "Analizza \"Il gatto di Marta\"",
+        "gatto: nome comune, concreto, maschile, singolare",
+        "Marta: nome proprio, femminile, singolare"
+      ],
+      "prova": {
+        "domanda": "\"Gregge\" è un nome…",
+        "opzioni": [
+          "collettivo",
+          "proprio",
+          "astratto",
+          "invariabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Indica un insieme di animali."
+      },
+      "perche": "Il nome è il centro della frase nominale: tutto il resto (articolo, aggettivo) si accorda con lui."
+    },
+    {
+      "testo": "L'<b>articolo</b> precede il nome e ne indica genere e numero. <b>Determinativi</b>: il, lo, la, i, gli, le (indicano qualcosa di noto). <b>Indeterminativi</b>: un, uno, una, un' (qualcosa di non noto). <b>Partitivi</b>: del, dello, della, dei, degli, delle (una parte). \"Lo\" e \"gli\" davanti a s impura, z, gn, ps, x, y: <b>lo zaino, gli studenti</b>.",
+      "spiegazioni_alternative": [
+        "Il/la/lo si usano quando chi ascolta sa già di cosa parli, un/una/uno quando è la prima volta."
+      ],
+      "prova": {
+        "domanda": "Quale è giusto?",
+        "opzioni": [
+          "lo zaino",
+          "il zaino",
+          "l zaino",
+          "la zaino"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lo davanti a z."
+      },
+      "perche": "Dire \"ho visto un cane\" e \"ho visto il cane\" cambia tutto: nel secondo caso sai di quale cane parli."
+    },
+    {
+      "testo": "L'<b>aggettivo</b> accompagna il nome. <b>Qualificativo</b>: descrive (<b>un libro interessante</b>), ha tre gradi: positivo (alto), comparativo (più alto di), superlativo (altissimo, il più alto). <b>Determinativo</b>: precisa il nome (possessivo: mio, tuo; dimostrativo: questo, quello; indefinito: alcuni, molti; numerale: due, secondo; interrogativo: quale?). Si accorda in genere e numero col nome.",
+      "spiegazioni_alternative": [
+        "Se mi dici com'è il nome, è qualificativo. Se mi dici quale, quanto o di chi è, è determinativo."
+      ],
+      "esempio_svolto": [
+        "Analizza \"La mia amica simpatica\"",
+        "mia: aggettivo possessivo, femminile, singolare",
+        "simpatica: aggettivo qualificativo, femminile, singolare, grado positivo"
+      ],
+      "prova": {
+        "domanda": "\"Molti studenti\" — \"molti\" è…",
+        "opzioni": [
+          "aggettivo indefinito",
+          "aggettivo qualificativo",
+          "pronome",
+          "articolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dà un'indicazione di quantità non precisa."
+      },
+      "perche": "\"Buono\" ha il comparativo irregolare migliore e il superlativo ottimo: sono forme corrette, \"più buono\" si usa più spesso nel parlato ma è meno elegante."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Libertà\" è un nome…",
+      "opzioni": [
+        "comune, astratto",
+        "proprio, concreto",
+        "collettivo",
+        "proprio, astratto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "comune, astratto",
+      "spiegazione": "Un concetto non toccabile."
+    },
+    {
+      "domanda": "Quale articolo con \"gnocchi\"?",
+      "opzioni": [
+        "gli",
+        "i",
+        "lo",
+        "le"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "gli",
+      "spiegazione": "Gn richiede lo/gli."
+    },
+    {
+      "domanda": "\"Il più alto\" è un…",
+      "opzioni": [
+        "superlativo relativo",
+        "comparativo di maggioranza",
+        "grado positivo",
+        "superlativo assoluto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "superlativo relativo",
+      "spiegazione": "Confronta con un gruppo."
+    },
+    {
+      "domanda": "\"Questa\" in \"questa casa\" è…",
+      "opzioni": [
+        "aggettivo dimostrativo",
+        "pronome",
+        "articolo",
+        "aggettivo possessivo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "aggettivo dimostrativo",
+      "spiegazione": "Indica vicinanza."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-it21-a",
+      "type": "completa",
+      "lez": "it21",
+      "liv": "base",
+      "titolo": "Articoli e plurali",
+      "q": "Completa.",
+      "righe": [
+        "Davanti a «zaino» l’articolo determinativo è {{s:il|*lo|la}}.",
+        "Davanti a «amica» l’articolo determinativo è {{s:la|*l’|lo}}.",
+        "Il plurale di «amico» è {{t:amici}}.",
+        "Il plurale irregolare di «uovo» è {{t:uova}}.",
+        "Il plurale di «studente» è {{t:studenti}}."
+      ]
+    }
+  ]
+}

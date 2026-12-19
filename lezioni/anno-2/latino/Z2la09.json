@@ -1,0 +1,249 @@
+{
+  "id": "Z2la09",
+  "titolo": "I tre participi: presente, perfetto e futuro",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un ragazzo che corre; un ragazzo chiamato; un ragazzo che sta per partire. Tre participi, tre momenti diversi. Il latino ne ha tre, ma ognuno ha un compito preciso: capire quale significa «mentre», «dopo» o «prima di».",
+    "goals": [
+      "Formare il participio presente e declinarlo",
+      "Formare il participio perfetto e il futuro",
+      "Distinguere valore attivo e passivo",
+      "Collocare i participi nel tempo rispetto al verbo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>participio presente</b> si forma dal tema del presente più <b>-ns, -ntis</b>: <b>amans</b> (che ama), <b>monens</b>, <b>regens</b>, <b>audiens</b>, <b>capiens</b>. Ha <b>significato attivo</b> e indica azione <b>contemporanea</b> a quella del verbo principale: «Puer <b>currens</b> cecidit» = «Il ragazzo, <b>correndo</b> (mentre correva), cadde». Si declina come un aggettivo della terza declinazione a una uscita: genitivo <b>-ntis</b>, ablativo singolare di solito <b>-e</b> (<i>amante</i>), genitivo plurale <b>-ntium</b>, nominativo e accusativo plurale neutro <b>-ntia</b>.",
+      "spiegazioni_alternative": [
+        "Presente: tema + -ns, -ntis (attivo, contemporaneo).",
+        "Si declina come un aggettivo della 3ª, con ablativo in -e."
+      ],
+      "esempio_svolto": [
+        "Formare il participio presente di audio",
+        "Tema del presente: audie-.",
+        "Aggiungi -ns: <b>audiens</b>.",
+        "Genitivo: audientis. «Che ascolta»."
+      ],
+      "prova": {
+        "domanda": "Qual è il genitivo singolare di «amans» (participio presente di amo)?",
+        "opzioni": [
+          "amans",
+          "amanti",
+          "amantis",
+          "amantium"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il participio presente ha il genitivo in -ntis: amantis."
+      },
+      "perche": "Il participio presente è l'unico che ha lo stesso aspetto in tutte le coniugazioni: tema + -ns. In italiano corrisponde a «amante, correndo, che ama».",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>participio perfetto</b> è la <b>quarta voce</b> dell'enunciato: <b>amatus</b> (amato), <b>monitus</b>, <b>rectus</b>, <b>auditus</b>, <b>captus</b>. È <b>passivo</b> e indica azione <b>anteriore</b>: «Puer <b>vocatus</b> venit» = «Il ragazzo, <b>chiamato</b> (dopo essere stato chiamato), venne». Il <b>participio futuro</b> si forma dalla quarta voce con <b>-urus, -a, -um</b>: <b>amaturus</b>, <b>moniturus</b>, <b>recturus</b>, <b>auditurus</b>, <b>capturus</b>. Ha <b>significato attivo</b> e indica azione <b>posteriore</b>: «che sta per amare, che amerà». Dal verbo sum: <b>futurus</b>; da venio: <b>venturus</b>; da eo: <b>iturus</b>.",
+      "spiegazioni_alternative": [
+        "Perfetto = quarta voce in -us (passivo); futuro = quarta voce + -urus (attivo).",
+        "Presente e futuro sono attivi; perfetto è passivo."
+      ],
+      "esempio_svolto": [
+        "Dare i tre participi di rego",
+        "Enunciato: rego, regis, rexi, rectum, regere.",
+        "Presente: regens. Perfetto: <b>rectus</b>. Futuro: <b>recturus</b>.",
+        "Significato: che governa, governato, che governerà."
+      ],
+      "prova": {
+        "domanda": "Qual è il participio futuro di «moneo, monui, monitum»?",
+        "opzioni": [
+          "monuturus",
+          "moniturus",
+          "monens",
+          "monitus"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Dalla quarta voce monitum si toglie -um e si aggiunge -urus: moniturus."
+      },
+      "perche": "Attivo e passivo contano: il latino non ha un participio perfetto attivo («avendo amato»). Per dirlo serve un'altra costruzione: lo vedremo con l'ablativo assoluto e con cum + congiuntivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Che cosa significa <b>-urus</b>? Un participio futuro attivo indica qualcosa che <b>sta per</b> accadere. «Caesar urbem oppugnaturus est» = «Cesare <b>sta per</b> assalire la città» (perifrastica attiva: participio futuro + sum). «Hostes venturi sunt» = «I nemici <b>stanno per venire</b>». Spesso si traduce anche con il futuro: «verranno». Con il participio futuro puoi esprimere anche scopo o intenzione: «Marcus Romam it urbem <b>visurus</b>» = «Marco va a Roma <b>per vedere</b> la città» (uso più raro nei testi del biennio). Per ora ricordati solo la formula con sum: <b>-urus sum</b> = «sto per».",
+      "approfondimento": "La perifrastica attiva si coniuga in tutti i tempi di sum: amaturus eram = «stavo per amare»; amaturus ero = «starò per amare». Si usa molto in latino per esprimere azioni imminenti.",
+      "spiegazioni_alternative": [
+        "Participio futuro + sum: «sto per», «sono sul punto di».",
+        "Il participio futuro concorda col soggetto."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Puer dormiturus est»",
+        "<b>Dormiturus</b>: participio futuro di dormio.",
+        "<b>Est</b>: presente di sum.",
+        "«Il ragazzo sta per dormire»."
+      ],
+      "prova": {
+        "domanda": "«Romani proelium commissuri sunt» significa:",
+        "opzioni": [
+          "I Romani hanno iniziato la battaglia",
+          "I Romani stanno per iniziare la battaglia",
+          "I Romani iniziarono la battaglia",
+          "I Romani iniziano la battaglia ogni giorno"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "commissuri è participio futuro plurale: -uri sunt = «stanno per»."
+      },
+      "perche": "Il futuro anteriore italiano e il participio futuro latino non coincidono: -urus esprime imminenza o intenzione, non anteriorità."
+    },
+    {
+      "testo": "Per leggere il <b>tempo</b> di un participio, confrontalo con il verbo principale. <b>Presente</b> = azione <b>contemporanea</b>: «Puer currens cecidit» (cadde <b>mentre correva</b>). <b>Perfetto</b> = azione <b>anteriore</b>: «Puer vocatus venit» (venne <b>dopo essere stato chiamato</b>). <b>Futuro</b> = azione <b>posteriore</b> o imminente. Non importa quale sia il tempo del verbo principale: il participio dice solo il rapporto <b>con quel verbo</b>. Un participio presente con un verbo al passato significa «mentre»; con un verbo al presente significa «mentre»; il rapporto è lo stesso.",
+      "spiegazioni_alternative": [
+        "Participio presente: contemporaneo; perfetto: anteriore; futuro: posteriore.",
+        "Il confronto è sempre con il verbo principale."
+      ],
+      "esempio_svolto": [
+        "Collocare nel tempo il participio in «Hostes fugientes Romani viderunt»",
+        "<b>Fugientes</b>: participio presente, contemporaneo a «viderunt».",
+        "I nemici fuggivano mentre i Romani li vedevano.",
+        "«I Romani videro i nemici che fuggivano»."
+      ],
+      "prova": {
+        "domanda": "«Milites currentes clamabant» significa:",
+        "opzioni": [
+          "I soldati gridavano prima di correre",
+          "I soldati gridano dopo aver corso",
+          "I soldati gridavano mentre correvano",
+          "I soldati gridarono dopo aver corso"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "currentes è participio presente: contemporaneo a clamabant."
+      },
+      "perche": "Questa è la «regola d'oro» dei participi: il tempo è relativo. Se il verbo principale è al passato, il presente del participio non diventa presente: diventa contemporaneità nel passato.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale forma è un participio presente?",
+      "opzioni": [
+        "rectus",
+        "recturus",
+        "regens",
+        "regit"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "regens",
+      "spiegazione": "regens è il participio presente di rego. rectus è perfetto; recturus è futuro."
+    },
+    {
+      "domanda": "Qual è il participio perfetto di «capio, cepi, captum»?",
+      "opzioni": [
+        "capturus",
+        "cepisse",
+        "capiens",
+        "captus"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "captus",
+      "spiegazione": "La quarta voce è captum: participio captus, -a, -um."
+    },
+    {
+      "domanda": "«Puellae cantantes ambulabant» significa:",
+      "opzioni": [
+        "Le ragazze camminavano cantando",
+        "Le ragazze, dopo aver cantato, camminarono",
+        "Le ragazze canteranno camminando",
+        "Le ragazze camminarono prima di cantare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Le ragazze camminavano cantando",
+      "spiegazione": "cantantes è presente: contemporaneità."
+    },
+    {
+      "domanda": "Come si traduce «Caesar venturus est»?",
+      "opzioni": [
+        "Cesare veniva",
+        "Cesare è venuto",
+        "Cesare è stato visto",
+        "Cesare sta per venire"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cesare sta per venire",
+      "spiegazione": "venturus è participio futuro di venio: -urus est = «sta per»."
+    },
+    {
+      "domanda": "Quale participio ha valore passivo?",
+      "opzioni": [
+        "amans",
+        "amaturus",
+        "amantes",
+        "amatus"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "amatus",
+      "spiegazione": "Il participio perfetto è passivo («amato»); presente e futuro sono attivi."
+    },
+    {
+      "domanda": "Quanti di questi sono participi futuri: moniturus, regens, auditurus, captus, venturus, rectus?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Cerca la terminazione -urus.",
+      "spiegazione": "moniturus, auditurus, venturus (3)."
+    },
+    {
+      "domanda": "Qual è, di solito, l'ablativo singolare del participio presente «amans»?",
+      "opzioni": [
+        "amantes",
+        "amanti",
+        "amante",
+        "amantibus"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "amante",
+      "spiegazione": "Come participio l'ablativo singolare è in -e: amante. Come aggettivo puro può avere -i, ma non è il caso del participio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-09-a",
+      "type": "completa",
+      "lez": "Z2la09",
+      "liv": "base",
+      "titolo": "I tre participi",
+      "q": "Completa con il participio richiesto.",
+      "righe": [
+        "Participio presente di «moneo»: {{t:monens}}",
+        "Participio perfetto di «capio»: {{t:captus}}",
+        "Participio futuro di «audio»: {{t:auditurus}}",
+        "Participio futuro di «sum»: {{t:futurus}}",
+        "Il participio perfetto ha valore {{s:attivo|*passivo}}."
+      ]
+    },
+    {
+      "id": "esz2la-09-b",
+      "type": "completa",
+      "lez": "Z2la09",
+      "liv": "medio",
+      "titolo": "Participi in frase",
+      "q": "Analizza e traduci.",
+      "righe": [
+        "<b>Puer currens cecidit.</b> «currens» è un participio {{s:*presente|perfetto|futuro}}.",
+        "Traduci: {{r:Il ragazzo, correndo, cadde|Il ragazzo cadde correndo|Il ragazzo cadde mentre correva|Il ragazzo, mentre correva, cadde}}",
+        "<b>Caesar urbem oppugnaturus est.</b>",
+        "Traduci: {{r:Cesare sta per assalire la città|Cesare sta per attaccare la città|Cesare è sul punto di assalire la città}}"
+      ]
+    },
+    {
+      "id": "esz2la-09-c",
+      "type": "ordina",
+      "lez": "Z2la09",
+      "liv": "verifica",
+      "titolo": "Metodo per i participi",
+      "q": "Ordina i passi per capire un participio in una frase.",
+      "items": [
+        "Individuo il participio e il nome con cui concorda",
+        "Leggo il tipo: presente, perfetto o futuro",
+        "Deduco il rapporto di tempo con il verbo principale",
+        "Trasformo il participio in una subordinata italiana",
+        "Controllo che il senso sia coerente"
+      ],
+      "nota": "Il tempo del participio è relativo al verbo principale."
+    }
+  ]
+}

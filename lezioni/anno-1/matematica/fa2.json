@@ -1,0 +1,159 @@
+{
+  "id": "fa2",
+  "titolo": "Operazioni con le frazioni algebriche",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Sommare frazioni con le lettere è come sommare frazioni con i numeri: serve il denominatore comune. Se scomponi bene i denominatori, trovare il minimo comune multiplo è immediato.",
+    "goals": [
+      "Moltiplicare e dividere frazioni algebriche",
+      "Sommare con il denominatore comune",
+      "Scomporre prima di operare"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Prodotto</b>: numeratore per numeratore e denominatore per denominatore, dopo aver scomposto e semplificato. <b>Quoziente</b>: si moltiplica per la frazione <b>reciproca</b>.",
+      "spiegazioni_alternative": [
+        "Per moltiplicare le frazioni scomponi tutto, semplifica in croce e moltiplica ciò che resta. Per dividere, capovolgi la seconda frazione e moltiplica; ricorda di aggiungere come condizione che anche quella frazione non sia zero."
+      ],
+      "esempio_svolto": [
+        "(x² − 4)/(x + 3) · (x + 3)/(x − 2)",
+        "Scompongo: (x − 2)(x + 2)/(x + 3) · (x + 3)/(x − 2).",
+        "Cancello (x + 3) e (x − 2): <b>x + 2</b>.",
+        "C.E.: x ≠ −3, x ≠ 2."
+      ],
+      "prova": {
+        "domanda": "(a/b) ÷ (c/d) = ?",
+        "opzioni": [
+          "a·d/(b·c)",
+          "a·c/(b·d)",
+          "a·b/(c·d)",
+          "b·c/(a·d)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Moltiplico per il reciproco."
+      },
+      "perche": "Funziona come per i numeri. Scomporre prima evita di moltiplicare polinomi grandi per poi doverli scomporre."
+    },
+    {
+      "testo": "<b>Somma e sottrazione</b>: scomponi i denominatori, trova il <b>mcm</b>, trasforma ogni frazione, somma i numeratori, semplifica. Attenzione ai segni quando c'è una sottrazione.",
+      "spiegazioni_alternative": [
+        "Per sommare servono denominatori uguali. Scomponili, trova il mcm, trasforma ogni frazione (moltiplica sopra e sotto per ciò che manca), poi somma i numeratori e semplifica se possibile."
+      ],
+      "esempio_svolto": [
+        "1/(x − 1) + 1/(x + 1)",
+        "mcm: (x − 1)(x + 1).",
+        "(x + 1)/(…) + (x − 1)/(…) = 2x / (x² − 1).",
+        "<b>2x/(x² − 1)</b>, con C.E. x ≠ ±1."
+      ],
+      "prova": {
+        "domanda": "1/x + 1/y = ?",
+        "opzioni": [
+          "(x + y)/(xy)",
+          "2/(x + y)",
+          "1/(xy)",
+          "(x + y)/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Denominatore comune xy."
+      },
+      "perche": "È lo stesso schema con i numeri: 1/2 + 1/3 = 3/6 + 2/6. Qui i \"numeri\" sono polinomi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nelle sottrazioni cambia il segno di <b>tutto</b> il numeratore della seconda frazione. Se i denominatori sono opposti (x − 2 e 2 − x) scrivi 2 − x = −(x − 2) per averli uguali.",
+      "spiegazioni_alternative": [
+        "Un segno meno davanti a una frazione cambia il segno di tutto il numeratore, non solo del primo termine. E x − 2 = −(2 − x): se compaiono denominatori opposti, riportali uguali scambiando il segno."
+      ],
+      "esempio_svolto": [
+        "3/(x − 2) − 1/(2 − x)",
+        "Riscrivo il secondo: −1/(2 − x) = +1/(x − 2).",
+        "Somma: 3/(x − 2) + 1/(x − 2) = <b>4/(x − 2)</b>."
+      ],
+      "prova": {
+        "domanda": "1/(x − 5) + 1/(5 − x) = ?",
+        "opzioni": [
+          "0",
+          "2/(x − 5)",
+          "1",
+          "2/(5 − x)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I due termini sono opposti."
+      },
+      "perche": "Cambiare il segno al denominatore equivale a cambiarlo anche alla frazione intera: 1/(2 − x) = −1/(x − 2)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(2/x) · (x/6) = ?",
+      "opzioni": [
+        "1/3",
+        "1/6",
+        "2/6x",
+        "x/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/3",
+      "spiegazione": "Cancello x: 2/6."
+    },
+    {
+      "domanda": "(x/3) ÷ (x/6) = ?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "x/3 · 6/x.",
+      "spiegazione": "6/3 = 2."
+    },
+    {
+      "domanda": "1/x + 2/x = ?",
+      "opzioni": [
+        "3/x",
+        "3/2x",
+        "2/x²",
+        "3/x²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3/x",
+      "spiegazione": "Stesso denominatore: sommo i numeratori."
+    },
+    {
+      "domanda": "1/(x − 1) − 1/(x + 1) = ?",
+      "opzioni": [
+        "2/(x² − 1)",
+        "0",
+        "2x/(x² − 1)",
+        "−2/(x² − 1)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2/(x² − 1)",
+      "spiegazione": "(x + 1 − x + 1)/(x² − 1)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-fa2-a",
+      "type": "espressione",
+      "lez": "fa2",
+      "liv": "medio",
+      "titolo": "Somma di frazioni algebriche",
+      "q": "Riduci a una sola frazione ai minimi termini.",
+      "start": "1/(x-1)+1/(x+1)",
+      "forma": "minimi",
+      "hint": [
+        "Il denominatore comune è (x−1)(x+1)."
+      ],
+      "svolto": [
+        {
+          "e": "((x+1)+(x-1))/((x-1)(x+1))",
+          "c": "denominatore comune e somma dei numeratori"
+        },
+        {
+          "e": "2x/(x^2-1)",
+          "c": "riduco il numeratore"
+        }
+      ],
+      "min": 1
+    }
+  ]
+}

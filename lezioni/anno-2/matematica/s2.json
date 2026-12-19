@@ -1,0 +1,132 @@
+{
+  "id": "s2",
+  "titolo": "Triangoli simili",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un albero e la sua ombra, un bastone e la sua ombra: se il Sole è lo stesso, i due triangoli hanno la stessa forma. Così Talete misurò l'altezza della piramide. Qui impari cosa vuol dire \"stessa forma\" in modo preciso.",
+    "goals": [
+      "Dire quando due triangoli sono simili",
+      "Usare il fattore di scala k",
+      "Sapere come cambiano perimetri e aree"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due figure sono <b>simili</b> se hanno la stessa forma: gli angoli corrispondenti sono uguali e i lati corrispondenti sono in proporzione. Il rapporto costante tra i lati è il <b>fattore di scala k</b>. Muovi il cursore.",
+      "spiegazioni_alternative": [
+        "Come uno zoom: il disegno è uguale ma più grande o più piccolo. k > 1 ingrandisce, k < 1 rimpicciolisce."
+      ],
+      "prova": {
+        "domanda": "Due triangoli simili con k = 3. Un lato del piccolo è 4. Il lato corrispondente del grande è…",
+        "opzioni": [
+          "12",
+          "7",
+          "4/3",
+          "16"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 · 3 = 12."
+      },
+      "perche": "Ingrandire una figura con una fotocopiatrice non cambia gli angoli, ma moltiplica tutte le lunghezze per lo stesso numero k. È la definizione di similitudine.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Criteri di similitudine</b> per i triangoli: basta che valga uno solo. 1) Due angoli uguali. 2) Tre lati in proporzione. 3) Un angolo uguale compreso tra due lati in proporzione.",
+      "approfondimento": "I triangoli rettangoli hanno già un angolo uguale (90°): per essere simili basta un altro angolo uguale. Per questo tutti i triangoli rettangoli con lo stesso angolo α sono simili: è il fondamento della trigonometria.",
+      "spiegazioni_alternative": [
+        "Se riesci a dimostrare che hanno gli stessi due angoli, hai finito: sono simili."
+      ],
+      "prova": {
+        "domanda": "Due triangoli hanno due angoli uguali (50° e 60°). Sono simili?",
+        "opzioni": [
+          "Sì",
+          "No",
+          "Solo se i lati sono uguali",
+          "Non si può dire"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Anche il terzo angolo vale 70° in entrambi: stessa forma."
+      },
+      "perche": "Il primo criterio è il più usato: se due angoli sono uguali, anche il terzo lo è (la somma è sempre 180°), quindi la forma è fissata.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se k è il fattore di scala: i <b>perimetri</b> stanno nel rapporto k, le <b>aree</b> nel rapporto <b>k²</b>. Attenzione: l'area non cresce come i lati.",
+      "approfondimento": "Per i volumi vale k³: raddoppiando tutte le dimensioni di un solido il volume diventa 8 volte più grande. È il motivo per cui un animale grande non può essere \"un topo ingrandito\": il peso cresce molto più della forza delle zampe.",
+      "spiegazioni_alternative": [
+        "Una pizza di diametro doppio ha area 4 volte più grande: costa 4 volte di più di ingredienti, non il doppio."
+      ],
+      "esempio_svolto": [
+        "Due triangoli simili con k = 3. L'area del piccolo è 5",
+        "Le aree stanno nel rapporto k² = 3² = <b>9</b>.",
+        "Area del grande = 5 · 9 = <b>45</b>."
+      ],
+      "prova": {
+        "domanda": "k = 2. Se il perimetro del piccolo è 10, quello del grande è…",
+        "opzioni": [
+          "20",
+          "40",
+          "100",
+          "12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I perimetri stanno nel rapporto k = 2."
+      },
+      "perche": "L'area è lunghezza × lunghezza. Se ogni lunghezza diventa k volte più grande, l'area diventa k · k = k² volte. Raddoppi i lati (k = 2): l'area quadruplica.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Due triangoli simili con k = 3: un lato del piccolo è 4. Il corrispondente del grande è…",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "4 · 3.",
+      "spiegazione": "12."
+    },
+    {
+      "domanda": "Per due triangoli basta, per essere simili, che abbiano…",
+      "opzioni": [
+        "due angoli uguali",
+        "un lato uguale",
+        "la stessa area",
+        "lo stesso perimetro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "due angoli uguali",
+      "spiegazione": "Il terzo angolo viene da solo."
+    },
+    {
+      "domanda": "Con k = 3, le aree stanno nel rapporto…",
+      "opzioni": [
+        "3",
+        "6",
+        "9",
+        "27"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "9",
+      "spiegazione": "k² = 9."
+    },
+    {
+      "domanda": "k = 2. L'area del piccolo è 7. Quella del grande è…",
+      "risposta_numerica": 28,
+      "tolleranza": 0.01,
+      "suggerimento": "7 · 4.",
+      "spiegazione": "28."
+    },
+    {
+      "domanda": "Raddoppiando tutte le dimensioni di un solido, il volume diventa…",
+      "opzioni": [
+        "2 volte",
+        "4 volte",
+        "8 volte",
+        "6 volte"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "8 volte",
+      "spiegazione": "k³ = 8."
+    }
+  ]
+}

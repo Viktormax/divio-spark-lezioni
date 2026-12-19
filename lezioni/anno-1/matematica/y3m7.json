@@ -1,0 +1,237 @@
+{
+  "id": "y3m7",
+  "titolo": "Python: scelte e cicli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un programma che esegue sempre le stesse righe nello stesso ordine non è molto utile. Il computer diventa potente quando sa scegliere (if) e ripetere (while, for). Con queste due strutture, vedute nei diagrammi di flusso, si scrive quasi ogni algoritmo.",
+    "goals": [
+      "Scrivere condizioni con if/elif/else e operatori logici",
+      "Usare while e for/range e prevedere quante volte girano",
+      "Usare break e continue",
+      "Scrivere programmi con cicli annidati e con valore sentinella"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>if / elif / else</b>. Dopo <code>if</code> scrivi una condizione e i due punti; le righe da eseguire vanno <b>rientrate</b> (4 spazi): in Python il rientro fa parte della sintassi. Le condizioni usano <code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code> e si combinano con <b>and</b>, <b>or</b>, <b>not</b>. Attenzione: <code>=</code> assegna, <code>==</code> confronta. Con <b>elif</b> si concatenano più casi: viene eseguito il primo ramo vero e gli altri sono saltati.",
+      "spiegazioni_alternative": [
+        "Il diagramma di flusso: il rombo diventa un \"if\", le due uscite sì/no diventano il blocco sotto if e il blocco sotto else."
+      ],
+      "esempio_svolto": [
+        "Traccia il programma con input 9. Poi disegna lo stesso controllo su tre lati: esiste un triangolo di lati 3, 4, 8?",
+        "Con n = 9: 9 % 2 = 1, quindi il primo if è falso → ramo else: stampa \"dispari\".",
+        "Secondo if: n &gt; 0 e 9 % 3 == 0 sono entrambe vere → stampa \"positivo e multiplo di 3\".",
+        "Triangolo 3, 4, 8: 3 + 4 = 7 non è maggiore di 8: la condizione non è vera → <b>lati impossibili</b> (disuguaglianza triangolare)."
+      ],
+      "prova": {
+        "domanda": "Per verificare che n sia pari si scrive…",
+        "opzioni": [
+          "if n / 2 = 0:",
+          "if n // 2 == 0:",
+          "if n % 2 == 0:",
+          "if n % 2 = 0:"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il resto della divisione per 2 deve essere 0, e il confronto si scrive con ==."
+      },
+      "perche": "L'indentazione mostra che cosa dipende dalla condizione: tutte le righe rientrate allo stesso livello formano un blocco. Dimenticare un rientro cambia il significato del programma, non solo il suo aspetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>while</b> ripete un blocco <b>finché la condizione è vera</b>. La condizione si controlla prima di ogni giro. Dentro il ciclo almeno una variabile deve cambiare, altrimenti il ciclo non finisce mai. Schema: inizializzazione, condizione, corpo con aggiornamento. Esempio: somma di 1, 2, …, n; oppure \"quante volte devo dimezzare 100 (divisione intera) per arrivare a 0?\": 100 → 50 → 25 → 12 → 6 → 3 → 1 → 0, cioè 7 volte.",
+      "spiegazioni_alternative": [
+        "Prova nel simulatore il programma \"Ciclo infinito\": la riga i = i + 1 manca e il simulatore si ferma da solo."
+      ],
+      "esempio_svolto": [
+        "Che cosa stampa il programma \"Dimezzamenti\"?",
+        "Inizio: n = 100, giri = 0. Condizione n ≥ 1 vera.",
+        "Ogni giro: n = n // 2 (100, 50, 25, 12, 6, 3, 1, 0) e giri aumenta di 1.",
+        "Dopo il settimo giro n = 0: la condizione n ≥ 1 è falsa e il ciclo termina. Stampa <b>7</b>.",
+        "In generale il numero di giri è il numero di cifre binarie di n: 100 in binario è 1100100, 7 cifre."
+      ],
+      "prova": {
+        "domanda": "Quante volte viene eseguito il corpo di <code>i = 1; while i &lt;= 4: i = i + 2</code>?",
+        "opzioni": [
+          "1",
+          "3",
+          "4",
+          "2"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "i vale 1, poi 3 (entrambi ≤ 4), poi 5: il corpo gira due volte."
+      },
+      "perche": "Un ciclo infinito è l'errore classico: se dimentichi <code>i = i + 1</code> la condizione resta vera per sempre. Per questo, prima di eseguire, si controlla che il ciclo si avvicini alla condizione di uscita. Nel simulatore c'è un limite al numero di passi per non bloccare il browser.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>for</b> con <b>range</b> ripete un numero noto di volte. <code>range(n)</code> dà 0, 1, …, n − 1; <code>range(a, b)</code> dà a, a+1, …, b − 1 (b escluso); <code>range(a, b, passo)</code> salta di passo in passo. Esempio: la somma dei multipli di 3 tra 1 e 10 è 3 + 6 + 9 = 18. Un tipico errore \"per uno\" (off-by-one): <code>range(1, 5)</code> si ferma a 4; per arrivare a 5 serve <code>range(1, 6)</code>.",
+      "spiegazioni_alternative": [
+        "Per contare i valori di range(2, 20, 5): 2, 7, 12, 17 — il successivo sarebbe 22, già oltre 20. Quattro valori, somma 38."
+      ],
+      "esempio_svolto": [
+        "Somma dei numeri di range(2, 20, 5) e numero di giri di range(3, 8).",
+        "range(2, 20, 5) = 2, 7, 12, 17 (il prossimo, 22, supera il limite). Somma 2 + 7 + 12 + 17 = <b>38</b>.",
+        "range(3, 8) = 3, 4, 5, 6, 7: <b>5 giri</b> (8 − 3).",
+        "Con \"if i % 3 == 0\" dentro un for da 1 a 10 si sommano solo i multipli di 3: 18."
+      ],
+      "prova": {
+        "domanda": "<code>range(2, 9)</code> contiene…",
+        "opzioni": [
+          "2, 3, 4, 5, 6, 7, 8",
+          "2, 3, 4, 5, 6, 7, 8, 9",
+          "3, 4, 5, 6, 7, 8",
+          "0, 1, 2, 3, 4, 5, 6, 7, 8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il primo estremo è incluso, l'ultimo escluso: da 2 a 8."
+      },
+      "perche": "L'estremo finale escluso ha un motivo: <code>range(a, b)</code> ha esattamente b − a elementi e <code>range(a, b)</code> seguito da <code>range(b, c)</code> copre senza sovrapposizioni. Quando conti i giri, usa la differenza: <code>range(3, 8)</code> gira 5 volte.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>break</b> interrompe subito il ciclo; <b>continue</b> salta al giro successivo. Servono, per esempio, nel <b>test di primalità</b>: n è primo se non ha divisori d con 2 ≤ d ≤ √n. Si prova ogni d finché d·d ≤ n; appena ne trovi uno che divide n, il numero non è primo e si esce con break. Per n = 29: provi 2, 3, 4, 5 (5·5 = 25 ≤ 29), poi 6·6 = 36 &gt; 29: nessun divisore, 29 è primo.",
+      "spiegazioni_alternative": [
+        "Nel simulatore cambia n in 91: scoprirai che 91 = 7 · 13 non è primo (spesso lo si crede tale)."
+      ],
+      "esempio_svolto": [
+        "Traccia il programma con n = 29, poi stima quanti test fa per n = 1 000 003 se è primo.",
+        "d = 2, 3, 4, 5 non dividono 29; d = 6: 36 &gt; 29, il ciclo finisce con primo = True.",
+        "Prove fatte: 4 (d da 2 a 5).",
+        "Per n = 1 000 003: servono d fino a √1 000 003 ≈ 1000, quindi circa <b>1000</b> prove invece di un milione."
+      ],
+      "prova": {
+        "domanda": "Perché basta provare i divisori fino a √n?",
+        "opzioni": [
+          "Perché √n è sempre un divisore",
+          "I divisori vengono a coppie (d, n/d), e uno dei due è ≤ √n",
+          "Perché i divisori sono tutti pari",
+          "Perché oltre √n i numeri non dividono più nulla"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Se d > √n divide n, allora n/d < √n lo divide ed era già stato provato."
+      },
+      "perche": "Basta arrivare a √n perché i divisori vengono a coppie: se d divide n, anche n/d lo divide, e uno dei due è minore o uguale a √n. Così per n = 10⁶ non si fanno 10⁶ prove ma solo 1000. È un primo esempio di <b>efficienza</b> di un algoritmo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Cicli annidati</b>: un ciclo dentro un altro. Il corpo interno viene eseguito (giri esterni) × (giri interni) volte. Esempio: <code>for i in range(1, 4): for j in range(1, 4): print(i * j, end=\" \")</code> scrive la tabellina fino a 3, riga per riga. Se i giri interni dipendono da i (come in <code>range(i, 4)</code>) il conto è una somma: per i = 0, 1, 2, 3 il ciclo interno gira 4 + 3 + 2 + 1 = 10 volte. Con <b>end=\" \"</b> la print non va a capo.",
+      "spiegazioni_alternative": [
+        "Per contare i giri del ciclo interno scrivi la tabella: ogni riga è un valore di i, e per ogni riga conti quanti j."
+      ],
+      "esempio_svolto": [
+        "Conta quante volte viene eseguito <code>c += 1</code> in: for i in range(4): for j in range(i, 4): c += 1.",
+        "i = 0: j = 0, 1, 2, 3 → 4 volte.",
+        "i = 1: j = 1, 2, 3 → 3. i = 2: 2. i = 3: 1.",
+        "Totale 4 + 3 + 2 + 1 = <b>10</b>."
+      ],
+      "prova": {
+        "domanda": "Quante volte viene eseguito il corpo di <code>for i in range(3): for j in range(5): ...</code>?",
+        "opzioni": [
+          "8",
+          "5",
+          "15",
+          "3"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "3 giri esterni × 5 giri interni = 15."
+      },
+      "perche": "Contare quante volte gira il corpo è il modo di stimare quanto è \"pesante\" un programma. 4 × 4 = 16 giri sarebbero quelli con range(4) all'interno; con range(i, 4) sono 10, la metà circa più la diagonale: il numero triangolare 4·5/2."
+    },
+    {
+      "testo": "<b>Valore sentinella</b>: un ciclo while legge dati finché non arriva un valore speciale che significa \"fine\". Esempio: i voti si inseriscono uno dopo l'altro e 0 chiude l'elenco. Struttura: leggi il primo valore <b>prima</b> del ciclo, poi nel ciclo elabora e leggi il successivo. Si calcola la media con somma e contatore. Attenzione al caso limite: se il primo valore è già 0, il contatore è 0 e <b>si divide per zero</b>.",
+      "spiegazioni_alternative": [
+        "Nel simulatore prova a dare solo \"0\" come dato in ingresso: otterrai un ZeroDivisionError e potrai vedere dove si ferma."
+      ],
+      "esempio_svolto": [
+        "Con i voti 6, 8, 7 e 0 finale, che cosa stampa il programma?",
+        "x = 6 (≠ 0): somma = 6, conta = 1, legge 8.",
+        "x = 8: somma = 14, conta = 2, legge 7. x = 7: somma = 21, conta = 3, legge 0.",
+        "x = 0: il ciclo finisce. media = 21 / 3 = <b>7.0</b>."
+      ],
+      "prova": {
+        "domanda": "Con la sentinella 0, se l'utente scrive subito 0 il programma della media…",
+        "opzioni": [
+          "stampa media: 0.0",
+          "stampa media: 1.0",
+          "non esegue nessuna riga",
+          "dà ZeroDivisionError"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "conta resta 0 e somma / conta divide per zero."
+      },
+      "perche": "Il caso limite si controlla con un if: <code>if conta == 0: print(\"nessun voto\")</code>. Saper prevedere i casi limite (lista vuota, valore zero, un solo elemento) è ciò che distingue un programma robusto da uno che funziona \"per caso\".",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa stampa?<br><code>s = 0<br>for i in range(1, 8):<br>&nbsp;&nbsp;&nbsp;&nbsp;if i % 3 == 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;continue<br>&nbsp;&nbsp;&nbsp;&nbsp;s += i<br>print(s)</code>",
+      "risposta_numerica": 19,
+      "tolleranza": 0.01,
+      "suggerimento": "continue salta il resto del giro: quali i vengono saltati?",
+      "spiegazione": "Si sommano 1, 2, 4, 5, 7 (esclusi 3 e 6): 19."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>n = 100<br>giri = 0<br>while n &gt;= 1:<br>&nbsp;&nbsp;&nbsp;&nbsp;n = n // 2<br>&nbsp;&nbsp;&nbsp;&nbsp;giri += 1<br>print(giri)</code>",
+      "risposta_numerica": 7,
+      "tolleranza": 0.01,
+      "suggerimento": "Conta i giri: n vale 100, 50, 25, 12, 6, 3, 1 prima di diventare 0.",
+      "spiegazione": "Il corpo gira 7 volte."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>c = 0<br>for i in range(4):<br>&nbsp;&nbsp;&nbsp;&nbsp;for j in range(i, 4):<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c += 1<br>print(c)</code>",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "Per i = 0, 1, 2, 3 il ciclo interno gira 4, 3, 2, 1 volte.",
+      "spiegazione": "4 + 3 + 2 + 1 = 10."
+    },
+    {
+      "domanda": "Quanto stampa questo programma (conta i numeri primi tra 2 e 29)?<br><code>c = 0<br>for n in range(2, 30):<br>&nbsp;&nbsp;&nbsp;&nbsp;primo = True<br>&nbsp;&nbsp;&nbsp;&nbsp;d = 2<br>&nbsp;&nbsp;&nbsp;&nbsp;while d * d &lt;= n:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if n % d == 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;primo = False<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d += 1<br>&nbsp;&nbsp;&nbsp;&nbsp;if primo:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c += 1<br>print(c)</code>",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "I primi sono 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",
+      "spiegazione": "Dieci numeri primi."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>s = 0<br>for i in range(2, 20, 5):<br>&nbsp;&nbsp;&nbsp;&nbsp;s += i<br>print(s)</code>",
+      "risposta_numerica": 38,
+      "tolleranza": 0.01,
+      "suggerimento": "range(2, 20, 5) = 2, 7, 12, 17.",
+      "spiegazione": "2 + 7 + 12 + 17 = 38."
+    },
+    {
+      "domanda": "Passi del programma (sequenza di Collatz) partendo da n = 6:<br><code>n = 6<br>passi = 0<br>while n != 1:<br>&nbsp;&nbsp;&nbsp;&nbsp;if n % 2 == 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n = n // 2<br>&nbsp;&nbsp;&nbsp;&nbsp;else:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n = 3 * n + 1<br>&nbsp;&nbsp;&nbsp;&nbsp;passi += 1<br>print(passi)</code>",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1: conta le frecce.",
+      "spiegazione": "Otto trasformazioni per arrivare a 1."
+    },
+    {
+      "domanda": "Che cosa stampa (somma delle cifre di 98765)?<br><code>n = 98765<br>s = 0<br>while n &gt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;s += n % 10<br>&nbsp;&nbsp;&nbsp;&nbsp;n = n // 10<br>print(s)</code>",
+      "risposta_numerica": 35,
+      "tolleranza": 0.01,
+      "suggerimento": "n % 10 dà l'ultima cifra, n // 10 la elimina.",
+      "spiegazione": "5 + 6 + 7 + 8 + 9 = 35."
+    },
+    {
+      "domanda": "Che cosa stampa?<br><code>p = 1<br>for i in range(1, 10, 2):<br>&nbsp;&nbsp;&nbsp;&nbsp;p *= i<br>print(p)</code>",
+      "risposta_numerica": 945,
+      "tolleranza": 0.01,
+      "suggerimento": "range(1, 10, 2) = 1, 3, 5, 7, 9: moltiplica.",
+      "spiegazione": "1 · 3 · 5 · 7 · 9 = 945."
+    },
+    {
+      "domanda": "Il ciclo <code>i = 1; while i &lt;= 5: print(i)</code> non termina perché…",
+      "opzioni": [
+        "i non viene mai modificato nel corpo",
+        "la condizione è scritta male",
+        "print non funziona nei cicli",
+        "i parte da 1 e non da 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i non viene mai modificato nel corpo",
+      "spiegazione": "La condizione i ≤ 5 resta sempre vera: manca <code>i = i + 1</code>."
+    }
+  ]
+}

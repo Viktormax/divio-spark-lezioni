@@ -1,0 +1,466 @@
+{
+  "id": "Z4fi06",
+  "titolo": "Galileo: il libro della natura e il metodo",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Il 7 gennaio 1610 Galileo punta il cannocchiale su Giove e vede tre puntini luminosi in fila. Le sere dopo sono quattro e cambiano posto. Se fossero stelle fisse non si muoverebbero. Che cosa sta guardando?",
+    "goals": [
+      "Spiegare sensate esperienze e necessarie dimostrazioni",
+      "Descrivere il cannocchiale e il Sidereus Nuncius (1610)",
+      "Distinguere qualità oggettive e soggettive (Saggiatore)",
+      "Applicare piano inclinato e caduta dei gravi",
+      "Ricostruire il caso Galileo (1616, 1633) senza leggende"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Quei puntini sono quattro satelliti che girano intorno a Giove (oggi Io, Europa, Ganimede e Callisto). Galileo li chiama «astri medicei», in onore dei Medici. Prima del cannocchiale nessuno aveva visto nulla di simile. La scoperta pesa: esistono centri di rotazione diversi dalla Terra.",
+      "prova": {
+        "domanda": "Perché le lune di Giove contano contro il modello tolemaico?",
+        "opzioni": [
+          "Provano che Giove è più grande del Sole stesso",
+          "Provano che la Terra ruota su se stessa ogni giorno",
+          "Mostrano che la Luna non esiste come corpo celeste",
+          "Mostrano che non tutti i corpi girano intorno alla Terra"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Ci sono moti centrati su un altro pianeta."
+      },
+      "perche": "Per il modello tolemaico tutto gira intorno alla Terra. Le lune di Giove mostrano che non è così per tutti i corpi."
+    },
+    {
+      "testo": "Il cannocchiale non lo inventa Galileo: nasce nei Paesi Bassi nel 1608. Nel 1609 lui ne costruisce uno migliore e lo punta al cielo. Nel marzo 1610 pubblica a Venezia il <i>Sidereus Nuncius</i> («Avviso sidereo»): la Luna ha monti e crateri, la Via Lattea è fatta di stelle, Giove ha quattro satelliti. Più tardi osserva anche le fasi di Venere.",
+      "esempio_svolto": [
+        "Che cosa cambia con la Luna",
+        "Per Aristotele i cieli sono perfetti e la Luna è una sfera liscia.",
+        "Galileo vede ombre che si allungano al variare della luce solare.",
+        "Le ombre indicano rilievi, come montagne sulla Terra.",
+        "La Luna è un corpo simile alla Terra, non una sfera perfetta."
+      ],
+      "prova": {
+        "domanda": "Quale scoperta contraddice l'idea di cieli perfetti e immutabili?",
+        "opzioni": [
+          "I monti e i crateri della Luna",
+          "Il Sole al centro del sistema",
+          "Le tre leggi del moto dei pianeti",
+          "La parallasse delle stelle fisse"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una Luna con montagne non è una sfera perfetta."
+      },
+      "perche": "Le osservazioni colpiscono l'idea di un cielo perfetto e diverso dalla Terra."
+    },
+    {
+      "testo": "Per Galileo la conoscenza della natura ha due gambe. Le <b>sensate esperienze</b>: osservazioni ed esperimenti. Le <b>necessarie dimostrazioni</b>: ragionamenti matematici. Da sole non bastano: i sensi ingannano e la matematica da sola non dice come è fatto il mondo. Insieme permettono di scoprire leggi.",
+      "esempio_svolto": [
+        "Il metodo in quattro passi",
+        "Osservo: i corpi in caduta vanno sempre più veloci.",
+        "Formulo un'ipotesi matematica: lo spazio cresce con il quadrato del tempo.",
+        "Progetto un esperimento: una sfera su un piano inclinato rallenta la caduta e la rende misurabile.",
+        "Confronto misure e ipotesi: se coincidono, la legge regge."
+      ],
+      "prova": {
+        "domanda": "Quale è un esempio di «necessaria dimostrazione»?",
+        "opzioni": [
+          "Una citazione di Aristotele sul moto dei corpi",
+          "La misura della lunghezza del piano e dell'altezza",
+          "Un calcolo che mostra che lo spazio è proporzionale a t²",
+          "La descrizione di ciò che si vede nel cielo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Una dimostrazione è un ragionamento matematico."
+      },
+      "perche": "Il piano inclinato «diluisce» la gravità: con angolo piccolo l'accelerazione è piccola e si misura con strumenti semplici.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <i>Saggiatore</i> (1623) Galileo risponde a un gesuita su una cometa e, nella polemica, scrive una delle frasi più citate della scienza. Leggi l'estratto (italiano antico, ortografia modernizzata, con tagli).",
+      "approfondimento": "I nomi «qualità primarie» e «qualità secondarie» sono di Locke (1690). Galileo non li usa, ma l'idea è la stessa.",
+      "esempio_svolto": [
+        "Le qualità di una mela",
+        "Forma, grandezza, numero e moto stanno nella mela: si misurano e non dipendono da chi guarda.",
+        "Sapore, colore e odore nascono nell'incontro fra la mela e i sensi.",
+        "Per Galileo, tolti gli esseri che sentono, restano forma e moto; sapori e odori sono «nomi».",
+        "Perciò la scienza si concentra su ciò che si misura."
+      ],
+      "prova": {
+        "domanda": "Quale è una qualità oggettiva, cioè misurabile, secondo Galileo?",
+        "opzioni": [
+          "Il sapore di un frutto",
+          "L'odore di un fiore",
+          "La lunghezza di un tavolo",
+          "Il suono di una campana"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Grandezza e figura sono oggettive; sapori, odori e suoni dipendono da chi sente."
+      },
+      "perche": "La natura si coglie con la matematica; ciò che dipende dai sensi è soggettivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Aristotele diceva che i corpi più pesanti cadono più in fretta. Galileo lo mette in dubbio con ragionamenti ed esperimenti. Su un piano inclinato la caduta è rallentata e si può misurare: lo spazio percorso cresce con il quadrato del tempo (s = ½·g·t², con g ≈ 9,8 m/s²). Senza aria tutti i corpi cadono con la stessa accelerazione. Un proiettile segue una parabola: moto orizzontale uniforme più caduta accelerata, indipendenti.",
+      "esempio_svolto": [
+        "Caduta libera di 4 secondi (g = 9,8 m/s²)",
+        "s(4) = ½·9,8·4² = 78,4 m.",
+        "s(3) = ½·9,8·3² = 44,1 m.",
+        "Nel quarto secondo: 78,4 − 44,1 = 34,3 m.",
+        "Nel primo secondo solo 4,9 m: il corpo accelera."
+      ],
+      "prova": {
+        "domanda": "Se il tempo di caduta raddoppia, lo spazio percorso diventa...",
+        "opzioni": [
+          "il doppio",
+          "quattro volte",
+          "la metà",
+          "otto volte"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "s è proporzionale a t²: 2² = 4."
+      },
+      "perche": "In secondi uguali gli spazi stanno come 1 : 3 : 5 : 7.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel 1615 Galileo scrive a Cristina di Lorena: la Bibbia insegna «come si va al cielo», non «come va il cielo» (frase del cardinale Baronio che cita). Nel 1616 la Chiesa dichiara l'eliocentrismo contrario alla Scrittura e sospende il libro di Copernico fino a correzione. Nel 1632 Galileo pubblica il <i>Dialogo sopra i due massimi sistemi</i>. Nel 1633 è processato dall'Inquisizione e il 22 giugno abiura.",
+      "prova": {
+        "domanda": "Che cosa si può dire di «Eppur si muove»?",
+        "opzioni": [
+          "La pronunciò davanti ai giudici subito dopo l'abiura del 1633",
+          "Non ci sono prove che Galileo l'abbia detta: compare cent'anni dopo",
+          "È scritta nel testo dell'abiura firmata da Galileo",
+          "La scrisse nel Sidereus Nuncius nel 1610"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È una frase probabilmente apocrifa."
+      },
+      "perche": "«Eppur si muove» compare per la prima volta in un libro del 1757, più di cent'anni dopo: probabilmente è apocrifo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un sasso cade per 3 s (g = 9,8 m/s²). Quanti metri percorre?",
+      "risposta_numerica": 44.1,
+      "tolleranza": 0.5,
+      "suggerimento": "s = ½·g·t².",
+      "spiegazione": "½·9,8·9 = 44,1 m."
+    },
+    {
+      "domanda": "Nei primi 2 secondi di caduta si percorrono 19,6 m. Quanti metri nei primi 4 secondi?",
+      "risposta_numerica": 78.4,
+      "tolleranza": 0.5,
+      "suggerimento": "Il tempo raddoppia: lo spazio quadruplica.",
+      "spiegazione": "19,6 · 4 = 78,4 m."
+    },
+    {
+      "domanda": "Chi direbbe: «Non mi interessa che cosa dice il manuale: voglio il risultato della misura»?",
+      "opzioni": [
+        "Un aristotelico che cita il maestro",
+        "Un copista",
+        "Un astrologo",
+        "Galileo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Galileo",
+      "spiegazione": "Sono le sensate esperienze."
+    },
+    {
+      "domanda": "Quale affermazione su Galileo è sbagliata?",
+      "opzioni": [
+        "Inventò il cannocchiale nel 1609",
+        "Pubblicò il Sidereus Nuncius nel 1610",
+        "Abiurò nel 1633",
+        "Scrisse il Saggiatore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Inventò il cannocchiale nel 1609",
+      "spiegazione": "Il cannocchiale nasce nei Paesi Bassi nel 1608."
+    },
+    {
+      "domanda": "Che cosa significa «lingua matematica» nel Saggiatore?",
+      "opzioni": [
+        "Che i libri di scienza sono scritti in formule oscure",
+        "Che la natura parla in latino a chi la studia",
+        "La struttura della natura si coglie con geometria e numeri",
+        "Che la matematica è soltanto un'opinione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La struttura della natura si coglie con geometria e numeri",
+      "spiegazione": "La matematica è la chiave per leggere la natura."
+    },
+    {
+      "domanda": "Quale qualità di un oggetto è soggettiva per Galileo?",
+      "opzioni": [
+        "La forma",
+        "La grandezza",
+        "Il sapore",
+        "Il numero"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il sapore",
+      "spiegazione": "Sapori, odori e colori dipendono da chi sente."
+    },
+    {
+      "domanda": "Che cosa intende Galileo, citando Baronio, con «come si va al cielo»?",
+      "opzioni": [
+        "La Bibbia insegna la via della salvezza, non l'astronomia",
+        "Si può salire al cielo con uno strumento come il cannocchiale",
+        "La Bibbia contiene le formule dell'astronomia",
+        "Il cielo non esiste secondo la Scrittura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La Bibbia insegna la via della salvezza, non l'astronomia",
+      "spiegazione": "Distingue i compiti della fede da quelli della scienza."
+    },
+    {
+      "domanda": "Quale ordine è corretto?",
+      "opzioni": [
+        "Abiura, Dialogo, Saggiatore, Sidereus Nuncius",
+        "Saggiatore, Sidereus Nuncius, abiura, Dialogo",
+        "Dialogo, abiura, Sidereus Nuncius, Saggiatore",
+        "Sidereus Nuncius, Saggiatore, Dialogo, abiura"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Sidereus Nuncius, Saggiatore, Dialogo, abiura",
+      "spiegazione": "1610, 1623, 1632, 1633."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi06-a",
+      "type": "ordina",
+      "lez": "Z4fi06",
+      "mod": "fi4sci",
+      "liv": "base",
+      "titolo": "Il metodo di Galileo",
+      "q": "Ordina le fasi del metodo galileiano.",
+      "items": [
+        "Osservo un fenomeno (per esempio una sfera che scende lungo un piano).",
+        "Formulo un’ipotesi matematica sul fenomeno.",
+        "Progetto un esperimento e misuro tempi e spazi.",
+        "Confronto le misure con ciò che l’ipotesi prevede.",
+        "Se i dati concordano, accetto la legge; altrimenti correggo l’ipotesi."
+      ],
+      "nota": "«Sensate esperienze» e «necessarie dimostrazioni» insieme."
+    },
+    {
+      "id": "esfi4-z4fi06-b",
+      "type": "completa",
+      "lez": "Z4fi06",
+      "mod": "fi4sci",
+      "liv": "base",
+      "titolo": "Che cosa è nell’oggetto, che cosa è in noi",
+      "q": "Completa il ragionamento del Saggiatore.",
+      "righe": [
+        "Figura, numero e moto sono proprietà dell’{{s:osservatore|linguaggio|*oggetto}}.",
+        "Per Galileo odori, sapori e colori esistono nel {{s:*soggetto che sente|corpo che brucia|vuoto}}.",
+        "Locke userà i nomi di qualità {{t:primarie}} e {{t:secondarie}}."
+      ],
+      "nota": "Saggiatore, 1623; i termini di Locke sono del 1690."
+    },
+    {
+      "id": "esfi4-z4fi06-c",
+      "type": "problema",
+      "lez": "Z4fi06",
+      "mod": "fi4sci",
+      "liv": "medio",
+      "titolo": "La caduta dei gravi",
+      "q": "Un sasso cade da fermo. Usa g = 9,8 m/s² e s = ½·g·t², v = g·t.",
+      "dati": [
+        "g = 9,8 m/s²"
+      ],
+      "parti": [
+        {
+          "q": "Quanti metri percorre in 5 s?",
+          "sol": {
+            "v": 122.5,
+            "u": "m",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "½·9,8·25."
+          ],
+          "errs": [
+            {
+              "v": 49,
+              "msg": "Hai dimenticato di elevare il tempo al quadrato."
+            }
+          ],
+          "svolto": [
+            "½ · 9,8 · 25 = 122,5 m."
+          ]
+        },
+        {
+          "q": "Che velocità ha dopo 3 s?",
+          "sol": {
+            "v": 29.4,
+            "u": "m/s",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "v = g·t."
+          ],
+          "svolto": [
+            "9,8 · 3 = 29,4 m/s."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se il tempo di caduta triplica, lo spazio percorso...",
+          "o": [
+            "diventa 3 volte più grande",
+            "diventa 9 volte più grande",
+            "resta uguale",
+            "diventa 6 volte più grande"
+          ],
+          "a": 1,
+          "svolto": [
+            "s ∝ t²: 3² = 9."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi06-ap",
+      "type": "aperta",
+      "lez": "Z4fi06",
+      "mod": "fi4sci",
+      "liv": "medio",
+      "titolo": "La lingua matematica",
+      "q": "Spiega che cosa intende Galileo dicendo che il libro della natura è scritto in lingua matematica.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa serve per leggere la natura?",
+        "Perché l’esperienza da sola non basta?"
+      ],
+      "modello": "Galileo sostiene che la natura si capisce solo se si conosce il linguaggio in cui è scritta, cioè la matematica, fatta di figure geometriche e di rapporti numerici. Per questo non basta osservare: bisogna misurare e formulare ipotesi che si possano calcolare. Poi l’ipotesi si controlla con l’esperimento. Così la conoscenza della natura diventa più precisa dei discorsi qualitativi di Aristotele, perché ogni affermazione può essere verificata con numeri e misure. La scienza nasce dall’unione di esperienza e dimostrazione.",
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene l’autore",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Assente",
+            "Parziale",
+            "Chiara"
+          ],
+          "desc": "Le idee principali ci sono, anche con parole tue."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Assente",
+            "Elenca soltanto",
+            "Collega le ragioni"
+          ],
+          "desc": "Valuta tu: non basta dire che cosa, devi dire perché."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copia dal testo",
+            "Mista",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi tue, maiuscole e punteggiatura a posto."
+        }
+      ],
+      "concetti": [
+        {
+          "k": "mat",
+          "nome": "La natura è scritta in matematica",
+          "sin": [
+            "matematic",
+            "geometri",
+            "numeri",
+            "numerico"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mis",
+          "nome": "Misurare e calcolare",
+          "sin": [
+            "misur",
+            "calcol",
+            "quantit"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "esp",
+          "nome": "Esperimento e verifica",
+          "sin": [
+            "esperiment",
+            "esperienza",
+            "verific",
+            "controll",
+            "osserv"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ari",
+          "nome": "Superamento di Aristotele (qualitativo)",
+          "sin": [
+            "aristotele",
+            "qualitativ",
+            "discorsi",
+            "autorità"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "ipo",
+          "nome": "Ipotesi",
+          "sin": [
+            "ipotesi"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "dim",
+          "nome": "Dimostrazione",
+          "sin": [
+            "dimostrazion",
+            "necessarie dimostrazioni",
+            "sensate esperienze"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Galileo inventò il cannocchiale",
+            "Galileo ha inventato il cannocchiale"
+          ],
+          "msg": "Galileo non inventò il cannocchiale: lo perfezionò e lo puntò al cielo."
+        }
+      ]
+    }
+  ]
+}

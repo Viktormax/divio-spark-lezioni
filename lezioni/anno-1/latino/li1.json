@@ -1,0 +1,143 @@
+{
+  "id": "li1",
+  "titolo": "L'imperfetto indicativo",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "L'imperfetto latino si riconosce subito: ha sempre un suffisso -ba- tra il tema e la desinenza. È il tempo dell'azione che dura o si ripete nel passato.",
+    "goals": [
+      "Formare l'imperfetto delle quattro coniugazioni",
+      "Coniugare eram",
+      "Distinguere imperfetto e presente",
+      "Tradurre con l'imperfetto italiano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Imperfetto</b> = tema del presente + <b>-ba-</b> + desinenze personali (-m, -s, -t, -mus, -tis, -nt). <b>1ª</b>: ama-bam, ama-bas, ama-bat, ama-bamus, ama-batis, ama-bant. <b>2ª</b>: mone-bam... <b>3ª</b>: rege-bam (qui la e si allunga: regēbam, regēbas...). <b>4ª</b>: audi-ebam, audi-ebas... <b>Mista</b>: capi-ebam. Per <b>sum</b>: <b>eram, eras, erat, eramus, eratis, erant</b> (tema er- + -a- + desinenze).",
+      "spiegazioni_alternative": [
+        "Riconosci l'imperfetto da \"-bam, -bas, -bat…\". Per i verbi di 3ª, 4ª e mista c'è una vocale -e- prima di -ba-: regebam, audiebam, capiebam."
+      ],
+      "esempio_svolto": [
+        "<b>Amabam</b> (amavo), <b>monebas</b> (ammonivi), <b>regebat</b> (governava), <b>audiebamus</b> (ascoltavamo), <b>capiebant</b> (prendevano)."
+      ],
+      "prova": {
+        "domanda": "\"Audiebant\" è…",
+        "opzioni": [
+          "3ª plurale dell'imperfetto di audio",
+          "3ª plurale del presente",
+          "3ª singolare del futuro",
+          "1ª plurale dell'imperfetto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-ebant."
+      },
+      "perche": "Il suffisso -ba- è il segno del tempo: tolto, resta il tema del presente. È come \"-vo\" nell'italiano \"amavo\": un morfema fisso e riconoscibile."
+    },
+    {
+      "testo": "<b>Valore dell'imperfetto</b>: azione che <b>dura</b> nel passato (<b>Pueri in horto ludebant</b>: i ragazzi giocavano nel giardino), azione <b>ripetuta o abituale</b> (<b>Cotidie laborabamus</b>: ogni giorno lavoravamo), <b>descrizione</b> (<b>Villa pulchra erat</b>: la villa era bella), azione che <b>fa da sfondo</b> a un'altra. Il perfetto, che vedrai l'anno prossimo, indica invece l'azione compiuta e puntuale.",
+      "spiegazioni_alternative": [
+        "Parole che aiutano: cotidie (ogni giorno), semper (sempre), saepe (spesso), diu (a lungo): spesso con l'imperfetto."
+      ],
+      "esempio_svolto": [
+        "<b>Romani semper pugnabant.</b> I Romani combattevano sempre.",
+        "<b>Magister pueros docebat.</b> Il maestro insegnava ai ragazzi."
+      ],
+      "prova": {
+        "domanda": "\"Saepe veniebam\" (veniebam = venivo)",
+        "opzioni": [
+          "Venivo spesso",
+          "Verrò spesso",
+          "Vengo spesso",
+          "Venni spesso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Imperfetto abituale."
+      },
+      "perche": "Anche l'italiano distingue \"mangiavo\" (imperfetto) da \"mangiai\" (passato remoto): il latino ha la stessa opposizione tra imperfetto e perfetto, e usa i tempi in modo molto simile."
+    },
+    {
+      "testo": "<b>Eram, eras, erat…</b> è il tempo più usato per descrivere. <b>Servus laetus erat.</b> Il servo era lieto. <b>Eratis in horto.</b> Eravate nel giardino. <b>Erant multi in foro.</b> C'erano molti nel foro. Con i verbi composti di sum (absum: sono assente; adsum: sono presente) l'imperfetto è <b>aderam, aberam</b>. Altri imperfetti irregolari li incontrerai solo più avanti (possum → poteram, eo → ibam).",
+      "spiegazioni_alternative": [
+        "Per sum: imperfetto eram, futuro ero, presente sum: ricorda il tema es-/er-."
+      ],
+      "esempio_svolto": [
+        "<b>Marcus miser erat, nunc laetus est.</b> Marco era infelice, ora è lieto."
+      ],
+      "prova": {
+        "domanda": "\"Eratis\" significa…",
+        "opzioni": [
+          "eravate",
+          "eravamo",
+          "erano",
+          "eri"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-tis = voi."
+      },
+      "perche": "Eram ha tema er-, da es- con <b>rotacismo</b>: la s tra due vocali diventava r nel latino antico (lo stesso fenomeno in <i>flos, floris</i>)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Imperfetto 1ª sing. di \"amo\":",
+      "opzioni": [
+        "amabam",
+        "amabo",
+        "amavi",
+        "amebam"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "amabam",
+      "spiegazione": "-bam."
+    },
+    {
+      "domanda": "\"Regebamus\" =",
+      "opzioni": [
+        "governavamo",
+        "governiamo",
+        "governeremo",
+        "governavate"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "governavamo",
+      "spiegazione": "1ª plur."
+    },
+    {
+      "domanda": "3ª sing. imperfetto di \"sum\":",
+      "opzioni": [
+        "erat",
+        "est",
+        "erit",
+        "eram"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "erat",
+      "spiegazione": "Erat."
+    },
+    {
+      "domanda": "\"Capiebat\" è…",
+      "opzioni": [
+        "3ª singolare imperfetto di capio",
+        "3ª singolare presente di capio",
+        "1ª plurale futuro di capio",
+        "infinito presente di capio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3ª singolare imperfetto di capio",
+      "spiegazione": "-iebat."
+    },
+    {
+      "domanda": "Il suffisso dell'imperfetto è…",
+      "opzioni": [
+        "-ba-",
+        "-bi-",
+        "-bo-",
+        "-re-"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "-ba-",
+      "spiegazione": "-ba-."
+    }
+  ]
+}

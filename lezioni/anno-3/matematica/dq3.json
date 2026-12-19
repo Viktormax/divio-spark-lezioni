@@ -1,0 +1,153 @@
+{
+  "id": "dq3",
+  "titolo": "Valore assoluto e disequazioni irrazionali",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "|x| misura una distanza. E una radice quadrata non esiste per numeri negativi. Due ingredienti che cambiano le regole del gioco, ma con un metodo preciso.",
+    "goals": [
+      "Risolvere equazioni e disequazioni con valore assoluto",
+      "Impostare disequazioni con radici quadrate",
+      "Usare le condizioni di esistenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "|x| è la <b>distanza di x da 0</b>, quindi |x − a| è la distanza di x da a. Perciò <b>|x| &lt; k</b> significa <b>−k &lt; x &lt; k</b> e <b>|x| &gt; k</b> significa <b>x &lt; −k oppure x &gt; k</b> (con k &gt; 0).",
+      "spiegazioni_alternative": [
+        "|x − a| è la distanza tra x e a sulla retta. \"Distanza minore di k\" significa \"dentro un intervallo di raggio k attorno ad a\"; \"distanza maggiore di k\" significa \"fuori da quell'intervallo\", cioè due semirette. Esempio: |x| < 3 vale −3 < x < 3."
+      ],
+      "esempio_svolto": [
+        "|x − 2| < 3",
+        "Distanza da 2 minore di 3.",
+        "−3 < x − 2 < 3, cioè −1 < x < 5.",
+        "Soluzione: <b>−1 &lt; x &lt; 5</b>.",
+        "Equazione: |x − 1| = 4 dà x − 1 = 4 oppure x − 1 = −4, cioè x = 5 oppure x = −3."
+      ],
+      "prova": {
+        "domanda": "|x| > 2 è vera per…",
+        "opzioni": [
+          "x < −2 oppure x > 2",
+          "−2 < x < 2",
+          "x > 2",
+          "x < 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Distanza da 0 maggiore di 2."
+      },
+      "perche": "\"A distanza minore di k da zero\" vuol dire dentro l'intervallo [−k; k]; \"maggiore di k\" vuol dire fuori."
+    },
+    {
+      "testo": "<b>Disequazioni irrazionali</b>. Per <b>√f &lt; g</b> servono tre condizioni insieme: f ≥ 0 (la radice esiste), g &gt; 0 (altrimenti non può essere maggiore di una radice) e f &lt; g² (si elevano i due membri al quadrato).",
+      "spiegazioni_alternative": [
+        "Per confrontare una radice con un numero devi sapere tre cose: che la radice esista (radicando ≥ 0), che il numero g sia positivo (la radice non è mai negativa, quindi non può essere minore di g negativo) e che, elevando al quadrato, il radicando sia minore di g². Metti le tre condizioni in un sistema."
+      ],
+      "esempio_svolto": [
+        "√(x + 2) < x",
+        "Esistenza: x + 2 ≥ 0, cioè x ≥ −2.",
+        "Il secondo membro deve essere positivo: x > 0.",
+        "Quadrato: x + 2 < x², cioè x² − x − 2 > 0, quindi x < −1 oppure x > 2.",
+        "Intersezione dei tre: <b>x &gt; 2</b>.",
+        "Controllo: x = 3 dà √5 ≈ 2,24 < 3, vero."
+      ],
+      "prova": {
+        "domanda": "Per √(x − 1) > 2, elevando al quadrato si ottiene…",
+        "opzioni": [
+          "x − 1 > 4, quindi x > 5",
+          "x − 1 > 2, quindi x > 3",
+          "x > 4",
+          "x > 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 è positivo, quindi si può elevare: x − 1 > 4."
+      },
+      "perche": "Elevare al quadrato conserva il verso solo se entrambi i membri sono non negativi. Per questo si controlla g prima."
+    },
+    {
+      "testo": "<b>√f &gt; g</b> si spezza in due casi alternativi (unione): o g è <b>negativo</b> e la radice esiste (f ≥ 0), oppure g è <b>non negativo</b> e f &gt; g².",
+      "spiegazioni_alternative": [
+        "√f > g ha due strade. Se g è negativo vince sempre la radice (basta che esista, f ≥ 0). Se g non è negativo si può elevare al quadrato: f > g². Le soluzioni sono l'unione dei due casi."
+      ],
+      "esempio_svolto": [
+        "√(x + 1) > x − 1",
+        "Caso 1: x − 1 < 0 e x + 1 ≥ 0, quindi −1 ≤ x < 1.",
+        "Caso 2: x − 1 ≥ 0 e x + 1 > (x − 1)², cioè x² − 3x > 0 con x ≥ 1: dà 1 ≤ x < 3.",
+        "Unione dei due casi: <b>−1 ≤ x &lt; 3</b>."
+      ],
+      "prova": {
+        "domanda": "√x > −2 è vera per…",
+        "opzioni": [
+          "ogni x ≥ 0",
+          "nessun x",
+          "x > 4",
+          "ogni x reale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una radice è sempre maggiore di un numero negativo, ma deve esistere."
+      },
+      "perche": "Se g è negativo, una radice (che è ≥ 0) è sempre più grande: basta che esista. Se g è non negativo, si può elevare al quadrato."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "|x| < 4 equivale a…",
+      "opzioni": [
+        "−4 < x < 4",
+        "x < −4 oppure x > 4",
+        "x < 4",
+        "x > −4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−4 < x < 4",
+      "spiegazione": "Distanza da 0 minore di 4."
+    },
+    {
+      "domanda": "|x − 1| = 4 ha come soluzioni…",
+      "opzioni": [
+        "5 e −3",
+        "5 e 3",
+        "4 e −4",
+        "−5 e 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "5 e −3",
+      "spiegazione": "x − 1 = ±4."
+    },
+    {
+      "domanda": "|2x − 6| ≤ 4 dà…",
+      "opzioni": [
+        "1 ≤ x ≤ 5",
+        "x ≤ 1 oppure x ≥ 5",
+        "−1 ≤ x ≤ 5",
+        "x ≤ 5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1 ≤ x ≤ 5",
+      "spiegazione": "−4 ≤ 2x − 6 ≤ 4, cioè 2 ≤ 2x ≤ 10."
+    },
+    {
+      "domanda": "√(x − 1) > 2 ha soluzione…",
+      "opzioni": [
+        "x > 5",
+        "x > 3",
+        "x > 1",
+        "x > 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x > 5",
+      "spiegazione": "x − 1 > 4."
+    },
+    {
+      "domanda": "Quale condizione di esistenza serve per √(x − 3) < x?",
+      "opzioni": [
+        "x ≥ 3",
+        "x ≤ 3",
+        "x > 0 soltanto",
+        "nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≥ 3",
+      "spiegazione": "La radice esiste per x − 3 ≥ 0."
+    }
+  ]
+}

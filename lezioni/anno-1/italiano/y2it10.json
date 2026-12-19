@@ -1,0 +1,170 @@
+{
+  "id": "y2it10",
+  "titolo": "Capire un brano: dalle parole alle inferenze",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Leggere non vuol dire solo capire ciò che è scritto: spesso il testo dice poco e fa capire molto. Imparerai a distinguere ciò che c'è da ciò che si deduce, e a non dedurre troppo.",
+    "goals": [
+      "Distinguere domande letterali, inferenziali e di valutazione",
+      "Ricavare un'inferenza citando gli indizi del testo",
+      "Riconoscere un'interpretazione non sostenuta",
+      "Analizzare narratore, focalizzazione, tempi e sequenze di un brano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Leggi con attenzione. «Il campanello suonò alle otto e dieci, quando ormai Elena aveva smesso di aspettare. Sul pianerottolo c'era un ragazzo con una scatola di cartone stretta al petto, i capelli bagnati di pioggia. “Scusi il ritardo” disse, e non aggiunse altro. Elena guardò la scatola, poi l'orologio fermo sul muro del corridoio, quello che suo padre non aveva mai voluto riparare. “Entra” rispose. In cucina il ragazzo posò la scatola sul tavolo e la aprì con attenzione, come se dentro ci fosse qualcosa di vivo. Era solo una vecchia radio. Elena la toccò con la punta delle dita e le tremò la voce: “Funziona ancora?”»",
+      "approfondimento": "Dettagli che un buon lettore nota: «aveva smesso di aspettare» (attesa lunga), «orologio fermo» (tempo fermo, ricordo), «come se dentro ci fosse qualcosa di vivo» (la cura con cui il ragazzo tratta l'oggetto), «le tremò la voce» (emozione). Il testo non dice mai che la radio fosse del padre di Elena: lo possiamo ipotizzare, non affermare.",
+      "spiegazioni_alternative": [
+        "Leggi come un detective: chi parla? chi sente? che cosa viene detto e che cosa viene lasciato intendere?",
+        "Se un dettaglio è descritto con cura (l'orologio, la scatola), di solito ha un ruolo nel significato."
+      ],
+      "esempio_svolto": [
+        "Domanda letterale e risposta con citazione",
+        "Domanda: A che ora suona il campanello?",
+        "Cerca nel testo: «alle otto e dieci».",
+        "Risposta completa: «Il campanello suona alle otto e dieci, quando Elena aveva già smesso di aspettare.»",
+        "Si risponde con una frase intera che rimanda al testo, non solo con «alle otto e dieci»."
+      ],
+      "prova": {
+        "domanda": "Che cosa contiene la scatola che il ragazzo porta?",
+        "opzioni": [
+          "Un orologio da riparare",
+          "Un animale vivo",
+          "Un regalo di compleanno",
+          "Una vecchia radio"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il testo lo dice esplicitamente: «Era solo una vecchia radio»."
+      },
+      "perche": "Strategia in tre letture. 1) Lettura globale: chi, dove, che cosa succede. 2) Seconda lettura: sottolinea parole e dettagli che sembrano importanti. 3) Rispondi alle domande tornando al testo. Non rispondere a memoria: cita il punto del testo che ti serve."
+    },
+    {
+      "testo": "Le domande di comprensione sono di tre tipi. <b>Letterali</b>: la risposta è scritta nel testo. <b>Inferenziali</b>: la risposta si <i>deduce</i> da indizi. <b>Di valutazione</b>: chiedono un giudizio motivato. Per un'inferenza: 1) trova gli <b>indizi</b>; 2) collegali a ciò che sai della vita; 3) scrivi una risposta con <i>perché</i> e almeno un indizio citato. Attenzione al limite: un'inferenza è valida se il testo la rende probabile, non solo possibile.",
+      "approfondimento": "Errore tipico: la <b>sovrainterpretazione</b>. «Il padre è morto» sembra ragionevole, ma nel brano non ci sono indizi che lo dicano. Una risposta prudente scrive «forse la radio apparteneva al padre» e spiega perché. Altro errore: rispondere con un giudizio quando la domanda chiede un'inferenza («Elena è triste» senza citare nulla).",
+      "spiegazioni_alternative": [
+        "Letterale = trovalo. Inferenziale = collega gli indizi. Valutazione = esprimi un giudizio e spiega perché.",
+        "Formula utile: «Dal testo si capisce che… perché dice che…»"
+      ],
+      "esempio_svolto": [
+        "Rispondi a una domanda inferenziale",
+        "Domanda: perché le trema la voce a Elena?",
+        "Indizio 1: aveva smesso di aspettare, quindi attendeva da tempo qualcosa.",
+        "Indizio 2: l'orologio fermo del padre indica un legame con lui.",
+        "Indizio 3: la radio vecchia, portata con cura, la commuove.",
+        "Risposta: «Probabilmente la radio le ricorda il padre: lo si capisce dall'orologio fermo e dalla reazione di Elena quando la tocca.»"
+      ],
+      "prova": {
+        "domanda": "Quale risposta è meglio sostenuta dal testo? «Perché il ragazzo ha portato una radio?»",
+        "opzioni": [
+          "Perché il padre è appena morto in casa",
+          "Voleva restituirla a Elena e la maneggia con cura",
+          "Perché il ragazzo è un ladro che scappa",
+          "Perché Elena odia la musica e la radio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il testo mostra che il ragazzo si scusa per il ritardo e tratta l'oggetto con attenzione: la restituzione è l'ipotesi più coerente."
+      },
+      "perche": "Capire un testo significa anche leggere ciò che non è detto, ma senza inventare. Una buona risposta distingue ciò che il testo afferma da ciò che il lettore ipotizza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per analizzare un brano narrativo usa questa griglia. <b>Narratore</b>: qui è <b>esterno</b>, in terza persona. <b>Focalizzazione</b>: prevalentemente <b>interna</b> a Elena (conosciamo ciò che sente e vede lei, non ciò che pensa il ragazzo). <b>Tempi verbali</b>: passato remoto per gli eventi (<i>suonò, guardò</i>), imperfetto per lo sfondo (<i>c'era</i>), trapassato per l'anteriorità (<i>aveva smesso</i>). <b>Spazio</b>: pianerottolo, corridoio, cucina: ambienti chiusi e domestici. <b>Sequenze</b>: narrative, una descrittiva (il ragazzo bagnato di pioggia) e dialogiche brevi. <b>Figure</b>: una similitudine («come se dentro ci fosse qualcosa di vivo»).",
+      "approfondimento": "Casi limite: la focalizzazione non è sempre pura. Qui il narratore descrive anche ciò che Elena non vede (il ragazzo che apre la scatola in cucina mentre lei è con lui, quindi lo vede). Se un testo passa dall'interno di un personaggio all'altro si parla di focalizzazione variabile. Errore tipico: dire «narratore interno» perché ci sono i pensieri di un personaggio: il narratore è interno solo se è lui stesso un personaggio che dice «io».",
+      "spiegazioni_alternative": [
+        "Griglia: narratore, focalizzazione, tempo, spazio, sequenze, figure retoriche.",
+        "Per ogni risposta cita una parola o una frase del testo come prova."
+      ],
+      "esempio_svolto": [
+        "Scrittura guidata: continua il brano",
+        "Consegna: scrivi 6-8 righe di continuazione, mantenendo narratore esterno e focalizzazione interna su Elena.",
+        "Passo 1: scegli che cosa Elena fa subito dopo la domanda «Funziona ancora?».",
+        "Passo 2: inserisci un oggetto o un gesto che parli senza dirlo (per esempio tocca la manopola).",
+        "Passo 3: usa un imperfetto per lo sfondo e un passato remoto per le azioni.",
+        "Passo 4: rileggi: il lettore capisce l'emozione senza che tu la nomini?"
+      ],
+      "prova": {
+        "domanda": "Il narratore del brano è…",
+        "opzioni": [
+          "esterno, con focalizzazione esterna sul ragazzo",
+          "il ragazzo che porta la radio",
+          "esterno, con focalizzazione interna su Elena",
+          "interno, perché racconta Elena in prima persona"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il testo usa la terza persona e mostra soprattutto il punto di vista di Elena."
+      },
+      "perche": "L'analisi mostra come lo stile genera l'effetto: dialoghi brevi e pochi dettagli creano tensione e silenzio; l'orologio fermo e la radio sono oggetti-simbolo del passato."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Marco chiuse il quaderno senza dire una parola. Fino all'ultimo aveva sperato che la professoressa chiamasse un altro. Ora il corridoio tra il banco e la lavagna gli sembrava lungo un chilometro.» Che cosa si deduce con più sicurezza?",
+      "opzioni": [
+        "Marco odia la professoressa",
+        "Marco ha dimenticato il quaderno",
+        "La lavagna è davvero distante un chilometro",
+        "Marco ha paura di essere interrogato"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Marco ha paura di essere interrogato",
+      "spiegazione": "«Aveva sperato che chiamasse un altro» e il corridoio «lungo un chilometro» (esagerazione) indicano ansia di fronte all'interrogazione."
+    },
+    {
+      "domanda": "«Il treno partì con dieci minuti di anticipo. Lucia, con la valigia ancora in mano, rimase a guardare i fanali rossi che si rimpicciolivano.» Quale inferenza è sostenuta dal testo?",
+      "opzioni": [
+        "Lucia ha perso il treno",
+        "Lucia è arrabbiata con il capotreno",
+        "Lucia deve tornare a casa a piedi",
+        "Il treno è andato a sbattere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Lucia ha perso il treno",
+      "spiegazione": "Il treno parte prima, lei è ancora sulla banchina con la valigia in mano e lo guarda allontanarsi: ha perso il treno. Le altre ipotesi non sono sostenute."
+    },
+    {
+      "domanda": "Alle sei Anna iniziò a leggere e finì il libro alle nove e mezza, dopo aver fatto due pause di dieci minuti. Quanti minuti ha letto davvero?",
+      "risposta_numerica": 190,
+      "tolleranza": 0,
+      "suggerimento": "Dalle 6:00 alle 9:30 sono 210 minuti; togli le pause.",
+      "spiegazione": "Da 6:00 a 9:30 sono 210 minuti; meno 2×10 minuti di pausa = 190."
+    },
+    {
+      "domanda": "In «Scusi il ritardo, disse il ragazzo» il registro è…",
+      "opzioni": [
+        "colloquiale: dà del tu",
+        "gergale",
+        "dialettale",
+        "formale: dà del Lei"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "formale: dà del Lei",
+      "spiegazione": "«Scusi» è imperativo di cortesia (forma di Lei): registro formale."
+    },
+    {
+      "domanda": "Quale è una domanda inferenziale?",
+      "opzioni": [
+        "A che ora suona il campanello alla porta?",
+        "Come si chiama la protagonista della scena?",
+        "Dove si svolge la scena del racconto?",
+        "Perché il personaggio esita prima di rispondere?"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché il personaggio esita prima di rispondere?",
+      "spiegazione": "La risposta non è scritta: va dedotta da gesti, pause e contesto."
+    },
+    {
+      "domanda": "«Quando il professore entrò, nessuno parlava. Tutti guardavano i banchi.» Che effetto crea l'autore con queste due frasi?",
+      "opzioni": [
+        "Tensione e silenzio: i ragazzi sono in ansia",
+        "Allegria e confusione tra amici",
+        "Un lungo flashback sul passato",
+        "Una descrizione del paesaggio intorno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Tensione e silenzio: i ragazzi sono in ansia",
+      "spiegazione": "Frasi brevi e assenza di parole creano un clima di attesa preoccupata."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "it23",
+  "titolo": "Avverbio, preposizione, congiunzione e interiezione",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Le parti invariabili non cambiano mai forma, ma tengono insieme la frase: senza congiunzioni e preposizioni il testo sarebbe un elenco di parole.",
+    "goals": [
+      "Riconoscere avverbi e locuzioni avverbiali",
+      "Usare le preposizioni semplici e articolate",
+      "Distinguere congiunzioni coordinanti e subordinanti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>avverbio</b> modifica un verbo, un aggettivo o un altro avverbio: <b>corre velocemente</b>, <b>molto bello</b>, <b>troppo tardi</b>. Di <b>modo</b> (bene, male, in fretta), <b>tempo</b> (ora, ieri), <b>luogo</b> (qui, lontano), <b>quantità</b> (molto, poco), <b>giudizio</b> (forse, certamente), <b>negazione</b> (non, mai). Molti si formano da un aggettivo + <b>-mente</b>: rapido → rapidamente.",
+      "spiegazioni_alternative": [
+        "Se parla di \"come, quando, dove, quanto\" si fa un'azione, è avverbio. \"Parla piano\" (come?) → avverbio. \"Un piano alto\" (nome)."
+      ],
+      "prova": {
+        "domanda": "\"Mangia lentamente\" — \"lentamente\" è…",
+        "opzioni": [
+          "avverbio di modo",
+          "aggettivo",
+          "preposizione",
+          "pronome"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dice come mangia."
+      },
+      "perche": "Un aggettivo come \"veloce\" accompagna un nome; l'avverbio \"velocemente\" accompagna un verbo."
+    },
+    {
+      "testo": "La <b>preposizione</b> collega due parole e specifica la relazione. <b>Semplici</b>: di, a, da, in, con, su, per, tra, fra. <b>Articolate</b>: preposizione + articolo (<b>del, nello, sulla, dai</b>). Ci sono anche le <b>locuzioni prepositive</b>: <b>accanto a, davanti a, a causa di</b>.",
+      "spiegazioni_alternative": [
+        "Prova a sostituire la preposizione per capirne il ruolo: \"vado a Roma\" (luogo), \"dalla finestra\" (luogo da cui)."
+      ],
+      "prova": {
+        "domanda": "\"Nel\" è…",
+        "opzioni": [
+          "preposizione articolata (in + il)",
+          "articolo",
+          "preposizione semplice",
+          "avverbio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "In + il = nel."
+      },
+      "perche": "La stessa preposizione ha molti significati: \"con\" può indicare compagnia (con Marco), mezzo (con la penna) o modo (con calma)."
+    },
+    {
+      "testo": "La <b>congiunzione</b> collega parole o frasi. <b>Coordinanti</b> mettono sullo stesso piano: <b>e, o, ma, però, dunque, infatti</b>. <b>Subordinanti</b> collegano una frase dipendente a una principale: <b>che, perché, quando, se, benché, affinché</b>. L'<b>interiezione</b> esprime un'emozione: <b>ah!, oh!, evviva!, ahimè!</b>.",
+      "spiegazioni_alternative": [
+        "Cerca la parola che unisce: \"piove ma esco\" (contrasto, coordinante); \"esco perché ho fame\" (causa, subordinante)."
+      ],
+      "esempio_svolto": [
+        "Analizza \"Studio perché voglio capire\"",
+        "perché: congiunzione subordinante causale"
+      ],
+      "prova": {
+        "domanda": "\"Ma\" è una congiunzione…",
+        "opzioni": [
+          "coordinante avversativa",
+          "subordinante",
+          "causale",
+          "finale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Esprime contrasto tra due frasi equivalenti."
+      },
+      "perche": "Le congiunzioni creano il ritmo logico del testo: causa, conseguenza, contrasto, condizione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è un avverbio?",
+      "opzioni": [
+        "troppo",
+        "tavolo",
+        "mio",
+        "con"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "troppo",
+      "spiegazione": "Indica quantità."
+    },
+    {
+      "domanda": "\"Dalla\" è…",
+      "opzioni": [
+        "preposizione articolata (da + la)",
+        "articolo determinativo femminile",
+        "avverbio di luogo e di tempo",
+        "congiunzione coordinante causale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "preposizione articolata (da + la)",
+      "spiegazione": "Da + la."
+    },
+    {
+      "domanda": "\"Perché\" in \"Studio perché voglio capire\" è…",
+      "opzioni": [
+        "congiunzione subordinante",
+        "congiunzione coordinante",
+        "avverbio",
+        "interiezione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "congiunzione subordinante",
+      "spiegazione": "Introduce una frase causale dipendente."
+    },
+    {
+      "domanda": "\"Evviva!\" è…",
+      "opzioni": [
+        "interiezione",
+        "avverbio",
+        "congiunzione",
+        "preposizione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "interiezione",
+      "spiegazione": "Esprime gioia."
+    }
+  ]
+}

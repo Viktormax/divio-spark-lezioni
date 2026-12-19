@@ -1,0 +1,117 @@
+{
+  "id": "ch51",
+  "titolo": "La teoria atomica di Dalton",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Le tre leggi ponderali chiedevano una spiegazione. Nel 1808 John Dalton la propose: la materia è fatta di atomi.",
+    "goals": [
+      "Conoscere i postulati",
+      "Spiegare con gli atomi le leggi ponderali",
+      "Riconoscere i limiti del modello"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Postulati di Dalton</b>: 1) la materia è formata da <b>atomi</b>, particelle indivisibili e indistruttibili; 2) gli atomi dello <b>stesso elemento</b> sono identici per massa e proprietà; 3) atomi di elementi diversi hanno masse e proprietà diverse; 4) i <b>composti</b> si formano per unione di atomi di elementi diversi in rapporti di numeri interi piccoli; 5) una reazione è un <b>riarrangiamento</b> degli atomi: non si creano né si distruggono.",
+      "spiegazioni_alternative": [
+        "Gli atomi sono come mattoncini: ogni tipo ha una sua forma e massa. Si combinano in modi diversi, ma ne servono sempre un numero intero."
+      ],
+      "prova": {
+        "domanda": "Secondo Dalton, in una reazione gli atomi…",
+        "opzioni": [
+          "si riorganizzano senza distruggersi",
+          "si dividono",
+          "si trasformano in altri elementi",
+          "si creano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Postulato 5."
+      },
+      "perche": "Ogni postulato spiega una legge: il 5° Lavoisier, il 4° Proust e le proporzioni multiple."
+    },
+    {
+      "testo": "<b>Come spiega le leggi</b>. <b>Lavoisier</b>: gli atomi restano gli stessi, quindi la massa totale non cambia. <b>Proust</b>: un composto ha sempre lo stesso numero di atomi di ciascun tipo, quindi sempre lo stesso rapporto di masse. <b>Proporzioni multiple</b>: composti diversi hanno numeri interi diversi di atomi (CO ha 1 O, CO₂ ne ha 2), per questo i rapporti sono interi.",
+      "spiegazioni_alternative": [
+        "Se ogni atomo di ossigeno pesa uguale, 2 atomi di O pesano il doppio di 1: da qui il rapporto 1:2."
+      ],
+      "prova": {
+        "domanda": "La legge di Proust si spiega perché…",
+        "opzioni": [
+          "un composto ha sempre lo stesso numero di atomi di ciascun tipo",
+          "gli atomi sono tutti uguali",
+          "la massa si conserva",
+          "non c'è spiegazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Formula fissa."
+      },
+      "perche": "Una teoria è valida se spiega le osservazioni e fa previsioni: quella di Dalton le spiegava tutte."
+    },
+    {
+      "testo": "<b>Limiti</b>: oggi sappiamo che gli atomi <b>sono divisibili</b> (protoni, neutroni, elettroni) e che esistono gli <b>isotopi</b> (atomi dello stesso elemento con masse diverse). Dalton non distingueva fra atomi e molecole. Il modello resta valido come base per le reazioni chimiche, dove gli atomi si riarrangiano senza cambiare identità.",
+      "prova": {
+        "domanda": "Quale postulato di Dalton non è più valido?",
+        "opzioni": [
+          "atomi indivisibili",
+          "atomi che si riarrangiano nelle reazioni",
+          "atomi di elementi diversi diversi",
+          "composti con rapporti interi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ci sono particelle subatomiche."
+      },
+      "perche": "Una teoria scientifica si migliora: quella di Dalton è stata raffinata, non cancellata."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per Dalton gli atomi dello stesso elemento sono…",
+      "opzioni": [
+        "identici",
+        "tutti diversi",
+        "divisibili",
+        "creati nelle reazioni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "identici",
+      "spiegazione": "Postulato 2."
+    },
+    {
+      "domanda": "Quale legge è spiegata dal fatto che gli atomi non si creano né si distruggono?",
+      "opzioni": [
+        "Lavoisier",
+        "Proust",
+        "Boyle",
+        "Avogadro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Lavoisier",
+      "spiegazione": "Conservazione."
+    },
+    {
+      "domanda": "Un limite della teoria di Dalton è…",
+      "opzioni": [
+        "non prevede gli isotopi",
+        "non spiega le reazioni",
+        "non parla di atomi",
+        "nega le molecole"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non prevede gli isotopi",
+      "spiegazione": "Atomi con masse diverse."
+    },
+    {
+      "domanda": "Per Dalton un composto è formato da…",
+      "opzioni": [
+        "atomi diversi in rapporti interi",
+        "atomi identici fra loro, ripetuti",
+        "miscugli di atomi in rapporti qualsiasi",
+        "molecole di un solo gas"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "atomi diversi in rapporti interi",
+      "spiegazione": "Postulato 4."
+    }
+  ]
+}

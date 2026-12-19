@@ -1,0 +1,319 @@
+{
+  "id": "Z5ib16",
+  "titolo": "Simulazione e revisione",
+  "anno": 5,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "È l’ultima ora. Il testo è scritto, ma ci sono ancora cinque errori che non vedi, due frasi lunghe tre righe, un paragrafo senza idea. La revisione trasforma una buona prova in una prova valutata bene. Come si rilegge uno scritto in modo utile?",
+    "goals": [
+      "Organizzare una simulazione completa",
+      "Usare la griglia per l’autovalutazione",
+      "Individuare errori ricorrenti",
+      "Costruire un piano di miglioramento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>La simulazione.</b> Una volta ogni due settimane, svolgi una prova completa: scegli la traccia in 30 minuti, scrivi la scaletta in 30, scrivi in 3 ore e mezza, rivedi in un’ora. Usa un foglio e una penna, come all’esame. Alla fine, valuta con la griglia: 60 generali + 40 specifici. Segna i due indicatori più deboli e allenati su quelli.",
+      "esempio_svolto": [
+        "Dopo la prova",
+        "Valuta con la griglia.",
+        "Individua due punti deboli.",
+        "Prepara un esercizio su ciascuno."
+      ],
+      "prova": {
+        "domanda": "A che cosa serve la simulazione?",
+        "opzioni": [
+          "A dare un voto definitivo",
+          "A sostituire lo studio",
+          "A individuare i punti deboli",
+          "A copiare modelli"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È una diagnosi per migliorare."
+      },
+      "perche": "Una simulazione non è un voto: è una diagnosi. Se perdi punti sulla coesione, esercita i connettivi; se sulla grammatica, ripassa gli errori ricorrenti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errori ricorrenti.</b> Qual è e non qual’è; un po’ e non un pò; a me piace e non a me mi piace; se avessi saputo e non se avrei saputo; le ho detto (a lei) e non gli ho detto a Maria. Punteggiatura: la virgola non separa soggetto e verbo; il punto e virgola divide due frasi collegate; i due punti introducono una spiegazione o un elenco.",
+      "esempio_svolto": [
+        "Cinque errori da evitare",
+        "Qual è, non qual’è.",
+        "Un po’, non un pò.",
+        "A me piace, non a me mi piace.",
+        "Se avessi, non se avrei."
+      ],
+      "prova": {
+        "domanda": "Quale forma è corretta?",
+        "opzioni": [
+          "Qual è il tuo testo preferito?",
+          "Qual’è il tuo testo preferito?",
+          "Quale è il tuo testo preferito?",
+          "Qual e il tuo testo preferito?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Qual è si scrive senza apostrofo."
+      },
+      "perche": "Fai una lista dei tuoi errori: dopo tre elaborati ne ricorrono quasi sempre gli stessi cinque o sei. Su quelli si lavora, uno alla volta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Revisione in quattro passaggi.</b> 1) Contenuto: la tesi si capisce? Ogni paragrafo ha un’idea? 2) Struttura: apertura, sviluppo, conclusione; connettivi. 3) Lingua: frasi brevi, parole precise, niente ripetizioni vicine. 4) Forma: ortografia, punteggiatura, accordi. Fai un passaggio per volta, non tutti insieme: l’occhio vede solo ciò che cerca.",
+      "esempio_svolto": [
+        "Il metodo",
+        "Contenuto.",
+        "Struttura.",
+        "Lingua.",
+        "Forma."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passaggio della revisione?",
+        "opzioni": [
+          "Controllare gli accenti e l’ortografia",
+          "Contare le parole di ogni paragrafo",
+          "Cambiare il titolo dell’elaborato",
+          "Controllare che la tesi si capisca"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Prima il contenuto, poi la forma."
+      },
+      "perche": "Una frase di più di tre righe quasi sempre si può dividere in due. Una parola ripetuta due volte nello stesso periodo si può sostituire o eliminare.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Autovalutazione.</b> Dopo ogni prova valuta ogni indicatore generale da 1 a 10 (dieci è il massimo) e somma: 60 punti. Aggiungi i 40 specifici. Dividi per cinque. Esempio: 48 generali + 30 specifici = 78. 78 diviso 5 = 15,6 su 20, cioè circa 16. Calcola e annota. Se un indicatore è sotto il 6, quello è il tuo obiettivo.",
+      "esempio_svolto": [
+        "Esempio di calcolo",
+        "48 + 30 = 78.",
+        "78 : 5 = 15,6.",
+        "Voto: circa 16/20."
+      ],
+      "prova": {
+        "domanda": "Qual è il voto in ventesimi se il punteggio è 78 su 100?",
+        "opzioni": [
+          "7,8",
+          "15,6",
+          "39",
+          "19,5"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "78 diviso 5 fa 15,6."
+      },
+      "perche": "Un voto onesto fa bene più di un voto generoso. Confronta con un docente: lo scarto tra la tua stima e la sua mostra dove non vedi i tuoi errori.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Collegamenti.</b> Tutte le discipline: ogni materia chiede, nel colloquio e nelle prove scritte, di organizzare un discorso: spiegare, dimostrare, confrontare. La scrittura argomentativa serve a Storia (tesi storiografica), Filosofia (argomento), Scienze (relazione), Inglese (essay). Il metodo di questa lezione vale ovunque.",
+      "esempio_svolto": [
+        "Piano di avvicinamento",
+        "Simulazione A, B, C.",
+        "Scheda di una pagina.",
+        "Esercizi mirati."
+      ],
+      "prova": {
+        "domanda": "Quante simulazioni complete sono consigliate prima dell’esame?",
+        "opzioni": [
+          "Una al mese fino a giugno",
+          "Almeno tre, una per tipologia",
+          "Nessuna, bastano gli appunti",
+          "Una sola, sulla tipologia preferita"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Ogni tipologia merita almeno una prova."
+      },
+      "perche": "Piano finale: tre simulazioni complete, una per tipologia, prima dell’esame. Dopo ognuna, una scheda di una pagina con i due punti deboli e gli esercizi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti minuti sono previsti per la stesura nel piano di sei ore?",
+      "opzioni": [
+        "180",
+        "60",
+        "300",
+        "210"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "210",
+      "spiegazione": "210 minuti, cioè tre ore e mezza."
+    },
+    {
+      "domanda": "Qual è la forma corretta?",
+      "opzioni": [
+        "Un po’",
+        "Un pò",
+        "Un po",
+        "Un pó"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Un po’",
+      "spiegazione": "Si scrive «un po’» con l’apostrofo."
+    },
+    {
+      "domanda": "Che cosa fa la virgola tra soggetto e verbo?",
+      "opzioni": [
+        "È obbligatoria",
+        "È consigliata",
+        "È un errore",
+        "Cambia il significato"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "È un errore",
+      "spiegazione": "La virgola non separa il soggetto dal verbo."
+    },
+    {
+      "domanda": "Quale ordine di revisione è corretto?",
+      "opzioni": [
+        "Forma, lingua, struttura, contenuto",
+        "Lingua, forma, contenuto, struttura",
+        "Contenuto, struttura, lingua, forma",
+        "Struttura, forma, contenuto, lingua"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Contenuto, struttura, lingua, forma",
+      "spiegazione": "Prima le idee, poi le frasi."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Se avessi saputo, sarei venuto",
+        "Se avrei saputo, sarei venuto",
+        "Se avessi saputo, sarò venuto",
+        "Se avrei saputo, verrei"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Se avessi saputo, sarei venuto",
+      "spiegazione": "Nel periodo ipotetico dell’irrealtà si usa il congiuntivo trapassato."
+    },
+    {
+      "domanda": "Che cosa significa un indicatore sotto il 6?",
+      "opzioni": [
+        "Il testo è perfetto e non va rivisto",
+        "Si può ignorare senza perdere punti",
+        "Si deve rifare l’elaborato da capo",
+        "È il primo obiettivo di miglioramento"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "È il primo obiettivo di miglioramento",
+      "spiegazione": "Gli indicatori bassi guidano l’allenamento."
+    },
+    {
+      "domanda": "Qual è la media in ventesimi per 90 punti su 100?",
+      "opzioni": [
+        "9",
+        "18",
+        "45",
+        "22"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "18",
+      "spiegazione": "90 diviso 5 fa 18."
+    },
+    {
+      "domanda": "Qual è il voto in ventesimi per 85 punti su 100?",
+      "risposta_numerica": 17,
+      "tolleranza": 0,
+      "suggerimento": "Scrivi solo il numero.",
+      "spiegazione": "85 diviso 5 fa 17."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ib-16a",
+      "type": "completa",
+      "lez": "Z5ib16",
+      "liv": "base",
+      "titolo": "Calcolo del voto",
+      "q": "Completa: il voto in ventesimi si ottiene dividendo per cinque.",
+      "righe": [
+        "90 su 100 valgono {{n:18}} su 20.",
+        "75 su 100 valgono {{n:15}} su 20.",
+        "60 generali + 30 specifici = {{n:90}} su 100.",
+        "La forma corretta è «qual {{t:è}}».",
+        "Si scrive «un {{t:po’|po}}», con l’apostrofo."
+      ],
+      "mod": "z5itbsc"
+    },
+    {
+      "id": "esz5ib-16b",
+      "type": "ordina",
+      "lez": "Z5ib16",
+      "liv": "medio",
+      "titolo": "I passaggi della revisione",
+      "q": "Ordina i passaggi.",
+      "items": [
+        "Contenuto: la tesi è chiara",
+        "Struttura: apertura, sviluppo, conclusione",
+        "Lingua: frasi brevi e parole precise",
+        "Forma: ortografia e punteggiatura"
+      ],
+      "nota": "Prima le idee, poi le parole, poi i dettagli.",
+      "mod": "z5itbsc"
+    },
+    {
+      "id": "esz5ib-16c",
+      "type": "aperta",
+      "lez": "Z5ib16",
+      "liv": "verifica",
+      "titolo": "Rivedere un testo",
+      "q": "Frase da migliorare: «Oggi più che mai la tecnologia è importante perché tutti la usano e quindi è importante saperla usare e a me mi piace molto.» Riscrivila e spiega le tre correzioni.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Quale parte è vuota?",
+        "Quale parola si ripete?",
+        "Quale errore grammaticale?"
+      ],
+      "modello": "Riscrittura: «La tecnologia fa parte della vita quotidiana: saperla usare con criterio è una competenza necessaria, e a me piace imparare a farlo.» Le correzioni sono tre: ho tolto la formula vuota «oggi più che mai»; ho eliminato la ripetizione di «importante» e di «usare» con parole più precise; ho corretto l’errore «a me mi piace» in «a me piace». Ho anche spezzato la frase lunga in due parti collegate dai due punti.",
+      "concetti": [
+        {
+          "k": "vu",
+          "nome": "Formula vuota eliminata",
+          "sin": [
+            "vuota",
+            "generica",
+            "oggi più che mai",
+            "formula"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ri",
+          "nome": "Ripetizione eliminata",
+          "sin": [
+            "ripetizione",
+            "ripetuta",
+            "importante"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "er",
+          "nome": "Errore «a me mi piace»",
+          "sin": [
+            "a me mi piace",
+            "a me piace",
+            "ridondanza",
+            "pleonasmo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fr",
+          "nome": "Frase lunga spezzata / punteggiatura",
+          "sin": [
+            "frase lunga",
+            "spezzat",
+            "due punti",
+            "punteggiatura"
+          ],
+          "peso": 1
+        }
+      ],
+      "mod": "z5itbsc"
+    }
+  ]
+}

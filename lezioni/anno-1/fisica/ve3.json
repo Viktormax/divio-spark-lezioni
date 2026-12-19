@@ -1,0 +1,140 @@
+{
+  "id": "ve3",
+  "titolo": "Prodotto scalare e vettoriale",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Esistono due modi di \"moltiplicare\" due vettori, e danno risultati di natura diversa: uno è un numero (e serve per il lavoro), l'altro è un nuovo vettore (e serve per il momento e per il magnetismo).",
+    "goals": [
+      "Calcolare un prodotto scalare e interpretarlo",
+      "Calcolare un prodotto vettoriale e il suo verso",
+      "Collegare questi prodotti a grandezze fisiche",
+      "Usare la regola della mano destra"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>prodotto scalare</b> di due vettori è un <b>numero</b>: <b>A·B = A·B·cosθ</b>, con θ l'angolo tra i due. Si può leggere come \"modulo di A per la <b>componente di B lungo A</b>\" (la proiezione). Se θ = 0° vale A·B (massimo); se θ = 90° vale 0 (i vettori perpendicolari \"non si vedono\"); se θ &gt; 90° è negativo. Con componenti: A·B = AₓBₓ + AᵧBᵧ.",
+      "spiegazioni_alternative": [
+        "Proiezione = ombra di B su A. Il prodotto scalare è la lunghezza di A moltiplicata per quell'ombra.",
+        "Prova nella simulazione: θ = 90° dà prodotto scalare 0; θ = 0° dà il prodotto dei moduli."
+      ],
+      "esempio_svolto": [
+        "A = 8, B = 6, angolo 60°",
+        "A·B = 8 · 6 · cos 60° = 48 · ½ = <b>24</b>",
+        "Con componenti: A = (8; 0), B = (3; 5,2): 8·3 + 0·5,2 = 24 ✓"
+      ],
+      "prova": {
+        "domanda": "Se A e B sono perpendicolari, A·B vale…",
+        "opzioni": [
+          "0",
+          "A·B",
+          "−A·B",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos 90° = 0."
+      },
+      "perche": "Il prodotto scalare misura quanto due vettori \"vanno nella stessa direzione\". Il <b>lavoro</b> di una forza è proprio L = F·s: conta solo la parte della forza <b>lungo lo spostamento</b>. Se spingi un muro senza spostarlo, o trasporti un peso in orizzontale con la forza verticale, il lavoro è nullo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>prodotto vettoriale</b> di due vettori è un <b>nuovo vettore</b> <b>A × B</b>. Il suo <b>modulo</b> è <b>A·B·sinθ</b>, l'<b>area del parallelogramma</b> costruito sui due vettori. La <b>direzione</b> è perpendicolare al piano di A e B. Il <b>verso</b> si trova con la <b>regola della mano destra</b>: le dita seguono la rotazione da A verso B (per il percorso più corto), il pollice indica A × B. Inverti l'ordine e il verso si inverte: <b>B × A = −(A × B)</b>.",
+      "spiegazioni_alternative": [
+        "Mano destra in pratica: indice lungo A, medio lungo B (sul piano), pollice perpendicolare: è A × B.",
+        "Il modulo A·B·sinθ è come l'altezza del parallelogramma (B·sinθ) per la base A."
+      ],
+      "esempio_svolto": [
+        "A = 3 lungo x, B = 4 lungo y (angolo 90°)",
+        "Modulo = 3 · 4 · sin 90° = <b>12</b>",
+        "Direzione: lungo z (esce dal foglio, per la mano destra)."
+      ],
+      "prova": {
+        "domanda": "Il modulo di A × B è nullo quando A e B sono…",
+        "opzioni": [
+          "paralleli",
+          "perpendicolari",
+          "uguali in modulo",
+          "opposti ma non paralleli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin 0° = sin 180° = 0."
+      },
+      "perche": "Questa volta la parte \"ortogonale\" è quella che conta: se A e B sono paralleli il parallelogramma si schiaccia, area zero, prodotto nullo. Il prodotto vettoriale compare in tutte le situazioni di <b>rotazione</b>: momento di una forza, momento angolare, forza magnetica."
+    },
+    {
+      "testo": "<b>Dove compaiono</b>. <b>Prodotto scalare</b>: lavoro L = F·s, potenza P = F·v, flusso di un campo. <b>Prodotto vettoriale</b>: momento di una forza <b>M = r × F</b> (r è il vettore dal polo al punto di applicazione), forza di Lorentz F = q·v × B, momento angolare L = r × p. Capire il significato dei due prodotti sarà utile quasi in ogni capitolo che segue.",
+      "spiegazioni_alternative": [
+        "cosθ → \"quanto sono allineati\" (numero). sinθ → \"quanto sono perpendicolari, e quale verso di rotazione\" (vettore)."
+      ],
+      "esempio_svolto": [
+        "Spingi una cassa con F = 50 N inclinata di 60° rispetto al pavimento, la sposti di 4 m",
+        "L = F · s · cos 60° = 50 · 4 · ½ = <b>100 J</b>"
+      ],
+      "prova": {
+        "domanda": "Il lavoro di una forza si calcola con il prodotto…",
+        "opzioni": [
+          "scalare",
+          "vettoriale",
+          "di un numero per sé stesso",
+          "nessuno dei due"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L = F·s·cosθ."
+      },
+      "perche": "Ogni volta che una formula ha un \"cosθ\" nasconde un prodotto scalare; ogni volta che ha un \"sinθ\" e una rotazione o un campo magnetico, un prodotto vettoriale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "A = 5, B = 4, θ = 60°: A·B vale",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "ABcosθ.",
+      "spiegazione": "5 · 4 · ½ = 10."
+    },
+    {
+      "domanda": "Il prodotto scalare di vettori perpendicolari è…",
+      "opzioni": [
+        "0",
+        "massimo",
+        "negativo",
+        "infinito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "cos 90° = 0."
+    },
+    {
+      "domanda": "A = 6, B = 5, θ = 30°: modulo di A × B",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "ABsinθ.",
+      "spiegazione": "30 · ½."
+    },
+    {
+      "domanda": "B × A rispetto ad A × B è…",
+      "opzioni": [
+        "opposto",
+        "uguale",
+        "nullo",
+        "doppio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "opposto",
+      "spiegazione": "Anticommutativo."
+    },
+    {
+      "domanda": "Una forza perpendicolare allo spostamento compie un lavoro…",
+      "opzioni": [
+        "nullo",
+        "massimo",
+        "negativo",
+        "uguale a F·s"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nullo",
+      "spiegazione": "cos 90° = 0."
+    }
+  ]
+}

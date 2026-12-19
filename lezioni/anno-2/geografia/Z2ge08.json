@@ -1,0 +1,385 @@
+{
+  "id": "Z2ge08",
+  "titolo": "Sviluppo e disuguaglianze: PIL, ISU e Nord e Sud del mondo",
+  "anno": 2,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Due bambini nati lo stesso giorno: uno a Oslo, uno a Niamey, in Niger. Secondo i dati ONU (circa 2022), il primo può aspettarsi di vivere circa 83 anni, il secondo circa 62: oltre 20 anni di differenza. Lo sviluppo si può misurare, e capire che cosa misura ogni indicatore è il primo passo.",
+    "goals": [
+      "Distinguere crescita economica e sviluppo",
+      "Calcolare il PIL pro capite e riconoscerne i limiti",
+      "Spiegare l'ISU e i suoi tre componenti",
+      "Distinguere media e mediana in una distribuzione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>PIL</b> (prodotto interno lordo) è il valore dei beni e servizi prodotti in un Paese in un anno. Il <b>PIL pro capite</b> è il PIL diviso per gli abitanti. Ma <b>crescita</b> e <b>sviluppo</b> non sono la stessa cosa: la crescita riguarda i soldi, lo sviluppo anche la salute, l'istruzione e i diritti. Il PIL pro capite dice quanto si produce <b>in media</b>, non chi lo riceve.",
+      "spiegazioni_alternative": [
+        "PIL pro capite = PIL / abitanti.",
+        "Crescita = più produzione. Sviluppo = vita migliore (salute, istruzione, diritti, reddito)."
+      ],
+      "esempio_svolto": [
+        "PIL pro capite",
+        "Dati (inventati): Paese Alfa PIL 600 miliardi €, 60 milioni di abitanti.",
+        "600.000.000.000 / 60.000.000 = 10.000.",
+        "Il PIL pro capite è 10.000 € per abitante.",
+        "Un Paese Beta con PIL 50 miliardi e 5 milioni di abitanti ha lo stesso valore: 10.000 €."
+      ],
+      "prova": {
+        "domanda": "PIL 90 miliardi di €, 3 milioni di abitanti. PIL pro capite?",
+        "opzioni": [
+          "270.000 €",
+          "300 €",
+          "30.000 €",
+          "3.000 €"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "90.000.000.000 / 3.000.000 = 30.000 €."
+      },
+      "perche": "Un indicatore è utile per un aspetto preciso. Se lo usi per qualcos'altro, trai conclusioni sbagliate: il PIL pro capite non dice nulla su quanto è distribuita la ricchezza."
+    },
+    {
+      "testo": "L'<b>ISU</b> (indice di sviluppo umano, dell'ONU) misura tre cose: <b>salute</b> (aspettativa di vita alla nascita), <b>istruzione</b> (anni di scuola) e <b>reddito</b> (reddito nazionale lordo pro capite). Ogni componente ha un valore fra 0 e 1; l'ISU è la <b>media geometrica</b> dei tre. Un ISU da 0,800 in su è «molto alto»; 0,700-0,799 «alto»; 0,550-0,699 «medio»; sotto 0,550 «basso». Nel rapporto 2023-24 (dati 2022) la Norvegia e la Svizzera sono intorno a 0,97, l'Italia intorno a 0,91, il Niger intorno a 0,39.",
+      "spiegazioni_alternative": [
+        "Tre componenti: vivere a lungo, sapere, avere un reddito dignitoso.",
+        "Media geometrica = radice cubica del prodotto dei tre indici."
+      ],
+      "esempio_svolto": [
+        "ISU con tre indici",
+        "Dati (inventati): salute 0,9; istruzione 0,8; reddito 0,6.",
+        "Prodotto: 0,9 × 0,8 × 0,6 = 0,432.",
+        "Radice cubica: 0,432^(1/3) ≈ 0,756.",
+        "Con la media aritmetica avremmo 0,767: la geometrica è un po' più bassa."
+      ],
+      "prova": {
+        "domanda": "Un Paese ha ISU 0,756. In quale gruppo si colloca?",
+        "opzioni": [
+          "Basso (sotto 0,550)",
+          "Alto (0,700-0,799)",
+          "Molto alto (da 0,800)",
+          "Medio (0,550-0,699)"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "0,756 è fra 0,700 e 0,799: gruppo «alto»."
+      },
+      "perche": "La media geometrica penalizza chi è molto indietro in una dimensione: un Paese ricco ma con poca istruzione non ottiene un ISU alto."
+    },
+    {
+      "testo": "Il mondo si divide spesso in <b>Nord</b> e <b>Sud</b> del mondo: i Paesi con reddito alto e sviluppo alto e quelli con reddito basso e sviluppo più basso. Le linee non seguono l'equatore: l'Australia è a sud ma è un Paese ricco. Anche la <b>struttura dell'economia</b> cambia: nei Paesi poveri pesa molto il settore primario (agricoltura), in quelli ricchi domina il terziario (servizi).",
+      "spiegazioni_alternative": [
+        "Paesi ricchi: servizi prevalenti. Paesi poveri: agricoltura più importante.",
+        "Nord e Sud del mondo sono categorie economiche, non geografiche."
+      ],
+      "prova": {
+        "domanda": "Quale settore pesa di più in un Paese ad alto reddito?",
+        "opzioni": [
+          "Il primario (agricoltura)",
+          "Il secondario sempre",
+          "Nessuno",
+          "Il terziario (servizi)"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nei Paesi ricchi i servizi sono la quota più grande dell'economia."
+      },
+      "perche": "Quando un Paese è molto legato a un solo prodotto agricolo, un cattivo raccolto o un calo del prezzo mondiale lo mette in crisi. Un'economia con più settori è più stabile.",
+      "interattivo": true
+    },
+    {
+      "testo": "Anche dentro un Paese le <b>disuguaglianze</b> contano. La <b>media</b> si calcola sommando i valori e dividendo; la <b>mediana</b> è il valore centrale quando i redditi sono messi in ordine. Se pochi guadagnano moltissimo, la media sale ma la mediana no. Secondo il World Inequality Report (2022, dati 2021), il 10 % più ricco della popolazione mondiale possiede circa il <b>76 %</b> della ricchezza, la metà più povera circa il <b>2 %</b>.",
+      "spiegazioni_alternative": [
+        "Media: somma / numero. Mediana: il valore in mezzo.",
+        "Pochi valori molto alti alzano la media, non la mediana."
+      ],
+      "esempio_svolto": [
+        "Media e mediana",
+        "Dati (inventati): redditi mensili di 5 persone: 10, 10, 10, 10 e 60 (in centinaia di euro).",
+        "Media = (10+10+10+10+60)/5 = 20.",
+        "Mediana: ordini i valori; il terzo è 10.",
+        "La media (20) è doppia rispetto alla mediana (10)."
+      ],
+      "prova": {
+        "domanda": "Redditi: 8, 8, 9, 10, 55. Qual è la mediana?",
+        "opzioni": [
+          "55",
+          "9",
+          "18",
+          "8"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Ordinati: 8, 8, 9, 10, 55. Il valore centrale è 9. La media sarebbe 18."
+      },
+      "perche": "Chi cita solo la media può nascondere una grande disuguaglianza. La mediana è più vicina a ciò che vive una persona «tipica»."
+    },
+    {
+      "testo": "Come si valuta una fonte di dati? Chi ha scritto, quando, con quale scopo, con quali metodi. Qui sotto confronti tre fonti sul tema «povertà». Per ognuna guarda la vicinanza ai fatti, la parzialità e la ricchezza di dettagli. Una buona fonte dichiara anno e metodo; un post senza anno né metodo va controllato.",
+      "spiegazioni_alternative": [
+        "Controlla: chi, quando, perché, come.",
+        "Se manca l'anno, il dato non è confrontabile."
+      ],
+      "prova": {
+        "domanda": "Quale fonte è più affidabile per confrontare due Paesi?",
+        "opzioni": [
+          "Un titolo di giornale senza dati",
+          "Un post senza data né autore",
+          "Un rapporto con anno e metodo",
+          "Un messaggio inoltrato da amici"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La fonte è affidabile quando puoi controllare chi ha misurato, quando e come."
+      },
+      "perche": "Un dato senza fonte è un'opinione. Prima di usare un numero, cerca chi l'ha prodotto, quando, e con quale metodo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "PIL di 240 miliardi di € e 8 milioni di abitanti. PIL pro capite in €?",
+      "risposta_numerica": 30000,
+      "tolleranza": 50,
+      "suggerimento": "PIL diviso abitanti.",
+      "spiegazione": "240.000.000.000 / 8.000.000 = 30.000 €."
+    },
+    {
+      "domanda": "Quali tre componenti ha l'ISU?",
+      "opzioni": [
+        "Salute, clima e debito",
+        "Istruzione, armi e reddito",
+        "Reddito, popolazione e superficie",
+        "Salute, istruzione e reddito"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Salute, istruzione e reddito",
+      "spiegazione": "L'ISU combina aspettativa di vita, istruzione e reddito."
+    },
+    {
+      "domanda": "Salute 0,81; istruzione 0,64; reddito 0,64. Qual è la media geometrica (arrotonda a 3 decimali)?",
+      "risposta_numerica": 0.693,
+      "tolleranza": 0.003,
+      "suggerimento": "Prodotto, poi radice cubica.",
+      "spiegazione": "0,81 × 0,64 × 0,64 = 0,3318; radice cubica ≈ 0,693."
+    },
+    {
+      "domanda": "Un ISU di 0,92 è…",
+      "opzioni": [
+        "Basso o molto basso",
+        "Alto, ma non altissimo",
+        "Molto alto",
+        "Medio-basso"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Molto alto",
+      "spiegazione": "Da 0,800 in su è «molto alto»."
+    },
+    {
+      "domanda": "Redditi: 4, 5, 6, 7, 28. Qual è la media?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma / 5.",
+      "spiegazione": "(4+5+6+7+28)/5 = 50/5 = 10."
+    },
+    {
+      "domanda": "Quale frase descrive meglio la mediana?",
+      "opzioni": [
+        "Il valore centrale dei dati ordinati",
+        "La somma di tutti i dati",
+        "Il valore più alto dei dati",
+        "La differenza tra massimo e minimo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il valore centrale dei dati ordinati",
+      "spiegazione": "La mediana divide i dati ordinati in due metà uguali."
+    },
+    {
+      "domanda": "I Paesi del «Sud del mondo» sono…",
+      "opzioni": [
+        "Solo quelli a sud dell'equatore",
+        "Solo quelli senza sbocco sul mare",
+        "Quelli con più abitanti di tutti",
+        "Quelli con reddito e sviluppo più bassi"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Quelli con reddito e sviluppo più bassi",
+      "spiegazione": "Nord e Sud sono categorie economiche: l'Australia, a sud, è un Paese ricco."
+    },
+    {
+      "domanda": "Perché la media può essere ingannevole?",
+      "opzioni": [
+        "Perché non usa i numeri",
+        "Pochi valori molto alti la innalzano",
+        "Perché non si può calcolare",
+        "Perché è sempre uguale alla mediana"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Pochi valori molto alti la innalzano",
+      "spiegazione": "Pochi valori estremi alzano la media ma non la mediana."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ge-08-a",
+      "type": "ordina",
+      "lez": "Z2ge08",
+      "liv": "medio",
+      "titolo": "Come si calcola l’ISU",
+      "q": "Ordina i passaggi.",
+      "items": [
+        "Ricavare i tre indici: salute, istruzione, reddito",
+        "Moltiplicare i tre indici",
+        "Calcolare la radice cubica del prodotto",
+        "Collocare il risultato nel gruppo di sviluppo (basso, medio, alto, molto alto)"
+      ],
+      "nota": "L’ISU è la media geometrica dei tre indici."
+    },
+    {
+      "id": "esz2ge-08-c",
+      "type": "completa",
+      "lez": "Z2ge08",
+      "liv": "medio",
+      "titolo": "Sviluppo e indicatori",
+      "q": "Completa.",
+      "righe": [
+        "Il PIL pro capite è il PIL diviso per il numero di {{t:abitanti}}.",
+        "L’ISU combina salute, istruzione e {{t:reddito}}.",
+        "Un ISU di 0,85 è nel gruppo {{s:basso|medio|*molto alto}}.",
+        "Se pochi guadagnano moltissimo, la {{s:*media|mediana|moda}} sale più della mediana.",
+        "Nord e Sud del mondo sono categorie {{s:geografiche|*economiche|climatiche}}."
+      ]
+    },
+    {
+      "id": "esz2ge-08-p",
+      "type": "problema",
+      "lez": "Z2ge08",
+      "liv": "medio",
+      "titolo": "PIL, ISU e redditi",
+      "q": "Calcola con i dati dell’esercizio (valori inventati).",
+      "min": 8,
+      "dati": [
+        "Paese Gamma: PIL 240 miliardi €; 8 milioni di abitanti",
+        "Indici: salute 0,9; istruzione 0,8; reddito 0,7",
+        "Redditi di 5 persone (centinaia di €): 4, 5, 6, 7, 28"
+      ],
+      "parti": [
+        {
+          "q": "PIL pro capite di Gamma (€).",
+          "sol": {
+            "v": 30000,
+            "u": "€",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "240.000.000.000 / 8.000.000."
+          ],
+          "svolto": [
+            "240.000.000.000 / 8.000.000 = 30.000 €."
+          ]
+        },
+        {
+          "q": "ISU di Gamma (media geometrica, tre decimali).",
+          "sol": {
+            "v": 0.796,
+            "tol": 0.003
+          },
+          "hint": [
+            "Moltiplica i tre indici e fai la radice cubica."
+          ],
+          "errs": [
+            {
+              "v": 0.8,
+              "msg": "Hai fatto la media aritmetica; l’ISU usa la media geometrica."
+            }
+          ],
+          "svolto": [
+            "0,9 × 0,8 × 0,7 = 0,504; radice cubica ≈ 0,796."
+          ]
+        },
+        {
+          "q": "Media dei redditi.",
+          "sol": {
+            "v": 10,
+            "tol": 0.1
+          },
+          "hint": [
+            "Somma e dividi per 5."
+          ],
+          "svolto": [
+            "(4+5+6+7+28)/5 = 50/5 = 10."
+          ]
+        },
+        {
+          "q": "Mediana dei redditi.",
+          "sol": {
+            "v": 6,
+            "tol": 0.1
+          },
+          "hint": [
+            "Il valore al centro quando sono in ordine."
+          ],
+          "svolto": [
+            "Ordinati: 4, 5, 6, 7, 28. Il valore centrale è 6."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ge-08-ap",
+      "type": "aperta",
+      "lez": "Z2ge08",
+      "liv": "medio",
+      "titolo": "Oltre il PIL",
+      "q": "Perché il PIL pro capite non basta a dire quanto un Paese è sviluppato?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa non dice il PIL pro capite?",
+        "Che cosa aggiunge l’ISU?"
+      ],
+      "modello": "Il PIL pro capite è una media: non dice come è distribuita la ricchezza, perché pochi molto ricchi possono alzare la media. Non misura neppure la salute e l’istruzione. L’indice di sviluppo umano, l’ISU, aggiunge l’aspettativa di vita e gli anni di scuola al reddito, e dà un quadro più completo.",
+      "concetti": [
+        {
+          "k": "med",
+          "nome": "Il PIL pro capite è una media",
+          "sin": [
+            "media",
+            "in media"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dis",
+          "nome": "Distribuzione della ricchezza",
+          "sin": [
+            "distribuita",
+            "distribuzione",
+            "disuguaglianz",
+            "pochi molto ricchi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sal",
+          "nome": "Salute e istruzione",
+          "sin": [
+            "salute",
+            "istruzione",
+            "anni di scuola",
+            "aspettativa di vita"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "isu",
+          "nome": "ISU",
+          "sin": [
+            "isu",
+            "sviluppo umano"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

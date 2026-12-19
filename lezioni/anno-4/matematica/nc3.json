@@ -1,0 +1,132 @@
+{
+  "id": "nc3",
+  "titolo": "Forma trigonometrica",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un numero complesso si può scrivere con due coordinate (a, b) oppure con distanza e angolo, come le coordinate polari. Con distanza e angolo la moltiplicazione diventa quasi banale: si moltiplicano le distanze e si sommano gli angoli.",
+    "goals": [
+      "Scrivere z come ρ(cos θ + i sin θ)",
+      "Calcolare modulo e argomento",
+      "Moltiplicare e dividere in forma trigonometrica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Ogni z = a + bi ha un <b>modulo ρ = |z|</b> e un <b>argomento θ</b>, l'angolo del vettore con l'asse reale. Da qui a = ρ cos θ e b = ρ sin θ, quindi <b>z = ρ(cos θ + i sin θ)</b>: la <b>forma trigonometrica</b>.",
+      "spiegazioni_alternative": [
+        "Per trovare θ usa tan θ = b/a, ma guarda sempre il quadrante: i segni di a e b ti dicono dove sei."
+      ],
+      "esempio_svolto": [
+        "Scrivere 1 + i in forma trigonometrica",
+        "ρ = √(1 + 1) = √2.",
+        "tan θ = 1 e il punto è nel primo quadrante: θ = π/4.",
+        "1 + i = <b>√2 (cos π/4 + i sin π/4)</b>."
+      ],
+      "prova": {
+        "domanda": "Il modulo di −√3 + i è…",
+        "opzioni": [
+          "2",
+          "√2",
+          "4",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(3 + 1) = 2."
+      },
+      "perche": "Sono le coordinate polari: distanza e angolo al posto di ascissa e ordinata. Le formule di seno e coseno del cerchio fanno il lavoro.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Prodotto</b>: si moltiplicano i moduli e si <b>sommano gli argomenti</b>: z₁z₂ = ρ₁ρ₂[cos(θ₁ + θ₂) + i sin(θ₁ + θ₂)]. Trascina z₁ e z₂ e guarda gli angoli.",
+      "approfondimento": "Moltiplicare per i è ruotare di 90°: |i| = 1 e l'argomento è π/2, quindi z·i ha lo stesso modulo e l'angolo aumentato di π/2.",
+      "spiegazioni_alternative": [
+        "Moltiplicare = ruotare + scalare. Il numero per cui moltiplichi decide di quanto ruotare (argomento) e di quanto allungare (modulo)."
+      ],
+      "prova": {
+        "domanda": "Se |z₁| = 2 e |z₂| = 3, quanto vale |z₁z₂|?",
+        "opzioni": [
+          "6",
+          "5",
+          "1,5",
+          "9"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I moduli si moltiplicano."
+      },
+      "perche": "Segue dalle formule di addizione di seno e coseno. Moltiplicare per un numero complesso significa ruotare e ingrandire.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Quoziente</b>: si dividono i moduli e si <b>sottraggono gli argomenti</b>: z₁/z₂ = (ρ₁/ρ₂)[cos(θ₁ − θ₂) + i sin(θ₁ − θ₂)].",
+      "spiegazioni_alternative": [
+        "Dividere è il contrario di moltiplicare: nella moltiplicazione moduli si moltiplicano e angoli si sommano; nella divisione i moduli si dividono e gli angoli si sottraggono. Esempio: (6, 80°)/(2, 30°) = (3, 50°)."
+      ],
+      "esempio_svolto": [
+        "z₁ ha ρ = 6 e θ = 90°, z₂ ha ρ = 2 e θ = 30°. Quanto vale z₁/z₂?",
+        "Modulo: 6/2 = 3.",
+        "Argomento: 90° − 30° = 60°.",
+        "z₁/z₂ = <b>3(cos 60° + i sin 60°)</b>."
+      ],
+      "prova": {
+        "domanda": "Due numeri hanno argomenti 120° e 45°. L'argomento del loro quoziente è…",
+        "opzioni": [
+          "75°",
+          "165°",
+          "5400°",
+          "2,67°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si sottraggono: 120° − 45°."
+      },
+      "perche": "Dividere è l'operazione inversa del moltiplicare: se moltiplicare somma gli angoli, dividere li sottrae."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Modulo di −1 + √3 i",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "√(1 + 3).",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Argomento del numero i",
+      "opzioni": [
+        "90°",
+        "0°",
+        "180°",
+        "45°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "90°",
+      "spiegazione": "Sta in cima all'asse verticale."
+    },
+    {
+      "domanda": "z₁ ha modulo 2 e argomento 40°, z₂ ha modulo 5 e argomento 20°. Modulo di z₁z₂?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "Si moltiplicano.",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "Stessi dati: argomento di z₁z₂ in gradi?",
+      "risposta_numerica": 60,
+      "tolleranza": 0.01,
+      "suggerimento": "Si sommano.",
+      "spiegazione": "40° + 20° = 60°."
+    },
+    {
+      "domanda": "Moltiplicare per i equivale a…",
+      "opzioni": [
+        "ruotare di 90° in senso antiorario",
+        "ruotare di 90° in senso orario",
+        "raddoppiare",
+        "riflettere sull'asse reale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ruotare di 90° in senso antiorario",
+      "spiegazione": "|i| = 1 e arg i = 90°."
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "id": "z3l47",
+  "titolo": "Versione: Cesare, l'aquilifero (BG IV,25)",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un soldato si getta in acqua con l'aquila: il coraggio di un solo uomo. In quattro frasi di Cesare incontri un ablativo assoluto, un imperativo, un futuro anteriore e un cum narrativo.",
+    "goals": [
+      "Tradurre quattro frasi con aiuto lessicale graduato",
+      "Riconoscere l'ablativo assoluto, l'imperativo e il congiuntivo",
+      "Riconoscere la prima persona del soldato",
+      "Ricostruire la scena nei suoi momenti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Il contesto.</b> Nel 55 a.C. Cesare sbarca per la prima volta in <b>Britannia</b>. Le navi sono vicine alla riva, l'acqua è alta, i nemici aspettano sulla spiaggia. I soldati esitano a scendere. Un portatore d'aquila (l'<i>aquilifer</i>) della decima legione decide di muoversi per primo. Il brano ha <b>quattro frasi</b>, adattate da <i>De bello Gallico</i> IV,25. Costrutti nuovi: <b>1. Il participio</b>: <i>cunctantibus</i> (presente) e <i>contestatus</i> (perfetto di un deponente). <b>2. L'ablativo assoluto</b>: nome + participio in ablativo = «mentre ...». <b>3. Il cum narrativo</b>: cum + congiuntivo piuccheperfetto = «dopo che ebbe ...».",
+      "spiegazioni_alternative": [
+        "Participio presente: -ans, -antis; ablativo assoluto: «mentre ...».",
+        "Cum narrativo = «dopo che»."
+      ],
+      "esempio_svolto": [
+        "Leggere la scena in cinque tempi",
+        "1. I nostri soldati esitano.",
+        "2. Il portatore d'aquila invoca gli dèi e parla.",
+        "3. Si getta in acqua e va verso i nemici; gli altri lo seguono."
+      ],
+      "prova": {
+        "domanda": "Che cosa è un ablativo assoluto?",
+        "opzioni": [
+          "Un nome e un participio in ablativo, senza legame sintattico",
+          "Un participio perfetto concordato con il soggetto",
+          "Un nome in ablativo retto da una preposizione",
+          "Un ablativo di mezzo con il verbo al congiuntivo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È una proposizione indipendente dalla frase: nome e participio in ablativo, senza preposizione, con valore temporale o causale."
+      },
+      "perche": "L'aquila era l'insegna di ogni legione. Perderla in battaglia era, per i soldati, il peggiore dei disonori."
+    },
+    {
+      "testo": "<b>Frase 1 di 4.</b> «<i>Nostris militibus cunctantibus, qui decimae legionis aquilam ferebat deos contestatus est.</i>» La frase comincia con due parole in ablativo che non hanno un verbo: che cosa sono?",
+      "spiegazioni_alternative": [
+        "Ablativo assoluto = proposizione temporale o causale.",
+        "Participio presente = azione contemporanea."
+      ],
+      "esempio_svolto": [
+        "Riconoscere l'ablativo assoluto",
+        "Cerca un nome e un participio in ablativo: <i>nostris militibus cunctantibus</i>.",
+        "Nessun verbo finito li regge: sono «assoluti».",
+        "Traduci con «mentre»: «mentre i nostri soldati esitavano»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «nostris militibus cunctantibus»?",
+        "opzioni": [
+          "Mentre i nostri soldati esitavano",
+          "Dopo che i nostri soldati hanno esitato",
+          "Con i nostri soldati che esiteranno",
+          "Ai nostri soldati che esitano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ablativo assoluto con participio presente: azione contemporanea, quindi «mentre ... esitavano»."
+      },
+      "perche": "Un nome in ablativo con un <b>participio</b> in ablativo, senza altri legami nella frase, è un <b>ablativo assoluto</b>. Equivale a una proposizione temporale o causale: «mentre i nostri soldati esitavano». <i>Cunctantibus</i> è un <b>participio presente</b> (-ans, -antis): indica un'azione contemporanea al verbo principale. Il <b>relativo</b> <i>qui</i> non ha un antecedente scritto: si traduce «colui che».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Frase 2 di 4.</b> «<i>Desilite, inquit, commilitones, nisi vultis aquilam hostibus prodere.</i>» Chi parla e chi ascolta? Che modo ha il primo verbo?",
+      "spiegazioni_alternative": [
+        "Imperativo = ordine; vocativo = chi ascolta.",
+        "Nisi = se non: protasi dell'ipotetica."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un ordine",
+        "Cerca il verbo in -ite senza soggetto espresso: <i>desilite</i>, 2ª plurale.",
+        "Cerca il nome di chi ascolta: <i>commilitones</i>, vocativo.",
+        "Aggiungi la condizione: «se non volete»."
+      ],
+      "prova": {
+        "domanda": "Che cosa è «commilitones» in questa frase?",
+        "opzioni": [
+          "Un nominativo plurale: soggetto di vultis",
+          "Un genitivo singolare: specificazione di aquilam",
+          "Un accusativo plurale: oggetto di prodere",
+          "Un vocativo plurale: il nome di chi ascolta"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il vocativo plurale ha la forma del nominativo. Qui è un'apostrofe: il soggetto di vultis è implicito (voi)."
+      },
+      "perche": "Le parole del soldato sono al discorso <b>diretto</b>. <i>Desilite</i> è un <b>imperativo</b> (un ordine); <i>commilitones</i> è un <b>vocativo</b>, cioè il nome di chi ascolta; <i>nisi vultis ... prodere</i> è una condizione negativa: «se non volete». Il verbo <i>volo</i> regge l'<b>infinito</b> (<i>prodere</i>), come in italiano «volete consegnare». Alcune edizioni hanno <i>milites</i> al posto di <i>commilitones</i>: il senso non cambia.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Frase 3 di 4.</b> «<i>Ego certe meum rei publicae atque imperatori officium praestitero.</i>» Il soldato parla di sé: dove sta il «io»?",
+      "spiegazioni_alternative": [
+        "Futuro anteriore: tema del perfetto + -ero, -eris, -erit.",
+        "Ego espresso = enfasi."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il futuro anteriore",
+        "Cerca il tema del perfetto: <i>praestit-</i>.",
+        "Aggiungi -ero: la 1ª singolare del futuro anteriore.",
+        "Traduci con «avrò» + participio: «avrò adempiuto»."
+      ],
+      "prova": {
+        "domanda": "Perché nella frase compare il pronome «ego»?",
+        "opzioni": [
+          "Perché è un vocativo, come commilitones",
+          "Perché è l'oggetto diretto di praestitero",
+          "Per enfasi: di solito il soggetto non si scrive",
+          "Perché il verbo latino non indica la persona"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La persona è già nella desinenza -ero. Il pronome si aggiunge solo per sottolineare «io»."
+      },
+      "perche": "Qui parla il soldato, in <b>prima persona</b>: Cesare, che nel libro parla di sé in terza persona, dà la parola a un altro. Il pronome <i>ego</i> è <b>espresso</b> per forza espressiva (<i>io</i>, almeno). <i>Praestitero</i> è un <b>futuro anteriore</b>: «avrò adempiuto». Indica un'azione che sarà già compiuta in un momento futuro, qui quando il soldato si sarà gettato in acqua. <i>Rei publicae</i> e <i>imperatori</i> sono <b>dativi</b> di termine.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Frase 4 di 4.</b> «<i>Hoc cum voce magna dixisset, se ex navi proiecit atque in hostes aquilam ferre coepit.</i>» Ci sono tre verbi finiti: il primo si trova all'inizio, ma non è quello principale.",
+      "spiegazioni_alternative": [
+        "Cum + congiuntivo piuccheperfetto = «dopo che» + anteriorità.",
+        "Se = riflessivo; coepit + infinito = «cominciò a»."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il cum narrativo",
+        "Cerca cum e un congiuntivo in fondo alla subordinata: <i>cum ... dixisset</i>.",
+        "Il congiuntivo piuccheperfetto indica un fatto anteriore alla principale.",
+        "Traduci con «dopo che ebbe detto» o «dopo aver detto»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «cum ... dixisset»?",
+        "opzioni": [
+          "Dopo che ebbe detto",
+          "Anche se dirà ciò",
+          "Mentre dice a gran voce",
+          "Con il dire a gran voce"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cum narrativo con piuccheperfetto congiuntivo: anteriorità, «dopo che ebbe detto»."
+      },
+      "perche": "<b>Cum</b> + <b>congiuntivo piuccheperfetto</b> (<i>dixisset</i>) è un <b>cum narrativo</b>: racconta ciò che era già accaduto prima dell'azione principale. Si rende con «dopo che» + trapassato remoto, oppure con «dopo aver detto». <i>Se</i> è il <b>riflessivo</b>: <i>se proicere</i> = «gettarsi». <i>Coepit</i> viene da <i>coepi</i>, verbo che ha solo il perfetto: regge l'<b>infinito</b> (<i>ferre</i>).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Ricostruiamo la scena.</b> Il portatore d'aquila è uno solo, ma la scena ha cinque momenti: l'esitazione, l'invocazione agli dèi, il discorso («saltate giù ... io avrò adempiuto il mio dovere»), il salto con l'aquila, la reazione dei compagni. Cesare aggiunge una frase finale: <i>Tum nostri cohortati inter se, ne tantum dedecus admitteretur, universi ex navi desiluerunt.</i> «Allora i nostri, incitandosi a vicenda perché non avvenisse un tale disonore, saltarono tutti giù dalla nave.» <i>Ne admitteretur</i> è una <b>finale negativa</b> con il congiuntivo imperfetto; <i>cohortati</i> è un participio perfetto di deponente.",
+      "spiegazioni_alternative": [
+        "Finale negativa: ne + congiuntivo = «perché non».",
+        "Cohortati = participio perfetto di deponente: «incitandosi»."
+      ],
+      "esempio_svolto": [
+        "Mettere in ordine la scena",
+        "Esitano e non scendono.",
+        "Il portatore d'aquila parla e si getta.",
+        "Gli altri lo seguono per evitare il disonore."
+      ],
+      "prova": {
+        "domanda": "Perché i soldati saltano giù dalla nave, secondo Cesare?",
+        "opzioni": [
+          "Per paura di restare soli sulla nave",
+          "Per rubare l'aquila ai nemici sulla riva",
+          "Per evitare il disonore di perdere l'aquila",
+          "Per ordine diretto di un centurione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La finale ne admitteretur dice lo scopo: evitare il disonore."
+      },
+      "perche": "Il comportamento di uno solo cambia quello di tutti: è il motivo per cui Cesare racconta l'episodio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale funzione ha «nostris militibus cunctantibus» nella frase 1?",
+      "opzioni": [
+        "Soggetto della principale: «i soldati esitanti»",
+        "Complemento di termine: «ai soldati che esitano»",
+        "Complemento di compagnia: «con i soldati che esitano»",
+        "Ablativo assoluto: «mentre i nostri soldati esitavano»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ablativo assoluto: «mentre i nostri soldati esitavano»",
+      "spiegazione": "Nome e participio presente in ablativo senza preposizione: ablativo assoluto."
+    },
+    {
+      "domanda": "Che cosa esprime «desilite» nella frase 2?",
+      "opzioni": [
+        "Un'azione: infinito presente",
+        "Un ordine: imperativo plurale",
+        "Un desiderio: congiuntivo presente plurale",
+        "Un fatto: indicativo presente plurale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un ordine: imperativo plurale",
+      "spiegazione": "Desilite è un imperativo. L'indicativo sarebbe desilitis."
+    },
+    {
+      "domanda": "Quale traduzione di «nisi vultis aquilam prodere» è corretta?",
+      "opzioni": [
+        "Anche se non volete consegnare l'aquila",
+        "Affinché non vogliate consegnare l'aquila",
+        "Se non volete consegnare l'aquila",
+        "Poiché non volete consegnare l'aquila"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Se non volete consegnare l'aquila",
+      "spiegazione": "Nisi = se non, con l'indicativo vultis: una condizione."
+    },
+    {
+      "domanda": "In «ego ... praestitero» che tempo è «praestitero»?",
+      "opzioni": [
+        "Perfetto indicativo, 1ª persona plurale",
+        "Congiuntivo perfetto, 1ª persona singolare",
+        "Futuro anteriore, 1ª persona singolare",
+        "Futuro semplice, 1ª persona singolare"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Futuro anteriore, 1ª persona singolare",
+      "spiegazione": "Tema del perfetto più -ero: futuro anteriore. Il futuro semplice sarebbe praestabo."
+    },
+    {
+      "domanda": "Come si traduce «cum ... dixisset» nella frase 4?",
+      "opzioni": [
+        "Se avesse detto",
+        "Dopo che ebbe detto",
+        "Mentre dice",
+        "Con il dire"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Dopo che ebbe detto",
+      "spiegazione": "Cum narrativo con il piuccheperfetto congiuntivo: anteriorità."
+    },
+    {
+      "domanda": "Perché nella frase 3 compare il pronome «ego»?",
+      "opzioni": [
+        "Perché Cesare scrive sempre in prima persona",
+        "Per enfasi: il soldato sottolinea il proprio impegno",
+        "Per correggere una forma verbale sbagliata",
+        "Perché è l'oggetto di praestitero"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Per enfasi: il soldato sottolinea il proprio impegno",
+      "spiegazione": "La persona è già nella desinenza. Il soldato dice «io, almeno»."
+    },
+    {
+      "domanda": "Quanti verbi di modo finito ha «Hoc cum voce magna dixisset, se ex navi proiecit atque in hostes aquilam ferre coepit»?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Conta i verbi con la persona. Ferre è un infinito.",
+      "spiegazione": "I verbi finiti sono dixisset, proiecit e coepit; ferre è un infinito."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l47-c1",
+      "type": "completa",
+      "lez": "z3l47",
+      "liv": "base",
+      "titolo": "Traduci: frase 1",
+      "q": "Completa la traduzione. Frase latina: <i>Nostris militibus cunctantibus, qui decimae legionis aquilam ferebat deos contestatus est.</i>",
+      "righe": [
+        "{{r:Mentre|Quando|Poiché|Siccome|Dato che}} i nostri soldati {{r:esitavano|indugiavano|tentennavano|erano incerti}}, colui che portava l'aquila della decima legione {{r:invocò|chiamò a testimoni|prese a testimoni}} gli dèi."
+      ],
+      "hint": [
+        "Nostris militibus cunctantibus è un ablativo assoluto.",
+        "Contestatus est: deponente, senso attivo."
+      ],
+      "svolto": [
+        "ablativo assoluto: «mentre i nostri soldati esitavano».",
+        "contestatus est: «invocò a testimoni»."
+      ]
+    },
+    {
+      "id": "esla3-z3l47-p1",
+      "type": "problema",
+      "lez": "z3l47",
+      "liv": "medio",
+      "titolo": "Analisi: frase 1",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Nostris militibus cunctantibus, qui decimae legionis aquilam ferebat deos contestatus est.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Cunctantibus» è:",
+          "o": [
+            "gerundio in ablativo singolare: «esitando»",
+            "indicativo presente 3ª plurale: «esitano»",
+            "participio perfetto in ablativo plurale: «esitati»",
+            "participio presente in ablativo plurale, con militibus"
+          ],
+          "a": 3,
+          "svolto": [
+            "Il suffisso -antibus segna il participio presente (-ans, -antis) all'ablativo plurale."
+          ],
+          "hint": [
+            "Guarda il suffisso -antibus."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Qui» ha funzione di:",
+          "o": [
+            "complemento di compagnia: «con il quale»",
+            "soggetto: pronome relativo, «colui che»",
+            "oggetto di ferebat: «che cosa portava»",
+            "pronome interrogativo: «chi?»"
+          ],
+          "a": 1,
+          "svolto": [
+            "Qui è nominativo singolare maschile: regge ferebat e il verbo principale."
+          ],
+          "hint": [
+            "Il verbo ferebat ha già l'oggetto aquilam."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Contestatus est» è:",
+          "o": [
+            "presente passivo: «è invocato»",
+            "perfetto passivo regolare: «fu invocato»",
+            "piuccheperfetto attivo: «aveva invocato»",
+            "perfetto di un deponente: «invocò a testimoni»"
+          ],
+          "a": 3,
+          "svolto": [
+            "Contestor è un deponente: participio perfetto + est con senso attivo."
+          ],
+          "hint": [
+            "Contestor è deponente."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l47-o1",
+      "type": "ordina",
+      "lez": "z3l47",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 1",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Nostris militibus cunctantibus, qui decimae legionis aquilam ferebat deos contestatus est.</i>",
+      "items": [
+        "Mentre i nostri soldati esitavano,",
+        "colui che portava",
+        "l'aquila della decima legione",
+        "invocò gli dèi."
+      ],
+      "nota": "Prima la subordinata (ablativo assoluto), poi il soggetto, poi il verbo."
+    },
+    {
+      "id": "esla3-z3l47-c2",
+      "type": "completa",
+      "lez": "z3l47",
+      "liv": "medio",
+      "titolo": "Traduci: frase 2",
+      "q": "Completa la traduzione. Frase latina: <i>Desilite, inquit, commilitones, nisi vultis aquilam hostibus prodere.</i>",
+      "righe": [
+        "«{{r:Saltate giù|Saltate|Balzate giù|Balzate}}, {{r:commilitoni|compagni|compagni d'arme|soldati}}», disse, «se non volete {{r:consegnare|tradire}} l'aquila ai nemici.»"
+      ],
+      "hint": [
+        "Desilite è un imperativo plurale.",
+        "Prodere: «consegnare, tradire»."
+      ],
+      "svolto": [
+        "desilite: imperativo, «saltate giù».",
+        "commilitones: vocativo.",
+        "nisi vultis prodere: «se non volete consegnare»."
+      ]
+    },
+    {
+      "id": "esla3-z3l47-p2",
+      "type": "problema",
+      "lez": "z3l47",
+      "liv": "verifica",
+      "titolo": "Analisi: frase 2",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Desilite, inquit, commilitones, nisi vultis aquilam hostibus prodere.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Desilite» è:",
+          "o": [
+            "imperativo presente, 2ª persona plurale",
+            "indicativo presente, 2ª persona plurale: «voi saltate»",
+            "congiuntivo presente, 2ª plurale: «che saltiate»",
+            "infinito presente: «saltare giù»"
+          ],
+          "a": 0,
+          "svolto": [
+            "La forma in -ite senza -s finale è l'imperativo plurale; l'indicativo sarebbe desilitis."
+          ],
+          "hint": [
+            "Confronta con l'indicativo desilitis."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Commilitones» è:",
+          "o": [
+            "accusativo plurale: oggetto di prodere",
+            "nominativo plurale: soggetto di vultis",
+            "genitivo singolare: specificazione di aquilam",
+            "vocativo plurale: chiama i compagni"
+          ],
+          "a": 3,
+          "svolto": [
+            "Il soggetto di vultis è «voi», non espresso: commilitones lo chiama per nome."
+          ],
+          "hint": [
+            "Chi ascolta il soldato?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Nisi vultis» introduce:",
+          "o": [
+            "una protasi ipotetica: «se non volete»",
+            "una causale: «poiché non volete»",
+            "una concessiva: «anche se non volete»",
+            "una finale: «affinché non vogliate»"
+          ],
+          "a": 0,
+          "svolto": [
+            "Nisi = se non: introduce la condizione, con l'indicativo (vultis)."
+          ],
+          "hint": [
+            "Traduci nisi."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l47-o2",
+      "type": "ordina",
+      "lez": "z3l47",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 2",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Desilite, inquit, commilitones, nisi vultis aquilam hostibus prodere.</i>",
+      "items": [
+        "«Saltate giù, commilitoni»,",
+        "disse,",
+        "«se non volete consegnare",
+        "l'aquila ai nemici.»"
+      ],
+      "nota": "Il vocativo sta dopo l'ordine; la condizione chiude la frase."
+    },
+    {
+      "id": "esla3-z3l47-c3",
+      "type": "completa",
+      "lez": "z3l47",
+      "liv": "verifica",
+      "titolo": "Traduci: frase 3",
+      "q": "Completa la traduzione. Frase latina: <i>Ego certe meum rei publicae atque imperatori officium praestitero.</i>",
+      "righe": [
+        "Io, {{r:almeno|certamente|di sicuro|sicuramente|di certo}}, {{r:avrò adempiuto|avrò compiuto|avrò assolto|avrò portato a termine}} il mio dovere verso la repubblica e verso il comandante."
+      ],
+      "hint": [
+        "Praestitero: futuro anteriore, «avrò ...».",
+        "Certe: «almeno, di certo»."
+      ],
+      "svolto": [
+        "praestitero: futuro anteriore, 1ª singolare.",
+        "rei publicae atque imperatori: dativi."
+      ]
+    },
+    {
+      "id": "esla3-z3l47-p3",
+      "type": "problema",
+      "lez": "z3l47",
+      "liv": "medio",
+      "titolo": "Analisi: frase 3",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Ego certe meum rei publicae atque imperatori officium praestitero.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Praestitero» è:",
+          "o": [
+            "futuro anteriore indicativo, 1ª singolare",
+            "piuccheperfetto indicativo, 1ª singolare",
+            "futuro semplice indicativo, 1ª singolare",
+            "perfetto congiuntivo, 1ª singolare"
+          ],
+          "a": 0,
+          "svolto": [
+            "Tema del perfetto + -ero = futuro anteriore. Il futuro semplice sarebbe praestabo."
+          ],
+          "hint": [
+            "Il tema è del perfetto o del presente?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Rei publicae» e «imperatori» sono:",
+          "o": [
+            "accusativi oggetti di praestitero",
+            "ablativi di compagnia",
+            "genitivi dipendenti da officium",
+            "dativi coordinati da atque"
+          ],
+          "a": 3,
+          "svolto": [
+            "Imperatori non può essere genitivo (sarebbe imperatoris): quindi dativo. Rei publicae, coordinato, è dativo."
+          ],
+          "hint": [
+            "Che caso è imperatori?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Meum» concorda con:",
+          "o": [
+            "imperatori, ed è dativo maschile singolare",
+            "ego, ed è nominativo maschile singolare",
+            "officium, ed è accusativo neutro singolare",
+            "rei publicae, ed è dativo femminile singolare"
+          ],
+          "a": 2,
+          "svolto": [
+            "Il possessivo concorda con la cosa posseduta: meum officium."
+          ],
+          "hint": [
+            "Che cosa è «mio»?"
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l47-o3",
+      "type": "ordina",
+      "lez": "z3l47",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 3",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Ego certe meum rei publicae atque imperatori officium praestitero.</i>",
+      "items": [
+        "Io, almeno,",
+        "avrò adempiuto il mio dovere",
+        "verso la repubblica",
+        "e verso il comandante."
+      ],
+      "nota": "Il soggetto, poi il verbo con l'oggetto, poi i due destinatari."
+    },
+    {
+      "id": "esla3-z3l47-c4",
+      "type": "completa",
+      "lez": "z3l47",
+      "liv": "verifica",
+      "titolo": "Traduci: frase 4",
+      "q": "Completa la traduzione. Frase latina: <i>Hoc cum voce magna dixisset, se ex navi proiecit atque in hostes aquilam ferre coepit.</i>",
+      "righe": [
+        "Dopo {{r:aver detto|che ebbe detto}} ciò a gran voce, {{r:si gettò|si buttò|si lanciò}} giù dalla nave e {{r:cominciò|iniziò|si mise}} a portare l'aquila contro i nemici."
+      ],
+      "hint": [
+        "Cum narrativo: anteriorità.",
+        "Coepit + infinito: «cominciò a»."
+      ],
+      "svolto": [
+        "cum dixisset: «dopo aver detto».",
+        "se proiecit: «si gettò».",
+        "coepit ferre: «cominciò a portare»."
+      ]
+    },
+    {
+      "id": "esla3-z3l47-p4",
+      "type": "problema",
+      "lez": "z3l47",
+      "liv": "verifica",
+      "titolo": "Analisi: frase 4",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Hoc cum voce magna dixisset, se ex navi proiecit atque in hostes aquilam ferre coepit.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Dixisset» è:",
+          "o": [
+            "congiuntivo piuccheperfetto, 3ª persona singolare",
+            "indicativo piuccheperfetto, 3ª persona singolare",
+            "congiuntivo imperfetto, 3ª persona singolare",
+            "indicativo perfetto, 3ª persona singolare"
+          ],
+          "a": 0,
+          "svolto": [
+            "Il tema del perfetto dix- più -isset dà il congiuntivo piuccheperfetto."
+          ],
+          "hint": [
+            "Guarda -isset."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Se» è:",
+          "o": [
+            "congiunzione ipotetica: «se»",
+            "pronome personale: «lui», soggetto di proiecit",
+            "ablativo: «con sé», complemento di compagnia",
+            "pronome riflessivo, oggetto di proiecit: «si»"
+          ],
+          "a": 3,
+          "svolto": [
+            "Se è l'accusativo del riflessivo. Se proiecit = «si gettò»."
+          ],
+          "hint": [
+            "Quale verbo regge se?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Cum ... dixisset» è:",
+          "o": [
+            "un cum temporale con l'indicativo: «quando dice»",
+            "un cum narrativo: dopo che ebbe detto",
+            "una preposizione cum + ablativo: «con ciò»",
+            "un cum concessivo: «benché abbia detto»"
+          ],
+          "a": 1,
+          "svolto": [
+            "Cum con il congiuntivo piuccheperfetto: cum narrativo, anteriorità."
+          ],
+          "hint": [
+            "Quale modo ha dixisset?"
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l47-o4",
+      "type": "ordina",
+      "lez": "z3l47",
+      "liv": "base",
+      "titolo": "Ricomponi: frase 4",
+      "q": "Metti in ordine i pezzi della traduzione di <i>Hoc cum voce magna dixisset, se ex navi proiecit atque in hostes aquilam ferre coepit.</i>",
+      "items": [
+        "Dopo aver detto ciò a gran voce,",
+        "si gettò giù dalla nave",
+        "e cominciò a portare l'aquila",
+        "contro i nemici."
+      ],
+      "nota": "L'ordine segue il tempo: prima il discorso, poi il salto, poi l'avanzata."
+    },
+    {
+      "id": "esla3-z3l47-os",
+      "type": "ordina",
+      "lez": "z3l47",
+      "liv": "base",
+      "titolo": "Ricostruisci la scena",
+      "q": "Metti in ordine i momenti della scena di BG IV,25.",
+      "items": [
+        "I soldati esitano perché l'acqua è alta e i nemici sono sulla riva",
+        "Il portatore dell'aquila invoca gli dèi",
+        "Esorta i compagni: «Saltate giù, se non volete tradire l'aquila»",
+        "Si getta in acqua e porta l'aquila contro i nemici",
+        "Gli altri lo seguono per non lasciar avvenire il disonore"
+      ],
+      "nota": "Il gesto di uno solo trascina gli altri."
+    },
+    {
+      "id": "esla3-z3l47-ap",
+      "type": "aperta",
+      "lez": "z3l47",
+      "liv": "medio",
+      "titolo": "La scena dell'aquilifero",
+      "q": "Racconta con parole tue che cosa accade in BG IV,25 e perché il gesto del portatore dell'aquila cambia la situazione. Cita almeno una parola o una frase latina.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "I soldati romani esitano a scendere dalle navi perché l'acqua è alta e i nemici li aspettano sulla riva. Il portatore dell'aquila della decima legione invoca gli dèi e grida «Desilite, commilitones»: se non saltano, l'aquila, che è l'insegna della legione, cadrà in mano ai nemici. Poi si getta in mare e comincia a portarla contro i nemici. Allora gli altri soldati lo seguono tutti, per non lasciare compiersi un tale disonore. Il coraggio di un solo uomo trascina l'intero reparto.",
+      "concetti": [
+        {
+          "k": "esi",
+          "nome": "I soldati esitano (acqua alta, nemici sulla riva)",
+          "sin": [
+            "esita*",
+            "indugia*",
+            "cunct*",
+            "acqua+alta",
+            "altezza+mare",
+            "non osano"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "aqu",
+          "nome": "L'aquila è l'insegna della legione",
+          "sin": [
+            "aquila+insegna",
+            "insegna",
+            "simbolo",
+            "aquilifero"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "dis",
+          "nome": "Perderla è un disonore",
+          "sin": [
+            "disonore",
+            "vergogna",
+            "dedecus",
+            "tradire",
+            "consegn*",
+            "mano+nemici"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sal",
+          "nome": "Il portatore si getta in acqua per primo",
+          "sin": [
+            "si getta",
+            "si gettò",
+            "salta*",
+            "balz*",
+            "si butta",
+            "si buttò",
+            "si lancia",
+            "proiecit",
+            "desilite"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "seg",
+          "nome": "Gli altri lo seguono",
+          "sin": [
+            "seguon*",
+            "seguirono",
+            "imitan*",
+            "tutti+salt*",
+            "tutti+giù",
+            "universi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Parole latine citate",
+          "sin": [
+            "desilite",
+            "commilitones",
+            "aquilam",
+            "prodere",
+            "proiecit",
+            "praestitero",
+            "dedecus",
+            "desiluerunt"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Perché i soldati esitano?",
+        "Che cosa rappresenta l'aquila?",
+        "Che cosa succede dopo il salto?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: la scena e il ruolo del gesto",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: parole latine e termini tecnici",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio dal testo latino citato e spiegato",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

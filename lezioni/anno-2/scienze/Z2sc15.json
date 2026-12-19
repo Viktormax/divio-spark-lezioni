@@ -1,0 +1,354 @@
+{
+  "id": "Z2sc15",
+  "titolo": "Prove dell'evoluzione e origine delle specie",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Se tutti i viventi discendono da antenati comuni, devono esserci tracce. Si cercano in cinque posti: fossili, anatomia, geografia, embrioni e molecole. Poi c'è la domanda più semplice: come nasce una specie nuova?",
+    "goals": [
+      "Elencare e spiegare le principali prove dell'evoluzione",
+      "Distinguere omologie e analogie",
+      "Leggere un albero filogenetico",
+      "Descrivere la speciazione e l'isolamento riproduttivo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Fossili</b>. Mostrano una successione nel tempo e forme di transizione. <i>Archaeopteryx</i> (primo scheletro 1861, in Baviera, circa 150 milioni di anni fa): penne come un uccello, ma denti, coda ossea e artigli come un piccolo dinosauro. <i>Tiktaalik</i> (scoperto in Canada nel 2004 e descritto nel 2006, circa 375 milioni di anni fa): un pesce con collo, polsi e pinne robuste, intermedio fra pesci e tetrapodi. Per i cetacei: <i>Pakicetus</i> (circa 50 milioni di anni fa) camminava, <i>Basilosaurus</i> (circa 40 milioni di anni fa) aveva arti posteriori ridotti.",
+      "spiegazioni_alternative": [
+        "Forme di transizione: Archaeopteryx, Tiktaalik, antenati dei cetacei.",
+        "Strati più antichi: forme più diverse da quelle attuali."
+      ],
+      "esempio_svolto": [
+        "Tiktaalik fu cercato in rocce di circa 375 milioni di anni, l'età in cui secondo la teoria dovevano esistere forme di questo tipo.",
+        "Fu trovato proprio lì."
+      ],
+      "prova": {
+        "domanda": "Perché <i>Archaeopteryx</i> è importante?",
+        "opzioni": [
+          "è il primo mammifero conosciuto in assoluto",
+          "unisce caratteri di rettili-dinosauri e di uccelli",
+          "dimostra che gli uccelli non possono volare",
+          "è un pesce con le zampe"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Penne come gli uccelli, denti e coda ossea come i dinosauri."
+      },
+      "perche": "I fossili sono pochi, perché fossilizzare è raro. Per questo le «lacune» sono normali. Ma le nuove scoperte spesso cadono dove la teoria prevedeva forme intermedie."
+    },
+    {
+      "testo": "<b>Anatomia comparata</b>. Le <b>strutture omologhe</b> hanno la stessa origine ma funzioni diverse: l'arto anteriore di uomo, gatto, balena e pipistrello ha le stesse ossa (omero, radio, ulna, carpo, falangi). Le <b>strutture analoghe</b> hanno la stessa funzione ma origine diversa: l'ala di un insetto e l'ala di un uccello. Le somiglianze fra strutture analoghe si chiamano <b>convergenza</b>: ambienti simili selezionano soluzioni simili (la forma a fuso di delfino e squalo). Gli <b>organi vestigiali</b> hanno perso la funzione originaria: ossa del bacino nelle balene, muscoli per muovere le orecchie nell'uomo.",
+      "spiegazioni_alternative": [
+        "Omologia: stessa origine. Analogia: stessa funzione.",
+        "Convergenza: forme simili in gruppi non imparentati."
+      ],
+      "esempio_svolto": [
+        "Ala di pipistrello e ala di farfalla: analoghe.",
+        "Braccio umano e pinna della balena: omologhi."
+      ],
+      "prova": {
+        "domanda": "L'ala di un uccello e l'ala di un insetto sono…",
+        "opzioni": [
+          "omologhe",
+          "vestigiali",
+          "analoghe",
+          "identiche"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Hanno la stessa funzione (volo) ma origine diversa."
+      },
+      "perche": "Le omologie sono la prova della parentela. Le analogie no: mostrano solo che ambienti simili selezionano forme simili."
+    },
+    {
+      "testo": "<b>Biogeografia</b>. Le Galápagos non hanno specie «uniche per caso»: i loro uccelli e rettili somigliano a quelli del Sudamerica vicino, non a quelli di isole simili ma lontane. I marsupiali dell'Australia derivano da antenati comuni, isolati con la separazione dei continenti. <b>Embriologia</b>: gli embrioni dei vertebrati mostrano fessure e archi simili nelle prime fasi, anche se negli adulti spariscono. <b>Biologia molecolare</b>: il <b>codice genetico</b> è quasi universale: la stessa tripletta codifica lo stesso amminoacido in batteri, piante e animali. Più due specie sono vicine, più il loro DNA e le loro proteine sono simili.",
+      "spiegazioni_alternative": [
+        "Isole: specie simili al continente più vicino.",
+        "DNA: più vicina la parentela, più simili le sequenze."
+      ],
+      "esempio_svolto": [
+        "Il codice genetico è lo stesso in E. coli e nell'uomo: lo si usa per produrre insulina umana nei batteri.",
+        "Prova di antenato comune."
+      ],
+      "prova": {
+        "domanda": "Quale fatto è una prova molecolare dell'evoluzione?",
+        "opzioni": [
+          "il codice genetico è quasi universale",
+          "i fossili sono nelle rocce sedimentarie",
+          "gli embrioni sono piccoli",
+          "le isole sono lontane dai continenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il codice comune dei viventi indica un'origine comune."
+      },
+      "perche": "Nel confronto uomo-scimpanzé le differenze sono circa l'1-2% fra le basi che si possono allineare. Contando anche le inserzioni e le delezioni il valore sale, quindi non esiste un'unica percentuale."
+    },
+    {
+      "testo": "<b>Alberi filogenetici</b>. Ogni ramo è una linea evolutiva; ogni <b>nodo</b> è un <b>antenato comune</b>. Si legge guardando quanto è <b>recente</b> l'antenato condiviso, non la vicinanza delle punte. L'uomo e lo scimpanzé condividono un antenato più recente (circa 6-8 milioni di anni fa) di quello che hanno con il gorilla. Quindi <b>non discendiamo dagli scimpanzé</b>: siamo cugini, con un antenato comune. Un <b>orologio molecolare</b> stima il tempo: se due specie differiscono dell'1,2% nel DNA e l'antenato comune visse 6 milioni di anni fa, ogni linea ha cambiato 0,6% in 6 milioni di anni, cioè 10⁻⁹ mutazioni fissate per base e per anno.",
+      "spiegazioni_alternative": [
+        "Nodo = antenato comune.",
+        "Cugini, non discendenti."
+      ],
+      "esempio_svolto": [
+        "Differenza 1,2% in 6 milioni di anni: 0,012 ÷ (2 × 6 000 000) = 10⁻⁹ per anno.",
+        "Il fattore 2 è perché le due linee cambiano separatamente."
+      ],
+      "prova": {
+        "domanda": "Che cosa rappresenta un nodo in un albero filogenetico?",
+        "opzioni": [
+          "una specie estinta",
+          "un antenato comune",
+          "una mutazione",
+          "un fossile"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il nodo è il punto in cui due linee si dividono: l'ultimo antenato comune."
+      },
+      "perche": "Il tasso non è costante: va calibrato con fossili di età nota. Per questo le stime di date hanno un intervallo di incertezza."
+    },
+    {
+      "testo": "<b>Che cos'è una specie?</b> Nel concetto biologico (Ernst Mayr, 1942): popolazioni che si incrociano fra loro in natura e producono figli fertili, e sono isolate riproduttivamente dalle altre. L'<b>isolamento riproduttivo</b> può essere <b>prima</b> della fecondazione (habitat diversi, periodi di riproduzione diversi, richiami diversi) o <b>dopo</b> (ibridi non vitali o sterili). Il <b>mulo</b>: da cavallo (64 cromosomi) e asina (62): ha (64 + 62) ÷ 2 = <b>63 cromosomi</b>, numero dispari, quindi la meiosi non può appaiare gli omologhi: è sterile. Il concetto ha dei limiti (organismi asessuati, specie estinte).",
+      "spiegazioni_alternative": [
+        "Specie: popolazioni che si incrociano e sono isolate dalle altre.",
+        "Mulo: 63 cromosomi, sterile."
+      ],
+      "esempio_svolto": [
+        "Due uccelli simili con canti diversi non si accoppiano: isolamento prima della fecondazione.",
+        "Il mulo è un ibrido sterile: isolamento dopo."
+      ],
+      "prova": {
+        "domanda": "Perché il mulo è sterile?",
+        "opzioni": [
+          "perché è un ibrido fra due famiglie diverse di animali",
+          "perché non produce alcun gamete",
+          "perché è troppo grande per riprodursi",
+          "ha un numero dispari di cromosomi, che non si appaiano nella meiosi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "63 cromosomi non formano coppie di omologhi: la meiosi è bloccata."
+      },
+      "perche": "Alcune specie vicine si ibridano in natura (certi uccelli, certe piante). Il confine fra specie non è sempre netto, e la scienza lo tratta come tale."
+    },
+    {
+      "testo": "<b>Speciazione</b>. <b>Allopatrica</b>: una barriera geografica (un braccio di mare, una catena montuosa, un canyon) divide una popolazione. Le due parti accumulano differenze (mutazioni, selezione in ambienti diversi, deriva) fino a non potersi più incrociare. Esempi: gli scoiattoli del genere <i>Ammospermophilus</i> sulle due sponde del Grand Canyon e i fringuelli delle Galápagos, discendenti di un antenato arrivato dal continente. <b>Simpatrica</b>: senza barriere geografiche, per esempio nelle piante per <b>poliploidia</b> (un errore della meiosi duplica i cromosomi e subito isola riproduttivamente). Il grano tenero è esaploide (42 cromosomi) e deriva da ibridazioni successive di specie diverse.",
+      "spiegazioni_alternative": [
+        "Allopatrica: barriera geografica. Simpatrica: nello stesso luogo.",
+        "Poliploidia: cromosomi duplicati."
+      ],
+      "esempio_svolto": [
+        "Due popolazioni separate da un braccio di mare per 100 000 anni: possono non incrociarsi più.",
+        "Una pianta con 2n = 14 che duplica a 4n = 28: nuova specie in una generazione."
+      ],
+      "prova": {
+        "domanda": "Una popolazione di lucertole viene divisa da una frana che crea un lago. Se con il tempo non si incrociano più, si è avuta…",
+        "opzioni": [
+          "speciazione allopatrica",
+          "speciazione simpatrica",
+          "deriva senza isolamento",
+          "ibridazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La barriera geografica è venuta prima della divergenza: allopatrica."
+      },
+      "perche": "I tempi variano da pochi millenni a milioni di anni. Nelle piante con poliploidia può avvenire in una sola generazione.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale coppia è di strutture OMOLOGHE?",
+      "opzioni": [
+        "ala di insetto e ala di uccello",
+        "pinna di squalo e pinna di delfino",
+        "braccio umano e pinna di balena",
+        "occhio di polpo e occhio di gatto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "braccio umano e pinna di balena",
+      "spiegazione": "Hanno la stessa origine e struttura ossea."
+    },
+    {
+      "domanda": "La somiglianza fra la forma di un delfino e quella di uno squalo è…",
+      "opzioni": [
+        "omologia",
+        "ereditarietà dei caratteri acquisiti",
+        "convergenza evolutiva",
+        "discendenza diretta"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "convergenza evolutiva",
+      "spiegazione": "Ambienti simili selezionano forme simili in gruppi non imparentati."
+    },
+    {
+      "domanda": "Il cavallo ha 64 cromosomi, l'asino 62. Quanti ne ha il mulo?",
+      "risposta_numerica": 63,
+      "tolleranza": 0.1,
+      "suggerimento": "Un gamete per ciascuno dei genitori: metà e metà.",
+      "spiegazione": "32 + 31 = 63."
+    },
+    {
+      "domanda": "Perché non discendiamo dagli scimpanzé?",
+      "opzioni": [
+        "abbiamo con loro un antenato comune, non siamo discendenti",
+        "perché abbiamo più cromosomi di loro",
+        "perché gli scimpanzé vivono ancora oggi in Africa",
+        "perché si sono evoluti dopo di noi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "abbiamo con loro un antenato comune, non siamo discendenti",
+      "spiegazione": "Le due linee si separarono da un antenato comune; entrambe continuano a evolvere."
+    },
+    {
+      "domanda": "Due specie differiscono del 2,4% nel DNA e l'antenato comune visse 12 milioni di anni fa. Quanto vale il tasso per ogni linea, in % per milione di anni?",
+      "risposta_numerica": 0.1,
+      "tolleranza": 0.01,
+      "suggerimento": "Dividi la differenza per 2 × 12.",
+      "spiegazione": "2,4 ÷ (2 · 12) = 0,1% per milione di anni."
+    },
+    {
+      "domanda": "L'isolamento riproduttivo PRIMA della fecondazione comprende…",
+      "opzioni": [
+        "sterilità degli ibridi adulti",
+        "morte dell'embrione",
+        "ibridi poco vitali",
+        "periodi di riproduzione diversi"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "periodi di riproduzione diversi",
+      "spiegazione": "Le barriere prezigotiche impediscono l'incontro dei gameti o l'accoppiamento."
+    },
+    {
+      "domanda": "Una barriera geografica che divide una popolazione favorisce la speciazione…",
+      "opzioni": [
+        "simpatrica",
+        "allopatrica",
+        "sempre ibrida",
+        "solo vegetale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "allopatrica",
+      "spiegazione": "Isolamento geografico: allopatrica."
+    },
+    {
+      "domanda": "Quale tipo di prova è il confronto delle sequenze di DNA fra specie?",
+      "opzioni": [
+        "molecolare",
+        "fossile",
+        "biogeografica",
+        "anatomica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "molecolare",
+      "spiegazione": "Si confrontano le sequenze di DNA: è una prova molecolare."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-15a",
+      "type": "problema",
+      "lez": "Z2sc15",
+      "liv": "base",
+      "titolo": "Cromosomi degli ibridi",
+      "q": "Cavallo: 64 cromosomi. Asino: 62. Zebra (di pianura): 44.",
+      "dati": [
+        "cavallo 64",
+        "asino 62",
+        "zebra 44"
+      ],
+      "parti": [
+        {
+          "q": "Cromosomi del mulo (cavallo × asina).",
+          "sol": {
+            "v": 63,
+            "tol": 0.1
+          },
+          "hint": [
+            "Metà da ciascun genitore."
+          ],
+          "svolto": [
+            "(64 + 62) ÷ 2 = 63."
+          ]
+        },
+        {
+          "q": "Cromosomi dell'ibrido zebra × cavallo.",
+          "sol": {
+            "v": 54,
+            "tol": 0.1
+          },
+          "hint": [
+            "Stesso metodo."
+          ],
+          "svolto": [
+            "(44 + 64) ÷ 2 = 54."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Perché questi ibridi sono di solito sterili?",
+          "o": [
+            "perché la meiosi non può appaiare bene i cromosomi",
+            "perché non hanno gameti",
+            "perché sono più grandi",
+            "perché mangiano di meno"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-15b",
+      "type": "problema",
+      "lez": "Z2sc15",
+      "liv": "medio",
+      "titolo": "L'orologio molecolare",
+      "q": "Due specie differiscono del 3,0% nel DNA. Il loro antenato comune visse 15 milioni di anni fa.",
+      "dati": [
+        "differenza 3,0%",
+        "T = 15 Ma",
+        "tasso per linea = differenza ÷ (2 · T)"
+      ],
+      "parti": [
+        {
+          "q": "Tasso per ogni linea, in % per milione di anni.",
+          "sol": {
+            "v": 0.1,
+            "tol": 0.005
+          },
+          "hint": [
+            "3,0 ÷ (2 · 15)."
+          ],
+          "svolto": [
+            "3,0 ÷ 30 = 0,1% per milione di anni."
+          ]
+        },
+        {
+          "q": "Con lo stesso tasso, due altre specie differiscono dell'1,8%. Quando visse il loro antenato comune (milioni di anni fa)?",
+          "sol": {
+            "v": 9,
+            "tol": 0.1
+          },
+          "hint": [
+            "Tempo = differenza ÷ (2 · tasso)."
+          ],
+          "svolto": [
+            "1,8 ÷ (2 · 0,1) = 9 milioni di anni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-15c",
+      "type": "completa",
+      "lez": "Z2sc15",
+      "liv": "verifica",
+      "titolo": "Omologie, analogie, speciazione",
+      "q": "Completa scegliendo dal menu.",
+      "righe": [
+        "Braccio umano e ala di pipistrello: strutture {{s:*omologhe|analoghe}}.",
+        "Ala di insetto e ala di uccello: strutture {{s:omologhe|*analoghe}}.",
+        "La somiglianza fra squalo e delfino è dovuta a {{s:*convergenza|parentela stretta|mutazioni identiche}}.",
+        "Una barriera geografica che divide una popolazione favorisce la speciazione {{s:*allopatrica|simpatrica}}.",
+        "Un nodo di un albero filogenetico rappresenta un {{t:antenato comune}}."
+      ]
+    }
+  ]
+}

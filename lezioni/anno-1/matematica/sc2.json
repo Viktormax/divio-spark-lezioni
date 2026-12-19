@@ -1,0 +1,187 @@
+{
+  "id": "sc2",
+  "titolo": "Scomposizione con i prodotti notevoli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "I prodotti notevoli letti al contrario diventano scomposizioni. Riconoscere un quadrato, una differenza di quadrati o un trinomio speciale ti fa risparmiare tempo ed evita errori.",
+    "goals": [
+      "Scomporre la differenza di due quadrati",
+      "Riconoscere il quadrato di un binomio",
+      "Scomporre il trinomio x² + sx + p"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Differenza di quadrati</b>: <b>a² − b² = (a + b)(a − b)</b>. Riconosci i due quadrati (radici dei termini) e scrivi somma e differenza delle radici. La <b>somma</b> di due quadrati a² + b² <b>non</b> si scompone nei reali.",
+      "spiegazioni_alternative": [
+        "Riconosci due quadrati perfetti con un segno meno in mezzo: a² − b². La scomposizione è (a + b)(a − b). Esempio: 9x² − 25 = (3x)² − 5² = (3x + 5)(3x − 5). Con il segno più, a² + b², non si scompone."
+      ],
+      "esempio_svolto": [
+        "25x² − 49",
+        "Radici: 5x e 7.",
+        "<b>(5x + 7)(5x − 7)</b>."
+      ],
+      "prova": {
+        "domanda": "x² − 16 = ?",
+        "opzioni": [
+          "(x + 4)(x − 4)",
+          "(x − 4)²",
+          "(x + 16)(x − 1)",
+          "(x − 8)²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Radici x e 4."
+      },
+      "perche": "È il prodotto notevole somma per differenza letto da destra a sinistra. Nella figura il quadrato con un angolo tolto si riordina in un rettangolo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Quadrato di binomio</b>: un trinomio è un quadrato perfetto se due termini sono quadrati e il terzo è il <b>doppio prodotto</b> delle radici: <b>a² ± 2ab + b² = (a ± b)²</b>.",
+      "spiegazioni_alternative": [
+        "Un trinomio è un quadrato perfetto se due termini sono quadrati e quello centrale è il doppio prodotto delle radici. Esempio: x² + 6x + 9: radici x e 3, doppio prodotto 6x, quindi (x + 3)²."
+      ],
+      "esempio_svolto": [
+        "4x² − 12x + 9",
+        "Radici: 2x e 3. Doppio prodotto: 2 · 2x · 3 = 12x. Il segno del termine centrale è −.",
+        "<b>(2x − 3)²</b>."
+      ],
+      "prova": {
+        "domanda": "x² + 6x + 9 = ?",
+        "opzioni": [
+          "(x + 3)²",
+          "(x + 9)²",
+          "(x + 3)(x − 3)",
+          "(x − 3)²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Radici x e 3, doppio prodotto 6x."
+      },
+      "perche": "Controlla il termine centrale: se è 2ab, hai un quadrato. Se non lo è, il trinomio va scomposto con un'altra strategia."
+    },
+    {
+      "testo": "<b>Trinomio di secondo grado con coefficiente 1</b>: x² + sx + p si scompone in <b>(x + a)(x + b)</b> se trovi due numeri con <b>somma s</b> e <b>prodotto p</b>.",
+      "spiegazioni_alternative": [
+        "Cerchi due numeri che sommati danno il coefficiente di x e moltiplicati danno il termine noto. Esempio: x² + 5x + 6: 2 + 3 = 5 e 2·3 = 6, quindi (x + 2)(x + 3)."
+      ],
+      "esempio_svolto": [
+        "x² + 7x + 12",
+        "Cerco due numeri con prodotto 12 e somma 7: 3 e 4.",
+        "<b>(x + 3)(x + 4)</b>.",
+        "Altro: x² − 5x + 6 → numeri con prodotto 6 e somma −5: −2 e −3, quindi <b>(x − 2)(x − 3)</b>."
+      ],
+      "prova": {
+        "domanda": "x² + 2x − 15 = ?",
+        "opzioni": [
+          "(x + 5)(x − 3)",
+          "(x − 5)(x + 3)",
+          "(x + 15)(x − 1)",
+          "(x − 5)(x − 3)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Prodotto −15, somma 2: 5 e −3."
+      },
+      "perche": "(x + a)(x + b) = x² + (a + b)x + ab: il termine centrale è la somma, il noto è il prodotto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Scomponi 9a² − 1.",
+      "opzioni": [
+        "(3a + 1)(3a − 1)",
+        "(9a − 1)(a + 1)",
+        "(3a − 1)²",
+        "(3a + 1)²"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(3a + 1)(3a − 1)",
+      "spiegazione": "Radici 3a e 1."
+    },
+    {
+      "domanda": "x² − 10x + 25 è…",
+      "opzioni": [
+        "(x − 5)²",
+        "(x + 5)²",
+        "(x − 5)(x + 5)",
+        "(x − 25)(x − 1)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(x − 5)²",
+      "spiegazione": "Doppio prodotto 10x."
+    },
+    {
+      "domanda": "x² + 5x + 6 = (x + 2)(x + …)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Prodotto 6 con 2 → 3.",
+      "spiegazione": "2 · 3 = 6 e 2 + 3 = 5."
+    },
+    {
+      "domanda": "x² + 4 si scompone nei reali?",
+      "opzioni": [
+        "No",
+        "Sì, (x + 2)²",
+        "Sì, (x + 2)(x − 2)",
+        "Sì, (x + 4)(x − 1)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "Somma di quadrati: non si scompone."
+    },
+    {
+      "domanda": "x² − x − 12 = (x − 4)(x + …)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Prodotto −12, somma −1.",
+      "spiegazione": "−4 · 3 = −12 e −4 + 3 = −1."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-sc2-a",
+      "type": "espressione",
+      "lez": "sc2",
+      "liv": "base",
+      "titolo": "Differenza di quadrati",
+      "q": "Scomponi in fattori.",
+      "start": "x^2-16y^2",
+      "forma": "scomposta",
+      "hint": [
+        "16y² è il quadrato di 4y."
+      ],
+      "svolto": [
+        {
+          "e": "(x-4y)(x+4y)",
+          "c": "differenza di quadrati: a² − b² = (a − b)(a + b)"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "(x-4y)^2",
+          "msg": "(x−4y)² è un quadrato di binomio e darebbe un doppio prodotto. Qui non c’è termine centrale: è una differenza di quadrati."
+        }
+      ]
+    },
+    {
+      "id": "esm1-sc2-b",
+      "type": "espressione",
+      "lez": "sc2",
+      "liv": "base",
+      "titolo": "Quadrato di binomio",
+      "q": "Scomponi in fattori.",
+      "start": "4x^2-12x+9",
+      "forma": "scomposta",
+      "hint": [
+        "Controlla se è il quadrato di (2x − 3): il doppio prodotto è 2·2x·3 = 12x."
+      ],
+      "svolto": [
+        {
+          "e": "(2x-3)^2",
+          "c": "quadrato di binomio"
+        }
+      ],
+      "min": 1
+    }
+  ]
+}

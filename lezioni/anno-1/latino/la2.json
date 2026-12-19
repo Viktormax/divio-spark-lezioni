@@ -1,0 +1,145 @@
+{
+  "id": "la2",
+  "titolo": "Quantità, accento e dizionario",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "In latino le vocali e le sillabe possono essere lunghe o brevi, e questo decide dove cade l'accento. Poi serve saper leggere il dizionario, perché le parole latine non si cercano mai nella forma in cui compaiono nella frase.",
+    "goals": [
+      "Distinguere sillabe lunghe e brevi",
+      "Applicare la regola della penultima",
+      "Leggere un lemma di dizionario",
+      "Ricavare il tema da un caso obliquo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una vocale può essere <b>lunga</b> (ā, ē, ī, ō, ū) o <b>breve</b> (ă, ĕ, ĭ, ŏ, ŭ): è la <b>quantità</b>, che nel latino classico cambiava il significato (<b>malum</b> \"male\" ma <b>mālum</b> \"mela\"). Una <b>sillaba</b> è lunga se ha una vocale lunga o un dittongo, oppure se la vocale breve è seguita da due consonanti (<b>\"per posizione\"</b>); altrimenti è breve. La quantità si segna con un macron nelle edizioni scolastiche, ma nei testi normali non è scritta.",
+      "spiegazioni_alternative": [
+        "Non devi imparare a memoria la quantità di ogni vocale: il dizionario la segna e, con la pratica, la riconosci."
+      ],
+      "esempio_svolto": [
+        "<b>terra</b>: la prima e è breve, ma seguita da due consonanti (rr): sillaba lunga per posizione.",
+        "<b>rosa</b>: ro-sa, entrambe brevi (o breve + una sola consonante)."
+      ],
+      "prova": {
+        "domanda": "Una sillaba con vocale breve seguita da due consonanti è…",
+        "opzioni": [
+          "lunga per posizione",
+          "breve",
+          "muta",
+          "un dittongo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Regola di posizione."
+      },
+      "perche": "La poesia latina si basa sull'alternanza di sillabe lunghe e brevi (non sulle sillabe accentate come in italiano). Anche per la prosa, la quantità serve a stabilire l'accento."
+    },
+    {
+      "testo": "<b>Regola della penultima</b> (dell'accento): le parole di <b>due sillabe</b> hanno l'accento sulla prima (<b>RŌ-ma, VĪ-ta</b>). Le parole di <b>tre o più sillabe</b> sono accentate sulla <b>penultima</b> se questa è lunga, altrimenti sulla <b>terzultima</b>: <b>a-MĪ-cus</b> (penultima lunga), <b>DÓ-mi-nus</b> (penultima breve → accento sulla terzultima), <b>a-mí-cae</b> (dittongo, lunga). L'accento non cade mai sull'ultima sillaba (tranne in poche parole contratte).",
+      "spiegazioni_alternative": [
+        "Procedimento: 1) dividi in sillabe; 2) guarda la penultima: è lunga? 3) se sì accento lì, altrimenti sulla terzultima."
+      ],
+      "esempio_svolto": [
+        "<b>agricola</b>: a-gri-co-la, penultima \"co\" breve → accento su \"gri\": <b>a-GRÍ-co-la</b>.",
+        "<b>puellam</b>: pu-el-lam, penultima \"el\" lunga per posizione (ll) → <b>pu-EL-lam</b>."
+      ],
+      "prova": {
+        "domanda": "Dove cade l'accento di \"dominus\" (do-mi-nus, mi breve)?",
+        "opzioni": [
+          "sulla prima (DÓ-mi-nus)",
+          "su mi",
+          "su nus",
+          "non ha accento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Penultima breve → terzultima."
+      },
+      "perche": "È una regola fonetica del latino classico. Sapere dove cade l'accento permette di leggere con ritmo e di capire perché in italiano ereditiamo parole come \"amìco\" e \"dòmino\" con accento diverso."
+    },
+    {
+      "testo": "<b>Il dizionario</b>. Le parole si cercano sotto il <b>lemma</b>: per i nomi il nominativo singolare più il genitivo e il genere: <b>rosa, -ae, f.</b> (rosa), <b>dominus, -i, m.</b> (padrone), <b>templum, -i, n.</b> (tempio). Per i verbi quattro forme (enunciato): <b>amo, amas, amavi, amatum, amare</b> (amare). Per cercare una parola trovata nel testo (<b>rosarum</b>): togli la desinenza per ricavare il tema (<b>ros-</b>) e prova i lemmi possibili. Il <b>genitivo</b> nel lemma dice a quale declinazione appartiene il nome: -ae → 1ª, -i → 2ª, -is → 3ª.",
+      "spiegazioni_alternative": [
+        "Quando non trovi una parola, prova a eliminare l'ultima lettera o sillaba e cerca il tema. \"Puellarum\" → togli -rum → puella-... → puella."
+      ],
+      "esempio_svolto": [
+        "Cerca <b>agricolarum</b>: togli -rum: agricola-; lemma <b>agricola, -ae, m.</b> (contadino): genitivo plurale.",
+        "<b>Verbo</b> <i>laudo</i>: laudo, laudas, laudavi, laudatum, laudare: \"lodare\"."
+      ],
+      "prova": {
+        "domanda": "Il genitivo \"-is\" nel lemma indica la…",
+        "opzioni": [
+          "3ª declinazione",
+          "1ª declinazione",
+          "2ª declinazione",
+          "4ª coniugazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "rex, regis."
+      },
+      "perche": "Il nominativo da solo non basta: <b>rex, regis</b> ha tema reg-, da cui regem, regi. Per questo il dizionario dà anche il genitivo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dove cade l'accento di \"amīcus\" (a-mī-cus)?",
+      "opzioni": [
+        "sulla penultima (mī)",
+        "sulla prima sillaba (a)",
+        "sull'ultima sillaba (cus)",
+        "non ha un accento proprio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sulla penultima (mī)",
+      "spiegazione": "Penultima lunga."
+    },
+    {
+      "domanda": "\"Roma\" ha l'accento sulla…",
+      "opzioni": [
+        "prima sillaba",
+        "seconda",
+        "non ha accento",
+        "terza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prima sillaba",
+      "spiegazione": "Due sillabe."
+    },
+    {
+      "domanda": "Genitivo -ae indica la…",
+      "opzioni": [
+        "1ª declinazione",
+        "2ª declinazione",
+        "3ª declinazione",
+        "4ª declinazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1ª declinazione",
+      "spiegazione": "rosae."
+    },
+    {
+      "domanda": "\"Terra\": la prima sillaba è…",
+      "opzioni": [
+        "lunga per posizione",
+        "breve",
+        "di tre lettere",
+        "un dittongo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lunga per posizione",
+      "spiegazione": "rr."
+    },
+    {
+      "domanda": "Per cercare \"dominorum\" nel dizionario cerchi…",
+      "opzioni": [
+        "dominus",
+        "dominorus",
+        "dominorum",
+        "domina"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dominus",
+      "spiegazione": "Tema domin-, 2ª decl."
+    }
+  ]
+}

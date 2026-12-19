@@ -1,0 +1,136 @@
+{
+  "id": "cc1",
+  "titolo": "Principio fondamentale e permutazioni",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quante password di 4 cifre esistono? In quanti modi si possono mettere in fila 5 amici? Contare tutte le possibilità sembra impossibile, ma si riduce a un principio solo: moltiplicare le scelte.",
+    "goals": [
+      "Applicare il principio fondamentale del conteggio",
+      "Calcolare il fattoriale",
+      "Contare le permutazioni, anche con elementi ripetuti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Principio fondamentale</b>: se una scelta si può fare in m modi e una seconda in n modi, le due scelte insieme si possono fare in <b>m · n</b> modi. Menu: 3 primi, 4 secondi, 2 dolci: 3 · 4 · 2 = <b>24</b> pasti diversi.",
+      "spiegazioni_alternative": [
+        "È una tabella: righe per la prima scelta, colonne per la seconda. Il numero di caselle è righe per colonne."
+      ],
+      "prova": {
+        "domanda": "2 camicie e 5 pantaloni: quanti abbinamenti?",
+        "opzioni": [
+          "10",
+          "7",
+          "25",
+          "32"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 · 5 = 10."
+      },
+      "perche": "Per ogni primo ci sono 4 secondi: sono 3 gruppi da 4. E per ognuna delle 12 coppie ci sono 2 dolci."
+    },
+    {
+      "testo": "Il <b>fattoriale</b> n! è il prodotto 1 · 2 · … · n. Per esempio 5! = 120. Per convenzione 0! = 1. Cresce velocissimo: 10! = 3 628 800.",
+      "approfondimento": "0! = 1 non è un capriccio: c'è un solo modo di ordinare zero oggetti (non fare niente), e la convenzione mantiene valide tutte le formule.",
+      "spiegazioni_alternative": [
+        "Il fattoriale conta in quanti modi puoi mettere in fila n persone: n scelte per il primo posto, n−1 per il secondo e così via. Esempio: 4! = 4·3·2·1 = 24. Si pone 0! = 1 perché esiste un solo modo di ordinare \"niente\"."
+      ],
+      "esempio_svolto": [
+        "Calcolare 6!/4!",
+        "6!/4! = (6 · 5 · 4!)/4! = 6 · 5.",
+        "Risultato: <b>30</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale 4!?",
+        "opzioni": [
+          "24",
+          "16",
+          "10",
+          "12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 · 3 · 2 · 1 = 24."
+      },
+      "perche": "Conta i modi di mettere in fila n oggetti: n scelte per il primo posto, n − 1 per il secondo, e così via."
+    },
+    {
+      "testo": "Le <b>permutazioni</b> di n oggetti sono i modi di <b>ordinarli tutti</b>: <b>P(n) = n!</b>. Con A, B, C: ABC, ACB, BAC, BCA, CAB, CBA, cioè 6 = 3!. Cambia n e guarda l'elenco.",
+      "spiegazioni_alternative": [
+        "Quante file diverse puoi formare con 3 amici A, B, C? Per il primo posto hai 3 scelte, per il secondo 2, per l'ultimo 1: 3·2·1 = 6. In generale con n oggetti ottieni n!."
+      ],
+      "esempio_svolto": [
+        "In quanti modi 5 amici si siedono su 5 sedie?",
+        "P(5) = 5! = 5 · 4 · 3 · 2 · 1 = <b>120</b>."
+      ],
+      "prova": {
+        "domanda": "Anagrammi (anche senza senso) di ROMA?",
+        "opzioni": [
+          "24",
+          "16",
+          "12",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4! = 24."
+      },
+      "perche": "Per il primo posto hai n scelte, poi n − 1, poi n − 2… Il principio fondamentale dice di moltiplicarle: n! in tutto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con elementi <b>ripetuti</b> le permutazioni diminuiscono: gli oggetti uguali non si distinguono. Si divide per il fattoriale delle ripetizioni: <b>n!/(k₁! · k₂! …)</b>. Anagrammi di CASA: 4!/2! = 12, perché la A compare due volte.",
+      "spiegazioni_alternative": [
+        "Se alcune lettere sono uguali, scambiarle non crea una nuova parola. Quindi dividi per il numero di scambi inutili. In CASA le due A si scambiano in 2! modi senza cambiare niente: 4!/2! = 12 anagrammi diversi."
+      ],
+      "prova": {
+        "domanda": "Anagrammi di PAPA (due P e due A)?",
+        "opzioni": [
+          "6",
+          "24",
+          "12",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4!/(2! · 2!) = 24/4 = 6."
+      },
+      "perche": "Se le due A fossero distinte (A₁ e A₂) gli anagrammi sarebbero 24. Scambiarle non cambia la parola: ogni parola è contata 2 volte, quindi 24/2."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale 5!?",
+      "risposta_numerica": 120,
+      "tolleranza": 0.01,
+      "suggerimento": "5 · 4 · 3 · 2 · 1.",
+      "spiegazione": "120."
+    },
+    {
+      "domanda": "In quanti modi si ordinano 4 libri su uno scaffale?",
+      "risposta_numerica": 24,
+      "tolleranza": 0.01,
+      "suggerimento": "4!.",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "10!/8! = ?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.01,
+      "suggerimento": "10 · 9.",
+      "spiegazione": "90."
+    },
+    {
+      "domanda": "Anagrammi di OTTO (due T e due O)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "4!/(2! · 2!).",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "3 primi, 2 secondi e 4 contorni: quanti pasti?",
+      "risposta_numerica": 24,
+      "tolleranza": 0.01,
+      "suggerimento": "3 · 2 · 4.",
+      "spiegazione": "24."
+    }
+  ]
+}

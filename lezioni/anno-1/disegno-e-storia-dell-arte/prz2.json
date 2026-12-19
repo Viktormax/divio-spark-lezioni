@@ -1,0 +1,145 @@
+{
+  "id": "prz2",
+  "titolo": "Proiezioni di solidi: piramide, cilindro, cono, prisma",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Un cilindro visto da sopra è un cerchio, visto da davanti è un rettangolo. Da due viste diverse esce lo stesso solido: ecco perché servono più viste.",
+    "goals": [
+      "Proiettare piramide, cilindro, cono e prisma",
+      "Riconoscere i solidi dalle viste",
+      "Capire le linee interne alla pianta",
+      "Usare le tre viste per capire la forma"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Solidi con le facce piane.</b> Il <b>parallelepipedo</b> dà tre rettangoli. La <b>piramide</b> a base rettangolare ha PV e PL che sono <b>triangoli</b> (altezza = altezza della piramide, base = larghezza o profondità) e PO che è il <b>rettangolo di base</b> con le quattro linee che vanno dai vertici al centro (gli spigoli laterali visti dall'alto, che convergono sull'apice). Il <b>prisma triangolare</b> (\"a tetto\") ha il PV triangolare, il PL rettangolare e il PO rettangolare con una linea al centro (il colmo). Prova nel simulatore.",
+      "spiegazioni_alternative": [
+        "Piramide: due viste triangolari + pianta con una \"X\".",
+        "Prisma a tetto: una vista triangolare, due rettangolari."
+      ],
+      "esempio_svolto": [
+        "Riconosci il solido",
+        "PV triangolo, PL triangolo, PO rettangolo con una X: piramide a base rettangolare."
+      ],
+      "prova": {
+        "domanda": "La pianta di una piramide a base rettangolare mostra…",
+        "opzioni": [
+          "il rettangolo con le linee che vanno dai vertici al centro",
+          "un cerchio",
+          "un triangolo",
+          "solo un rettangolo vuoto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli spigoli laterali convergono sull'apice."
+      },
+      "perche": "Una piramide e un prisma triangolare danno entrambi un triangolo nel prospetto: la pianta distingue i due solidi (quattro linee convergenti contro una linea sola).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Solidi di rotazione.</b> Il <b>cilindro</b> con asse verticale ha PV e PL <b>rettangoli uguali</b> (diametro × altezza) e PO è un <b>cerchio</b>. Il <b>cono</b> ha PV e PL <b>triangoli uguali</b> (base = diametro) e PO è un <b>cerchio</b> con il centro che indica l'apice. Nel disegno tecnico si indica sempre l'<b>asse</b> con una linea <b>tratto e punto</b> e il centro della circonferenza con due piccoli tratti incrociati. Quando le viste sono identiche (cilindro: PV = PL), se ne può omettere una: ne bastano due per descrivere il solido.",
+      "spiegazioni_alternative": [
+        "Cerchio in pianta + rettangolo davanti = cilindro. Cerchio + triangolo = cono.",
+        "Asse = tratto e punto."
+      ],
+      "esempio_svolto": [
+        "Cilindro",
+        "Diametro 40, altezza 50: PV e PL sono rettangoli 40×50, PO è un cerchio di diametro 40."
+      ],
+      "prova": {
+        "domanda": "Un solido con pianta circolare e prospetto triangolare è…",
+        "opzioni": [
+          "un cono",
+          "un cilindro",
+          "una piramide",
+          "un prisma"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cerchio + triangolo = cono."
+      },
+      "perche": "I solidi di rotazione sono semplici da disegnare perché hanno tante simmetrie: il cerchio in pianta con il centro segnato è il segno distintivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dalle viste al solido.</b> Con tre viste si può sempre risalire al solido. Strategia: (1) guarda la pianta: ti dà la base e la forma vista dall'alto; (2) guarda PV e PL: ti dicono come cambia la sezione salendo; (3) se in una vista compaiono linee oblique che convergono, c'è un apice. Esempio: pianta = cerchio, PV = rettangolo, PL = rettangolo → <b>cilindro</b>. Pianta = rettangolo, PV = triangolo, PL = rettangolo → <b>prisma triangolare</b>. Pianta = rettangolo con X, PV = triangolo, PL = triangolo → <b>piramide</b>. Esercizio utile: sposta i cursori del simulatore e prevedi come cambiano le tre viste prima di guardare.",
+      "spiegazioni_alternative": [
+        "Parti dalla pianta: dice la forma della base.",
+        "Linee che convergono = c'è un apice."
+      ],
+      "esempio_svolto": [
+        "Riconosci",
+        "PO cerchio, PV triangolo, PL triangolo: cono."
+      ],
+      "prova": {
+        "domanda": "PO rettangolo, PV triangolo, PL rettangolo: il solido è…",
+        "opzioni": [
+          "un prisma triangolare (tetto)",
+          "una piramide",
+          "un cono",
+          "un cilindro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il triangolo solo in PV dice che l'altro profilo è costante."
+      },
+      "perche": "Leggere le viste è una competenza da maturità: in sede d'esame si chiede spesso di ricostruire un solido da due o tre proiezioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Le viste PV e PL di un cilindro verticale sono…",
+      "opzioni": [
+        "due rettangoli uguali",
+        "due cerchi",
+        "due triangoli",
+        "un cerchio e un rettangolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "due rettangoli uguali",
+      "spiegazione": "Diametro × altezza."
+    },
+    {
+      "domanda": "La pianta di un cono è…",
+      "opzioni": [
+        "un cerchio",
+        "un triangolo",
+        "un rettangolo",
+        "un punto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un cerchio",
+      "spiegazione": "La base circolare."
+    },
+    {
+      "domanda": "Pianta rettangolare con una X, PV e PL triangolari: è…",
+      "opzioni": [
+        "una piramide a base rettangolare",
+        "un prisma a tetto, con due falde",
+        "un cono con base ellittica",
+        "un cubo con una diagonale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una piramide a base rettangolare",
+      "spiegazione": "Le quattro linee convergono sull'apice."
+    },
+    {
+      "domanda": "Un cilindro ha diametro 40 e altezza 50. Quanto misura in PV la larghezza (cm)?",
+      "risposta_numerica": 40,
+      "tolleranza": 0,
+      "suggerimento": "Il diametro.",
+      "spiegazione": "Il prospetto è 40×50."
+    },
+    {
+      "domanda": "Nel disegno tecnico l'asse di un cilindro si traccia con…",
+      "opzioni": [
+        "tratto e punto sottile",
+        "tratto continuo grosso",
+        "tratteggio",
+        "colore rosso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tratto e punto sottile",
+      "spiegazione": "Convenzione degli assi."
+    }
+  ]
+}

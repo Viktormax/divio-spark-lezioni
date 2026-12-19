@@ -1,0 +1,129 @@
+{
+  "id": "cr2",
+  "titolo": "Circuiti: resistenze in serie e in parallelo",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Le luci di Natale spente quando salta una lampadina: sono in serie. Le prese di casa sono in parallelo: ognuna funziona da sola. Capire la differenza è capire i circuiti.",
+    "goals": [
+      "Calcolare R equivalente in serie e parallelo",
+      "Applicare le leggi di Kirchhoff",
+      "Analizzare un circuito misto",
+      "Usare amperometro e voltmetro"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Serie</b>: stessa corrente, ddp che si sommano: <b>R_eq = R₁ + R₂ + ...</b>. <b>Parallelo</b>: stessa ddp, correnti che si sommano: <b>1/R_eq = 1/R₁ + 1/R₂ + ...</b> (R_eq minore della minima). Nella simulazione cambia R₁ e R₂ e passa da serie a parallelo.",
+      "spiegazioni_alternative": [
+        "Parallelo con due resistenze: R_eq = R₁R₂/(R₁+R₂). Con due uguali: R/2.",
+        "Aggiungere una resistenza in parallelo fa crescere la corrente totale."
+      ],
+      "esempio_svolto": [
+        "R₁ = 20 Ω, R₂ = 30 Ω con 12 V",
+        "Serie: R = 50 Ω, i = 0,24 A.",
+        "Parallelo: R = 12 Ω, i = <b>1 A</b> (0,6 A + 0,4 A)."
+      ],
+      "prova": {
+        "domanda": "La resistenza equivalente in parallelo è…",
+        "opzioni": [
+          "minore della più piccola",
+          "la somma",
+          "la media",
+          "maggiore della maggiore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Più cammini."
+      },
+      "perche": "In serie la carica incontra gli ostacoli uno dopo l'altro. In parallelo ha più strade: aggiungere un ramo diminuisce sempre la resistenza totale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Leggi di Kirchhoff</b>. <b>1ª (nodi)</b>: la somma delle correnti entranti in un nodo è uguale alla somma di quelle uscenti (conservazione della carica). <b>2ª (maglie)</b>: lungo una maglia chiusa la somma algebrica delle ddp è zero (conservazione dell'energia). Con esse si risolvono circuiti con più generatori e rami.",
+      "spiegazioni_alternative": [
+        "Nodo: ciò che entra esce. Maglia: sali e scendi di potenziale, alla fine torni a quota zero."
+      ],
+      "esempio_svolto": [
+        "Nodo con entranti 3 A e 1 A, uscenti 2 A e i",
+        "i = 4 − 2 = <b>2 A</b>"
+      ],
+      "prova": {
+        "domanda": "La prima legge di Kirchhoff esprime la conservazione…",
+        "opzioni": [
+          "della carica",
+          "dell'energia",
+          "della massa",
+          "del momento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nodi."
+      },
+      "perche": "Le cariche non si accumulano nei nodi (1ª). Tornando al punto di partenza il potenziale è lo stesso (2ª): il campo è conservativo."
+    },
+    {
+      "testo": "<b>Circuiti misti e strumenti</b>. Si riduce un tratto per volta: prima i parallelo, poi le serie. L'<b>amperometro</b> misura la corrente e si inserisce <b>in serie</b> (resistenza piccola). Il <b>voltmetro</b> misura una ddp e si collega <b>in parallelo</b> (resistenza grande). Una <b>pila reale</b> ha una resistenza interna r: ΔV_ai_capi = fem − r·i.",
+      "spiegazioni_alternative": [
+        "Amperometro = contatore del flusso, in linea. Voltmetro = confronto di due punti, in derivazione."
+      ],
+      "esempio_svolto": [
+        "R₁ = 10 Ω in serie con (20 Ω ∥ 20 Ω), V = 20 V",
+        "Parallelo: 10 Ω. Totale 20 Ω. i = <b>1 A</b>",
+        "Ogni resistenza da 20 Ω: 0,5 A."
+      ],
+      "prova": {
+        "domanda": "Il voltmetro si collega…",
+        "opzioni": [
+          "in parallelo",
+          "in serie",
+          "a terra",
+          "al generatore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔV tra due punti."
+      },
+      "perche": "Per non disturbare il circuito lo strumento deve avere effetto minimo: l'amperometro ideale ha R=0, il voltmetro ideale R=∞."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Serie 15 Ω, 25 Ω, 10 Ω: R_eq",
+      "risposta_numerica": 50,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma.",
+      "spiegazione": "50."
+    },
+    {
+      "domanda": "Parallelo 30 Ω e 60 Ω: R_eq (Ω)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.1,
+      "suggerimento": "30·60/90.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Tre resistenze da 12 Ω in parallelo (Ω)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "12/3.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "R = 8 Ω ∥ 8 Ω, in serie con 6 Ω, V = 20 V: i (A)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "4+6=10.",
+      "spiegazione": "2 A."
+    },
+    {
+      "domanda": "L'amperometro si inserisce…",
+      "opzioni": [
+        "in serie",
+        "in parallelo",
+        "indifferente",
+        "a terra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in serie",
+      "spiegazione": "Misura la corrente."
+    }
+  ]
+}

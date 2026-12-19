@@ -1,0 +1,142 @@
+{
+  "id": "t2",
+  "titolo": "Il cerchio unitario: seno e coseno",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Immagina di camminare su una pista circolare e di guardare solo due cose: quanto sei andato a destra o a sinistra, e quanto in alto o in basso. Seno e coseno sono esattamente queste due misure. Tutta la trigonometria parte da qui.",
+    "goals": [
+      "Dire cosa sono seno e coseno senza imparare formule a memoria",
+      "Capire dal disegno se seno e coseno sono positivi o negativi",
+      "Spiegare perché non superano mai 1"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Costruiamo il palcoscenico: una circonferenza di <b>raggio 1</b> con il centro nell'origine degli assi. È il <b>cerchio unitario</b>. Un punto P gira sul bordo e l'angolo dice dove si trova. Trascina P.",
+      "approfondimento": "Ogni angolo individua un solo punto P sul cerchio unitario e viceversa (a meno di giri completi). L'angolo è l'indirizzo, P è la casa.",
+      "spiegazioni_alternative": [
+        "Pensa a una ruota panoramica con raggio 1. L'angolo ti dice a che punto del giro si trova la tua cabina."
+      ],
+      "perche": "Perché raggio 1? Così non dobbiamo portarci dietro il raggio nei calcoli: le coordinate di P diventano direttamente i numeri che cerchiamo. Si può sempre ingrandire o rimpicciolire dopo, e lo faremo con i triangoli.",
+      "interattivo": true
+    },
+    {
+      "testo": "La definizione è tutta qui: <b>cos α = coordinata x di P</b>, <b>sin α = coordinata y di P</b>. Il coseno dice quanto sei a destra o a sinistra, il seno quanto sei in alto o in basso.",
+      "approfondimento": "Qui due coordinate dipendono da un solo numero, l'angolo. Per questo seno e coseno sono funzioni: dai α, ottieni la coppia (cos α, sin α).",
+      "spiegazioni_alternative": [
+        "Metti una lampada sopra P e guarda l'ombra sul pavimento: la distanza dall'origine è il coseno. Metti la lampada di lato e guarda l'ombra sul muro: l'altezza è il seno.",
+        "Seno = altezza. Coseno = spostamento orizzontale. Prima la x (coseno), poi la y (seno), come nell'alfabeto: c prima di s."
+      ],
+      "prova": {
+        "domanda": "P è esattamente in alto (90°). Quanto vale cos 90°?",
+        "opzioni": [
+          "1",
+          "0",
+          "−1",
+          "non si sa"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "In alto la coordinata x è 0: P è sull'asse y."
+      },
+      "perche": "Seno e coseno misurano le \"ombre\" di P sugli assi: l'ombra sul pavimento è il coseno, l'ombra sul muro è il seno. Sono due modi di descrivere la stessa posizione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Poiché P non esce dal cerchio di raggio 1, le sue coordinate stanno sempre tra <b>−1 e 1</b>. Quindi seno e coseno valgono sempre tra −1 e 1, qualunque angolo tu scelga.",
+      "approfondimento": "Quando vedrai equazioni come sin x = 3/2 e scoprirai che non hanno soluzioni, il motivo è questo. Il valore massimo 1 si raggiunge solo in cima al cerchio, cioè a 90°.",
+      "spiegazioni_alternative": [
+        "Una ruota alta 2 metri: la cabina non sale mai oltre il bordo. L'altezza rispetto al centro va da −1 a +1."
+      ],
+      "perche": "Se il cerchio fosse più grande i valori sarebbero più grandi: è il raggio 1 che li limita. Per questo \"sin α = 2\" non ha senso: nessun punto del cerchio sta a quota 2.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il segno dipende da dove si trova P. Primo quadrante: x e y positive. Secondo (in alto a sinistra): x negativa, y positiva. Terzo: entrambe negative. Quarto: x positiva, y negativa.",
+      "spiegazioni_alternative": [
+        "Prima di ogni esercizio fai un mini schizzo del cerchio e segna dove cade l'angolo: il segno si legge da solo."
+      ],
+      "esempio_svolto": [
+        "Segno di sin 200° e cos 200°",
+        "200° è tra 180° e 270°: <b>terzo quadrante</b>, in basso a sinistra.",
+        "In basso → il seno è <b>negativo</b>.",
+        "A sinistra → il coseno è <b>negativo</b>."
+      ],
+      "prova": {
+        "domanda": "In quale quadrante seno e coseno sono entrambi negativi?",
+        "opzioni": [
+          "Primo",
+          "Secondo",
+          "Terzo",
+          "Quarto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Basso e sinistra: terzo quadrante."
+      },
+      "perche": "Non è una regola da imparare a memoria: la leggi dal disegno. Sinistra = coseno negativo. Basso = seno negativo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "P è a 0°, sull'asse x a destra. Quanto vale cos 0°?",
+      "opzioni": [
+        "0",
+        "1",
+        "−1",
+        "1/2"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "Il coseno è la coordinata x di P, che qui vale 1."
+    },
+    {
+      "domanda": "P è in cima al cerchio (90°). Quanto vale sin 90°?",
+      "opzioni": [
+        "1",
+        "0",
+        "−1",
+        "√2/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "Il seno è la coordinata y: in cima vale 1."
+    },
+    {
+      "domanda": "P è a sinistra (180°). Quanto vale cos 180°?",
+      "opzioni": [
+        "1",
+        "0",
+        "−1",
+        "−1/2"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "−1",
+      "spiegazione": "La coordinata x di P è −1."
+    },
+    {
+      "domanda": "In quale quadrante il seno è positivo e il coseno negativo?",
+      "opzioni": [
+        "Primo",
+        "Secondo",
+        "Terzo",
+        "Quarto"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Secondo",
+      "spiegazione": "In alto (y > 0) e a sinistra (x < 0): secondo quadrante."
+    },
+    {
+      "domanda": "Esiste un angolo con sin = 2?",
+      "opzioni": [
+        "Sì, basta ruotare di più",
+        "No, il seno sta tra −1 e 1",
+        "Sì, ma solo oltre 360°",
+        "Solo in fisica"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "No, il seno sta tra −1 e 1",
+      "spiegazione": "P non esce dal cerchio di raggio 1, quindi y non supera 1."
+    }
+  ]
+}

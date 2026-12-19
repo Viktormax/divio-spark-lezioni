@@ -1,0 +1,319 @@
+{
+  "id": "z3l17",
+  "titolo": "Il dativo",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Verbi che in italiano reggono «a» e verbi che non lo fanno: una lista da sapere.",
+    "goals": [
+      "Riconoscere dativo di vantaggio e svantaggio",
+      "Riconoscere possesso, doppio dativo e dativo d'agente",
+      "Riconoscere i verbi col dativo (placeo, noceo, impero, credo, persuadeo, resisto)",
+      "Tradurre"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Dativo di vantaggio e di svantaggio.</b> Il dativo indica la persona a favore (<i>commodi</i>) o a danno (<i>incommodi</i>) della quale avviene l'azione: <i>Magister discipulis librum parat</i>, «Il maestro prepara il libro per gli allievi»; <i>Hostes agros nobis vastaverunt</i>, «I nemici devastarono i campi a nostro danno». Il dativo si usa anche con aggettivi come <i>utilis, amicus, similis, fidelis, par</i>: <i>Haec res nobis utilis est</i>, «Questa cosa ci è utile». Si traduce con «per», «a favore di», «a danno di», o con il complemento di termine.",
+      "spiegazioni_alternative": [
+        "Dativo di vantaggio: a favore di. Di svantaggio: a danno di.",
+        "Aggettivi con il dativo: utilis, amicus, similis."
+      ],
+      "esempio_svolto": [
+        "Per chi?",
+        "Magister discipulis librum parat: a vantaggio degli allievi.",
+        "Hostes nobis vastaverunt: a nostro danno.",
+        "Utilis nobis: aggettivo + dativo."
+      ],
+      "prova": {
+        "domanda": "Quale frase ha un dativo di svantaggio?",
+        "opzioni": [
+          "Amicus mihi donum dat.",
+          "Magister discipulis librum parat.",
+          "Hostes agros nobis vastaverunt.",
+          "Haec res nobis utilis est."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Nobis indica le persone danneggiate: svantaggio."
+      },
+      "perche": "Il dativo risponde a «a chi?», «per chi?». Se non c'è un verbo di dare, spesso è un dativo di vantaggio."
+    },
+    {
+      "testo": "<b>Possesso e doppio dativo.</b> <b>Dativo di possesso</b>: <i>Est mihi liber</i>, «Ho un libro» (lett. «c'è a me un libro»); <i>Sunt mihi duo fratres</i>, «Ho due fratelli». Con il nome: <i>Mihi nomen est Marcus</i>, «Mi chiamo Marco». <b>Doppio dativo</b>: la persona e lo scopo: <i>Hoc mihi laudi est</i>, «Questo mi fa onore»; <i>Caesar sociis auxilio venit</i>, «Cesare viene in aiuto agli alleati»; <i>Hoc nobis curae est</i>, «Questo ci sta a cuore». I dativi di scopo più comuni sono <i>auxilio, laudi, honori, usui, curae, odio, impedimento, praesidio</i>.",
+      "spiegazioni_alternative": [
+        "Possesso: est + dativo (est mihi liber).",
+        "Doppio dativo: persona + scopo (mihi laudi)."
+      ],
+      "esempio_svolto": [
+        "Il doppio dativo",
+        "Hoc mihi laudi est: persona (mihi) e scopo (laudi).",
+        "Sociis auxilio venit: persona e scopo.",
+        "Esempio di possesso: est mihi liber."
+      ],
+      "prova": {
+        "domanda": "«Est mihi liber» significa:",
+        "opzioni": [
+          "Sono un libro per me",
+          "Il libro è mio padre",
+          "Ho un libro",
+          "Mi dà un libro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dativo di possesso: «a me c'è un libro», cioè «ho un libro»."
+      },
+      "perche": "Il verbo è quasi sempre sum o venio. Il dativo di scopo è un nome astratto al singolare.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dativo d'agente e composti.</b> Con il <b>gerundivo</b> (e talvolta con il participio perfetto) l'agente è al dativo, non in <i>a/ab</i> + ablativo: <i>Mihi haec facienda sunt</i>, «Devo fare queste cose». Il gerundivo si studia al 4° anno: qui basta riconoscere il dativo. Molti verbi <b>composti</b> con <i>prae-, ad-, ante-, ob-, sub-, in-</i> reggono il dativo: <i>Caesar exercitui praeest</i>, «Cesare comanda l'esercito»; <i>Adsum amicis</i>, «Aiuto gli amici»; <i>Obstat nobis</i>, «Ci ostacola».",
+      "spiegazioni_alternative": [
+        "Dativo d'agente: con il gerundivo (mihi facienda).",
+        "Composti di prae-, ad-, ante-, ob-, sub-: dativo."
+      ],
+      "esempio_svolto": [
+        "Il dativo con i composti",
+        "Praeest: prae- + sum.",
+        "Exercitui: dativo, ciò che si comanda.",
+        "Traduzione: «comanda l'esercito»."
+      ],
+      "prova": {
+        "domanda": "Che caso regge «praesum» (comando)?",
+        "opzioni": [
+          "Dativo",
+          "Genitivo",
+          "Accusativo",
+          "Ablativo senza preposizione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I composti con prae- reggono il dativo: exercitui praeest."
+      },
+      "perche": "Quando incontri un verbo composto con una preposizione, controlla se regge il dativo. È un trucco frequente nelle versioni."
+    },
+    {
+      "testo": "<b>Verbi che reggono il dativo.</b> In latino molti verbi vogliono il dativo, anche quando in italiano l'oggetto è diretto: <i>placeo, noceo, impero, credo, persuadeo, resisto, faveo, studeo, pareo, ignosco, invideo, parco, medeor</i>. <i>Credo tibi</i>: «Ti credo» (in italiano senza «a»); <i>Persuadeo tibi</i>: «Ti persuado»; <i>Impero militibus</i>: «Comando ai soldati». Con alcuni di questi verbi il passivo è <b>impersonale</b>: <i>Mihi creditur</i>, «Mi si crede». Impara i verbi a gruppi: piacere e nuocere, comandare e credere, resistere e favorire.",
+      "spiegazioni_alternative": [
+        "Placeo, noceo, impero, credo, persuadeo, resisto + dativo.",
+        "Eccezione: iuvo e laedo + accusativo."
+      ],
+      "esempio_svolto": [
+        "Il dativo dopo i verbi",
+        "Credo tibi: persona, dativo.",
+        "Resisto hostibus: «resisto ai nemici».",
+        "Eccezione: iuvo amicos regge l'accusativo."
+      ],
+      "prova": {
+        "domanda": "Quale verbo regge il dativo?",
+        "opzioni": [
+          "adiuvo",
+          "conspicio",
+          "diligo",
+          "persuadeo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Persuadeo regge il dativo; iuvo, conspicio e diligo reggono l'accusativo."
+      },
+      "perche": "Un trucco: se il verbo significa fare un favore o un danno a qualcuno, di solito regge il dativo. Eccezioni da imparare: iuvo e laedo reggono l'accusativo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Est mihi liber» significa:",
+      "opzioni": [
+        "Ho un libro",
+        "Il libro è mio padre",
+        "Mi dà un libro",
+        "Sono un libro per me"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ho un libro",
+      "spiegazione": "Dativo di possesso: «a me c'è un libro»."
+    },
+    {
+      "domanda": "Quale verbo regge il dativo?",
+      "opzioni": [
+        "persuadeo",
+        "diligo",
+        "adiuvo",
+        "conspicio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "persuadeo",
+      "spiegazione": "Persuadeo regge il dativo; gli altri l'accusativo."
+    },
+    {
+      "domanda": "Come si traduce «Caesar sociis auxilio venit»?",
+      "opzioni": [
+        "Cesare viene con l'aiuto degli alleati",
+        "Cesare porta gli alleati all'aiuto",
+        "Cesare viene dagli alleati per un aiuto",
+        "Cesare viene in aiuto agli alleati"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cesare viene in aiuto agli alleati",
+      "spiegazione": "Sociis (dativo di vantaggio) e auxilio (dativo di scopo): «in aiuto agli alleati»."
+    },
+    {
+      "domanda": "Quale frase ha un dativo di svantaggio?",
+      "opzioni": [
+        "Haec res nobis utilis est.",
+        "Hostes agros nobis vastaverunt.",
+        "Amicus mihi donum dat.",
+        "Magister discipulis librum parat."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Hostes agros nobis vastaverunt.",
+      "spiegazione": "Nobis è la persona danneggiata."
+    },
+    {
+      "domanda": "Quale frase rende «ti credo» in latino?",
+      "opzioni": [
+        "Credo tibi",
+        "Credo te",
+        "Credo a te",
+        "Credo tui"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Credo tibi",
+      "spiegazione": "Credo regge il dativo: credo tibi."
+    },
+    {
+      "domanda": "Che caso regge «praesum» (comando)?",
+      "opzioni": [
+        "Ablativo senza preposizione",
+        "Accusativo",
+        "Dativo",
+        "Genitivo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Dativo",
+      "spiegazione": "I composti con prae- reggono il dativo."
+    },
+    {
+      "domanda": "Quanti dativi ci sono in «Hoc mihi laudi est»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Mihi e laudi.",
+      "spiegazione": "Mihi (persona) e laudi (scopo): doppio dativo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l17-a",
+      "type": "completa",
+      "lez": "z3l17",
+      "liv": "base",
+      "titolo": "Usi del dativo",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Est mihi liber.</i> «{{r:Ho}} un libro.»",
+        "<i>Credo tibi.</i> «{{r:Ti credo|Credo a te}}.»",
+        "<i>Hoc mihi laudi est.</i> «Questo mi {{r:fa onore|onora|è di lode}}.»",
+        "<i>Caesar sociis auxilio venit.</i> «Cesare viene {{r:in aiuto|in soccorso}} agli alleati.»",
+        "Praesum regge il {{s:accusativo|genitivo|*dativo}}."
+      ],
+      "hint": [
+        "Est + dativo: possesso.",
+        "Credo regge il dativo."
+      ],
+      "svolto": [
+        "Dativo di possesso: «ho».",
+        "Credo + dativo: «ti credo».",
+        "Doppio dativo: «mi fa onore».",
+        "Sociis auxilio: «in aiuto agli alleati».",
+        "I composti con prae- reggono il dativo."
+      ]
+    },
+    {
+      "id": "esla3-z3l17-b",
+      "type": "completa",
+      "lez": "z3l17",
+      "liv": "medio",
+      "titolo": "Verbi e dativi",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Impero militibus.</i> «{{r:Comando|Ordino}} ai soldati.»",
+        "<i>Hostes agros nobis vastaverunt.</i> «I nemici devastarono i campi {{r:a nostro danno|a danno nostro}}.»",
+        "<i>Persuadeo tibi.</i> «{{r:Ti persuado|Ti convinco}}.»",
+        "<i>Caesar exercitui praeest.</i> «Cesare {{r:comanda|guida|dirige}} l'esercito.»",
+        "Quale verbo regge l'accusativo? {{s:placeo|*iuvo|noceo}}"
+      ],
+      "hint": [
+        "Impero, persuadeo: dativo.",
+        "Iuvo regge l'accusativo."
+      ],
+      "svolto": [
+        "Impero + dativo: «comando ai».",
+        "Nobis: svantaggio, «a nostro danno».",
+        "Persuadeo + dativo: «ti persuado».",
+        "Praeest + dativo.",
+        "Iuvo: «aiuto», accusativo."
+      ]
+    },
+    {
+      "id": "esla3-z3l17-c",
+      "type": "problema",
+      "lez": "z3l17",
+      "liv": "verifica",
+      "titolo": "Un doppio dativo",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Hoc nobis curae est.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Nobis» è:",
+          "o": [
+            "ablativo di mezzo",
+            "dativo di vantaggio",
+            "accusativo oggetto",
+            "genitivo di possesso"
+          ],
+          "a": 1,
+          "svolto": [
+            "Indica la persona a cui sta a cuore."
+          ],
+          "hint": [
+            "A chi sta a cuore?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Curae» è:",
+          "o": [
+            "dativo di scopo",
+            "genitivo di specificazione",
+            "nominativo plurale",
+            "ablativo di causa"
+          ],
+          "a": 0,
+          "svolto": [
+            "Il secondo dativo dice l'effetto: «a cuore»."
+          ],
+          "hint": [
+            "Doppio dativo: persona e scopo."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Questo è la nostra cura sola",
+            "Questo ci cura",
+            "Questo ci sta a cuore",
+            "Noi curiamo questo"
+          ],
+          "a": 2,
+          "svolto": [
+            "Doppio dativo con sum: «mi sta a cuore»."
+          ],
+          "hint": [
+            "Il verbo è est."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

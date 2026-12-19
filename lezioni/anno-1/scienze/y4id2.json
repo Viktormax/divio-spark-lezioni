@@ -1,0 +1,173 @@
+{
+  "id": "y4id2",
+  "titolo": "Oceani e mari: salinità, correnti e onde",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Una corrente nell'Atlantico, la Corrente del Golfo, trasporta tanta acqua calda da rendere l'Europa occidentale più mite del Canada alla stessa latitudine. E uno tsunami in mare aperto viaggia alla velocità di un aereo di linea. Dietro ci sono poche leggi fisiche.",
+    "goals": [
+      "Descrivere la distribuzione degli oceani e calcolare la salinità di una miscela",
+      "Spiegare la formazione delle correnti: venti, Coriolis, differenze di densità",
+      "Collegare Corrente del Golfo, upwelling, El Niño al clima e alla pesca",
+      "Calcolare la velocità e la lunghezza d'onda di onde e tsunami"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli oceani coprono il 71% della Terra. Il <b>Pacifico</b> da solo occupa quasi metà della superficie oceanica, poi vengono <b>Atlantico</b>, <b>Indiano</b>, <b>Australe</b> e <b>Artico</b>. La profondità media è circa 3700 m; il punto più profondo, la <b>Fossa delle Marianne</b>, supera i 10 900 m (quasi 11 km). Il fondale ha <b>piattaforma continentale</b> (fino a circa 200 m), <b>scarpata</b>, <b>piana abissale</b>, <b>dorsali oceaniche</b> e <b>fosse</b>. La <b>salinità</b> è la massa di sali per kg d'acqua: la media è 35‰ (35 g di sali ogni litro, circa). Il sale principale è il cloruro di sodio. La salinità varia: aumenta dove l'<b>evaporazione</b> supera le precipitazioni (Mar Rosso, Mediterraneo circa 38‰), diminuisce dove ci sono molti fiumi o ghiaccio che fonde (Mar Baltico, pochi ‰). Quando si mescolano due acque la salinità è la media pesata sui volumi: 3 L a 35 g/L con 1 L di acqua dolce danno (3·35 + 1·0)/4 = 26,25 g/L. Nelle saline (come quelle di Cagliari) l'acqua di mare evapora in vasche poco profonde: la concentrazione sale finché il cloruro di sodio cristallizza. Con la <b>temperatura</b> e la salinità cambia la <b>densità</b>: acqua fredda e salata è più densa e scende, acqua calda e meno salata è più leggera e galleggia. Il mare è stratificato: uno strato superficiale rimescolato, il <b>termoclino</b>, poi le acque profonde, fredde e uniformi.",
+      "spiegazioni_alternative": [
+        "Salinità media 35 g/L. Miscela: massa dei sali / volume totale.",
+        "Fredda e salata = densa = scende."
+      ],
+      "esempio_svolto": [
+        "Miscela",
+        "3 L di acqua di mare (35 g/L) + 1 L di acqua dolce: sali = 3 · 35 = 105 g in 4 L; salinità = 105 / 4 = 26,25 g/L. Una foce di fiume dà acqua salmastra così."
+      ],
+      "prova": {
+        "domanda": "Quale fattore fa diminuire la salinità di un mare?",
+        "opzioni": [
+          "Un'intensa evaporazione",
+          "Un clima molto caldo e arido",
+          "L'arrivo di molta acqua dolce",
+          "La presenza di saline vicine"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Più acqua dolce significa più diluizione; evaporazione e saline concentrano i sali."
+      },
+      "perche": "Salinità e temperatura insieme determinano la densità: è la chiave per capire perché una parte dell'oceano affonda e perché esistono correnti anche sotto la superficie."
+    },
+    {
+      "testo": "Le <b>correnti superficiali</b> sono mosse dai <b>venti</b> (alisei e venti occidentali) e deviate dai continenti e dalla <b>forza di Coriolis</b>, dovuta alla rotazione terrestre: devia il moto verso <b>destra</b> nell'emisfero nord e verso <b>sinistra</b> nell'emisfero sud. È nulla all'equatore e massima ai poli (dipende dal seno della latitudine). Il risultato sono i grandi giri oceanici: <b>orari</b> a nord dell'equatore, <b>antiorari</b> a sud. La <b>Corrente del Golfo</b> trasporta acqua calda dai Caraibi verso l'Atlantico del nord (circa 30 milioni di m³/s nello Stretto della Florida, circa 20 000 volte la portata del Po): mitiga il clima dell'Europa occidentale. Le correnti fredde, come quella di Humboldt, portano acqua fredda lungo la costa del Sud America; nelle zone di <b>upwelling</b> acque profonde ricche di nutrienti risalgono e sostengono molta pesca. <b>El Niño</b> è un'anomalia ricorrente (ogni 2-7 anni circa): si indeboliscono gli alisei, acque calde si spostano verso est nel Pacifico, con effetti su piogge e pesca. Sotto la superficie c'è la <b>circolazione termoalina</b>, guidata da differenze di densità: acque fredde e salate affondano nel nord Atlantico e tornano in superficie dopo secoli. Nel Mediterraneo l'evaporazione elevata produce acque dense che escono in profondità da Gibilterra, mentre acque atlantiche entrano in superficie.",
+      "spiegazioni_alternative": [
+        "Venti + Coriolis + continenti = giri orari (nord) e antiorari (sud).",
+        "Termoalina = densità (temperatura e salinità), lenta."
+      ],
+      "esempio_svolto": [
+        "Da dove viene la deviazione",
+        "All'equatore sen 0° = 0: Coriolis nulla. A 45° N: f = 2Ω sen 45° ≈ 1,03 × 10⁻⁴ s⁻¹, deviazione a destra."
+      ],
+      "prova": {
+        "domanda": "Nell'emisfero sud i grandi giri oceanici ruotano in senso",
+        "opzioni": [
+          "orario",
+          "antiorario",
+          "dipende dalla stagione",
+          "non ruotano"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Coriolis devia verso sinistra nell'emisfero sud: giri antiorari."
+      },
+      "perche": "Il vento muove l'acqua in superficie, la densità muove quella profonda. Per capire una corrente va chiesto: quale forza la spinge?",
+      "interattivo": true
+    },
+    {
+      "testo": "Un'<b>onda</b> ha una <b>cresta</b>, un <b>ventre</b>, un'<b>altezza</b> H, una <b>lunghezza d'onda</b> λ (distanza fra due creste) e un <b>periodo</b> T (tempo fra due creste). La velocità è <b>c = λ / T</b>. Le onde del mare sono generate dal vento; la loro altezza dipende dalla velocità del vento, dalla durata e dal <b>fetch</b> (tratto di mare su cui il vento soffia). Le particelle d'acqua percorrono piccole orbite circolari: l'onda trasporta <b>energia</b>, non acqua. In <b>acque profonde</b> (profondità maggiore di λ/2) la velocità dipende solo dal periodo: c ≈ 1,56 · T (in m/s), quindi λ = c · T ≈ 1,56 · T². Un'onda di periodo 10 s ha c ≈ 15,6 m/s e λ ≈ 156 m. In <b>acque basse</b> (profondità minore di circa λ/20) vale c ≈ √(g·h) e dipende solo dalla profondità h. Avvicinandosi alla riva il fondo frena l'onda: rallenta, la lunghezza d'onda diminuisce, l'altezza aumenta fino al <b>frangimento</b>. Uno <b>tsunami</b> è generato da un terremoto sottomarino o da una frana: il periodo è di 10-60 minuti, λ di centinaia di km, altezza in mare aperto di meno di un metro. Poiché λ è enorme, anche l'oceano è «basso» per lui: con h = 4000 m, c = √(9,8 · 4000) ≈ 198 m/s ≈ 713 km/h. Vicino a riva, con h = 10 m, rallenta a circa 10 m/s ma la sua altezza cresce molto. Le onde modellano la costa: erodono le <b>falesie</b> e trasportano sabbia lungo la <b>deriva litoranea</b>, formando <b>spiagge</b>, <b>tomboli</b> e dune. Anche le maree, già viste nella lezione sulla Luna, sono onde di lunghezza enorme.",
+      "spiegazioni_alternative": [
+        "Acque profonde: c = 1,56 · T. Acque basse: c = √(g·h).",
+        "c = λ / T in ogni caso."
+      ],
+      "esempio_svolto": [
+        "Onda da vento",
+        "T = 10 s: c = 1,56 · 10 = 15,6 m/s ≈ 56 km/h; λ = c · T = 156 m. Con profondità 200 m (maggiore di λ/2 = 78 m) vale la formula per acque profonde."
+      ],
+      "prova": {
+        "domanda": "Avvicinandosi alla costa un'onda aumenta di altezza perché",
+        "opzioni": [
+          "il vento aumenta improvvisamente",
+          "la Luna la attrae sempre più",
+          "l'acqua diventa più salata",
+          "il fondale basso frena l'onda"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'attrito col fondo rallenta l'onda: l'energia si concentra in uno spazio minore e l'altezza cresce."
+      },
+      "perche": "Uno tsunami non è «una grande onda del vento»: ha un periodo mille volte più lungo e un'energia enorme. Sul mare aperto è quasi impercettibile, vicino alla costa diventa pericoloso.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Si mescolano 3 L di acqua di mare con salinità 35 g/L e 1 L di acqua dolce. Qual è la salinità della miscela, in g/L?",
+      "risposta_numerica": 26.25,
+      "tolleranza": 0.1,
+      "suggerimento": "Sali totali diviso volume totale.",
+      "spiegazione": "Sali: 3 · 35 = 105 g; volume 4 L; 105 / 4 = 26,25 g/L."
+    },
+    {
+      "domanda": "Da una salina vengono riempite vasche con 2000 L di acqua di mare a 35 g/L. Quanti kg di sali contengono?",
+      "risposta_numerica": 70,
+      "tolleranza": 0.5,
+      "suggerimento": "Moltiplica volume per salinità, poi converti in kg.",
+      "spiegazione": "2000 · 35 = 70 000 g = 70 kg."
+    },
+    {
+      "domanda": "Usando c = √(g·h) con g = 9,8 m/s², calcola la velocità di uno tsunami dove il mare è profondo 2500 m, in m/s.",
+      "risposta_numerica": 156.5,
+      "tolleranza": 1,
+      "suggerimento": "Calcola g·h e poi la radice quadrata.",
+      "spiegazione": "9,8 · 2500 = 24 500; √24 500 ≈ 156,5 m/s (circa 563 km/h)."
+    },
+    {
+      "domanda": "In acque profonde un'onda ha periodo T = 12 s. Con c ≈ 1,56 · T (m/s), quanto misura la lunghezza d'onda λ, in metri?",
+      "risposta_numerica": 224.6,
+      "tolleranza": 1,
+      "suggerimento": "Prima c, poi λ = c · T.",
+      "spiegazione": "c = 1,56 · 12 = 18,72 m/s; λ = 18,72 · 12 ≈ 224,6 m."
+    },
+    {
+      "domanda": "La Corrente del Golfo nello Stretto della Florida trasporta circa 30 milioni di m³/s; il Po ha una portata media di circa 1500 m³/s. Quante volte la corrente è più grande?",
+      "risposta_numerica": 20000,
+      "tolleranza": 100,
+      "suggerimento": "Dividi i due valori, con le stesse unità.",
+      "spiegazione": "30 000 000 / 1500 = 20 000."
+    },
+    {
+      "domanda": "All'equatore la forza di Coriolis è",
+      "opzioni": [
+        "massima",
+        "uguale a quella ai poli",
+        "nulla",
+        "diretta verso nord"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "nulla",
+      "spiegazione": "Dipende da sen φ: all'equatore φ = 0 e il termine si annulla."
+    },
+    {
+      "domanda": "Perché il Mediterraneo è più salato dell'Atlantico?",
+      "opzioni": [
+        "L'evaporazione supera gli apporti",
+        "Riceve più acqua dolce dai fiumi",
+        "Non ha scambi con l'oceano",
+        "È molto più profondo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'evaporazione supera gli apporti",
+      "spiegazione": "Il bacino è semichiuso, con forte evaporazione e pochi apporti: la salinità sale (circa 38‰)."
+    },
+    {
+      "domanda": "La circolazione termoalina è guidata dalle differenze di",
+      "opzioni": [
+        "velocità dei venti alisei",
+        "attrazione della Luna sui mari",
+        "altezza delle onde in superficie",
+        "densità dovute a T e salinità"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "densità dovute a T e salinità",
+      "spiegazione": "Acqua fredda e salata affonda, quella calda e meno salata resta in superficie: ne nascono flussi lenti e profondi."
+    },
+    {
+      "domanda": "Nelle zone di upwelling la pesca è particolarmente ricca perché",
+      "opzioni": [
+        "l'acqua è più calda e povera di nutrienti",
+        "acque ricche di nutrienti risalgono",
+        "la corrente porta solo sedimenti",
+        "i pesci sono più grandi per natura"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "acque ricche di nutrienti risalgono",
+      "spiegazione": "I nutrienti sostengono il fitoplancton, base della rete trofica marina."
+    }
+  ]
+}

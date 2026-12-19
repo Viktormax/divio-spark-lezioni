@@ -1,0 +1,124 @@
+{
+  "id": "ch32",
+  "titolo": "Tecniche di separazione",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Per separare un miscuglio si sfrutta una differenza fisica tra i componenti: dimensione, densità, temperatura di ebollizione, solubilità.",
+    "goals": [
+      "Scegliere la tecnica giusta",
+      "Capire il principio di ciascuna",
+      "Progettare una separazione a più passaggi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Miscugli eterogenei</b>: <b>filtrazione</b> (solido da liquido, sfruttando la dimensione delle particelle), <b>decantazione</b> (il componente più denso si deposita, il liquido si versa), <b>centrifugazione</b> (accelera la decantazione), <b>setacciatura</b> (solidi di dimensioni diverse), <b>separazione magnetica</b> (limatura di ferro con un magnete), <b>separazione con imbuto separatore</b> (liquidi non miscibili, come olio e acqua).",
+      "spiegazioni_alternative": [
+        "Chiediti: cosa cambia tra i due componenti? Grandezza → filtro o setaccio. Densità → decantazione. Magnetismo → calamita."
+      ],
+      "prova": {
+        "domanda": "Per separare sabbia e acqua si usa…",
+        "opzioni": [
+          "la filtrazione",
+          "la distillazione",
+          "la cromatografia",
+          "la cristallizzazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il solido resta sul filtro."
+      },
+      "perche": "Ognuna sfrutta una proprietà diversa. Sapere quale proprietà è diversa tra due componenti dice subito quale metodo usare."
+    },
+    {
+      "testo": "<b>Miscugli omogenei</b>: <b>evaporazione</b> (si perde il solvente, resta il soluto), <b>cristallizzazione</b> (si ottengono cristalli raffreddando o concentrando), <b>distillazione</b> (si separano liquidi con diversa temperatura di ebollizione: evapora prima il più volatile, poi si condensa), <b>cromatografia</b> (i componenti viaggiano a velocità diverse su una fase fissa: inchiostri, pigmenti), <b>estrazione con solvente</b> (un solvente scioglie solo uno dei componenti).",
+      "spiegazioni_alternative": [
+        "Distillazione = evaporare e condensare. Cromatografia = \"corsa\" dei componenti. Cristallizzazione = far ricomparire il solido."
+      ],
+      "esempio_svolto": [
+        "Separare acqua e sale",
+        "Evaporazione: l'acqua se ne va, il sale resta. Con <b>distillazione</b> si recupera anche l'acqua."
+      ],
+      "prova": {
+        "domanda": "La distillazione sfrutta la differenza di…",
+        "opzioni": [
+          "temperatura di ebollizione",
+          "colore",
+          "magnetismo",
+          "dimensione dei grani"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Evapora prima il più volatile."
+      },
+      "perche": "La distillazione dà acqua pura dal mare: l'acqua evapora, il sale resta, il vapore condensato è acqua distillata."
+    },
+    {
+      "testo": "<b>Separazioni a più passaggi</b>: sabbia, sale e limatura di ferro. 1) Magnete: toglie il ferro. 2) Acqua: scioglie il sale. 3) Filtrazione: trattiene la sabbia. 4) Evaporazione: lascia il sale. L'ordine conta: si parte dal metodo più semplice che isola un componente senza alterare gli altri.",
+      "spiegazioni_alternative": [
+        "Scrivi le proprietà di ciascun componente e usale in ordine: prima la più evidente (magnetismo), poi solubilità, poi dimensione."
+      ],
+      "prova": {
+        "domanda": "Quale passaggio per primo con sabbia, sale e ferro?",
+        "opzioni": [
+          "magnete",
+          "evaporazione",
+          "filtrazione",
+          "distillazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Isola il ferro in modo semplice."
+      },
+      "perche": "Separare significa ridurre il problema a pezzi: a ogni passaggio resta un miscuglio più semplice."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per separare due liquidi miscibili con diversa ebollizione:",
+      "opzioni": [
+        "distillazione",
+        "filtrazione",
+        "decantazione",
+        "setacciatura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "distillazione",
+      "spiegazione": "Evapora prima il più volatile."
+    },
+    {
+      "domanda": "Olio e acqua si separano con…",
+      "opzioni": [
+        "l'imbuto separatore",
+        "la filtrazione",
+        "la cromatografia",
+        "l'evaporazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'imbuto separatore",
+      "spiegazione": "Non miscibili, densità diversa."
+    },
+    {
+      "domanda": "La cromatografia serve a…",
+      "opzioni": [
+        "separare componenti con velocità diverse",
+        "bruciare i componenti del miscuglio",
+        "pesare i componenti del miscuglio",
+        "fondere i componenti del miscuglio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "separare componenti con velocità diverse",
+      "spiegazione": "Principio della fase fissa."
+    },
+    {
+      "domanda": "Per ottenere sale da acqua salata:",
+      "opzioni": [
+        "evaporazione",
+        "filtrazione",
+        "magnete",
+        "decantazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "evaporazione",
+      "spiegazione": "Si perde il solvente."
+    }
+  ]
+}

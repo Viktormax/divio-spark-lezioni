@@ -1,0 +1,170 @@
+{
+  "id": "t1",
+  "titolo": "Angoli: gradi e radianti",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando giri una manopola, un volante o sali su una ruota panoramica, stai misurando un angolo. In trigonometria serve dire con precisione <b>di quanto</b> hai girato, e i gradi non sono l'unico modo. Qui impari anche quello che userai in fisica e in analisi: i radianti.",
+    "goals": [
+      "Dire dove si trova un punto sul cerchio a partire dall'angolo",
+      "Passare da gradi a radianti e viceversa in pochi secondi",
+      "Capire cosa significa davvero 1 radiante"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un angolo misura <b>quanto hai ruotato</b>. Si parte sempre dall'asse x, a destra, e si gira in senso antiorario. Un giro intero vale <b>360°</b>. Trascina il punto giallo e guarda il valore cambiare.",
+      "approfondimento": "Il verso antiorario è positivo per convenzione. Girando in senso orario l'angolo è negativo: −90° finisce nello stesso punto di 270°. Ogni punto ha infiniti angoli \"gemelli\": 30°, 390°, 750°… (aggiungi o togli giri interi da 360°). Nei problemi vedrai spesso angoli maggiori di 360°: basta toglierne i giri interi.",
+      "spiegazioni_alternative": [
+        "Pensa a una ruota panoramica. L'angolo dice quanta strada hai fatto dalla partenza (le 3 sull'orologio, a destra). Un giro intero e sei tornato al punto di partenza.",
+        "Pensa alla manopola del volume: mezzo giro, un quarto di giro… l'angolo è la frazione di giro che hai fatto. 90° = un quarto, 180° = metà, 360° = tutto."
+      ],
+      "prova": {
+        "domanda": "Quanti gradi è un terzo di giro?",
+        "opzioni": [
+          "90°",
+          "120°",
+          "150°",
+          "180°"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "360° ÷ 3 = 120°."
+      },
+      "perche": "Perché 360? È una scelta storica: i Babilonesi contavano in base 60 e l'anno aveva circa 360 giorni. Il 360 ha tanti divisori (2, 3, 4, 5, 6, 8, 9, 10, 12…), quindi le frazioni di giro vengono numeri interi. Ma è solo una convenzione: nel cerchio non c'è niente di \"naturale\" nel 360.",
+      "interattivo": true
+    },
+    {
+      "testo": "C'è un secondo modo di misurare: il <b>radiante</b>. Prendi il raggio come fosse un pezzo di spago e piegalo lungo la circonferenza. L'angolo che copre è <b>1 radiante</b>. Nel giro intero ci stanno 2π di questi spaghi, circa 6,28.",
+      "approfondimento": "Da dove viene 2π? La circonferenza è lunga 2πr. Se ogni \"spago\" è lungo r, ne entrano 2πr / r = 2π. Quindi il giro intero è 2π rad. E il numero π (3,14159…) è il rapporto tra la circonferenza e il diametro, per qualsiasi cerchio.",
+      "spiegazioni_alternative": [
+        "Immagina una pista circolare con raggio di 1 metro. Se hai corso 1 metro lungo il bordo hai girato di 1 radiante. Un giro intero sono circa 6,28 metri.",
+        "Gradi e radianti sono come chilometri e miglia: due unità per la stessa cosa. Basta conoscere il cambio: 180° = π rad."
+      ],
+      "perche": "Perché inventarlo? Con i radianti la lunghezza di un arco è semplicemente <b>angolo × raggio</b>, senza costanti strane. E nelle formule di fisica e di analisi (per esempio la derivata di sin x) i radianti fanno funzionare tutto in modo pulito. Con i gradi dovresti trascinarti dietro π/180 dappertutto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tre valori da sapere a memoria: <b>180° = π</b>, <b>90° = π/2</b>, <b>360° = 2π</b>. Gli altri si ricavano per frazioni: 60° è un terzo di 180°, quindi π/3. 45° è un quarto di 180°, quindi π/4.",
+      "approfondimento": "Frazioni utili: 30° = π/6 (un sesto di mezzo giro), 45° = π/4, 60° = π/3, 120° = 2π/3, 135° = 3π/4, 150° = 5π/6. Il numeratore conta quanti \"pezzetti\" da 30°, 45° o 60° hai preso.",
+      "spiegazioni_alternative": [
+        "Mezzo giro è π. Quindi π/2 è metà di mezzo giro (un quarto di giro), π/3 è un terzo di mezzo giro, π/4 un quarto di mezzo giro."
+      ],
+      "prova": {
+        "domanda": "Quanti gradi è 2π/3?",
+        "opzioni": [
+          "60°",
+          "90°",
+          "120°",
+          "150°"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "π/3 = 60°, quindi 2π/3 = 120°."
+      },
+      "perche": "Non serve imparare una tabella di 20 conversioni. Basta ricordare che π è mezzo giro e ragionare per frazioni: è più veloce e non si dimentica.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per convertire c'è una proporzione: <b>gradi : 180 = radianti : π</b>. Da gradi a radianti si moltiplica per π/180. Da radianti a gradi si moltiplica per 180/π.",
+      "spiegazioni_alternative": [
+        "Non ricordi la formula? Chiediti: \"che frazione di mezzo giro è?\". 150° su 180° è 5/6 di mezzo giro, quindi 5/6 di π."
+      ],
+      "esempio_svolto": [
+        "Convertire 150° in radianti",
+        "Scrivi la frazione di mezzo giro: <b>150/180</b>.",
+        "Semplifica dividendo per 30: <b>5/6</b>.",
+        "Il risultato è 5/6 di π, cioè <b>5π/6</b>.",
+        "Controllo: 5π/6 è meno di π e 150° è meno di 180°. Torna."
+      ],
+      "prova": {
+        "domanda": "Converti 225° in radianti.",
+        "opzioni": [
+          "3π/4",
+          "5π/4",
+          "4π/3",
+          "7π/6"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "225/180 = 5/4, quindi 5π/4."
+      },
+      "perche": "La proporzione nasce dal fatto che 180° e π sono lo stesso angolo (mezzo giro). Se due quantità corrispondono, le loro frazioni di giro sono uguali.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti radianti corrispondono a 90°?",
+      "opzioni": [
+        "π/2",
+        "π/4",
+        "π",
+        "2π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/2",
+      "spiegazione": "90° è un quarto di giro: 2π ÷ 4 = π/2."
+    },
+    {
+      "domanda": "Mezzo giro (180°) vale…",
+      "opzioni": [
+        "π/2",
+        "π",
+        "2π",
+        "3π/2"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "π",
+      "spiegazione": "Il giro intero è 2π, quindi la metà è π."
+    },
+    {
+      "domanda": "Quanti gradi sono π/3?",
+      "opzioni": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "60°",
+      "spiegazione": "π = 180°, quindi π/3 = 180° ÷ 3 = 60°."
+    },
+    {
+      "domanda": "Converti 270° in radianti.",
+      "opzioni": [
+        "3π/2",
+        "π",
+        "5π/4",
+        "2π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3π/2",
+      "spiegazione": "270/180 = 3/2, quindi 3π/2."
+    },
+    {
+      "domanda": "Un giro completo è 2π radianti. Quanto vale 2π come numero decimale (2 decimali)?",
+      "risposta_numerica": 6.28,
+      "tolleranza": 0.02,
+      "suggerimento": "π ≈ 3,14. Raddoppia.",
+      "spiegazione": "2 · 3,14159… ≈ 6,28."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-t1-a",
+      "type": "completa",
+      "lez": "t1",
+      "liv": "base",
+      "titolo": "Gradi e radianti",
+      "q": "Completa le conversioni. Scrivi i multipli di π con la lettera «pi», per esempio 3pi/4.",
+      "vars": [
+        "x"
+      ],
+      "righe": [
+        "30° = {{e:pi/6}} rad",
+        "135° = {{e:3pi/4}} rad",
+        "π/3 rad = {{n:60}}°",
+        "270° = {{e:3pi/2}} rad",
+        "5π/6 rad = {{n:150}}°"
+      ]
+    }
+  ]
+}

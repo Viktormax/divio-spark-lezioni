@@ -1,0 +1,146 @@
+{
+  "id": "it11",
+  "titolo": "Suoni, sillabe e accento",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Scrivere bene comincia dai suoni. Le regole sulle sillabe e sull'accento spiegano perché si scrive \"qui\" e \"quando\" e perché \"perché\" porta l'accento.",
+    "goals": [
+      "Dividere le parole in sillabe",
+      "Riconoscere dittonghi, trittonghi e iati",
+      "Usare l'accento grafico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>sillaba</b> è un gruppo di suoni pronunciati con una sola emissione di voce, e contiene sempre una vocale. Regole base: una consonante tra due vocali va con la seconda (<b>ca-sa</b>); le doppie si dividono (<b>pal-la</b>); un gruppo di consonanti che può iniziare una parola va con la vocale seguente (<b>ma-stro</b>, <b>a-gnel-lo</b>); <b>s</b> seguita da consonante va con la sillaba dopo (<b>pa-sta</b>).",
+      "spiegazioni_alternative": [
+        "Leggi la parola lentamente battendo il tempo con la mano: ogni battito è una sillaba. \"Pomodoro\": po-mo-do-ro, quattro battiti.",
+        "Se hai due consonanti uguali (tt, ll, rr), spezzale a metà: la prima chiude una sillaba, la seconda ne apre un'altra."
+      ],
+      "esempio_svolto": [
+        "Dividi in sillabe",
+        "quaderno → <b>qua-der-no</b>",
+        "scuola → <b>scuo-la</b>",
+        "gnocchi → <b>gnoc-chi</b>",
+        "istruzione → <b>i-stru-zio-ne</b>"
+      ],
+      "prova": {
+        "domanda": "Quante sillabe ha \"quaderno\"?",
+        "opzioni": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "qua-der-no."
+      },
+      "perche": "Dividere in sillabe serve per andare a capo bene, per contare i versi e per capire dove cade l'accento."
+    },
+    {
+      "testo": "<b>Dittongo</b>: due vocali nella stessa sillaba (una debole <b>i, u</b> non accentata + una forte a, e, o): <b>pie-de, buo-no</b>. <b>Trittongo</b>: tre vocali (<b>miei, suoi</b>). <b>Iato</b>: due vocali che stanno in sillabe diverse, per esempio due forti (<b>pa-e-se</b>) o una debole accentata (<b>pa-ù-ra, ma-lì-a</b>).",
+      "spiegazioni_alternative": [
+        "Le vocali forti sono a, e, o. Le deboli sono i, u. Debole + forte (e senza accento) = dittongo. Due forti vicine = iato."
+      ],
+      "prova": {
+        "domanda": "\"Paura\" ha…",
+        "opzioni": [
+          "uno iato (pa-u-ra)",
+          "un dittongo (pau-ra)",
+          "un trittongo",
+          "nessuna sillaba"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si pronuncia pa-ù-ra: la u è accentata."
+      },
+      "perche": "Il dittongo suona come un solo colpo di voce, lo iato come due. Un po' di orecchio: \"pa-e-se\" ha tre colpi, \"pie-de\" due."
+    },
+    {
+      "testo": "<b>Accento</b>: ogni parola ha una vocale più forte, quella <b>tonica</b>. L'accento <b>grafico</b> si scrive sulle parole tronche (<b>città, caffè, perché</b>) e sui monosillabi con più vocali o per distinguere omonimi: <b>è</b> (verbo) / e (congiunzione); <b>dà</b> (verbo) / da (preposizione); <b>sì</b> / si; <b>là, lì</b> / la, li; <b>né</b> / ne.",
+      "spiegazioni_alternative": [
+        "Per capire \"è\" o \"e\": prova a sostituire con \"era\". \"Luca è stanco\" → \"Luca era stanco\" funziona, quindi è il verbo.",
+        "Per \"da\" e \"dà\": se puoi sostituire con \"dava\" è il verbo e prende l'accento."
+      ],
+      "prova": {
+        "domanda": "\"Luca ___ in ritardo\": quale forma?",
+        "opzioni": [
+          "è",
+          "e",
+          "é",
+          "ê"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si può dire \"Luca era in ritardo\": è il verbo."
+      },
+      "perche": "In italiano l'accento grafico è obbligatorio solo in pochi casi, ma sbagliarlo cambia il significato: \"è\" e \"e\" sono parole diverse."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dividi \"pasta\":",
+      "opzioni": [
+        "pa-sta",
+        "pas-ta",
+        "p-a-s-ta",
+        "past-a"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pa-sta",
+      "spiegazione": "La s davanti a consonante va con la sillaba successiva."
+    },
+    {
+      "domanda": "In quale parola c'è un dittongo?",
+      "opzioni": [
+        "fiore",
+        "mio",
+        "paese",
+        "leone"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "fiore",
+      "spiegazione": "fio-re: i debole + o forte nella stessa sillaba."
+    },
+    {
+      "domanda": "Quale è corretta?",
+      "opzioni": [
+        "Dà un libro a Luca",
+        "Da un libro a Luca",
+        "Dá un libro a Luca",
+        "Dà un libro à Luca"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Dà un libro a Luca",
+      "spiegazione": "\"Dà\" è il verbo dare, \"a\" è la preposizione."
+    },
+    {
+      "domanda": "\"Perché\" ha l'accento…",
+      "opzioni": [
+        "sull'ultima sillaba (parola tronca)",
+        "sulla prima sillaba (parola sdrucciola)",
+        "sulla penultima sillaba (parola piana)",
+        "non ha accento: è una parola piana"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sull'ultima sillaba (parola tronca)",
+      "spiegazione": "Pe-ché è tronca e prende l'accento grafico."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-it11-a",
+      "type": "completa",
+      "lez": "it11",
+      "liv": "base",
+      "titolo": "Sillabe e accento",
+      "q": "Completa.",
+      "righe": [
+        "La parola «scuola» ha {{n:2}} sillabe.",
+        "La parola «libreria» ha {{n:4}} sillabe.",
+        "La parola «università» ha {{n:5}} sillabe.",
+        "«caffè» è una parola {{s:piana|*tronca|sdrucciola}}.",
+        "«telefono» è una parola {{s:piana|tronca|*sdrucciola}}."
+      ]
+    }
+  ]
+}

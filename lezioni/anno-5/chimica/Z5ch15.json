@@ -1,0 +1,386 @@
+{
+  "id": "Z5ch15",
+  "titolo": "Enzimi: cinetica e inibizione",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "La catalasi nelle nostre cellule spezza l'acqua ossigenata in acqua e ossigeno: ogni singola molecola di enzima può trattare milioni di molecole di substrato in un secondo. Senza di lei la reazione sarebbe lentissima, e l'acqua ossigenata ci avvelenerebbe. Come si misura la velocità di un enzima e come la si può rallentare di proposito?",
+    "goals": [
+      "Descrivere sito attivo, complesso enzima-substrato e specificità",
+      "Usare l'equazione di Michaelis-Menten e il significato di Kₘ e Vₘₐₓ",
+      "Distinguere inibizione competitiva e non competitiva",
+      "Collegare inibizione e farmaci, regolazione e retroazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b>: un enzima è un catalizzatore biologico, quasi sempre una proteina. Abbassa l'energia di attivazione senza cambiare l'equilibrio. Il substrato (S) si lega al <b>sito attivo</b> e forma il <b>complesso ES</b>; poi il prodotto (P) si libera: E + S ⇌ ES → E + P. Il sito attivo è specifico: modello «chiave-serratura» (Fischer) e <b>adattamento indotto</b> (Koshland, 1958). Molti enzimi richiedono un <b>cofattore</b> (ione metallico) o un <b>coenzima</b> (spesso derivato da una vitamina). Le sei classi: ossidoreduttasi, transferasi, idrolasi, liasi, isomerasi, ligasi.",
+      "esempio_svolto": [
+        "Che cosa cambia in una reazione con un enzima?",
+        "Si abbassa l'energia di attivazione: più molecole la superano.",
+        "La reazione è più veloce, a parità di temperatura.",
+        "Non cambia l'equilibrio né la ΔG della reazione.",
+        "L'enzima si ritrova intatto alla fine."
+      ],
+      "prova": {
+        "domanda": "A quale classe appartiene un enzima che spezza un legame con aggiunta di acqua?",
+        "opzioni": [
+          "Ligasi",
+          "Isomerasi",
+          "Idrolasi",
+          "Ossidoreduttasi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Idrolisi = rottura con acqua: idrolasi (lipasi, proteasi, amilasi)."
+      },
+      "perche": "Un enzima accelera il raggiungimento dell'equilibrio. Non rende possibile una reazione impossibile."
+    },
+    {
+      "testo": "<b>Cinetica di Michaelis-Menten.</b> La velocità iniziale v aumenta con la concentrazione di substrato [S] e poi si satura: <b>v = V<sub>max</sub>·[S] / (K<sub>m</sub> + [S])</b>.<br><b>V<sub>max</sub></b>: velocità con tutti i siti occupati. <b>K<sub>m</sub></b>: la [S] a cui v = V<sub>max</sub>/2; un K<sub>m</sub> basso significa alta affinità. Il grafico è un'<b>iperbole</b>: a bassa [S] v cresce quasi in proporzione, ad alta [S] si appiattisce.",
+      "spiegazioni_alternative": [
+        "Come una cassa di supermercato: se ci sono tante persone in coda, la velocità è quella della cassiera, non cambia con la lunghezza della fila."
+      ],
+      "esempio_svolto": [
+        "Un enzima ha V<sub>max</sub> = 100 µmol/min e K<sub>m</sub> = 2 mM. Calcola v per [S] = 2, 8 e 18 mM.",
+        "[S] = 2 mM: v = 100·2 / (2 + 2) = <b>50</b> µmol/min (metà di V<sub>max</sub>, [S] = K<sub>m</sub>).",
+        "[S] = 8 mM: v = 100·8 / 10 = <b>80</b>.",
+        "[S] = 18 mM: v = 100·18 / 20 = <b>90</b>.",
+        "Aumentare [S] di 9 volte non ha portato la velocità oltre il 90% di V<sub>max</sub>."
+      ],
+      "prova": {
+        "domanda": "Con Vₘₐₓ = 60 e Kₘ = 5 (stesse unità) quanto vale v per [S] = 5?",
+        "opzioni": [
+          "60",
+          "30",
+          "5",
+          "12"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Per [S] = Kₘ, v = Vₘₐₓ/2 = 30."
+      },
+      "perche": "Quando [S] è molto maggiore di K<sub>m</sub>, tutti i siti sono occupati: aggiungere substrato non serve più."
+    },
+    {
+      "testo": "<b>Inibizione</b>.<br><b>Competitiva</b>: l'inibitore assomiglia al substrato e occupa il sito attivo. Aumenta il K<sub>m</sub> apparente, <b>V<sub>max</sub> resta uguale</b> (un eccesso di substrato la vince). K<sub>m,app</sub> = K<sub>m</sub>·(1 + [I]/K<sub>i</sub>).<br><b>Non competitiva</b>: l'inibitore si lega altrove; <b>V<sub>max</sub> diminuisce</b>, K<sub>m</sub> resta uguale.<br><b>Irreversibile</b>: legame covalente.<br>Esempi: sulfamidici (competitivi, mimano il PABA batterico), statine (competitive sull'enzima del colesterolo), aspirina (acetila in modo irreversibile la ciclossigenasi), cianuro (blocca il citocromo c ossidasi).",
+      "esempio_svolto": [
+        "K<sub>m</sub> = 2 mM, V<sub>max</sub> = 100. C'è un inibitore competitivo con [I] = 4 mM e K<sub>i</sub> = 2 mM. Qual è v per [S] = 6 mM?",
+        "K<sub>m,app</sub> = 2 · (1 + 4/2) = 2 · 3 = 6 mM.",
+        "v = 100 · 6 / (6 + 6) = <b>50</b>.",
+        "Senza inibitore: v = 100·6 / (2 + 6) = 75. L'inibitore l'ha ridotta da 75 a 50."
+      ],
+      "prova": {
+        "domanda": "Un inibitore competitivo cosa cambia?",
+        "opzioni": [
+          "Riduce Vₘₐₓ, Kₘ resta uguale",
+          "Riduce sia Vₘₐₓ sia Kₘ",
+          "Aumenta Vₘₐₓ, Kₘ resta uguale",
+          "Aumenta Kₘ, Vₘₐₓ uguale"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Compete con il substrato per lo stesso sito: un eccesso di substrato lo supera."
+      },
+      "perche": "L'inibitore competitivo sembra «aumentare il K<sub>m</sub>»: serve più substrato per arrivare a metà di V<sub>max</sub>, ma V<sub>max</sub> si raggiunge ancora."
+    },
+    {
+      "testo": "<b>Fattori e regolazione.</b> L'attività dipende da <b>temperatura</b> (sale poi cala per denaturazione) e <b>pH</b> (pepsina pH ≈ 2, tripsina ≈ 8; da qui l'idea di «pH ottimale»).<br>La cellula regola gli enzimi in vari modi: <b>retroazione negativa</b> (il prodotto finale inibisce il primo enzima della via), <b>allosteria</b> (un effettore si lega in un sito diverso e cambia forma e attività), <b>zimogeni</b> (tripsinogeno attivato nell'intestino), <b>fosforilazione</b>. Gli enzimi sono anche strumenti diagnostici: transaminasi nel sangue segnalano un danno al fegato.",
+      "esempio_svolto": [
+        "Perché la pepsina è attiva nello stomaco ma non nell'intestino?",
+        "Nello stomaco il pH è circa 2: la pepsina ha qui il massimo di attività.",
+        "Nell'intestino il pH sale verso 8 con il bicarbonato.",
+        "La forma della pepsina cambia con il pH e perde attività.",
+        "Nell'intestino lavora la tripsina, che ha l'optimum a pH basico."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa retroazione negativa in una via metabolica?",
+        "opzioni": [
+          "Il substrato accelera tutti gli enzimi",
+          "L'enzima viene distrutto dal calore",
+          "Il prodotto finale inibisce un enzima iniziale",
+          "Il prodotto ricostruisce il substrato"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Evita di accumulare più prodotto del necessario."
+      },
+      "perche": "Il pH ottimale riflette l'ambiente in cui l'enzima lavora: la forma del sito attivo dipende dalle cariche."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Vₘₐₓ = 100 µmol/min, Kₘ = 2 mM. Quanto vale v per [S] = 8 mM?",
+      "risposta_numerica": 80,
+      "tolleranza": 0.5,
+      "suggerimento": "100·8/(2 + 8).",
+      "spiegazione": "800/10 = 80 µmol/min."
+    },
+    {
+      "domanda": "Vₘₐₓ = 50, Kₘ = 10. A quale [S] la velocità è 25?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "Metà di Vₘₐₓ.",
+      "spiegazione": "v = Vₘₐₓ/2 quando [S] = Kₘ = 10."
+    },
+    {
+      "domanda": "Con Kₘ = 2 mM, [I] = 4 mM e Kᵢ = 2 mM, quanto vale K_m,app in mM?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "Kₘ·(1 + [I]/Kᵢ).",
+      "spiegazione": "2 · 3 = 6 mM."
+    },
+    {
+      "domanda": "Che effetto ha un inibitore non competitivo?",
+      "opzioni": [
+        "Riduce Vₘₐₓ senza cambiare Kₘ",
+        "Aumenta Kₘ senza cambiare Vₘₐₓ",
+        "Aumenta Vₘₐₓ e Kₘ insieme",
+        "Non cambia alcun parametro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Riduce Vₘₐₓ senza cambiare Kₘ",
+      "spiegazione": "Si lega fuori dal sito attivo e diminuisce la quantità di enzima funzionante."
+    },
+    {
+      "domanda": "Un Kₘ basso indica:",
+      "opzioni": [
+        "Bassa affinità per il substrato",
+        "Alta velocità massima in assoluto",
+        "Un inibitore competitivo forte",
+        "Alta affinità per il substrato"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Alta affinità per il substrato",
+      "spiegazione": "Basta poco substrato per saturare metà dei siti."
+    },
+    {
+      "domanda": "Perché il calore elevato riduce l'attività di un enzima?",
+      "opzioni": [
+        "Rompe i legami peptidici uno a uno",
+        "Denatura la proteina e il sito attivo",
+        "Aumenta la quantità di substrato",
+        "Trasforma l'enzima in coenzima"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Denatura la proteina e il sito attivo",
+      "spiegazione": "La forma tridimensionale è tenuta da legami deboli, sensibili al calore."
+    },
+    {
+      "domanda": "Quale farmaco agisce per inibizione irreversibile della ciclossigenasi?",
+      "opzioni": [
+        "Penicillina",
+        "Aspirina",
+        "Insulina",
+        "Sulfamidico"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Aspirina",
+      "spiegazione": "L'aspirina acetila il sito attivo della COX in modo covalente."
+    },
+    {
+      "domanda": "Se [S] ≫ Kₘ, la velocità è circa:",
+      "opzioni": [
+        "Vₘₐₓ/2",
+        "Zero",
+        "Proporzionale a [S]",
+        "Vₘₐₓ"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Vₘₐₓ",
+      "spiegazione": "Tutti i siti sono occupati."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-15-b",
+      "type": "problema",
+      "lez": "Z5ch15",
+      "liv": "base",
+      "titolo": "Velocità di reazione",
+      "min": 6,
+      "q": "Un enzima ha Vmax = 80 µmol/min e Kₘ = 4 mM. Usa v = Vmax·[S]/(Kₘ + [S]).",
+      "parti": [
+        {
+          "q": "Quanto vale v per [S] = 4 mM?",
+          "sol": {
+            "v": 40
+          },
+          "hint": [
+            "[S] = Kₘ."
+          ],
+          "svolto": [
+            "Metà di Vmax: 40 µmol/min."
+          ]
+        },
+        {
+          "q": "Quanto vale v per [S] = 12 mM?",
+          "sol": {
+            "v": 60
+          },
+          "svolto": [
+            "80 · 12 / 16 = 60."
+          ]
+        },
+        {
+          "q": "Quanto vale v per [S] = 36 mM?",
+          "sol": {
+            "v": 72
+          },
+          "svolto": [
+            "80 · 36 / 40 = 72."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-15-m",
+      "type": "problema",
+      "lez": "Z5ch15",
+      "liv": "medio",
+      "titolo": "Inibizione competitiva",
+      "min": 8,
+      "q": "Lo stesso enzima (Vmax = 80, Kₘ = 4 mM) è inibito in modo competitivo da [I] = 6 mM, con Kᵢ = 3 mM.",
+      "parti": [
+        {
+          "q": "Quanto vale Km app in mM?",
+          "sol": {
+            "v": 12
+          },
+          "hint": [
+            "Kₘ·(1 + [I]/Kᵢ)."
+          ],
+          "errs": [
+            {
+              "v": 6,
+              "msg": "6 mM è [I]. Il fattore è 1 + [I]/Kᵢ = 1 + 2 = 3."
+            }
+          ],
+          "svolto": [
+            "4 · (1 + 6/3) = 4 · 3 = 12 mM."
+          ]
+        },
+        {
+          "q": "Quanto vale v per [S] = 12 mM con l'inibitore?",
+          "sol": {
+            "v": 40
+          },
+          "svolto": [
+            "80 · 12 / (12 + 12) = 40."
+          ]
+        },
+        {
+          "q": "E senza inibitore, per lo stesso [S]?",
+          "sol": {
+            "v": 60
+          },
+          "svolto": [
+            "80 · 12 / (12 + 4) = 60."
+          ]
+        },
+        {
+          "q": "Che cosa succede a Vmax?",
+          "kind": "scelta",
+          "o": [
+            "Resta uguale",
+            "Dimezza",
+            "Raddoppia",
+            "Va a zero"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-15-v",
+      "type": "completa",
+      "lez": "Z5ch15",
+      "liv": "verifica",
+      "titolo": "Che tipo di inibizione?",
+      "min": 6,
+      "q": "Interpreta i dati sperimentali.",
+      "righe": [
+        "Con l'inibitore V_max scende da 100 a 50 e K_m non cambia: inibizione {{s:competitiva|*non competitiva}}.",
+        "Con l'inibitore K_m sale da 2 a 6 mM e V_max non cambia: inibizione {{s:*competitiva|non competitiva}}.",
+        "L'inibitore competitivo è simile al {{t:substrato}}.",
+        "Un inibitore che forma un legame covalente permanente è {{s:reversibile|*irreversibile}}."
+      ]
+    },
+    {
+      "id": "esz5ch-15-o",
+      "type": "ordina",
+      "lez": "Z5ch15",
+      "liv": "base",
+      "titolo": "Una reazione enzimatica",
+      "q": "Ordina le fasi di una reazione catalizzata da un enzima.",
+      "items": [
+        "Il substrato si avvicina al sito attivo",
+        "Si forma il complesso enzima-substrato (ES)",
+        "Il sito attivo abbassa l'energia di attivazione e il substrato si trasforma",
+        "Il prodotto si stacca",
+        "L'enzima, intatto, è pronto per un altro substrato"
+      ],
+      "nota": "L'enzima non viene consumato.",
+      "min": 3
+    },
+    {
+      "id": "esz5ch-15-ap",
+      "type": "aperta",
+      "lez": "Z5ch15",
+      "liv": "medio",
+      "titolo": "Competitiva o non competitiva",
+      "q": "Spiega la differenza tra inibizione competitiva e non competitiva, dicendo come cambiano Kₘ e Vmax.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Dove si lega l'inibitore nei due casi?",
+        "Un eccesso di substrato aiuta?"
+      ],
+      "modello": "Nell'inibizione competitiva l'inibitore somiglia al substrato e si lega al sito attivo, in competizione con esso. Aumenta il Km apparente, ma la Vmax non cambia, perché un grande eccesso di substrato supera l'inibitore. Nell'inibizione non competitiva l'inibitore si lega in un altro punto dell'enzima e ne riduce l'attività. Il Km resta uguale, mentre la Vmax diminuisce, e un eccesso di substrato non aiuta.",
+      "concetti": [
+        {
+          "k": "sito",
+          "nome": "Competitiva: lega il sito attivo",
+          "sin": [
+            "sito attivo",
+            "somiglia al substrato",
+            "compete"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "km",
+          "nome": "Km aumenta (competitiva)",
+          "sin": [
+            "km apparente",
+            "km aumenta",
+            "aumenta il km"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "vmax",
+          "nome": "Vmax diminuisce (non competitiva)",
+          "sin": [
+            "vmax diminuisce",
+            "riduce la vmax",
+            "vmax diminu",
+            "vmax non cambia"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "altro",
+          "nome": "Non competitiva: altro punto",
+          "sin": [
+            "altro punto",
+            "sito diverso",
+            "altrove",
+            "sito allosterico",
+            "altro sito"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

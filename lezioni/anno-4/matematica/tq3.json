@@ -1,0 +1,158 @@
+{
+  "id": "tq3",
+  "titolo": "Area e risoluzione dei triangoli",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un agrimensore misura due lati di un terreno e l'angolo tra loro, e ne ricava l'area senza altezza né squadra. Qui impari le formule per l'area e il metodo per scegliere il teorema giusto.",
+    "goals": [
+      "Calcolare l'area con due lati e l'angolo compreso",
+      "Usare la formula di Erone",
+      "Scegliere il teorema in base ai dati e riconoscere il caso ambiguo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'area di un triangolo è metà base per altezza. L'altezza sul lato c è b · sin A. Quindi <b>Area = ½ · b · c · sin A</b>: due lati e l'angolo <b>compreso</b> bastano. Muovi i cursori.",
+      "spiegazioni_alternative": [
+        "L'altezza relativa al lato c è b · sin A (cateto opposto in un triangolo rettangolo). Metti l'altezza nella formula base × altezza ÷ 2: Area = ½ · c · b · sin A. Bastano due lati e l'angolo compreso."
+      ],
+      "esempio_svolto": [
+        "b = 6, c = 8, A = 60°",
+        "Area = ½ · 6 · 8 · sin 60° = 24 · (√3/2).",
+        "<b>Area = 12√3</b> (circa 20,78).",
+        "Con A = 45°: 24 · (√2/2) = <b>12√2</b>. Con A = 30°: 24 · (1/2) = <b>12</b>."
+      ],
+      "prova": {
+        "domanda": "b = 6, c = 10, A = 30°. Quanto vale l'area?",
+        "opzioni": [
+          "15",
+          "30",
+          "60",
+          "7,5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "½ · 6 · 10 · (1/2) = 15."
+      },
+      "perche": "Prendi c come base. L'altezza è la proiezione di b in verticale: b · sin A. Metà base per altezza dà la formula. Con A = 90° il seno vale 1 e ritrovi ½ · b · c.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se hai solo i tre lati, usa la <b>formula di Erone</b>: con il semiperimetro <b>p = (a + b + c) / 2</b>, l'area è <b>√[ p(p − a)(p − b)(p − c) ]</b>. Non serve nessun angolo.",
+      "spiegazioni_alternative": [
+        "La formula di Erone dà l'area conoscendo solo i tre lati. Calcola prima il semiperimetro p, poi p − a, p − b, p − c, moltiplica i quattro numeri e fai la radice. Esempio: lati 3, 4, 5: p = 6, area = √(6·3·2·1) = 6."
+      ],
+      "esempio_svolto": [
+        "Triangolo con lati 13, 14, 15",
+        "p = (13 + 14 + 15) / 2 = 21.",
+        "Area = √(21 · 8 · 7 · 6). Scompongo: 21 = 3 · 7, 8 = 2³, 6 = 2 · 3.",
+        "Il prodotto è 2⁴ · 3² · 7²: tutti gli esponenti sono pari.",
+        "<b>Area = 2² · 3 · 7 = 84</b>.",
+        "Secondo caso: lati 5, 6, 7 con p = 9.",
+        "Area = √(9 · 4 · 3 · 2) = √216. Scompongo 216 = 36 · 6.",
+        "<b>Area = 6√6</b> (circa 14,70)."
+      ],
+      "prova": {
+        "domanda": "Triangolo 3, 4, 5. Quanto vale l'area con Erone?",
+        "opzioni": [
+          "6",
+          "12",
+          "7,5",
+          "10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p = 6 e area = √(6 · 3 · 2 · 1) = √36 = 6. Torna con ½ · 3 · 4."
+      },
+      "perche": "La formula nasce dal teorema del coseno e dall'area con il seno: eliminando l'angolo resta una espressione che usa solo i lati. È molto comoda quando l'angolo non è dato."
+    },
+    {
+      "testo": "<b>Quale teorema usare?</b> Guarda i dati: <b>due angoli e un lato</b> → angolo mancante e teorema dei seni. <b>Due lati e l'angolo compreso</b> → coseno per il terzo lato. <b>Tre lati</b> → coseno per gli angoli. <b>Due lati e un angolo non compreso</b> → seni, ma attenzione al caso ambiguo.",
+      "spiegazioni_alternative": [
+        "Parti dal coseno quando i dati sono LAL o LLL. Parti dai seni quando hai già un lato con il suo angolo opposto."
+      ],
+      "prova": {
+        "domanda": "Dati: a, b e C (l'angolo tra a e b). Da dove parti?",
+        "opzioni": [
+          "Teorema del coseno",
+          "Teorema dei seni",
+          "Formula di Erone",
+          "Pitagora"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È il caso LAL: il coseno dà il terzo lato c."
+      },
+      "perche": "La regola pratica: il teorema dei seni vuole una coppia lato-angolo opposto già nota; se non ce l'hai, il coseno è il modo di partire."
+    },
+    {
+      "testo": "<b>Il caso ambiguo</b> (LLA): conosci a, b e l'angolo A, che non sta tra i due lati. Confronta a con <b>b · sin A</b> (l'altezza). Se a &lt; b sin A: nessun triangolo. Se a = b sin A: uno, retto. Se b sin A &lt; a &lt; b: <b>due triangoli</b>. Se a ≥ b: uno.",
+      "spiegazioni_alternative": [
+        "Immagina di avere il lato b e un angolo A. Prova a \"chiudere\" il triangolo con un lato a: se a è più corto dell'altezza b·sin A non arriva a toccare la base (nessun triangolo); se è uguale tocca in un punto (retto); se è tra l'altezza e b può toccare in due punti (due triangoli); se è lungo almeno b c'è un solo triangolo."
+      ],
+      "esempio_svolto": [
+        "A = 30°, b = 8, a = 5: quanti triangoli?",
+        "b · sin A = 8 · (1/2) = 4.",
+        "4 &lt; 5 &lt; 8: <b>due soluzioni</b>.",
+        "Con il teorema dei seni sin B = b · sin A / a = 8 · (1/2) / 5 = 4/5. Non è un valore notevole: B ≈ 53° oppure B ≈ 127° (calcolatrice). Entrambi vanno bene."
+      ],
+      "prova": {
+        "domanda": "A = 30°, b = 8, a = 3. Quanti triangoli esistono?",
+        "opzioni": [
+          "Nessuno",
+          "Uno",
+          "Due",
+          "Infiniti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "b sin A = 4 e a = 3 è minore di 4: la barra non arriva alla retta."
+      },
+      "perche": "Immagina il lato a come una barra che ruota attorno al vertice: se è troppo corta non tocca la retta, se è esattamente l'altezza la tocca in un punto, se è un po' più lunga la taglia in due punti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "b = 8, c = 5, A = 30°. Quanto vale l'area?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "½ · 8 · 5 · sin 30°.",
+      "spiegazione": "½ · 40 · (1/2) = 10."
+    },
+    {
+      "domanda": "Lati 13, 14, 15: quanto vale l'area?",
+      "risposta_numerica": 84,
+      "tolleranza": 0.1,
+      "suggerimento": "p = 21.",
+      "spiegazione": "√(21 · 8 · 7 · 6) = √(2⁴ · 3² · 7²) = 4 · 3 · 7 = 84."
+    },
+    {
+      "domanda": "Triangolo rettangolo con cateti 3 e 4: area con la formula ½ bc sin A (A = 90°).",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "sin 90° = 1.",
+      "spiegazione": "½ · 3 · 4 = 6."
+    },
+    {
+      "domanda": "A = 30°, b = 8, a = 4. Quanti triangoli?",
+      "opzioni": [
+        "Uno, rettangolo",
+        "Nessuno",
+        "Due",
+        "Uno, ottusangolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Uno, rettangolo",
+      "spiegazione": "a = b sin A = 4: la barra tocca la retta in un punto solo, con angolo retto."
+    },
+    {
+      "domanda": "Dati: due angoli e un lato. Qual è il primo passo?",
+      "opzioni": [
+        "Calcolare il terzo angolo con 180° − A − B",
+        "Usare la formula di Erone con i tre lati",
+        "Usare il teorema del coseno sul lato noto",
+        "Calcolare subito l'area del triangolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Calcolare il terzo angolo con 180° − A − B",
+      "spiegazione": "Il terzo angolo è obbligato, poi i seni danno i lati."
+    }
+  ]
+}

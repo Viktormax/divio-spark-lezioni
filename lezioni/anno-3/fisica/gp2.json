@@ -1,0 +1,132 @@
+{
+  "id": "gp2",
+  "titolo": "Equazione di stato dei gas perfetti",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un'unica formula contiene tutte le leggi dei gas: pV = nRT. Ma per usarla bene bisogna conoscere la mole e il numero di Avogadro.",
+    "goals": [
+      "Definire mole e numero di Avogadro",
+      "Applicare pV = nRT",
+      "Calcolare volumi molari",
+      "Usare pV = NkT"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>mole</b> è la quantità di sostanza che contiene <b>N_A = 6,022 × 10²³</b> particelle (numero di Avogadro). La massa di una mole in grammi è uguale alla massa atomica/molecolare (acqua: 18 g; azoto N₂: 28 g; ossigeno O₂: 32 g). Equazione di stato: <b>p·V = n·R·T</b> con <b>R = 8,314 J/(mol·K)</b>, p in pascal, V in m³, T in kelvin. Equivale a <b>p·V = N·k_B·T</b> con <b>k_B = R/N_A = 1,38 × 10⁻²³ J/K</b>.",
+      "spiegazioni_alternative": [
+        "Controlla le unità: pressione in Pa (1 atm = 101 325 Pa) e volume in m³ (1 L = 10⁻³ m³).",
+        "Mole = \"dozzina enorme\": N_A molecole."
+      ],
+      "esempio_svolto": [
+        "Quanti mol sono in 10 L a 2 atm e 300 K?",
+        "n = pV/RT = 2·101325·0,01/(8,314·300) ≈ <b>0,81 mol</b>"
+      ],
+      "prova": {
+        "domanda": "Il volume di una mole di gas perfetto a 0 °C e 1 atm è circa…",
+        "opzioni": [
+          "22,4 L",
+          "1 L",
+          "100 L",
+          "1 m³"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Volume molare standard."
+      },
+      "perche": "Un gas ideale (o perfetto) ha molecole puntiformi che non interagiscono se non per urti elastici. Funziona bene per gas reali a bassa pressione e alta temperatura. R e k_B sono la stessa costante: R \"per mole\", k_B \"per molecola\"."
+    },
+    {
+      "testo": "<b>Volume molare e densità</b>. In condizioni normali (273,15 K, 1 atm; con lo standard IUPAC a 1 bar sarebbero 22,7 L, come spiegato in Chimica) una mole di <i>qualunque</i> gas perfetto occupa <b>22,4 L</b> (legge di Avogadro: volumi uguali di gas, stessa p e T, contengono lo stesso numero di molecole). La densità: ρ = p·M/(R·T), con M la massa molare. L'aria (M ≈ 29 g/mol) ha ρ ≈ 1,2 kg/m³ a 20 °C; l'elio (4 g/mol) è 7 volte meno denso: ecco perché i palloncini salgono.",
+      "spiegazioni_alternative": [
+        "Gas più \"leggero\" (M minore) = meno denso a parità di p e T."
+      ],
+      "esempio_svolto": [
+        "Densità dell'aria a 20 °C e 1 atm (M = 0,029 kg/mol)",
+        "ρ = 101325·0,029/(8,314·293) ≈ <b>1,21 kg/m³</b>"
+      ],
+      "prova": {
+        "domanda": "Stessi p e T: un litro di elio e un litro di azoto hanno…",
+        "opzioni": [
+          "lo stesso numero di molecole",
+          "la stessa massa",
+          "la stessa densità",
+          "la stessa velocità media"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Avogadro."
+      },
+      "perche": "La legge di Avogadro viene dall'equazione di stato: V = nRT/p dipende solo da n, T, p, non dal tipo di gas. È uno dei motivi per cui i chimici usano le moli."
+    },
+    {
+      "testo": "<b>Problemi tipici</b>. 1) Trovare p, V o T note le altre; 2) trovare n da massa e massa molare (n = m/M); 3) confrontare due stati con la legge combinata. Un gas che passa da uno stato A a uno B: usa <b>p_A·V_A/T_A = p_B·V_B/T_B</b> se la quantità di gas è la stessa. Se il gas è chiuso in un recipiente rigido V è costante; se è un palloncino, p ≈ atmosferica.",
+      "spiegazioni_alternative": [
+        "Elenca prima cosa è costante (n? V? p? T?): decide quale legge usare."
+      ],
+      "esempio_svolto": [
+        "16 g di O₂ (M = 32 g/mol) a 300 K in 5 L. Pressione?",
+        "n = 0,5 mol",
+        "p = 0,5·8,314·300/0,005 ≈ <b>2,5×10⁵ Pa ≈ 2,5 atm</b>"
+      ],
+      "prova": {
+        "domanda": "n = m/M per 64 g di O₂ (M = 32 g/mol):",
+        "opzioni": [
+          "2 mol",
+          "0,5 mol",
+          "32 mol",
+          "64 mol"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "64/32."
+      },
+      "perche": "Scrivere pV = nRT è sicuro se tutte le grandezze sono in unità SI. La legge combinata fa risparmiare conti quando n non è dato."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "1 mol a 300 K in 24,9 L (R = 8,314): p (kPa)",
+      "risposta_numerica": 100,
+      "tolleranza": 1,
+      "suggerimento": "nRT/V.",
+      "spiegazione": "≈ 100 kPa."
+    },
+    {
+      "domanda": "0,5 mol a 400 K, p = 2×10⁵ Pa: V (L)",
+      "risposta_numerica": 8.3,
+      "tolleranza": 0.2,
+      "suggerimento": "nRT/p.",
+      "spiegazione": "8,3 L."
+    },
+    {
+      "domanda": "Quante molecole in 2 mol, in unità di 10²³ (N_A = 6×10²³)?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.2,
+      "suggerimento": "2·6.",
+      "spiegazione": "12×10²³ = 1,2×10²⁴."
+    },
+    {
+      "domanda": "Un gas più leggero a parità di p e T ha densità…",
+      "opzioni": [
+        "minore",
+        "maggiore",
+        "uguale",
+        "nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore",
+      "spiegazione": "ρ = pM/RT."
+    },
+    {
+      "domanda": "k_B = R/N_A vale circa…",
+      "opzioni": [
+        "1,38×10⁻²³ J/K",
+        "8,31 J/(mol·K)",
+        "6,02×10²³ mol⁻¹",
+        "1,66×10⁻²⁷ kg"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1,38×10⁻²³ J/K",
+      "spiegazione": "Costante di Boltzmann."
+    }
+  ]
+}

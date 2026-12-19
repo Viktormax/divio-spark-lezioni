@@ -1,0 +1,142 @@
+{
+  "id": "ip4",
+  "titolo": "Asintoti e funzione omografica",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "I rami dell'iperbole si avvicinano sempre di più a due rette senza mai toccarle: gli asintoti. Una versione ruotata dell'iperbole è un vecchio amico: la funzione y = k/x.",
+    "goals": [
+      "Trovare gli asintoti di un'iperbole",
+      "Riconoscere l'iperbole equilatera",
+      "Studiare y = (ax + b)/(cx + d)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli <b>asintoti</b> di x²/a² − y²/b² = 1 sono le rette <b>y = ±(b/a)x</b>. Si trovano con il \"rettangolo guida\": il rettangolo di lati 2a e 2b, le cui diagonali sono gli asintoti. Cambia a e b: le rette tratteggiate seguono.",
+      "spiegazioni_alternative": [
+        "Gli asintoti sono le rette che i rami si avvicinano all'infinito senza toccare. Si trovano con il rettangolo guida: rettangolo centrato nell'origine con lati 2a e 2b; le sue diagonali, prolungate, sono gli asintoti y = ±(b/a)x."
+      ],
+      "esempio_svolto": [
+        "x²/16 − y²/9 = 1",
+        "a = 4, b = 3: asintoti <b>y = ±3/4 x</b>."
+      ],
+      "prova": {
+        "domanda": "x²/4 − y²/16 = 1 ha asintoti…",
+        "opzioni": [
+          "y = ±2x",
+          "y = ±x/2",
+          "y = ±4x",
+          "y = ±x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "b/a = 4/2 = 2."
+      },
+      "perche": "Per x molto grande il termine 1 diventa trascurabile e l'equazione si riduce a x²/a² − y²/b² = 0, cioè y = ±(b/a)x.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>iperbole equilatera</b> ha a = b: x² − y² = a². Gli asintoti y = ±x sono <b>perpendicolari</b> e l'eccentricità è <b>e = √2</b>. Ruotandola di 45° gli asintoti diventano gli assi e l'equazione si riduce a <b>xy = k</b>.",
+      "approfondimento": "Questa è la proporzionalità inversa: se un lavoro richiede un tempo y che dipende da quanti operai x lavorano, il prodotto xy resta costante, e il grafico è proprio xy = k.",
+      "spiegazioni_alternative": [
+        "Se a = b il rettangolo guida diventa un quadrato e gli asintoti sono perpendicolari (y = ±x). Ruota la figura di 45° e gli asintoti diventano gli assi cartesiani: ottieni l'equazione xy = k."
+      ],
+      "esempio_svolto": [
+        "xy = 4",
+        "Rami nel primo e terzo quadrante (k > 0).",
+        "Passa per (1; 4), (2; 2), (4; 1) e per (−2; −2).",
+        "Asintoti: gli assi x = 0 e y = 0."
+      ],
+      "prova": {
+        "domanda": "L'eccentricità dell'iperbole equilatera è…",
+        "opzioni": [
+          "√2",
+          "2",
+          "1",
+          "1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "c = a√2."
+      },
+      "perche": "Con a = b: c² = 2a², quindi e = c/a = √2. L'iperbole xy = k è la stessa curva, vista con gli assi lungo gli asintoti.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>funzione omografica</b> <b>y = (ax + b)/(cx + d)</b> (con c ≠ 0 e ad − bc ≠ 0) è un'<b>iperbole equilatera con asintoti paralleli agli assi</b>: asintoto verticale <b>x = −d/c</b> e orizzontale <b>y = a/c</b>.",
+      "spiegazioni_alternative": [
+        "Una funzione (ax + b)/(cx + d) è un'iperbole con asintoti paralleli agli assi. L'asintoto verticale sta dove il denominatore si annulla (x = −d/c), quello orizzontale è il valore a cui tende per x grande (y = a/c)."
+      ],
+      "esempio_svolto": [
+        "y = (2x + 1)/(x − 1)",
+        "Asintoto verticale: x = 1.",
+        "Asintoto orizzontale: y = 2/1 = 2.",
+        "Infatti (2x + 1)/(x − 1) = 2 + 3/(x − 1).",
+        "Centro (1; 2)."
+      ],
+      "prova": {
+        "domanda": "y = (3x − 2)/(x + 4): asintoto verticale?",
+        "opzioni": [
+          "x = −4",
+          "x = 4",
+          "x = 3",
+          "x = −2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "−d/c = −4."
+      },
+      "perche": "Dividendo si ottiene y = a/c + k/(cx + d): una costante più un termine del tipo k/x spostato. Il centro è il punto d'incontro degli asintoti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Asintoti di x²/9 − y²/4 = 1",
+      "opzioni": [
+        "y = ±2/3 x",
+        "y = ±3/2 x",
+        "y = ±x",
+        "y = ±9/4 x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = ±2/3 x",
+      "spiegazione": "b/a = 2/3."
+    },
+    {
+      "domanda": "Gli asintoti dell'iperbole equilatera sono…",
+      "opzioni": [
+        "perpendicolari",
+        "paralleli",
+        "coincidenti",
+        "inesistenti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "perpendicolari",
+      "spiegazione": "y = x e y = −x."
+    },
+    {
+      "domanda": "xy = 6 passa per il punto di ascissa 2 e ordinata…",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "2y = 6.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Asintoto orizzontale di y = (2x + 1)/(x − 1)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "a/c.",
+      "spiegazione": "y = 2."
+    },
+    {
+      "domanda": "Quale funzione ha come grafico un'iperbole?",
+      "opzioni": [
+        "y = 5/x",
+        "y = 5x",
+        "y = x²",
+        "y = √x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = 5/x",
+      "spiegazione": "xy = 5."
+    }
+  ]
+}

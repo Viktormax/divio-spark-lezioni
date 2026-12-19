@@ -1,0 +1,127 @@
+{
+  "id": "on3",
+  "titolo": "Suono ed effetto Doppler",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La sirena di un'ambulanza cambia tono quando ti passa vicino. Non cambia il suono emesso: cambia quello che arriva alle tue orecchie, perché la sorgente si muove.",
+    "goals": [
+      "Descrivere altezza, intensità, timbro",
+      "Usare i decibel",
+      "Spiegare l'effetto Doppler",
+      "Calcolare le frequenze percepite"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>suono</b> è un'onda longitudinale di pressione. <b>Altezza</b> = frequenza (grave/acuto): udibile 20 Hz–20 kHz. <b>Intensità</b> (W/m²) = percezione di volume. <b>Timbro</b> = composizione delle armoniche. L'orecchio risponde in modo logaritmico: il <b>livello sonoro in decibel</b> è <b>β = 10·log₁₀(I/I₀)</b>, con I₀ = 10⁻¹² W/m² (soglia di udibilità). +10 dB = intensità ×10; +3 dB ≈ ×2. Sussurro 30 dB, conversazione 60 dB, concerto 110 dB, soglia del dolore 120–130 dB.",
+      "spiegazioni_alternative": [
+        "Ogni 10 dB, 10 volte l'intensità; ogni 20 dB, 100 volte."
+      ],
+      "esempio_svolto": [
+        "I = 10⁻⁶ W/m²",
+        "β = 10·log₁₀(10⁻⁶/10⁻¹²) = 10·6 = <b>60 dB</b>"
+      ],
+      "prova": {
+        "domanda": "Aumentando di 20 dB, l'intensità…",
+        "opzioni": [
+          "si moltiplica per 100",
+          "raddoppia",
+          "si moltiplica per 20",
+          "aumenta di 20"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10²."
+      },
+      "perche": "La scala logaritmica comprime un intervallo enorme (I varia di 10¹² volte dalla soglia al dolore) in numeri maneggevoli e rispecchia la sensibilità dell'orecchio. Due sorgenti uguali producono solo +3 dB, non il doppio."
+    },
+    {
+      "testo": "<b>Effetto Doppler</b>. Se sorgente e osservatore si muovono l'una rispetto all'altro, la frequenza percepita cambia. Sorgente in moto verso l'osservatore fermo: <b>f′ = f·v/(v − v_s)</b> (più acuto); sorgente che si allontana: <b>f′ = f·v/(v + v_s)</b> (più grave). Osservatore in moto verso la sorgente: f′ = f·(v + v_o)/v. I fronti d'onda si addensano davanti alla sorgente (λ minore, f maggiore) e si diradano dietro. Prova con la simulazione.",
+      "spiegazioni_alternative": [
+        "Ambulanza che si avvicina: suono acuto. Che si allontana: suono più grave. Mentre passa, il tono scende di colpo."
+      ],
+      "esempio_svolto": [
+        "Ambulanza con sirena 700 Hz a 20 m/s, v = 340 m/s",
+        "In avvicinamento: f′ = 700·340/320 ≈ <b>744 Hz</b>",
+        "In allontanamento: 700·340/360 ≈ <b>661 Hz</b>"
+      ],
+      "prova": {
+        "domanda": "Sorgente che si avvicina: la frequenza percepita…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Addensamento."
+      },
+      "perche": "Non cambia la frequenza emessa, ma la distanza tra i fronti che raggiungono l'osservatore. Se la sorgente raggiunge la velocità del suono (v_s = v) i fronti si accumulano: si forma un'onda d'urto, il \"bang sonico\" (numero di Mach 1).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Usi e generalizzazioni</b>. L'effetto Doppler vale per tutte le onde, anche per la luce: le galassie che si allontanano mostrano <b>spostamento verso il rosso</b> (Hubble: l'universo si espande). Si usa nei radar della polizia, negli ecografi Doppler (velocità del sangue), nei sonar e nel meteo. Con onde luminose la formula usa la relatività, ma per v ≪ c Δf/f ≈ v/c.",
+      "spiegazioni_alternative": [
+        "Doppler = \"frequenza cambiata dal moto relativo\". Funziona con suono, luce, radar."
+      ],
+      "esempio_svolto": [
+        "Radar a 24 GHz su un'auto che si avvicina a 30 m/s",
+        "Δf ≈ 2·f·v/c = 2·24×10⁹·30/(3×10⁸) = <b>4800 Hz</b>"
+      ],
+      "prova": {
+        "domanda": "Un oggetto celeste che si allontana mostra luce…",
+        "opzioni": [
+          "spostata verso il rosso",
+          "spostata verso il blu",
+          "invariata",
+          "più intensa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Redshift."
+      },
+      "perche": "Misurando lo spostamento in frequenza si ricava la velocità relativa senza contatto. Per questo è la tecnica di misura più usata in astronomia per la velocità radiale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "I = 10⁻⁹ W/m²: livello (dB)",
+      "risposta_numerica": 30,
+      "tolleranza": 0.5,
+      "suggerimento": "10·log(10³).",
+      "spiegazione": "30."
+    },
+    {
+      "domanda": "Due sorgenti uguali da 60 dB insieme: circa (dB)",
+      "risposta_numerica": 63,
+      "tolleranza": 0.5,
+      "suggerimento": "+3 dB.",
+      "spiegazione": "63."
+    },
+    {
+      "domanda": "Sirena 500 Hz, sorgente che si avvicina a 34 m/s (v=340): f′ (Hz)",
+      "risposta_numerica": 556,
+      "tolleranza": 2,
+      "suggerimento": "500·340/306.",
+      "spiegazione": "555,6."
+    },
+    {
+      "domanda": "Stessa sirena che si allontana a 34 m/s: f′ (Hz)",
+      "risposta_numerica": 455,
+      "tolleranza": 2,
+      "suggerimento": "500·340/374.",
+      "spiegazione": "454,5."
+    },
+    {
+      "domanda": "L'effetto Doppler per la luce provoca…",
+      "opzioni": [
+        "il redshift delle galassie in allontanamento",
+        "la rifrazione della luce in un prisma",
+        "la diffrazione della luce attorno agli astri",
+        "il suono delle onde sonore dalle stelle"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il redshift delle galassie in allontanamento",
+      "spiegazione": "Spostamento in frequenza."
+    }
+  ]
+}

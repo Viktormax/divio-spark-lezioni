@@ -1,0 +1,133 @@
+{
+  "id": "se2",
+  "titolo": "Macchine di Carnot e rendimento massimo",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Esiste un limite teorico al rendimento di una macchina termica, e dipende solo dalle due temperature tra cui lavora. Lo scoprì Carnot nel 1824, prima ancora del primo principio.",
+    "goals": [
+      "Descrivere il ciclo di Carnot",
+      "Calcolare il rendimento massimo",
+      "Enunciare il teorema di Carnot",
+      "Capire cosa limita i motori reali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>ciclo di Carnot</b> è fatto da 4 trasformazioni reversibili: <b>isoterma</b> a T_c (assorbe Q_c), <b>adiabatica</b> (raffredda a T_f), <b>isoterma</b> a T_f (cede Q_f), <b>adiabatica</b> (riscalda a T_c). Lavora tra due sole sorgenti. Il suo rendimento è <b>η_C = 1 − T_f/T_c</b> (temperature in <b>kelvin</b>!). Non dipende dal gas né dalla macchina.",
+      "spiegazioni_alternative": [
+        "Per un rendimento alto: T_c grande e T_f piccola. È il motivo per cui si cerca di bruciare a temperature sempre più alte.",
+        "η = 1 solo se T_f = 0 K: impossibile."
+      ],
+      "esempio_svolto": [
+        "Macchina tra 600 K e 300 K",
+        "η = 1 − 300/600 = <b>50%</b>",
+        "Nessun motore reale tra queste temperature potrà superarlo."
+      ],
+      "prova": {
+        "domanda": "Il rendimento di Carnot dipende da…",
+        "opzioni": [
+          "le due temperature (in K)",
+          "il tipo di gas",
+          "la pressione",
+          "il volume"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1 − T_f/T_c."
+      },
+      "perche": "Il teorema di Carnot: nessuna macchina che lavora tra due temperature date può avere rendimento maggiore di una macchina di Carnot; tutte le reversibili hanno lo stesso rendimento. Se qualcuno lo battesse, si potrebbe accoppiare il suo motore a un frigorifero di Carnot e violare Clausius."
+    },
+    {
+      "testo": "<b>Il limite della realtà</b>. Una centrale che brucia a 800 K e scarica a 300 K ha η_C = 62,5%; il rendimento reale è circa 40%. La differenza viene da attriti, perdite di calore, trasformazioni non quasistatiche. Una macchina di Carnot sarebbe <b>infinitamente lenta</b> (zero potenza). I motori reali sono ottimizzati per la <b>potenza</b>, non per il rendimento: lavorano a circa η_C/2.",
+      "spiegazioni_alternative": [
+        "Carnot dice \"al massimo\", non \"in pratica\"."
+      ],
+      "esempio_svolto": [
+        "Motore con T_c = 500 K, T_f = 300 K, rendimento reale 25%",
+        "η_C = 1 − 0,6 = 40%",
+        "Rendimento reale/massimo = 62%."
+      ],
+      "prova": {
+        "domanda": "Una macchina reale rispetto a una di Carnot (stesse T) ha rendimento…",
+        "opzioni": [
+          "minore",
+          "uguale",
+          "maggiore",
+          "dipende"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Irreversibilità."
+      },
+      "perche": "Per avere una trasformazione isoterma reversibile servono scambi di calore con ΔT infinitesimo, quindi tempi infiniti. Nella pratica si accetta una certa irreversibilità per avere una potenza utile."
+    },
+    {
+      "testo": "<b>Frigorifero di Carnot</b>: efficienza massima <b>ε_C = T_f/(T_c − T_f)</b>. Un frigo tra 270 K (interno) e 300 K (cucina) ha ε_C = 270/30 = 9. Più la differenza di temperatura è piccola, più è efficiente. Per questo una pompa di calore funziona meglio con un inverno mite che con un freddo polare.",
+      "spiegazioni_alternative": [
+        "Più ΔT, più lavoro necessario a parità di calore spostato."
+      ],
+      "esempio_svolto": [
+        "Frigo di Carnot con T_f = 260 K e T_c = 300 K",
+        "ε = 260/40 = <b>6,5</b>"
+      ],
+      "prova": {
+        "domanda": "L'efficienza di un frigorifero aumenta quando la differenza di temperatura…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "non conta",
+          "raddoppia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ε = T_f/(T_c − T_f)."
+      },
+      "perche": "Il lavoro necessario è minimo quando lo \"scalino\" termico da superare è basso. Un climatizzatore in una giornata a 35 °C è meno efficiente che a 28 °C."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "T_c = 500 K, T_f = 300 K: η Carnot (%)",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "1 − 0,6.",
+      "spiegazione": "40."
+    },
+    {
+      "domanda": "T_c = 400 K: quale T_f dà η = 25%? (K)",
+      "risposta_numerica": 300,
+      "tolleranza": 1,
+      "suggerimento": "0,75·400.",
+      "spiegazione": "300."
+    },
+    {
+      "domanda": "Una macchina reale con η = 60% tra 500 K e 300 K:",
+      "opzioni": [
+        "è impossibile",
+        "è ottima",
+        "è reversibile",
+        "è un frigorifero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "è impossibile",
+      "spiegazione": "η_C = 40%."
+    },
+    {
+      "domanda": "Frigo ideale 250 K / 300 K: ε",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "250/50.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Per η alto occorre…",
+      "opzioni": [
+        "T_c alta e T_f bassa",
+        "T_c bassa e T_f alta",
+        "T_c e T_f molto vicine",
+        "T_f alta, qualunque T_c"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "T_c alta e T_f bassa",
+      "spiegazione": "1 − T_f/T_c."
+    }
+  ]
+}

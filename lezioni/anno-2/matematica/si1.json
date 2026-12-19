@@ -1,0 +1,131 @@
+{
+  "id": "si1",
+  "titolo": "Sistemi lineari: che cosa sono",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Due incognite e due condizioni: \"la somma di due numeri è 10 e la loro differenza è 2\". Una sola equazione non basta a trovarli, due insieme sì. Geometricamente sono due rette: la soluzione è il punto in cui si incontrano.",
+    "goals": [
+      "Riconoscere un sistema di due equazioni in due incognite",
+      "Leggere la soluzione come intersezione di rette",
+      "Distinguere determinato, impossibile, indeterminato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>sistema lineare</b> è un insieme di equazioni di primo grado con più incognite, da soddisfare <b>insieme</b>. La <b>soluzione</b> è una coppia (x; y) che rende vere entrambe. Ogni equazione ax + by = c è una <b>retta</b>: la soluzione è il loro punto comune.",
+      "spiegazioni_alternative": [
+        "Un'equazione con due incognite ha infinite soluzioni (una retta). Ne metti due insieme: cerchi il punto in cui le due rette si incontrano. Quella coppia (x; y) soddisfa entrambe."
+      ],
+      "esempio_svolto": [
+        "x + y = 10, x − y = 2",
+        "Provo (6; 4): 6 + 4 = 10 e 6 − 4 = 2.",
+        "Entrambe vere: <b>(6; 4)</b> è la soluzione."
+      ],
+      "prova": {
+        "domanda": "(3; 1) è soluzione di x + y = 4 e x − y = 2?",
+        "opzioni": [
+          "Sì",
+          "No, vale solo la prima",
+          "No, vale solo la seconda",
+          "No, nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3 + 1 = 4 e 3 − 1 = 2."
+      },
+      "perche": "Una equazione con due incognite ha infinite soluzioni (tutti i punti di una retta). La seconda equazione ne scarta quasi tutte e ne lascia una sola: l'incrocio.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tre casi: se le rette si incontrano in un punto il sistema è <b>determinato</b> (una soluzione). Se sono <b>parallele</b> non si incontrano mai: <b>impossibile</b>. Se coincidono: <b>indeterminato</b> (infinite soluzioni).",
+      "spiegazioni_alternative": [
+        "Due rette nel piano possono: incontrarsi in un punto (una soluzione: determinato), essere parallele (nessuna soluzione: impossibile), essere sovrapposte (infinite soluzioni: indeterminato). Confronta i rapporti tra i coefficienti per capire il caso."
+      ],
+      "esempio_svolto": [
+        "x + y = 2 e x + y = 5",
+        "Stesso primo membro, secondi membri diversi: nessun punto può valere sia 2 sia 5.",
+        "<b>Impossibile</b>: rette parallele."
+      ],
+      "prova": {
+        "domanda": "2x + 2y = 4 e x + y = 2: che sistema è?",
+        "opzioni": [
+          "Indeterminato",
+          "Determinato",
+          "Impossibile",
+          "Non è un sistema"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La prima è il doppio della seconda: stessa retta."
+      },
+      "perche": "Due rette nel piano si possono incontrare in un punto, in nessuno, o essere la stessa retta. Non ci sono altre possibilità."
+    },
+    {
+      "testo": "Per scrivere un sistema da un problema: scegli due incognite, traduci ogni condizione in una equazione. Poi verifichi sempre la soluzione in <b>entrambe</b> le equazioni e nel testo.",
+      "spiegazioni_alternative": [
+        "Per trasformare un testo in sistema: dai un nome a ciascuna incognita, traduci ogni frase in una equazione. Alla fine verifica la soluzione in tutte e due le equazioni e nel problema stesso."
+      ],
+      "esempio_svolto": [
+        "In un cortile ci sono galline e conigli: 10 teste e 28 zampe",
+        "g + c = 10 e 2g + 4c = 28.",
+        "Soluzione: g = 6, c = 4. Controllo: 6 + 4 = 10, 12 + 16 = 28."
+      ],
+      "prova": {
+        "domanda": "Due numeri hanno somma 12 e differenza 4. Quali sono?",
+        "opzioni": [
+          "8 e 4",
+          "6 e 6",
+          "10 e 2",
+          "9 e 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8 + 4 = 12 e 8 − 4 = 4."
+      },
+      "perche": "Le due incognite non si ricavano una dall'altra con una sola condizione: servono due legami indipendenti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Rette parallele e distinte: il sistema è…",
+      "opzioni": [
+        "impossibile",
+        "determinato",
+        "indeterminato",
+        "di secondo grado"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "impossibile",
+      "spiegazione": "Nessun punto in comune."
+    },
+    {
+      "domanda": "(2; 3) è soluzione di x + y = 5 e 2x − y = 1?",
+      "opzioni": [
+        "Sì",
+        "No",
+        "Solo della prima",
+        "Solo della seconda"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sì",
+      "spiegazione": "2 + 3 = 5 e 4 − 3 = 1."
+    },
+    {
+      "domanda": "Se due equazioni rappresentano la stessa retta, le soluzioni sono…",
+      "opzioni": [
+        "infinite",
+        "una",
+        "nessuna",
+        "due"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "infinite",
+      "spiegazione": "Tutti i punti della retta."
+    },
+    {
+      "domanda": "Due numeri hanno somma 20 e differenza 6: il maggiore è…",
+      "risposta_numerica": 13,
+      "tolleranza": 0.01,
+      "suggerimento": "x + y = 20, x − y = 6.",
+      "spiegazione": "13 e 7."
+    }
+  ]
+}

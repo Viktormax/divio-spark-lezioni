@@ -1,0 +1,155 @@
+{
+  "id": "scz3",
+  "titolo": "Classificare i viventi: dai domini alle specie",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Sulla Terra ci sono milioni di specie. Per non perdersi, i biologi le mettono in gruppi dentro gruppi: come cartelle in un computer.",
+    "goals": [
+      "Spiegare a che cosa serve una classificazione",
+      "Riconoscere i livelli (dominio, regno, … specie)",
+      "Usare la nomenclatura binomia",
+      "Usare una chiave dicotomica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Classificare significa ordinare gli organismi in gruppi in base a <b>caratteristiche condivise</b>, oggi soprattutto la <b>parentela evolutiva</b> (e il DNA). Il sistema attuale di Linneo (1707-1778) è gerarchico: <b>dominio, regno, phylum (tipo), classe, ordine, famiglia, genere, specie</b>. I tre domini sono <b>Bacteria</b>, <b>Archaea</b> (procarioti) ed <b>Eukarya</b> (eucarioti), che comprende i regni dei <b>Protisti, Funghi, Piante e Animali</b>. La <b>specie</b> è un insieme di individui simili che possono incrociarsi e dare figli fertili. Un esempio completo, per il lupo: Eukarya, Animalia, Chordata, Mammalia, Carnivora, Canidae, <i>Canis</i>, <i>Canis lupus</i>.",
+      "spiegazioni_alternative": [
+        "Dominio > regno > phylum > classe > ordine > famiglia > genere > specie.",
+        "Specie = si incrociano e hanno figli fertili."
+      ],
+      "esempio_svolto": [
+        "Mnemonica",
+        "«Dove Regna Pace, Classi Ordinate Formano Gruppi Sicuri»: Dominio, Regno, Phylum, Classe, Ordine, Famiglia, Genere, Specie."
+      ],
+      "prova": {
+        "domanda": "Quale livello è il più ristretto?",
+        "opzioni": [
+          "Specie",
+          "Dominio",
+          "Regno",
+          "Classe"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il più preciso."
+      },
+      "perche": "La classificazione non è solo un elenco: riflette la storia evolutiva. Due specie dello stesso genere sono parenti stretti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Nomenclatura binomia.</b> Linneo propose di dare a ogni specie un nome latino di <b>due parole</b>: il <b>genere</b> (maiuscola) e l'<b>epiteto specifico</b> (minuscola), in corsivo: <i>Homo sapiens</i>, <i>Canis lupus</i>, <i>Quercus ilex</i> (leccio), <i>Felis catus</i> (gatto). I nomi comuni cambiano da regione a regione (a Cagliari un animale ha un nome, a Milano un altro), mentre il nome scientifico è <b>uguale in tutto il mondo</b>. Esempi: <i>Canis lupus</i> (lupo) e <i>Canis familiaris</i> (cane domestico, oggi <i>Canis lupus familiaris</i>) sono dello stesso genere perché molto vicini. Lo stesso nome non può essere dato a due specie diverse.",
+      "spiegazioni_alternative": [
+        "Genere (maiuscolo) + specie (minuscolo), in corsivo.",
+        "Linneo: <i>Systema Naturae</i> (1ª ed. 1735); nomenclatura binomiale sistematica nel 1753-1758."
+      ],
+      "esempio_svolto": [
+        "Riconosci",
+        "Quale è scritto bene? <i>Quercus ilex</i> sì; «quercus Ilex» no; «Quercus Ilex» no (la specie è minuscola)."
+      ],
+      "prova": {
+        "domanda": "Quale scrittura è corretta?",
+        "opzioni": [
+          "<i>Canis lupus</i>",
+          "<i>canis Lupus</i>",
+          "<i>CANIS LUPUS</i>",
+          "<i>Canis Lupus</i>"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Genere maiuscolo, specie minuscola."
+      },
+      "perche": "Un nome unico internazionale evita confusioni: «il pesce luna» può essere tre specie diverse, ma il nome scientifico è uno solo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Le novità recenti.</b> Fino a metà Novecento si usava il sistema dei due regni (piante e animali), poi dei cinque regni di Whittaker (1969). Studiando il DNA ribosomiale, <b>Carl Woese</b> scoprì nel 1977 (insieme a George Fox) che i procarioti sono due gruppi molto diversi (Bacteria e Archaea) e nel 1990 propose formalmente i <b>tre domini</b>. Le classificazioni cambiano perché la scienza cambia: nuove scoperte, nuovi strumenti, nuovi alberi genealogici. Anche la «specie» non è sempre semplice da definire: alcune specie si ibridano, i batteri non si riproducono sessualmente. La biodiversità si descrive oggi come un albero (<b>albero filogenetico</b>) che mostra chi discende da chi.",
+      "spiegazioni_alternative": [
+        "Woese 1977: scoperta degli Archaea. Woese 1990: tre domini (Bacteria, Archaea, Eukarya).",
+        "Whittaker 1969: cinque regni."
+      ],
+      "esempio_svolto": [
+        "Perché cambia",
+        "Il DNA ha mostrato che due gruppi di procarioti, simili al microscopio, erano molto diversi geneticamente."
+      ],
+      "prova": {
+        "domanda": "Che cosa dimostrò Carl Woese?",
+        "opzioni": [
+          "Che i procarioti comprendono due gruppi molto diversi: Bacteria e Archaea",
+          "Che i funghi sono piante",
+          "Che i virus sono cellule",
+          "Che esistono solo animali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nasce il sistema dei tre domini."
+      },
+      "perche": "La classificazione non è «la verità scritta»: è il miglior modello disponibile ora. Quando arrivano prove nuove, si cambia, e la scienza funziona proprio così.",
+      "interattivo": true
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Chi propose la nomenclatura binomia?",
+      "opzioni": [
+        "Linneo",
+        "Darwin",
+        "Hooke",
+        "Mendel"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Linneo",
+      "spiegazione": "Settecento."
+    },
+    {
+      "domanda": "I tre domini sono…",
+      "opzioni": [
+        "Bacteria, Archaea, Eukarya",
+        "Piante, Animali, Funghi",
+        "Procarioti, Eucarioti, Virus",
+        "Terra, Acqua, Aria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Bacteria, Archaea, Eukarya",
+      "spiegazione": "Proposti da Woese nel 1990 (gli Archaea sono stati scoperti nel 1977)."
+    },
+    {
+      "domanda": "Qual è il nome scientifico dell'uomo?",
+      "opzioni": [
+        "Homo sapiens",
+        "Homo Sapiens",
+        "homo sapiens",
+        "HOMO SAPIENS"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Homo sapiens",
+      "spiegazione": "Genere maiuscolo, specie minuscola."
+    },
+    {
+      "domanda": "Due specie dello stesso genere sono…",
+      "opzioni": [
+        "strettamente imparentate",
+        "identiche",
+        "non parenti",
+        "di regno diverso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "strettamente imparentate",
+      "spiegazione": "Stesso genere."
+    },
+    {
+      "domanda": "Che cos'è una specie?",
+      "opzioni": [
+        "Individui che si incrociano e hanno figli fertili",
+        "Un grande gruppo come il regno animale",
+        "Un insieme di cellule dello stesso tessuto",
+        "Un tipo di fossile ritrovato negli strati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Individui che si incrociano e hanno figli fertili",
+      "spiegazione": "Definizione biologica."
+    }
+  ]
+}

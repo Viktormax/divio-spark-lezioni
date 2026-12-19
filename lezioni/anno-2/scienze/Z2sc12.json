@@ -1,0 +1,383 @@
+{
+  "id": "Z2sc12",
+  "titolo": "Oltre Mendel: dominanza incompleta, gruppi sanguigni, geni sul sesso",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Mendel scelse caratteri semplici, con un allele dominante e uno recessivo. In natura spesso non è così: un fiore rosso e uno bianco danno figli rosa, i gruppi sanguigni hanno tre alleli, e il daltonismo colpisce soprattutto i maschi. Le leggi restano valide, ma servono regole in più.",
+    "goals": [
+      "Riconoscere dominanza incompleta e codominanza",
+      "Prevedere i gruppi sanguigni dei figli",
+      "Seguire l'ereditarietà legata al cromosoma X",
+      "Leggere un albero genealogico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Dominanza incompleta</b>: l'eterozigote mostra un fenotipo <b>intermedio</b>. Nella bella di notte (<i>Mirabilis jalapa</i>) RR è rosso, R'R' è bianco, <b>RR' è rosa</b>. Incrocio RR' × RR':<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">R</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">R'</th></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">R</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">RR</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">RR'</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">R'</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">RR'</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">R'R'</td></tr></table></div>Qui il rapporto fenotipico coincide con quello genotipico: <b>1 rosso : 2 rosa : 1 bianco</b>. Non c'è «mescolanza» irreversibile: dall'incrocio di due rosa tornano rossi e bianchi. Gli alleli restano separati.",
+      "spiegazioni_alternative": [
+        "Incompleta: l'eterozigote è intermedio. Rapporti 1:2:1.",
+        "I fenotipi intermedi non cancellano gli alleli."
+      ],
+      "esempio_svolto": [
+        "Rosso × bianco: tutta la F1 è rosa.",
+        "Rosa × rosa: 1/4 rossi, 1/2 rosa, 1/4 bianchi."
+      ],
+      "prova": {
+        "domanda": "Due piante rosa (RR') si incrociano. Quale proporzione di figli è rosa?",
+        "opzioni": [
+          "1/4",
+          "3/4",
+          "1/2",
+          "tutti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Genotipi 1 RR : 2 RR' : 1 R'R'. I rosa sono RR': 2 su 4."
+      },
+      "perche": "Qui l'allele R produce una quantità di pigmento che non basta, in una sola copia, a dare il rosso pieno."
+    },
+    {
+      "testo": "<b>Codominanza</b>: nell'eterozigote si vedono <b>entrambi</b> i fenotipi. Esempio: gruppi sanguigni <b>ABO</b> (scoperti da Karl Landsteiner nel 1901). Tre alleli: <b>Iᴬ</b>, <b>Iᴮ</b>, <b>i</b>. Iᴬ e Iᴮ sono codominanti, <b>i</b> è recessivo. Genotipi e gruppi: <b>IᴬIᴬ, Iᴬi → A</b>; <b>IᴮIᴮ, Iᴮi → B</b>; <b>IᴬIᴮ → AB</b>; <b>ii → O</b>. Ogni persona ha solo due alleli, ma nella popolazione ce ne sono tre: è un caso di <b>allelia multipla</b>.",
+      "spiegazioni_alternative": [
+        "A: IᴬIᴬ o Iᴬi. B: IᴮIᴮ o Iᴮi. AB: IᴬIᴮ. O: ii.",
+        "Iᴬ e Iᴮ si vedono insieme."
+      ],
+      "esempio_svolto": [
+        "Genitori A (Iᴬi) e B (Iᴮi): figli 1/4 AB, 1/4 A, 1/4 B, 1/4 O.",
+        "Da genitori A e B possono nascere tutti e quattro i gruppi."
+      ],
+      "prova": {
+        "domanda": "Un genitore AB e un genitore O possono avere un figlio O?",
+        "opzioni": [
+          "no",
+          "sì, con probabilità 1/2",
+          "sì, con probabilità 1/4",
+          "solo se il genitore AB è eterozigote"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "AB (IᴬIᴮ) trasmette Iᴬ o Iᴮ, mai i. Un figlio ii è impossibile."
+      },
+      "perche": "I gruppi dipendono da zuccheri esposti sulla superficie dei globuli rossi. Per questo la trasfusione richiede compatibilità: un gruppo diverso viene riconosciuto come estraneo dal sistema immunitario."
+    },
+    {
+      "testo": "Il quadrato dei gruppi sanguigni: genitori <b>Iᴬi</b> (A) × <b>Iᴮi</b> (B).<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Iᴮ</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">i</th></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Iᴬ</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">IᴬIᴮ (AB)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Iᴬi (A)</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">i</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Iᴮi (B)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ii (O)</td></tr></table></div>Il fattore <b>Rh</b> è un altro gene, indipendente: Rh+ è dominante, Rh− recessivo. Si indica, per esempio, «A positivo». Una persona può essere O Rh− (donatore universale di globuli rossi) e AB Rh+ (ricevente universale).",
+      "spiegazioni_alternative": [
+        "Due geni indipendenti: ABO e Rh.",
+        "Rh+ dominante, Rh− recessivo."
+      ],
+      "esempio_svolto": [
+        "Madre Rh− (rr), padre Rh+ eterozigote (Rr): 1/2 dei figli Rh−.",
+        "ABO e Rh si combinano: 8 gruppi."
+      ],
+      "prova": {
+        "domanda": "Un padre A (Iᴬi) e una madre A (Iᴬi). Quale gruppo NON può avere un figlio?",
+        "opzioni": [
+          "A",
+          "B",
+          "O",
+          "tutti sono possibili"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "I gameti sono Iᴬ e i: figli IᴬIᴬ, Iᴬi, ii. Nessuno ha Iᴮ."
+      },
+      "perche": "Il fattore Rh può causare problemi in gravidanza: una madre Rh− che ha un figlio Rh+ può produrre anticorpi. Oggi esistono interventi per prevenirli."
+    },
+    {
+      "testo": "I geni sul cromosoma <b>X</b> seguono regole particolari. Le femmine hanno XX, i maschi XY. Un maschio ha <b>una sola copia</b> dei geni di X: un allele recessivo si manifesta subito. Il <b>daltonismo rosso-verde</b> è recessivo, sull'X (Xᵈ). Madre portatrice (XᴰXᵈ) × padre normale (XᴰY):<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"></th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Xᴰ</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Y</th></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Xᴰ</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">XᴰXᴰ</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">XᴰY</td></tr><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Xᵈ</th><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">XᴰXᵈ</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center;background:var(--surface2);font-weight:700\">XᵈY</td></tr></table></div>Figlie: tutte normali, metà portatrici. Figli: metà normali, <b>metà daltonici</b>. In popolazioni europee circa 8% dei maschi e circa 0,5% delle femmine ha un deficit nel riconoscimento del rosso e del verde (valori approssimati).",
+      "spiegazioni_alternative": [
+        "Maschio: XY, una sola copia. Allele recessivo: si manifesta.",
+        "Il maschio riceve l'X dalla madre."
+      ],
+      "esempio_svolto": [
+        "Madre normale (XᴰXᴰ) e padre daltonico (XᵈY): figli maschi normali, figlie portatrici.",
+        "Madre portatrice × padre daltonico: metà delle figlie daltoniche."
+      ],
+      "prova": {
+        "domanda": "Una madre portatrice di daltonismo e un padre normale. Quale probabilità ha un figlio MASCHIO di essere daltonico?",
+        "opzioni": [
+          "1/4",
+          "1",
+          "0",
+          "1/2"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il figlio maschio riceve la Y dal padre e una delle due X dalla madre: metà XᵈY."
+      },
+      "perche": "Il padre trasmette l'X solo alle figlie e la Y solo ai figli. Perciò un padre non può passare un allele X-linked al figlio maschio."
+    },
+    {
+      "testo": "<b>Alberi genealogici</b>: quadrati = maschi, cerchi = femmine, riempiti = affetti. Regole pratiche. <b>Recessivo</b>: due genitori sani possono avere un figlio affetto (entrambi portatori); il carattere salta le generazioni. <b>Dominante</b>: ogni persona affetta ha almeno un genitore affetto. <b>Legato a X recessivo</b>: colpisce soprattutto maschi e passa da madre a figlio. Esempio: genitori sani, figlio maschio affetto. Autosomico recessivo o X-linked? Dal solo albero spesso non si distingue. Serve conoscere altri parenti, o dati sul gene.",
+      "spiegazioni_alternative": [
+        "Genitori sani, figlio affetto: recessivo.",
+        "Padre affetto con tutte le figlie affette: dominante o X-linked."
+      ],
+      "esempio_svolto": [
+        "Due genitori sani con un figlio affetto: il carattere è recessivo, i genitori sono Aa.",
+        "Probabilità che il prossimo figlio sia affetto: 1/4."
+      ],
+      "prova": {
+        "domanda": "Due genitori sani hanno un figlio con una malattia. Che cosa suggerisce?",
+        "opzioni": [
+          "allele recessivo, genitori portatori",
+          "allele dominante in entrambi i genitori",
+          "mutazione avvenuta nei gameti dei genitori",
+          "malattia infettiva trasmessa in famiglia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un figlio affetto da genitori sani implica che il carattere sia recessivo e i genitori portatori."
+      },
+      "perche": "Molti caratteri, come l'altezza o il colore della pelle, dipendono da <b>più geni</b> (poligenici) e dall'ambiente: non seguono rapporti 3:1, ma variano in modo continuo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Rosso × bianco in una pianta a dominanza incompleta. La F1 è…",
+      "opzioni": [
+        "tutta rossa",
+        "metà rossa e metà bianca",
+        "tutta rosa",
+        "tutta bianca"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "tutta rosa",
+      "spiegazione": "L'eterozigote è intermedio."
+    },
+    {
+      "domanda": "In una pianta con dominanza incompleta RR' × RR', quale rapporto fenotipico?",
+      "opzioni": [
+        "3 rossi : 1 bianco, come in Mendel",
+        "tutti rosa, come i genitori",
+        "1 rosso : 2 rosa : 1 bianco",
+        "1 rosso : 1 rosa in parti uguali"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "1 rosso : 2 rosa : 1 bianco",
+      "spiegazione": "Genotipi e fenotipi coincidono: 1:2:1."
+    },
+    {
+      "domanda": "Quale genotipo ha una persona di gruppo AB?",
+      "opzioni": [
+        "IᴬIᴮ",
+        "Iᴬi",
+        "IᴮIᴮ",
+        "ii"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "IᴬIᴮ",
+      "spiegazione": "Entrambi gli alleli sono espressi: codominanza."
+    },
+    {
+      "domanda": "Genitori Iᴬi (A) e Iᴮi (B): quale probabilità (in %) di un figlio di gruppo O?",
+      "risposta_numerica": 25,
+      "tolleranza": 0.5,
+      "suggerimento": "Il figlio deve ricevere i da entrambi.",
+      "spiegazione": "1/2 · 1/2 = 1/4 = 25%."
+    },
+    {
+      "domanda": "Madre portatrice di daltonismo e padre normale: quale probabilità (in %) per un figlio maschio di essere daltonico?",
+      "risposta_numerica": 50,
+      "tolleranza": 0.5,
+      "suggerimento": "Il maschio riceve una X dalla madre.",
+      "spiegazione": "La madre trasmette Xᵈ nella metà dei casi: 50%."
+    },
+    {
+      "domanda": "Padre daltonico (XᵈY) e madre XᴰXᴰ: quale probabilità (in %) che una figlia sia daltonica?",
+      "risposta_numerica": 0,
+      "tolleranza": 0.5,
+      "suggerimento": "La figlia riceve una X dalla madre.",
+      "spiegazione": "La madre dà Xᴰ: la figlia è almeno portatrice, mai daltonica."
+    },
+    {
+      "domanda": "Un padre non può trasmettere un allele X-linked al figlio maschio perché…",
+      "opzioni": [
+        "la X paterna non si forma",
+        "l'allele muore nel gamete",
+        "il figlio lo trasmette alla sorella",
+        "al figlio trasmette il cromosoma Y"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "al figlio trasmette il cromosoma Y",
+      "spiegazione": "Il padre dà la Y ai figli maschi e l'X alle femmine."
+    },
+    {
+      "domanda": "Quale caratteristica è tipica di un carattere poligenico come l'altezza?",
+      "opzioni": [
+        "ha sempre due soli fenotipi ben distinti",
+        "varia in modo continuo e dipende anche dall'ambiente",
+        "segue sempre il rapporto 3:1 in F2",
+        "dipende da un solo allele dominante"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "varia in modo continuo e dipende anche dall'ambiente",
+      "spiegazione": "Più geni e fattori ambientali dànno una distribuzione continua, non due classi nette."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-12a",
+      "type": "problema",
+      "lez": "Z2sc12",
+      "liv": "base",
+      "titolo": "Gruppi sanguigni dei figli",
+      "q": "Una madre di gruppo A (genotipo Iᴬi) e un padre di gruppo B (genotipo Iᴮi).",
+      "dati": [
+        "Iᴬi × Iᴮi"
+      ],
+      "parti": [
+        {
+          "q": "Probabilità (%) di un figlio di gruppo O.",
+          "sol": {
+            "v": 25,
+            "tol": 0.5
+          },
+          "hint": [
+            "Serve i da entrambi: 1/2 · 1/2."
+          ],
+          "svolto": [
+            "1/4 = 25%."
+          ]
+        },
+        {
+          "q": "Probabilità (%) di un figlio di gruppo AB.",
+          "sol": {
+            "v": 25,
+            "tol": 0.5
+          },
+          "hint": [
+            "Iᴬ dalla madre e Iᴮ dal padre."
+          ],
+          "svolto": [
+            "1/4 = 25%."
+          ]
+        },
+        {
+          "q": "Probabilità (%) che il figlio sia di gruppo A oppure B.",
+          "sol": {
+            "v": 50,
+            "tol": 0.5
+          },
+          "hint": [
+            "Somma le due probabilità."
+          ],
+          "svolto": [
+            "25% + 25% = 50%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-12b",
+      "type": "problema",
+      "lez": "Z2sc12",
+      "liv": "medio",
+      "titolo": "Daltonismo in famiglia",
+      "q": "Madre portatrice del daltonismo (XᴰXᵈ) e padre con visione normale (XᴰY). Il daltonismo è recessivo e legato a X.",
+      "dati": [
+        "XᴰXᵈ × XᴰY"
+      ],
+      "parti": [
+        {
+          "q": "Probabilità (%) che una figlia sia daltonica.",
+          "sol": {
+            "v": 0,
+            "tol": 0.5
+          },
+          "hint": [
+            "Dal padre riceve Xᴰ."
+          ],
+          "svolto": [
+            "Almeno una Xᴰ: nessuna figlia è daltonica."
+          ]
+        },
+        {
+          "q": "Probabilità (%) che un figlio maschio sia daltonico.",
+          "sol": {
+            "v": 50,
+            "tol": 0.5
+          },
+          "hint": [
+            "Il maschio riceve una X dalla madre."
+          ],
+          "svolto": [
+            "Metà dei figli maschi: 50%."
+          ]
+        },
+        {
+          "q": "Probabilità (%) che un figlio qualsiasi (maschio o femmina) sia daltonico.",
+          "sol": {
+            "v": 25,
+            "tol": 0.5
+          },
+          "hint": [
+            "Quattro casi: XᴰXᴰ, XᴰXᵈ, XᴰY, XᵈY."
+          ],
+          "svolto": [
+            "Solo XᵈY: 1/4 = 25%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-12c",
+      "type": "problema",
+      "lez": "Z2sc12",
+      "liv": "verifica",
+      "titolo": "Ricostruire i genotipi",
+      "q": "Una donna di gruppo A, figlia di una madre di gruppo O, sposa un uomo di gruppo B, figlio di una madre di gruppo O.",
+      "dati": [
+        "donna A, madre O",
+        "uomo B, madre O"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Genotipo della donna.",
+          "o": [
+            "IᴬIᴬ",
+            "Iᴬi",
+            "IᴬIᴮ",
+            "ii"
+          ],
+          "a": 1
+        },
+        {
+          "kind": "scelta",
+          "q": "Genotipo dell'uomo.",
+          "o": [
+            "IᴮIᴮ",
+            "IᴬIᴮ",
+            "Iᴮi",
+            "ii"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Probabilità (%) di un figlio di gruppo O.",
+          "sol": {
+            "v": 25,
+            "tol": 0.5
+          },
+          "hint": [
+            "Entrambi trasmettono i con probabilità 1/2."
+          ],
+          "svolto": [
+            "1/2 · 1/2 = 25%."
+          ]
+        },
+        {
+          "q": "Probabilità (%) di un figlio di gruppo AB.",
+          "sol": {
+            "v": 25,
+            "tol": 0.5
+          },
+          "hint": [
+            "Iᴬ dalla madre e Iᴮ dal padre."
+          ],
+          "svolto": [
+            "1/4 = 25%."
+          ]
+        }
+      ]
+    }
+  ]
+}

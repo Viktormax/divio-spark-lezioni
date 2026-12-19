@@ -1,0 +1,145 @@
+{
+  "id": "q3",
+  "titolo": "Razionalizzare e sommare radicali",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Perché si scrive √3/3 e non 1/√3? Sono lo stesso numero, ma per convenzione non si lasciano radici al denominatore: i confronti e i calcoli sono più semplici. Imparerai anche quando due radici si possono sommare.",
+    "goals": [
+      "Razionalizzare un denominatore con una radice",
+      "Sommare radicali simili",
+      "Riconoscere radici cubiche"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Razionalizzare</b> vuol dire togliere la radice dal denominatore. Per 1/√a si moltiplica sopra e sotto per √a: <b>1/√a = √a/a</b>.",
+      "spiegazioni_alternative": [
+        "È come cambiare il nome a una frazione: 1/2 = 2/4. Qui scegli la versione con il denominatore intero."
+      ],
+      "esempio_svolto": [
+        "Razionalizzare 6/√2",
+        "Moltiplica sopra e sotto per √2: (6 · √2)/(√2 · √2).",
+        "Sotto: √2 · √2 = <b>2</b>.",
+        "Semplifica 6/2 = 3: <b>3√2</b>."
+      ],
+      "prova": {
+        "domanda": "1/√3 razionalizzato è…",
+        "opzioni": [
+          "√3/3",
+          "3/√3",
+          "√3",
+          "1/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(1 · √3)/(√3 · √3) = √3/3."
+      },
+      "perche": "Moltiplicare numeratore e denominatore per lo stesso numero equivale a moltiplicare per 1: il valore non cambia, cambia solo la forma. E √a · √a = a, quindi la radice sparisce sotto."
+    },
+    {
+      "testo": "Si possono sommare solo radicali <b>simili</b>, cioè con la stessa radice: <b>2√3 + 5√3 = 7√3</b>, come 2x + 5x = 7x. Invece √2 + √3 non si riduce a un solo radicale.",
+      "spiegazioni_alternative": [
+        "Prima semplifica, poi guarda se le radici sono uguali: spesso lo diventano."
+      ],
+      "esempio_svolto": [
+        "Calcolare √18 + √8",
+        "Semplifica: √18 = 3√2 e √8 = 2√2.",
+        "Ora sono simili: 3√2 + 2√2.",
+        "Somma i coefficienti: <b>5√2</b>."
+      ],
+      "prova": {
+        "domanda": "6√2 + 3√2 =",
+        "opzioni": [
+          "18√2",
+          "9√4",
+          "9√2",
+          "9"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Si sommano i coefficienti: (6 + 3)√2 = 9√2."
+      },
+      "perche": "√3 si comporta come una incognita: sommi i coefficienti. Ma √2 e √3 sono \"oggetti diversi\", come x e y: non si fondono."
+    },
+    {
+      "testo": "Esistono anche radici di altri indici. La <b>radice cubica</b> ∛a è il numero che elevato alla terza dà a: ∛8 = 2. A differenza della radice quadrata, esiste anche per numeri negativi: ∛(−8) = −2.",
+      "approfondimento": "Per indice dispari la radice esiste sempre. Per indice pari serve il radicando maggiore o uguale a zero.",
+      "spiegazioni_alternative": [
+        "Quadrato → area di un quadrato. Cubo → volume di un cubo: ∛27 = 3 perché un cubo di lato 3 ha volume 27."
+      ],
+      "prova": {
+        "domanda": "∛(−27) =",
+        "opzioni": [
+          "3",
+          "−3",
+          "non esiste",
+          "−9"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "(−3)³ = −27."
+      },
+      "perche": "Elevando un numero negativo a una potenza dispari il segno resta negativo ((−2)³ = −8), quindi esiste una radice cubica negativa. Con potenze pari non succede."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "1/√3 razionalizzato:",
+      "opzioni": [
+        "√3/3",
+        "3/√3",
+        "√3",
+        "1/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "√3/3",
+      "spiegazione": "Moltiplica sopra e sotto per √3."
+    },
+    {
+      "domanda": "6/√2 =",
+      "opzioni": [
+        "3√2",
+        "6√2",
+        "√2",
+        "12"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3√2",
+      "spiegazione": "(6√2)/2 = 3√2."
+    },
+    {
+      "domanda": "2√3 + 5√3 =",
+      "opzioni": [
+        "7√3",
+        "7√6",
+        "10√3",
+        "10√9"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "7√3",
+      "spiegazione": "Si sommano i coefficienti."
+    },
+    {
+      "domanda": "√2 + √3 =",
+      "opzioni": [
+        "√5, perché 2 + 3 = 5 sotto radice",
+        "non si riduce a un solo radicale",
+        "√6, perché 2 · 3 = 6 sotto radice",
+        "5, perché 2 + 3 = 5 senza radici"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "non si riduce a un solo radicale",
+      "spiegazione": "Non sono radicali simili."
+    },
+    {
+      "domanda": "∛(−8) =",
+      "opzioni": [
+        "−2",
+        "2",
+        "non esiste",
+        "−4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−2",
+      "spiegazione": "(−2)³ = −8."
+    }
+  ]
+}

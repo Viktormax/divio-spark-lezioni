@@ -1,0 +1,132 @@
+{
+  "id": "lg2",
+  "titolo": "Proprietà dei logaritmi",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "I logaritmi hanno trasformato per secoli le moltiplicazioni difficili in addizioni: prima delle calcolatrici si usavano le tavole. Le regole che lo permettono derivano da quelle delle potenze.",
+    "goals": [
+      "Usare le proprietà di prodotto, quoziente e potenza",
+      "Cambiare base",
+      "Evitare gli errori classici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Prodotto e quoziente</b>: <b>log_a (b·c) = log_a b + log_a c</b> e <b>log_a (b/c) = log_a b − log_a c</b>. Il logaritmo di un prodotto è la somma dei logaritmi.",
+      "spiegazioni_alternative": [
+        "Il logaritmo trasforma i prodotti in somme: moltiplicare equivale ad addizionare gli esponenti. log₂(4·8) = log₂ 4 + log₂ 8 = 2 + 3 = 5, e infatti 4·8 = 32 = 2⁵. Il quoziente diventa una differenza."
+      ],
+      "esempio_svolto": [
+        "log₂ 12 + log₂ (2/3)",
+        "Somma di logaritmi = logaritmo del prodotto: log₂ (12 · 2/3).",
+        "12 · 2/3 = 8, quindi log₂ 8 = <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "log 2 + log 5 = ?",
+        "opzioni": [
+          "1",
+          "log 7",
+          "log 3",
+          "0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "log 10 = 1."
+      },
+      "perche": "Vengono dalle potenze: aᵐ · aⁿ = aᵐ⁺ⁿ. Se b = aᵐ e c = aⁿ, allora bc = aᵐ⁺ⁿ, quindi log bc = m + n."
+    },
+    {
+      "testo": "<b>Potenza</b>: <b>log_a (bⁿ) = n · log_a b</b>. L'esponente dell'argomento \"scende\" davanti. Attenzione agli errori tipici: log (b + c) NON è log b + log c, e (log b)² NON è log (b²).",
+      "spiegazioni_alternative": [
+        "L'esponente dell'argomento \"scende\" davanti: log₂(8²) = 2 · log₂ 8 = 6. Attenzione agli errori: log(b + c) non si semplifica, e (log b)² è diverso da log(b²)."
+      ],
+      "esempio_svolto": [
+        "log₂ 64 = log₂ (2⁶) = 6.",
+        "log 25 + 2·log 2 = log 25 + log 4 = log 100 = <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "log₃ (9⁵) = ?",
+        "opzioni": [
+          "10",
+          "5",
+          "15",
+          "45"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9⁵ = 3¹⁰."
+      },
+      "perche": "Se b = aᵐ, allora bⁿ = aᵐⁿ e il logaritmo vale mn = n · log b."
+    },
+    {
+      "testo": "<b>Cambiamento di base</b>: <b>log_a b = log_c b / log_c a</b>. È utile per calcolare un logaritmo con la calcolatrice, che di solito ha solo log e ln.",
+      "spiegazioni_alternative": [
+        "Se la calcolatrice ha solo log e ln, usa log_a b = log b / log a. Esempio: log₂ 10 = log 10 / log 2 ≈ 1/0,301 ≈ 3,32."
+      ],
+      "esempio_svolto": [
+        "log₂ 5 = ln 5 / ln 2",
+        "ln 5 ≈ 1,609 e ln 2 ≈ 0,693.",
+        "log₂ 5 ≈ <b>2,32</b>.",
+        "Controllo: 2² = 4 e 2³ = 8, quindi il 5 sta tra 2 e 3."
+      ],
+      "prova": {
+        "domanda": "log₄ 8 = log₂ 8 / log₂ 4 = ?",
+        "opzioni": [
+          "3/2",
+          "2",
+          "4",
+          "1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3/2."
+      },
+      "perche": "Se aˣ = b, prendendo il logaritmo in base c di entrambi i membri: x · log_c a = log_c b."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "log₂ 3 + log₂ 4 = log₂ …",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "Si moltiplicano.",
+      "spiegazione": "12."
+    },
+    {
+      "domanda": "log 1000 − log 10 = ?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "3 − 1.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "log₂ (8³) = ?",
+      "risposta_numerica": 9,
+      "tolleranza": 0.01,
+      "suggerimento": "3·3.",
+      "spiegazione": "9."
+    },
+    {
+      "domanda": "Quale uguaglianza è FALSA?",
+      "opzioni": [
+        "log (a + b) = log a + log b",
+        "log (ab) = log a + log b",
+        "log (a²) = 2 log a",
+        "log (a/b) = log a − log b"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "log (a + b) = log a + log b",
+      "spiegazione": "La somma dentro non si spezza."
+    },
+    {
+      "domanda": "log₉ 3 = log₃ 3 / log₃ 9 = ?",
+      "opzioni": [
+        "1/2",
+        "2",
+        "3",
+        "1/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/2",
+      "spiegazione": "1/2."
+    }
+  ]
+}

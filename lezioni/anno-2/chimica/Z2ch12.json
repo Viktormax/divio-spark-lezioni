@@ -1,0 +1,440 @@
+{
+  "id": "Z2ch12",
+  "titolo": "Sali ternari, ioni poliatomici e strategia di lettura",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nella cucina di casa ci sono bicarbonato, sale grosso, gesso e soda. Hanno nomi di fantasia, ma ognuno ha una formula con un nome sistematico. Un sale ternario è fatto da tre elementi. Per leggerlo basta riconoscere un blocco: lo ione poliatomico.",
+    "goals": [
+      "Ricavare gli ioni poliatomici dagli acidi e dagli idrossidi",
+      "Scrivere la formula di un sale dal nome, con le parentesi quando servono",
+      "Dare il nome a un sale dalla formula, anche con metalli a più n.o.",
+      "Usare uno schema per riconoscere il tipo di composto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un acido che perde H⁺ lascia un <b>anione poliatomico</b>. Si cambia la fine del nome: <b>-oso → -ito</b>, <b>-ico → -ato</b>. HNO₂ → NO₂⁻ <b>nitrito</b>. HNO₃ → NO₃⁻ <b>nitrato</b>. H₂SO₃ → SO₃²⁻ <b>solfito</b>. H₂SO₄ → SO₄²⁻ <b>solfato</b>. H₂CO₃ → CO₃²⁻ <b>carbonato</b>. H₃PO₄ → PO₄³⁻ <b>fosfato</b>. HClO → ClO⁻ ipoclorito, HClO₂ → ClO₂⁻ clorito, HClO₃ → ClO₃⁻ clorato, HClO₄ → ClO₄⁻ perclorato. La carica è uguale al numero di H persi. Altri ioni: <b>NH₄⁺</b> ammonio, <b>OH⁻</b> idrossido.",
+      "esempio_svolto": [
+        "Ricava lo ione dell'acido solforico e dai nome.",
+        "H₂SO₄ perde 2 H⁺ e lascia SO₄ con carica 2−.",
+        "Acido -ico → ione -ato.",
+        "<b>SO₄²⁻</b>, ione <b>solfato</b>."
+      ],
+      "prova": {
+        "domanda": "Quale ione deriva da HNO₃?",
+        "opzioni": [
+          "NO₃⁻ nitrito",
+          "NO₂⁻ nitrato",
+          "NO₃⁻ nitrato",
+          "NO₃²⁻ nitrato"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "HNO₃ è acido nitrico (-ico): lo ione è nitrato. Perde un solo H: carica 1−."
+      },
+      "perche": "Lo ione porta con sé gli atomi dell'acido, meno gli idrogeni. La carica è il numero di idrogeni tolti."
+    },
+    {
+      "testo": "Un <b>sale ternario</b> unisce un catione (metallo o NH₄⁺) con un anione poliatomico. La formula è neutra. Si usa l'incrocio delle cariche e si mettono le <b>parentesi</b> se uno ione poliatomico compare più di una volta. Ca²⁺ e NO₃⁻: <b>Ca(NO₃)₂</b>. Al³⁺ e SO₄²⁻: <b>Al₂(SO₄)₃</b>. NH₄⁺ e SO₄²⁻: <b>(NH₄)₂SO₄</b>. Na⁺ e PO₄³⁻: <b>Na₃PO₄</b>, senza parentesi (c'è un solo PO₄). Ca²⁺ e PO₄³⁻: <b>Ca₃(PO₄)₂</b>.",
+      "spiegazioni_alternative": [
+        "Metodo di controllo: moltiplica la carica per il pedice e per ogni ione. La somma deve essere 0."
+      ],
+      "esempio_svolto": [
+        "Formula del fosfato di magnesio.",
+        "Ioni: Mg²⁺ e PO₄³⁻.",
+        "Incrocio: 3 Mg (+6) e 2 PO₄ (−6).",
+        "<b>Mg₃(PO₄)₂</b>. Le parentesi racchiudono lo ione, il pedice 2 vale per P e per O.",
+        "Atomi: Mg 3, P 2, O 8."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula del solfato di alluminio?",
+        "opzioni": [
+          "Al₃(SO₄)₂",
+          "Al₂(SO₄)₃",
+          "Al₂SO₄₃",
+          "AlSO₄"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Al³⁺ e SO₄²⁻: 2 · 3 = 6 e 3 · 2 = 6. Le parentesi racchiudono lo ione solfato."
+      },
+      "perche": "Il pedice 1 non si scrive e non servono parentesi. Un pedice maggiore di 1 su uno ione poliatomico le richiede."
+    },
+    {
+      "testo": "Dalla formula al nome: individua l'<b>anione</b> (di solito la parte a destra) e poi il <b>catione</b>. Nome: «anione di catione». CaCO₃ è carbonato di calcio. Na₂SO₄ è solfato di sodio. KClO₃ è clorato di potassio. Se il metallo ha più n.o. lo ricavi dalla carica dell'anione. FeSO₄: SO₄²⁻ è 2−, quindi Fe è +2: <b>solfato di ferro(II)</b> (ferroso). Fe₂(SO₄)₃: 3 SO₄ = −6, quindi 2 Fe sono +6 e Fe è +3: <b>solfato di ferro(III)</b> (ferrico).",
+      "esempio_svolto": [
+        "Dai nome a Cu(NO₃)₂.",
+        "Anione NO₃⁻ nitrato, due volte: −2.",
+        "Il rame compensa: Cu²⁺.",
+        "Nome: <b>nitrato di rame(II)</b> (nitrato rameico)."
+      ],
+      "prova": {
+        "domanda": "Come si chiama FeCl₃ in nomenclatura Stock?",
+        "opzioni": [
+          "Cloruro di ferro(II)",
+          "Clorato di ferro",
+          "Ipoclorito di ferro",
+          "Cloruro di ferro(III)"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Tre Cl⁻: ferro +3. È un sale binario, non ternario."
+      },
+      "perche": "Il metallo non dice da solo la sua carica: la dice l'anione con il suo pedice."
+    },
+    {
+      "testo": "Alcuni sali hanno ancora H: <b>sali acidi</b>. NaHCO₃ si ottiene da H₂CO₃ perdendo un solo H: <b>idrogenocarbonato di sodio</b> (nome comune: bicarbonato). KHSO₄ è idrogenosolfato di potassio. Lo ione HCO₃⁻ ha carica 1−. Non confondere: <b>carbonato</b> CO₃²⁻ contro <b>idrogenocarbonato</b> HCO₃⁻. La IUPAC propone nomi sistematici più regolari, ma a scuola si usano ancora molto i nomi tradizionali.",
+      "esempio_svolto": [
+        "Scrivi la formula dell'idrogenocarbonato di calcio.",
+        "Ioni: Ca²⁺ e HCO₃⁻.",
+        "Due HCO₃⁻ per bilanciare un Ca²⁺.",
+        "<b>Ca(HCO₃)₂</b>. Atomi: Ca 1, H 2, C 2, O 6."
+      ],
+      "prova": {
+        "domanda": "Lo ione idrogenocarbonato ha formula…",
+        "opzioni": [
+          "CO₃²⁻",
+          "H₂CO₃",
+          "HCO₃⁻",
+          "HCO₃²⁻"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dall'acido H₂CO₃ perde un solo H⁺. CO₃²⁻ è il carbonato."
+      },
+      "perche": "HCO₃⁻ è un blocco unico di cinque atomi con una sola carica negativa. Per questo si racchiude tra parentesi."
+    },
+    {
+      "testo": "Schema per riconoscere un composto dalla formula. <b>1</b> Inizia con H e ha un anione? <b>Acido</b> (HCl idracido; H₂SO₄ ossiacido). <b>2</b> Finisce in OH? <b>Idrossido</b>. <b>3</b> Due soli elementi, uno è O? <b>Ossido</b> (anidride se il secondo è un non metallo). <b>4</b> Metallo + non metallo? <b>Sale binario</b> (-uro). <b>5</b> Catione + ione poliatomico (NO₃, SO₄, CO₃, PO₄)? <b>Sale ternario</b>. In ogni caso verifica con la somma dei n.o.",
+      "esempio_svolto": [
+        "Classifica e dai nome: Mg(OH)₂, Na₂SO₃, N₂O₃, HBr.",
+        "Mg(OH)₂: finisce in OH → <b>idrossido di magnesio</b>.",
+        "Na₂SO₃: metallo + SO₃ → <b>solfito di sodio</b> (sale ternario).",
+        "N₂O₃: due non metalli con O → anidride, N +3: <b>anidride nitrosa</b> (triossido di diazoto).",
+        "HBr: H + alogeno, senza O → <b>acido bromidrico</b>."
+      ],
+      "prova": {
+        "domanda": "Che tipo di composto è KNO₃?",
+        "opzioni": [
+          "Sale ternario",
+          "Sale binario",
+          "Idrossido",
+          "Ossiacido"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Metallo K più lo ione nitrato NO₃⁻: nitrato di potassio."
+      },
+      "perche": "Riconoscere la famiglia prima di dare il nome evita metà degli errori: il nome segue le regole della famiglia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Formula del carbonato di sodio:",
+      "opzioni": [
+        "NaCO₃",
+        "Na(CO₃)₂",
+        "Na₂(CO₃)₃",
+        "Na₂CO₃"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Na₂CO₃",
+      "spiegazione": "Na⁺ e CO₃²⁻: due Na per un CO₃. Una sola unità di carbonato non richiede parentesi."
+    },
+    {
+      "domanda": "Formula del nitrato di calcio:",
+      "opzioni": [
+        "CaNO₃",
+        "Ca(NO₃)₂",
+        "Ca₂NO₃",
+        "Ca(NO₂)₂"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Ca(NO₃)₂",
+      "spiegazione": "Ca²⁺ e NO₃⁻: due nitrati."
+    },
+    {
+      "domanda": "Quanti atomi di ossigeno ci sono in una unità formula di Al₂(SO₄)₃?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.1,
+      "suggerimento": "3 gruppi SO₄, ciascuno con 4 O.",
+      "spiegazione": "3 · 4 = 12."
+    },
+    {
+      "domanda": "Come si chiama Na₂SO₃?",
+      "opzioni": [
+        "Solfato di sodio",
+        "Solfito di sodio",
+        "Solfuro di sodio",
+        "Idrogenosolfato di sodio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Solfito di sodio",
+      "spiegazione": "SO₃²⁻ viene dall'acido solforoso (-oso → -ito)."
+    },
+    {
+      "domanda": "Qual è il numero di ossidazione di Fe in Fe₂(SO₄)₃?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "3 SO₄²⁻ = −6, diviso per due atomi di Fe.",
+      "spiegazione": "Il ferro compensa −6 con due atomi: +3 ciascuno."
+    },
+    {
+      "domanda": "Quale nome ha NaClO?",
+      "opzioni": [
+        "Clorito di sodio",
+        "Clorato di sodio",
+        "Cloruro di sodio",
+        "Ipoclorito di sodio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ipoclorito di sodio",
+      "spiegazione": "ClO⁻ viene da HClO, acido ipocloroso. È la candeggina."
+    },
+    {
+      "domanda": "Quale formula ha il solfato di ammonio?",
+      "opzioni": [
+        "(NH₄)₂SO₄",
+        "NH₄SO₄",
+        "NH₄(SO₄)₂",
+        "N₂H₈SO₄"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(NH₄)₂SO₄",
+      "spiegazione": "NH₄⁺ e SO₄²⁻: due ioni ammonio, racchiusi tra parentesi."
+    },
+    {
+      "domanda": "Che cos'è KOH?",
+      "opzioni": [
+        "Un sale ternario",
+        "Un acido",
+        "Un idrossido",
+        "Un ossido"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un idrossido",
+      "spiegazione": "Finisce con il gruppo OH: idrossido di potassio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-12-b",
+      "type": "completa",
+      "lez": "Z2ch12",
+      "liv": "base",
+      "titolo": "Dall'acido allo ione",
+      "min": 6,
+      "q": "Completa (puoi scrivere le cariche come 2- o 2−).",
+      "righe": [
+        "H₂SO₄ → ione {{t:SO₄²⁻|SO42-|SO4^2-}}, detto {{t:solfato}}.",
+        "HNO₂ → ione NO₂⁻, detto {{t:nitrito}}.",
+        "H₃PO₄ → ione {{t:PO₄³⁻|PO43-|PO4^3-}}.",
+        "HClO₃ → ione ClO₃⁻, detto {{t:clorato}}."
+      ]
+    },
+    {
+      "id": "esz2ch-12-m",
+      "type": "completa",
+      "lez": "Z2ch12",
+      "liv": "medio",
+      "titolo": "Formule dei sali ternari",
+      "min": 7,
+      "q": "Scrivi la formula (usa le parentesi quando servono).",
+      "righe": [
+        "nitrato di calcio: {{t:Ca(NO₃)₂|Ca(NO3)2}}",
+        "solfato di alluminio: {{t:Al₂(SO₄)₃|Al2(SO4)3}}",
+        "solfato di ammonio: {{t:(NH₄)₂SO₄|(NH4)2SO4}}",
+        "fosfato di magnesio: {{t:Mg₃(PO₄)₂|Mg3(PO4)2}}",
+        "carbonato di sodio: {{t:Na₂CO₃|Na2CO3}}"
+      ]
+    },
+    {
+      "id": "esz2ch-12-v",
+      "type": "completa",
+      "lez": "Z2ch12",
+      "liv": "verifica",
+      "titolo": "Dalla formula al nome",
+      "min": 9,
+      "q": "Scrivi il nome del sale. Per i metalli con due numeri di ossidazione usa Stock o tradizionale.",
+      "righe": [
+        "CaCO₃: {{t:carbonato di calcio}}",
+        "K₂SO₃: {{t:solfito di potassio}}",
+        "FeSO₄: {{t:solfato di ferro(II)|solfato di ferro (II)|solfato ferroso|solfato di ferro 2}}",
+        "Fe₂(SO₄)₃: {{t:solfato di ferro(III)|solfato di ferro (III)|solfato ferrico|solfato di ferro 3}}",
+        "NaClO: {{t:ipoclorito di sodio}}",
+        "NaHCO₃: {{t:idrogenocarbonato di sodio|bicarbonato di sodio}}"
+      ]
+    },
+    {
+      "id": "esz2ch-12-p",
+      "type": "problema",
+      "lez": "Z2ch12",
+      "liv": "medio",
+      "titolo": "Il solfato di alluminio",
+      "min": 8,
+      "q": "Considera Al₂(SO₄)₃. Masse atomiche: Al 27,0; S 32,1; O 16,0.",
+      "dati": [
+        "Al 27,0",
+        "S 32,1",
+        "O 16,0"
+      ],
+      "parti": [
+        {
+          "q": "Quanti atomi di ossigeno ha l'unità formula?",
+          "sol": {
+            "v": 12
+          },
+          "hint": [
+            "3 gruppi SO₄."
+          ]
+        },
+        {
+          "q": "Quanti atomi ha in tutto?",
+          "sol": {
+            "v": 17
+          },
+          "hint": [
+            "2 + 3 + 12."
+          ]
+        },
+        {
+          "q": "Qual è la massa molare?",
+          "sol": {
+            "v": 342.3,
+            "u": "g/mol",
+            "tol": 0.5
+          },
+          "hint": [
+            "2 · 27,0 + 3 · (32,1 + 4 · 16,0)."
+          ],
+          "svolto": [
+            "54,0 + 3 · 96,1 = 342,3 g/mol."
+          ]
+        },
+        {
+          "q": "Qual è il numero di ossidazione di S nello ione SO₄²⁻?",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "S − 8 = −2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-12-e",
+      "type": "espressione",
+      "lez": "Z2ch12",
+      "liv": "medio",
+      "titolo": "Massa molare del nitrato di calcio",
+      "q": "Calcola la massa molare di Ca(NO₃)₂ (Ca 40,1; N 14,0; O 16,0). Una riga per passaggio, fino a un numero decimale.",
+      "start": "40.1+2*(14.0+3*16.0)",
+      "forma": [
+        "decimale"
+      ],
+      "min": 3,
+      "hint": [
+        "Il pedice 2 vale per tutto il gruppo NO₃.",
+        "Dentro la parentesi: 14,0 + 3 · 16,0."
+      ],
+      "svolto": [
+        {
+          "e": "40.1+2*62.0",
+          "c": "NO₃ = 14,0 + 48,0 = 62,0"
+        },
+        {
+          "e": "40.1+124.0",
+          "c": "2 · 62,0"
+        },
+        {
+          "e": "164.1",
+          "c": "somma"
+        }
+      ],
+      "errs": [
+        {
+          "e": "40.1+14.0+3*16.0",
+          "msg": "Hai contato un solo gruppo NO₃: ce ne sono due."
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-12-o",
+      "type": "ordina",
+      "lez": "Z2ch12",
+      "liv": "base",
+      "titolo": "Riconoscere il composto dalla formula",
+      "q": "Ordina le domande dello schema di riconoscimento.",
+      "items": [
+        "Inizia con H seguito da un anione? È un acido",
+        "Finisce con OH? È un idrossido",
+        "Ha due soli elementi e uno è O? È un ossido",
+        "Metallo e non metallo? È un sale binario",
+        "Metallo più uno ione poliatomico? È un sale ternario"
+      ],
+      "nota": "Poi si controlla sempre che la somma dei numeri di ossidazione sia zero.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-12-ap",
+      "type": "aperta",
+      "lez": "Z2ch12",
+      "liv": "medio",
+      "titolo": "Perché le parentesi",
+      "q": "Spiega perché la formula del fosfato di calcio è Ca₃(PO₄)₂ e che cosa indicano le parentesi.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Quali sono le cariche degli ioni?",
+        "Che cosa significa il pedice dopo la parentesi?"
+      ],
+      "modello": "Il calcio forma lo ione Ca²⁺ e il fosfato è lo ione PO₄³⁻. Il composto è neutro, quindi le cariche positive e negative devono essere uguali. Con tre ioni calcio la carica è +6 e con due ioni fosfato è −6. Le parentesi racchiudono lo ione fosfato: il pedice 2 vale per tutto il gruppo, cioè 2 atomi di fosforo e 8 di ossigeno.",
+      "concetti": [
+        {
+          "k": "cal",
+          "nome": "Ca²⁺ e PO₄³⁻",
+          "sin": [
+            "ca2+",
+            "ca²⁺",
+            "po4",
+            "PO₄",
+            "cariche",
+            "carica"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "neu",
+          "nome": "Composto neutro, cariche bilanciate",
+          "sin": [
+            "neutro",
+            "bilanci",
+            "uguali",
+            "zero"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sei",
+          "nome": "Carica positiva e negativa uguali",
+          "sin": [
+            "tre ioni calcio",
+            "due ioni fosfato",
+            "carica positiva"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "par",
+          "nome": "Il pedice vale per tutto il gruppo",
+          "sin": [
+            "tutto il gruppo",
+            "tutto lo ione",
+            "gruppo",
+            "racchiud"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

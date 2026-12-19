@@ -1,0 +1,310 @@
+{
+  "id": "Z5sc10",
+  "titolo": "Biotecnologie in medicina: insulina, vaccini a mRNA, terapie geniche, bioetica",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Fino al 1982 l'insulina per i diabetici veniva estratta dal pancreas di maiali e bovini. Da allora è prodotta da batteri a cui è stato dato il gene umano. Oggi, dai vaccini a mRNA alle cellule staminali, le biotecnologie mediche pongono domande su efficacia, sicurezza, costi e limiti. Che cosa sappiamo e quali sono i criteri per decidere?",
+    "goals": [
+      "Spiegare come si producono proteine terapeutiche e anticorpi monoclonali",
+      "Descrivere che cosa fa un vaccino a mRNA e che cosa non fa",
+      "Distinguere terapia genica, cellule staminali, iPS e clonazione",
+      "Usare criteri di bioetica e riferimenti normativi per discutere un caso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Proteine ricombinanti.</b> L'<b>insulina umana</b> (Genentech, Eli Lilly: <i>Humulin</i>, approvata negli USA nell'ottobre 1982) fu la prima proteina terapeutica prodotta da DNA ricombinante: il gene umano, in <i>E. coli</i> (due catene A e B prodotte e poi unite in provetta; oggi anche in lievito), sostituì l'estrazione da animali. Altri esempi: ormone della crescita, fattore VIII (emofilia), eritropoietina. Gli <b>anticorpi monoclonali</b> (Köhler e Milstein, 1975; Nobel 1984) sono prodotti da cloni di un solo linfocita B fusi con cellule tumorali (<b>ibridomi</b>): ogni clone fa un solo tipo di anticorpo, che riconosce un solo bersaglio. Oggi si producono in cellule di mammifero in coltura (cellule CHO) e si usano per tumori, malattie autoimmuni, emicrania. Costi elevati; i biosimilari (copie dopo la scadenza del brevetto) li riducono.",
+      "spiegazioni_alternative": [
+        "Insulina: gene umano in E. coli o lievito. Monoclonali: ibridomi.",
+        "Humulin 1982: prima proteina ricombinante terapeutica."
+      ],
+      "esempio_svolto": [
+        "Anticorpo monoclonale: stesso bersaglio ogni volta (una sola specificità).",
+        "Emofilia A: mancanza del fattore VIII, ora sostituito con proteina ricombinante."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa «monoclonale» per un anticorpo?",
+        "opzioni": [
+          "prodotto da un solo clone cellulare, con un solo bersaglio",
+          "prodotto da un solo gene umano e un solo gene animale",
+          "prodotto una sola volta e poi non più disponibile",
+          "estratto da un solo animale per ogni singolo lotto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un clone = un solo tipo di anticorpo."
+      },
+      "perche": "Le proteine ricombinanti hanno reso la terapia più sicura (niente contaminazioni animali) e disponibile in quantità. Il passaggio da estrazione a sintesi è stato anche un salto economico."
+    },
+    {
+      "testo": "<b>Vaccini a mRNA.</b> Un vaccino a mRNA contiene l'istruzione (mRNA) per costruire una proteina del virus (per SARS-CoV-2, la proteina Spike), racchiusa in nanoparticelle di lipidi. Le cellule la leggono, producono la proteina, il sistema immunitario la riconosce e prepara anticorpi e linfociti di memoria. <b>Che cosa non fa</b>: l'mRNA non entra nel nucleo e non si integra nel DNA (le cellule umane non hanno una trascrittasi inversa attiva per farlo); è degradato in ore o giorni. Karikó e Weissman scoprirono (anni 2000) che sostituire un nucleoside (uridina → pseudouridina) riduce la risposta infiammatoria all'mRNA: Nobel per la Medicina 2023. La sequenza del virus fu pubblicata nel gennaio 2020; il primo vaccino a mRNA ottenne l'autorizzazione negli USA (uso di emergenza) l'11 dicembre 2020 e nell'UE (autorizzazione condizionata) il 21 dicembre 2020. La rapidità fu possibile perché la tecnologia era già in sviluppo, per anni di finanziamenti e perché le fasi di sperimentazione furono in parte sovrapposte.",
+      "spiegazioni_alternative": [
+        "mRNA → proteina Spike → risposta immunitaria. L'mRNA non entra nel nucleo.",
+        "Karikó e Weissman: pseudouridina, Nobel 2023."
+      ],
+      "esempio_svolto": [
+        "Gennaio 2020 sequenza → dicembre 2020 autorizzazione: circa 11 mesi.",
+        "Un mRNA dura ore o giorni: la proteina si produce per poco tempo."
+      ],
+      "prova": {
+        "domanda": "Perché un vaccino a mRNA non modifica il DNA delle cellule?",
+        "opzioni": [
+          "perché viene filtrato dalla pelle prima di arrivare alle cellule",
+          "perché l'mRNA non entra nel nucleo e non viene trascritto all'indietro in DNA",
+          "perché è troppo grande per passare nelle cellule umane",
+          "perché contiene gli enzimi che riparano il DNA dopo l'infezione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'mRNA resta nel citoplasma ed è degradato."
+      },
+      "perche": "Un vaccino ha sempre benefici e rischi: gli effetti avversi gravi sono rari e vengono monitorati con sistemi di farmacovigilanza. Le decisioni si basano sul confronto fra il rischio della malattia e quello del vaccino."
+    },
+    {
+      "testo": "<b>Terapia genica.</b> Si inserisce una copia funzionante di un gene nelle cellule di un paziente. Vettori: virus modificati (AAV, lentivirus) che non si riproducono. <b>In vivo</b>: il vettore va nell'organismo (Luxturna, 2017, per una forma di cecità ereditaria; Zolgensma, 2019, per l'atrofia muscolare spinale). <b>Ex vivo</b>: si prelevano cellule (staminali del sangue), si modificano, si reinfondono. Un caso italiano: <b>Strimvelis</b> (autorizzata in UE nel 2016), per un deficit immunitario grave (ADA-SCID), sviluppata a Milano (San Raffaele-Telethon). <b>Casgevy</b>, con CRISPR (lezione Z5sc08), è ex vivo. Rischi e limiti: risposta immunitaria al vettore, inserzione del gene in punti sbagliati (nelle prime terapie gli inserimenti fecero comparire leucemie in alcuni pazienti), costi molto alti (centinaia di migliaia di euro o più per paziente), e il problema dell'<b>equità</b>: chi ha accesso?",
+      "spiegazioni_alternative": [
+        "In vivo: vettore nel corpo. Ex vivo: cellule modificate fuori e reinfuse.",
+        "Strimvelis: ADA-SCID, Milano, UE 2016."
+      ],
+      "esempio_svolto": [
+        "Luxturna: RPE65, retina. Zolgensma: SMN1, motoneuroni.",
+        "ADA-SCID: carenza dell'enzima adenosina deaminasi, immunità gravemente ridotta."
+      ],
+      "prova": {
+        "domanda": "Che cosa distingue una terapia genica ex vivo da una in vivo?",
+        "opzioni": [
+          "il vettore viene introdotto solo nei gameti del paziente",
+          "non usa alcun vettore e agisce solo con proteine",
+          "l'ex vivo non può usare cellule del paziente stesso",
+          "le cellule vengono modificate in laboratorio e poi reinfuse nel paziente"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Ex vivo: fuori dal corpo."
+      },
+      "perche": "Il costo delle terapie geniche è una delle principali questioni di sanità pubblica: stabilire il prezzo di una cura, dopo anni di ricerca finanziata anche con denaro pubblico, richiede regole e trasparenza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Cellule staminali, iPS, clonazione.</b> Le <b>cellule staminali</b> si autorinnovano e possono differenziarsi. <b>Embrionali</b> (isolate da embrioni precoci; prime linee umane nel 1998): pluripotenti. <b>Adulte</b>: multipotenti (midollo osseo, usate nei trapianti da decenni). <b>iPS</b> (staminali pluripotenti indotte): nel 2006 Shinya Yamanaka mostra che quattro geni (Oct4, Sox2, Klf4, c-Myc) riportano cellule adulte allo stato pluripotente (Nobel 2012, con John Gurdon, che nel 1962 aveva clonato rane con il trasferimento di nuclei). Le iPS evitano l'uso di embrioni. <b>Clonazione</b>: la pecora <b>Dolly</b> (nata il 5 luglio 1996, annunciata il 22 febbraio 1997) nacque dal trasferimento del nucleo di una cellula di mammella adulta in un ovulo privo di nucleo. Da allora sono stati clonati altri mammiferi con bassa efficienza. La clonazione riproduttiva umana è vietata in Europa (Carta dei diritti fondamentali UE, art. 3; protocollo di Parigi alla Convenzione di Oviedo, 1998).",
+      "spiegazioni_alternative": [
+        "Totipotenti, pluripotenti (embrionali, iPS), multipotenti (adulte).",
+        "Dolly: nucleo di cellula adulta in ovulo senza nucleo."
+      ],
+      "esempio_svolto": [
+        "Yamanaka 2006 → Nobel 2012: 6 anni.",
+        "Dolly nata nel 1996, annunciata 1997."
+      ],
+      "prova": {
+        "domanda": "Che cosa sono le cellule iPS?",
+        "opzioni": [
+          "cellule adulte riprogrammate allo stato pluripotente con alcuni geni",
+          "cellule prelevate da embrioni nelle prime settimane di sviluppo",
+          "cellule di un organismo clonato dopo il trasferimento di un nucleo",
+          "cellule che non possono differenziarsi in altri tipi cellulari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Riprogrammazione con quattro fattori (Yamanaka)."
+      },
+      "perche": "Le iPS sono state accolte anche perché evitano alcuni problemi etici degli embrioni; ma hanno propri rischi (formazione di tumori) e non sostituiscono tutte le linee di ricerca."
+    },
+    {
+      "testo": "<b>Bioetica: criteri per discutere.</b> Quattro principi (Beauchamp e Childress, 1979) aiutano a valutare un caso: <b>autonomia</b> (consenso informato), <b>beneficenza</b>, <b>non maleficenza</b>, <b>giustizia</b> (equità di accesso). Riferimenti italiani: art. 32 della Costituzione (nessuno può essere obbligato a un trattamento sanitario se non per legge, nel rispetto della persona); legge 219/2017 su consenso informato e disposizioni anticipate di trattamento; legge 40/2004 sulla procreazione assistita (in parte modificata da sentenze della Corte costituzionale). <b>Memoria storica</b>: nel Novecento l'eugenetica (Galton, 1883) ispirò in vari Paesi, fra cui gli USA e la Svezia, sterilizzazioni forzate; nella Germania nazista portò alla legge del 1933 e all'eliminazione di persone con disabilità (programma T4, 1939-1941). Questa storia spiega la diffidenza verso ogni uso della genetica per selezionare le persone. <b>Collegamenti per il colloquio</b>: Filosofia (Jonas, Habermas, <i>Il futuro della natura umana</i>, 2001), Storia (eugenetica e Shoah), Letteratura (Mary Shelley, <i>Frankenstein</i>, 1818; Huxley, <i>Il mondo nuovo</i>, 1932), Fisica (elettroforesi), Diritto (Oviedo).",
+      "spiegazioni_alternative": [
+        "Autonomia, beneficenza, non maleficenza, giustizia.",
+        "Art. 32 Cost.; L. 219/2017; L. 40/2004."
+      ],
+      "esempio_svolto": [
+        "Una terapia costosissima: conflitto fra beneficenza (curare) e giustizia (chi paga e chi accede).",
+        "Consenso informato: spiegazione chiara dei rischi prima del trattamento."
+      ],
+      "prova": {
+        "domanda": "Una terapia efficace costa moltissimo e solo pochi pazienti possono ottenerla. Quale principio è più in gioco?",
+        "opzioni": [
+          "la non maleficenza, perché la terapia è efficace",
+          "l'autonomia, perché il paziente sceglie liberamente",
+          "la giustizia, cioè l'equità di accesso",
+          "la beneficenza, che qui non è mai in discussione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il problema è la distribuzione equa delle cure."
+      },
+      "perche": "I quattro principi non danno una risposta automatica: aiutano a dichiarare quali valori sono in gioco e a vedere dove entrano in conflitto. Altre tradizioni etiche usano altri criteri."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale fu la prima proteina terapeutica ricombinante approvata (1982)?",
+      "opzioni": [
+        "l'ormone della crescita",
+        "l'emoglobina fetale",
+        "l'insulina umana",
+        "l'eritropoietina"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "l'insulina umana",
+      "spiegazione": "Humulin, prodotta in E. coli, approvata negli USA nell'ottobre 1982."
+    },
+    {
+      "domanda": "Come si producono gli anticorpi monoclonali?",
+      "opzioni": [
+        "da cloni di un linfocita B fuso con una cellula tumorale (ibridoma)",
+        "estraendoli da animali interi con un solo tipo di virus",
+        "facendo crescere batteri a cui è stato dato un gene umano",
+        "sintetizzandoli chimicamente, senza alcuna cellula coinvolta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "da cloni di un linfocita B fuso con una cellula tumorale (ibridoma)",
+      "spiegazione": "Köhler e Milstein: ibridomi."
+    },
+    {
+      "domanda": "Quale affermazione sui vaccini a mRNA è corretta?",
+      "opzioni": [
+        "l'mRNA si integra stabilmente nel DNA delle cellule",
+        "il vaccino contiene il virus intero attenuato nelle sue forme",
+        "l'mRNA resta nell'organismo per tutta la vita del paziente",
+        "l'mRNA fa produrre alle cellule una proteina del virus ma non entra nel nucleo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "l'mRNA fa produrre alle cellule una proteina del virus ma non entra nel nucleo",
+      "spiegazione": "Il vaccino mRNA non modifica il DNA."
+    },
+    {
+      "domanda": "Dal gennaio 2020 (sequenza del virus) al 21 dicembre 2020 (autorizzazione UE): circa quanti mesi? Arrotonda all'intero.",
+      "risposta_numerica": 11,
+      "tolleranza": 1,
+      "suggerimento": "Da gennaio a dicembre.",
+      "spiegazione": "Circa 11 mesi."
+    },
+    {
+      "domanda": "Quale esempio italiano di terapia genica ex vivo fu autorizzato nell'UE nel 2016?",
+      "opzioni": [
+        "Zolgensma, per l'atrofia muscolare spinale",
+        "Strimvelis, per l'ADA-SCID",
+        "Luxturna, per la cecità ereditaria",
+        "Casgevy, per l'anemia falciforme"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Strimvelis, per l'ADA-SCID",
+      "spiegazione": "Strimvelis, sviluppata a Milano."
+    },
+    {
+      "domanda": "Chi dimostrò nel 2006 che quattro geni riportano cellule adulte allo stato pluripotente?",
+      "opzioni": [
+        "Shinya Yamanaka",
+        "John Gurdon",
+        "Ian Wilmut",
+        "Emmanuelle Charpentier"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Shinya Yamanaka",
+      "spiegazione": "Yamanaka, iPS, Nobel 2012."
+    },
+    {
+      "domanda": "Dolly, la pecora, nacque da…",
+      "opzioni": [
+        "fecondazione in provetta di un ovulo con spermatozoi selezionati",
+        "un embrione con geni modificati con CRISPR da un laboratorio",
+        "trasferimento del nucleo di una cellula di mammella adulta in un ovulo senza nucleo",
+        "cellule staminali prelevate da un embrione di un'altra pecora"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "trasferimento del nucleo di una cellula di mammella adulta in un ovulo senza nucleo",
+      "spiegazione": "Clonazione per trasferimento nucleare da cellula somatica."
+    },
+    {
+      "domanda": "Quale aggancio storico spiega la diffidenza verso l'uso della genetica per selezionare le persone?",
+      "opzioni": [
+        "la scoperta del DNA ricombinante negli anni Settanta e la conferenza di Asilomar",
+        "l'eugenetica del Novecento, con sterilizzazioni forzate e il programma T4",
+        "il Progetto Genoma Umano concluso nel 2003 con la prima sequenza completa",
+        "la nascita della pecora Dolly nel 1996 e la discussione sulla clonazione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "l'eugenetica del Novecento, con sterilizzazioni forzate e il programma T4",
+      "spiegazione": "Sterilizzazioni forzate e T4 sono la memoria storica dell'eugenetica."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-10a",
+      "type": "problema",
+      "lez": "Z5sc10",
+      "liv": "base",
+      "titolo": "Tempi della ricerca biomedica",
+      "q": "Alcuni intervalli di tempo citati nella lezione.",
+      "dati": [
+        "vaccino mRNA: sequenza a gennaio 2020, autorizzazione a dicembre 2020",
+        "Yamanaka: cellule iPS 2006, Nobel 2012"
+      ],
+      "parti": [
+        {
+          "q": "Quanti mesi passano fra gennaio e dicembre 2020 (dicembre meno gennaio)?",
+          "sol": {
+            "v": 11,
+            "tol": 0
+          },
+          "hint": [
+            "Da gennaio a dicembre."
+          ],
+          "svolto": [
+            "Gennaio → dicembre: 11 mesi."
+          ]
+        },
+        {
+          "q": "Anni da iPS (2006) al Nobel (2012).",
+          "sol": {
+            "v": 6,
+            "tol": 0
+          },
+          "hint": [
+            "2012 − 2006."
+          ],
+          "svolto": [
+            "6 anni."
+          ]
+        },
+        {
+          "q": "Una terapia ipotetica costa 1,5 milioni di euro a paziente. Quanti pazienti si possono trattare con 20 milioni di euro (parte intera)?",
+          "sol": {
+            "v": 13,
+            "tol": 0
+          },
+          "hint": [
+            "20 ÷ 1,5 = 13,3: solo i pazienti interi."
+          ],
+          "svolto": [
+            "20 ÷ 1,5 = 13,3: 13 pazienti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-10b",
+      "type": "ordina",
+      "lez": "Z5sc10",
+      "liv": "medio",
+      "titolo": "Vaccino a mRNA",
+      "q": "Ordina i passaggi dalla somministrazione alla memoria immunitaria.",
+      "items": [
+        "L'mRNA, in nanoparticelle lipidiche, entra nelle cellule vicino al punto d'iniezione",
+        "I ribosomi traducono l'mRNA e producono la proteina antigene",
+        "Il sistema immunitario riconosce l'antigene e produce anticorpi e cellule di memoria",
+        "L'mRNA si degrada in ore o giorni e la produzione dell'antigene cessa"
+      ],
+      "nota": "L'mRNA non entra nel nucleo e non modifica il DNA."
+    },
+    {
+      "id": "esz5sc-10c",
+      "type": "completa",
+      "lez": "Z5sc10",
+      "liv": "verifica",
+      "titolo": "Quattro principi di bioetica",
+      "q": "Abbina il caso al principio.",
+      "righe": [
+        "Il consenso informato rispetta il principio di {{s:*autonomia|giustizia|non maleficenza}}.",
+        "Chi paga una terapia e chi ha accesso riguarda la {{s:autonomia|*giustizia|beneficenza}}.",
+        "Valutare gli effetti collaterali prima di una terapia riguarda la {{s:*non maleficenza|autonomia|giustizia}}.",
+        "Curare e migliorare la salute riguarda la {{s:autonomia|giustizia|*beneficenza}}."
+      ]
+    }
+  ]
+}

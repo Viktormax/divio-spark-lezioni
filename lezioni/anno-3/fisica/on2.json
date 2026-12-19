@@ -1,0 +1,130 @@
+{
+  "id": "on2",
+  "titolo": "Sovrapposizione, interferenza, onde stazionarie",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Due onde che si incontrano passano l'una attraverso l'altra e, mentre si sovrappongono, si sommano. Da qui nascono le cuffie con cancellazione del rumore e i suoni degli strumenti musicali.",
+    "goals": [
+      "Applicare il principio di sovrapposizione",
+      "Distinguere interferenza costruttiva e distruttiva",
+      "Descrivere le onde stazionarie",
+      "Calcolare le armoniche di una corda"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Principio di sovrapposizione</b>: quando due onde si incontrano, lo spostamento risultante in ogni punto è la <b>somma</b> degli spostamenti. Se sono in fase (differenza di fase 0 o 2π) si ha <b>interferenza costruttiva</b> (ampiezza somma); se in opposizione di fase (π) <b>distruttiva</b> (si annullano). Differenza di cammino: Δ = nλ costruttiva; Δ = (n + ½)λ distruttiva. Cambia lo sfasamento nella simulazione.",
+      "spiegazioni_alternative": [
+        "Due onde uguali sfasate di mezzo periodo si annullano: silenzio tra due onde sonore!"
+      ],
+      "esempio_svolto": [
+        "Due sorgenti identiche, λ = 2 m. Un punto è a 10 m dalla prima e 13 m dalla seconda",
+        "Δ = 3 m = 1,5·λ → <b>distruttiva</b>."
+      ],
+      "prova": {
+        "domanda": "Due onde in opposizione di fase producono interferenza…",
+        "opzioni": [
+          "distruttiva",
+          "costruttiva",
+          "nessuna",
+          "di battimento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si annullano."
+      },
+      "perche": "Le onde non si \"urtano\": si attraversano e riemergono invariate. È una conseguenza della linearità delle equazioni che le descrivono. Le cuffie anti-rumore emettono un'onda in opposizione di fase a quella del rumore.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Onde stazionarie</b>. Una corda fissata alle estremità, con onde che si riflettono, forma un'<b>onda stazionaria</b>: ci sono punti sempre fermi (<b>nodi</b>) e punti con oscillazione massima (<b>ventri</b>), a distanza λ/2 uno dall'altro. Per una corda di lunghezza L con estremi fissi: <b>L = n·λ/2</b>, quindi <b>f_n = n·v/(2L)</b>, n = 1, 2, 3... (armoniche). f₁ è la fondamentale. Prova la simulazione scegliendo \"stazionaria\" e cambiando n.",
+      "spiegazioni_alternative": [
+        "Quando pizzichi la corda della chitarra, ottieni la fondamentale più armoniche: il timbro dipende da quanto ciascuna è presente.",
+        "Toccando la corda a metà (armonico), si forza un nodo al centro e si ottiene la seconda armonica."
+      ],
+      "esempio_svolto": [
+        "Corda di 0,65 m con v = 260 m/s",
+        "f₁ = 260/(2·0,65) = <b>200 Hz</b>",
+        "f₂ = 400 Hz, f₃ = 600 Hz."
+      ],
+      "prova": {
+        "domanda": "Le frequenze di una corda fissa alle estremità sono…",
+        "opzioni": [
+          "multipli interi di f₁",
+          "tutte possibili",
+          "solo f₁",
+          "potenze di 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f_n = n f₁."
+      },
+      "perche": "Solo certe frequenze \"entrano\" perfettamente nella corda (condizione di risonanza): quelle per cui ai due estremi c'è un nodo. È la quantizzazione: un sistema confinato ammette solo certi modi. Ritornerà in meccanica quantistica.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Tubi sonori</b>. Tubo aperto da entrambi i lati: ventri alle estremità, <b>f_n = n·v/(2L)</b> (come la corda). Tubo chiuso a un'estremità (ventre all'aperta, nodo alla chiusa): <b>f_n = n·v/(4L)</b> con n <b>dispari</b> (1, 3, 5...). Il flauto è un tubo aperto, il clarinetto (chiuso) ha le armoniche dispari: timbro diverso. Accorciando il tubo la nota sale.",
+      "spiegazioni_alternative": [
+        "Soffiando sul collo di una bottiglia si sente un suono: più acqua dentro = aria più corta = nota più acuta."
+      ],
+      "esempio_svolto": [
+        "Tubo chiuso di 0,25 m, v = 340 m/s",
+        "f₁ = 340/(4·0,25) = <b>340 Hz</b>",
+        "f₃ = 1020 Hz."
+      ],
+      "prova": {
+        "domanda": "Un tubo chiuso a un'estremità ha armoniche…",
+        "opzioni": [
+          "solo dispari",
+          "tutte",
+          "solo pari",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n dispari."
+      },
+      "perche": "Al nodo l'aria non si muove, al ventre sì. Per un tubo chiuso entra solo un quarto di λ (o i suoi multipli dispari): L = λ/4, 3λ/4..."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Corda L = 1 m, v = 200 m/s: f₁ (Hz)",
+      "risposta_numerica": 100,
+      "tolleranza": 0.5,
+      "suggerimento": "v/2L.",
+      "spiegazione": "100."
+    },
+    {
+      "domanda": "Stessa corda: f₃ (Hz)",
+      "risposta_numerica": 300,
+      "tolleranza": 1,
+      "suggerimento": "3f₁.",
+      "spiegazione": "300."
+    },
+    {
+      "domanda": "Nodi di una corda fissa ai capi, 2ª armonica (compresi gli estremi)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "n+1.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Tubo chiuso L = 0,5 m, v = 340: f₁ (Hz)",
+      "risposta_numerica": 170,
+      "tolleranza": 1,
+      "suggerimento": "v/4L.",
+      "spiegazione": "170."
+    },
+    {
+      "domanda": "Interferenza distruttiva se Δ =",
+      "opzioni": [
+        "(n + ½)λ, con n intero",
+        "nλ, con n intero",
+        "0, cammini uguali",
+        "λ, un'intera lunghezza d'onda"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(n + ½)λ, con n intero",
+      "spiegazione": "Controfase."
+    }
+  ]
+}

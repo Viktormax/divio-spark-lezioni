@@ -1,0 +1,123 @@
+{
+  "id": "cr1",
+  "titolo": "Corrente elettrica e leggi di Ohm",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una corrente è un fiume di cariche. La batteria crea il dislivello (ddp), il filo oppone una resistenza, e Ohm lega le tre grandezze con una relazione semplicissima.",
+    "goals": [
+      "Definire intensità di corrente",
+      "Applicare la prima legge di Ohm",
+      "Usare la seconda legge (resistività)",
+      "Calcolare potenza ed effetto Joule"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>intensità di corrente</b> è la carica che attraversa una sezione nell'unità di tempo: <b>i = ΔQ/Δt</b> (ampere, 1 A = 1 C/s). Per convenzione il verso è quello delle cariche positive (opposto al moto reale degli elettroni). Un <b>generatore</b> mantiene una ddp (forza elettromotrice, fem) ai capi del circuito. <b>Prima legge di Ohm</b>: nei conduttori ohmici <b>ΔV = R·i</b>, con R resistenza in <b>ohm (Ω)</b>.",
+      "spiegazioni_alternative": [
+        "ΔV = spinta, i = flusso, R = ostacolo. A parità di spinta, ostacolo maggiore = flusso minore.",
+        "La velocità di deriva degli elettroni è millimetrica al secondo, ma il campo si propaga quasi a c: la luce si accende subito."
+      ],
+      "esempio_svolto": [
+        "ΔV = 12 V, R = 40 Ω",
+        "i = 12/40 = <b>0,3 A</b>",
+        "In 10 s passano 3 C."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando ΔV con R costante, i…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "i = ΔV/R."
+      },
+      "perche": "Gli elettroni nel metallo accelerano, urtano gli ioni del reticolo e perdono energia: in media raggiungono una velocità di deriva costante proporzionale al campo. Quindi i ∝ ΔV: da lì la costanza di R."
+    },
+    {
+      "testo": "<b>Seconda legge di Ohm</b>: la resistenza di un filo è <b>R = ρ·L/S</b>, con ρ resistività (Ω·m; rame 1,7×10⁻⁸, alluminio 2,8×10⁻⁸). Cresce con la lunghezza, diminuisce con la sezione. La resistività dipende dalla temperatura: nei metalli <b>ρ = ρ₀(1 + αΔT)</b> (aumenta col calore), nei semiconduttori diminuisce.",
+      "spiegazioni_alternative": [
+        "Filo sottile e lungo (cavo di prolunga economico) = resistenza alta, si scalda."
+      ],
+      "esempio_svolto": [
+        "Filo di rame L = 10 m, S = 1 mm²",
+        "R = 1,7×10⁻⁸·10/10⁻⁶ = <b>0,17 Ω</b>"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la lunghezza di un filo, R…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "R ∝ L."
+      },
+      "perche": "Più il filo è lungo, più urti ci sono; più è largo, più \"corsie\" ci sono per le cariche. È analogia idraulica: tubo lungo e stretto = più resistenza."
+    },
+    {
+      "testo": "<b>Potenza ed effetto Joule</b>: la potenza elettrica è <b>P = ΔV·i = R·i² = ΔV²/R</b> (watt). L'energia dissipata in calore in un tempo t è <b>E = P·t</b> (effetto Joule). Bolletta: kWh = 3,6×10⁶ J. Per questo le linee elettriche usano alte tensioni: a pari potenza trasportata, i minore → perdite R·i² minori.",
+      "spiegazioni_alternative": [
+        "Perdite ∝ i²: dimezzando la corrente perdi un quarto."
+      ],
+      "esempio_svolto": [
+        "Asciugacapelli 1200 W a 230 V",
+        "i = 1200/230 ≈ <b>5,2 A</b>; R = 230/5,2 ≈ 44 Ω",
+        "In 15 min: 1,08 MJ = 0,3 kWh."
+      ],
+      "prova": {
+        "domanda": "A pari potenza, la corrente cala se la tensione…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "è nulla",
+          "è continua"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "i = P/V."
+      },
+      "perche": "Ogni coulomb che attraversa ΔV guadagna/perde ΔV joule: in un secondo passano i coulomb, quindi P = ΔV·i. Con Ohm si ricavano le altre forme."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "ΔV = 9 V, R = 18 Ω: i (A)",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "V/R.",
+      "spiegazione": "0,5 A."
+    },
+    {
+      "domanda": "Carica 120 C in 40 s: i (A)",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "Q/t.",
+      "spiegazione": "3 A."
+    },
+    {
+      "domanda": "Rame L=50 m, S=2,5 mm², ρ=1,7e-8: R (Ω)",
+      "risposta_numerica": 0.34,
+      "tolleranza": 0.01,
+      "suggerimento": "ρL/S.",
+      "spiegazione": "0,34 Ω."
+    },
+    {
+      "domanda": "Lampada 60 W a 230 V: i (A)",
+      "risposta_numerica": 0.26,
+      "tolleranza": 0.01,
+      "suggerimento": "P/V.",
+      "spiegazione": "0,26 A."
+    },
+    {
+      "domanda": "Stufa 2 kW per 3 h: energia (kWh)",
+      "risposta_numerica": 6,
+      "tolleranza": 0.05,
+      "suggerimento": "P·t.",
+      "spiegazione": "6 kWh."
+    }
+  ]
+}

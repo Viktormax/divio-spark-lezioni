@@ -1,0 +1,148 @@
+{
+  "id": "mx3",
+  "titolo": "Teorie, leggi e pensiero critico",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "\"È solo una teoria\" si sente dire spesso, per sminuire. In scienza è quasi l'opposto: una teoria è una spiegazione molto solida. E allora come si distingue ciò che è scientifico da ciò che somiglia solo alla scienza?",
+    "goals": [
+      "Distinguere ipotesi, legge e teoria",
+      "Riconoscere la differenza tra correlazione e causa",
+      "Valutare l'affidabilità di una fonte",
+      "Riconoscere i segnali di una pseudoscienza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In scienza una <b>legge</b> descrive una regolarità osservata, spesso con una formula (la legge di caduta dei gravi, le leggi dei gas). Una <b>teoria</b> è una spiegazione ampia e ben confermata da molte prove indipendenti: spiega <b>perché</b> i fenomeni avvengono e prevede fenomeni nuovi (la teoria dell'evoluzione, la tettonica a placche, la teoria atomica). Un <b>modello</b> è una rappresentazione semplificata della realtà (una mappa, un'equazione, una simulazione) che serve a ragionare e a fare previsioni. Una teoria non \"diventa\" una legge: sono cose diverse.",
+      "spiegazioni_alternative": [
+        "Legge = cosa succede. Teoria = perché succede. Modello = versione semplificata per studiarlo."
+      ],
+      "esempio_svolto": [
+        "Legge o teoria?",
+        "\"I corpi in caduta libera accelerano di circa 9,8 m/s²\" → descrive una regolarità: è una legge.",
+        "\"Le specie derivano da antenati comuni per selezione naturale\" → spiega perché, è una teoria."
+      ],
+      "prova": {
+        "domanda": "Una spiegazione ampia, molto confermata dalle prove, di un insieme di fenomeni è…",
+        "opzioni": [
+          "una teoria",
+          "una semplice ipotesi",
+          "un'opinione",
+          "un'osservazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Teoria scientifica = spiegazione solida."
+      },
+      "perche": "Nel linguaggio comune \"teoria\" vuol dire congettura; in scienza è il livello più alto di spiegazione, che ha resistito a molti tentativi di smentita."
+    },
+    {
+      "testo": "<b>Correlazione non significa causa</b>. Due fenomeni possono variare insieme senza che uno provochi l'altro. In estate aumentano sia i gelati venduti sia le persone che fanno il bagno e, purtroppo, gli annegamenti: i gelati non causano annegamenti, entrambi dipendono da una terza causa, il caldo (un <b>fattore di confondimento</b>). Per stabilire un nesso di causa servono esperimenti controllati, un meccanismo plausibile e risultati ripetuti, non soltanto un grafico in cui le curve si somigliano.",
+      "spiegazioni_alternative": [
+        "Se A e B crescono insieme, chiediti: A causa B? B causa A? C causa entrambe? Oppure è un caso?"
+      ],
+      "esempio_svolto": [
+        "Il caso del caldo",
+        "Gelati venduti ↑ e annegamenti ↑ nello stesso mese.",
+        "Terza causa: temperatura alta, che aumenta bagni e acquisti di gelato."
+      ],
+      "prova": {
+        "domanda": "Due fenomeni che crescono insieme sono sempre uno la causa dell'altro?",
+        "opzioni": [
+          "No: possono dipendere da una terza causa o dal caso",
+          "Sì, sempre",
+          "Sì, se il grafico è preciso",
+          "Sì, se sono misurati in estate"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Correlazione non è causalità."
+      },
+      "perche": "La mente umana cerca cause e le vede anche dove c'è solo coincidenza. Il metodo scientifico serve anche a difenderci da questa tendenza."
+    },
+    {
+      "testo": "<b>Come valutare una fonte</b>. Chiediti: chi lo dice, con quali prove, con quali interessi? Le fonti più affidabili sono le riviste scientifiche con <b>revisione tra pari</b> (<i>peer review</i>): altri esperti, prima della pubblicazione, controllano metodo e dati. I segnali di <b>pseudoscienza</b>: ipotesi non falsificabili (oroscopi e simili), prove aneddotiche (\"a me ha funzionato\"), nessun controllo né ripetibilità, rifiuto delle critiche, linguaggio vago ma impressionante, promesse miracolose. La scienza invece è <b>provvisoria</b> e <b>autocorrettiva</b>: cambia idea quando i dati cambiano, ed è un punto di forza.",
+      "spiegazioni_alternative": [
+        "Tre domande: chi parla? su quali dati? altri esperti sono d'accordo, dopo aver controllato?"
+      ],
+      "esempio_svolto": [
+        "Due titoli a confronto",
+        "\"Un solo caso racconta: questa tisana guarisce tutto!\" → aneddoto, nessun controllo.",
+        "\"Studio su 2000 persone con gruppo di controllo, pubblicato con peer review\" → molto più affidabile."
+      ],
+      "prova": {
+        "domanda": "La revisione tra pari (peer review) serve a…",
+        "opzioni": [
+          "far controllare metodo e dati da altri esperti prima della pubblicazione",
+          "far votare il pubblico sulla verità",
+          "proteggere un'idea dalle critiche",
+          "pubblicare più in fretta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È un filtro di qualità."
+      },
+      "perche": "Una convinzione sbagliata sulla salute o sull'ambiente può fare danni reali. Saper controllare una fonte è un'abilità pratica, non solo scolastica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale enunciato descrive una teoria scientifica?",
+      "opzioni": [
+        "Una spiegazione ampia, sostenuta da molte prove",
+        "Un'idea senza prove",
+        "Una misura precisa",
+        "Un'ipotesi non ancora controllata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Una spiegazione ampia, sostenuta da molte prove",
+      "spiegazione": "Teoria scientifica ≠ semplice congettura."
+    },
+    {
+      "domanda": "Una legge scientifica…",
+      "opzioni": [
+        "descrive una regolarità osservata",
+        "è una teoria diventata certa",
+        "non può mai essere modificata",
+        "riguarda solo la fisica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "descrive una regolarità osservata",
+      "spiegazione": "Dice cosa accade, di solito con una formula; una teoria non si trasforma in legge, sono due cose diverse."
+    },
+    {
+      "domanda": "Un'estate aumentano sia i gelati sia i bagnanti infortunati. Il motivo più probabile è…",
+      "opzioni": [
+        "il caldo, che causa entrambi",
+        "i gelati causano gli incidenti",
+        "gli incidenti causano i gelati",
+        "non esiste nessun motivo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il caldo, che causa entrambi",
+      "spiegazione": "Fattore di confondimento: la temperatura."
+    },
+    {
+      "domanda": "Quale è un segnale di pseudoscienza?",
+      "opzioni": [
+        "Ipotesi che nessun dato può smentire",
+        "Uso di un gruppo di controllo e di un placebo",
+        "Dati resi disponibili agli altri ricercatori",
+        "Risultati ripetuti da altri laboratori"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ipotesi che nessun dato può smentire",
+      "spiegazione": "Una teoria non falsificabile non è scientifica."
+    },
+    {
+      "domanda": "La scienza cambia idea quando arrivano nuovi dati. Questo è…",
+      "opzioni": [
+        "un punto di forza del metodo",
+        "la prova che la scienza non vale nulla",
+        "un errore da nascondere",
+        "una regola solo delle scienze naturali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un punto di forza del metodo",
+      "spiegazione": "L'autocorrezione è il cuore del metodo."
+    }
+  ]
+}

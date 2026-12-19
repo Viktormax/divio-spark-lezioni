@@ -1,0 +1,151 @@
+{
+  "id": "scz2",
+  "titolo": "La cellula: l'unità dei viventi",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un batterio è una cellula sola, un cane ne ha miliardi di miliardi. Tutti i viventi sono fatti di cellule: la teoria cellulare è una delle idee più solide della biologia.",
+    "goals": [
+      "Enunciare la teoria cellulare",
+      "Distinguere cellule procariotiche ed eucariotiche",
+      "Confrontare cellula animale e vegetale",
+      "Usare ordini di grandezza e scale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel 1665 <b>Robert Hooke</b>, osservando il sughero, usò la parola «cellule». Con le osservazioni di <b>Schleiden</b> (piante), <b>Schwann</b> (animali) e <b>Virchow</b> («ogni cellula deriva da un'altra cellula») nell'Ottocento nasce la <b>teoria cellulare</b>: 1) tutti i viventi sono formati da una o più cellule; 2) la cellula è l'unità base della struttura e delle funzioni; 3) ogni cellula nasce da un'altra cellula. Una cellula ha una <b>membrana plasmatica</b> che la separa dall'ambiente e regola gli scambi, il <b>citoplasma</b> dove avvengono le reazioni, e il <b>materiale genetico</b> (DNA). I viventi possono essere <b>unicellulari</b> (batteri, lieviti, amebe) o <b>pluricellulari</b> (piante, animali, funghi come i prataioli).",
+      "spiegazioni_alternative": [
+        "Teoria cellulare: tutti i viventi = cellule; unità base; cellula da cellula.",
+        "Membrana, citoplasma, DNA."
+      ],
+      "esempio_svolto": [
+        "Superficie e volume",
+        "Cubo di lato 1: S = 6, V = 1, S/V = 6. Lato 2: S = 24, V = 8, S/V = 3. Più grande = meno superficie per unità di volume."
+      ],
+      "prova": {
+        "domanda": "Che cosa dice la teoria cellulare?",
+        "opzioni": [
+          "Tutti i viventi sono formati da cellule, e ogni cellula deriva da un'altra",
+          "Le cellule nascono dalla materia non vivente",
+          "Solo gli animali hanno cellule",
+          "Le cellule sono tutte uguali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tre principi."
+      },
+      "perche": "Le cellule sono piccolissime perché devono scambiare sostanze con l'esterno: più la cellula è piccola, più grande è la superficie rispetto al volume.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Procarioti ed eucarioti.</b> Le cellule <b>procariotiche</b> (batteri e archei) non hanno un <b>nucleo</b> delimitato da membrana: il DNA, di solito un anello, è libero nel citoplasma. Sono piccole (1-10 µm). Le cellule <b>eucariotiche</b> (protisti, funghi, piante, animali) hanno un nucleo e <b>organuli</b> con membrana: i <b>mitocondri</b> (producono energia dai nutrienti), il <b>reticolo endoplasmatico</b> e l'<b>apparato di Golgi</b> (produzione e smistamento di molecole), i <b>lisosomi</b> (digestione). Le cellule <b>vegetali</b> hanno anche la <b>parete cellulare</b> (cellulosa), i <b>cloroplasti</b> (fotosintesi) e un grande <b>vacuolo</b>. La cellula animale non ha né parete né cloroplasti.",
+      "spiegazioni_alternative": [
+        "Procariote: senza nucleo. Eucariote: con nucleo e organuli.",
+        "Cloroplasti = fotosintesi. Mitocondri = energia."
+      ],
+      "esempio_svolto": [
+        "Confronta",
+        "Batterio: 1-10 µm, senza nucleo. Cellula animale: 10-30 µm, con nucleo e organuli."
+      ],
+      "prova": {
+        "domanda": "Quale coppia di strutture è tipica delle cellule vegetali e manca nelle cellule animali?",
+        "opzioni": [
+          "Cloroplasti e parete cellulare",
+          "Nucleo e membrana plasmatica",
+          "Mitocondri e reticolo endoplasmatico",
+          "Ribosomi e citoplasma"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Mancano nelle cellule animali: servono per la fotosintesi e il sostegno. (La parete c'è anche in funghi e batteri, i cloroplasti anche nelle alghe.)"
+      },
+      "perche": "I mitocondri sono nelle cellule vegetali come nelle animali: anche le piante respirano, non solo producono ossigeno con la fotosintesi.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dalla cellula all'organismo.</b> Nei pluricellulari le cellule simili e con la stessa funzione formano i <b>tessuti</b>; più tessuti formano un <b>organo</b> (stomaco, foglia), più organi un <b>apparato o sistema</b> (apparato digerente), più apparati l'<b>organismo</b>. È la scala dell'<b>organizzazione biologica</b>: atomi → molecole → organuli → cellule → tessuti → organi → apparati → organismo → popolazione → ecosistema. Un organismo unicellulare (come l'ameba) svolge nella stessa cellula tutte le funzioni: nutrirsi, muoversi, riprodursi.",
+      "spiegazioni_alternative": [
+        "Cellule → tessuti → organi → apparati → organismo.",
+        "Unicellulari = tutte le funzioni in una cellula."
+      ],
+      "esempio_svolto": [
+        "Esempio",
+        "Cellule muscolari → tessuto muscolare → bicipite (organo) → apparato locomotore → persona."
+      ],
+      "prova": {
+        "domanda": "Che cos'è un tessuto?",
+        "opzioni": [
+          "Un insieme di cellule simili con una stessa funzione",
+          "Un organo",
+          "Un tipo di molecola",
+          "Un organismo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Livello tra cellula e organo."
+      },
+      "perche": "Ogni organo funziona perché le sue cellule collaborano: il lavoro è diviso e coordinato, per questo un organismo complesso vive più a lungo di una cellula singola.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Chi osservò per primo le «cellule» nel sughero?",
+      "opzioni": [
+        "Hooke",
+        "Virchow",
+        "Schwann",
+        "Darwin"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Hooke",
+      "spiegazione": "1665."
+    },
+    {
+      "domanda": "Quale struttura manca ai procarioti?",
+      "opzioni": [
+        "Il nucleo delimitato da membrana",
+        "Il DNA, che contiene i geni",
+        "La membrana plasmatica esterna",
+        "Il citoplasma con i ribosomi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il nucleo delimitato da membrana",
+      "spiegazione": "DNA libero nel citoplasma."
+    },
+    {
+      "domanda": "Dove si svolge la fotosintesi?",
+      "opzioni": [
+        "Nei cloroplasti",
+        "Nei mitocondri",
+        "Nel nucleo",
+        "Nel Golgi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nei cloroplasti",
+      "spiegazione": "Cellule vegetali e alghe."
+    },
+    {
+      "domanda": "Quale organulo produce energia dai nutrienti?",
+      "opzioni": [
+        "Il mitocondrio",
+        "Il lisosoma",
+        "Il vacuolo",
+        "La parete"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il mitocondrio",
+      "spiegazione": "Respirazione cellulare."
+    },
+    {
+      "domanda": "Qual è l'ordine corretto?",
+      "opzioni": [
+        "Cellula → tessuto → organo → apparato",
+        "Organo → cellula → tessuto → apparato",
+        "Tessuto → cellula → apparato → organo",
+        "Apparato → organo → cellula → tessuto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cellula → tessuto → organo → apparato",
+      "spiegazione": "Livelli di organizzazione."
+    }
+  ]
+}

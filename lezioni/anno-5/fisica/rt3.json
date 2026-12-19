@@ -1,0 +1,128 @@
+{
+  "id": "rt3",
+  "titolo": "Massa, energia, quantità di moto e cenni di relatività generale",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "E = mc² è l'equazione più famosa del mondo. Dice che massa ed energia sono la stessa cosa: un grammo di materia contiene l'energia di una bomba atomica.",
+    "goals": [
+      "Definire energia relativistica e a riposo",
+      "Applicare E = mc² alle reazioni nucleari",
+      "Usare E² = (pc)² + (mc²)²",
+      "Cogliere l'idea della relatività generale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Energia relativistica</b>: <b>E = γ·mc²</b>, con energia a riposo <b>E₀ = mc²</b>; l'energia cinetica è <b>K = (γ − 1)mc²</b> (per v ≪ c si riduce a ½mv²). Quantità di moto <b>p = γ·m·v</b>. Relazione utile: <b>E² = (pc)² + (mc²)²</b>. Per v → c, γ → ∞: serve energia infinita per accelerare una massa fino a c, quindi non ci si arriva mai. Il fotone (m = 0) ha E = pc.",
+      "spiegazioni_alternative": [
+        "Per un elettrone mc² = 0,511 MeV; per un protone 938 MeV.",
+        "Energia cinetica di un protone a 0,9c: (2,29−1)·938 = 1210 MeV."
+      ],
+      "esempio_svolto": [
+        "Elettrone a v = 0,6c",
+        "γ = 1,25; K = 0,25·0,511 = <b>0,128 MeV</b>",
+        "(classico: ½mv² = 0,092 MeV: errore del 30%)"
+      ],
+      "prova": {
+        "domanda": "Per v → c l'energia di un corpo con massa…",
+        "opzioni": [
+          "tende all'infinito",
+          "resta finita",
+          "si annulla",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "γ → ∞."
+      },
+      "perche": "Il lavoro per accelerare un corpo si accumula in energia; quando la velocità cresce, aumenta la massa effettiva (inerzia) e diventa sempre più difficile accelerare. Una massa a riposo m già \"contiene\" energia mc²."
+    },
+    {
+      "testo": "<b>Massa ed energia nelle reazioni nucleari</b>. Un sistema che libera energia perde massa: <b>ΔE = Δm·c²</b>. Nelle reazioni nucleari <b>esotermiche</b> (che liberano energia, come fissione e fusione) la massa complessiva a riposo dei prodotti è <b>inferiore</b> a quella dei reagenti, e la differenza corrisponde all'energia liberata. Nelle reazioni endotermiche, invece, i prodotti hanno più massa e l'energia deve essere fornita. 1 u = 931,5 MeV/c². Esempio: fusione D + T → He + n libera 17,6 MeV (il 0,38% della massa dei reagenti).",
+      "spiegazioni_alternative": [
+        "Energia liberata = massa persa × c². Piccolissima variazione di massa, energia enorme perché c² è enorme.",
+        "Una reazione che richiede energia (endotermica) aumenta la massa del sistema."
+      ],
+      "esempio_svolto": [
+        "Fissione: Δm = 0,2 u",
+        "E = 0,2·931,5 = <b>186 MeV</b> per nucleo (circa 10⁷ volte una reazione chimica).",
+        "Per 1 g di materia totalmente convertita: E = 10⁻³·9×10¹⁶ = 9×10¹³ J."
+      ],
+      "prova": {
+        "domanda": "In una reazione nucleare che libera energia la massa dei prodotti è…",
+        "opzioni": [
+          "minore di quella dei reagenti",
+          "sempre maggiore",
+          "uguale",
+          "non definita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δm → ΔE = Δm c²."
+      },
+      "perche": "Il difetto di massa del nucleo (somma delle masse dei nucleoni − massa del nucleo) è l'energia di legame: dà la stabilità. Il ferro-56 è il più legato: fusione sotto il ferro e fissione sopra liberano energia."
+    },
+    {
+      "testo": "<b>Relatività generale (1915), cenni</b>. <b>Principio di equivalenza</b>: gravità e accelerazione sono localmente indistinguibili (in un ascensore in caduta libera si è \"senza peso\"). Einstein descrive la gravità come <b>curvatura dello spaziotempo</b> causata dalla massa-energia: i corpi seguono traiettorie \"dritte\" (geodetiche) in uno spazio curvo. Previsioni verificate: <b>deflessione della luce</b> dal Sole (1919), <b>precessione del perielio di Mercurio</b>, <b>ritardo gravitazionale degli orologi</b> (GPS), <b>onde gravitazionali</b> (LIGO, 2015), <b>buchi neri</b>.",
+      "spiegazioni_alternative": [
+        "Massa = curva lo spazio. Spazio curvo = dice come muoversi alla materia."
+      ],
+      "esempio_svolto": [
+        "GPS: senza correzioni relativistiche, 38 µs/giorno × c ≈ <b>11 km</b> di errore giornaliero."
+      ],
+      "prova": {
+        "domanda": "Nella relatività generale la gravità è…",
+        "opzioni": [
+          "curvatura dello spaziotempo",
+          "una forza a distanza",
+          "un campo magnetico",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Geometria."
+      },
+      "perche": "Un orologio in basso, dove il campo gravitazionale è più forte, va più lento. Ai satelliti GPS (alti) il tempo scorre più veloce di 45 µs/giorno, ma la velocità lo rallenta di 7: totale +38 µs/giorno da correggere."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Elettrone a riposo: mc² (MeV)",
+      "risposta_numerica": 0.511,
+      "tolleranza": 0.005,
+      "suggerimento": "Valore noto.",
+      "spiegazione": "0,511."
+    },
+    {
+      "domanda": "Δm = 0,05 u: E (MeV)",
+      "risposta_numerica": 46.6,
+      "tolleranza": 0.3,
+      "suggerimento": "931,5·0,05.",
+      "spiegazione": "46,6 MeV."
+    },
+    {
+      "domanda": "γ = 3: K/(mc²) = γ−1",
+      "risposta_numerica": 2,
+      "tolleranza": 0.02,
+      "suggerimento": "γ − 1.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "In una reazione nucleare esotermica la massa dei prodotti è…",
+      "opzioni": [
+        "minore di quella dei reagenti",
+        "maggiore di quella dei reagenti",
+        "uguale a quella dei reagenti",
+        "nulla, per la conservazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore di quella dei reagenti",
+      "spiegazione": "Δm → ΔE."
+    },
+    {
+      "domanda": "Fotone: E = pc con p = 2×10⁻²⁷ kg m/s, E (×10⁻¹⁹ J)",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "2e-27·3e8.",
+      "spiegazione": "6×10⁻¹⁹ J."
+    }
+  ]
+}

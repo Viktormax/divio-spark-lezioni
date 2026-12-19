@@ -1,0 +1,123 @@
+{
+  "id": "it33",
+  "titolo": "Analizzare una frase passo per passo",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Ora metti tutto insieme: una frase vera, un metodo in quattro passaggi, e un'analisi che torna sempre.",
+    "goals": [
+      "Seguire il metodo di analisi",
+      "Evitare gli errori più comuni",
+      "Riconoscere frasi con più complementi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Metodo</b> in quattro passi. 1) Trova il <b>verbo</b> (predicato). 2) Domanda al verbo \"chi?\" → <b>soggetto</b>. 3) Domanda \"che cosa?\" → <b>oggetto</b> (se transitivo). 4) Per ogni <b>preposizione</b> trova la domanda che fa nascere (di chi? a chi? dove? quando? con che cosa?).",
+      "spiegazioni_alternative": [
+        "Se ti perdi, taglia la frase a pezzi: prima il blocco soggetto, poi il verbo, poi quello che segue."
+      ],
+      "esempio_svolto": [
+        "\"Ieri Luca ha regalato un libro a Marta per il suo compleanno.\"",
+        "Predicato: ha regalato. Soggetto: Luca.",
+        "Oggetto: un libro. Termine: a Marta.",
+        "Tempo determinato: ieri. Fine/causa: per il suo compleanno."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo dell'analisi logica?",
+        "opzioni": [
+          "trovare il verbo",
+          "trovare i complementi",
+          "contare le parole",
+          "cercare la virgola"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il verbo è il centro."
+      },
+      "perche": "Il metodo funziona perché le domande sono sempre le stesse: il resto è esercizio."
+    },
+    {
+      "testo": "<b>Errori comuni</b>: scambiare il <b>soggetto</b> con il primo nome della frase (\"Il libro lo legge Marco\": il soggetto è Marco, non \"il libro\", che è oggetto anticipato); considerare complemento di luogo ogni <b>a</b> (\"a\" può essere termine o fine); trascurare i verbi <b>sottintesi</b>; confondere attributo e apposizione.",
+      "spiegazioni_alternative": [
+        "Se un ordine ti sembra strano, rimettilo nell'ordine usuale: soggetto, verbo, oggetto."
+      ],
+      "prova": {
+        "domanda": "In \"Lo ha scritto Marta\" il soggetto è…",
+        "opzioni": [
+          "Marta",
+          "Lo",
+          "ha scritto",
+          "non c'è"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Chi ha scritto?"
+      },
+      "perche": "In italiano l'ordine delle parole è libero: il soggetto può stare dopo il verbo."
+    },
+    {
+      "testo": "<b>Verso la frase complessa</b>: quando un periodo contiene più verbi, ogni verbo è il centro di una <b>proposizione</b>. Il compito di analisi del periodo (secondo anno) sarà dividere il testo per proposizioni. Per ora allena l'occhio: conta i verbi in una frase.",
+      "prova": {
+        "domanda": "In \"Studio perché voglio imparare\" i verbi di modo finito sono…",
+        "opzioni": [
+          "due",
+          "uno",
+          "tre",
+          "zero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Studio e voglio imparare (voglio)."
+      },
+      "perche": "Ogni verbo (di modo finito) ha il suo soggetto e i suoi complementi: capire una frase lunga significa spezzarla in frasi brevi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nella frase \"Domani Luca parte con Anna per Roma\", \"con Anna\" è…",
+      "opzioni": [
+        "compagnia",
+        "mezzo",
+        "termine",
+        "causa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "compagnia",
+      "spiegazione": "Con chi?"
+    },
+    {
+      "domanda": "\"Per Roma\" qui indica…",
+      "opzioni": [
+        "moto a luogo",
+        "causa o motivo",
+        "fine o scopo",
+        "tempo determinato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "moto a luogo",
+      "spiegazione": "Verso dove parte."
+    },
+    {
+      "domanda": "Quanti predicati ha \"Marta legge e Luca scrive\"?",
+      "opzioni": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2",
+      "spiegazione": "Legge e scrive."
+    },
+    {
+      "domanda": "In \"Il libro lo legge Marco\" l'oggetto è…",
+      "opzioni": [
+        "il libro (anticipato dal pronome lo)",
+        "Marco, colui che compie l'azione",
+        "legge, cioè il verbo della frase",
+        "non c'è un oggetto nella frase"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il libro (anticipato dal pronome lo)",
+      "spiegazione": "Marco è soggetto."
+    }
+  ]
+}

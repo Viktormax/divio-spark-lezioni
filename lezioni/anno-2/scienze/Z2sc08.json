@@ -1,0 +1,371 @@
+{
+  "id": "Z2sc08",
+  "titolo": "Ciclo cellulare e mitosi",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un taglio sul dito guarisce in pochi giorni. Un embrione parte da una cellula e diventa un neonato con miliardi di cellule. In tutti e due i casi una cellula diventa due cellule uguali, con le stesse istruzioni, e lo fa con un processo preciso che si chiama mitosi.",
+    "goals": [
+      "Distinguere cromosoma, cromatidio e centromero",
+      "Descrivere le fasi del ciclo cellulare e della mitosi",
+      "Contare cromosomi, cromatidi e quantità di DNA nelle varie fasi",
+      "Calcolare l'indice mitotico e il numero di cellule dopo n divisioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il DNA si organizza in <b>cromosomi</b>. Una cellula del corpo umano (<b>somatica</b>) ha <b>46 cromosomi</b>, in 23 coppie di <b>omologhi</b>: uno viene dalla madre e uno dal padre. 22 coppie sono <b>autosomi</b>, la ventitreesima sono i <b>cromosomi sessuali</b> (XX nelle femmine, XY nei maschi). La cellula è <b>diploide</b> (2n = 46). L'insieme dei cromosomi ordinati per dimensione si chiama <b>cariotipo</b>. Un cromosoma duplicato è fatto da due <b>cromatidi fratelli</b> uniti dal <b>centromero</b>.",
+      "spiegazioni_alternative": [
+        "2n = 46: 23 coppie di omologhi.",
+        "Cromosoma duplicato = due cromatidi fratelli + centromero."
+      ],
+      "esempio_svolto": [
+        "Una cellula umana ha 46 cromosomi. Quante coppie? 23.",
+        "Dopo la duplicazione ha sempre 46 cromosomi, ma ciascuno con due cromatidi."
+      ],
+      "prova": {
+        "domanda": "Il cariotipo di una cellula somatica umana contiene…",
+        "opzioni": [
+          "46 cromosomi in 23 coppie",
+          "23 cromosomi in 23 coppie",
+          "92 cromosomi in 46 coppie",
+          "46 cromosomi in 46 coppie"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2n = 46: 23 coppie di omologhi."
+      },
+      "perche": "Il numero di cromosomi dipende dalla specie e non dalla complessità: il pisello ne ha 14, il cane 78, la patata 48."
+    },
+    {
+      "testo": "Il <b>ciclo cellulare</b> ha due parti. <b>Interfase</b> (la cellula vive e si prepara): <b>G1</b> (crescita), <b>S</b> (il DNA si duplica), <b>G2</b> (altra crescita e controlli). Poi la <b>fase M</b> (mitosi + divisione del citoplasma). In una cellula umana in coltura il ciclo dura in media circa 24 ore e la fase M solo circa 1 ora: la cellula passa il 90% del tempo in interfase. Nella fase S la quantità di DNA raddoppia: da 2C a 4C. I cromosomi restano 46, ma ognuno diventa un cromosoma con due cromatidi.",
+      "spiegazioni_alternative": [
+        "Interfase: G1, S, G2. Poi mitosi.",
+        "S = duplicazione del DNA."
+      ],
+      "esempio_svolto": [
+        "Ciclo di 24 ore con fase M di 1 ora: M = 1/24 = circa 4% del tempo.",
+        "Interfase: 23/24, circa 96%."
+      ],
+      "prova": {
+        "domanda": "In quale fase dell'interfase si duplica il DNA?",
+        "opzioni": [
+          "G1",
+          "G2",
+          "S",
+          "M"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "S sta per «sintesi» del DNA."
+      },
+      "perche": "Ci sono dei <b>punti di controllo</b>: se il DNA è danneggiato, il ciclo si ferma e la cellula ripara o si autodistrugge. Il malfunzionamento dei controlli è all'origine dei tumori."
+    },
+    {
+      "testo": "<b>Mitosi</b>, quattro fasi (più la citodieresi). <b>Profase</b>: i cromosomi si condensano e diventano visibili; il nucleo si dissolve; si forma il fuso. <b>Metafase</b>: i cromosomi si allineano sul piano equatoriale. <b>Anafase</b>: i cromatidi fratelli si separano e vanno ai poli opposti. <b>Telofase</b>: si formano due nuclei. <b>Citodieresi</b>: il citoplasma si divide: nelle cellule animali un solco strozza la cellula; in quelle vegetali si forma una lamina al centro. Risultato: <b>due cellule figlie diploidi, identiche</b> alla madre.",
+      "spiegazioni_alternative": [
+        "Profase, metafase, anafase, telofase. Poi citodieresi.",
+        "Metafase: allineati. Anafase: separati."
+      ],
+      "esempio_svolto": [
+        "Un cromosoma con due cromatidi in metafase.",
+        "In anafase i due cromatidi diventano due cromosomi, uno per cellula figlia."
+      ],
+      "prova": {
+        "domanda": "In quale fase i cromatidi fratelli si separano?",
+        "opzioni": [
+          "profase",
+          "anafase",
+          "metafase",
+          "telofase"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Nell'anafase il fuso tira i cromatidi verso i poli opposti."
+      },
+      "perche": "In inglese si usa «PMAT». Alcuni testi aggiungono la prometafase fra profase e metafase, quando il nucleo si dissolve e i microtubuli si legano ai cromosomi."
+    },
+    {
+      "testo": "Conta con attenzione. Cellula umana: <b>G1</b>: 46 cromosomi, 46 cromatidi (1 per cromosoma), DNA 2C. <b>Dopo S, G2, profase, metafase</b>: 46 cromosomi, <b>92 cromatidi</b>, DNA 4C. <b>Anafase</b>: ogni cromatidio diventa un cromosoma, quindi <b>92 cromosomi</b> nella cellula (in totale), DNA 4C. <b>Dopo la citodieresi</b>: due cellule, ciascuna con 46 cromosomi e DNA 2C. Errore comune: dire che in metafase ci sono 92 cromosomi. Sono 46 cromosomi con due cromatidi ciascuno.",
+      "spiegazioni_alternative": [
+        "Cromosomi = centromeri.",
+        "Anafase: i centromeri si dividono, i cromosomi raddoppiano per un attimo."
+      ],
+      "esempio_svolto": [
+        "Metafase: 46 centromeri, quindi 46 cromosomi; 92 cromatidi.",
+        "Anafase: 92 centromeri, quindi 92 cromosomi."
+      ],
+      "prova": {
+        "domanda": "Quanti cromosomi ci sono in una cellula umana in anafase (prima della citodieresi)?",
+        "opzioni": [
+          "46",
+          "23",
+          "184",
+          "92"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I centromeri si dividono: 92 cromosomi, 46 vanno a ciascun polo."
+      },
+      "perche": "Un cromosoma duplicato è ancora un solo cromosoma finché i cromatidi sono uniti al centromero. Si contano i cromosomi guardando i centromeri."
+    },
+    {
+      "testo": "<b>A che cosa serve la mitosi</b>: crescita, riparazione dei tessuti, sostituzione di cellule (la pelle si rinnova di continuo) e, in molti organismi, <b>riproduzione asessuata</b> (i batteri si dividono con un processo semplice, la scissione binaria). Crescita esponenziale: <b>N = N₀ · 2ⁿ</b>. Una cellula con ciclo di 24 ore dopo 10 giorni (10 divisioni): 2¹⁰ = 1024 cellule. Quando il controllo salta, la divisione continua senza freni: è alla base dei <b>tumori</b>. Rischi come raggi UV, fumo e alcune infezioni danneggiano il DNA e aumentano la probabilità.",
+      "spiegazioni_alternative": [
+        "n divisioni: 2ⁿ cellule.",
+        "Tumore: divisione senza controllo."
+      ],
+      "esempio_svolto": [
+        "Indice mitotico = cellule in mitosi ÷ cellule contate. 24 su 200 = 12%.",
+        "Durata media della fase M = 12% del ciclo: con ciclo di 16 ore, circa 1,9 ore."
+      ],
+      "prova": {
+        "domanda": "Una cellula si divide 6 volte di seguito. Quante cellule ci sono alla fine?",
+        "opzioni": [
+          "12",
+          "36",
+          "128",
+          "64"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "2⁶ = 64."
+      },
+      "perche": "Il tumore non è una malattia sola: ne esistono oltre cento tipi. In molti casi i danni al DNA si accumulano con il tempo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti cromosomi ha una cellula somatica umana in G1?",
+      "opzioni": [
+        "23",
+        "46",
+        "92",
+        "44"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "46",
+      "spiegazione": "2n = 46 in una cellula somatica diploide."
+    },
+    {
+      "domanda": "In quale fase si duplica il DNA?",
+      "opzioni": [
+        "G1",
+        "telofase",
+        "S",
+        "anafase"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "S",
+      "spiegazione": "S = sintesi: il DNA passa da 2C a 4C."
+    },
+    {
+      "domanda": "Quanti cromatidi ha una cellula umana in metafase?",
+      "risposta_numerica": 92,
+      "tolleranza": 0.1,
+      "suggerimento": "46 cromosomi duplicati, due cromatidi ciascuno.",
+      "spiegazione": "46 × 2 = 92 cromatidi."
+    },
+    {
+      "domanda": "Quanti cromosomi ha una cellula umana in anafase, prima della citodieresi?",
+      "risposta_numerica": 92,
+      "tolleranza": 0.1,
+      "suggerimento": "I centromeri si dividono.",
+      "spiegazione": "Ogni cromatidio diventa un cromosoma: 92."
+    },
+    {
+      "domanda": "Una cellula si divide 8 volte. Quante cellule discendono da lei?",
+      "risposta_numerica": 256,
+      "tolleranza": 0.1,
+      "suggerimento": "2⁸.",
+      "spiegazione": "2⁸ = 256."
+    },
+    {
+      "domanda": "In una radice di cipolla si contano 200 cellule, 24 in mitosi. Qual è l'indice mitotico? (%)",
+      "risposta_numerica": 12,
+      "tolleranza": 0.2,
+      "suggerimento": "24 ÷ 200.",
+      "spiegazione": "24 ÷ 200 = 0,12, cioè 12%."
+    },
+    {
+      "domanda": "Quale fenomeno distingue le cellule vegetali durante la citodieresi?",
+      "opzioni": [
+        "si forma una lamina cellulare al centro",
+        "si forma un solco di strozzamento",
+        "i cromosomi si triplicano",
+        "il nucleo non si dissolve"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si forma una lamina cellulare al centro",
+      "spiegazione": "Le cellule vegetali, avvolte da una parete, costruiscono una nuova parete al centro."
+    },
+    {
+      "domanda": "Le due cellule figlie di una mitosi sono…",
+      "opzioni": [
+        "aploidi e diverse fra loro per ricombinazione",
+        "diploidi e geneticamente identiche alla madre",
+        "diploidi ma geneticamente diverse fra loro",
+        "aploidi e identiche alla cellula madre"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "diploidi e geneticamente identiche alla madre",
+      "spiegazione": "La mitosi conserva il numero di cromosomi e il patrimonio genetico."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-08a",
+      "type": "problema",
+      "lez": "Z2sc08",
+      "liv": "base",
+      "titolo": "Contare cromosomi e cromatidi",
+      "q": "Una cellula somatica umana ha 46 cromosomi in G1.",
+      "dati": [
+        "2n = 46"
+      ],
+      "parti": [
+        {
+          "q": "Quanti cromatidi ha in metafase?",
+          "sol": {
+            "v": 92,
+            "tol": 0.1
+          },
+          "hint": [
+            "Dopo la fase S ogni cromosoma ha due cromatidi."
+          ],
+          "svolto": [
+            "46 · 2 = 92 cromatidi."
+          ]
+        },
+        {
+          "q": "Quanti cromosomi ha in anafase, prima della citodieresi?",
+          "sol": {
+            "v": 92,
+            "tol": 0.1
+          },
+          "hint": [
+            "I centromeri si dividono."
+          ],
+          "svolto": [
+            "Ogni cromatidio diventa un cromosoma: 92."
+          ]
+        },
+        {
+          "q": "Quanti cromosomi ha ciascuna cellula figlia?",
+          "sol": {
+            "v": 46,
+            "tol": 0.1
+          },
+          "hint": [
+            "La mitosi conserva il numero."
+          ],
+          "svolto": [
+            "46."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-08b",
+      "type": "problema",
+      "lez": "Z2sc08",
+      "liv": "medio",
+      "titolo": "Indice mitotico in una radice",
+      "q": "In un preparato di radice di cipolla si contano 250 cellule: 30 sono in mitosi (18 in profase, 6 in metafase, 3 in anafase, 3 in telofase). Il ciclo dura 20 ore.",
+      "dati": [
+        "250 cellule",
+        "30 in mitosi",
+        "ciclo: 20 ore"
+      ],
+      "parti": [
+        {
+          "q": "Indice mitotico (%).",
+          "sol": {
+            "v": 12,
+            "tol": 0.2
+          },
+          "hint": [
+            "30 ÷ 250."
+          ],
+          "svolto": [
+            "30 ÷ 250 = 0,12: 12%."
+          ]
+        },
+        {
+          "q": "Durata media della fase M (ore, in proporzione).",
+          "sol": {
+            "v": 2.4,
+            "tol": 0.05
+          },
+          "hint": [
+            "12% di 20 ore."
+          ],
+          "svolto": [
+            "0,12 · 20 = 2,4 ore."
+          ]
+        },
+        {
+          "q": "Durata media della profase (ore).",
+          "sol": {
+            "v": 1.44,
+            "tol": 0.03
+          },
+          "hint": [
+            "18 cellule su 30 in mitosi."
+          ],
+          "svolto": [
+            "18 ÷ 30 · 2,4 = 1,44 ore."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-08c",
+      "type": "problema",
+      "lez": "Z2sc08",
+      "liv": "verifica",
+      "titolo": "Crescita di una coltura",
+      "q": "Una coltura parte da 500 cellule. Ogni cellula si divide ogni 24 ore, senza perdite.",
+      "dati": [
+        "N₀ = 500",
+        "N = N₀ · 2ⁿ"
+      ],
+      "parti": [
+        {
+          "q": "Quante cellule dopo 6 giorni?",
+          "sol": {
+            "v": 32000,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "6 giorni = 6 divisioni."
+          ],
+          "svolto": [
+            "500 · 2⁶ = 500 · 64 = 32 000."
+          ]
+        },
+        {
+          "q": "Quante divisioni servono per superare 1 000 000 di cellule?",
+          "sol": {
+            "v": 11,
+            "tol": 0.1
+          },
+          "hint": [
+            "Serve 2ⁿ > 2000."
+          ],
+          "svolto": [
+            "2¹⁰ = 1024 non basta, 2¹¹ = 2048 sì: 11 divisioni (500 · 2048 = 1 024 000)."
+          ]
+        },
+        {
+          "q": "Quanti giorni servono?",
+          "sol": {
+            "v": 11,
+            "tol": 0.1
+          },
+          "hint": [
+            "Una divisione al giorno."
+          ],
+          "svolto": [
+            "11 giorni."
+          ]
+        }
+      ]
+    }
+  ]
+}

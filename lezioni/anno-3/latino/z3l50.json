@@ -1,0 +1,425 @@
+{
+  "id": "z3l50",
+  "titolo": "Lessico politico e giuridico",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Parole che usiamo ancora, con un significato un po' diverso: «repubblica», «impero», «autorità», «legge». A Roma dicevano altro, e tradurre alla lettera porta fuori strada.",
+    "goals": [
+      "Dare il significato di res publica, imperium, auctoritas, mos maiorum, lex, ius",
+      "Riconoscere le famiglie di parole",
+      "Collegare i termini ai testi letti",
+      "Evitare i falsi amici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Res publica</b> significa letteralmente «cosa pubblica», cioè «cosa del popolo»: <i>res</i> è «cosa», <i>publicus</i> viene da <i>populus</i>. Cicerone la definisce <i>res populi</i> (<i>De re publica</i> I,39): lo Stato è la cosa del popolo. La parola non indica soltanto una forma di governo senza re: indica lo <b>Stato</b> in generale, con i suoi cittadini, le sue leggi e i suoi magistrati. Il periodo storico detto «repubblica» va, secondo la tradizione, dal 509 al 27 a.C. Nella frase del soldato di Cesare, <i>rei publicae atque imperatori officium</i>, la <i>res publica</i> è lo Stato a cui si deve il proprio dovere.",
+      "spiegazioni_alternative": [
+        "Res publica = «cosa del popolo», cioè lo Stato.",
+        "Falso amico: «repubblica» è più stretto del latino."
+      ],
+      "esempio_svolto": [
+        "Dalla parola alla famiglia",
+        "res = cosa; publicus = del popolo, da populus.",
+        "res publica = la cosa pubblica, lo Stato.",
+        "Famiglia: populus, publicus, publicare."
+      ],
+      "prova": {
+        "domanda": "Che cosa indica «res publica» per Cicerone?",
+        "opzioni": [
+          "Il potere del Senato sul popolo",
+          "Un tipo di legge approvata dai consoli",
+          "Soltanto un governo senza re",
+          "Lo Stato inteso come cosa del popolo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La definizione ciceroniana è res populi: lo Stato è la cosa del popolo, non solo una forma di governo."
+      },
+      "perche": "In italiano «repubblica» è soprattutto una forma di Stato. La parola latina è più larga: è il bene comune, qualunque sia il governo."
+    },
+    {
+      "testo": "<b>Imperium</b> è il potere di comandare l'esercito e di amministrare la giustizia, affidato dal popolo ai magistrati maggiori (consoli, pretori). Viene da <i>imperare</i>, «comandare», da cui <i>imperator</i>, «comandante». Solo più tardi indica anche il territorio su cui Roma comanda: l'«impero». <b>Auctoritas</b> è invece il <b>prestigio</b>: il peso di un parere che si ascolta anche se non si è obbligati (dal verbo <i>augere</i>, «far crescere»). Augusto, nelle <i>Res gestae</i> (34), dice di aver superato tutti per <i>auctoritas</i>, senza avere più potere dei suoi colleghi.",
+      "spiegazioni_alternative": [
+        "Imperium = potere di comando; auctoritas = prestigio.",
+        "Imperator = chi ha l'imperium, il comandante."
+      ],
+      "esempio_svolto": [
+        "Distinguere potere e prestigio",
+        "Imperium: il diritto di comandare, dato da una carica.",
+        "Auctoritas: il prestigio personale, che non si ordina.",
+        "Esempio: un console ha imperium; un anziano rispettato ha auctoritas."
+      ],
+      "prova": {
+        "domanda": "Quale parola indica il prestigio che non dipende da una carica?",
+        "opzioni": [
+          "Mos maiorum",
+          "Potestas della legge",
+          "Auctoritas",
+          "Imperium"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Auctoritas è il peso morale di una persona; imperium è il potere conferito da una carica."
+      },
+      "perche": "Il potere si può avere senza avere autorevolezza, e viceversa. I Romani tenevano le due parole ben distinte."
+    },
+    {
+      "testo": "<b>Mos maiorum</b> è «il costume degli antenati» (<i>maiores</i>): le regole non scritte, tramandate dalle famiglie, a cui i Romani si sentivano vincolati. <b>Lex</b> è la <b>legge scritta</b>, proposta da un magistrato e votata dal popolo; ogni <i>lex</i> ha un nome, per esempio <i>lex Iulia</i>. <b>Ius</b> è il <b>diritto</b> in generale: l'insieme di ciò che è lecito e giusto, fatto di leggi, consuetudini e decisioni dei magistrati. Una <i>lex</i> è una singola legge; lo <i>ius</i> è l'ordinamento. Le parole di una stessa famiglia aiutano a ricordarle: da <i>ius</i> vengono <i>iustus</i>, <i>iustitia</i>, <i>iudex</i> (chi «dice il diritto»), <i>iudicium</i> e <i>iniuria</i> (ciò che è contro il diritto).",
+      "spiegazioni_alternative": [
+        "Lex = una legge; ius = il diritto.",
+        "Mos = costume; mores = i costumi, la morale."
+      ],
+      "esempio_svolto": [
+        "Tre parole, tre livelli",
+        "Mos maiorum: regola non scritta degli antenati.",
+        "Lex: legge scritta, votata dal popolo.",
+        "Ius: il diritto in generale."
+      ],
+      "prova": {
+        "domanda": "Quale parola indica una singola legge scritta, votata dal popolo?",
+        "opzioni": [
+          "Ius, perché indica la legge",
+          "Mos, perché indica la regola",
+          "Lex",
+          "Imperium, perché indica il comando"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Lex è la singola legge; ius è l'ordinamento nel suo complesso."
+      },
+      "perche": "Quando Cicerone grida «O mores!», si lamenta dei costumi, cioè del mos: il vecchio costume non regge più.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Falsi amici e testi letti.</b> Non tradurre un termine politico con la parola italiana più simile senza controllare. <i>Res publica</i> è più larga di «repubblica»; <i>imperium</i> è prima il comando, poi l'impero; <i>auctoritas</i> non è «autorità» nel senso di potere, ma prestigio; <i>lex</i> e <i>ius</i> non sono sinonimi. Ritrovali nei testi che hai letto: nel brano di Cesare il soldato giura <i>rei publicae atque imperatori</i>, quindi allo Stato e al comandante; nella Prima Catilinaria Cicerone dice <i>O mores!</i>, i costumi; in Sallustio compare la <i>discordia civilis</i>, che spezza la <i>res publica</i>.",
+      "spiegazioni_alternative": [
+        "Per ogni termine: significato a Roma e differenza con l'italiano.",
+        "Collega le parole ai testi già letti."
+      ],
+      "esempio_svolto": [
+        "Costruire una piccola scheda",
+        "Termine: imperium.",
+        "A Roma: potere di comando dei magistrati.",
+        "Oggi: «impero» indica un grande Stato; non è la stessa cosa."
+      ],
+      "prova": {
+        "domanda": "Quale coppia è corretta?",
+        "opzioni": [
+          "Auctoritas = potere di comando; imperium = prestigio",
+          "Auctoritas = legge scritta; imperium = diritto",
+          "Auctoritas = prestigio; imperium = potere di comando",
+          "Auctoritas = costume; imperium = giudice"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Le due parole non sono sinonimi: auctoritas è il prestigio, imperium il potere di comando."
+      },
+      "perche": "Un buon metodo: quando incontri un termine politico, scrivi la parola latina, il significato a Roma e la parola italiana che le somiglia. Poi confronta le differenze.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Res publica» significa letteralmente:",
+      "opzioni": [
+        "Governo senza re, cioè repubblica",
+        "Cosa del Senato, cioè aristocrazia",
+        "Legge scritta del popolo, cioè lex",
+        "Cosa pubblica, cioè cosa del popolo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cosa pubblica, cioè cosa del popolo",
+      "spiegazione": "Res = cosa; publica viene da populus. Cicerone: res populi."
+    },
+    {
+      "domanda": "Quale parola indica il prestigio che non è un potere?",
+      "opzioni": [
+        "Lex, dal nome di una legge",
+        "Ius, dal nome del diritto",
+        "Imperium, dal verbo imperare",
+        "Auctoritas, dal verbo augere"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Auctoritas, dal verbo augere",
+      "spiegazione": "Auctoritas è il peso morale; imperium è il potere conferito da una carica."
+    },
+    {
+      "domanda": "Che cosa indica all'origine «imperium»?",
+      "opzioni": [
+        "Il potere di comando dei magistrati",
+        "Il territorio governato da Roma",
+        "La legge votata in assemblea",
+        "Il prestigio dei senatori anziani"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il potere di comando dei magistrati",
+      "spiegazione": "Il significato di «impero» come territorio è più tardo."
+    },
+    {
+      "domanda": "Qual è la differenza tra «lex» e «ius»?",
+      "opzioni": [
+        "Lex è del Senato e ius è dei soli magistrati",
+        "Lex è una norma non scritta, ius è una norma scritta",
+        "Sono sinonimi perfetti in tutti i contesti",
+        "Lex è una singola legge, ius è il diritto in generale"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Lex è una singola legge, ius è il diritto in generale",
+      "spiegazione": "Una lex è una norma precisa e scritta; lo ius comprende tutto l'ordinamento."
+    },
+    {
+      "domanda": "Quale parola appartiene alla famiglia di «ius»?",
+      "opzioni": [
+        "Imperator: chi comanda",
+        "Lector: chi legge",
+        "Iudex: chi dice il diritto",
+        "Legatus: chi è inviato"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Iudex: chi dice il diritto",
+      "spiegazione": "Iudex viene da ius + dicere, «dire il diritto»."
+    },
+    {
+      "domanda": "Nella frase di Cesare «rei publicae atque imperatori officium», «imperatori» indica:",
+      "opzioni": [
+        "Il comandante, da imperare",
+        "Il senatore, da senex",
+        "L'imperatore, nel senso di Augusto",
+        "Il giudice, da ius"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il comandante, da imperare",
+      "spiegazione": "A quest'epoca imperator è il comandante: il titolo di imperatore romano è posteriore."
+    },
+    {
+      "domanda": "In che anno inizia la repubblica romana secondo la tradizione (a.C.)?",
+      "risposta_numerica": 509,
+      "tolleranza": 0,
+      "suggerimento": "Si fa risalire alla cacciata dei re.",
+      "spiegazione": "La tradizione fissa nel 509 a.C. la cacciata dell'ultimo re e l'inizio della repubblica."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l50-ap",
+      "type": "aperta",
+      "lez": "z3l50",
+      "liv": "medio",
+      "titolo": "Il significato di res publica",
+      "q": "Spiega con parole tue il significato di res publica a Roma e perché non coincide del tutto con «repubblica» in italiano.",
+      "parole": [
+        40,
+        100
+      ],
+      "modello": "Res publica significa letteralmente «cosa pubblica», cioè «cosa del popolo», come dice Cicerone con la formula res populi. Per i Romani indica lo Stato in generale, la comunità dei cittadini con le sue leggi e i suoi magistrati, e non soltanto una forma di governo senza re. Nel linguaggio storico la «repubblica» è anche il periodo tra il 509 e il 27 a.C. In italiano la parola «repubblica» è più ristretta.",
+      "concetti": [
+        {
+          "k": "lit",
+          "nome": "Letteralmente «cosa pubblica» o «cosa del popolo»",
+          "sin": [
+            "cosa pubblica",
+            "cosa del popolo",
+            "res populi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sta",
+          "nome": "Indica lo Stato, la comunità dei cittadini",
+          "sin": [
+            "stato",
+            "comunità",
+            "cittadini"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "non",
+          "nome": "Non è solo una forma di governo",
+          "sin": [
+            "non soltanto",
+            "non solo",
+            "forma di governo"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "per",
+          "nome": "Periodo storico tra 509 e 27 a.C.",
+          "sin": [
+            "509",
+            "27",
+            "periodo",
+            "età"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "lat",
+          "nome": "Termini latini citati",
+          "sin": [
+            "res publica",
+            "res populi",
+            "populus",
+            "magistrat*"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Che cosa significa alla lettera?",
+        "Indica solo una forma di governo?",
+        "Che cosa dice Cicerone?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: significato e differenza con l'italiano",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: parole latine",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio o citazione dal testo latino",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    },
+    {
+      "id": "esla3-z3l50-a",
+      "type": "completa",
+      "lez": "z3l50",
+      "liv": "base",
+      "titolo": "Lessico politico: i significati",
+      "q": "Completa con il significato.",
+      "righe": [
+        "<i>Res publica</i> significa letteralmente «{{r:cosa pubblica|cosa del popolo}}».",
+        "<i>Imperium</i> indica all'origine il {{r:potere di comando|potere di comandare|comando}} dei magistrati.",
+        "<i>Auctoritas</i> è il {{r:prestigio|peso morale|autorevolezza}} di chi viene ascoltato.",
+        "<i>Mos maiorum</i> è il costume degli {{r:antenati|avi|padri|antichi}}.",
+        "La <i>lex</i> è la {{r:legge scritta|legge}} votata dal popolo."
+      ],
+      "hint": [
+        "Ricorda: res = cosa, publicus = del popolo.",
+        "Imperium viene da imperare."
+      ],
+      "svolto": [
+        "res publica: cosa pubblica.",
+        "imperium: potere di comando.",
+        "auctoritas: prestigio.",
+        "mos maiorum: costume degli antenati.",
+        "lex: legge scritta."
+      ]
+    },
+    {
+      "id": "esla3-z3l50-b",
+      "type": "completa",
+      "lez": "z3l50",
+      "liv": "medio",
+      "titolo": "Lessico politico: scegli il termine",
+      "q": "Scegli il termine giusto per ogni frase.",
+      "righe": [
+        "Il prestigio che non dipende da una carica è {{s:*auctoritas|imperium|ordinamento}}.",
+        "Il diritto in generale si chiama {{s:lex|*ius|mos}}.",
+        "Chi comanda un esercito è un {{s:*imperator|legatus|iudex}}.",
+        "Chi «dice il diritto» è un {{s:*iudex|legatus|orator}}.",
+        "Le regole non scritte degli antenati sono il {{s:*mos maiorum|auctoritas|imperium}}."
+      ],
+      "hint": [
+        "Per ogni definizione chiediti: è un potere, un prestigio, una legge o un costume?"
+      ],
+      "svolto": [
+        "auctoritas: prestigio.",
+        "ius: diritto in generale.",
+        "imperator: comandante.",
+        "iudex: ius + dicere.",
+        "mos maiorum: costume degli antenati."
+      ]
+    },
+    {
+      "id": "esla3-z3l50-p",
+      "type": "problema",
+      "lez": "z3l50",
+      "liv": "verifica",
+      "titolo": "Termini politici in contesto",
+      "q": "Rispondi alle tre domande.",
+      "dati": [
+        "«Auctoritate omnibus praestiti» (Augusto, Res gestae 34, adattato)",
+        "«Meum rei publicae atque imperatori officium praestitero» (Cesare, BG IV,25)",
+        "«O tempora, o mores!» (Cicerone, Cat. I,2)"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Nella frase di Augusto «auctoritate» significa:",
+          "o": [
+            "per decisione della legge",
+            "per prestigio, non per potere",
+            "per potere di comando",
+            "per tradizione degli antenati"
+          ],
+          "a": 1,
+          "svolto": [
+            "Auctoritas è il prestigio; il potere formale si direbbe imperium o potestas."
+          ],
+          "hint": [
+            "Auctoritas non è potere."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Nella frase di Cesare «imperatori» indica:",
+          "o": [
+            "l'imperatore romano",
+            "il giudice del processo",
+            "il senatore più anziano",
+            "il comandante dell'esercito"
+          ],
+          "a": 3,
+          "svolto": [
+            "Imperator deriva da imperare: all'epoca di Cesare è il comandante, non ancora un titolo imperiale."
+          ],
+          "hint": [
+            "Da quale verbo viene imperator?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "In «o mores» la parola «mores» indica:",
+          "o": [
+            "le leggi scritte della città",
+            "le feste religiose",
+            "i costumi, il modo di vivere",
+            "i poteri dei magistrati"
+          ],
+          "a": 2,
+          "svolto": [
+            "Mores è il plurale di mos: i costumi, il comportamento sociale."
+          ],
+          "hint": [
+            "Mos maiorum, mores: stessa parola."
+          ]
+        }
+      ],
+      "min": 5
+    }
+  ]
+}

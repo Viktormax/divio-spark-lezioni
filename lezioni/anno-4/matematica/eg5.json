@@ -1,0 +1,138 @@
+{
+  "id": "eg5",
+  "titolo": "Equazioni omogenee",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "A volte seno e coseno compaiono mescolati, tutti con lo stesso grado: sin²x, sin x cos x, cos²x. Sono equazioni omogenee, e si sciolgono dividendo per cos²x: così resta solo la tangente.",
+    "goals": [
+      "Riconoscere un'equazione omogenea di secondo grado",
+      "Risolverla passando alla tangente",
+      "Rendere omogenea un'equazione con sin²x + cos²x = 1"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'equazione <b>omogenea di secondo grado</b> ha la forma <b>a sin²x + b sin x cos x + c cos²x = 0</b>: ogni termine ha grado 2 in seno e coseno. Se cos x = 0 non è soluzione, dividi tutto per <b>cos²x</b> e ottieni <b>a tan²x + b tan x + c = 0</b>.",
+      "spiegazioni_alternative": [
+        "Un'equazione omogenea ha tutti i termini dello stesso grado in sin e cos. Dividi per cos²x (dopo aver controllato che cos x = 0 non sia soluzione) e trasformi tutto in tan x. Diventa un'equazione di secondo grado in tan x."
+      ],
+      "esempio_svolto": [
+        "sin²x − 3 sin x cos x + 2 cos²x = 0",
+        "cos x = 0 darebbe sin²x = 1 ≠ 0: non è soluzione, quindi posso dividere.",
+        "Divido per cos²x: tan²x − 3 tan x + 2 = 0.",
+        "(tan x − 1)(tan x − 2) = 0, quindi tan x = 1 oppure tan x = 2.",
+        "<b>x = π/4 + kπ</b> oppure <b>x = arctan 2 + kπ</b>."
+      ],
+      "prova": {
+        "domanda": "Dividendo sin²x − sin x cos x = 0 per cos²x ottieni…",
+        "opzioni": [
+          "tan²x − tan x = 0",
+          "tan x − 1 = 0",
+          "sin x − cos x = 0",
+          "tan²x = 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ogni termine diventa una potenza di tan x."
+      },
+      "perche": "Dividere per cos²x trasforma ogni termine in una potenza di tan x. Prima di dividere controlla che cos x = 0 non sia soluzione: se lo fosse, perderesti quelle soluzioni."
+    },
+    {
+      "testo": "Se manca il termine noto, puoi anche <b>raccogliere</b>: <b>sin²x − sin x cos x = 0</b> diventa <b>sin x (sin x − cos x) = 0</b>. Così non perdi la soluzione sin x = 0, e non devi dividere.",
+      "spiegazioni_alternative": [
+        "Se non c'è il termine noto puoi raccogliere un fattore comune invece di dividere: dividendo per sin x o cos x rischi di perdere soluzioni. Raccogli, poi un prodotto uguale a zero significa che almeno un fattore è zero."
+      ],
+      "esempio_svolto": [
+        "sin x (sin x − cos x) = 0",
+        "sin x = 0: <b>x = kπ</b>.",
+        "sin x = cos x: tan x = 1, quindi <b>x = π/4 + kπ</b>."
+      ],
+      "prova": {
+        "domanda": "sin x (sin x − cos x) = 0: quante famiglie di soluzioni?",
+        "opzioni": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin x = 0 e tan x = 1."
+      },
+      "perche": "Il raccoglimento non perde mai soluzioni, la divisione sì, se non controlli. Quando puoi, raccogli."
+    },
+    {
+      "testo": "Un'equazione non omogenea si può <b>rendere omogenea</b> scrivendo il termine noto come <b>sin²x + cos²x</b>. Esempio: <b>sin²x + sin x cos x = 1</b> diventa sin²x + sin x cos x = sin²x + cos²x, cioè <b>sin x cos x = cos²x</b>.",
+      "spiegazioni_alternative": [
+        "Per rendere omogenea un'equazione con un numero noto, scrivi il numero come (sin²x + cos²x): vale 1. Così ogni termine ha grado 2 e puoi dividere per cos²x."
+      ],
+      "esempio_svolto": [
+        "sin²x + sin x cos x = 1",
+        "Scrivo 1 = sin²x + cos²x e semplifico sin²x: sin x cos x = cos²x.",
+        "Raccolgo: cos x (sin x − cos x) = 0.",
+        "cos x = 0: <b>x = π/2 + kπ</b>. sin x = cos x: <b>x = π/4 + kπ</b>."
+      ],
+      "prova": {
+        "domanda": "Per rendere omogenea un'equazione con termine noto 1, cosa scrivi al posto di 1?",
+        "opzioni": [
+          "sin²x + cos²x",
+          "sin x + cos x",
+          "tan²x",
+          "2 sin x cos x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È l'identità fondamentale."
+      },
+      "perche": "sin²x + cos²x vale sempre 1: moltiplicare per 1 (in questa forma) non cambia l'equazione ma fa comparire il grado giusto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale delle seguenti è omogenea di secondo grado in sin e cos?",
+      "opzioni": [
+        "sin²x + 2 sin x cos x − cos²x = 0",
+        "sin²x + sin x cos x + cos x = 0",
+        "sin²x + 2 sin x − cos²x = 0",
+        "sin x cos x + sin²x = 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sin²x + 2 sin x cos x − cos²x = 0",
+      "spiegazione": "Ogni termine ha grado 2."
+    },
+    {
+      "domanda": "tan x = 1 ha soluzioni…",
+      "opzioni": [
+        "π/4 + kπ",
+        "π/4 + 2kπ",
+        "π/2 + kπ",
+        "kπ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/4 + kπ",
+      "spiegazione": "Periodo π."
+    },
+    {
+      "domanda": "sin²x − sin x cos x = 0: x = kπ è soluzione?",
+      "opzioni": [
+        "Sì",
+        "No",
+        "Solo per k = 0",
+        "Solo se k è pari"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sì",
+      "spiegazione": "Con sin x = 0 entrambi i termini si annullano."
+    },
+    {
+      "domanda": "Prima di dividere per cos²x bisogna controllare che…",
+      "opzioni": [
+        "cos x = 0 non sia soluzione",
+        "sin x sia positivo",
+        "x sia in [0; π]",
+        "tan x sia 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "cos x = 0 non sia soluzione",
+      "spiegazione": "Altrimenti si perdono soluzioni."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "le2",
+  "titolo": "Equazioni fratte e letterali",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando l'incognita sta anche nel denominatore, serve più cautela: il valore trovato potrebbe far annullare un denominatore. E quando ci sono altre lettere, la soluzione dipende da loro.",
+    "goals": [
+      "Risolvere un'equazione fratta con le C.E.",
+      "Scartare soluzioni non accettabili",
+      "Risolvere un'equazione letterale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Equazione fratta</b>: scrivi le C.E., moltiplica tutto per il <b>mcm</b> dei denominatori (così non ci sono più frazioni), risolvi, e <b>controlla</b> che la soluzione rispetti le C.E.",
+      "spiegazioni_alternative": [
+        "Con denominatori, il primo passo è moltiplicare tutto per il mcm: le frazioni spariscono. Prima scrivi i valori che annullerebbero un denominatore (C.E.). Alla fine controlla che la soluzione non sia uno di quelli."
+      ],
+      "esempio_svolto": [
+        "2/(x − 1) = 3/(x + 1)",
+        "C.E.: x ≠ 1, x ≠ −1.",
+        "Moltiplico per (x − 1)(x + 1): 2(x + 1) = 3(x − 1).",
+        "2x + 2 = 3x − 3, quindi <b>x = 5</b>.",
+        "5 rispetta le C.E.: accettabile."
+      ],
+      "prova": {
+        "domanda": "Prima di risolvere 1/x = 3/(x + 2) scrivi le C.E.: quali?",
+        "opzioni": [
+          "x ≠ 0 e x ≠ −2",
+          "x ≠ 3",
+          "x ≠ 0",
+          "x ≠ 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Entrambi i denominatori non nulli."
+      },
+      "perche": "Moltiplicare per il mcm elimina i denominatori, ma è lecito solo per i valori che non lo annullano: per questo le C.E. vanno scritte per prime."
+    },
+    {
+      "testo": "Può uscire una soluzione che annulla un denominatore: è <b>non accettabile</b>. In quel caso l'equazione è impossibile (se è l'unica soluzione).",
+      "spiegazioni_alternative": [
+        "Se la soluzione trovata annulla un denominatore, non puoi usarla: è \"non accettabile\". Se non ce ne sono altre, l'equazione non ha soluzioni. Esempio: x/(x − 2) = 2/(x − 2) dà x = 2, vietata."
+      ],
+      "esempio_svolto": [
+        "x/(x − 2) = 2/(x − 2)",
+        "C.E.: x ≠ 2.",
+        "Moltiplico per x − 2: x = 2.",
+        "Ma x = 2 viola la C.E.: <b>equazione impossibile</b>."
+      ],
+      "prova": {
+        "domanda": "Se la soluzione trovata annulla un denominatore, è…",
+        "opzioni": [
+          "non accettabile",
+          "accettabile",
+          "doppia",
+          "indeterminata"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Viola le condizioni di esistenza."
+      },
+      "perche": "La soluzione trovata dopo la moltiplicazione è soluzione di un'altra equazione, che coincide con la prima solo fuori dalle C.E."
+    },
+    {
+      "testo": "<b>Equazione letterale</b>: ci sono altre lettere (parametri). Isoli x trattando le altre lettere come numeri, ma attenzione a dividere per un parametro: se può essere zero devi distinguere i casi. Di solito si tratta come formula inversa: da v = s/t ricavi s = vt o t = s/v.",
+      "spiegazioni_alternative": [
+        "In un'equazione letterale le altre lettere sono numeri non specificati. Isola x come al solito. Occhio a dividere per un parametro: se potrebbe essere zero devi discutere i casi. In fisica è come \"ricavare la formula inversa\": da v = s/t ottieni t = s/v."
+      ],
+      "esempio_svolto": [
+        "ax + b = c, ricava x",
+        "ax = c − b.",
+        "Se a ≠ 0: <b>x = (c − b)/a</b>.",
+        "Se a = 0: l'equazione diventa 0 = c − b: impossibile se c ≠ b, indeterminata se c = b."
+      ],
+      "prova": {
+        "domanda": "Da v = s/t ricava t.",
+        "opzioni": [
+          "t = s/v",
+          "t = v·s",
+          "t = v/s",
+          "t = s − v"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Moltiplico per t e divido per v."
+      },
+      "perche": "Le formule della fisica sono equazioni letterali. Saperle invertire è quello che permette di ricavare qualsiasi grandezza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "3/x = 6: x = ?",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "x = 3/6.",
+      "spiegazione": "0,5."
+    },
+    {
+      "domanda": "1/(x − 2) = 1: x = ?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "x − 2 = 1.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "x/(x − 1) = 1/(x − 1): la soluzione è…",
+      "opzioni": [
+        "impossibile, perché x = 1 è escluso",
+        "x = 1, che verifica l'uguaglianza",
+        "x = 0, che annulla il numeratore",
+        "ogni x diverso da 1, denominatori uguali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "impossibile, perché x = 1 è escluso",
+      "spiegazione": "Esce x = 1, che annulla il denominatore."
+    },
+    {
+      "domanda": "Da A = b·h/2 ricava h.",
+      "opzioni": [
+        "h = 2A/b",
+        "h = A/(2b)",
+        "h = Ab/2",
+        "h = 2b/A"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "h = 2A/b",
+      "spiegazione": "2A = bh."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-le2-a",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "le2",
+      "liv": "medio",
+      "titolo": "Equazione fratta",
+      "q": "Risolvi l’equazione, ricordando le condizioni di esistenza.",
+      "eq": "1/(x-2)=3/(x+2)",
+      "sol": [
+        "4"
+      ],
+      "hint": [
+        "Condizioni: x ≠ 2 e x ≠ −2. Poi moltiplica in croce."
+      ],
+      "svolto": [
+        {
+          "e": "x+2=3(x-2)",
+          "c": "moltiplico in croce (x ≠ ±2)"
+        },
+        {
+          "e": "x+2=3x-6",
+          "c": "distribuisco"
+        },
+        {
+          "e": "x=4",
+          "c": "8 = 2x; il valore 4 è accettabile"
+        }
+      ]
+    },
+    {
+      "id": "esm1-le2-b",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "le2",
+      "liv": "verifica",
+      "titolo": "Equazione fratta impossibile",
+      "q": "Risolvi l’equazione. Se non ha soluzioni scrivi «nessuna».",
+      "eq": "x/(x-1)=1/(x-1)",
+      "sol": [
+        "nessuna"
+      ],
+      "hint": [
+        "Condizione di esistenza: x ≠ 1. Dopo aver semplificato, controlla se la soluzione trovata è accettabile."
+      ],
+      "svolto": [
+        "Con x ≠ 1 si può moltiplicare per (x − 1) e si ottiene x = 1. Ma 1 non è accettabile perché annulla il denominatore. <b>L’equazione è impossibile.</b>"
+      ]
+    }
+  ]
+}

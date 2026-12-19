@@ -1,0 +1,125 @@
+{
+  "id": "nu1",
+  "titolo": "Numeri naturali e interi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Contare mele, misurare una temperatura sotto zero, calcolare un debito: servono numeri diversi. Qui metti ordine tra naturali e interi, i segni e le potenze, che userai in ogni espressione di matematica.",
+    "goals": [
+      "Distinguere N e Z e metterli in ordine sulla retta",
+      "Rispettare la priorità delle operazioni",
+      "Usare le proprietà delle potenze"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>numeri naturali</b> N = {0; 1; 2; 3; …} servono per contare. Gli <b>interi</b> Z aggiungono i negativi: …; −2; −1; 0; 1; 2; …. Sulla retta, un numero sta a sinistra di tutti quelli più grandi. Il <b>valore assoluto</b> |a| è la distanza di a da 0: |−5| = 5.",
+      "spiegazioni_alternative": [
+        "Pensa alla temperatura: −5° è più freddo di −2°."
+      ],
+      "prova": {
+        "domanda": "Quale numero è il più grande?",
+        "opzioni": [
+          "−2",
+          "−5",
+          "−10",
+          "−100"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tra i negativi è maggiore quello più vicino a zero."
+      },
+      "perche": "I negativi nascono quando \"togliere\" non basta più: 3 − 5 non è un naturale. Sulla retta, andare verso destra significa crescere. −5 è minore di −2 perché sta più a sinistra, anche se 5 &gt; 2."
+    },
+    {
+      "testo": "<b>Priorità delle operazioni</b>: prima le parentesi (dalle più interne), poi le potenze, poi moltiplicazioni e divisioni (da sinistra a destra), infine somme e sottrazioni. Segni: <b>meno per meno dà più</b>, meno per più dà meno.",
+      "spiegazioni_alternative": [
+        "Ricorda l'ordine come una scala: parentesi, potenze, moltiplicazioni/divisioni, somme/sottrazioni. A parità di livello vai da sinistra a destra. Esempio: 2 + 3·4 = 14 (non 20). Segni uguali danno +, segni diversi danno −."
+      ],
+      "esempio_svolto": [
+        "3 + 2 · (5 − 1)² − 8 ÷ 4",
+        "Parentesi: 5 − 1 = 4.",
+        "Potenza: 4² = 16.",
+        "Moltiplicazione e divisione: 2 · 16 = 32 e 8 ÷ 4 = 2.",
+        "Somme e sottrazioni: 3 + 32 − 2 = <b>33</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale 2 + 3 · 4?",
+        "opzioni": [
+          "14",
+          "20",
+          "24",
+          "9"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Prima la moltiplicazione: 12, poi + 2."
+      },
+      "perche": "Senza una regola comune la stessa espressione avrebbe risultati diversi. La convenzione fa sì che tutti la leggano allo stesso modo."
+    },
+    {
+      "testo": "<b>Potenze</b>: aⁿ è a moltiplicato n volte. Proprietà: <b>aᵐ · aⁿ = aᵐ⁺ⁿ</b>, <b>aᵐ ÷ aⁿ = aᵐ⁻ⁿ</b>, <b>(aᵐ)ⁿ = aᵐⁿ</b>, <b>(ab)ⁿ = aⁿbⁿ</b>. Inoltre <b>a⁰ = 1</b> (se a ≠ 0). Un numero negativo elevato a un esponente pari dà un risultato positivo.",
+      "spiegazioni_alternative": [
+        "Potenza = moltiplicazione ripetuta: 2⁴ = 2·2·2·2 = 16. Moltiplicando potenze con la stessa base sommi gli esponenti, dividendo li sottrai. Perché a⁰ = 1? Perché aⁿ ÷ aⁿ = a⁰, e un numero diviso se stesso fa 1."
+      ],
+      "esempio_svolto": [
+        "2³ · 2⁴ ÷ 2²",
+        "Moltiplicazione: 2³ · 2⁴ = 2⁷.",
+        "Divisione: 2⁷ ÷ 2² = 2⁵.",
+        "<b>2⁵ = 32</b>."
+      ],
+      "prova": {
+        "domanda": "(−3)² = ?",
+        "opzioni": [
+          "9",
+          "−9",
+          "6",
+          "−6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Esponente pari: il risultato è positivo."
+      },
+      "perche": "Moltiplicare 2³ · 2² è (2·2·2)(2·2) = 2⁵: si sommano gli esponenti. Dividere ne toglie. Con a⁰ = 1 la regola della divisione funziona anche quando m = n: aⁿ ÷ aⁿ = 1."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale 12 − 3 · (4 − 2)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "Prima la parentesi, poi il prodotto.",
+      "spiegazione": "12 − 3 · 2 = 6."
+    },
+    {
+      "domanda": "Quanto vale |−7| + |3|?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "I valori assoluti sono distanze.",
+      "spiegazione": "7 + 3 = 10."
+    },
+    {
+      "domanda": "3⁴ ÷ 3² = ?",
+      "opzioni": [
+        "9",
+        "3",
+        "27",
+        "81"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "9",
+      "spiegazione": "3⁴⁻² = 3² = 9."
+    },
+    {
+      "domanda": "(−2)³ = ?",
+      "risposta_numerica": -8,
+      "tolleranza": 0.01,
+      "suggerimento": "Esponente dispari: negativo.",
+      "spiegazione": "−2 · −2 · −2 = −8."
+    },
+    {
+      "domanda": "Quanto vale 5⁰ + 0⁵?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "5⁰ = 1, 0⁵ = 0.",
+      "spiegazione": "1 + 0 = 1."
+    }
+  ]
+}

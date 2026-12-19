@@ -1,0 +1,362 @@
+{
+  "id": "Z2ar06",
+  "titolo": "La cattedrale gotica: altezza, luce e archi rampanti",
+  "anno": 2,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Nel 1284 a Beauvais, in Francia, crolla una parte del coro della cattedrale: i costruttori avevano voluto la volta più alta d'Europa, circa 48 metri. Nel Gotico si costruisce sfidando le leggi della statica. Come si fa a costruire in pietra qualcosa di così alto e così pieno di luce?",
+    "goals": [
+      "Collocare nel tempo l'architettura gotica e il nome «gotico»",
+      "Confrontare Romanico e Gotico",
+      "Spiegare arco acuto, volta a crociera costolonata e arco rampante",
+      "Calcolare altezze e rapporti di alcune cattedrali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il Gotico nasce in Francia, a <b>Saint-Denis</b>, vicino a Parigi: il coro, costruito dall'abate <b>Suger</b> fra il <b>1140</b> e il <b>1144</b>, è considerato la prima opera gotica. Poi arrivano <b>Notre-Dame di Parigi</b> (1163), <b>Chartres</b> (dopo l'incendio del 1194), <b>Amiens</b> (1220). Il nome «gotico» è un insulto: lo usano nel Rinascimento gli studiosi italiani, come Vasari, per dire «maniera dei Goti», cioè barbarica. Oggi è solo il nome del periodo (circa 1140-1400, più tardi in alcuni Paesi).",
+      "spiegazioni_alternative": [
+        "Gotico: circa 1140-1400. Prima in Francia, poi in tutta Europa.",
+        "«Gotico» era un insulto rinascimentale."
+      ],
+      "esempio_svolto": [
+        "Anni dal primo coro a Milano",
+        "Dati: Saint-Denis 1140; Duomo di Milano 1386.",
+        "1386 − 1140 = 246.",
+        "Il Gotico italiano arriva circa 246 anni dopo."
+      ],
+      "prova": {
+        "domanda": "Dove nasce l'architettura gotica?",
+        "opzioni": [
+          "A Ravenna, vicino al mare",
+          "A Saint-Denis, presso Parigi",
+          "A Costantinopoli, nell'Impero",
+          "A Roma, vicino al Tevere"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il coro di Saint-Denis (1140-1144) è considerato la prima opera gotica."
+      },
+      "perche": "Il Gotico nasce dove si coniugano ricchezza delle città, potere dei vescovi e capacità tecnica. Le cattedrali sono anche segni di orgoglio cittadino.",
+      "interattivo": true
+    },
+    {
+      "testo": "Confronta Romanico e Gotico. Tre invenzioni cambiano tutto: l'<b>arco acuto</b> (a punta), la <b>volta a crociera costolonata</b> (con nervature di pietra) e l'<b>arco rampante</b> (un arco esterno che porta la spinta lontano). Con questi tre elementi i muri non devono più reggere da soli: possono essere alleggeriti e riempiti con grandi <b>vetrate</b>. La chiesa diventa alta, slanciata e piena di luce.",
+      "approfondimento": "Errore tipico: pensare che gli archi rampanti siano decorazioni. Sono strutture portanti: senza di loro le volte spingerebbero via i muri. Casi limite: molte chiese gotiche italiane usano invece tiranti di ferro o legno, e hanno muri più massicci.",
+      "spiegazioni_alternative": [
+        "Tutto sesto = semicerchio. Acuto = a punta.",
+        "Rampante = arco esterno che porta la spinta alla base."
+      ],
+      "prova": {
+        "domanda": "A che cosa serve l'arco rampante?",
+        "opzioni": [
+          "A decorare il portale centrale",
+          "A portare la spinta all'esterno",
+          "A sostenere le campane della torre",
+          "A illuminare la cripta sotto"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'arco rampante trasmette la spinta dalla volta al contrafforte esterno."
+      },
+      "perche": "L'arco acuto spinge meno di lato e più verso il basso; i costoloni concentrano il peso in pochi punti; gli archi rampanti portano la spinta fuori. Meno spinta sui muri = più finestre.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le cattedrali gotiche salgono sempre più. Altezze delle navate centrali (circa): <b>Notre-Dame</b> 33 m, <b>Chartres</b> 37 m, <b>Reims</b> 38 m, <b>Amiens</b> 42 m, <b>Beauvais</b> 48 m (il coro crolla nel 1284 e viene rifatto). A titolo di confronto, la cupola del Pantheon è alta circa 43 m. In ogni cantiere si voleva superare il precedente: un'<b>altezza</b> sempre più grande era un segno di prestigio.",
+      "spiegazioni_alternative": [
+        "Altezze circa: 33, 37, 38, 42, 48 m.",
+        "Notre-Dame → Beauvais: +15 m circa."
+      ],
+      "esempio_svolto": [
+        "Altezza e rapporti",
+        "Dati: Notre-Dame 33 m; Beauvais 48 m.",
+        "Differenza: 48 − 33 = 15 m.",
+        "Rapporto: 48 / 33 ≈ 1,45.",
+        "Beauvais è circa 1,45 volte più alta di Notre-Dame."
+      ],
+      "prova": {
+        "domanda": "Amiens è alta circa 42 m, Chartres 37 m. Quanti metri in più ha Amiens?",
+        "opzioni": [
+          "42 m",
+          "15 m",
+          "5 m",
+          "79 m"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "42 − 37 = 5 m."
+      },
+      "perche": "L'altezza era una gara fra città. Beauvais mostra il limite: oltre un certo punto la pietra non basta più, o servono rinforzi."
+    },
+    {
+      "testo": "Nel Gotico la <b>luce</b> è un tema centrale. Le <b>vetrate</b> sono vetro colorato in massa con ossidi metallici, tenuto insieme da strisce di piombo. I grandi <b>rosoni</b> sulle facciate sono vetrate circolari. La luce colorata entra e cambia durante il giorno. Per i teologi della tradizione di Suger la luce materiale ricorda la luce divina. Le vetrate raccontavano anche storie sacre ai fedeli che non sapevano leggere.",
+      "spiegazioni_alternative": [
+        "Vetrata = pittura di luce. Rosone = vetrata circolare."
+      ],
+      "prova": {
+        "domanda": "Come si ottengono i colori in una vetrata medievale?",
+        "opzioni": [
+          "Con tessere d'oro e di pietra",
+          "Con ossidi metallici nel vetro fuso",
+          "Con marmi colorati sottili",
+          "Dipingendo su tavole di legno"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il colore sta dentro il vetro, aggiunto in fusione."
+      },
+      "perche": "Una vetrata non si guarda solo: ci si sta dentro. La luce colorata cambia l'atmosfera e il tempo che passa.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una cattedrale è un <b>cantiere lunghissimo</b>. Si lavora per generazioni, con maestri muratori, scalpellini, vetrai, carpentieri. Nessuno vede la fine: il cantiere è un'impresa collettiva e un orgoglio della città. Il duomo di <b>Colonia</b> inizia nel 1248 e viene completato nel <b>1880</b>: oltre sei secoli. Notre-Dame di Parigi ha subìto nel 2019 un grave incendio e dopo il restauro è stata riaperta nel dicembre 2024.",
+      "spiegazioni_alternative": [
+        "Cantiere di 100-600 anni. Molte generazioni, un progetto."
+      ],
+      "esempio_svolto": [
+        "Durata del cantiere di Colonia",
+        "Dati: 1248 inizio; 1880 completamento.",
+        "1880 − 1248 = 632.",
+        "Il cantiere dura circa 632 anni."
+      ],
+      "prova": {
+        "domanda": "Quanto dura, circa, il cantiere del duomo di Colonia (1248-1880)?",
+        "opzioni": [
+          "132 anni",
+          "1.248 anni",
+          "632 anni",
+          "62 anni"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "1880 − 1248 = 632."
+      },
+      "perche": "Costruire una cattedrale era una scommessa sul futuro: sapere che i figli e i nipoti avrebbero finito il lavoro richiedeva una fiducia nella comunità."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dove nasce l'architettura gotica?",
+      "opzioni": [
+        "A Venezia, in laguna",
+        "A Saint-Denis, in Francia",
+        "A Siviglia, in Spagna",
+        "A Pisa, in Toscana"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "A Saint-Denis, in Francia",
+      "spiegazione": "A Saint-Denis, con l'abate Suger (1140-1144)."
+    },
+    {
+      "domanda": "Notre-Dame è alta circa 33 m e Beauvais circa 48 m. Quanti metri in più ha Beauvais?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "48 − 33.",
+      "spiegazione": "48 − 33 = 15 m."
+    },
+    {
+      "domanda": "Quale elemento è un'invenzione gotica?",
+      "opzioni": [
+        "L'arco rampante",
+        "L'arco a tutto sesto",
+        "La volta a botte",
+        "Il fregio dorico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'arco rampante",
+      "spiegazione": "L'arco rampante è tipico del Gotico."
+    },
+    {
+      "domanda": "Il duomo di Colonia inizia nel 1248 e termina nel 1880. Quanti anni di cantiere?",
+      "risposta_numerica": 632,
+      "tolleranza": 0.1,
+      "suggerimento": "1880 − 1248.",
+      "spiegazione": "1880 − 1248 = 632 anni."
+    },
+    {
+      "domanda": "Perché il Gotico ha grandi vetrate?",
+      "opzioni": [
+        "Perché il vetro costa pochissimo",
+        "Perché la luce era vietata",
+        "Per far entrare l'acqua piovana",
+        "Perché gli archi alleggeriscono i muri"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché gli archi alleggeriscono i muri",
+      "spiegazione": "Con le spinte portate fuori dai rampanti i muri possono essere aperti."
+    },
+    {
+      "domanda": "Perché «gotico» era in origine un insulto?",
+      "opzioni": [
+        "Perché era vietato dalla legge",
+        "Perché lo usavano i Goti stessi e i Franchi",
+        "Perché i Rinascimentali lo dicevano barbaro",
+        "Perché era brutto per tutti i monaci"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Perché i Rinascimentali lo dicevano barbaro",
+      "spiegazione": "I Rinascimentali, come Vasari, lo consideravano uno stile barbaro."
+    },
+    {
+      "domanda": "Se Chartres è alta 37 m e Amiens 42 m, qual è il rapporto Amiens/Chartres (due decimali)?",
+      "risposta_numerica": 1.14,
+      "tolleranza": 0.01,
+      "suggerimento": "42 / 37.",
+      "spiegazione": "42 / 37 ≈ 1,135, cioè circa 1,14."
+    },
+    {
+      "domanda": "Quale NON è un elemento gotico?",
+      "opzioni": [
+        "Rosone con vetrata colorata",
+        "Arco a tutto sesto, muri spessi",
+        "Pinnacolo sopra il contrafforte",
+        "Arco acuto con nervature"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Arco a tutto sesto, muri spessi",
+      "spiegazione": "Muri spessi e arco a tutto sesto sono romanici."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ar-06-a",
+      "type": "ordina",
+      "lez": "Z2ar06",
+      "liv": "base",
+      "titolo": "Le cattedrali più alte",
+      "q": "Ordina dalla navata più bassa alla più alta (altezze circa).",
+      "items": [
+        "Notre-Dame (circa 33 m)",
+        "Chartres (circa 37 m)",
+        "Reims (circa 38 m)",
+        "Amiens (circa 42 m)",
+        "Beauvais (circa 48 m)"
+      ],
+      "nota": "33, 37, 38, 42, 48 m."
+    },
+    {
+      "id": "esz2ar-06-c",
+      "type": "completa",
+      "lez": "Z2ar06",
+      "liv": "medio",
+      "titolo": "Romanico e Gotico",
+      "q": "Completa.",
+      "righe": [
+        "L’arco a punta è l’arco {{t:acuto}}.",
+        "L’arco esterno che porta la spinta al contrafforte è l’arco {{t:rampante}}.",
+        "Il Gotico nasce a {{t:Saint-Denis}} con l’abate Suger.",
+        "Le grandi vetrate sono possibili perché i muri sono {{s:*alleggeriti|più spessi|bassissimi}}.",
+        "Il nome «gotico» era in origine un {{s:*insulto|titolo|premio}}."
+      ]
+    },
+    {
+      "id": "esz2ar-06-p",
+      "type": "problema",
+      "lez": "Z2ar06",
+      "liv": "medio",
+      "titolo": "Altezze e rapporti",
+      "q": "Usa le altezze approssimate delle navate.",
+      "min": 6,
+      "dati": [
+        "Notre-Dame circa 33 m; Amiens circa 42 m; Beauvais circa 48 m"
+      ],
+      "parti": [
+        {
+          "q": "Differenza di altezza fra Beauvais e Notre-Dame (m).",
+          "sol": {
+            "v": 15,
+            "u": "m",
+            "tol": 0.1
+          },
+          "hint": [
+            "48 − 33."
+          ],
+          "svolto": [
+            "48 − 33 = 15 m."
+          ]
+        },
+        {
+          "q": "Rapporto Amiens / Notre-Dame (due decimali).",
+          "sol": {
+            "v": 1.27,
+            "tol": 0.01
+          },
+          "hint": [
+            "42 / 33."
+          ],
+          "svolto": [
+            "42 / 33 ≈ 1,27."
+          ]
+        },
+        {
+          "q": "Un edificio è più alto del 15 % rispetto a Notre-Dame. Quanto è alto (m, un decimale)?",
+          "sol": {
+            "v": 37.95,
+            "u": "m",
+            "tol": 0.1
+          },
+          "hint": [
+            "33 × 1,15."
+          ],
+          "svolto": [
+            "33 × 1,15 = 37,95 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ar-06-ap",
+      "type": "aperta",
+      "lez": "Z2ar06",
+      "liv": "medio",
+      "titolo": "Arco acuto e arco rampante",
+      "q": "Spiega come l’arco acuto e l’arco rampante permettono nel Gotico grandi vetrate e grande altezza.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa fa l’arco acuto?",
+        "Che cosa fa l’arco rampante?",
+        "Che cosa cambia nei muri?"
+      ],
+      "modello": "L’arco acuto spinge meno lateralmente e più verso il basso, e le volte a crociera con costoloni concentrano il peso in pochi punti. L’arco rampante porta la spinta della volta a un contrafforte esterno. Così i muri non devono più reggere tutto da soli: si possono alleggerire e riempire con grandi vetrate, e la chiesa può salire molto in alto.",
+      "concetti": [
+        {
+          "k": "acu",
+          "nome": "Arco acuto",
+          "sin": [
+            "arco acuto",
+            "a punta",
+            "ogivale"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ram",
+          "nome": "Arco rampante e contrafforte",
+          "sin": [
+            "rampante",
+            "contrafforte"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "spi",
+          "nome": "Spinta portata fuori",
+          "sin": [
+            "spinta",
+            "spinge"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ves",
+          "nome": "Muri alleggeriti e vetrate",
+          "sin": [
+            "vetrate",
+            "alleggerit",
+            "sottili"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

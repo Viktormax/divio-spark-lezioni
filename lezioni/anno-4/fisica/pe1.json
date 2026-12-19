@@ -1,0 +1,127 @@
+{
+  "id": "pe1",
+  "titolo": "Energia potenziale e potenziale elettrico",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una batteria da 9 V \"spinge\" le cariche con un'energia ben definita. Il potenziale è l'energia per unità di carica: stesso concetto della quota, ma elettrico.",
+    "goals": [
+      "Calcolare l'energia potenziale elettrica",
+      "Definire potenziale e differenza di potenziale",
+      "Usare ΔV e conservazione dell'energia",
+      "Collegare E e V"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La forza di Coulomb è <b>conservativa</b>: ha un'energia potenziale <b>U = k·q₁q₂/r</b> (zero all'infinito). Positiva per cariche concordi (servirebbe lavoro per avvicinarle), negativa per discordi. Il <b>potenziale</b> di una carica Q è <b>V = kQ/r</b> = U/q (volt, V = J/C). Una carica q in un punto a potenziale V ha U = qV.",
+      "spiegazioni_alternative": [
+        "V è scalare: si sommano i potenziali delle singole cariche, senza direzioni.",
+        "1 V = 1 J/C: ogni coulomb che attraversa 1 V guadagna 1 J."
+      ],
+      "esempio_svolto": [
+        "Q = 2 nC, r = 0,1 m",
+        "V = 9×10⁹·2×10⁻⁹/0,1 = <b>180 V</b>",
+        "U di una carica di 1 nC lì: 1,8×10⁻⁷ J."
+      ],
+      "prova": {
+        "domanda": "Il potenziale di una carica puntiforme va come…",
+        "opzioni": [
+          "1/r",
+          "1/r²",
+          "r",
+          "costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "V = kQ/r."
+      },
+      "perche": "Come in gravitazione: il lavoro fatto dal campo non dipende dal cammino, quindi si può definire un'energia legata alla posizione. Il potenziale è una grandezza scalare: si somma facilmente (senza vettori)."
+    },
+    {
+      "testo": "<b>Differenza di potenziale (ddp)</b>: il lavoro del campo per spostare q da A a B è <b>W = q·(V_A − V_B)</b>. Una carica positiva \"cade\" spontaneamente verso potenziali minori. Una carica accelerata da una ddp ΔV guadagna <b>½mv² = qΔV</b>. <b>Elettronvolt</b>: 1 eV = 1,6×10⁻¹⁹ J = energia di un elettrone accelerato da 1 V.",
+      "spiegazioni_alternative": [
+        "Cariche positive vanno verso V basso; cariche negative verso V alto."
+      ],
+      "esempio_svolto": [
+        "Elettrone accelerato da 500 V, partendo fermo",
+        "v = √(2·1,6×10⁻¹⁹·500/9,1×10⁻³¹) ≈ <b>1,3×10⁷ m/s</b> (circa 4% di c)"
+      ],
+      "prova": {
+        "domanda": "Un protone accelerato da 1000 V acquista energia…",
+        "opzioni": [
+          "1000 eV",
+          "1 eV",
+          "1 J",
+          "0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "qΔV = 1000 eV."
+      },
+      "perche": "È conservazione dell'energia: energia elettrica che diventa cinetica. Così funzionano acceleratori, tubi catodici e raggi X."
+    },
+    {
+      "testo": "<b>Legame tra E e V</b>: in un campo uniforme, <b>ΔV = E·d</b> (E in V/m). Il campo punta verso i potenziali decrescenti e le <b>superfici equipotenziali</b> sono ⟂ alle linee di campo. In generale E è il \"gradiente\" (pendenza) di V: dove V varia rapidamente il campo è intenso. Come in una cartina topografica: curve di livello fitte = pendenza forte.",
+      "spiegazioni_alternative": [
+        "Equipotenziali = curve di livello della \"montagna elettrica\". Il campo è la direzione di massima discesa."
+      ],
+      "esempio_svolto": [
+        "Piani con d = 2 cm e ΔV = 300 V",
+        "E = 300/0,02 = <b>15 000 V/m</b>"
+      ],
+      "prova": {
+        "domanda": "Lungo una superficie equipotenziale il lavoro del campo è…",
+        "opzioni": [
+          "nullo",
+          "massimo",
+          "negativo",
+          "infinito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔV = 0."
+      },
+      "perche": "Il lavoro per muovere una carica lungo una equipotenziale è zero (ΔV=0): la forza deve essere ⟂ allo spostamento, quindi E ⟂ equipotenziale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Q = 5 nC, r = 0,3 m: V (V)",
+      "risposta_numerica": 150,
+      "tolleranza": 1,
+      "suggerimento": "kQ/r.",
+      "spiegazione": "150 V."
+    },
+    {
+      "domanda": "Carica 2 µC attraversa ΔV = 12 V: lavoro (µJ)",
+      "risposta_numerica": 24,
+      "tolleranza": 0.2,
+      "suggerimento": "qΔV.",
+      "spiegazione": "24 µJ."
+    },
+    {
+      "domanda": "Elettrone accelerato da 200 V: energia in eV",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "qΔV in eV.",
+      "spiegazione": "200 eV."
+    },
+    {
+      "domanda": "E = 400 V/m, d = 5 cm: ΔV",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "E·d.",
+      "spiegazione": "20 V."
+    },
+    {
+      "domanda": "Le equipotenziali sono…",
+      "opzioni": [
+        "perpendicolari alle linee di campo",
+        "parallele alle linee di campo",
+        "orientate in modo casuale",
+        "coincidenti con le linee di campo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "perpendicolari alle linee di campo",
+      "spiegazione": "Lavoro nullo."
+    }
+  ]
+}

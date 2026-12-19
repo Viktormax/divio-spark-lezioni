@@ -1,0 +1,145 @@
+{
+  "id": "mx2",
+  "titolo": "Esperimenti, variabili e dati",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Per sapere se un fertilizzante funziona non basta dargliene a una pianta e vedere se cresce: potrebbe crescere comunque. Un buon esperimento cambia una sola cosa alla volta.",
+    "goals": [
+      "Distinguere variabile indipendente, dipendente e controllate",
+      "Spiegare il ruolo del gruppo di controllo",
+      "Leggere tabelle e grafici",
+      "Distinguere errore casuale e sistematico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un esperimento si cambia di proposito <b>una sola grandezza</b>, la <b>variabile indipendente</b>, e si misura l'effetto su un'altra, la <b>variabile dipendente</b>. Tutte le altre grandezze che potrebbero influire (temperatura, acqua, terreno, tempo) devono restare uguali: sono le <b>variabili controllate</b>. Si usa anche un <b>gruppo di controllo</b>, trattato come gli altri ma senza il fattore in esame, per avere un termine di confronto. Nelle sperimentazioni sull'uomo i farmaci si confrontano con un <b>placebo</b> e, spesso, in <b>doppio cieco</b>: né il paziente né il medico sanno chi riceve cosa.",
+      "spiegazioni_alternative": [
+        "Indipendente = quello che cambio io. Dipendente = quello che misuro. Controllate = quelle che tengo ferme."
+      ],
+      "esempio_svolto": [
+        "Fertilizzante e altezza",
+        "Indipendente: quantità di fertilizzante (0 g, 5 g, 10 g).",
+        "Dipendente: altezza dopo 30 giorni.",
+        "Controllate: tipo di pianta, vaso, acqua, luce, temperatura. Controllo: le piante con 0 g."
+      ],
+      "prova": {
+        "domanda": "La grandezza che lo sperimentatore modifica di proposito è la variabile…",
+        "opzioni": [
+          "indipendente",
+          "dipendente",
+          "controllata",
+          "casuale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si sceglie e si varia deliberatamente."
+      },
+      "perche": "Se cambiassi due cose insieme (più luce e più acqua), non potresti sapere quale ha prodotto l'effetto. Il gruppo di controllo mostra cosa succederebbe comunque."
+    },
+    {
+      "testo": "I risultati si raccolgono in <b>tabelle</b> e si rappresentano con <b>grafici</b>. Nel piano cartesiano la variabile indipendente va sull'asse <b>x</b>, la dipendente sull'asse <b>y</b>. Se i punti stanno su una retta per l'origine, le due grandezze sono <b>direttamente proporzionali</b> (y = k·x). Gli assi devono avere titolo, <b>unità di misura</b> e una scala regolare. Per ridurre l'effetto delle oscillazioni casuali si ripete la misura più volte e si calcola la <b>media</b>: somma dei valori divisa per il loro numero.",
+      "spiegazioni_alternative": [
+        "Media = somma ÷ quanti sono.",
+        "Senza unità di misura un numero non dice nulla: 5 cosa? 5 cm, 5 kg?"
+      ],
+      "esempio_svolto": [
+        "Media di 4 misure",
+        "Altezza di una pianta (cm): 12,1 ; 12,3 ; 11,9 ; 12,5.",
+        "Somma = 48,8 cm; media = 48,8 / 4 = <b>12,2 cm</b>."
+      ],
+      "prova": {
+        "domanda": "Sull'asse orizzontale (x) si pone di solito la variabile…",
+        "opzioni": [
+          "indipendente",
+          "dipendente",
+          "controllata",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Quella che si fa variare."
+      },
+      "perche": "Un grafico mostra a colpo d'occhio un andamento che in una tabella resta nascosto. Ripetere e mediare riduce il peso di una singola misura sfortunata."
+    },
+    {
+      "testo": "Ogni misura ha un'<b>incertezza</b>. Gli <b>errori casuali</b> fanno oscillare le misure in modo imprevedibile, ora sopra ora sotto il valore vero (un cronometro avviato con ritardi diversi): si riducono ripetendo le misure e facendo la media. Gli <b>errori sistematici</b> spostano tutte le misure dalla stessa parte (una bilancia non azzerata che segna sempre 3 g in più): non si eliminano con la media, vanno scoperti e corretti, per esempio tarando lo strumento. La <b>sensibilità</b> è la più piccola variazione che lo strumento rileva: un righello millimetrato non permette di leggere i decimi di millimetro.",
+      "spiegazioni_alternative": [
+        "Casuale = a caso, si compensa. Sistematico = sempre nella stessa direzione, non si compensa."
+      ],
+      "esempio_svolto": [
+        "Bilancia starata",
+        "Una bilancia segna 3 g con il piatto vuoto. Pesi un oggetto e leggi 53 g.",
+        "Errore sistematico di +3 g: la massa corretta è 53 − 3 = <b>50 g</b>."
+      ],
+      "prova": {
+        "domanda": "Una bilancia che segna sempre 3 g in più produce un errore…",
+        "opzioni": [
+          "sistematico",
+          "casuale",
+          "di sensibilità",
+          "di calcolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sposta tutte le misure nella stessa direzione."
+      },
+      "perche": "La media allontana i guai casuali, ma se lo strumento sbaglia sempre allo stesso modo, anche mille misure sono tutte sbagliate allo stesso modo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In un esperimento sulla luce e la crescita delle piante, la quantità di acqua data a tutte le piante è…",
+      "opzioni": [
+        "una variabile controllata",
+        "la variabile indipendente",
+        "la variabile dipendente",
+        "il risultato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una variabile controllata",
+      "spiegazione": "Deve restare uguale per tutti."
+    },
+    {
+      "domanda": "A che cosa serve il gruppo di controllo?",
+      "opzioni": [
+        "A confrontare con ciò che accade senza il fattore in esame",
+        "A ripetere l'esperimento senza misurare",
+        "A scegliere l'ipotesi",
+        "A ridurre l'errore dello strumento"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "A confrontare con ciò che accade senza il fattore in esame",
+      "spiegazione": "È il termine di confronto."
+    },
+    {
+      "domanda": "Le grandezze x e y stanno su una retta passante per l'origine. Sono…",
+      "opzioni": [
+        "direttamente proporzionali",
+        "inversamente proporzionali",
+        "indipendenti",
+        "non confrontabili"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "direttamente proporzionali",
+      "spiegazione": "y = k·x."
+    },
+    {
+      "domanda": "Quale errore si riduce facendo la media di molte misure?",
+      "opzioni": [
+        "L'errore casuale",
+        "L'errore sistematico",
+        "Entrambi allo stesso modo",
+        "Nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'errore casuale",
+      "spiegazione": "Gli sbalzi casuali si compensano, quelli sistematici no."
+    },
+    {
+      "domanda": "Misuri la lunghezza di un foglio quattro volte: 29,6 ; 29,8 ; 29,7 ; 29,7 cm. Qual è la media in cm?",
+      "risposta_numerica": 29.7,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma i quattro valori e dividi per 4.",
+      "spiegazione": "118,8 / 4 = 29,7 cm."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "mw2",
+  "titolo": "Le equazioni di Maxwell",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Quattro equazioni descrivono tutto l'elettromagnetismo classico: dalla calamita al Wi-Fi. Sono la sintesi più bella della fisica dell'Ottocento.",
+    "goals": [
+      "Enunciare le quattro equazioni",
+      "Riconoscere cosa dice ciascuna",
+      "Collegarle alle leggi note",
+      "Capire le onde nel vuoto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le equazioni di Maxwell (forma integrale):\n1. <b>Gauss per E</b>: Φ(E) = Q/ε₀ (le cariche sono sorgenti di E).\n2. <b>Gauss per B</b>: Φ(B) = 0 (non esistono monopoli).\n3. <b>Faraday-Neumann</b>: ∮E·dl = −ΔΦ(B)/Δt (B variabile → E).\n4. <b>Ampère-Maxwell</b>: ∮B·dl = μ₀(i + ε₀ΔΦ(E)/Δt) (correnti e E variabile → B).\nInsieme alla forza di Lorentz F = q(E + v×B) descrivono tutta l'elettromagnetismo classico.",
+      "spiegazioni_alternative": [
+        "Gauss: da dove nascono i campi (cariche e non-cariche).",
+        "Faraday e Ampère: come ruotano e si generano a vicenda."
+      ],
+      "esempio_svolto": [
+        "Riconosci: la legge di Coulomb deriva da (1); il solenoide da (4); il generatore da (3)."
+      ],
+      "prova": {
+        "domanda": "Quale equazione dice che i monopoli non esistono?",
+        "opzioni": [
+          "Gauss per B",
+          "Gauss per E",
+          "Faraday",
+          "Ampère"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Φ(B)=0."
+      },
+      "perche": "Due equazioni descrivono il flusso (sorgenti), due la circuitazione (rotori). Sono simmetriche tranne che per la mancanza di cariche magnetiche. In assenza di cariche e correnti diventano perfettamente simmetriche tra E e B: da qui l'onda."
+    },
+    {
+      "testo": "<b>Onde nel vuoto</b>: senza cariche né correnti le equazioni portano a un'equazione d'onda per E e B: <b>c = 1/√(ε₀μ₀)</b>. Le onde sono <b>trasversali</b>: E e B oscillano ⟂ tra loro e ⟂ alla direzione di propagazione, <b>in fase</b>, con <b>E = c·B</b> in ogni punto. Non serve alcun mezzo (niente \"etere\"): il campo stesso è il mezzo.",
+      "spiegazioni_alternative": [
+        "E, B e direzione di propagazione formano una terna ortogonale."
+      ],
+      "esempio_svolto": [
+        "E₀ = 300 V/m nell'onda",
+        "B₀ = E₀/c = 300/3×10⁸ = <b>10⁻⁶ T</b> = 1 µT"
+      ],
+      "prova": {
+        "domanda": "In un'onda e.m. E e B sono…",
+        "opzioni": [
+          "⟂ tra loro e alla propagazione",
+          "paralleli",
+          "in opposizione di fase",
+          "longitudinali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Onda trasversale."
+      },
+      "perche": "E cambia → genera B; B cambia → genera E: la perturbazione si autoalimenta e si propaga. Il legame E = cB viene dalle equazioni di Faraday e Ampère-Maxwell."
+    },
+    {
+      "testo": "<b>Il contesto storico</b>: nel Ottocento si pensava che le onde avessero bisogno di un mezzo, l'<b>etere</b>. L'esperimento di Michelson-Morley (1887) non trovò il \"vento d'etere\". Le equazioni di Maxwell sono <b>invarianti</b> per le trasformazioni di Lorentz ma non per quelle di Galileo: questo conflitto con la meccanica newtoniana porta alla relatività di Einstein (1905). Un'unica teoria dei campi, quindi, apre la strada a due rivoluzioni: relatività e quanti.",
+      "spiegazioni_alternative": [
+        "Galileo: le velocità si sommano. Maxwell: c è sempre la stessa. Uno dei due va cambiato: Einstein cambia la meccanica."
+      ],
+      "esempio_svolto": [
+        "Galileo prevederebbe luce a c + v per un osservatore che corre verso la sorgente: mai osservato."
+      ],
+      "prova": {
+        "domanda": "L'esperimento di Michelson-Morley cercava…",
+        "opzioni": [
+          "il vento d'etere",
+          "il neutrone",
+          "l'elettrone",
+          "i quark"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non lo trovò."
+      },
+      "perche": "Se c fosse la velocità rispetto all'etere, osservatori in moto vedrebbero velocità diverse. Michelson-Morley mostrò che c è la stessa in ogni direzione: serviva una nuova idea di spazio e tempo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "E₀ = 600 V/m: B₀ (µT)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "E/c.",
+      "spiegazione": "2 µT."
+    },
+    {
+      "domanda": "Le equazioni di Maxwell predicono onde che viaggiano a…",
+      "opzioni": [
+        "c",
+        "il suono",
+        "dipende dalla sorgente",
+        "c/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "c",
+      "spiegazione": "1/√ε₀μ₀."
+    },
+    {
+      "domanda": "Per Gauss per E, un flusso di 2000 N·m²/C racchiude Q (nC)",
+      "risposta_numerica": 17.7,
+      "tolleranza": 0.2,
+      "suggerimento": "ε₀Φ.",
+      "spiegazione": "17,7 nC."
+    },
+    {
+      "domanda": "Le onde e.m. hanno bisogno di un mezzo?",
+      "opzioni": [
+        "No",
+        "Sì, l'etere",
+        "Sì, l'aria",
+        "Solo in acqua"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "Si propagano nel vuoto."
+    },
+    {
+      "domanda": "Fra E e B in un'onda c'è fase…",
+      "opzioni": [
+        "uguale",
+        "opposta",
+        "90°",
+        "casuale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uguale",
+      "spiegazione": "In fase."
+    }
+  ]
+}

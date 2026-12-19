@@ -1,0 +1,128 @@
+{
+  "id": "qm1",
+  "titolo": "Quantità di moto e impulso",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un moscerino e un camion possono avere la stessa energia? Forse. Ma non la stessa \"difficoltà ad essere fermati\". Quella si chiama quantità di moto.",
+    "goals": [
+      "Definire p = m·v",
+      "Riscrivere il secondo principio con p",
+      "Definire l'impulso",
+      "Spiegare perché ammortizzare riduce la forza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>quantità di moto</b> è il <b>vettore</b> <b>p = m·v</b> (kg·m/s), con la direzione e il verso della velocità. Cattura \"quanta massa\" e \"quanto veloce\". Il secondo principio nella forma generale: <b>F = Δp/Δt</b> (la risultante è la rapidità con cui cambia p). Se la massa è costante si ritrova F = m·a.",
+      "spiegazioni_alternative": [
+        "p è un vettore: due corpi uguali che si muovono in versi opposti hanno quantità di moto opposte, e la somma è zero."
+      ],
+      "esempio_svolto": [
+        "Auto da 1000 kg a 20 m/s e camion da 10 000 kg a 2 m/s",
+        "Stessa p = <b>20 000 kg·m/s</b>",
+        "Stessa difficoltà di arresto nel tempo, anche se le energie sono diverse (200 kJ e 20 kJ)."
+      ],
+      "prova": {
+        "domanda": "La quantità di moto è una grandezza…",
+        "opzioni": [
+          "vettoriale",
+          "scalare",
+          "adimensionale",
+          "di energia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p = m·v."
+      },
+      "perche": "Newton scrisse il secondo principio proprio così. La forma Δp/Δt vale anche se la massa cambia (razzo che brucia carburante). Per un corpo che si ferma, p cala da m·v a 0: più breve è il tempo, più grande è la forza."
+    },
+    {
+      "testo": "<b>Impulso</b>: <b>J = F·Δt</b> (N·s). Il <b>teorema dell'impulso</b>: l'impulso della risultante è uguale alla variazione di quantità di moto, <b>J = Δp</b>. Per una forza variabile conta l'area sotto il grafico F–t. A parità di Δp (cioè di variazione di velocità), se allunghi Δt la forza media <b>diminuisce</b>.",
+      "spiegazioni_alternative": [
+        "Per dare lo stesso Δp si può usare una forza grande per poco tempo o una piccola per tanto tempo."
+      ],
+      "esempio_svolto": [
+        "Calcio a un pallone da 0,4 kg, parte a 20 m/s; contatto 0,01 s",
+        "Δp = 0,4·20 = 8 kg·m/s",
+        "F media = 8/0,01 = <b>800 N</b>"
+      ],
+      "prova": {
+        "domanda": "L'impulso è uguale alla variazione di…",
+        "opzioni": [
+          "quantità di moto",
+          "energia",
+          "massa",
+          "velocità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "J = Δp."
+      },
+      "perche": "È la stessa legge del moto, scritta in modo utile quando la forza è breve e intensa (un urto). Non serve conoscere come F varia nel tempo: basta l'area."
+    },
+    {
+      "testo": "<b>Perché si ammortizza?</b> Airbag, caschi, tappeti di atterraggio, ginocchia che si piegano: tutti allungano il tempo dell'urto Δt. Poiché Δp è fissato dall'urto (da v a 0), F = Δp/Δt si riduce. Cadere su un materasso invece che sul cemento non cambia la quantità di moto da annullare, ma il tempo sì: 0,5 s contro 0,01 s fanno una differenza di 50 volte nella forza.",
+      "spiegazioni_alternative": [
+        "Quando prendi una palla al volo, \"cedi\" con le mani: aumenti Δt e senti meno male."
+      ],
+      "esempio_svolto": [
+        "Persona di 70 kg che a 5 m/s si ferma: Δp = 350 kg·m/s",
+        "Contro un muro (Δt = 0,02 s): F = <b>17 500 N</b>",
+        "Con airbag (Δt = 0,15 s): F ≈ <b>2300 N</b>"
+      ],
+      "prova": {
+        "domanda": "L'airbag riduce la forza perché…",
+        "opzioni": [
+          "allunga il tempo di arresto",
+          "riduce la massa",
+          "riduce Δp",
+          "riduce l'energia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "F = Δp/Δt."
+      },
+      "perche": "Stesso impulso, forza media inversamente proporzionale al tempo. L'airbag non \"attutisce l'energia\": ripartisce l'impulso su un tempo maggiore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "m = 3 kg, v = 4 m/s: p (kg·m/s)",
+      "risposta_numerica": 12,
+      "tolleranza": 0.1,
+      "suggerimento": "m·v.",
+      "spiegazione": "12."
+    },
+    {
+      "domanda": "Δp = 20 kg·m/s in Δt = 0,5 s: F (N)",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "Δp/Δt.",
+      "spiegazione": "40."
+    },
+    {
+      "domanda": "F = 50 N per 3 s: impulso (N·s)",
+      "risposta_numerica": 150,
+      "tolleranza": 1,
+      "suggerimento": "F·Δt.",
+      "spiegazione": "150."
+    },
+    {
+      "domanda": "Una palla da 0,5 kg arriva a 10 m/s e rimbalza a 10 m/s: |Δp| (kg·m/s)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "Inversione: 0,5·(10−(−10)).",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "Se Δt raddoppia a parità di Δp, la forza media…",
+      "opzioni": [
+        "si dimezza",
+        "raddoppia",
+        "resta uguale",
+        "quadruplica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si dimezza",
+      "spiegazione": "F = Δp/Δt."
+    }
+  ]
+}

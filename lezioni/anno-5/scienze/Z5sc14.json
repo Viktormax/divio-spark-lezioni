@@ -1,0 +1,403 @@
+{
+  "id": "Z5sc14",
+  "titolo": "Fotosintesi: reazioni alla luce, ciclo di Calvin, C4 e CAM",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Il carbone, il petrolio e il gas che bruciamo sono fotosintesi antica. Ogni anno le piante e le alghe fissano più di dieci volte il carbonio che emettiamo con i combustibili fossili. Come fa una foglia a trasformare luce, acqua e aria in zucchero, e perché mais e cactus lo fanno in modo diverso dal grano?",
+    "goals": [
+      "Descrivere reazioni alla luce e ciclo di Calvin con i loro prodotti",
+      "Calcolare ATP, NADPH e fotoni necessari per una molecola di glucosio",
+      "Spiegare rubisco, fotorespirazione, C4 e CAM",
+      "Collegare fotosintesi, ciclo del carbonio e clima"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b> (1° e 2° anno): le piante producono zuccheri con la luce. Equazione globale: <b>6 CO₂ + 6 H₂O + luce → C₆H₁₂O₆ + 6 O₂</b>, con ΔG°' = <b>+2870 kJ/mol</b>: l'esatto opposto della respirazione. L'ossigeno che si libera <b>viene dall'acqua</b>, non dalla CO₂ (Ruben e Kamen, 1941, con l'isotopo ¹⁸O). Avviene nei <b>cloroplasti</b>: i <b>tilacoidi</b> (impilati in <i>grana</i>) contengono clorofilla e proteine delle reazioni alla luce; lo <b>stroma</b> ospita il ciclo di Calvin. La <b>clorofilla a</b> assorbe soprattutto il blu-violetto (circa 430 nm) e il rosso (circa 680 nm), e riflette il verde: per questo le foglie sono verdi. Un fotone rosso a 680 nm porta 176 kJ per mole di fotoni (E = hc/λ · N<sub>A</sub>), uno blu a 450 nm porta 266 kJ.",
+      "spiegazioni_alternative": [
+        "Luce + CO₂ + H₂O → glucosio + O₂. Ossigeno dall'acqua.",
+        "E (fotone 680 nm) = 176 kJ/mol; E (450 nm) = 266 kJ/mol."
+      ],
+      "esempio_svolto": [
+        "λ = 680 nm: E = 6,626·10⁻³⁴ · 3,00·10⁸/680·10⁻⁹ · 6,022·10²³ = 176 kJ/mol.",
+        "Ruben e Kamen: H₂¹⁸O → O₂ con ¹⁸O; CO₂ marcata → O₂ normale."
+      ],
+      "prova": {
+        "domanda": "Da quale molecola proviene l'ossigeno prodotto dalla fotosintesi?",
+        "opzioni": [
+          "dall'anidride carbonica",
+          "dal glucosio",
+          "dall'azoto atmosferico",
+          "dall'acqua"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Si dimostra con l'isotopo ¹⁸O."
+      },
+      "perche": "Il verde delle foglie dice che la clorofilla riflette il verde: l'energia più utile per la fotosintesi è nel rosso e nel blu. Le alghe rosse in mare profondo usano altri pigmenti, perché la luce rossa non arriva in profondità.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Reazioni alla luce</b> (membrana dei tilacoidi). Due fotosistemi in serie: il <b>fotosistema II</b> (P680) assorbe luce, eccita un elettrone e, per rimpiazzarlo, scinde l'acqua: <b>2 H₂O → O₂ + 4 H⁺ + 4 e⁻</b>. Gli elettroni scendono lungo una catena di trasporto (plastochinone, citocromo b₆f, plastocianina), pompando protoni nel lume del tilacoide; il <b>fotosistema I</b> (P700) li eccita di nuovo (seconda luce) e li porta a <b>NADP⁺</b>, che diventa <b>NADPH</b>. Il percorso a forma di Z si chiama <b>schema a Z</b>. Il gradiente di protoni fa funzionare un'<b>ATP sintasi</b> (fotofosforilazione): chemiosmosi come nei mitocondri, ma con il verso invertito. Bilancio minimo per <b>1 O₂</b>: 4 elettroni, quindi <b>8 fotoni</b> (2 per elettrone), 2 NADPH e circa 3 ATP. Esiste anche un <b>flusso ciclico</b> intorno al fotosistema I, che produce solo ATP.",
+      "spiegazioni_alternative": [
+        "PSII: scinde H₂O, O₂. PSI: produce NADPH. Chemiosmosi: ATP.",
+        "4 e⁻ per O₂ → 8 fotoni."
+      ],
+      "esempio_svolto": [
+        "8 fotoni · 176 kJ/mol = 1408 kJ per mole di O₂ prodotto (ipotizzando luce a 680 nm).",
+        "Per 6 O₂ (un glucosio): 48 fotoni."
+      ],
+      "prova": {
+        "domanda": "Quali due prodotti delle reazioni alla luce servono al ciclo di Calvin?",
+        "opzioni": [
+          "glucosio e ossigeno",
+          "ATP e NADPH",
+          "CO₂ e acqua",
+          "NADH e FADH₂"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ATP e NADPH sono l'energia e il potere riducente."
+      },
+      "perche": "La luce non serve a fare zucchero: serve a spostare elettroni in salita (da H₂O a NADPH), cioè a produrre i «mattoni di energia» (ATP e NADPH) che il ciclo di Calvin userà."
+    },
+    {
+      "testo": "<b>Ciclo di Calvin-Benson</b> (stroma): non usa luce direttamente, ma dipende da ATP e NADPH. Tre fasi. (1) <b>Fissazione</b>: l'enzima <b>rubisco</b> lega CO₂ al ribulosio-1,5-bisfosfato (<b>RuBP</b>, C₅) e dà due molecole di 3-fosfoglicerato (C₃). (2) <b>Riduzione</b>: con ATP e NADPH il 3-fosfoglicerato diventa <b>gliceraldeide-3-fosfato</b> (G3P, C₃). (3) <b>Rigenerazione</b> di RuBP (con ATP). Per <b>3 CO₂</b> → 1 G3P netta: <b>9 ATP + 6 NADPH</b>. Per un glucosio (6 CO₂, 2 G3P): <b>18 ATP + 12 NADPH</b>. 12 NADPH richiedono 24 elettroni, cioè 48 fotoni: 48 · 176 = 8444 kJ di luce a 680 nm per fissare 2870 kJ: efficienza massima circa <b>34%</b>. Nella pianta intera il limite teorico dell'energia solare convertita in biomassa è circa 4,6% (C₃) e 6% (C₄); nelle colture reali di solito 1-2% su base annua.",
+      "spiegazioni_alternative": [
+        "3 CO₂ → 1 G3P: 9 ATP + 6 NADPH. Glucosio: 18 ATP + 12 NADPH.",
+        "Rubisco: CO₂ + RuBP (C₅) → 2 × C₃."
+      ],
+      "esempio_svolto": [
+        "ATP:NADPH = 18:12 = 1,5.",
+        "2870/8444 = 0,34."
+      ],
+      "prova": {
+        "domanda": "Quanti ATP richiede il ciclo di Calvin per sintetizzare una molecola di glucosio?",
+        "opzioni": [
+          "18",
+          "9",
+          "6",
+          "36"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9 ATP per 3 CO₂, quindi 18 per 6 CO₂."
+      },
+      "perche": "L'efficienza molto più bassa delle colture dipende da riflessione, luce non assorbita, respirazione della pianta, stagione di crescita, acqua, nutrienti e fotorespirazione. Ogni fattore è un possibile miglioramento."
+    },
+    {
+      "testo": "<b>Rubisco e fotorespirazione.</b> La rubisco è l'enzima che ha fissato quasi tutto il carbonio della biosfera. È lenta (pochi CO₂ al secondo per molecola) e <b>poco selettiva</b>: lega anche O₂ al posto della CO₂, dando un prodotto tossico che la pianta recupera con la <b>fotorespirazione</b>, che consuma energia e libera CO₂. Con il caldo, gli stomi si chiudono per risparmiare acqua, la CO₂ scende e l'O₂ aumenta nella foglia: la fotorespirazione sale. Due strategie. <b>Piante C₄</b> (mais, canna da zucchero, sorgo): <b>separazione nello spazio</b>: le cellule del mesofillo fissano la CO₂ con un enzima che non lega O₂ (PEP carbossilasi) in una molecola a 4 C; questa va alle cellule della guaina del fascio, dove rilascia CO₂ vicino alla rubisco: la concentrazione sale. Costa più ATP, ma conviene a caldo e a luce intensa. <b>Piante CAM</b> (cactus, ananas, agave, fico d'India): <b>separazione nel tempo</b>: gli stomi si aprono di notte (più fresco, meno perdita d'acqua), la CO₂ è immagazzinata come malato; di giorno gli stomi sono chiusi e la CO₂ viene rilasciata al ciclo di Calvin. Efficienza dell'uso dell'acqua: C₃ circa 500-1000 g di acqua per g di sostanza secca, C₄ circa 250-350, CAM circa 50-100 (ordini di grandezza).",
+      "spiegazioni_alternative": [
+        "C₄: separazione nello spazio. CAM: separazione nel tempo. Entrambe riducono la fotorespirazione.",
+        "Rubisco lega anche O₂: spreco."
+      ],
+      "esempio_svolto": [
+        "Mais C₄, canna da zucchero C₄. Ananas, cactus CAM. Grano, riso, patata C₃.",
+        "Meno fotorespirazione ma più ATP: il vantaggio dipende da temperatura e acqua."
+      ],
+      "prova": {
+        "domanda": "Perché le piante CAM aprono gli stomi di notte?",
+        "opzioni": [
+          "perché di notte la luce è più adatta alla clorofilla",
+          "perché di notte la rubisco lavora meglio che di giorno",
+          "per ridurre la perdita d'acqua, perché di notte fa meno caldo",
+          "perché la CO₂ atmosferica è più abbondante di notte"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Meno traspirazione: strategia per ambienti aridi."
+      },
+      "perche": "Il fico d'India (Opuntia ficus-indica) è una pianta CAM molto diffusa in Sardegna: spiega perché resiste alle estati secche. Il mais è una C₄: rende molto a caldo, ma richiede acqua.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Fotosintesi, carbonio e clima.</b> La produzione primaria lorda (GPP) terrestre è dell'ordine di <b>120 GtC/anno</b> (stima; il mare è circa la metà di questa cifra in produzione netta). Le emissioni fossili del 2025 (38,1 GtCO₂) corrispondono a 38,1 · 12,011/44,009 = <b>10,4 GtC</b>: la GPP è circa 12 volte più grande, ma quasi tutto torna in atmosfera con la respirazione. Ciò che accumula è il piccolo scarto fra produzione e respirazione: la pianta e il suolo assorbono circa il 21% delle emissioni (GCB 2025, media 2015-2024). <b>Collegamenti per il colloquio</b>: <b>Fisica</b>: fotoni e quantizzazione (E = hf, effetto fotoelettrico). <b>Chimica</b>: redox e potenziali di ossidoriduzione (ΔG = −nFΔE). <b>Filosofia</b>: Schrödinger, <i>Che cos'è la vita?</i> (1944), si chiede come gli organismi mantengano l'ordine consumando energia; vitalismo e meccanicismo (Kant sull'organismo come «fine naturale»). <b>Letteratura</b>: Primo Levi, <i>Il sistema periodico</i> (cap. «Carbonio», 1975; testo ancora protetto da diritto d'autore, da verificare). <b>Storia</b>: Lavoisier e la nascita della chimica moderna. <b>Educazione civica</b>: agroecologia e uso dell'acqua.",
+      "spiegazioni_alternative": [
+        "GPP terrestre ≈ 120 GtC/anno; emissioni fossili 2025 ≈ 10,4 GtC.",
+        "Piante e suoli assorbono circa il 21% delle emissioni (2015-2024)."
+      ],
+      "esempio_svolto": [
+        "38,1 · 0,2729 = 10,4 GtC.",
+        "120/10,4 = 11,5."
+      ],
+      "prova": {
+        "domanda": "Perché la fotosintesi gigantesca delle piante non compensa le emissioni fossili?",
+        "opzioni": [
+          "perché le piante non assorbono CO₂ durante tutto l'anno ma solo in estate",
+          "perché quasi tutto il carbonio fissato torna in atmosfera con respirazione e decomposizione",
+          "perché la fotosintesi consuma soltanto ossigeno e non utilizza mai il carbonio",
+          "perché la fotosintesi avviene soltanto negli oceani e non sulla terraferma"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Solo il piccolo scarto netto resta immagazzinato."
+      },
+      "perche": "La fotosintesi è il punto in cui energia solare, carbonio e acqua si incontrano: per questo è un buon aggancio per il colloquio multidisciplinare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale pigmento delle piante assorbe soprattutto nel blu e nel rosso?",
+      "opzioni": [
+        "il β-carotene",
+        "la melanina",
+        "l'emoglobina",
+        "la clorofilla a"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la clorofilla a",
+      "spiegazione": "La clorofilla riflette il verde."
+    },
+    {
+      "domanda": "Dove avviene il ciclo di Calvin?",
+      "opzioni": [
+        "nella membrana dei tilacoidi",
+        "nella matrice del mitocondrio",
+        "nel citoplasma fuori dai cloroplasti",
+        "nello stroma del cloroplasto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "nello stroma del cloroplasto",
+      "spiegazione": "Lo stroma ospita gli enzimi del ciclo, tra cui la rubisco."
+    },
+    {
+      "domanda": "Quanti NADPH servono per fissare 6 CO₂ e produrre un glucosio?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "6 NADPH per 3 CO₂.",
+      "spiegazione": "12 NADPH."
+    },
+    {
+      "domanda": "Quanti fotoni (2 per elettrone) servono per far passare 24 elettroni da H₂O a NADPH?",
+      "risposta_numerica": 48,
+      "tolleranza": 0.01,
+      "suggerimento": "24 · 2.",
+      "spiegazione": "48 fotoni."
+    },
+    {
+      "domanda": "Che cosa produce l'ATP nelle reazioni alla luce?",
+      "opzioni": [
+        "l'idrolisi dell'acqua nello stroma durante la notte",
+        "il gradiente di protoni nei tilacoidi che attraversa l'ATP sintasi",
+        "il ciclo di Calvin, che sintetizza ATP da CO₂",
+        "l'ossidazione del glucosio nei mitocondri della foglia"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "il gradiente di protoni nei tilacoidi che attraversa l'ATP sintasi",
+      "spiegazione": "Chemiosmosi: la stessa logica della respirazione."
+    },
+    {
+      "domanda": "Efficienza massima: 2870 kJ di energia chimica da 8444 kJ di luce. Percentuale, un decimale?",
+      "risposta_numerica": 34,
+      "tolleranza": 0.5,
+      "suggerimento": "2870/8444.",
+      "spiegazione": "2870/8444 = 0,340: 34,0%."
+    },
+    {
+      "domanda": "Quale vantaggio hanno le piante C₄ rispetto alle C₃ nelle zone calde?",
+      "opzioni": [
+        "aprono gli stomi più a lungo e perdono meno acqua",
+        "non usano la rubisco e fissano la CO₂ con un solo enzima",
+        "concentrano la CO₂ vicino alla rubisco e riducono la fotorespirazione",
+        "non hanno bisogno di luce per fare il ciclo di Calvin"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "concentrano la CO₂ vicino alla rubisco e riducono la fotorespirazione",
+      "spiegazione": "Separazione nello spazio che concentra la CO₂."
+    },
+    {
+      "domanda": "Quale pianta usa il metabolismo CAM?",
+      "opzioni": [
+        "il fico d'India",
+        "il mais coltivato",
+        "il grano tenero",
+        "il riso coltivato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il fico d'India",
+      "spiegazione": "Il fico d'India è CAM; mais è C₄, grano e riso sono C₃."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-14a",
+      "type": "problema",
+      "lez": "Z5sc14",
+      "liv": "base",
+      "titolo": "Energia dei fotoni",
+      "q": "E per mole di fotoni = N_A · h · c / λ, con N_A = 6,022·10²³, h = 6,626·10⁻³⁴ J·s, c = 3,00·10⁸ m/s.",
+      "dati": [
+        "E = N_A h c / λ"
+      ],
+      "parti": [
+        {
+          "q": "Energia di una mole di fotoni a 680 nm (kJ/mol).",
+          "sol": {
+            "v": 176,
+            "tol": 0.5
+          },
+          "hint": [
+            "λ = 680·10⁻⁹ m."
+          ],
+          "svolto": [
+            "6,022·10²³ · 6,626·10⁻³⁴ · 3·10⁸ ÷ 6,8·10⁻⁷ = 1,76·10⁵ J/mol = 176 kJ/mol."
+          ]
+        },
+        {
+          "q": "Energia a 450 nm (kJ/mol).",
+          "sol": {
+            "v": 266,
+            "tol": 0.7
+          },
+          "hint": [
+            "Stessa formula."
+          ],
+          "svolto": [
+            "266 kJ/mol: la luce blu è più energetica della rossa."
+          ]
+        },
+        {
+          "q": "Energia di 48 fotoni a 680 nm, per mole di glucosio (kJ).",
+          "sol": {
+            "v": 8450,
+            "tol": 15
+          },
+          "hint": [
+            "48 · 176."
+          ],
+          "svolto": [
+            "48 · 176 = 8450 kJ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-14b",
+      "type": "completa",
+      "lez": "Z5sc14",
+      "liv": "medio",
+      "titolo": "C3, C4 e CAM",
+      "q": "Completa.",
+      "righe": [
+        "Il mais e la canna da zucchero sono piante {{s:C3|*C4|CAM}}.",
+        "L'ananas e i cactus sono piante {{s:C3|C4|*CAM}}.",
+        "Il grano e il riso sono piante {{s:*C3|C4|CAM}}.",
+        "Nelle piante CAM gli stomi si aprono {{s:di giorno|*di notte}}."
+      ]
+    },
+    {
+      "id": "esz5sc-14c",
+      "type": "problema",
+      "lez": "Z5sc14",
+      "liv": "verifica",
+      "titolo": "Efficienza e carbonio",
+      "q": "Per fare 1 mol di glucosio (ΔG = 2870 kJ) servono 48 fotoni a 680 nm (circa 8450 kJ). La produzione primaria lorda (GPP) terrestre è circa 120 GtC/anno. Le emissioni fossili del 2025 sono 38,1 GtCO₂ (Global Carbon Budget 2025); C/CO₂ = 12/44.",
+      "dati": [
+        "2870 kJ per mol di glucosio",
+        "8450 kJ di luce",
+        "GPP = 120 GtC/anno"
+      ],
+      "parti": [
+        {
+          "q": "Efficienza della fotosintesi in questo calcolo (%).",
+          "sol": {
+            "v": 34,
+            "tol": 0.3
+          },
+          "hint": [
+            "2870 ÷ 8450."
+          ],
+          "svolto": [
+            "2870 ÷ 8450 = 0,3396: 34,0%. (in campo, intera pianta: valori molto minori, 1-4%)."
+          ]
+        },
+        {
+          "q": "Emissioni fossili 2025 in GtC.",
+          "sol": {
+            "v": 10.4,
+            "tol": 0.1
+          },
+          "hint": [
+            "38,1 · 12 ÷ 44."
+          ],
+          "svolto": [
+            "38,1 · 0,2727 = 10,4 GtC."
+          ]
+        },
+        {
+          "q": "Quante volte il GPP supera le emissioni fossili (in carbonio)?",
+          "sol": {
+            "v": 11.5,
+            "tol": 0.2
+          },
+          "hint": [
+            "120 ÷ 10,4."
+          ],
+          "svolto": [
+            "120 ÷ 10,4 = 11,5."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-14ap",
+      "type": "aperta",
+      "lez": "Z5sc14",
+      "liv": "medio",
+      "titolo": "Fotosintesi e respirazione a confronto",
+      "q": "Confronta fotosintesi e respirazione cellulare: dove avvengono, che cosa consumano e producono, in che senso sono processi complementari.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "In quale organello avviene ciascun processo?",
+        "Come si ricollegano i reagenti e i prodotti?"
+      ],
+      "modello": "La fotosintesi avviene nei cloroplasti, usa luce, acqua e anidride carbonica e produce glucosio e ossigeno, immagazzinando energia. La respirazione avviene nei mitocondri, usa glucosio e ossigeno e produce anidride carbonica, acqua e ATP. I prodotti dell'una sono i reagenti dell'altra, ma l'energia entra come luce e si usa come ATP: le piante fanno entrambe, gli animali solo la respirazione. In entrambe la sintesi di ATP avviene per chemiosmosi, con un gradiente di protoni attraverso una membrana.",
+      "concetti": [
+        {
+          "k": "clo",
+          "nome": "Cloroplasti e mitocondri",
+          "sin": [
+            "cloroplast",
+            "mitocondr"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "rea",
+          "nome": "Reagenti e prodotti",
+          "sin": [
+            "glucosio",
+            "anidride carbonica",
+            "ossigeno"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "luc",
+          "nome": "Luce come fonte di energia",
+          "sin": [
+            "luce"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "atp",
+          "nome": "ATP",
+          "sin": [
+            "atp"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "che",
+          "nome": "Chemiosmosi in entrambe",
+          "sin": [
+            "chemiosmosi",
+            "gradiente"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

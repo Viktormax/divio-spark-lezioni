@@ -1,0 +1,139 @@
+{
+  "id": "fz3",
+  "titolo": "Momento di una forza e leve",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché una porta si apre meglio spingendo lontano dai cardini? Perché un piede di porco solleva un'auto? Non conta solo la forza: conta anche dove la applichi.",
+    "goals": [
+      "Definire il momento di una forza",
+      "Scrivere la condizione di equilibrio di rotazione",
+      "Classificare le leve",
+      "Calcolare il vantaggio meccanico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>momento di una forza</b> rispetto a un punto (polo) misura la tendenza a far <b>ruotare</b>: <b>M = F·b</b>, con b il <b>braccio</b>, cioè la distanza <b>perpendicolare</b> dal polo alla retta d'azione della forza. Unità: N·m. Equivalente: M = F·r·sinθ (prodotto vettoriale r × F). Se la forza passa per il polo (b = 0) il momento è nullo.",
+      "spiegazioni_alternative": [
+        "Momento = forza × braccio. Raddoppia il braccio e basta metà forza per ottenere lo stesso effetto.",
+        "Attenzione: il braccio si misura in modo <b>perpendicolare</b> alla direzione della forza, non lungo la leva se la forza è inclinata."
+      ],
+      "esempio_svolto": [
+        "Chiave inglese lunga 0,3 m, forza 100 N perpendicolare",
+        "M = 100 · 0,3 = <b>30 N·m</b>",
+        "Con una chiave lunga il doppio basta 50 N."
+      ],
+      "prova": {
+        "domanda": "Il momento di una forza raddoppia se…",
+        "opzioni": [
+          "raddoppia il braccio",
+          "dimezza la forza",
+          "dimezza il braccio",
+          "la forza passa per il polo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "M = F·b."
+      },
+      "perche": "Spingere una porta vicino ai cardini richiede molta più forza che spingerla al bordo: il momento è lo stesso solo se forza × braccio è lo stesso. Il braccio è la <b>distanza perpendicolare</b>: spingere verso i cardini (in linea con essi) non fa girare nulla.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Equilibrio di un corpo rigido</b>. Per un corpo esteso non basta ΣF = 0: serve anche <b>ΣM = 0</b> rispetto a qualunque polo (momenti orari = momenti antiorari). Esempio: l'<b>altalena</b>. Due persone con pesi F₁ e F₂ a distanze b₁ e b₂ dal fulcro sono in equilibrio se <b>F₁·b₁ = F₂·b₂</b>. Prova nella simulazione a bilanciare le due forze.",
+      "spiegazioni_alternative": [
+        "Scegli il polo in modo furbo: se lo metti dove agisce una forza incognita, quel momento sparisce e l'equazione si semplifica."
+      ],
+      "esempio_svolto": [
+        "Bambino di 300 N a 2 m dal fulcro. Dove si siede un adulto di 600 N?",
+        "300 · 2 = 600 · b → <b>b = 1 m</b>"
+      ],
+      "prova": {
+        "domanda": "Per equilibrare 40 N a 3 m, con 60 N, il braccio è…",
+        "opzioni": [
+          "2 m",
+          "4,5 m",
+          "1 m",
+          "3 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "40·3 = 60·b."
+      },
+      "perche": "Una forza risultante nulla può comunque far ruotare un corpo (una coppia di forze uguali e opposte lo fa girare). Per questo servono due condizioni: nessuna accelerazione di traslazione (ΣF = 0) e nessuna accelerazione angolare (ΣM = 0)."
+    },
+    {
+      "testo": "<b>Le leve</b> sono macchine semplici che moltiplicano la forza. Si distinguono per posizione di <b>fulcro</b>, <b>forza motrice</b> (potenza) e <b>forza resistente</b>. <b>1° genere</b>: fulcro in mezzo (altalena, forbici, piede di porco). <b>2° genere</b>: la resistenza è in mezzo (carriola, schiaccianoci): sempre <b>vantaggiosa</b>. <b>3° genere</b>: la potenza è in mezzo (pinzette, avambraccio): sempre <b>svantaggiosa</b> (serve più forza) ma dà velocità e precisione. Il <b>vantaggio</b> è il rapporto bp/br.",
+      "spiegazioni_alternative": [
+        "Per riconoscere il genere: guarda cosa sta in mezzo. Fulcro → 1°; resistenza → 2°; potenza → 3°."
+      ],
+      "esempio_svolto": [
+        "Carriola: carico 400 N a 0,4 m dalla ruota (fulcro), mani a 1,2 m",
+        "F · 1,2 = 400 · 0,4 → <b>F ≈ 133 N</b>",
+        "Vantaggiosa: 1,2/0,4 = 3."
+      ],
+      "prova": {
+        "domanda": "La carriola è una leva…",
+        "opzioni": [
+          "di 2° genere",
+          "di 1° genere",
+          "di 3° genere",
+          "non è una leva"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La resistenza sta tra fulcro e potenza."
+      },
+      "perche": "La leva non crea lavoro, lo redistribuisce: se la forza è minore, lo spostamento della mano è maggiore (energia conservata). \"Dammi un punto d'appoggio e solleverò il mondo\" richiederebbe di spostare la mano per distanze astronomiche."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "F = 50 N perpendicolare a b = 0,4 m: momento (N·m)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "F·b.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Altalena: 400 N a 1,5 m; a che distanza (m) siede 300 N?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "F₁b₁ = F₂b₂.",
+      "spiegazione": "600/300."
+    },
+    {
+      "domanda": "Le pinzette sono una leva di…",
+      "opzioni": [
+        "3° genere",
+        "1° genere",
+        "2° genere",
+        "nessun genere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3° genere",
+      "spiegazione": "La mano (potenza) sta in mezzo."
+    },
+    {
+      "domanda": "Una forza che passa per il polo ha momento…",
+      "opzioni": [
+        "nullo",
+        "massimo",
+        "negativo",
+        "uguale a F"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nullo",
+      "spiegazione": "Braccio zero."
+    },
+    {
+      "domanda": "La leva vantaggiosa moltiplica la forza ma…",
+      "opzioni": [
+        "aumenta lo spostamento della mano",
+        "aumenta il lavoro compiuto dalla forza",
+        "riduce la massa da sollevare",
+        "produce energia aggiuntiva"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "aumenta lo spostamento della mano",
+      "spiegazione": "Il lavoro si conserva."
+    }
+  ]
+}

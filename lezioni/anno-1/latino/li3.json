@@ -1,0 +1,143 @@
+{
+  "id": "li3",
+  "titolo": "Presente, imperfetto, futuro: riconoscere e tradurre",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Dopo aver imparato i tre tempi, serve allenare l'occhio: in una frase vera devi riconoscere subito quale tempo hai davanti.",
+    "goals": [
+      "Analizzare una forma verbale completa",
+      "Scegliere la traduzione",
+      "Gestire le subordinate temporali",
+      "Applicare il metodo a testi brevi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Analisi di una forma verbale</b>: persona, numero, tempo, modo, coniugazione, lemma. Esempio: <b>monebant</b> → 3ª plur., imperfetto indicativo, 2ª coniugazione, da moneo, -ēre: \"ammonivano\". <b>Regemus</b> → 1ª plur., futuro, 3ª coniugazione, da rego: \"governeremo\". <b>Audis</b> → 2ª sing., presente, 4ª coniugazione, da audio: \"ascolti\". Procedura: (1) cerca -ba-: imperfetto; (2) cerca -bo/-bi/-bu o -am/-es/-et: futuro; (3) altrimenti presente.",
+      "spiegazioni_alternative": [
+        "Formula: lemma → coniugazione → tema → desinenza → tempo → persona."
+      ],
+      "esempio_svolto": [
+        "<b>docebimus</b>: doceo, -ēre; futuro 1ª plur.; \"insegneremo\".",
+        "<b>capiebas</b>: capio, -ere; imperfetto 2ª sing.; \"prendevi\"."
+      ],
+      "prova": {
+        "domanda": "\"Reges\" come verbo = ",
+        "opzioni": [
+          "governerai (futuro 2ª sing.)",
+          "governi",
+          "governavi",
+          "governate"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-es fut."
+      },
+      "perche": "Fare l'analisi per intero (si dice \"analisi morfologica\") è il modo più sicuro per non confondere i tempi: è ciò che i professori chiedono sempre."
+    },
+    {
+      "testo": "<b>Testi brevi</b>. (1) <b>Olim nautae in mari navigabant, nunc in terra habitant.</b> Un tempo i marinai navigavano sul mare, ora abitano sulla terra. (2) <b>Cras agricolae agros colent.</b> Domani i contadini coltiveranno i campi. (3) <b>Puer, quid facis? Librum lego.</b> Ragazzo, che cosa fai? Leggo un libro. Notare: <b>olim</b> + imperfetto = \"un tempo\"; <b>nunc</b> = ora + presente; <b>cras</b> + futuro.",
+      "spiegazioni_alternative": [
+        "Se un avverbio dice \"domani\" e il verbo è all'imperfetto, rifai l'analisi."
+      ],
+      "esempio_svolto": [
+        "<b>Hodie laboramus, heri pugnabamus, cras dormiemus.</b> Oggi lavoriamo, ieri combattevamo, domani dormiremo."
+      ],
+      "prova": {
+        "domanda": "\"Cras\" accompagna di solito il…",
+        "opzioni": [
+          "futuro",
+          "imperfetto",
+          "presente",
+          "perfetto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Domani."
+      },
+      "perche": "Gli avverbi di tempo sono \"segnali\" che aiutano a controllare il tempo verbale che hai riconosciuto: se non coincidono, hai sbagliato qualcosa."
+    },
+    {
+      "testo": "<b>Errori tipici</b>. (1) Confondere <b>amabat</b> (imperfetto) con <b>amabit</b> (futuro): leggi la vocale prima di -t. (2) Tradurre l'imperfetto con il passato remoto: <b>amabat</b> è \"amava\", non \"amò\". (3) Dimenticare la vocale -e- del 3ª/4ª (regebam non regabam). (4) Tradurre <b>est</b> sempre \"è\", ma può essere \"c'è\". (5) Non verificare la concordanza soggetto-verbo. Un controllo finale (\"c'è un verbo? c'è un soggetto? concordano?\") evita la maggior parte degli errori.",
+      "spiegazioni_alternative": [
+        "Segna a matita il verbo e il suo tempo prima di tradurre."
+      ],
+      "esempio_svolto": [
+        "<b>Sacerdotes deos laudabant.</b> I sacerdoti lodavano gli dèi (non \"lodarono\")."
+      ],
+      "prova": {
+        "domanda": "\"Amabat\" si traduce…",
+        "opzioni": [
+          "amava",
+          "amò",
+          "amerà",
+          "amerebbe"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Imperfetto."
+      },
+      "perche": "Gli errori più frequenti nascono da forme quasi identiche: il lavoro è soprattutto di attenzione e non di memoria."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Docebant\" è…",
+      "opzioni": [
+        "3ª plur. imperfetto",
+        "3ª plur. futuro",
+        "3ª plur. presente",
+        "2ª sing. futuro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3ª plur. imperfetto",
+      "spiegazione": "-bant."
+    },
+    {
+      "domanda": "\"Regent\" è…",
+      "opzioni": [
+        "3ª plur. futuro",
+        "3ª plur. presente",
+        "3ª plur. imperfetto",
+        "3ª sing. futuro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3ª plur. futuro",
+      "spiegazione": "-ent."
+    },
+    {
+      "domanda": "Traduci \"Cras venient\".",
+      "opzioni": [
+        "Domani verranno",
+        "Ieri venivano",
+        "Oggi vengono",
+        "Domani venivano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Domani verranno",
+      "spiegazione": "Futuro."
+    },
+    {
+      "domanda": "Tempo di \"laudabit\":",
+      "opzioni": [
+        "futuro",
+        "imperfetto",
+        "presente",
+        "perfetto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "futuro",
+      "spiegazione": "-bit."
+    },
+    {
+      "domanda": "\"Olim\" accompagna spesso…",
+      "opzioni": [
+        "l'imperfetto (un tempo)",
+        "il presente indicativo",
+        "solo il futuro semplice",
+        "l'infinito presente"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'imperfetto (un tempo)",
+      "spiegazione": "Un tempo."
+    }
+  ]
+}

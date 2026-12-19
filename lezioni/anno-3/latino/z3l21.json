@@ -1,0 +1,322 @@
+{
+  "id": "z3l21",
+  "titolo": "Distico elegiaco, endecasillabo e senario",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Due versi per dire «odio e amo»: la brevità dell’epigramma. Catullo sceglie un metro diverso per ogni occasione. Oggi confronti il distico elegiaco, l’endecasillabo falecio e il senario giambico.",
+    "goals": [
+      "Scandire il distico elegiaco (Cat. 85)",
+      "Scandire l’endecasillabo falecio (Cat. 5)",
+      "Riconoscere il senario giambico nella commedia",
+      "Confrontare i metri"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>distico elegiaco</b> è una coppia di versi: un <b>esametro</b> seguito da un <b>pentametro</b>. È il metro dell’elegia, dell’epigramma e del lutto (Catullo, poi Tibullo, Properzio, Ovidio). Il <b>carme 85</b> di Catullo è un solo distico: <i>Ōdī et amō. Quārē id faciam, fortasse requīris. / Nescio, sed fierī sentio et excrucior.</i> Nel kit scegli il verso dal menu, poi segna elisioni, lunghe, brevi e cesura (traduzione: «Odio e amo. Forse mi chiedi perché lo faccio. / Non lo so, ma sento che accade, e ne soffro»).",
+      "spiegazioni_alternative": [
+        "Distico = esametro + pentametro.",
+        "Cat. 85: un carme di due versi."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il distico in Cat. 85",
+        "Primo verso: esametro, 24 tempi.",
+        "Secondo verso: pentametro, 20 tempi.",
+        "Insieme formano un distico elegiaco."
+      ],
+      "prova": {
+        "domanda": "Quali versi formano il distico elegiaco?",
+        "opzioni": [
+          "Due pentametri",
+          "Un esametro e un pentametro",
+          "Un falecio e un senario",
+          "Due esametri"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il distico è esametro + pentametro."
+      },
+      "perche": "L’esametro del distico si scandisce come hai visto. La novità è il secondo verso: il pentametro.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>pentametro</b> ha due metà uguali. Ogni metà è <b>– ∪ ∪ – ∪ ∪ –</b>: due piedi e una sillaba lunga. Nella prima metà i due piedi possono essere dattili o spondei; nella seconda solo dattili. In mezzo c’è una pausa (cesura) obbligatoria. Vale <b>20 tempi</b>. In Cat. 85,2 la pausa cade dopo <i>fierī</i>. Due fenomeni: l’elisione di <i>o</i> davanti a <i>et</i> in <i>sentio et</i>, e l’abbreviazione della <i>o</i> finale di <i>nescio</i> (nei poeti accade spesso: la o finale può essere breve).",
+      "spiegazioni_alternative": [
+        "Pentametro: due metà da – ∪ ∪ – ∪ ∪ –.",
+        "Totale 20 tempi, pausa dopo la prima metà."
+      ],
+      "esempio_svolto": [
+        "Dividere Cat. 85,2 in due metà",
+        "Prima metà: Nes-ci-o | sed-fi-e | rī.",
+        "Seconda metà: sen-ti-(o)et | ex-cru-ci | or.",
+        "La pausa cade dopo rī."
+      ],
+      "prova": {
+        "domanda": "Quanti tempi vale il pentametro?",
+        "opzioni": [
+          "Diciotto",
+          "Sedici",
+          "Venti",
+          "Ventiquattro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Due metà da 10 tempi: 2 × 10 = 20."
+      },
+      "perche": "«Pentametro» significa «di cinque piedi»: sono due piedi e mezzo più due piedi e mezzo. Per questo non è un verso di cinque piedi interi."
+    },
+    {
+      "testo": "L’<b>endecasillabo falecio</b> ha <b>undici sillabe</b>: × × – ∪ ∪ – ∪ – ∪ – ×. Le prime due sono libere (lunghe o brevi) e l’ultima è libera. È il metro dei carmi brevi di Catullo, per esempio il carme 5: <i>Vīvāmus, mea Lesbia, atque amēmus</i> («Viviamo, mia Lesbia, e amiamo»). Qui le prime due sillabe sono lunghe. Ci sono due elisioni: la <i>a</i> di <i>Lesbia</i> davanti a <i>atque</i>, e <i>que</i> davanti a <i>amēmus</i>. Dopo le elisioni le sillabe sono undici.",
+      "spiegazioni_alternative": [
+        "Falecio: 11 sillabe, le prime due libere.",
+        "Cat. 5,1: due elisioni."
+      ],
+      "esempio_svolto": [
+        "Contare le sillabe di Cat. 5,1",
+        "Sillabe scritte: Vī-vā-mus-me-a-Les-bi-a-at-que-a-mē-mus = 13.",
+        "Elisioni: bi-a(at) e que(a): −2.",
+        "Sillabe nel verso: 11."
+      ],
+      "prova": {
+        "domanda": "Quante sillabe conta un endecasillabo falecio dopo l’elisione?",
+        "opzioni": [
+          "Tredici",
+          "Dieci",
+          "Undici",
+          "Dodici"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il verso ha sempre undici sillabe: nel testo di Cat. 5,1 ne leggi 13 e due cadono per elisione."
+      },
+      "perche": "Il falecio è un verso unitario: niente cesura obbligatoria e niente piedi dattilici da contare, ma un ritmo che torna uguale a ogni verso.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>senario giambico</b> ha <b>sei giambi</b>, cioè dodici sillabe nello schema puro: ∪ – ∪ – ∪ – ∪ – ∪ – ∪ –. Nel carme 4 di Catullo, <i>Phasellus ille, quem vidētis, hospites</i> («Quella barca che vedete, ospiti»), il senario è puro: ogni sillaba al suo posto. Nella <b>commedia</b> il senario è più libero: Plauto e Terenzio lo usano per i dialoghi, con molte sostituzioni (una lunga può dividersi in due brevi). Un esempio di Plauto, <i>Aulularia</i> 1: <i>Ne quis miretur qui sim, paucis eloquar.</i> Ha dodici sillabe. La scansione di Plauto è più difficile e va guidata dal docente.",
+      "spiegazioni_alternative": [
+        "Senario: 12 sillabe, sei giambi.",
+        "Catullo 4: senario puro. Plauto: senario libero."
+      ],
+      "esempio_svolto": [
+        "Contare le sillabe di Aul. 1",
+        "Ne-quis-mi-re-tur-qui-sim-pau-cis-e-lo-quar.",
+        "Nessuna elisione: «cis e» finisce per s.",
+        "Totale: 12 sillabe."
+      ],
+      "prova": {
+        "domanda": "Che cosa distingue il senario puro di Catullo da quello di Plauto?",
+        "opzioni": [
+          "Il primo ha la cesura, il secondo mai",
+          "Il primo non ammette sostituzioni, il secondo sì",
+          "Il primo è in prosa, il secondo in versi",
+          "Il primo ha dodici sillabe, il secondo undici"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Catullo 4 rispetta lo schema puro; Plauto accetta molte sostituzioni."
+      },
+      "perche": "Catullo qui è un caso da manuale: tutto il carme 4 è in senari puri. Plauto invece usa il senario come verso del parlato, con più libertà.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Confronto dei metri</b>. Il <b>distico elegiaco</b> è per l’elegia e l’epigramma; l’<b>esametro</b> per l’epica e il poema didascalico; il <b>falecio</b> per i carmi brevi leggeri; il <b>senario</b> per la commedia e per i giambi. La tabella mette a confronto sillabe e tempi (la somma dei tempi serve per controllare la scansione). Scegli il metro e la colonna: la cella si accende.",
+      "spiegazioni_alternative": [
+        "Epica: esametro. Elegia: distico. Carmi brevi: falecio.",
+        "Il metro dà un tono al testo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un metro dal numero di sillabe",
+        "Verso con 11 sillabe: falecio.",
+        "Verso con 12 sillabe in giambi: senario.",
+        "Distico: dopo un esametro viene un pentametro."
+      ],
+      "prova": {
+        "domanda": "Quale metro usa Catullo per il carme 5, «Vivamus, mea Lesbia»?",
+        "opzioni": [
+          "Il distico elegiaco",
+          "Il senario giambico",
+          "L’esametro dattilico",
+          "L’endecasillabo falecio"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il carme 5 è in endecasillabi faleci, come molti carmi brevi di Catullo."
+      },
+      "perche": "Per riconoscere un metro da lontano, conta le sillabe: 11 è quasi sempre il falecio, 12 è il senario puro, 14 è il pentametro con soli dattili.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In quale metro è il carme 85 di Catullo?",
+      "opzioni": [
+        "Distico elegiaco",
+        "Endecasillabo falecio",
+        "Soli esametri",
+        "Senario giambico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Distico elegiaco",
+      "spiegazione": "È un distico: un esametro e un pentametro."
+    },
+    {
+      "domanda": "Come si chiama la pausa a metà del pentametro?",
+      "opzioni": [
+        "Ictus del terzo piede",
+        "Cesura, o dieresi, dopo la prima metà",
+        "Sinalefe prima dell’ultima sillaba",
+        "Elisione dopo il primo piede"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Cesura, o dieresi, dopo la prima metà",
+      "spiegazione": "Il pentametro ha una pausa dopo i primi due piedi e mezzo."
+    },
+    {
+      "domanda": "Che cosa succede alla «o» finale di «nescio»?",
+      "opzioni": [
+        "Diventa dittongo",
+        "Si elide sempre",
+        "Diventa consonante",
+        "Si abbrevia"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Si abbrevia",
+      "spiegazione": "Nei poeti la -o finale può essere breve."
+    },
+    {
+      "domanda": "Quante sillabe ha l’endecasillabo falecio?",
+      "opzioni": [
+        "Quattordici",
+        "Dieci",
+        "Undici",
+        "Dodici"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Undici",
+      "spiegazione": "Il nome lo dice: «endeca-» è undici."
+    },
+    {
+      "domanda": "Quale metro ha dodici sillabe nello schema puro?",
+      "opzioni": [
+        "Il senario giambico",
+        "L’endecasillabo falecio",
+        "L’esametro dattilico",
+        "Il pentametro elegiaco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il senario giambico",
+      "spiegazione": "Sei giambi da due sillabe: dodici."
+    },
+    {
+      "domanda": "In quale tipo di opera si usa soprattutto il senario?",
+      "opzioni": [
+        "Nella commedia",
+        "Nel poema didascalico",
+        "Nell’elegia",
+        "Nell’epica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nella commedia",
+      "spiegazione": "Plauto e Terenzio scrivono i dialoghi in senari."
+    },
+    {
+      "domanda": "Quante sillabe ha Plaut. Aul. 1, «Ne quis miretur qui sim, paucis eloquar»? Conta senza elisioni.",
+      "risposta_numerica": 12,
+      "tolleranza": 0,
+      "suggerimento": "Dividi: ne-quis-mi-re-tur…",
+      "spiegazione": "Ne-quis-mi-re-tur-qui-sim-pau-cis-e-lo-quar: dodici sillabe."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l21-a",
+      "type": "completa",
+      "lez": "z3l21",
+      "liv": "base",
+      "titolo": "I metri di Catullo",
+      "q": "Completa.",
+      "righe": [
+        "Il distico elegiaco è un esametro seguito da un {{t:pentametro}}.",
+        "Il pentametro vale {{n:20}} tempi.",
+        "L’endecasillabo falecio ha {{n:11}} sillabe.",
+        "Il senario giambico ha {{n:12}} sillabe.",
+        "Il carme 5 di Catullo è in endecasillabi {{t:faleci|falecii}}."
+      ],
+      "hint": [
+        "Rileggi le carte sui singoli metri."
+      ]
+    },
+    {
+      "id": "esla3-z3l21-b",
+      "type": "completa",
+      "lez": "z3l21",
+      "liv": "medio",
+      "titolo": "Metro e carme",
+      "q": "Completa.",
+      "righe": [
+        "Il carme 85 di Catullo è in {{s:*distici elegiaci|endecasillabi faleci|senari giambici}}.",
+        "Il carme 4 di Catullo è in {{s:distici elegiaci|endecasillabi faleci|*senari giambici}}.",
+        "Nel pentametro la seconda metà contiene solo {{s:*dattili|spondei|giambi}}.",
+        "In Cat. 5,1 la a di Lesbia si {{t:elide|elisione}} davanti a atque.",
+        "In Cat. 85 la o di nescio è {{s:*breve|lunga}}."
+      ],
+      "hint": [
+        "Ricorda il carme 5 («Vivamus…») e il carme 85 («Odi et amo»)."
+      ]
+    },
+    {
+      "id": "esla3-z3l21-p",
+      "type": "problema",
+      "lez": "z3l21",
+      "liv": "verifica",
+      "titolo": "Il carme 85",
+      "q": "Analizza il carme.",
+      "dati": [
+        "Ōdī et amō. Quārē id faciam, fortasse requīris.",
+        "Nescio, sed fierī sentio et excrucior."
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale metro hanno i due versi insieme?",
+          "o": [
+            "due esametri",
+            "distico elegiaco",
+            "due endecasillabi faleci",
+            "due senari giambici"
+          ],
+          "a": 1,
+          "svolto": [
+            "Il primo è un esametro, il secondo un pentametro: distico elegiaco."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quante elisioni ha il primo verso?",
+          "o": [
+            "tre",
+            "due",
+            "nessuna",
+            "una"
+          ],
+          "a": 1,
+          "svolto": [
+            "Ōd(ī) et amō e Quār(ē) id: due elisioni."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che cosa accade alla o finale di nescio?",
+          "o": [
+            "si abbrevia",
+            "diventa lunga",
+            "cade come la s",
+            "si elide davanti a sed"
+          ],
+          "a": 0,
+          "svolto": [
+            "Nescio ha la o finale breve, come spesso nei poeti."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

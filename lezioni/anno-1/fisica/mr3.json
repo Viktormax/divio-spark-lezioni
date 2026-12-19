@@ -1,0 +1,386 @@
+{
+  "id": "mr3",
+  "titolo": "Caduta libera e problemi di moto",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una piuma e un martello lasciati cadere insieme sulla Luna arrivano nello stesso istante: lo fece l'astronauta David Scott nel 1971. Capire perché è il primo grande risultato della fisica moderna.",
+    "goals": [
+      "Spiegare perché senza aria tutti i corpi cadono allo stesso modo",
+      "Usare le leggi del MRUA con a = g",
+      "Studiare il lancio verso l'alto",
+      "Applicare un metodo ordinato ai problemi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per Aristotele i corpi pesanti cadevano più in fretta. <b>Galileo</b> capì che è colpa dell'<b>aria</b>: senza resistenza dell'aria tutti i corpi, qualunque sia la massa, cadono con la <b>stessa accelerazione</b>. Sulla Terra vale <b>g ≈ 9,8 m/s²</b>: ogni secondo la velocità in caduta aumenta di 9,8 m/s. Prova la simulazione: lascia cadere la pallina da 45 m.",
+      "spiegazioni_alternative": [
+        "Nella vita quotidiana una piuma cade lenta perché l'aria la frena molto rispetto al suo peso, non perché pesi meno \"per natura\". In una campana a vuoto, piuma e sasso cadono uniti.",
+        "Dopo 1 s la velocità è circa 10 m/s (36 km/h), dopo 2 s circa 20, dopo 3 s circa 30 m/s: più di 100 km/h."
+      ],
+      "esempio_svolto": [
+        "Lasci cadere un sasso da un ponte",
+        "Dopo 1 s: v = 9,8 m/s; dopo 2 s: 19,6 m/s.",
+        "Lo stesso sasso e un sasso 10 volte più pesante arrivano <b>insieme</b> (senza aria)."
+      ],
+      "prova": {
+        "domanda": "In assenza di aria, un sasso da 1 kg e uno da 10 kg lasciati cadere dalla stessa quota…",
+        "opzioni": [
+          "arrivano insieme",
+          "arriva prima il più pesante",
+          "arriva prima il più leggero",
+          "dipende dal colore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stessa accelerazione g."
+      },
+      "perche": "Un corpo più pesante è tirato verso il basso da una forza maggiore, ma ha anche più <b>inerzia</b> (resiste di più al cambiare velocità). Le due cose si compensano esattamente: l'accelerazione resta g per tutti. È il segreto che chiariremo con la seconda legge di Newton.",
+      "interattivo": true
+    },
+    {
+      "testo": "La caduta libera è un MRUA con <b>a = g</b> e v₀ = 0: <b>v = g·t</b> e <b>h = ½·g·t²</b>. Gli spazi percorsi nei secondi successivi crescono come i quadrati: dopo 1 s hai fatto 4,9 m, dopo 2 s 19,6 m (4 volte), dopo 3 s 44,1 m (9 volte). Nella simulazione i puntini (uno ogni mezzo secondo) si distanziano sempre di più.",
+      "spiegazioni_alternative": [
+        "Per il tempo di caduta da altezza h: t = √(2h/g). Da 45 m: t = √(90/9,8) ≈ 3,0 s. La velocità all'impatto è g·t ≈ 29,7 m/s (circa 107 km/h).",
+        "Se g fosse 10 per semplicità: t = √(h/5). Da 20 m: 2 s. Da 45 m: 3 s. Da 80 m: 4 s."
+      ],
+      "esempio_svolto": [
+        "Sasso lasciato cadere, tocca l'acqua dopo 3 s",
+        "h = ½ · 9,8 · 9 = <b>44,1 m</b>",
+        "v = 9,8 · 3 = <b>29,4 m/s</b> ≈ 106 km/h"
+      ],
+      "prova": {
+        "domanda": "Quanto spazio percorre in 2 s un corpo in caduta libera (g = 9,8)?",
+        "opzioni": [
+          "19,6 m",
+          "9,8 m",
+          "4,9 m",
+          "39,2 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "½ · 9,8 · 4 = 19,6."
+      },
+      "perche": "Galileo ottenne questi rapporti 1 : 4 : 9 facendo rotolare palline su piani inclinati con un orologio ad acqua: rallentando la caduta riuscì a misurarla.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Lancio verso l'alto</b>: lanci un sasso a v₀ = 20 m/s. Sale rallentando (a = −g), si ferma un istante all'<b>apice</b> (v = 0) e poi ricade. Tempo di salita: <b>t = v₀/g</b> ≈ 2,04 s. Quota massima: <b>h = v₀² / (2g)</b> ≈ 20,4 m. Il moto è <b>simmetrico</b>: a ogni quota passa con la stessa velocità in salita e in discesa (segni opposti), e il tempo di discesa è uguale a quello di salita.",
+      "spiegazioni_alternative": [
+        "Pensa al lancio come al contrario di una caduta: la salita da v₀ a 0 è la caduta inversa. Quindi t_salita = t_caduta dall'apice.",
+        "Controllo: altezza massima con la formula senza tempo: 0 = v₀² − 2g·h → h = v₀²/(2g) = 400/19,6 ≈ 20,4 m."
+      ],
+      "esempio_svolto": [
+        "Palla lanciata a 15 m/s dal suolo",
+        "Salita: t = 15/9,8 ≈ <b>1,53 s</b>",
+        "Quota massima: 225 / 19,6 ≈ <b>11,5 m</b>",
+        "Torna a terra dopo 2 · 1,53 = <b>3,06 s</b>, con velocità −15 m/s."
+      ],
+      "prova": {
+        "domanda": "All'apice di un lancio verso l'alto (asse y positivo verso l'alto), l'accelerazione è…",
+        "opzioni": [
+          "−9,8 m/s²",
+          "0",
+          "+9,8 m/s²",
+          "infinita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "g agisce sempre verso il basso."
+      },
+      "perche": "All'apice la velocità è zero, ma l'accelerazione <b>no</b>: è ancora −9,8 m/s². È l'errore più diffuso. Se fosse zero anche a, il sasso resterebbe fermo in aria.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il valore di g dipende dal pianeta</b>: Terra 9,8 m/s², Luna 1,6, Marte 3,7, Giove 24,8. Cambia perché dipende dalla massa e dal raggio del corpo celeste (g = G·M/R², lo vedrai con la gravitazione). Prova il selettore nella simulazione: su Giove la stessa caduta da 45 m dura molto meno, sulla Luna molto di più.",
+      "spiegazioni_alternative": [
+        "Sulla Luna, con g = 1,6, il tempo di caduta da 45 m sarebbe √(90/1,6) ≈ 7,5 s invece di 3 s: più del doppio."
+      ],
+      "esempio_svolto": [
+        "Salto con v₀ = 3 m/s",
+        "Terra: h = 9/(2 · 9,8) ≈ <b>0,46 m</b>",
+        "Luna: h = 9/(2 · 1,6) ≈ <b>2,8 m</b>"
+      ],
+      "prova": {
+        "domanda": "Dove cade più lentamente lo stesso oggetto?",
+        "opzioni": [
+          "sulla Luna",
+          "sulla Terra",
+          "su Giove",
+          "uguale ovunque"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "g minore."
+      },
+      "perche": "Il <b>peso</b> (forza) di un corpo cambia da pianeta a pianeta, la sua <b>massa</b> no. Un astronauta di 80 kg ha massa 80 kg ovunque, ma sulla Luna pesa circa un sesto: per questo salta così in alto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo per i problemi di moto</b> (vale sempre). 1) <b>Disegna</b> e scegli un sistema di riferimento con il verso positivo. 2) <b>Scrivi i dati</b> con il segno giusto (g verso il basso = −9,8 se l'asse va in alto). 3) Chiediti cosa cerchi e <b>quale formula</b> contiene i dati e l'incognita. 4) Risolvi in simboli, poi sostituisci i numeri con le unità. 5) <b>Controlla</b>: unità di misura, ordine di grandezza, segno.",
+      "spiegazioni_alternative": [
+        "Tabella dei dati: scrivi x₀, v₀, a, t, x, v e segna con \"?\" l'incognita. Vedrai da solo quali formule usare.",
+        "Tre formule bastano per quasi tutto: v = v₀ + at; x = x₀ + v₀t + ½at²; v² = v₀² + 2aΔx."
+      ],
+      "esempio_svolto": [
+        "Dal bordo di un pozzo lasci cadere un sasso: si sente il tonfo dopo 2 s (trascura il suono)",
+        "Dati: v₀ = 0, a = g, t = 2 s. Cerco h.",
+        "h = ½ · 9,8 · 4 = <b>19,6 m</b>. Plausibile (un palazzo di 6-7 piani)."
+      ],
+      "prova": {
+        "domanda": "Quale formula usi per calcolare la quota di caduta conoscendo t?",
+        "opzioni": [
+          "h = ½ g t²",
+          "v = g t",
+          "h = v t",
+          "a = Δv/Δt"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Servono h e t, senza v."
+      },
+      "perche": "Quasi tutti gli errori vengono dal punto 2 (segni) e dal punto 5 (non controllare). Un'altezza di 4000 m per un sasso lasciato cadere da un ponte è subito sospetta."
+    },
+    {
+      "testo": "<b>Tre trappole</b> da evitare. 1) \"Più pesante cade prima\": falso senza aria. 2) \"All'apice a = 0\": falso, a = −g. 3) \"Velocità e accelerazione hanno sempre lo stesso verso\": falso, nel lancio verso l'alto la velocità è positiva e l'accelerazione negativa. Aggiungi la verifica numerica: all'apice v = 0 ma tra un istante v è negativa, quindi a è proprio −9,8.",
+      "spiegazioni_alternative": [
+        "Se hai un dubbio sul segno, immagina il moto un istante dopo: all'apice la velocità passa da positiva a negativa, quindi la variazione di velocità è negativa: a < 0."
+      ],
+      "prova": {
+        "domanda": "Un sasso lanciato in alto è all'apice (asse y positivo verso l'alto). Quale frase è vera?",
+        "opzioni": [
+          "v = 0 ma a = −9,8 m/s²",
+          "v = 0 e a = 0",
+          "v = 9,8 e a = 0",
+          "v e a sono entrambe positive"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'accelerazione di gravità non si annulla mai."
+      },
+      "perche": "Imparare a riconoscere gli errori tipici vale quanto imparare le formule: nei compiti si perdono punti qui."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In assenza di aria, due corpi di massa diversa lasciati cadere dalla stessa quota…",
+      "opzioni": [
+        "arrivano insieme",
+        "arriva prima il più pesante",
+        "arriva prima il più leggero",
+        "dipende dalla forma"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "arrivano insieme",
+      "spiegazione": "Tutti i corpi hanno accelerazione g."
+    },
+    {
+      "domanda": "Tempo di caduta da 20 m (usa g = 10), in secondi:",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "h = ½ g t².",
+      "spiegazione": "20 = 5t² → t = 2 s."
+    },
+    {
+      "domanda": "Lanci un sasso a 20 m/s. Altezza massima (g = 10), in metri:",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "v²/(2g).",
+      "spiegazione": "400/20 = 20."
+    },
+    {
+      "domanda": "Velocità all'impatto dopo 3 s di caduta (g = 9,8), in m/s:",
+      "risposta_numerica": 29.4,
+      "tolleranza": 0.1,
+      "suggerimento": "v = g t.",
+      "spiegazione": "9,8 · 3 = 29,4."
+    },
+    {
+      "domanda": "Con g = 1,6 m/s² (Luna), da 0,8 m di quota lasci cadere un oggetto. Tempo di caduta in secondi:",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "t = √(2h/g).",
+      "spiegazione": "√(1,6/1,6) = 1 s."
+    },
+    {
+      "domanda": "Quale grandezza è la stessa sulla Terra e sulla Luna per un astronauta?",
+      "opzioni": [
+        "la massa",
+        "il peso",
+        "g",
+        "l'accelerazione di caduta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la massa",
+      "spiegazione": "Il peso cambia, la massa no."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-mr3-a",
+      "type": "problema",
+      "lez": "mr3",
+      "liv": "medio",
+      "titolo": "Lancio verso l’alto",
+      "q": "Lanci un sasso verso l’alto a 20 m/s (usa g = 10 m/s²).",
+      "dati": [
+        "v₀ = 20 m/s",
+        "g = 10 m/s²"
+      ],
+      "parti": [
+        {
+          "q": "Dopo quanto tempo il sasso si ferma nel punto più alto?",
+          "sol": {
+            "v": 2,
+            "u": "s"
+          },
+          "hint": [
+            "All’apice v = 0."
+          ],
+          "svolto": [
+            "v = v₀ − g·t = 0, quindi t = v₀/g = 20/10 = 2 s."
+          ]
+        },
+        {
+          "q": "A che quota arriva?",
+          "sol": {
+            "v": 20,
+            "u": "m"
+          },
+          "svolto": [
+            "h = v₀²/(2g) = 400/20 = 20 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esf1-mr3-b",
+      "type": "problema",
+      "lez": "mr3",
+      "liv": "medio",
+      "titolo": "Caduta da un tetto",
+      "q": "Un vaso cade dal bordo di un tetto alto 45 m (trascura l’aria; g = 9,8 m/s²).",
+      "dati": [
+        "h = 45 m",
+        "g = 9,8 m/s²",
+        "v₀ = 0"
+      ],
+      "parti": [
+        {
+          "q": "Dopo quanto tempo tocca terra? (due decimali)",
+          "sol": {
+            "v": 3.03,
+            "u": "s",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "h = ½ g t², quindi t = √(2h/g)."
+          ],
+          "errs": [
+            {
+              "v": 9.18,
+              "msg": "Hai calcolato 2h/g ma non hai estratto la radice quadrata."
+            }
+          ],
+          "svolto": [
+            "t = √(2·45/9,8) = √9,18 ≈ 3,03 s."
+          ]
+        },
+        {
+          "q": "Con quale velocità tocca terra?",
+          "sol": {
+            "v": 29.7,
+            "u": "m/s",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "v = g · t."
+          ],
+          "svolto": [
+            "v = 9,8 · 3,03 ≈ 29,7 m/s (circa 107 km/h)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esf1-mr3-ap",
+      "type": "aperta",
+      "lez": "mr3",
+      "liv": "medio",
+      "titolo": "Cade prima l’oggetto più pesante?",
+      "q": "Un sasso pesante e uno leggero vengono lasciati cadere insieme dalla stessa altezza. Che cosa succede senza aria? Spiega perché, e perché nella vita di tutti i giorni una piuma sembra cadere più lentamente.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa cambia con la massa?",
+        "Che ruolo ha l’aria?"
+      ],
+      "modello": "Senza aria i due oggetti arrivano a terra nello stesso istante: tutti i corpi cadono con la stessa accelerazione di gravità, circa 9,8 m/s², indipendentemente dalla massa. Il corpo più pesante ha una forza peso maggiore, ma anche più inerzia, e i due effetti si compensano. La piuma cade più lentamente perché l’aria oppone una resistenza che su un oggetto leggero e largo è molto più importante. Nel vuoto piuma e martello cadono insieme.",
+      "concetti": [
+        {
+          "k": "ugu",
+          "nome": "Arrivano insieme senza aria",
+          "sin": [
+            "insieme",
+            "stesso istante",
+            "stesso tempo",
+            "contemporaneamente"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "acc",
+          "nome": "Stessa accelerazione di gravità, indipendente dalla massa",
+          "sin": [
+            "stessa accelerazione",
+            "accelerazione+gravità",
+            "accelerazione+9,8",
+            "indipendente+massa"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ari",
+          "nome": "Resistenza dell’aria",
+          "sin": [
+            "resistenza dell’aria",
+            "attrito dell’aria",
+            "aria+resistenza",
+            "aria+attrito"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "com",
+          "nome": "Peso maggiore ma anche inerzia maggiore",
+          "sin": [
+            "inerzia",
+            "massa+compensa",
+            "peso+compensa"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "vuo",
+          "nome": "Nel vuoto",
+          "sin": [
+            "vuoto",
+            "senza aria"
+          ],
+          "les": true
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "pesante+cade+più in fretta",
+            "pesante+cade+prima",
+            "più pesante+più veloce"
+          ],
+          "msg": "Senza aria la massa non cambia il tempo di caduta: il corpo più pesante non cade prima."
+        }
+      ]
+    }
+  ]
+}

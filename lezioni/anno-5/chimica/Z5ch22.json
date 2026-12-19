@@ -1,0 +1,422 @@
+{
+  "id": "Z5ch22",
+  "titolo": "PCR, elettroforesi e sequenziamento",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Una goccia di sangue sulla scena di un crimine contiene pochissimo DNA. Come si ottiene abbastanza materiale per analizzarlo? Si copia: una molecola diventa un miliardo in meno di due ore. Un'idea venuta a Kary Mullis nel 1983, premiata con il Nobel nel 1993.",
+    "goals": [
+      "Descrivere i tre passaggi di un ciclo di PCR e calcolare le copie",
+      "Usare il ruolo dei primer e una regola per la temperatura di appaiamento",
+      "Leggere un gel di elettroforesi",
+      "Descrivere il profilo STR e il sequenziamento, e fare calcoli di probabilità e di copertura"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>PCR</b> (reazione a catena della polimerasi). Ogni <b>ciclo</b> ha tre passaggi:<br>1. <b>Denaturazione</b> a circa 95 °C: i due filamenti si separano.<br>2. <b>Appaiamento</b> (50-65 °C): i <b>primer</b>, brevi sequenze complementari alle estremità, si legano.<br>3. <b>Estensione</b> a 72 °C: la DNA polimerasi <b>Taq</b> (da <i>Thermus aquaticus</i>, resistente al calore) allunga i primer.<br>Ogni ciclo <b>raddoppia</b> il DNA bersaglio: dopo n cicli <b>circa 2ⁿ</b> copie.",
+      "esempio_svolto": [
+        "Da 1 molecola, quante copie dopo 30 cicli? E quanto tempo, con 2 minuti per ciclo?",
+        "Copie: 2³⁰ = 1 073 741 824 ≈ <b>10⁹</b>.",
+        "Tempo: 30 · 2 = <b>60 minuti</b>.",
+        "Se l'efficienza è del 90% per ciclo (fattore 1,9): 1,9³⁰ ≈ 2,3·10⁸.",
+        "Ancora centinaia di milioni di copie."
+      ],
+      "prova": {
+        "domanda": "Perché la polimerasi della PCR deve resistere al calore?",
+        "opzioni": [
+          "Funziona solo a 95 °C esatti",
+          "Si usa solo per sterilizzare",
+          "A ogni ciclo si ripassa a 95 °C",
+          "Deve digerire il DNA bersaglio"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Una polimerasi comune si denaturerebbe al primo ciclo."
+      },
+      "perche": "La crescita esponenziale rende la PCR una «fotocopiatrice» molto potente. Un po' di impurità o inefficienza riducono il risultato ma non lo azzerano."
+    },
+    {
+      "testo": "<b>I primer</b> (di solito 18-25 basi) decidono <b>quale</b> tratto di DNA è copiato: uno <b>forward</b> e uno <b>reverse</b>, complementari ai due filamenti alle estremità del bersaglio. Per un primer corto (≤14 basi) la temperatura di fusione si stima con la <b>regola di Wallace</b>: <b>T<sub>m</sub> ≈ 2·(A+T) + 4·(G+C)</b> °C. Le coppie G–C pesano di più perché hanno 3 legami a idrogeno.",
+      "esempio_svolto": [
+        "Primer 5′-ATGCGCTAGCATGC-3′ (14 basi). Stima la T<sub>m</sub>.",
+        "Conta: A+T = 6 (A: 3, T: 3); G+C = 8 (G: 4, C: 4).",
+        "T<sub>m</sub> = 2 · 6 + 4 · 8 = 12 + 32.",
+        "T<sub>m</sub> ≈ <b>44 °C</b>.",
+        "La temperatura di appaiamento si sceglie qualche grado sotto la T<sub>m</sub>."
+      ],
+      "prova": {
+        "domanda": "Quale primer ha la Tₘ più alta con la regola di Wallace?",
+        "opzioni": [
+          "ATATATAT",
+          "GCGCGCGC",
+          "AATTAATT",
+          "ATATGGAT"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Ha solo coppie G–C: 8 · 4 = 32 °C. Gli altri hanno più A–T."
+      },
+      "perche": "La regola è approssimata e vale per primer corti: per quelli lunghi si usano formule che tengono conto dei sali e della sequenza."
+    },
+    {
+      "testo": "<b>Elettroforesi su gel di agarosio.</b> Il DNA, carico <b>negativamente</b> (fosfati), migra nel gel verso il polo <b>positivo</b>. I frammenti piccoli passano meglio fra le maglie del gel e <b>vanno più lontano</b>. Insieme ai campioni si carica un <b>marcatore di peso molecolare</b> (ladder) di lunghezza nota. Con un colorante fluorescente si leggono le bande. Esistono relazioni quasi lineari fra distanza e logaritmo della lunghezza.",
+      "esempio_svolto": [
+        "Il plasmide ricombinante di 6200 bp è tagliato con EcoRI nei due siti ai lati dell'inserto. Quali bande attendi?",
+        "Il plasmide originale (vettore) dopo il taglio: 5000 bp.",
+        "L'inserto: 1200 bp.",
+        "Somma: 5000 + 1200 = 6200 bp, come il plasmide intero.",
+        "Bande: <b>5000 e 1200 bp</b>. La più grande è più vicina ai pozzetti."
+      ],
+      "prova": {
+        "domanda": "In quale direzione migra il DNA in un gel?",
+        "opzioni": [
+          "Verso il polo positivo",
+          "Verso il polo negativo",
+          "Resta fermo",
+          "Verso il centro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per le cariche negative dei fosfati."
+      },
+      "perche": "In un gel i frammenti si ordinano per dimensione. La somma delle lunghezze dei frammenti torna al totale: è un controllo."
+    },
+    {
+      "testo": "<b>Profilo STR e impronta genetica.</b> Gli <b>STR</b> sono ripetizioni di brevi sequenze (per esempio GATA) in punti precisi del genoma: il <b>numero di ripetizioni</b> varia da persona a persona. Si amplificano con PCR e si separano per lunghezza. Alec Jeffreys introdusse l'impronta genetica nel 1984. Si usa in indagini e per la paternità. Per la <b>regola del prodotto</b>, la probabilità che due persone non imparentate coincidano su più loci è il prodotto delle frequenze.",
+      "esempio_svolto": [
+        "Una combinazione ha frequenza 1/10 in ciascuno di 5 loci indipendenti. Qual è la probabilità di coincidenza casuale?",
+        "Prodotto: (1/10)⁵ = 1/100 000.",
+        "P = <b>10⁻⁵</b>, cioè 1 su 100 000.",
+        "Con 13 loci con la stessa frequenza: (1/10)¹³ = 10⁻¹³.",
+        "I profili usati nelle indagini sono molto più selettivi."
+      ],
+      "prova": {
+        "domanda": "Se in 4 loci indipendenti ogni combinazione ha frequenza 1/20, quale è la probabilità di coincidenza?",
+        "opzioni": [
+          "1/160 000",
+          "1/80",
+          "1/20",
+          "1/800"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "20⁴ = 160 000."
+      },
+      "perche": "La probabilità di coincidenza dipende dal numero di loci e dalle frequenze. Meno forte è la regola per parenti stretti: i loci non sono indipendenti."
+    },
+    {
+      "testo": "<b>Sequenziamento.</b> Metodo di <b>Sanger</b> (1977; Nobel 1980): i <b>dideossinucleotidi</b> bloccano l'allungamento e producono frammenti di tutte le lunghezze, marcati. Il <b>Progetto Genoma Umano</b> (1990-2003) richiese 13 anni. Il sequenziamento di nuova generazione (<b>NGS</b>) legge milioni di frammenti in parallelo; il costo di un genoma è sceso da miliardi di dollari a poche centinaia (ordine di grandezza). La <b>copertura</b> è quante volte, in media, ogni base è letta.",
+      "esempio_svolto": [
+        "Per sequenziare un genoma di 3,2 Gb con copertura 30× e letture di 150 basi, quante letture servono?",
+        "Basi totali da leggere: 3,2·10⁹ · 30 = 9,6·10¹⁰.",
+        "Letture: 9,6·10¹⁰ / 150 = <b>6,4·10⁸</b>.",
+        "Circa 640 milioni di letture.",
+        "Per questo servono macchine che leggono in parallelo."
+      ],
+      "prova": {
+        "domanda": "Che cosa indica una copertura di 30×?",
+        "opzioni": [
+          "Il genoma è lungo 30 volte di più",
+          "Ci sono 30 errori in tutto",
+          "Ogni base è letta in media 30 volte",
+          "Il costo è 30 volte minore"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È la profondità media del sequenziamento."
+      },
+      "perche": "La copertura serve a correggere gli errori: se una base è letta 30 volte, un errore casuale è una rarità."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quante copie del bersaglio si hanno, teoricamente, dopo 10 cicli di PCR da 1 molecola?",
+      "risposta_numerica": 1024,
+      "tolleranza": 1,
+      "suggerimento": "2¹⁰.",
+      "spiegazione": "2¹⁰ = 1024."
+    },
+    {
+      "domanda": "Quanti cicli servono, come minimo, per superare le 1000 copie (2ⁿ maggiore di 1000)?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "2⁹ = 512; 2¹⁰ = 1024.",
+      "spiegazione": "n = 10."
+    },
+    {
+      "domanda": "Stima Tₘ con 2(A+T) + 4(G+C) per ATGCATGC, in °C.",
+      "risposta_numerica": 24,
+      "tolleranza": 0.5,
+      "suggerimento": "4 A+T e 4 G+C: 2·4 + 4·4.",
+      "spiegazione": "8 + 16 = 24 °C."
+    },
+    {
+      "domanda": "Un plasmide di 5000 bp è tagliato in due punti e produce un frammento di 1200 bp e un secondo frammento. Quanto è lungo il secondo, in bp?",
+      "risposta_numerica": 3800,
+      "tolleranza": 1,
+      "suggerimento": "Sottrai.",
+      "spiegazione": "5000 − 1200 = 3800 bp."
+    },
+    {
+      "domanda": "Quanti legami a idrogeno ha un primer di 10 basi con 4 A–T e 6 G–C (a doppio filamento)?",
+      "risposta_numerica": 26,
+      "tolleranza": 0.1,
+      "suggerimento": "4·2 + 6·3.",
+      "spiegazione": "8 + 18 = 26."
+    },
+    {
+      "domanda": "Quale polimerasi è usata nella PCR?",
+      "opzioni": [
+        "Ligasi",
+        "Taq",
+        "Pepsina",
+        "RuBisCO"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Taq",
+      "spiegazione": "Proviene da Thermus aquaticus."
+    },
+    {
+      "domanda": "Quale frammento migra più lontano in un gel di agarosio?",
+      "opzioni": [
+        "Il più lungo",
+        "Quello con più G–C",
+        "Nessuno, restano fermi",
+        "Il più corto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il più corto",
+      "spiegazione": "Le molecole piccole attraversano più facilmente le maglie."
+    },
+    {
+      "domanda": "Per un genoma di 6 Gb con copertura 20× e letture di 100 basi, quante letture servono? Indica in milioni.",
+      "risposta_numerica": 1200,
+      "tolleranza": 1,
+      "suggerimento": "6·10⁹ · 20 / 100.",
+      "spiegazione": "1,2·10⁹ letture = 1200 milioni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-22-b",
+      "type": "problema",
+      "lez": "Z5ch22",
+      "liv": "base",
+      "titolo": "La PCR cresce in modo esponenziale",
+      "min": 5,
+      "q": "A ogni ciclo di PCR il numero di copie raddoppia (efficienza del 100%). Parti da 1 molecola.",
+      "parti": [
+        {
+          "q": "Quante copie dopo 10 cicli?",
+          "sol": {
+            "v": 1024
+          },
+          "svolto": [
+            "2¹⁰ = 1024."
+          ]
+        },
+        {
+          "q": "Quante copie dopo 20 cicli?",
+          "sol": {
+            "v": 1048576,
+            "tolRel": 0.001
+          },
+          "svolto": [
+            "2²⁰ = 1 048 576."
+          ]
+        },
+        {
+          "q": "Quanti minuti per 30 cicli, con 2 minuti per ciclo?",
+          "sol": {
+            "v": 60,
+            "u": "min",
+            "tol": 0.1
+          },
+          "svolto": [
+            "30 · 2 = 60 minuti: con 2³⁰ ≈ 10⁹ copie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-22-m",
+      "type": "problema",
+      "lez": "Z5ch22",
+      "liv": "medio",
+      "titolo": "La temperatura del primer",
+      "min": 7,
+      "q": "Stima della Tm con la regola di Wallace: Tm = 2·(A+T) + 4·(G+C), in °C. Primer 5′-ATGCGCTAGCATGC-3′.",
+      "parti": [
+        {
+          "q": "Quante basi A+T contiene?",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "Conta le A e le T."
+          ],
+          "svolto": [
+            "A 3, T 3: totale 6."
+          ]
+        },
+        {
+          "q": "Quante basi G+C contiene?",
+          "sol": {
+            "v": 8
+          },
+          "svolto": [
+            "G 4, C 4: totale 8."
+          ]
+        },
+        {
+          "q": "Quanto vale la Tm in °C?",
+          "sol": {
+            "v": 44,
+            "u": "°C",
+            "tol": 0.5
+          },
+          "svolto": [
+            "2 · 6 + 4 · 8 = 12 + 32 = 44 °C."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-22-v",
+      "type": "problema",
+      "lez": "Z5ch22",
+      "liv": "verifica",
+      "titolo": "Profili del DNA e sequenziamento",
+      "min": 9,
+      "q": "Calcoli su un profilo di STR e su un sequenziamento.",
+      "parti": [
+        {
+          "q": "Un profilo ha 5 loci indipendenti, ciascuno con frequenza 1/10. Qual è la probabilità di coincidenza? Scrivi l'esponente di 10 (negativo).",
+          "sol": {
+            "v": -5
+          },
+          "hint": [
+            "(1/10)⁵."
+          ],
+          "svolto": [
+            "(1/10)⁵ = 10⁻⁵: 1 su 100 000."
+          ]
+        },
+        {
+          "q": "Con 13 loci, ciascuno con frequenza 1/10, che esponente ottieni?",
+          "sol": {
+            "v": -13
+          },
+          "svolto": [
+            "(1/10)¹³ = 10⁻¹³."
+          ]
+        },
+        {
+          "q": "Per un genoma di 3,2·10⁹ basi con copertura 30× servono 9,6·10¹⁰ basi. Quante letture da 150 basi, in milioni?",
+          "sol": {
+            "v": 640,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "9,6·10¹⁰ / 150 = 6,4·10⁸."
+          ],
+          "errs": [
+            {
+              "v": 6.4,
+              "msg": "6,4·10⁸ sono 640 milioni, non 6,4."
+            }
+          ],
+          "svolto": [
+            "6,4·10⁸ letture = 640 milioni."
+          ]
+        },
+        {
+          "q": "Un gel di agarosio separa i frammenti di DNA in base a quale proprietà?",
+          "kind": "scelta",
+          "o": [
+            "La sequenza delle basi",
+            "Il colore del frammento",
+            "La lunghezza, a carica uniforme",
+            "Il contenuto di G–C soltanto"
+          ],
+          "a": 2,
+          "hint": [
+            "Il DNA è un acido con cariche negative lungo tutto lo scheletro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-22-c",
+      "type": "completa",
+      "lez": "Z5ch22",
+      "liv": "base",
+      "titolo": "I tre passaggi della PCR",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Nella {{s:*denaturazione|estensione|ibridazione}} (circa 95 °C) i due filamenti si separano.",
+        "Nell'{{t:appaiamento}} i primer si legano al DNA stampo.",
+        "Nell'estensione la DNA polimerasi {{s:*Taq|ligasi|elicasi}} allunga i primer.",
+        "La Taq proviene da un batterio {{s:*termofilo|psicrofilo|aerobio obbligato}}."
+      ]
+    },
+    {
+      "id": "esz5ch-22-ap",
+      "type": "aperta",
+      "lez": "Z5ch22",
+      "liv": "medio",
+      "titolo": "Come funziona la PCR",
+      "q": "Descrivi un ciclo di PCR e spiega perché serve una polimerasi termostabile.",
+      "parole": [
+        50,
+        130
+      ],
+      "traccia": [
+        "Quali sono i tre passaggi?",
+        "Che temperatura raggiunge la denaturazione?"
+      ],
+      "modello": "Un ciclo ha tre passaggi. Nella denaturazione, a circa 95 °C, i due filamenti del DNA si separano. Nell'appaiamento, a una temperatura più bassa, i primer si legano alle sequenze complementari. Nell'estensione, a circa 72 °C, la DNA polimerasi allunga i primer e copia il filamento. A ogni ciclo il numero di copie raddoppia. Si usa la Taq, un enzima del batterio termofilo Thermus aquaticus, perché resiste a 95 °C: una polimerasi comune si denaturerebbe al primo ciclo.",
+      "concetti": [
+        {
+          "k": "den",
+          "nome": "Denaturazione a circa 95 °C",
+          "sin": [
+            "denatur",
+            "95",
+            "separa"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "app",
+          "nome": "Appaiamento dei primer",
+          "sin": [
+            "primer",
+            "appaia",
+            "ibrid"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "est",
+          "nome": "Estensione con polimerasi",
+          "sin": [
+            "estension",
+            "polimerasi",
+            "72"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "taq",
+          "nome": "Taq termostabile",
+          "sin": [
+            "taq",
+            "termostabil",
+            "termofil",
+            "resist"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "r3",
+  "titolo": "La retta per due punti",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Due città sulla mappa: esiste una sola strada rettilinea che le collega. Allo stesso modo, due punti determinano una sola retta, e puoi trovarne l'equazione in due passi.",
+    "goals": [
+      "Trovare m e q da due punti",
+      "Scrivere la retta per un punto con data pendenza",
+      "Controllare il risultato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dati A(x₁, y₁) e B(x₂, y₂): 1) calcola <b>m = (y₂ − y₁)/(x₂ − x₁)</b>; 2) sostituisci un punto in y = mx + q per trovare q. Prova a spostare i punti: l'equazione si aggiorna.",
+      "spiegazioni_alternative": [
+        "Prima trovi quanto è inclinata (m), poi quanto è \"alzata\" (q)."
+      ],
+      "esempio_svolto": [
+        "Retta per A(1, 3) e B(3, 7)",
+        "m = (7 − 3)/(3 − 1) = 4/2 = <b>2</b>.",
+        "Sostituisci A in y = 2x + q: 3 = 2·1 + q, quindi q = <b>1</b>.",
+        "La retta è <b>y = 2x + 1</b>."
+      ],
+      "prova": {
+        "domanda": "Retta per (1, 2) e (3, 8): quanto vale m?",
+        "opzioni": [
+          "6",
+          "1/3",
+          "3",
+          "−3"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "(8 − 2)/(3 − 1) = 3."
+      },
+      "perche": "Due punti bastano perché danno due informazioni: la pendenza (dal confronto tra i punti) e un punto da cui passare (che fissa q).",
+      "interattivo": true
+    },
+    {
+      "testo": "Formula diretta, utile quando conosci un punto e la pendenza: <b>y − y₁ = m(x − x₁)</b>. Poi la sviluppi per ottenere y = mx + q.",
+      "spiegazioni_alternative": [
+        "Parti dal punto noto e \"muoviti\" di m per ogni unità: ottieni tutti gli altri."
+      ],
+      "esempio_svolto": [
+        "Retta con m = −2 passante per (1, 4)",
+        "Scrivi: y − 4 = −2(x − 1).",
+        "Sviluppa: y − 4 = −2x + 2.",
+        "Isola y: <b>y = −2x + 6</b>."
+      ],
+      "prova": {
+        "domanda": "Retta con m = −2 per il punto (1, 4):",
+        "opzioni": [
+          "y = −2x + 6",
+          "y = −2x + 4",
+          "y = 2x + 2",
+          "y = −2x + 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y − 4 = −2(x − 1) dà y = −2x + 6."
+      },
+      "perche": "Dice che la variazione di y rispetto al punto è m volte la variazione di x. È la definizione di pendenza scritta al contrario.",
+      "interattivo": true
+    },
+    {
+      "testo": "Controlla sempre l'equazione trovata: sostituisci le coordinate dei <b>due</b> punti. Se anche uno solo non torna, c'è un errore (spesso un segno).",
+      "spiegazioni_alternative": [
+        "Se un punto non torna, ricontrolla prima il segno di Δy e Δx quando hai calcolato m."
+      ],
+      "esempio_svolto": [
+        "Verifica di y = 2x + 1 con A(1, 3) e B(3, 7)",
+        "Punto A: 2·1 + 1 = <b>3</b>. Torna.",
+        "Punto B: 2·3 + 1 = <b>7</b>. Torna."
+      ],
+      "perche": "Un'equazione sbagliata può sembrare ragionevole. La sostituzione ti dà una prova in dieci secondi, senza chiedere a nessuno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Retta per A(1, 3) e B(3, 7): quanto vale m?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "(7 − 3)/(3 − 1).",
+      "spiegazione": "4/2 = 2."
+    },
+    {
+      "domanda": "Stessa retta: quanto vale q?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "3 = 2·1 + q.",
+      "spiegazione": "q = 1."
+    },
+    {
+      "domanda": "Retta con m = −2 passante per (1, 4):",
+      "opzioni": [
+        "y = −2x + 6",
+        "y = −2x + 4",
+        "y = 2x + 2",
+        "y = −2x + 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = −2x + 6",
+      "spiegazione": "y − 4 = −2(x − 1)."
+    },
+    {
+      "domanda": "Retta per (0, 5) e (2, 1): quanto vale m?",
+      "risposta_numerica": -2,
+      "tolleranza": 0.01,
+      "suggerimento": "(1 − 5)/(2 − 0).",
+      "spiegazione": "−4/2 = −2."
+    },
+    {
+      "domanda": "Come controlli l'equazione trovata?",
+      "opzioni": [
+        "Sostituendo i due punti",
+        "Guardando solo m",
+        "Non serve",
+        "Calcolando la distanza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sostituendo i due punti",
+      "spiegazione": "Entrambi i punti devono verificarla."
+    }
+  ]
+}

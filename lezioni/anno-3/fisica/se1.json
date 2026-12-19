@@ -1,0 +1,138 @@
+{
+  "id": "se1",
+  "titolo": "Secondo principio della termodinamica",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il caffè si raffredda da solo, non si scalda da solo. Il primo principio permetterebbe entrambe le cose. Il secondo principio spiega perché i processi hanno un verso.",
+    "goals": [
+      "Enunciare Kelvin-Planck e Clausius",
+      "Distinguere processi reversibili e irreversibili",
+      "Capire perché non esiste il moto perpetuo di seconda specie",
+      "Collegare frigoriferi e pompe di calore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Enunciato di Clausius</b>: è impossibile realizzare una trasformazione il cui <b>unico</b> risultato sia il passaggio di calore da un corpo freddo a uno caldo. (Il calore va spontaneamente dal caldo al freddo.) <b>Enunciato di Kelvin-Planck</b>: è impossibile realizzare una trasformazione ciclica il cui unico risultato sia trasformare in lavoro tutto il calore preso da <b>una sola sorgente</b>. I due enunciati sono equivalenti.",
+      "spiegazioni_alternative": [
+        "Frigoriferi e condizionatori trasferiscono calore dal freddo al caldo, ma consumano lavoro: l'enunciato dice \"unico risultato\", quindi serve lavoro in più."
+      ],
+      "esempio_svolto": [
+        "Un frigorifero estrae 300 J dall'interno e ne cede 400 J nella stanza",
+        "Lavoro consumato: 400 − 300 = <b>100 J</b>"
+      ],
+      "prova": {
+        "domanda": "Il calore passa spontaneamente…",
+        "opzioni": [
+          "dal caldo al freddo",
+          "dal freddo al caldo",
+          "in entrambi i versi",
+          "mai"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Clausius."
+      },
+      "perche": "Il primo principio non impedisce di prendere calore dall'oceano e trasformarlo in lavoro (energia conservata), ma nessuna nave ha mai viaggiato così. Serve un'altra legge, che dice che il calore non può essere convertito integralmente in lavoro in un ciclo."
+    },
+    {
+      "testo": "<b>Reversibile e irreversibile</b>. Una trasformazione è <b>reversibile</b> se può essere percorsa all'indietro passando per gli stessi stati di equilibrio, senza lasciare traccia nell'ambiente. È un ideale: richiede processi infinitamente lenti e senza attriti. Tutti i processi reali sono <b>irreversibili</b>: attrito, urti anelastici, conduzione del calore con ΔT finito, mescolamento, espansione libera. Il secondo principio dà un verso preferito al tempo.",
+      "spiegazioni_alternative": [
+        "Reversibile = \"posso tornare indietro come in un filmato al contrario senza che nessuno si accorga\". Quasi mai possibile."
+      ],
+      "esempio_svolto": [
+        "Quali sono irreversibili?",
+        "Un pendolo senza attrito (quasi reversibile)",
+        "Un cubetto di ghiaccio in acqua calda: <b>irreversibile</b>",
+        "Una gomma stropicciata che si scalda: <b>irreversibile</b>"
+      ],
+      "prova": {
+        "domanda": "Un processo con attrito è…",
+        "opzioni": [
+          "irreversibile",
+          "reversibile",
+          "adiabatico",
+          "isotermo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dissipazione."
+      },
+      "perche": "Un film di una tazza che cade e si frantuma è plausibile; al contrario sembra assurdo, anche se nessuna legge della meccanica (invariante per inversione temporale) lo vieterebbe. È la statistica di un numero enorme di molecole che rende l'inverso incredibilmente improbabile."
+    },
+    {
+      "testo": "<b>Frigoriferi e pompe di calore</b>. Una macchina frigorifera preleva Q_f dalla sorgente fredda, cede Q_c = Q_f + L a quella calda, consumando lavoro L. <b>Efficienza</b> (COP) del frigo: <b>ε = Q_f/L</b>; della pompa di calore: <b>Q_c/L</b>. Valori tipici 3–5: per 1 J di elettricità si \"sposta\" 4 J di calore. Una pompa di calore riscalda la casa molto meglio di una stufa elettrica (1 J → 1 J).",
+      "spiegazioni_alternative": [
+        "Una pompa di calore è un frigorifero che \"raffredda l'esterno\" per riscaldare l'interno."
+      ],
+      "esempio_svolto": [
+        "Frigo con ε = 4 e L = 100 J",
+        "Q_f = 400 J estratti",
+        "Q_c = 500 J ceduti alla stanza."
+      ],
+      "prova": {
+        "domanda": "Il frigorifero funziona perché…",
+        "opzioni": [
+          "si spende lavoro",
+          "non vale il secondo principio",
+          "il calore sale da solo",
+          "si crea energia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Clausius."
+      },
+      "perche": "Spostare calore costa meno che produrlo. Non viola il secondo principio: il flusso innaturale (freddo → caldo) è \"pagato\" con lavoro."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Frigo: ε = 3, L = 200 J. Q_f estratto (J):",
+      "risposta_numerica": 600,
+      "tolleranza": 1,
+      "suggerimento": "ε·L.",
+      "spiegazione": "600."
+    },
+    {
+      "domanda": "Il moto perpetuo di seconda specie violerebbe…",
+      "opzioni": [
+        "il secondo principio",
+        "il primo principio",
+        "la gravità",
+        "Newton"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il secondo principio",
+      "spiegazione": "Kelvin."
+    },
+    {
+      "domanda": "Quale è irreversibile?",
+      "opzioni": [
+        "la conduzione di calore con ΔT finito",
+        "un pendolo ideale",
+        "un gas in quasi-equilibrio",
+        "un'onda in un mezzo ideale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la conduzione di calore con ΔT finito",
+      "spiegazione": "Flusso spontaneo."
+    },
+    {
+      "domanda": "Q_f = 600 J, Q_c = 800 J: lavoro consumato (J)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "Qc − Qf.",
+      "spiegazione": "200."
+    },
+    {
+      "domanda": "Una pompa di calore, per 1 J di lavoro, cede in casa…",
+      "opzioni": [
+        "più di 1 J",
+        "esattamente 1 J",
+        "meno di 1 J",
+        "0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "più di 1 J",
+      "spiegazione": "Q_c = Q_f + L."
+    }
+  ]
+}

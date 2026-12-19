@@ -1,0 +1,296 @@
+{
+  "id": "Z2in08",
+  "titolo": "Il primo condizionale",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Il tuo amico dice: «If it rains tomorrow, we'll cancel the picnic.» Non è sicuro che pioverà. Ma se piove, la conseguenza è certa. È il primo condizionale: una situazione <i>reale</i> nel futuro, con una conseguenza probabile.",
+    "goals": [
+      "Formare il primo condizionale (if + present simple, will + infinito)",
+      "Distinguerlo dal condizionale zero",
+      "Non usare will nell'if-clause",
+      "Usare unless, when, as soon as e in case"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>primo condizionale</b> parla di una situazione <b>possibile nel futuro</b>. <b>If</b> + <b>present simple</b>, <b>will</b> + infinito. <i>If it rains tomorrow, we will stay at home.</i> Il tempo futuro è nella frase principale; l'if-clause, anche se parla del futuro, <b>resta al present simple</b>. Negativa: <i>won't</i>. Domanda: <i>What will you do if you fail?</i>",
+      "esempio_svolto": [
+        "Completa la frase",
+        "Frase: «If I (finish) early, I (call) you.»",
+        "If-clause: present simple: finish.",
+        "Main clause: will + infinito: will call.",
+        "Frase: If I finish early, I will call you."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "If she studied, she will pass the exam.",
+          "If she studies, she will pass the exam.",
+          "If she will study, she will pass the exam.",
+          "If she studies, she passes the exam tomorrow."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "If + present simple, will + infinito."
+      },
+      "perche": "L'italiano usa il futuro in tutte e due le parti: «se pioverà, resteremo a casa». L'inglese usa il present simple dopo if e il futuro solo nella conseguenza. È la differenza più importante.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Come si riconosce?</b> Nel <b>primo condizionale</b> la situazione è <b>reale</b> e <b>futura</b>: puoi aggiungere <i>tomorrow, next week, soon</i>. Nel <b>zero</b> la verità è <b>sempre</b> valida. Confronta: <i>If you heat ice, it melts</i> (zero, sempre). <i>If the ice melts, the river will rise</i> (primo, una situazione precisa). Anche i verbi modali (<i>can, may, should</i>) possono sostituire will.",
+      "esempio_svolto": [
+        "Riconosci il tipo",
+        "Frase: «If I pass the test, I'll celebrate.»",
+        "Un test preciso nel futuro: primo condizionale.",
+        "Frase diversa: If I pass a test, I celebrate (ogni volta): zero.",
+        "Il will dice «una volta, prevista»."
+      ],
+      "prova": {
+        "domanda": "Quale frase è un primo condizionale?",
+        "opzioni": [
+          "If it snowed tonight, the school closed.",
+          "If it snowing tonight, the school close.",
+          "If it snows tonight, the school closes.",
+          "If it snows tonight, the school will close."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Situazione precisa nel futuro: will nella principale."
+      },
+      "perche": "La domanda è: «Sto parlando di una regola o di una situazione particolare nel futuro?» Se è una regola, zero. Se è una situazione, primo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Unless</b> = «a meno che... non», cioè <b>if... not</b>. <i>Unless you hurry, you'll miss the bus</i> = <i>If you don't hurry, you'll miss the bus.</i> Con unless il verbo resta <b>affermativo</b>. <b>When</b> e <b>as soon as</b> parlano di qualcosa che <b>succederà sicuramente</b>: <i>I'll call you when I arrive. As soon as he comes, we'll start.</i> Anche qui il present simple dopo la congiunzione, non will.",
+      "esempio_svolto": [
+        "Scegli la parola",
+        "Frase: «I'll text you ___ I get home.» (ci arriverò di sicuro)",
+        "Succede di sicuro: when o as soon as.",
+        "Frase: I'll text you when I get home.",
+        "Se non sei sicuro di tornare: If I get home early, I'll text you."
+      ],
+      "prova": {
+        "domanda": "Quale frase ha lo stesso significato di «If you don't study, you'll fail»?",
+        "opzioni": [
+          "Unless you don't study, you'll fail.",
+          "Unless you studied, you'll fail.",
+          "Unless you will study, you'll fail.",
+          "Unless you study, you'll fail."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Unless = if... not: il verbo dopo unless è affermativo."
+      },
+      "perche": "If dice «non so se succederà», when dice «so che succederà». In italiano si usa lo stesso «quando» e «se» con il futuro: in inglese si cambia la forma del verbo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errori frequenti</b>. 1) <i>If it will rain, we will stay</i>: sbagliato, if-clause al present simple. 2) <i>If I will see him, I will tell him</i>: stesso errore. 3) <i>Unless you don't hurry</i>: doppia negazione. 4) Dimenticare will nella principale: <i>If he comes, I am happy</i> è un altro significato (zero). <b>Will</b> è corretto nell'if-clause solo per una <b>richiesta gentile</b>: <i>If you will wait here, I'll call the manager.</i>",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «If it will be sunny tomorrow, we will go to the beach.»",
+        "Will nella if-clause: errore.",
+        "Frase corretta: If it is sunny tomorrow, we will go to the beach.",
+        "Controllo finale: present simple dopo if, will nella principale."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "If I will see Anna, I'll give her your message.",
+          "If I see Anna, I give her your message tomorrow.",
+          "If I saw Anna, I'll give her your message.",
+          "If I see Anna, I'll give her your message."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "If + present simple, will + infinito."
+      },
+      "perche": "Prima di scrivere, riscrivi la frase italiana in due pezzi: «se» + presente, e conseguenza + will. Poi aggiungi la virgola."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Completa: «If we ___ now, we will catch the train.»",
+      "opzioni": [
+        "left",
+        "are leaving",
+        "leave",
+        "will leave"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "leave",
+      "spiegazione": "If-clause: present simple."
+    },
+    {
+      "domanda": "Completa: «If it rains, we ___ at home.»",
+      "opzioni": [
+        "stays",
+        "will to stay",
+        "will stay",
+        "stay will"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "will stay",
+      "spiegazione": "Principale del primo condizionale: will + infinito."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Unless you hurried, you will be late.",
+        "Unless you hurry, you will be late.",
+        "Unless you don't hurry, you will be late.",
+        "Unless you will hurry, you will be late."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Unless you hurry, you will be late.",
+      "spiegazione": "Unless vuole il verbo affermativo al present simple."
+    },
+    {
+      "domanda": "Quale frase è un primo condizionale?",
+      "opzioni": [
+        "If you heat ice, it melts.",
+        "If I get the job, I will move to Milan.",
+        "If I got the job, I would move to Milan.",
+        "If I get the job, I moved to Milan."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "If I get the job, I will move to Milan.",
+      "spiegazione": "Situazione reale nel futuro: if + present, will."
+    },
+    {
+      "domanda": "Completa: «I'll call you as soon as I ___ there.»",
+      "opzioni": [
+        "will get",
+        "got",
+        "am getting",
+        "get"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "get",
+      "spiegazione": "Dopo as soon as: present simple."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "If he comes, I'll be happy.",
+        "I'll be happy if he comes.",
+        "When he comes, I'll be happy.",
+        "If he will come, I'll be happy."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "If he will come, I'll be happy.",
+      "spiegazione": "Will non va nell'if-clause."
+    },
+    {
+      "domanda": "Traduci: «Se domani farà bel tempo, andremo al mare.»",
+      "opzioni": [
+        "If the weather is nice tomorrow, we will go to the beach.",
+        "If the weather will be nice tomorrow, we go to the beach.",
+        "If the weather is nice tomorrow, we are going to the beach for.",
+        "If the weather would be nice, we will go to beach."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "If the weather is nice tomorrow, we will go to the beach.",
+      "spiegazione": "If + present simple, will + infinito."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in08-a",
+      "type": "completa",
+      "lez": "Z2in08",
+      "liv": "base",
+      "titolo": "Primo condizionale",
+      "q": "Scrivi la forma giusta del verbo tra parentesi.",
+      "lingua": "en",
+      "righe": [
+        "If it rains tomorrow, we {{t:will stay|’ll stay|'ll stay}} (stay) at home.",
+        "If I {{t:see}} (see) Anna, I'll tell her.",
+        "She {{t:will pass|’ll pass|'ll pass}} (pass) the exam if she studies.",
+        "If you {{t:don't|do not|don’t}} hurry, you'll miss the bus."
+      ],
+      "hint": [
+        "If + present simple. Nella principale: will + infinito."
+      ],
+      "svolto": [
+        "Principale: will stay.",
+        "If-clause: present simple.",
+        "Principale: will pass.",
+        "Negativa: don't hurry."
+      ]
+    },
+    {
+      "id": "esz2in08-b",
+      "type": "problema",
+      "lez": "Z2in08",
+      "liv": "medio",
+      "titolo": "Unless, when e if",
+      "q": "Scegli la risposta giusta.",
+      "lingua": "en",
+      "min": 5,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale frase ha lo stesso senso di «If you don't study, you'll fail»?",
+          "o": [
+            "Unless you don't study, you'll fail.",
+            "Unless you studied, you'll fail.",
+            "Unless you will study, you'll fail.",
+            "Unless you study, you'll fail."
+          ],
+          "a": 3,
+          "svolto": [
+            "Unless = if... not, con il verbo affermativo."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è sbagliata?",
+          "o": [
+            "If he comes, I'll be happy.",
+            "When he comes, I'll be happy.",
+            "I'll be happy if he comes.",
+            "If he will come, I'll be happy."
+          ],
+          "a": 3,
+          "svolto": [
+            "Will non va nell'if-clause."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «I'll call you as soon as I ___ there.» (arrivare)",
+          "sol": [
+            "get",
+            "arrive",
+            "am"
+          ],
+          "svolto": [
+            "Dopo as soon as: present simple."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in08-c",
+      "type": "completa",
+      "lez": "Z2in08",
+      "liv": "verifica",
+      "titolo": "Correggi le frasi",
+      "q": "Scrivi la forma corretta.",
+      "lingua": "en",
+      "righe": [
+        "If it will rain, we stay at home. → If it {{t:rains}} , we will stay at home.",
+        "If I will see him, I tell him. → If I {{t:see}} him, I will tell him.",
+        "Unless you don't hurry, you'll be late. → Unless you {{t:hurry}} , you'll be late.",
+        "When I will arrive, I'll call you. → When I {{t:arrive}} , I'll call you."
+      ],
+      "hint": [
+        "Dopo if, unless e when: present simple."
+      ],
+      "svolto": [
+        "If it rains.",
+        "If I see him.",
+        "Unless you hurry.",
+        "When I arrive."
+      ]
+    }
+  ]
+}

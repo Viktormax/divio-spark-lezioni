@@ -1,0 +1,419 @@
+{
+  "id": "Z2ch16",
+  "titolo": "Dai coefficienti ai rapporti molari",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Per fare 24 pancake la ricetta chiede 2 uova ogni 200 g di farina. Se hai 6 uova, sai che servono 600 g. Nessuno chiede la formula. In chimica funziona uguale: i coefficienti di un'equazione sono i «rapporti della ricetta». Con essi si prevede quanto prodotto si ottiene e quanto reagente serve.",
+    "goals": [
+      "Ricordare il legame tra massa, massa molare e moli",
+      "Leggere i coefficienti come rapporti molari",
+      "Risolvere problemi mol-mol con una proporzione",
+      "Usare la tabella prima-durante-dopo e i rapporti tra volumi di gas"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dal 1° anno: <b>n = m / M</b> trasforma i grammi in moli. Dal 2° anno i grammi si usano per arrivare alle moli, poi si lavora <b>solo con le moli</b>. I coefficienti di una equazione bilanciata sono i rapporti tra le moli. In N₂ + 3 H₂ → 2 NH₃: 1 mol di N₂ reagisce con 3 mol di H₂ e dà 2 mol di NH₃. I rapporti sono <b>1 : 3 : 2</b>. Valgono per qualunque quantità, purché in proporzione.",
+      "spiegazioni_alternative": [
+        "Come la ricetta: se 3 tazze di H₂ danno 2 tazze di NH₃, 6 tazze ne danno 4."
+      ],
+      "esempio_svolto": [
+        "Quante moli di NH₃ si formano da 6,0 mol di H₂? (N₂ + 3 H₂ → 2 NH₃)",
+        "Rapporto H₂ : NH₃ = 3 : 2.",
+        "Proporzione: 6,0 : x = 3 : 2.",
+        "x = 6,0 · 2 / 3 = <b>4,0 mol</b> di NH₃."
+      ],
+      "prova": {
+        "domanda": "Da 2,0 mol di N₂ (N₂ + 3 H₂ → 2 NH₃) quante moli di H₂ servono?",
+        "opzioni": [
+          "2,0 mol",
+          "3,0 mol",
+          "4,0 mol",
+          "6,0 mol"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Rapporto N₂ : H₂ = 1 : 3. Raddoppia: 2,0 · 3 = 6,0."
+      },
+      "perche": "Le molecole reagiscono secondo numeri interi. Le moli sono lo stesso conteggio in un numero di molecole molto grande."
+    },
+    {
+      "testo": "Metodo in quattro passi. <b>1</b> Equazione bilanciata. <b>2</b> Scrivi le moli del dato. <b>3</b> Moltiplica per il <b>fattore di conversione molare</b>: (coefficiente di quello che cerchi) / (coefficiente di quello che conosci). <b>4</b> Controlla che l'unità sia mol. Per C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O: da 2,0 mol di propano, O₂ = 2,0 · 5/1 = 10 mol; CO₂ = 2,0 · 3/1 = 6,0 mol; H₂O = 2,0 · 4/1 = 8,0 mol.",
+      "esempio_svolto": [
+        "Con la stessa reazione quante moli di propano servono per produrre 12 mol di CO₂?",
+        "Cerco C₃H₈ e conosco CO₂.",
+        "Fattore: coefficiente cercato (1) / coefficiente noto (3).",
+        "n = 12 · 1/3 = <b>4,0 mol</b> di C₃H₈."
+      ],
+      "prova": {
+        "domanda": "Quante moli di H₂O si formano da 3,0 mol di C₃H₈?",
+        "opzioni": [
+          "12 mol",
+          "4,0 mol",
+          "3,0 mol",
+          "7,0 mol"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rapporto 4 : 1 → 3,0 · 4 = 12."
+      },
+      "perche": "La frazione è scritta in modo che l'unità del dato si semplifichi: mol di CO₂ al numeratore e al denominatore."
+    },
+    {
+      "testo": "La <b>tabella prima-durante-dopo</b> tiene in ordine i conti. Righe: iniziale, variazione (−x per i reagenti, +x per i prodotti, in proporzione ai coefficienti), finale. 2 H₂ + O₂ → 2 H₂O, con 4,0 mol di H₂ e 1,0 mol di O₂. Variazione: H₂ −2x, O₂ −x, H₂O +2x. L'O₂ finisce per primo con x = 1,0. Finale: H₂ 4,0 − 2,0 = <b>2,0 mol</b>, O₂ <b>0</b>, H₂O <b>2,0 mol</b>.",
+      "esempio_svolto": [
+        "CH₄ + 2 O₂ → CO₂ + 2 H₂O con 3,0 mol di CH₄ e 6,0 mol di O₂. Finale?",
+        "Rapporto: 1 CH₄ ogni 2 O₂: le quantità sono già in proporzione.",
+        "Reagiscono completamente: x = 3,0.",
+        "Finale: CH₄ 0, O₂ 0, CO₂ <b>3,0 mol</b>, H₂O <b>6,0 mol</b>."
+      ],
+      "prova": {
+        "domanda": "Nella tabella di 2 H₂ + O₂ → 2 H₂O la variazione di H₂ è −4,0 mol. Quella di O₂ è…",
+        "opzioni": [
+          "−4,0 mol",
+          "+2,0 mol",
+          "−2,0 mol",
+          "−8,0 mol"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il rapporto H₂ : O₂ è 2 : 1, quindi −2,0 mol per O₂."
+      },
+      "perche": "Nella riga di variazione i numeri sono proporzionali ai coefficienti. È il modo di non sbagliare quando non si consuma tutto."
+    },
+    {
+      "testo": "Per i <b>gas</b> alla stessa temperatura e pressione, volumi uguali hanno lo stesso numero di molecole (Avogadro). Quindi i <b>coefficienti sono anche rapporti tra volumi</b>. N₂ + 3 H₂ → 2 NH₃: 1 L di N₂ e 3 L di H₂ danno 2 L di NH₃. Servono volumi misurati alle stesse condizioni. A STP una mole occupa 22,4 L. Non vale per liquidi e solidi, e non vale se un gas è misurato a temperatura diversa dall'altro.",
+      "esempio_svolto": [
+        "Quanti litri di NH₃ si formano da 6,0 L di H₂, alle stesse T e P?",
+        "Rapporto volumi H₂ : NH₃ = 3 : 2.",
+        "V = 6,0 · 2/3 = <b>4,0 L</b> di NH₃.",
+        "Servono 2,0 L di N₂, perché 1 : 3 = x : 6,0."
+      ],
+      "prova": {
+        "domanda": "2 H₂(g) + O₂(g) → 2 H₂O(g). Da 10 L di H₂ servono…",
+        "opzioni": [
+          "10 L di O₂",
+          "20 L di O₂",
+          "2 L di O₂",
+          "5 L di O₂"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Rapporto volumi H₂ : O₂ = 2 : 1."
+      },
+      "perche": "Una mole di qualunque gas occupa lo stesso volume nelle stesse condizioni: i rapporti molari diventano rapporti tra volumi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "N₂ + 3 H₂ → 2 NH₃. Da 1,5 mol di N₂ quante moli di NH₃?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "Rapporto N₂ : NH₃ = 1 : 2.",
+      "spiegazione": "1,5 · 2 = 3,0 mol."
+    },
+    {
+      "domanda": "N₂ + 3 H₂ → 2 NH₃. Quante moli di H₂ servono per produrre 10 mol di NH₃?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "Rapporto H₂ : NH₃ = 3 : 2.",
+      "spiegazione": "10 · 3/2 = 15 mol."
+    },
+    {
+      "domanda": "2 Al + 3 Cl₂ → 2 AlCl₃. Quante moli di Cl₂ servono per 0,40 mol di Al?",
+      "risposta_numerica": 0.6,
+      "tolleranza": 0.01,
+      "suggerimento": "Rapporto Al : Cl₂ = 2 : 3.",
+      "spiegazione": "0,40 · 3/2 = 0,60 mol."
+    },
+    {
+      "domanda": "4 Fe + 3 O₂ → 2 Fe₂O₃. Da 1,2 mol di Fe quante moli di Fe₂O₃?",
+      "risposta_numerica": 0.6,
+      "tolleranza": 0.01,
+      "suggerimento": "Rapporto 4 : 2.",
+      "spiegazione": "1,2 · 2/4 = 0,60 mol."
+    },
+    {
+      "domanda": "Qual è il fattore corretto per passare da mol di O₂ a mol di H₂O in 2 H₂ + O₂ → 2 H₂O?",
+      "opzioni": [
+        "1 mol H₂O / 2 mol O₂",
+        "2 mol H₂O / 2 mol O₂",
+        "2 mol H₂O / 1 mol O₂",
+        "18 g H₂O / 32 g O₂"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2 mol H₂O / 1 mol O₂",
+      "spiegazione": "Si mette al numeratore il coefficiente della sostanza cercata (2) e al denominatore quello del dato (1)."
+    },
+    {
+      "domanda": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Quanti litri di O₂ servono per 5,0 L di CH₄, alle stesse condizioni?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "Rapporto in volume 1 : 2.",
+      "spiegazione": "5,0 · 2 = 10 L."
+    },
+    {
+      "domanda": "Perché i coefficienti valgono come rapporti tra volumi solo per i gas?",
+      "opzioni": [
+        "I gas hanno massa trascurabile sempre",
+        "Stesso volume, stesso numero di molecole",
+        "I solidi non possono reagire tra loro",
+        "I liquidi si comprimono molto bene"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Stesso volume, stesso numero di molecole",
+      "spiegazione": "È l'ipotesi di Avogadro, valida a pari temperatura e pressione."
+    },
+    {
+      "domanda": "2 H₂ + O₂ → 2 H₂O. Si parte da 6,0 mol di H₂ e 2,0 mol di O₂. Quante moli di H₂ avanzano?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "O₂ finisce: reagisce 2,0 mol, quindi H₂ ne usa 4,0.",
+      "spiegazione": "6,0 − 2 · 2,0 = 2,0 mol."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-16-b",
+      "type": "problema",
+      "lez": "Z2ch16",
+      "liv": "base",
+      "titolo": "La sintesi dell'ammoniaca",
+      "min": 5,
+      "q": "N₂ + 3 H₂ → 2 NH₃.",
+      "parti": [
+        {
+          "q": "Quante moli di H₂ servono per 1,5 mol di N₂?",
+          "sol": {
+            "v": 4.5,
+            "u": "mol",
+            "tol": 0.05
+          },
+          "hint": [
+            "Rapporto 1 : 3."
+          ]
+        },
+        {
+          "q": "Quante moli di NH₃ si formano da 1,5 mol di N₂?",
+          "sol": {
+            "v": 3,
+            "u": "mol",
+            "tol": 0.03
+          },
+          "hint": [
+            "Rapporto 1 : 2."
+          ]
+        },
+        {
+          "q": "Quante moli di N₂ servono per ottenere 5,0 mol di NH₃?",
+          "sol": {
+            "v": 2.5,
+            "u": "mol",
+            "tol": 0.03
+          },
+          "hint": [
+            "Rapporto 1 : 2: dividi per 2."
+          ],
+          "errs": [
+            {
+              "v": 10,
+              "msg": "Hai moltiplicato per 2: per cercare N₂ dal NH₃ si divide per 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-16-m",
+      "type": "problema",
+      "lez": "Z2ch16",
+      "liv": "medio",
+      "titolo": "Il propano",
+      "min": 7,
+      "q": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Si bruciano 3,0 mol di propano.",
+      "dati": [
+        "n(C₃H₈) = 3,0 mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di O₂ servono?",
+          "sol": {
+            "v": 15,
+            "u": "mol",
+            "tol": 0.15
+          },
+          "hint": [
+            "Rapporto 1 : 5."
+          ]
+        },
+        {
+          "q": "Quante moli di CO₂ si formano?",
+          "sol": {
+            "v": 9,
+            "u": "mol",
+            "tol": 0.09
+          },
+          "hint": [
+            "Rapporto 1 : 3."
+          ]
+        },
+        {
+          "q": "Quante moli di H₂O si formano?",
+          "sol": {
+            "v": 12,
+            "u": "mol",
+            "tol": 0.12
+          },
+          "hint": [
+            "Rapporto 1 : 4."
+          ]
+        },
+        {
+          "q": "Quante moli di propano servono per ottenere 6,0 mol di CO₂?",
+          "sol": {
+            "v": 2,
+            "u": "mol",
+            "tol": 0.02
+          },
+          "hint": [
+            "Rapporto C₃H₈ : CO₂ = 1 : 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-16-c",
+      "type": "completa",
+      "lez": "Z2ch16",
+      "liv": "medio",
+      "titolo": "Volumi di gas",
+      "min": 5,
+      "q": "Tutti i volumi sono alle stesse temperatura e pressione. 2 H₂ + O₂ → 2 H₂O (vapore).",
+      "righe": [
+        "10 L di H₂ reagiscono con {{n:5}} L di O₂.",
+        "Si formano {{n:10}} L di vapore acqueo.",
+        "20 L di O₂ richiedono {{n:40}} L di H₂."
+      ]
+    },
+    {
+      "id": "esz2ch-16-v",
+      "type": "problema",
+      "lez": "Z2ch16",
+      "liv": "verifica",
+      "titolo": "Tabella prima-durante-dopo",
+      "min": 9,
+      "q": "2 H₂ + O₂ → 2 H₂O. Si mescolano 4,0 mol di H₂ e 3,0 mol di O₂ e si fa reagire tutto ciò che è possibile.",
+      "dati": [
+        "H₂: 4,0 mol",
+        "O₂: 3,0 mol"
+      ],
+      "parti": [
+        {
+          "q": "Quale reagente finisce per primo?",
+          "kind": "scelta",
+          "o": [
+            "O₂",
+            "H₂",
+            "Nessuno dei due"
+          ],
+          "a": 1,
+          "hint": [
+            "4,0/2 = 2,0 contro 3,0/1 = 3,0."
+          ]
+        },
+        {
+          "q": "Quante moli di H₂O si formano?",
+          "sol": {
+            "v": 4,
+            "u": "mol",
+            "tol": 0.04
+          },
+          "hint": [
+            "Rapporto H₂ : H₂O = 1 : 1."
+          ]
+        },
+        {
+          "q": "Quante moli di O₂ avanzano?",
+          "sol": {
+            "v": 1,
+            "u": "mol",
+            "tol": 0.02
+          },
+          "hint": [
+            "Reagiscono 2,0 mol di O₂."
+          ],
+          "svolto": [
+            "O₂ usato = 4,0/2 = 2,0 mol. Avanza 3,0 − 2,0 = 1,0 mol."
+          ]
+        },
+        {
+          "q": "Quante moli di H₂ avanzano?",
+          "sol": {
+            "v": 0,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "hint": [
+            "È il reagente che finisce."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-16-ap",
+      "type": "aperta",
+      "lez": "Z2ch16",
+      "liv": "medio",
+      "titolo": "Coefficienti e grammi",
+      "q": "Uno studente pensa che 2 H₂ + O₂ → 2 H₂O voglia dire «2 g di idrogeno e 1 g di ossigeno». Spiega l'errore e che cosa indicano davvero i coefficienti.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Che cosa contano i coefficienti?",
+        "Che cosa serve per passare ai grammi?"
+      ],
+      "modello": "I coefficienti indicano il rapporto tra molecole, o tra moli, non tra grammi. Due moli di H₂ e una mole di O₂ danno due moli di H₂O. Per passare ai grammi bisogna moltiplicare le moli per la massa molare di ogni sostanza: 4 g di idrogeno e 32 g di ossigeno. Le masse sono diverse perché le molecole hanno masse molari diverse.",
+      "concetti": [
+        {
+          "k": "mol",
+          "nome": "Rapporto tra moli o molecole",
+          "sin": [
+            "moli",
+            "molecole",
+            "mole"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mas",
+          "nome": "Massa molare",
+          "sin": [
+            "massa molare"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "gra",
+          "nome": "Non sono grammi",
+          "sin": [
+            "non grammi",
+            "non sono grammi",
+            "non i grammi",
+            "non in grammi",
+            "grammi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "num",
+          "nome": "4 g e 32 g",
+          "sin": [
+            "4 g",
+            "32 g"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

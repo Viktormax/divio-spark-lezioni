@@ -1,0 +1,261 @@
+{
+  "id": "ch61",
+  "titolo": "La mole e il numero di Avogadro",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Per contare le uova si usano le dozzine. Per contare gli atomi, che sono miliardi di miliardi, serve un'unità molto più grande: la mole.",
+    "goals": [
+      "Definire la mole",
+      "Usare il numero di Avogadro",
+      "Calcolare il numero di particelle"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>mole (mol)</b> è l'unità SI della quantità di sostanza. Una mole contiene <b>6,022 × 10²³</b> particelle (atomi, molecole, ioni): è il <b>numero di Avogadro, Nₐ</b>. È come la dozzina (12), ma molto più grande. Il numero è stato scelto in modo che 1 mole di atomi di C-12 abbia una massa molto vicina a 12 g. Dal 2019 il SI fissa direttamente il valore di Nₐ (6,02214076 × 10²³ mol⁻¹): i 12 g/mol del C-12 sono quindi un valore di fatto, non più esatto per definizione.",
+      "spiegazioni_alternative": [
+        "Una dozzina = 12 cose. Una mole = 6,022 × 10²³ cose. Si usa la parola \"mole\" per cose piccolissime, così il numero in laboratorio è gestibile."
+      ],
+      "prova": {
+        "domanda": "Il numero di Avogadro vale circa…",
+        "opzioni": [
+          "6,02 × 10²³",
+          "6,02 × 10⁻²³",
+          "3,00 × 10⁸",
+          "1,66 × 10⁻²⁷"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Particelle per mole."
+      },
+      "perche": "La mole fa da ponte tra il mondo microscopico (atomi) e quello macroscopico (grammi che si pesano)."
+    },
+    {
+      "testo": "<b>Numero di particelle</b>: <b>N = n × Nₐ</b>, dove n sono le moli. 2 mol di H₂O contengono 2 × 6,02 × 10²³ = <b>1,2 × 10²⁴ molecole</b>. Per i singoli atomi si moltiplica per gli atomi della formula: in 1 mol di H₂O ci sono 2 mol di H e 1 mol di O.",
+      "spiegazioni_alternative": [
+        "Come: 3 dozzine = 36 uova. 3 moli = 3 × Nₐ particelle."
+      ],
+      "esempio_svolto": [
+        "0,5 mol di CO₂",
+        "N = 0,5 × 6,02 × 10²³ = <b>3,01 × 10²³ molecole</b>",
+        "Atomi di O = 2 × 3,01 × 10²³ = <b>6,02 × 10²³</b>"
+      ],
+      "prova": {
+        "domanda": "In 2 mol di molecole quante molecole ci sono?",
+        "opzioni": [
+          "1,2 × 10²⁴",
+          "6,0 × 10²³",
+          "3,0 × 10²³",
+          "2,0 × 10²³"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 × 6,02 × 10²³."
+      },
+      "perche": "Senza questa relazione non si può passare da ciò che si pesa a quante particelle reagiscono."
+    },
+    {
+      "testo": "<b>Perché serve</b>: le reazioni avvengono tra particelle: 2 molecole di H₂ con 1 di O₂ danno 2 di H₂O. Quindi, in moli, 2 mol di H₂ reagiscono con 1 mol di O₂. Con la mole si prepara la stessa proporzione in laboratorio usando grammi.",
+      "spiegazioni_alternative": [
+        "La mole è il \"multiplo di laboratorio\" di una singola molecola: tutte le proporzioni si mantengono."
+      ],
+      "prova": {
+        "domanda": "I coefficienti di una reazione indicano…",
+        "opzioni": [
+          "i rapporti in moli",
+          "le masse",
+          "i volumi sempre",
+          "le temperature"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stesse proporzioni delle molecole."
+      },
+      "perche": "I coefficienti di una reazione bilanciata sono proporzioni in moli."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti atomi in 1 mol di atomi di ferro?",
+      "opzioni": [
+        "6,02 × 10²³ atomi",
+        "26 atomi (numero atomico)",
+        "56 atomi (massa atomica)",
+        "1 solo atomo, di ferro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "6,02 × 10²³ atomi",
+      "spiegazione": "Numero di Avogadro."
+    },
+    {
+      "domanda": "0,5 mol di molecole: quante molecole? Scrivi il coefficiente di 10²³ (es. 3,01).",
+      "risposta_numerica": 3.01,
+      "tolleranza": 0.02,
+      "suggerimento": "0,5 × 6,02.",
+      "spiegazione": "3,01 × 10²³."
+    },
+    {
+      "domanda": "La mole è l'unità di…",
+      "opzioni": [
+        "quantità di sostanza",
+        "massa delle sostanze",
+        "volume occupato dai gas",
+        "temperatura dei corpi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quantità di sostanza",
+      "spiegazione": "Grandezza fondamentale del SI."
+    },
+    {
+      "domanda": "In 1 mol di H₂O gli atomi di H sono…",
+      "opzioni": [
+        "2 mol",
+        "1 mol",
+        "3 mol",
+        "0,5 mol"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 mol",
+      "spiegazione": "Pedice 2."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esc1-ch61-a",
+      "type": "problema",
+      "lez": "ch61",
+      "liv": "verifica",
+      "titolo": "Particelle in 36 g di acqua",
+      "q": "Considera 36 g di acqua (M = 18 g/mol; N_A = 6,02·10²³ mol⁻¹).",
+      "dati": [
+        "m = 36 g",
+        "M = 18 g/mol",
+        "N_A = 6,02·10²³ mol⁻¹"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli?",
+          "sol": {
+            "v": 2,
+            "u": "mol"
+          },
+          "svolto": [
+            "n = 36/18 = 2,0 mol."
+          ]
+        },
+        {
+          "q": "Quante molecole? (notazione scientifica, due cifre significative)",
+          "sol": {
+            "v": 1.2e+24,
+            "sci": true,
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "N = 2,0 · 6,02·10²³ ≈ 1,2·10²⁴."
+          ]
+        },
+        {
+          "q": "Quanti atomi di idrogeno? (due cifre significative)",
+          "sol": {
+            "v": 2.4e+24,
+            "sci": true,
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Ogni molecola di H₂O ha due atomi di idrogeno."
+          ],
+          "errs": [
+            {
+              "v": 1.2e+24,
+              "msg": "Hai contato le molecole, non gli atomi di idrogeno: ogni molecola ne contiene 2."
+            }
+          ],
+          "svolto": [
+            "2 · 1,2·10²⁴ = 2,4·10²⁴ atomi di idrogeno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esc1-ch61-ap",
+      "type": "aperta",
+      "lez": "ch61",
+      "liv": "medio",
+      "titolo": "A che cosa serve la mole",
+      "q": "Spiega che cos’è la mole e perché i chimici la usano invece di contare gli atomi uno a uno.",
+      "parole": [
+        35,
+        100
+      ],
+      "traccia": [
+        "Quanti atomi ci sono in un campione visibile?",
+        "Che cosa lega la mole ai grammi?"
+      ],
+      "modello": "La mole è l’unità di misura della quantità di sostanza: una mole contiene 6,02·10²³ particelle, il numero di Avogadro. Gli atomi e le molecole sono troppo piccoli e troppo numerosi per essere contati uno a uno. La mole fa da ponte tra il mondo microscopico e quello macroscopico: la massa in grammi di una mole è la massa molare, che coincide numericamente con la massa atomica o molecolare. Così pesando un campione si sa quante particelle contiene.",
+      "concetti": [
+        {
+          "k": "num",
+          "nome": "Numero di Avogadro 6,02·10²³",
+          "sin": [
+            "Avogadro",
+            "6,02",
+            "10^23",
+            "10²³"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "un",
+          "nome": "Unità della quantità di sostanza / particelle",
+          "sin": [
+            "quantità di sostanza",
+            "numero di particelle",
+            "contare+particelle",
+            "particelle"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pic",
+          "nome": "Atomi troppo piccoli o numerosi",
+          "sin": [
+            "troppo piccol",
+            "troppo numeros",
+            "piccolissim",
+            "impossibile contare"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mas",
+          "nome": "Massa molare in g/mol, legata alla massa atomica",
+          "sin": [
+            "massa molare",
+            "g/mol",
+            "grammi+mole"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pon",
+          "nome": "Ponte tra microscopico e macroscopico (pesare per contare)",
+          "sin": [
+            "ponte",
+            "pesando",
+            "pesare",
+            "macroscopic"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "mole+animale"
+          ],
+          "msg": "La mole in chimica è un’unità di misura, non l’animale."
+        }
+      ]
+    }
+  ]
+}

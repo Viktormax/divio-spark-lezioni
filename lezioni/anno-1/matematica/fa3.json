@@ -1,0 +1,117 @@
+{
+  "id": "fa3",
+  "titolo": "Espressioni con frazioni algebriche",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Ora metti insieme tutto: scomposizioni, C.E., somme e prodotti, in una sola espressione. È un esercizio di ordine più che di difficoltà.",
+    "goals": [
+      "Seguire un metodo fisso",
+      "Controllare con un valore numerico",
+      "Riconoscere gli errori più frequenti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Metodo</b>: 1) scomponi tutti i denominatori; 2) scrivi le C.E.; 3) esegui le operazioni nell'ordine (parentesi, poi prodotti e quozienti, poi somme); 4) semplifica; 5) controlla con un valore.",
+      "spiegazioni_alternative": [
+        "Per un'espressione lunga segui sempre lo stesso ordine: scomponi, scrivi le condizioni, calcola le parentesi, moltiplica/dividi, somma/sottrai, semplifica. Un controllo rapido: sostituisci un numero in input e in output."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo di un'espressione con frazioni algebriche?",
+        "opzioni": [
+          "Scomporre i denominatori",
+          "Moltiplicare tutto",
+          "Sostituire x = 1",
+          "Elevare al quadrato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Serve per C.E. e mcm."
+      },
+      "perche": "Un metodo fisso riduce gli errori: quasi tutti nascono dal dimenticare di scomporre o di cambiare un segno."
+    },
+    {
+      "testo": "<b>Esempio completo</b>: calcola (1/(x − 1) − 1/(x + 1)) · (x² − 1)/2.",
+      "spiegazioni_alternative": [
+        "(1/(x−1) − 1/(x+1)) · (x²−1)/2: nelle parentesi mcm = (x−1)(x+1): [(x+1) − (x−1)]/(x²−1) = 2/(x²−1). Moltiplicato per (x²−1)/2 dà 1."
+      ],
+      "esempio_svolto": [
+        "(1/(x − 1) − 1/(x + 1)) · (x² − 1)/2",
+        "C.E.: x ≠ ±1.",
+        "Parentesi: ((x + 1) − (x − 1)) / ((x − 1)(x + 1)) = 2/(x² − 1).",
+        "Prodotto: 2/(x² − 1) · (x² − 1)/2 = <b>1</b>.",
+        "Controllo con x = 3: 1/2 − 1/4 = 1/4, e (9 − 1)/2 = 4, 1/4 · 4 = 1. Torna."
+      ],
+      "prova": {
+        "domanda": "Controllando con x = 3, quanto vale 1/(3 − 1) − 1/(3 + 1)?",
+        "opzioni": [
+          "1/4",
+          "1/2",
+          "0",
+          "3/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1/2 − 1/4."
+      },
+      "perche": "Dentro la parentesi serve il mcm; il prodotto poi si semplifica quasi da solo."
+    },
+    {
+      "testo": "<b>Errori da evitare</b>: semplificare addendi, dimenticare le C.E., perdere il segno nella sottrazione, sommare i denominatori (1/a + 1/b non è 2/(a + b)).",
+      "spiegazioni_alternative": [
+        "Gli errori più comuni: cancellare addendi (x + 2)/x non è 3; scordare le C.E.; perdere il segno quando sottrai; sommare i denominatori (1/a + 1/b = (a + b)/(ab), non 2/(a + b))."
+      ],
+      "prova": {
+        "domanda": "1/2 + 1/3 è uguale a…",
+        "opzioni": [
+          "5/6",
+          "2/5",
+          "1/5",
+          "2/6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si somma con il denominatore comune."
+      },
+      "perche": "Provare con numeri aiuta: 1/2 + 1/3 = 5/6, non 2/5."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(x/(x + 1)) + (1/(x + 1)) = ?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "(x + 1)/(x + 1).",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "C.E. di 1/(x − 1) + 1/(x + 2).",
+      "opzioni": [
+        "x ≠ 1 e x ≠ −2",
+        "x ≠ 1 e x ≠ 2",
+        "x ≠ −1 e x ≠ −2",
+        "x ≠ 1 e x ≠ 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≠ 1 e x ≠ −2",
+      "spiegazione": "Entrambi i denominatori non nulli."
+    },
+    {
+      "domanda": "(x² − 4)/(x − 2) per x = 5: quanto vale?",
+      "risposta_numerica": 7,
+      "tolleranza": 0.01,
+      "suggerimento": "Semplifica in x + 2.",
+      "spiegazione": "7."
+    },
+    {
+      "domanda": "Il metodo comincia con…",
+      "opzioni": [
+        "la scomposizione dei denominatori",
+        "la sostituzione",
+        "la somma dei numeratori",
+        "le potenze"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la scomposizione dei denominatori",
+      "spiegazione": "Serve per C.E. e mcm."
+    }
+  ]
+}

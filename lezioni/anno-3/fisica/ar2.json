@@ -1,0 +1,133 @@
+{
+  "id": "ar2",
+  "titolo": "Molla e pendolo",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Due oscillatori classici, due formule di periodo. In una compare la massa, nell'altra no: capire perché è il modo migliore di capire entrambe.",
+    "goals": [
+      "Calcolare il periodo di una molla",
+      "Calcolare il periodo di un pendolo semplice",
+      "Spiegare perché la massa non conta nel pendolo",
+      "Usare il pendolo per misurare g"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Massa-molla</b>: <b>T = 2π√(m/k)</b>. Dipende dalla massa e dalla durezza della molla, <b>non da g</b>: oscilla allo stesso modo sulla Luna. Verticale o orizzontale non cambia nulla (la gravità sposta solo il punto di equilibrio). Con una massa 4 volte maggiore, il periodo raddoppia.",
+      "spiegazioni_alternative": [
+        "Controlla le unità: √(kg/(N/m)) = √(kg·m/N) = √(s²) = s ✓."
+      ],
+      "esempio_svolto": [
+        "Molla k = 100 N/m, massa 1 kg",
+        "T = 2π√(1/100) = 2π/10 ≈ <b>0,63 s</b>"
+      ],
+      "prova": {
+        "domanda": "Il periodo di una molla portata sulla Luna…",
+        "opzioni": [
+          "non cambia",
+          "aumenta",
+          "diminuisce",
+          "si dimezza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non dipende da g."
+      },
+      "perche": "k è la forza di richiamo per unità di spostamento, m l'inerzia da accelerare: ω² = k/m è proprio il rapporto \"richiamo/inerzia\"."
+    },
+    {
+      "testo": "<b>Pendolo semplice</b>: massa su un filo di lunghezza L; per piccole oscillazioni (&lt; 15° circa): <b>T = 2π√(L/g)</b>. La massa non compare: la forza di richiamo (componente del peso) è proporzionale a m, come l'inerzia. Quadruplicando L il periodo raddoppia. Si può usare per misurare g: <b>g = 4π²L/T²</b>. Prova a cambiare L e l'angolo nella simulazione.",
+      "spiegazioni_alternative": [
+        "Un pendolo di 1 m ha T ≈ 2 s (\"pendolo che batte il secondo\"): una buona regola da ricordare.",
+        "Con angoli grandi la formula non vale più: il periodo cresce con l'ampiezza."
+      ],
+      "esempio_svolto": [
+        "Pendolo lungo 1 m",
+        "T = 2π√(1/9,8) ≈ <b>2,01 s</b>",
+        "Sulla Luna (g = 1,6): T ≈ 4,97 s."
+      ],
+      "prova": {
+        "domanda": "Per raddoppiare il periodo di un pendolo, la lunghezza va…",
+        "opzioni": [
+          "quadruplicata",
+          "raddoppiata",
+          "dimezzata",
+          "ridotta a 1/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "T ∝ √L."
+      },
+      "perche": "Componente tangente del peso: −m·g·sinθ ≈ −m·g·θ per angoli piccoli (θ in rad), e x = L·θ, quindi F ≈ −(m·g/L)·x: un moto armonico con \"k\" = m·g/L. Perciò ω = √(g/L).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Misurare g con un pendolo</b>. Misuri il periodo con precisione facendo oscillare il pendolo e contando, per esempio, 20 oscillazioni (così l'errore del cronometro si divide per 20), poi <b>g = 4π²L/T²</b>. Con L = 1,00 m e T = 2,01 s trovi 9,77 m/s². La variazione di g con la latitudine e la quota (da 9,78 all'equatore a 9,83 ai poli) si rilevava così.",
+      "spiegazioni_alternative": [
+        "Più oscillazioni misuri, più piccolo l'errore relativo su T. Poi g dipende da T²: l'errore relativo raddoppia."
+      ],
+      "esempio_svolto": [
+        "20 oscillazioni in 40,2 s con L = 1 m",
+        "T = 2,01 s → g = 4π²·1/4,04 ≈ <b>9,77 m/s²</b>"
+      ],
+      "prova": {
+        "domanda": "Per ridurre l'errore sul periodo conviene…",
+        "opzioni": [
+          "misurare molte oscillazioni",
+          "misurare una sola",
+          "usare ampiezze grandi",
+          "usare masse grandi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Errore relativo piccolo."
+      },
+      "perche": "Misurare un tempo lungo e dividerlo è la tecnica generale per ridurre l'errore relativo (lezione sull'incertezza): 20 periodi con 0,2 s di errore → errore su T di 0,01 s."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Molla m = 0,25 kg, k = 100 N/m: T (s) (π ≈ 3,14)",
+      "risposta_numerica": 0.314,
+      "tolleranza": 0.01,
+      "suggerimento": "2π√(0,0025).",
+      "spiegazione": "2π·0,05."
+    },
+    {
+      "domanda": "Pendolo L = 0,25 m (g = 9,8): T (s)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.02,
+      "suggerimento": "2π√(L/g).",
+      "spiegazione": "≈ 1,0."
+    },
+    {
+      "domanda": "Pendolo con L = 4 m: T rispetto a L = 1 m è…",
+      "opzioni": [
+        "doppio",
+        "quadruplo",
+        "metà",
+        "uguale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "doppio",
+      "spiegazione": "√4."
+    },
+    {
+      "domanda": "Pendolo con massa raddoppiata:",
+      "opzioni": [
+        "stesso periodo",
+        "periodo doppio",
+        "periodo metà",
+        "dipende da g"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "stesso periodo",
+      "spiegazione": "m si semplifica."
+    },
+    {
+      "domanda": "T = 2 s, L = 1 m: g = 4π²L/T² (m/s²)",
+      "risposta_numerica": 9.87,
+      "tolleranza": 0.1,
+      "suggerimento": "39,48/4.",
+      "spiegazione": "9,87."
+    }
+  ]
+}

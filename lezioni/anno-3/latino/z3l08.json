@@ -1,0 +1,318 @@
+{
+  "id": "z3l08",
+  "titolo": "Le altre temporali",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Prima o dopo? La congiunzione dice l'ordine degli eventi.",
+    "goals": [
+      "Riconoscere dum, donec, quoad, postquam, ut/ubi, simul ac, antequam, priusquam",
+      "Usare il perfetto con postquam",
+      "Scegliere indicativo o congiuntivo",
+      "Tradurre le temporali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Contemporaneità.</b> <b>Dum</b> («mentre») regge l'<b>indicativo presente</b> anche nei racconti al passato: <i>Dum Romani dormiunt, hostes appropinquant</i>, «Mentre i Romani dormono, i nemici si avvicinano»; in italiano nel passato si traduce con l'imperfetto. Con il senso di «finché» (<b>dum, donec, quoad</b>) l'azione dura finché dura l'altra: <i>Dum vivit, sperat</i>, «Finché vive, spera». Se l'attesa è un'intenzione o un'eventualità («finché non») si usa il congiuntivo: <i>Exspecto dum veniat</i>, «Aspetto che arrivi».",
+      "spiegazioni_alternative": [
+        "Dum = «mentre» (presente indicativo) o «finché».",
+        "«Finché non» eventuale: congiuntivo."
+      ],
+      "esempio_svolto": [
+        "Tradurre dum",
+        "Dum dormiunt: «mentre dormono».",
+        "Dum vivit: «finché vive».",
+        "Exspecto dum veniat: attesa, congiuntivo."
+      ],
+      "prova": {
+        "domanda": "«Dum Romani dormiunt, hostes appropinquant» si traduce:",
+        "opzioni": [
+          "Dopo che i Romani dormono, i nemici si avvicinano",
+          "Mentre i Romani dormono, i nemici si avvicinano",
+          "Prima che i Romani dormano, i nemici si avvicinano",
+          "Finché i Romani dormono, i nemici si avvicinano"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Dum + presente indicativo indica un fatto contemporaneo: «mentre»."
+      },
+      "perche": "Il presente dopo dum è tipico del latino: non indica il presente, ma una situazione in corso. In italiano si adatta al tempo della frase."
+    },
+    {
+      "testo": "<b>Anteriorità.</b> <b>Postquam</b> (o <i>posteaquam</i>), <b>ut</b> e <b>ubi</b> («dopo che, appena»), <b>simul ac / simul atque</b> («non appena») e <b>ut primum, ubi primum</b> reggono di norma l'<b>indicativo perfetto</b>: <i>Postquam Caesar pervenit, milites convocavit</i>, «Dopo che Cesare fu giunto, convocò i soldati». Il perfetto latino corrisponde in italiano al trapassato remoto («fu giunto») o al passato prossimo («è giunto»). Con un intervallo di tempo preciso si può trovare il piuccheperfetto: <i>tertio anno postquam venerat</i>.",
+      "spiegazioni_alternative": [
+        "Postquam, ut, ubi, simul ac + perfetto indicativo.",
+        "Italiano: trapassato remoto o passato remoto."
+      ],
+      "esempio_svolto": [
+        "Anteriorità con postquam",
+        "Postquam pervenit: «dopo che fu giunto».",
+        "Ubi primum vidit: «appena vide».",
+        "Il tempo è sempre il perfetto indicativo."
+      ],
+      "prova": {
+        "domanda": "Che tempo regge di norma postquam?",
+        "opzioni": [
+          "Imperfetto congiuntivo",
+          "Futuro indicativo",
+          "Perfetto indicativo",
+          "Piuccheperfetto congiuntivo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Postquam, ut, ubi e simul ac hanno l'indicativo perfetto."
+      },
+      "perche": "Attenzione: con postquam il perfetto, non il piuccheperfetto, è la regola. L'italiano ha bisogno di un tempo composto, il latino no."
+    },
+    {
+      "testo": "<b>Posteriorità.</b> <b>Antequam</b> e <b>priusquam</b> («prima che, prima di») reggono l'<b>indicativo</b> quando il fatto è constatato e certo (<i>Antequam Caesar pervenit, hostes fugerunt</i>: «Prima che Cesare giungesse, i nemici fuggirono»), il <b>congiuntivo</b> quando il fatto è visto come eventuale, voluto o previsto: <i>Priusquam proficiscatur, amicos convocat</i>, «Prima di partire, convoca gli amici». Dopo un verbo di volontà o come scopo si usa sempre il congiuntivo. L'italiano usa spesso «prima di» + infinito.",
+      "spiegazioni_alternative": [
+        "Antequam, priusquam + indicativo: fatto reale. + congiuntivo: fatto eventuale o voluto.",
+        "Traduzione: «prima che» + congiuntivo italiano, o «prima di» + infinito."
+      ],
+      "esempio_svolto": [
+        "Prima che: modo",
+        "Antequam pervenit: fatto reale, indicativo.",
+        "Priusquam proficiscatur: azione prevista, congiuntivo.",
+        "Italiano: «prima che» o «prima di»."
+      ],
+      "prova": {
+        "domanda": "«Antequam» con il congiuntivo indica di solito:",
+        "opzioni": [
+          "un fatto contemporaneo",
+          "un fatto già accaduto e certo",
+          "un fatto previsto o voluto",
+          "una causa"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il congiuntivo presenta l'evento come eventuale o come scopo, l'indicativo come constatazione."
+      },
+      "perche": "La distinzione non è rigida nel latino classico: alcuni autori usano il congiuntivo anche per un fatto reale. Nei testi guarda il contesto e il verbo reggente."
+    },
+    {
+      "testo": "<b>Tabella riassuntiva.</b> Ordine degli eventi rispetto alla reggente: <b>contemporaneo</b> (dum «mentre»), <b>anteriore</b> (postquam, ut, ubi, simul ac, cum primum), <b>posteriore</b> (antequam, priusquam). Per le altre temporali il modo di norma è l'indicativo; il congiuntivo compare con antequam/priusquam e con dum nel senso di «finché non» quando c'è intenzione. Usa la tabella a scelta: significato e modo per ciascuna congiunzione.",
+      "spiegazioni_alternative": [
+        "Postquam = dopo che; antequam = prima che; dum = mentre.",
+        "Indicativo di norma; congiuntivo con antequam voluto."
+      ],
+      "esempio_svolto": [
+        "Ordinare gli eventi",
+        "Postquam: il fatto avviene prima della reggente.",
+        "Antequam: il fatto avviene dopo la reggente.",
+        "Dum: avviene nello stesso tempo."
+      ],
+      "prova": {
+        "domanda": "Quale congiunzione indica che il fatto subordinato avviene prima di quello della reggente?",
+        "opzioni": [
+          "dum",
+          "priusquam",
+          "postquam",
+          "antequam"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Postquam significa «dopo che»: il fatto subordinato precede la reggente."
+      },
+      "perche": "Una regola semplice per ricordare l'ordine: post- = dopo, ante-/prius- = prima. Le due parole dicono già la posizione.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale congiunzione indica che il fatto subordinato avviene PRIMA di quello della reggente?",
+      "opzioni": [
+        "antequam",
+        "donec",
+        "postquam",
+        "dum"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "postquam",
+      "spiegazione": "Postquam significa «dopo che»: il fatto subordinato è anteriore. Antequam è posteriore, dum contemporaneo."
+    },
+    {
+      "domanda": "Che modo regge di norma postquam?",
+      "opzioni": [
+        "Indicativo perfetto",
+        "Congiuntivo imperfetto",
+        "Congiuntivo piuccheperfetto",
+        "Indicativo futuro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Indicativo perfetto",
+      "spiegazione": "Postquam, ut, ubi e simul ac reggono l'indicativo perfetto."
+    },
+    {
+      "domanda": "Come si traduce «Dum Romani dormiunt, hostes appropinquant»?",
+      "opzioni": [
+        "Dopo che i Romani dormono, i nemici si avvicinano",
+        "Mentre i Romani dormono, i nemici si avvicinano",
+        "Finché i Romani dormono, i nemici si avvicinano",
+        "Prima che i Romani dormano, i nemici si avvicinano"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Mentre i Romani dormono, i nemici si avvicinano",
+      "spiegazione": "Dum + presente indicativo indica un fatto contemporaneo: «mentre»."
+    },
+    {
+      "domanda": "«Antequam» + congiuntivo indica di solito:",
+      "opzioni": [
+        "un fatto già accaduto",
+        "una causa",
+        "un fatto previsto o voluto",
+        "un fatto contemporaneo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un fatto previsto o voluto",
+      "spiegazione": "Il congiuntivo presenta il fatto come eventuale o voluto. L'indicativo registra il fatto."
+    },
+    {
+      "domanda": "Come si traduce «Ubi primum hostes vidit, fugit»?",
+      "opzioni": [
+        "Prima che vedesse i nemici, fuggì",
+        "Poiché vedeva i nemici, fuggì",
+        "Appena vide i nemici, fuggì",
+        "Finché vide i nemici, fuggì"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Appena vide i nemici, fuggì",
+      "spiegazione": "Ubi primum + perfetto indicativo equivale a «appena»."
+    },
+    {
+      "domanda": "Come si traduce «Exspecto dum veniat»?",
+      "opzioni": [
+        "Aspetto mentre arriva",
+        "Aspetto perché arrivi",
+        "Aspetto che arrivi",
+        "Aspetto dopo che è arrivato"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Aspetto che arrivi",
+      "spiegazione": "Dum + congiuntivo ha qui il valore di «finché non», con intenzione."
+    },
+    {
+      "domanda": "Quante di queste congiunzioni introducono un fatto anteriore: postquam, simul ac, antequam, ubi primum, dum?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Prima: postquam, simul ac, ubi primum.",
+      "spiegazione": "Sono anteriori postquam, simul ac e ubi primum. Antequam è posteriore, dum contemporaneo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l08-a",
+      "type": "completa",
+      "lez": "z3l08",
+      "liv": "base",
+      "titolo": "Traduci le temporali",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Postquam Caesar pervenit, milites convocavit.</i> «Dopo che Cesare {{r:fu giunto|giunse|è giunto|arrivò}}, convocò i soldati.»",
+        "<i>Dum Romani dormiunt, hostes appropinquant.</i> «{{r:Mentre}} i Romani {{r:dormono|dormivano}}, i nemici si avvicinano.»",
+        "<i>Ubi primum hostes vidit, fugit.</i> «{{r:Appena|Non appena}} vide i nemici, fuggì.»",
+        "Postquam regge di norma l'indicativo {{s:presente|*perfetto|futuro}}.",
+        "Antequam significa {{s:dopo che|*prima che|mentre}}."
+      ],
+      "hint": [
+        "Postquam: il perfetto latino corrisponde a un tempo composto italiano.",
+        "Ubi primum: «appena»."
+      ],
+      "svolto": [
+        "Postquam + perfetto: «dopo che fu giunto».",
+        "Dum + presente: «mentre».",
+        "Ubi primum: «appena».",
+        "Postquam: indicativo perfetto.",
+        "Ante- = prima."
+      ]
+    },
+    {
+      "id": "esla3-z3l08-b",
+      "type": "completa",
+      "lez": "z3l08",
+      "liv": "medio",
+      "titolo": "Più temporali",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Priusquam proficiscatur, amicos convocat.</i> «{{r:Prima di partire|Prima che parta|Prima di andarsene}}, convoca gli amici.»",
+        "<i>Exspecto dum veniat.</i> «Aspetto {{r:che arrivi|finché arrivi|finché non arrivi|che venga}}.»",
+        "<i>Simul ac venit, laetus fuit.</i> «{{r:Non appena|Appena}} venne, fu lieto.»",
+        "Dum nel senso di «mentre» regge l'{{s:*indicativo presente|congiuntivo imperfetto|infinito}}.",
+        "<i>Donec</i> e <i>quoad</i> significano {{s:*finché|mentre|poiché}}."
+      ],
+      "hint": [
+        "Il congiuntivo dopo priusquam indica un fatto previsto.",
+        "Dum + congiuntivo: attesa."
+      ],
+      "svolto": [
+        "Priusquam + congiuntivo: «prima di».",
+        "Dum + congiuntivo: «finché non».",
+        "Simul ac: «non appena».",
+        "Dum «mentre»: presente indicativo.",
+        "Donec e quoad: «finché»."
+      ]
+    },
+    {
+      "id": "esla3-z3l08-c",
+      "type": "problema",
+      "lez": "z3l08",
+      "liv": "verifica",
+      "titolo": "Una temporale di anteriorità",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Postquam hostes fugerunt, Caesar castra movit.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Fugerunt» è:",
+          "o": [
+            "presente indicativo di fugio, 3ª plurale",
+            "imperfetto congiuntivo di fugio, 3ª plurale",
+            "futuro di fugio, 3ª plurale",
+            "perfetto indicativo di fugio, 3ª plurale"
+          ],
+          "a": 3,
+          "svolto": [
+            "Fugi-erunt: desinenza del perfetto -erunt."
+          ],
+          "hint": [
+            "Cerca -erunt."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Postquam hostes fugerunt» esprime:",
+          "o": [
+            "un fatto anteriore",
+            "una causa",
+            "un fatto posteriore",
+            "un fatto contemporaneo"
+          ],
+          "a": 0,
+          "svolto": [
+            "Postquam = «dopo che»: la subordinata precede."
+          ],
+          "hint": [
+            "Che cosa significa post?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Poiché i nemici fuggono, Cesare leva l'accampamento",
+            "Mentre i nemici fuggivano, Cesare levò l'accampamento",
+            "Dopo che i nemici furono fuggiti, Cesare levò l'accampamento",
+            "Prima che i nemici fuggissero, Cesare levò l'accampamento"
+          ],
+          "a": 2,
+          "svolto": [
+            "Postquam + perfetto: «dopo che fu...»."
+          ],
+          "hint": [
+            "L'ordine è fuga, poi levata."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

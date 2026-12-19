@@ -1,0 +1,146 @@
+{
+  "id": "asn1",
+  "titolo": "Assonometrie: isometrica e cavaliera",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Le proiezioni ortogonali sono precise ma servono tre viste. L'assonometria mostra l'oggetto «tutto insieme» in un solo disegno, con misure ancora leggibili.",
+    "goals": [
+      "Spiegare a che cosa serve l'assonometria",
+      "Costruire un'assonometria isometrica",
+      "Costruire un'assonometria cavaliera",
+      "Scegliere il metodo adatto a un oggetto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>assonometria</b> rappresenta un oggetto tridimensionale su un solo foglio, riferendolo a tre assi <b>x, y, z</b> (larghezza, profondità, altezza). Si fa con proiezioni parallele: i raggi proiettanti sono paralleli tra loro, per questo le linee parallele restano parallele (non ci sono punti di fuga). Si distinguono due famiglie: l'<b>assonometria ortogonale</b>, in cui i raggi sono perpendicolari al piano del disegno (<b>isometrica, dimetrica, trimetrica</b>), e l'<b>assonometria obliqua</b>, in cui i raggi sono inclinati (<b>cavaliera, planometrica</b>). Nella <b>isometrica</b> i tre assi formano angoli di <b>120°</b> e le tre misure si riducono nello stesso modo (iso = uguale, metron = misura): si disegna con la squadra a 30°-60° e il vertice dell'angolo in basso.",
+      "spiegazioni_alternative": [
+        "Isometrica: assi a 120°, x e y a 30° dall'orizzontale.",
+        "Parallele restano parallele (nessun punto di fuga)."
+      ],
+      "esempio_svolto": [
+        "Costruisci",
+        "1) Traccia l'asse z verticale. 2) Con la squadra a 30° traccia x e y. 3) Riporta le misure a, b, c lungo gli assi. 4) Completa con rette parallele agli assi."
+      ],
+      "prova": {
+        "domanda": "Quanto misura l'angolo tra gli assi di un'assonometria isometrica?",
+        "opzioni": [
+          "120°",
+          "90°",
+          "60°",
+          "45°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tre angoli uguali: 360 ÷ 3."
+      },
+      "perche": "Una sola vista dà un'idea immediata dell'oggetto e permette di misurarlo lungo i tre assi: è il disegno dei manuali di montaggio e dei cataloghi.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La cavaliera</b> è un'assonometria obliqua. La <b>faccia frontale</b> dell'oggetto è disegnata in <b>vera forma e dimensioni</b> (parallela al foglio); gli spigoli che vanno in profondità fuggono con un angolo di <b>45°</b> (talvolta 30° o 60°) e si <b>riducono a metà</b> (coefficiente di riduzione 1/2) per limitare la deformazione. Si usa molto quando la faccia davanti ha cerchi o curve: un cerchio frontale resta un cerchio, mentre in isometrica diventerebbe un'ellisse. Il nome viene dalle fortificazioni: i disegni «a cavaliere» si usavano per rappresentare i bastioni. Per disegnare: 1) la faccia frontale con le misure reali; 2) da ogni vertice una linea a 45°; 3) su ciascuna riporta metà della profondità; 4) collega i punti. Provala nel simulatore.",
+      "spiegazioni_alternative": [
+        "Cavaliera: faccia frontale vera, fuga a 45°, coefficiente 1/2.",
+        "Planometrica: la pianta resta in vera forma."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Un cubo di 8 cm di lato: frontale 8 × 8 cm; spigoli in profondità 4 cm sul foglio a 45°."
+      ],
+      "prova": {
+        "domanda": "In cavaliera, uno spigolo di profondità reale 10 cm si disegna lungo (cm):",
+        "opzioni": [
+          "5",
+          "10",
+          "20",
+          "8,16"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Coefficiente 1/2."
+      },
+      "perche": "Il compromesso della cavaliera è chiaro: vera forma davanti, profondità un po' falsata ma ridotta a metà per sembrare naturale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Quale scegliere?</b> <b>Isometrica</b>: oggetti con forme squadrate, immagine equilibrata e simmetrica, utile per manuali e arredi; i cerchi diventano ellissi, quindi più difficili da disegnare. <b>Cavaliera</b>: oggetti con una faccia frontale importante o con cerchi e curve; il disegno è rapido e le misure frontali sono esatte. <b>Planometrica</b>: usata in architettura e urbanistica: la pianta resta in vera forma e le altezze si disegnano in verticale (per mostrare un edificio visto dall'alto). Un consiglio pratico: parti dallo <b>schizzo a mano libera</b> per capire dove stanno gli assi, poi ripassa con riga e squadre. Controlla sempre che gli spigoli paralleli nella realtà lo siano anche nel disegno.",
+      "spiegazioni_alternative": [
+        "Isometrica: forme squadrate. Cavaliera: facce con cerchi.",
+        "Planometrica: pianta in vera forma."
+      ],
+      "esempio_svolto": [
+        "Scegli",
+        "Una ruota dentata vista di fronte: cavaliera (il cerchio resta un cerchio). Un tavolo: isometrica."
+      ],
+      "prova": {
+        "domanda": "Per un oggetto con un grande foro circolare sulla faccia frontale conviene…",
+        "opzioni": [
+          "la cavaliera",
+          "l'isometrica",
+          "nessuna",
+          "la prospettiva accidentale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il cerchio frontale non si deforma."
+      },
+      "perche": "Imparare a scegliere il metodo è parte del mestiere del progettista: non esiste il disegno «migliore» in assoluto, ma quello adatto allo scopo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nell'assonometria le linee parallele nella realtà restano…",
+      "opzioni": [
+        "parallele",
+        "convergenti",
+        "curve",
+        "perpendicolari"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "parallele",
+      "spiegazione": "Proiezione parallela."
+    },
+    {
+      "domanda": "In isometrica, ogni asse forma con gli altri un angolo di (gradi):",
+      "risposta_numerica": 120,
+      "tolleranza": 0,
+      "suggerimento": "360 ÷ 3.",
+      "spiegazione": "120°."
+    },
+    {
+      "domanda": "In cavaliera la faccia frontale è disegnata…",
+      "opzioni": [
+        "in vera forma",
+        "ridotta a metà",
+        "deformata a 45°",
+        "omessa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in vera forma",
+      "spiegazione": "Parallela al foglio."
+    },
+    {
+      "domanda": "Coefficiente di riduzione della profondità in cavaliera:",
+      "opzioni": [
+        "1/2",
+        "1/4",
+        "1",
+        "2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/2",
+      "spiegazione": "Metà della misura reale."
+    },
+    {
+      "domanda": "Perché in isometrica il cerchio frontale diventa un'ellisse?",
+      "opzioni": [
+        "Perché il piano è inclinato rispetto al foglio",
+        "Perché si usa la squadra da disegno",
+        "Perché è stato disegnato in modo impreciso",
+        "Perché manca il punto di fuga della figura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Perché il piano è inclinato rispetto al foglio",
+      "spiegazione": "Proiezione di un piano inclinato."
+    }
+  ]
+}

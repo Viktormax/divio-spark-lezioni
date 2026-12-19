@@ -1,0 +1,422 @@
+{
+  "id": "Z5ch21",
+  "titolo": "DNA ricombinante e clonaggio",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Fino al 1982 l'insulina dei diabetici si ricavava dal pancreas di maiali e bovini. Nel 1982 arrivò la prima insulina umana prodotta da batteri: il primo farmaco ricombinante approvato. Come si fa a far scrivere a un batterio un gene umano?",
+    "goals": [
+      "Descrivere enzimi di restrizione, ligasi e plasmidi",
+      "Descrivere i passaggi del clonaggio e la selezione",
+      "Usare 4ⁿ per stimare i siti di taglio",
+      "Spiegare perché si usa il cDNA e citare esempi di prodotti ricombinanti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli <b>enzimi di restrizione</b> (di origine batterica, difendono dai virus) tagliano il DNA in <b>siti specifici</b>, di solito <b>palindromi</b> di 4-8 basi. <b>EcoRI</b> riconosce <b>GAATTC</b> e taglia tra G e A: <b>G^AATTC</b>. Sull'altro filamento si legge la stessa sequenza (CTTAAG, da 3′ a 5′: GAATTC). Il taglio sfalsato lascia <b>estremità coesive</b> (appiccicose, AATT) che si riappaiano con altri frammenti tagliati con lo stesso enzima. La <b>DNA ligasi</b> li salda (legame fosfodiestere).",
+      "esempio_svolto": [
+        "Quanti siti EcoRI (6 basi) ci si aspetta in un genoma di 4,6 milioni di basi, se le basi fossero casuali?",
+        "Probabilità di una data sequenza di 6 basi: (1/4)⁶ = 1/4096.",
+        "Siti attesi: 4,6·10⁶ / 4096 ≈ 1123.",
+        "Circa <b>1100</b> siti. Per il genoma umano (3,1·10⁹ basi): circa 757 000 frammenti.",
+        "Nei genomi reali le sequenze non sono casuali, ma l'ordine di grandezza è giusto."
+      ],
+      "prova": {
+        "domanda": "Quanto è lungo, in media, un frammento prodotto da un enzima che riconosce 4 basi (sequenze casuali)?",
+        "opzioni": [
+          "4096 basi",
+          "16 basi",
+          "256 basi",
+          "1024 basi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "4⁴ = 256."
+      },
+      "perche": "4ⁿ è il numero di sequenze diverse di lunghezza n: enzimi con siti più lunghi tagliano meno spesso."
+    },
+    {
+      "testo": "<b>Clonaggio con un plasmide.</b> Il <b>plasmide</b> è un piccolo DNA circolare dei batteri, con: un'origine di replicazione, un <b>gene di resistenza</b> (per esempio all'ampicillina) e un <b>sito di clonaggio multiplo</b> inserito in un gene reporter (<i>lacZ</i>).<br>Passaggi: 1) tagliare plasmide e DNA da clonare con lo stesso enzima; 2) mescolare e unire con la <b>ligasi</b>; 3) <b>trasformazione</b>: i batteri (<i>E. coli</i>) assorbono il plasmide (shock termico in CaCl₂); 4) <b>selezione</b> su terreno con antibiotico: crescono solo i batteri con il plasmide; 5) <b>screening blu-bianco</b>: l'inserto interrompe <i>lacZ</i>, e le colonie con inserto sono <b>bianche</b> (con X-gal).",
+      "esempio_svolto": [
+        "Il plasmide pUC19 ha 2686 paia di basi. Si inserisce un frammento di 1214 paia di basi. Quanto è lungo il plasmide ricombinante?",
+        "Somma: 2686 + 1214 = <b>3900</b> paia di basi.",
+        "Dopo digestione con gli stessi due enzimi si ritroverebbero due frammenti: 2686 e 1214.",
+        "Un gel mostrerebbe due bande: una a 2,7 kb e una a 1,2 kb."
+      ],
+      "prova": {
+        "domanda": "Perché si aggiunge un antibiotico al terreno di coltura dopo la trasformazione?",
+        "opzioni": [
+          "Per selezionare i batteri col plasmide",
+          "Per uccidere tutti i batteri presenti",
+          "Per far produrre più insulina",
+          "Per tagliare il DNA in frammenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il plasmide porta il gene di resistenza: solo chi lo ha sopravvive."
+      },
+      "perche": "Selezione e screening sono due filtri: il primo elimina i batteri senza plasmide, il secondo quelli con plasmide senza inserto."
+    },
+    {
+      "testo": "<b>Perché il cDNA.</b> I geni degli eucarioti contengono <b>introni</b>, che i batteri non sanno rimuovere. Si parte quindi dall'<b>mRNA maturo</b> (senza introni) e si usa la <b>trascrittasi inversa</b> per produrre il <b>cDNA</b>. Inserito in un plasmide con un <b>promotore</b> adatto, il cDNA è letto dal batterio. Prodotti ricombinanti: <b>insulina</b> (le catene A e B), <b>ormone della crescita</b>, <b>fattore VIII</b> della coagulazione, il vaccino contro l'epatite B (nel lievito).",
+      "esempio_svolto": [
+        "Un gene umano è lungo 9000 paia di basi; il suo mRNA maturo ne ha 1500. Quanto è lungo il cDNA e che frazione è l'introne?",
+        "cDNA: copia dell'mRNA maturo: <b>1500</b> paia di basi.",
+        "Introni (e altre sequenze non codificanti nel trascritto): 9000 − 1500 = 7500.",
+        "Frazione: 7500 / 9000 = 0,83, cioè <b>83%</b>.",
+        "Il cDNA è molto più corto e comodo da inserire nel plasmide."
+      ],
+      "prova": {
+        "domanda": "Quale enzima serve per ottenere cDNA da mRNA?",
+        "opzioni": [
+          "DNA ligasi (salda)",
+          "EcoRI (taglia)",
+          "ATP sintasi (fa ATP)",
+          "Trascrittasi inversa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Sintetizza DNA a partire da uno stampo di RNA."
+      },
+      "perche": "Il cDNA aggira un limite dei batteri: non hanno la macchina molecolare per tagliare gli introni."
+    },
+    {
+      "testo": "<b>Tappe storiche e regole.</b> 1973: Cohen e Boyer ottengono il primo DNA ricombinante in batteri. 1975: la conferenza di <b>Asilomar</b>, organizzata da Paul Berg e altri scienziati, stabilisce linee guida di sicurezza. 1976: nasce Genentech. 1982: approvazione dell'insulina umana ricombinante (Humulin).<br>Oggi i laboratori operano con livelli di biosicurezza (BSL-1…BSL-4) e i microrganismi ricombinanti sono in «impiego confinato».",
+      "esempio_svolto": [
+        "Metti in ordine: Asilomar, primo DNA ricombinante, insulina ricombinante approvata.",
+        "1973: primo DNA ricombinante (Cohen e Boyer).",
+        "1975: Asilomar (regole condivise dagli scienziati).",
+        "1982: insulina ricombinante approvata.",
+        "Un esempio di autoregolazione della comunità scientifica prima delle leggi."
+      ],
+      "prova": {
+        "domanda": "Quale fu il tema della conferenza di Asilomar del 1975?",
+        "opzioni": [
+          "La scoperta della doppia elica",
+          "La sicurezza del DNA ricombinante",
+          "Il sequenziamento del genoma umano",
+          "La clonazione della pecora Dolly"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "I ricercatori definirono linee guida per sperimentare in sicurezza."
+      },
+      "perche": "Gli scienziati discussero i rischi quando la tecnica era appena nata: un modello di responsabilità scientifica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti siti di taglio si attendono, in media, per un enzima con riconoscimento di 6 basi in 40 960 basi casuali?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.5,
+      "suggerimento": "40 960 / 4096.",
+      "spiegazione": "40 960 / 4096 = 10."
+    },
+    {
+      "domanda": "Quanto è lungo in media un frammento prodotto da un enzima che riconosce 4 basi (sequenze casuali), in basi?",
+      "risposta_numerica": 256,
+      "tolleranza": 1,
+      "suggerimento": "4⁴.",
+      "spiegazione": "4⁴ = 256."
+    },
+    {
+      "domanda": "Un plasmide di 2686 bp riceve un inserto di 1214 bp. Qual è la lunghezza totale in bp?",
+      "risposta_numerica": 3900,
+      "tolleranza": 1,
+      "suggerimento": "Somma.",
+      "spiegazione": "2686 + 1214 = 3900."
+    },
+    {
+      "domanda": "Quale sequenza è un palindromo per un enzima di restrizione?",
+      "opzioni": [
+        "GATTACA",
+        "GAATTC",
+        "AAAAAA",
+        "GATCGA"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "GAATTC",
+      "spiegazione": "GAATTC: letto sul filamento complementare da 5′ a 3′ è ancora GAATTC."
+    },
+    {
+      "domanda": "Perché i batteri non possono esprimere direttamente un gene umano completo?",
+      "opzioni": [
+        "Non hanno alcun DNA cellulare",
+        "Non hanno ribosomi propri",
+        "Non producono ATP",
+        "Non eliminano gli introni"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Non eliminano gli introni",
+      "spiegazione": "Non hanno la macchina dello splicing."
+    },
+    {
+      "domanda": "Che cosa fa la DNA ligasi?",
+      "opzioni": [
+        "Salda frammenti di DNA",
+        "Taglia il DNA in siti specifici",
+        "Copia l'RNA in DNA complementare",
+        "Separa i due filamenti del DNA"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Salda frammenti di DNA",
+      "spiegazione": "Unisce inserto e plasmide."
+    },
+    {
+      "domanda": "Come appaiono le colonie con inserto nello screening blu-bianco?",
+      "opzioni": [
+        "Blu",
+        "Verdi",
+        "Bianche",
+        "Non crescono"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Bianche",
+      "spiegazione": "L'inserto interrompe lacZ: niente colorante blu."
+    },
+    {
+      "domanda": "Quale prodotto ricombinante è stato approvato per primo, nel 1982?",
+      "opzioni": [
+        "Ormone della crescita",
+        "Vaccino contro l'epatite B",
+        "Fattore VIII",
+        "Insulina umana"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Insulina umana",
+      "spiegazione": "Humulin."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-21-b",
+      "type": "problema",
+      "lez": "Z5ch21",
+      "liv": "base",
+      "titolo": "Quanto taglia un enzima",
+      "min": 6,
+      "q": "L'enzima EcoRI riconosce una sequenza di 6 basi (GAATTC). Se le basi fossero distribuite a caso, la probabilità di una data sequenza di 6 basi è (1/4)⁶.",
+      "parti": [
+        {
+          "q": "Quanto vale 4⁶?",
+          "sol": {
+            "v": 4096
+          },
+          "svolto": [
+            "4 · 4 · 4 · 4 · 4 · 4 = 4096."
+          ]
+        },
+        {
+          "q": "Quanti siti si attendono in un genoma di 4,6 milioni di basi? (intero)",
+          "sol": {
+            "v": 1123,
+            "tolRel": 0.02
+          },
+          "svolto": [
+            "4,6·10⁶ / 4096 = 1123."
+          ]
+        },
+        {
+          "q": "Quanti siti si attendono se l'enzima riconoscesse 4 basi? (4⁴ = 256; genoma di 4,6·10⁶ basi)",
+          "sol": {
+            "v": 17969,
+            "tolRel": 0.02
+          },
+          "hint": [
+            "Divide il genoma per 256."
+          ],
+          "svolto": [
+            "4,6·10⁶ / 256 = 17 969: più corta è la sequenza, più spesso taglia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-21-m",
+      "type": "problema",
+      "lez": "Z5ch21",
+      "liv": "medio",
+      "titolo": "Plasmide e inserto",
+      "min": 7,
+      "q": "Si inserisce un frammento di 1214 bp nel plasmide pUC19, lungo 2686 bp. Poi si controlla il clone tagliando con gli stessi enzimi.",
+      "parti": [
+        {
+          "q": "Quanto è lungo il plasmide ricombinante, in bp?",
+          "sol": {
+            "v": 3900,
+            "tol": 1
+          },
+          "svolto": [
+            "2686 + 1214 = 3900 bp."
+          ]
+        },
+        {
+          "q": "Quante bande si vedono sul gel dopo la digestione con i due enzimi?",
+          "sol": {
+            "v": 2
+          },
+          "svolto": [
+            "Una a 2686 bp e una a 1214 bp."
+          ]
+        },
+        {
+          "q": "Un gene umano di 9000 bp ha un mRNA maturo di 1500 nucleotidi. Quanti bp ha il cDNA?",
+          "sol": {
+            "v": 1500,
+            "tol": 1
+          },
+          "svolto": [
+            "Il cDNA copia l'mRNA maturo: 1500 bp."
+          ]
+        },
+        {
+          "q": "Che percentuale del gene (9000 bp) non è presente nel cDNA?",
+          "sol": {
+            "v": 83,
+            "tol": 1
+          },
+          "hint": [
+            "(9000 − 1500) / 9000."
+          ],
+          "svolto": [
+            "7500 / 9000 = 0,83: 83% di introni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-21-v",
+      "type": "problema",
+      "lez": "Z5ch21",
+      "liv": "verifica",
+      "titolo": "Insulina ricombinante",
+      "min": 8,
+      "q": "Si inserisce nel batterio il cDNA dell'insulina umana. Il plasmide ricombinante ha 6200 bp; tagliato con EcoRI ai lati dell'inserto dà due frammenti.",
+      "parti": [
+        {
+          "q": "Se l'inserto è di 1200 bp, quanto è lungo l'altro frammento, in bp?",
+          "sol": {
+            "v": 5000,
+            "tol": 1
+          },
+          "svolto": [
+            "6200 − 1200 = 5000 bp."
+          ]
+        },
+        {
+          "q": "Quale frammento è più vicino ai pozzetti nel gel di agarosio?",
+          "kind": "scelta",
+          "o": [
+            "Quello da 1200 bp",
+            "Sono alla stessa altezza",
+            "Nessuno: il DNA non si muove",
+            "Quello da 5000 bp"
+          ],
+          "a": 3,
+          "hint": [
+            "I frammenti più lunghi migrano più lentamente."
+          ]
+        },
+        {
+          "q": "Un batterio si divide ogni 20 minuti. Quante cellule discendono da una sola dopo 4 ore?",
+          "sol": {
+            "v": 4096
+          },
+          "hint": [
+            "4 ore = 12 divisioni."
+          ],
+          "svolto": [
+            "4 ore = 240 minuti = 12 generazioni; 2¹² = 4096."
+          ]
+        },
+        {
+          "q": "Per quale motivo si usa un gene di resistenza a un antibiotico nel plasmide?",
+          "kind": "scelta",
+          "o": [
+            "Per selezionare i batteri",
+            "Per produrre antibiotici",
+            "Per tagliare il DNA",
+            "Per far crescere il batterio"
+          ],
+          "a": 0,
+          "hint": [
+            "Chi non ha il plasmide muore nel terreno con antibiotico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-21-o",
+      "type": "ordina",
+      "lez": "Z5ch21",
+      "liv": "base",
+      "titolo": "Il clonaggio passo per passo",
+      "q": "Ordina le tappe del clonaggio di un gene umano in un batterio.",
+      "items": [
+        "Taglio del plasmide e del gene con lo stesso enzima di restrizione",
+        "Unione dei frammenti con la DNA ligasi",
+        "Trasformazione del batterio con il plasmide ricombinante",
+        "Selezione con l'antibiotico",
+        "Coltura su larga scala e produzione della proteina"
+      ],
+      "nota": "Le estremità coesive prodotte dallo stesso enzima si appaiano e la ligasi le salda.",
+      "min": 4
+    },
+    {
+      "id": "esz5ch-21-ap",
+      "type": "aperta",
+      "lez": "Z5ch21",
+      "liv": "medio",
+      "titolo": "Perché il cDNA",
+      "q": "Perché per produrre l'insulina umana in un batterio si inserisce il cDNA e non il gene genomico?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa hanno i geni eucarioti che i batteri non sanno eliminare?",
+        "Come si ottiene il cDNA?"
+      ],
+      "modello": "I geni umani contengono introni, che nella cellula umana sono eliminati con lo splicing. I batteri non hanno lo splicing, quindi con il gene genomico produrrebbero un mRNA sbagliato. Il cDNA si ottiene dall'mRNA maturo con la trascrittasi inversa: contiene solo gli esoni, cioè la sequenza codificante già pronta. Inserito in un plasmide con un promotore batterico, il batterio può leggerlo e produrre la proteina corretta.",
+      "concetti": [
+        {
+          "k": "int",
+          "nome": "Introni nei geni eucarioti",
+          "sin": [
+            "introni",
+            "introne"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "spl",
+          "nome": "I batteri non hanno lo splicing",
+          "sin": [
+            "splicing",
+            "non sanno",
+            "non riescono",
+            "non eliminano"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "cdn",
+          "nome": "cDNA da mRNA maturo (trascrittasi inversa)",
+          "sin": [
+            "mrna",
+            "trascrittasi",
+            "retrotrascrittasi",
+            "esoni"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pro",
+          "nome": "Promotore batterico",
+          "sin": [
+            "promotore"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

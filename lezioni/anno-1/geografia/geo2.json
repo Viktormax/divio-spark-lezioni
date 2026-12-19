@@ -1,0 +1,108 @@
+{
+  "id": "geo2",
+  "titolo": "Leggere una carta: scala, simboli, proiezioni",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Una carta è un modello che riduce, semplifica e deforma. Capire come, ti permette di fidarti (o no) di ciò che vedi.",
+    "goals": [
+      "Usare la scala numerica e grafica",
+      "Distinguere carte fisiche, politiche e tematiche",
+      "Capire perché le proiezioni deformano",
+      "Leggere curve di livello"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Scala</b> = rapporto tra distanza sulla carta e distanza reale. Scala <b>1:100.000</b> significa che 1 cm sulla carta sono 100.000 cm = 1 km. Più il denominatore è grande, più la carta è piccola e meno dettagliata. Esempio: carta 1:25.000, 4 cm di distanza → 4 × 25.000 = 100.000 cm = 1 km. Si distinguono: <b>carte topografiche</b> (grande scala, dettagli: sentieri, edifici), <b>geografiche</b> (scala media), <b>planisferi</b> (piccola scala). Per tipo: <b>fisiche</b> (rilievi, mari), <b>politiche</b> (confini), <b>tematiche</b> (un fenomeno: popolazione, clima, reddito). Le <b>curve di livello</b> collegano punti alla stessa quota: vicine = pendio ripido; lontane = pendio dolce.",
+      "spiegazioni_alternative": [
+        "1:50.000 → 1 cm = 500 m.",
+        "Curve vicine = ripido."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Distanza sulla carta 6 cm, scala 1:50.000: 6 × 50.000 = 300.000 cm = 3 km."
+      ],
+      "prova": {
+        "domanda": "Scala 1:25.000: 8 cm sulla carta sono…",
+        "opzioni": [
+          "2 km",
+          "200 m",
+          "20 km",
+          "8 km"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8×25.000 = 200.000 cm = 2 km."
+      },
+      "perche": "La scala dice quanto fidarsi: una carta 1:1.000.000 non ti dice dove passa il sentiero, una 1:25.000 sì."
+    },
+    {
+      "testo": "<b>Proiezioni.</b> Una sfera non si può appiattire senza deformare. Le proiezioni sono metodi per trasferire la superficie curva su un piano: <b>cilindriche</b> (come la <b>Mercatore</b>, 1569: utile in navigazione perché conserva gli angoli, ma ingigantisce le aree vicino ai poli: la Groenlandia sembra grande quanto l'Africa, ma l'Africa è circa 14 volte più grande), <b>coniche</b> (buone per le latitudini medie), <b>azimutali</b> (centrate su un punto, usate per i poli). Nessuna proiezione conserva insieme aree, distanze e angoli. Oggi i dati digitali (GPS, GIS) usano il sistema WGS84.",
+      "spiegazioni_alternative": [
+        "Mercatore: angoli corretti, aree gonfiate ai poli.",
+        "GPS = satelliti + coordinate WGS84."
+      ],
+      "esempio_svolto": [
+        "Perché la Groenlandia è enorme?",
+        "Nella Mercatore le aree si dilatano con la latitudine: più vicino al polo, più grande appare."
+      ],
+      "prova": {
+        "domanda": "La proiezione di Mercatore…",
+        "opzioni": [
+          "conserva gli angoli ma deforma le aree ai poli",
+          "conserva le aree",
+          "è per i poli",
+          "è senza deformazioni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pensata per la navigazione."
+      },
+      "perche": "Ogni carta è una scelta: se vuoi confrontare le aree, la Mercatore è sbagliata; se vuoi navigare, è ideale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Su una carta 1:100.000, 3 cm sono (km):",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "1 cm = 1 km.",
+      "spiegazione": "3 km."
+    },
+    {
+      "domanda": "Quale carta ha più dettagli?",
+      "opzioni": [
+        "1:25.000",
+        "1:1.000.000",
+        "1:10.000.000",
+        "Planisfero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1:25.000",
+      "spiegazione": "Grande scala = più dettaglio."
+    },
+    {
+      "domanda": "Curve di livello molto vicine indicano…",
+      "opzioni": [
+        "un pendio ripido",
+        "una pianura",
+        "un lago",
+        "una strada"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un pendio ripido",
+      "spiegazione": "Grande dislivello in poco spazio."
+    },
+    {
+      "domanda": "Nessuna proiezione piana può…",
+      "opzioni": [
+        "conservare insieme aree, distanze e angoli",
+        "rappresentare l'intera Italia in scala",
+        "mostrare i poli in modo leggibile",
+        "usare più di due colori sul foglio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "conservare insieme aree, distanze e angoli",
+      "spiegazione": "Teorema di Gauss."
+    }
+  ]
+}

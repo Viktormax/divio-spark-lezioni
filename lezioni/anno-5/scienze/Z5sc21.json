@@ -1,0 +1,309 @@
+{
+  "id": "Z5sc21",
+  "titolo": "Paleomagnetismo, velocità, supercontinenti, isostasia",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Le rocce sono bussole fossili: quando una lava si raffredda, i minerali magnetici si orientano verso il campo magnetico terrestre e conservano quella direzione. Misurandola, si ricostruisce dove si trovava la roccia milioni di anni fa. E lo stesso metodo ricostruisce i continenti perduti.",
+    "goals": [
+      "Calcolare la paleolatitudine dall'inclinazione magnetica",
+      "Descrivere i supercontinenti e le loro prove",
+      "Applicare il principio di isostasia (modello di Airy)",
+      "Calcolare velocità, spostamenti e radici crostali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Paleomagnetismo.</b> Il campo magnetico terrestre è simile a quello di un dipolo: l'<b>inclinazione</b> <i>I</i> (angolo rispetto all'orizzontale) varia con la latitudine <i>λ</i>: <b>tan I = 2 tan λ</b>. All'equatore I = 0°, ai poli I = 90°. Una roccia che si forma registra I: dalla formula si ottiene la <b>paleolatitudine</b>. Esempi: I = 50° → tan λ = tan 50°/2 = 0,596 → λ = <b>30,8°</b>; I = 30° → tan λ = 0,289 → λ = <b>16,1°</b>. Se oggi la roccia si trova a latitudine diversa, vuol dire che il blocco si è spostato. Inoltre il campo si <b>inverte</b> ogni tanto (l'ultima inversione stabile: Brunhes-Matuyama, circa 780 000 anni fa): sulle dorsali, le bande di polarità alternata registrano questa storia (Z5sc20). <b>Limite</b>: l'inclinazione dà la latitudine ma non la longitudine. Per questo, per le ricostruzioni, si usano anche altre prove.",
+      "spiegazioni_alternative": [
+        "tan I = 2 tan λ.",
+        "Latitudine sì, longitudine no."
+      ],
+      "esempio_svolto": [
+        "I = 50°: tan λ = 1,1918/2 = 0,596; λ = 30,8°.",
+        "I = 30°: tan λ = 0,577/2 = 0,289; λ = 16,1°."
+      ],
+      "prova": {
+        "domanda": "Che inclinazione magnetica ci si aspetta all'equatore?",
+        "opzioni": [
+          "0°, cioè linee di campo orizzontali",
+          "90°, cioè linee di campo verticali",
+          "45°, cioè linee di campo oblique",
+          "180°, cioè linee di campo invertite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tan I = 2 tan 0° = 0."
+      },
+      "perche": "La stessa roccia dà due informazioni: «dove» (latitudine) e «quando» (datazione radiometrica). L'unione dei due dati permette di calcolare una velocità di deriva."
+    },
+    {
+      "testo": "<b>Supercontinenti.</b> Nella storia della Terra i continenti si sono riuniti più volte: <b>Rodinia</b> (circa 1100-750 Ma), <b>Pannotia</b> (circa 600 Ma, meno certo), <b>Pangea</b> (circa 335-175 Ma; si è frammentata a partire da circa 200 Ma). <b>Prove della Pangea</b> (Wegener, 1912-1915): (1) corrispondenza delle coste; (2) <b>fossili</b> comuni: <i>Mesosaurus</i> (Sudamerica e Africa), <i>Glossopteris</i> (flora in Sudamerica, Africa, India, Antartide, Australia); (3) tracce di <b>glaciazione permo-carbonifera</b> in aree oggi tropicali; (4) catene montuose che continuano da un continente all'altro (Appalachi-Caledonidi); (5) i dati paleomagnetici. Wegener, però, non seppe indicare una forza adeguata, e per questo la sua idea non fu accettata fino agli anni '60 (fondali oceanici, paleomagnetismo): è un caso storico di teoria corretta nei fatti ma incompleta nel meccanismo (Kuhn, vedi Z5sc23). <b>Cicli</b>: l'aggregazione e la dispersione si ripetono ogni 300-500 milioni di anni circa. Il Mediterraneo è un resto della Tetide.",
+      "spiegazioni_alternative": [
+        "Rodinia (~1100 Ma), Pannotia (~600 Ma), Pangea (~335 Ma).",
+        "Prove: coste, fossili, glaciazioni, catene, paleomagnetismo."
+      ],
+      "esempio_svolto": [
+        "Pangea: 335 − 175 = 160 milioni di anni di esistenza come supercontinente.",
+        "Glossopteris in 5 continenti: prova di continuità."
+      ],
+      "prova": {
+        "domanda": "Perché la teoria di Wegener non fu accettata subito?",
+        "opzioni": [
+          "perché i fossili comuni non erano stati ancora scoperti",
+          "perché le coste dei continenti non combaciano affatto bene",
+          "perché non indicava una forza capace di spostare i continenti",
+          "perché nessuno aveva letto i suoi articoli scientifici"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "I dati dei fondali e il paleomagnetismo arrivarono dopo."
+      },
+      "perche": "La storia di Wegener mostra che una buona descrizione dei fatti può precedere la spiegazione del meccanismo: la comunità scientifica ha chiesto entrambe prima di accettarla."
+    },
+    {
+      "testo": "<b>Isostasia.</b> La crosta continentale (densità circa 2,8 g/cm³) «galleggia» sul mantello più denso (circa 3,3 g/cm³): come un iceberg, ha una <b>radice</b>. Nel <b>modello di Airy</b> la radice è <b>r = h · ρ<sub>c</sub>/(ρ<sub>m</sub> − ρ<sub>c</sub>)</b> = h · 2,8/0,5 = <b>5,6 h</b>. Una montagna alta 4 km ha una radice di 22,4 km, una di 5 km di 28 km. Con crosta normale di 35 km, la crosta sotto grandi catene come l'Himalaya è circa 60-70 km, in accordo con la stima (35 + 5 + 28 = 68 km). <b>Rimbalzo glaciale</b>: la Scandinavia e il Canada, liberati dal ghiaccio dopo l'ultima glaciazione, si alzano ancora di circa 1 cm/anno (Golfo di Botnia, circa 8-10 mm/anno). Il modello di Airy è una semplificazione: la litosfera ha anche rigidità. Ma la logica del galleggiamento regge, e serve a capire erosione, sollevamento e quote.",
+      "spiegazioni_alternative": [
+        "r = 5,6 h (ρc = 2,8; ρm = 3,3).",
+        "Crosta sotto l'Himalaya: 60-70 km."
+      ],
+      "esempio_svolto": [
+        "4 km · 5,6 = 22,4 km.",
+        "35 + 5 + 28 = 68 km."
+      ],
+      "prova": {
+        "domanda": "Che cosa predice il modello di Airy per una montagna più alta?",
+        "opzioni": [
+          "una radice più sottile perché il peso è maggiore",
+          "una radice crostale più profonda in proporzione all'altezza",
+          "nessuna radice, perché la montagna poggia sul mantello",
+          "una radice di profondità uguale a quella della crosta normale"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "r = 5,6 h: lineare."
+      },
+      "perche": "L'isostasia spiega perché un'erosione prolungata fa «risalire» una catena: togliendo massa, la radice spinge verso l'alto. Per questo le montagne durano decine di milioni di anni."
+    },
+    {
+      "testo": "<b>Velocità e tempi.</b> Per le conversioni: 1 cm/anno = 10 km per milione di anni (= 10 mm/anno = 10 000 km in 1 miliardo di anni). Esempi: Africa verso Eurasia: 5 mm/anno = 5 km/Ma; in 30 milioni di anni sono <b>150 km</b>. India verso Asia: circa 5 cm/anno oggi (era 15-20 cm/anno circa 60-50 milioni di anni fa) = 50 km/Ma. L'Australia si sposta verso nord di circa 7 cm/anno. Per datare un evento: velocità = distanza/tempo, e la distanza si misura sull'allineamento di punti caldi o sulle bande magnetiche dei fondali. <b>Esercizio</b> sulle Hawaii: l'isola di Kauai (circa 5 milioni di anni) dista circa 520 km da Hawaii (circa 0): v = 520 km/5 Ma = 104 km/Ma = 10,4 cm/anno circa. Il valore è coerente con la velocità della placca pacifica (7-10 cm/anno): le stime hanno un'incertezza, perché l'età dell'isola e la distanza sono approssimate.",
+      "spiegazioni_alternative": [
+        "1 cm/anno = 10 km/Ma.",
+        "v = d/t con d in km e t in Ma."
+      ],
+      "esempio_svolto": [
+        "5 mm/anno · 30 Ma = 0,5 cm · 3·10⁷ = 1,5·10⁷ cm = 150 km.",
+        "520 km/5 Ma = 104 km/Ma = 10,4 cm/anno."
+      ],
+      "prova": {
+        "domanda": "A quanti km per milione di anni corrisponde 1 cm/anno?",
+        "opzioni": [
+          "1 km per milione di anni",
+          "100 km per milione di anni",
+          "0,1 km per milione di anni",
+          "10 km per milione di anni"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "1 cm · 10⁶ = 10⁶ cm = 10 km."
+      },
+      "perche": "Passare da cm/anno a km/Ma serve a leggere la storia della Terra su scale che non appartengono all'esperienza: 1 cm/anno sembra niente, ma in 100 milioni di anni diventa 1000 km."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Inclinazione magnetica I = 50°. Qual è la paleolatitudine in gradi? (tan I = 2 tan λ)",
+      "risposta_numerica": 30.8,
+      "tolleranza": 0.3,
+      "suggerimento": "tan λ = tan 50°/2.",
+      "spiegazione": "λ = arctan(0,596) = 30,8°."
+    },
+    {
+      "domanda": "Inclinazione magnetica I = 30°. Qual è la paleolatitudine in gradi?",
+      "risposta_numerica": 16.1,
+      "tolleranza": 0.3,
+      "suggerimento": "tan 30° = 0,577.",
+      "spiegazione": "λ = arctan(0,289) = 16,1°."
+    },
+    {
+      "domanda": "Quale informazione NON può dare l'inclinazione magnetica di una roccia antica?",
+      "opzioni": [
+        "la latitudine alla quale si formò",
+        "se il campo era diretto verso il nord",
+        "la direzione verso il polo magnetico",
+        "la longitudine alla quale si formò"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la longitudine alla quale si formò",
+      "spiegazione": "Solo la latitudine."
+    },
+    {
+      "domanda": "Montagna alta 4 km, ρc = 2,8, ρm = 3,3. Profondità della radice in km (modello di Airy)?",
+      "risposta_numerica": 22.4,
+      "tolleranza": 0.3,
+      "suggerimento": "r = 5,6 h.",
+      "spiegazione": "r = 4 · 5,6 = 22,4 km."
+    },
+    {
+      "domanda": "Africa verso Eurasia: 5 mm/anno. Quanti km in 30 milioni di anni?",
+      "risposta_numerica": 150,
+      "tolleranza": 2,
+      "suggerimento": "5 mm/anno = 5 km/Ma.",
+      "spiegazione": "5 · 30 = 150 km."
+    },
+    {
+      "domanda": "Quale tra questi NON è una prova della Pangea?",
+      "opzioni": [
+        "fossili di Glossopteris in più continenti",
+        "la presenza di vulcani attivi in Islanda",
+        "tracce di glaciazione permo-carbonifera in aree tropicali",
+        "catene montuose che continuano fra continenti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "la presenza di vulcani attivi in Islanda",
+      "spiegazione": "Islanda: punto caldo e dorsale, non una prova della Pangea."
+    },
+    {
+      "domanda": "Perché la Scandinavia si solleva ancora oggi?",
+      "opzioni": [
+        "perché la placca eurasiatica si sta scontrando con quella africana",
+        "perché la subduzione sta formando una catena montuosa",
+        "perché la crosta, liberata dal peso dei ghiacciai, risale per isostasia",
+        "perché la Scandinavia è sopra un punto caldo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "perché la crosta, liberata dal peso dei ghiacciai, risale per isostasia",
+      "spiegazione": "Rimbalzo post-glaciale."
+    },
+    {
+      "domanda": "Che cosa registra il paleomagnetismo del fondo oceanico ai lati delle dorsali?",
+      "opzioni": [
+        "le inversioni del campo magnetico, in bande di polarità alternata",
+        "la temperatura dell'acqua marina nelle varie epoche",
+        "il tipo di fossili marini contenuti nei sedimenti",
+        "l'altezza delle maree durante le ere geologiche"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "le inversioni del campo magnetico, in bande di polarità alternata",
+      "spiegazione": "Vine-Matthews, 1963."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-21a",
+      "type": "problema",
+      "lez": "Z5sc21",
+      "liv": "base",
+      "titolo": "Paleolatitudine",
+      "q": "L'inclinazione magnetica I e la latitudine λ sono legate da tan I = 2 tan λ.",
+      "dati": [
+        "tan I = 2 tan λ"
+      ],
+      "parti": [
+        {
+          "q": "Paleolatitudine (°) per I = 50°.",
+          "sol": {
+            "v": 30.8,
+            "tol": 0.3
+          },
+          "hint": [
+            "tan λ = tan 50° ÷ 2."
+          ],
+          "svolto": [
+            "tan λ = 0,596; λ = 30,8°."
+          ]
+        },
+        {
+          "q": "Paleolatitudine (°) per I = 30°.",
+          "sol": {
+            "v": 16.1,
+            "tol": 0.3
+          },
+          "hint": [
+            "tan λ = tan 30° ÷ 2."
+          ],
+          "svolto": [
+            "tan λ = 0,289; λ = 16,1°."
+          ]
+        },
+        {
+          "q": "Inclinazione I attesa a 45° di latitudine (°).",
+          "sol": {
+            "v": 63.4,
+            "tol": 0.3
+          },
+          "hint": [
+            "tan I = 2 tan 45° = 2."
+          ],
+          "svolto": [
+            "I = arctan 2 = 63,4°."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-21b",
+      "type": "completa",
+      "lez": "Z5sc21",
+      "liv": "medio",
+      "titolo": "Isostasia (modello di Airy)",
+      "q": "Con ρc = 2,8 e ρm = 3,3 g/cm³ la radice è r = 5,6 h. Completa i numeri.",
+      "righe": [
+        "Una montagna alta 4 km ha una radice di {{n:22,4}} km.",
+        "Una montagna alta 5 km ha una radice di {{n:28}} km.",
+        "Crosta normale 35 km + 5 km + radice 28 km = {{n:68}} km sotto una catena alta 5 km.",
+        "Con l'erosione la catena {{s:*si solleva per isostasia|sprofonda|resta invariata}}."
+      ]
+    },
+    {
+      "id": "esz5sc-21c",
+      "type": "problema",
+      "lez": "Z5sc21",
+      "liv": "verifica",
+      "titolo": "Velocità dei continenti",
+      "q": "Conversione utile: 1 cm/anno = 10 km per milione di anni.",
+      "dati": [
+        "Hawaii: 520 km in 5 Ma",
+        "Africa-Eurasia: 5 mm/anno",
+        "India: 15 cm/anno"
+      ],
+      "parti": [
+        {
+          "q": "Velocità del Pacifico dall'allineamento Hawaii (km/Ma): 520 ÷ 5.",
+          "sol": {
+            "v": 104,
+            "tol": 1
+          },
+          "hint": [
+            "Distanza ÷ tempo."
+          ],
+          "svolto": [
+            "104 km/Ma = 10,4 cm/anno."
+          ]
+        },
+        {
+          "q": "Avvicinamento Africa-Eurasia in 30 milioni di anni (km).",
+          "sol": {
+            "v": 150,
+            "tol": 2
+          },
+          "hint": [
+            "5 mm/anno = 5 km/Ma."
+          ],
+          "svolto": [
+            "5 · 30 = 150 km."
+          ]
+        },
+        {
+          "q": "Cammino dell'India in 10 milioni di anni a 15 cm/anno (km).",
+          "sol": {
+            "v": 1500,
+            "tol": 10
+          },
+          "hint": [
+            "15 cm/anno = 150 km/Ma."
+          ],
+          "svolto": [
+            "150 · 10 = 1500 km."
+          ]
+        }
+      ]
+    }
+  ]
+}

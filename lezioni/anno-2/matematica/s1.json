@@ -1,0 +1,129 @@
+{
+  "id": "s1",
+  "titolo": "Rapporti e proporzioni",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una foto stampata più grande non cambia forma: tutte le distanze si ingrandiscono nello stesso rapporto. Le proporzioni sono lo strumento per descrivere questo, e le userai in similitudine, in trigonometria e in fisica.",
+    "goals": [
+      "Capire cos'è una proporzione e perché si può \"moltiplicare in croce\"",
+      "Trovare il termine mancante",
+      "Usare le proporzioni in scale e percentuali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>proporzione</b> è un'uguaglianza tra due rapporti: <b>a : b = c : d</b>, cioè a/b = c/d. Dice che le due coppie di numeri hanno la stessa \"scala\".",
+      "spiegazioni_alternative": [
+        "Una proporzione dice che due frazioni valgono lo stesso numero, anche se hanno numeri diversi: 1/2 = 3/6."
+      ],
+      "prova": {
+        "domanda": "4 : 7 = 12 : x. Quanto vale x?",
+        "opzioni": [
+          "16",
+          "21",
+          "28",
+          "9"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "4 è diventato 12 (×3), quindi 7 diventa 21."
+      },
+      "perche": "Se una ricetta per 2 persone usa 300 g di pasta, per 6 persone ne servono 900 g: 2 : 300 = 6 : 900. Tutto è moltiplicato per lo stesso numero (3)."
+    },
+    {
+      "testo": "Proprietà fondamentale: <b>il prodotto dei medi è uguale al prodotto degli estremi</b>. In a : b = c : d vale <b>a·d = b·c</b>.",
+      "spiegazioni_alternative": [
+        "Incrocia le diagonali: i due prodotti sono uguali. Poi isoli l'incognita."
+      ],
+      "esempio_svolto": [
+        "Risolvere x : 4 = 9 : 12",
+        "Prodotto in croce: x · 12 = 4 · 9.",
+        "12x = <b>36</b>.",
+        "x = 36/12 = <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "x : 6 = 10 : 15. Quanto vale x?",
+        "opzioni": [
+          "4",
+          "9",
+          "25",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "15x = 60, x = 4."
+      },
+      "perche": "Parti da a/b = c/d e moltiplica entrambi i lati per b·d: ottieni a·d = c·b. È il classico \"prodotto in croce\"."
+    },
+    {
+      "testo": "Le proporzioni stanno dietro alle <b>scale</b> delle mappe e alle <b>percentuali</b>. Scala 1 : 25000 vuol dire che 1 cm sulla carta sono 25000 cm reali, cioè 250 m.",
+      "spiegazioni_alternative": [
+        "Scrivi sempre cosa corrisponde a cosa: \"carta : realtà\". Poi la proporzione viene da sola."
+      ],
+      "esempio_svolto": [
+        "Sulla mappa 1 : 25000 due paesi distano 4 cm",
+        "Proporzione: 1 : 25000 = 4 : x.",
+        "x = 4 · 25000 = 100000 cm.",
+        "Converti: 100000 cm = <b>1 km</b>."
+      ],
+      "prova": {
+        "domanda": "Il 20% di 150 è…",
+        "opzioni": [
+          "30",
+          "20",
+          "15",
+          "75"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "20 : 100 = x : 150, quindi x = 30."
+      },
+      "perche": "Una scala è un rapporto costante tra misura sul disegno e misura reale, quindi si risolve con una proporzione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "3 : 5 = 9 : x. Quanto vale x?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.01,
+      "suggerimento": "Prodotto in croce: 3x = 45.",
+      "spiegazione": "x = 15."
+    },
+    {
+      "domanda": "In una proporzione a : b = c : d vale…",
+      "opzioni": [
+        "a·d = b·c",
+        "a + d = b + c",
+        "a·b = c·d",
+        "a − b = c − d"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a·d = b·c",
+      "spiegazione": "Il prodotto dei medi è uguale al prodotto degli estremi."
+    },
+    {
+      "domanda": "x : 4 = 9 : 12. Quanto vale x?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "12x = 36.",
+      "spiegazione": "x = 3."
+    },
+    {
+      "domanda": "Mappa in scala 1 : 50000. 2 cm sulla mappa sono…",
+      "opzioni": [
+        "1 km",
+        "10 km",
+        "100 m",
+        "2 km"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1 km",
+      "spiegazione": "2 · 50000 = 100000 cm = 1 km."
+    },
+    {
+      "domanda": "Il 30% di 200 è…",
+      "risposta_numerica": 60,
+      "tolleranza": 0.01,
+      "suggerimento": "30/100 · 200.",
+      "spiegazione": "60."
+    }
+  ]
+}

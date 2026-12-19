@@ -1,0 +1,375 @@
+{
+  "id": "Z2sc06",
+  "titolo": "Membrana e trasporti: diffusione, osmosi, pompe",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Se metti un'insalata nell'acqua salata si affloscia, nell'acqua dolce resta croccante. Nessuno spinge l'acqua: si muove da sola. Capire perché è il primo passo per capire come entra il cibo in una cellula.",
+    "goals": [
+      "Descrivere il modello a mosaico fluido",
+      "Distinguere trasporto passivo e attivo",
+      "Prevedere il movimento dell'acqua per osmosi",
+      "Stimare i tempi di diffusione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>membrana plasmatica</b> è un doppio strato di <b>fosfolipidi</b>. Ogni fosfolipide ha una testa <b>idrofila</b> (verso l'acqua) e due code <b>idrofobe</b> (all'interno). In mezzo sono inserite <b>proteine</b>, che si muovono: è il <b>modello a mosaico fluido</b> (Singer e Nicolson, 1972). La membrana è <b>selettivamente permeabile</b>: passano facilmente piccole molecole non polari (O₂, CO₂) e piccole molecole senza carica; ioni e molecole grandi o polari hanno bisogno di proteine.",
+      "spiegazioni_alternative": [
+        "Doppio strato: teste fuori, code dentro.",
+        "Passano O₂ e CO₂; ioni e molecole polari no, senza proteine."
+      ],
+      "esempio_svolto": [
+        "L'ossigeno, piccolo e non polare: attraversa la membrana.",
+        "Il sodio, uno ione: ha bisogno di una proteina."
+      ],
+      "prova": {
+        "domanda": "Quale sostanza attraversa più facilmente il doppio strato lipidico?",
+        "opzioni": [
+          "ione sodio",
+          "glucosio",
+          "ossigeno",
+          "ione potassio"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Le molecole piccole e non polari passano; gli ioni e il glucosio no."
+      },
+      "perche": "La membrana animale contiene anche colesterolo, che ne regola la fluidità. Le proteine fanno da canali, trasportatori, recettori e marcatori."
+    },
+    {
+      "testo": "<b>Trasporto passivo</b>: senza spendere energia, secondo il <b>gradiente di concentrazione</b>, dalla zona più concentrata a quella meno. <b>Diffusione semplice</b>: attraverso il doppio strato (O₂, CO₂). <b>Diffusione facilitata</b>: attraverso canali e trasportatori (glucosio, ioni). <b>Osmosi</b>: diffusione dell'acqua attraverso una membrana che lascia passare l'acqua ma non il soluto. L'acqua va <b>verso la soluzione più concentrata</b> in soluti. Passa attraverso proteine, le <b>acquaporine</b> (scoperte da Peter Agre, premio Nobel per la chimica 2003).",
+      "spiegazioni_alternative": [
+        "Passivo: nessuna energia, dal più concentrato al meno concentrato.",
+        "Osmosi: l'acqua va verso il soluto."
+      ],
+      "esempio_svolto": [
+        "Zucchero in tè caldo: si disperde da solo. Diffusione.",
+        "Cellula in acqua salata: l'acqua esce, perché fuori c'è più soluto."
+      ],
+      "prova": {
+        "domanda": "Una cellula con poco soluto è in una soluzione molto concentrata. Che cosa fa l'acqua?",
+        "opzioni": [
+          "esce dalla cellula",
+          "entra nella cellula",
+          "non si muove",
+          "si trasforma in soluto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'acqua si sposta verso la soluzione più concentrata, cioè fuori."
+      },
+      "perche": "La diffusione si ferma quando le concentrazioni si pareggiano: le molecole continuano a muoversi, ma in media in entrambe le direzioni allo stesso modo."
+    },
+    {
+      "testo": "Soluzione <b>isotonica</b>: stessa concentrazione di soluti dentro e fuori. <b>Ipotonica</b>: fuori meno soluti. <b>Ipertonica</b>: fuori più soluti. Cellula animale: in ambiente ipotonico <b>si gonfia</b> e può scoppiare; in ipertonico <b>si raggrinzisce</b>. Cellula vegetale: in ipotonico resta <b>turgida</b> (la parete la protegge); in ipertonico la membrana si stacca dalla parete: <b>plasmolisi</b>. La soluzione fisiologica ha <b>0,9%</b> di NaCl: 9 g per litro, circa 0,154 mol/L, simile al sangue.",
+      "spiegazioni_alternative": [
+        "Ipotonica: fuori meno soluti, la cellula si gonfia.",
+        "Ipertonica: fuori più soluti, la cellula perde acqua."
+      ],
+      "esempio_svolto": [
+        "Una fetta di patata (10,0 g) in acqua salata scende a 8,5 g.",
+        "Variazione: (8,5 − 10,0) ÷ 10,0 = −15%."
+      ],
+      "prova": {
+        "domanda": "Un globulo rosso è messo in acqua distillata. Che cosa accade?",
+        "opzioni": [
+          "si raggrinzisce e perde acqua",
+          "resta uguale, senza cambiare",
+          "si divide per mitosi subito",
+          "si gonfia e può scoppiare"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'acqua distillata è ipotonica: l'acqua entra e la cellula, senza parete, può rompersi."
+      },
+      "perche": "Bere acqua di mare disidrata perché è ipertonica rispetto alle nostre cellule: il corpo deve usare altra acqua per eliminare il sale."
+    },
+    {
+      "testo": "<b>Trasporto attivo</b>: contro il gradiente, con <b>energia (ATP)</b>. Esempio: la <b>pompa sodio-potassio</b>. Per ogni molecola di ATP porta <b>3 ioni Na⁺ fuori</b> e <b>2 ioni K⁺ dentro</b>. Così la cellula mantiene la differenza di concentrazione, indispensabile per i neuroni e i muscoli. Per le molecole grandi: <b>endocitosi</b> (la membrana avvolge ciò che entra in una vescicola) ed <b>esocitosi</b> (la vescicola si fonde con la membrana e rilascia all'esterno). Anche questi processi richiedono energia.",
+      "spiegazioni_alternative": [
+        "Attivo = contro il gradiente + ATP.",
+        "Pompa Na⁺/K⁺: 3 fuori, 2 dentro."
+      ],
+      "esempio_svolto": [
+        "Per ogni ciclo: 3 Na⁺ fuori e 2 K⁺ dentro, con 1 ATP.",
+        "In 10 cicli: 30 Na⁺ fuori e 20 K⁺ dentro, con 10 ATP."
+      ],
+      "prova": {
+        "domanda": "Quale processo richiede ATP?",
+        "opzioni": [
+          "diffusione semplice di O₂ nella membrana",
+          "ingresso di Na⁺ attraverso la pompa Na⁺/K⁺ inversa",
+          "osmosi dell'acqua attraverso la membrana",
+          "diffusione facilitata del glucosio con carrier"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Solo il trasporto contro il gradiente richiede ATP. Gli altri tre sono passivi."
+      },
+      "perche": "Nei neuroni la pompa sodio-potassio consuma una parte molto grande dell'ATP prodotto: tenere in ordine gli ioni costa energia anche a riposo.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>diffusione</b> è veloce sulle piccole distanze e lentissima su quelle grandi. Il tempo cresce con il <b>quadrato</b> della distanza: t ≈ x² ÷ (2D). Per una piccola molecola in acqua D ≈ 10⁻⁹ m²/s. Per x = 10 µm (una cellula): t ≈ 0,05 s. Per x = 1 mm: ≈ 500 s, circa 8 minuti. Per x = 1 cm: ≈ 50 000 s, circa 14 ore. Distanza × 1000, tempo × 1 000 000.",
+      "spiegazioni_alternative": [
+        "t ≈ x² ÷ (2D). Distanza ×10: tempo ×100.",
+        "Cellula: istantaneo. Centimetri: ore."
+      ],
+      "esempio_svolto": [
+        "x = 1 mm = 10⁻³ m: t = 10⁻⁶ ÷ (2 · 10⁻⁹) = 500 s.",
+        "500 s ≈ 8,3 minuti."
+      ],
+      "prova": {
+        "domanda": "Se la distanza da percorrere diventa 10 volte più grande, il tempo di diffusione cresce di circa…",
+        "opzioni": [
+          "100 volte",
+          "10 volte",
+          "2 volte",
+          "1000 volte"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "t dipende da x²: 10² = 100."
+      },
+      "perche": "Per questo gli organismi più grandi non possono contare sulla sola diffusione: hanno un apparato circolatorio che porta le sostanze vicino a ogni cellula."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa significa «idrofobo»?",
+      "opzioni": [
+        "che attira e lega l'acqua",
+        "che produce acqua nella cellula",
+        "che non si mescola con l'acqua",
+        "che contiene molti sali"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "che non si mescola con l'acqua",
+      "spiegazione": "Le code dei fosfolipidi evitano l'acqua e stanno all'interno della membrana."
+    },
+    {
+      "domanda": "L'acqua si sposta per osmosi…",
+      "opzioni": [
+        "verso la soluzione con meno soluto",
+        "verso la soluzione con più soluto",
+        "solo con ATP",
+        "solo attraverso le proteine di trasporto attivo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "verso la soluzione con più soluto",
+      "spiegazione": "L'acqua segue il gradiente dell'acqua: va dove ce n'è meno, cioè dove c'è più soluto."
+    },
+    {
+      "domanda": "Una cellula vegetale in acqua distillata diventa…",
+      "opzioni": [
+        "plasmolizzata",
+        "secca",
+        "un pezzo di tessuto",
+        "turgida"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "turgida",
+      "spiegazione": "L'acqua entra e la parete resiste: la cellula è turgida. Non scoppia, grazie alla parete."
+    },
+    {
+      "domanda": "Una fetta di patata passa da 10,0 g a 8,5 g in acqua salata. Quale variazione percentuale? (%)",
+      "risposta_numerica": -15,
+      "tolleranza": 0.3,
+      "suggerimento": "(finale − iniziale) ÷ iniziale × 100.",
+      "spiegazione": "(8,5 − 10) ÷ 10 = −0,15, cioè −15%."
+    },
+    {
+      "domanda": "Soluzione fisiologica NaCl 0,9% (m/V). Quanti grammi di NaCl in 500 mL?",
+      "risposta_numerica": 4.5,
+      "tolleranza": 0.05,
+      "suggerimento": "0,9% = 9 g in 1 L.",
+      "spiegazione": "9 g/L × 0,5 L = 4,5 g."
+    },
+    {
+      "domanda": "Una pompa trasporta ioni contro il gradiente. Che cosa le serve?",
+      "opzioni": [
+        "solo la differenza di concentrazione",
+        "acquaporine",
+        "più acqua dentro la cellula",
+        "ATP"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "ATP",
+      "spiegazione": "Il trasporto attivo spende energia, fornita dall'ATP."
+    },
+    {
+      "domanda": "Con t ≈ x² ÷ (2D), x = 1 mm e D = 10⁻⁹ m²/s, quanti secondi servono? (s)",
+      "risposta_numerica": 500,
+      "tolleranza": 5,
+      "suggerimento": "Converti 1 mm in 10⁻³ m.",
+      "spiegazione": "(10⁻³)² ÷ (2·10⁻⁹) = 500 s."
+    },
+    {
+      "domanda": "Nella pompa sodio-potassio, per ogni ATP…",
+      "opzioni": [
+        "2 Na⁺ escono e 3 K⁺ entrano",
+        "3 Na⁺ escono e 2 K⁺ entrano",
+        "3 Na⁺ entrano e 2 K⁺ escono",
+        "1 Na⁺ esce e 1 K⁺ entra"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "3 Na⁺ escono e 2 K⁺ entrano",
+      "spiegazione": "Tre ioni sodio vanno fuori e due ioni potassio dentro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-06a",
+      "type": "problema",
+      "lez": "Z2sc06",
+      "liv": "base",
+      "titolo": "Soluzione fisiologica",
+      "q": "La soluzione fisiologica contiene lo 0,9% di NaCl (9 g in 1 litro).",
+      "dati": [
+        "9 g/L"
+      ],
+      "parti": [
+        {
+          "q": "Quanti grammi di NaCl in 250 mL?",
+          "sol": {
+            "v": 2.25,
+            "tol": 0.02
+          },
+          "hint": [
+            "250 mL = 0,25 L."
+          ],
+          "svolto": [
+            "9 · 0,25 = 2,25 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi in 2 litri?",
+          "sol": {
+            "v": 18,
+            "tol": 0.2
+          },
+          "hint": [
+            "9 · 2."
+          ],
+          "svolto": [
+            "18 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-06b",
+      "type": "problema",
+      "lez": "Z2sc06",
+      "liv": "medio",
+      "titolo": "Fette di patata",
+      "q": "Due fette di patata da 12,0 g vengono messe in due soluzioni. Dopo un'ora una pesa 10,2 g, l'altra 13,1 g.",
+      "dati": [
+        "massa iniziale: 12,0 g",
+        "fetta A: 10,2 g",
+        "fetta B: 13,1 g"
+      ],
+      "parti": [
+        {
+          "q": "Variazione percentuale della fetta A.",
+          "sol": {
+            "v": -15,
+            "tol": 0.3
+          },
+          "hint": [
+            "(finale − iniziale) ÷ iniziale."
+          ],
+          "svolto": [
+            "(10,2 − 12,0) ÷ 12,0 = −0,15: −15%."
+          ]
+        },
+        {
+          "q": "Variazione percentuale della fetta B (una cifra decimale).",
+          "sol": {
+            "v": 9.2,
+            "tol": 0.2
+          },
+          "hint": [
+            "Stessa formula."
+          ],
+          "svolto": [
+            "(13,1 − 12,0) ÷ 12,0 = 0,092: +9,2%."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La fetta A era in una soluzione…",
+          "o": [
+            "ipotonica rispetto alla patata",
+            "isotonica",
+            "ipertonica rispetto alla patata",
+            "di acqua pura"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-06c",
+      "type": "problema",
+      "lez": "Z2sc06",
+      "liv": "verifica",
+      "titolo": "Quanto è lenta la diffusione",
+      "q": "Per una piccola molecola in acqua D ≈ 10⁻⁹ m²/s. Tempo di diffusione t ≈ x² ÷ (2D).",
+      "dati": [
+        "D = 10⁻⁹ m²/s",
+        "t = x²/(2D)"
+      ],
+      "parti": [
+        {
+          "q": "Tempo per x = 0,1 mm = 10⁻⁴ m (secondi).",
+          "sol": {
+            "v": 5,
+            "tol": 0.1
+          },
+          "hint": [
+            "(10⁻⁴)² = 10⁻⁸."
+          ],
+          "svolto": [
+            "10⁻⁸ ÷ (2 · 10⁻⁹) = 5 s."
+          ]
+        },
+        {
+          "q": "Tempo per x = 5 mm = 5 · 10⁻³ m (secondi).",
+          "sol": {
+            "v": 12500,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "(5 · 10⁻³)² = 25 · 10⁻⁶."
+          ],
+          "svolto": [
+            "25 · 10⁻⁶ ÷ (2 · 10⁻⁹) = 12 500 s."
+          ]
+        },
+        {
+          "q": "Quante ore sono 12 500 s (una cifra decimale)?",
+          "sol": {
+            "v": 3.5,
+            "tol": 0.05
+          },
+          "hint": [
+            "Dividi per 3600."
+          ],
+          "svolto": [
+            "12 500 ÷ 3600 = 3,5 ore."
+          ]
+        },
+        {
+          "q": "La distanza è 50 volte più grande. Di quante volte cresce il tempo?",
+          "sol": {
+            "v": 2500,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "t dipende da x²."
+          ],
+          "svolto": [
+            "50² = 2500."
+          ]
+        }
+      ]
+    }
+  ]
+}

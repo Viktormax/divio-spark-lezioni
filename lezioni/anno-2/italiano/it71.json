@@ -1,0 +1,120 @@
+{
+  "id": "it71",
+  "titolo": "Il teatro greco e la tragedia",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Ad Atene, nel V secolo a.C., tutta la città si riuniva a teatro. La tragedia non era solo spettacolo: era un modo per discutere insieme di giustizia, destino e potere.",
+    "goals": [
+      "Capire origine e funzione della tragedia",
+      "Riconoscere le parti dello spettacolo",
+      "Spiegare catarsi e conflitto tragico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>tragedia</b> nasce in Grecia nelle feste in onore di <b>Dioniso</b>. Gli spettacoli, finanziati dalla città, erano veri concorsi tra autori. Il teatro era all'aperto, con un grande semicerchio di gradinate, l'<b>orchestra</b> (dove danzava il coro) e la <b>skené</b> (fondale). Gli attori erano pochi (da uno a tre) e indossavano <b>maschere</b>.",
+      "spiegazioni_alternative": [
+        "Immagina uno stadio all'aperto di giorno: nessun microfono, maschere grandi per farsi vedere e sentire da lontano."
+      ],
+      "prova": {
+        "domanda": "In onore di quale dio si svolgevano le rappresentazioni?",
+        "opzioni": [
+          "Dioniso",
+          "Apollo",
+          "Zeus",
+          "Ares"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Feste dionisiache."
+      },
+      "perche": "Il teatro era un fatto civile, non privato: aveva un ruolo educativo, come oggi la discussione pubblica."
+    },
+    {
+      "testo": "<b>Struttura</b>: il <b>prologo</b> (introduce la situazione), la <b>parodo</b> (ingresso del coro), gli <b>episodi</b> (dialoghi tra attori) alternati agli <b>stasimi</b> (canti del coro) e l'<b>esodo</b> (conclusione). Il <b>coro</b> rappresenta la città, commenta, avverte e ammonisce.",
+      "spiegazioni_alternative": [
+        "Ordine: inizio (prologo), ingresso coro (parodo), dialoghi e canti alternati, finale (esodo)."
+      ],
+      "prova": {
+        "domanda": "Il coro nella tragedia…",
+        "opzioni": [
+          "commenta l'azione a nome della comunità",
+          "è il protagonista",
+          "è sempre muto",
+          "rappresenta gli dei"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Voce collettiva."
+      },
+      "perche": "Il coro è la voce della comunità: dà all'azione un punto di vista collettivo."
+    },
+    {
+      "testo": "<b>Caratteri della tragedia</b>: il protagonista affronta un <b>conflitto</b> (tra due leggi, due doveri, due persone) che porta a una <b>colpa</b> o a un errore (hybris: eccesso di orgoglio, o hamartia: errore di giudizio) e quindi al <b>dolore</b>. Per Aristotele lo spettacolo produce la <b>catarsi</b>: attraverso pietà e paura gli spettatori si \"purificano\" dalle proprie emozioni.",
+      "spiegazioni_alternative": [
+        "Catarsi = scarico emotivo, come quando ci si sfoga con un film che commuove."
+      ],
+      "prova": {
+        "domanda": "La catarsi secondo Aristotele è…",
+        "opzioni": [
+          "la purificazione delle emozioni dello spettatore",
+          "il nome del coro",
+          "la fine dell'azione",
+          "la maschera dell'attore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Effetto sul pubblico."
+      },
+      "perche": "La tragedia non è solo tristezza: costringe a riflettere su scelte difficili in cui entrambe le parti hanno ragioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Le tragedie greche erano rappresentate…",
+      "opzioni": [
+        "durante feste religiose e civili",
+        "in teatri chiusi e a pagamento",
+        "solo nelle corti dei tiranni",
+        "senza pubblico, solo per gli attori"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "durante feste religiose e civili",
+      "spiegazione": "Feste per Dioniso."
+    },
+    {
+      "domanda": "L'orchestra era…",
+      "opzioni": [
+        "lo spazio dove si muoveva il coro",
+        "il gruppo dei musicisti",
+        "il palco degli attori",
+        "la scena"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lo spazio dove si muoveva il coro",
+      "spiegazione": "Spazio circolare."
+    },
+    {
+      "domanda": "Un episodio è…",
+      "opzioni": [
+        "la parte dialogata tra attori",
+        "il canto del coro in scena",
+        "il prologo che apre la tragedia",
+        "la maschera usata dagli attori"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la parte dialogata tra attori",
+      "spiegazione": "Dialoghi."
+    },
+    {
+      "domanda": "La hybris è…",
+      "opzioni": [
+        "l'orgoglio eccessivo che sfida i limiti",
+        "la maschera dell'attore tragico",
+        "il canto che chiude la tragedia",
+        "l'ultimo episodio prima dell'esodo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'orgoglio eccessivo che sfida i limiti",
+      "spiegazione": "Spesso punita nella tragedia."
+    }
+  ]
+}

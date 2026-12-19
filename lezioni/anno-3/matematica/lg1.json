@@ -1,0 +1,155 @@
+{
+  "id": "lg1",
+  "titolo": "Cos'è un logaritmo",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il logaritmo risponde a una domanda: a quale esponente devo elevare 2 per ottenere 8? Risposta: 3. Si scrive log₂ 8 = 3. È l'operazione inversa dell'elevamento a potenza.",
+    "goals": [
+      "Definire il logaritmo",
+      "Conoscere le condizioni di esistenza",
+      "Vedere il grafico come specchio dell'esponenziale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>log_a b = x</b> significa <b>aˣ = b</b>. Si legge \"logaritmo in base a di b\". Il logaritmo è <b>l'esponente</b> a cui elevare la base per ottenere l'argomento.",
+      "spiegazioni_alternative": [
+        "Il logaritmo risponde alla domanda: \"a quale esponente devo elevare la base per ottenere questo numero?\". Esempio: log₂ 8 = 3, perché 2³ = 8. È l'operazione inversa dell'elevamento a potenza."
+      ],
+      "esempio_svolto": [
+        "log₂ 8 = 3, perché 2³ = 8.",
+        "log₃ (1/9) = −2, perché 3⁻² = 1/9.",
+        "log₁₀ 1000 = 3.",
+        "Sempre: log_a 1 = 0 e log_a a = 1."
+      ],
+      "prova": {
+        "domanda": "log₂ 32 = ?",
+        "opzioni": [
+          "5",
+          "16",
+          "6",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2⁵ = 32."
+      },
+      "perche": "Come la radice è l'inverso della potenza rispetto alla base, il logaritmo è l'inverso rispetto all'esponente.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Condizioni di esistenza</b>: la base deve essere <b>a &gt; 0 e a ≠ 1</b>, l'argomento deve essere <b>b &gt; 0</b>. Non esiste il logaritmo di zero o di un numero negativo, perché aˣ non è mai né 0 né negativo.",
+      "approfondimento": "Questa è la fonte di quasi tutti gli errori nelle equazioni logaritmiche: si risolve, si trovano dei numeri e poi si scopre che non rispettano le condizioni di esistenza. Vanno scritte per prime.",
+      "spiegazioni_alternative": [
+        "Il logaritmo ha tre condizioni: base positiva, base diversa da 1 e argomento positivo. L'argomento deve essere positivo perché una potenza di un numero positivo non è mai zero né negativa. Quindi non esiste log(0) né log(−5)."
+      ],
+      "esempio_svolto": [
+        "Dominio di log(x − 2)",
+        "Argomento positivo: x − 2 > 0.",
+        "<b>x &gt; 2</b>."
+      ],
+      "prova": {
+        "domanda": "log(5 − x) esiste per…",
+        "opzioni": [
+          "x < 5",
+          "x > 5",
+          "x ≠ 5",
+          "ogni x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5 − x > 0."
+      },
+      "perche": "Il logaritmo è la risposta a aˣ = b. Dato che aˣ è sempre positivo, b non può che essere positivo."
+    },
+    {
+      "testo": "Il grafico di y = log_a x è quello di y = aˣ <b>riflesso rispetto alla bisettrice y = x</b>: i punti (x; y) diventano (y; x). Passa per <b>(1; 0)</b> e per <b>(a; 1)</b>, esiste solo per x &gt; 0 e ha l'asse y come asintoto. Cambia la base e guarda la simmetria.",
+      "spiegazioni_alternative": [
+        "Il grafico del logaritmo è lo specchio di quello dell'esponenziale rispetto alla retta y = x: dove l'esponenziale passa per (0; 1) il logaritmo passa per (1; 0). Esiste solo per x > 0 e l'asse y è il suo asintoto."
+      ],
+      "prova": {
+        "domanda": "Il grafico di log₂ x passa per…",
+        "opzioni": [
+          "(1; 0)",
+          "(0; 1)",
+          "(0; 0)",
+          "(−1; 0)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "log_a 1 = 0."
+      },
+      "perche": "Se aˣ = b allora log_a b = x: le coppie sono scambiate, e scambiare le coordinate è proprio una riflessione rispetto a y = x.",
+      "interattivo": true
+    },
+    {
+      "testo": "Due basi hanno nome proprio. I <b>logaritmi decimali</b> (base 10) si scrivono <b>log</b> e servono per scale come i decibel o la magnitudo dei terremoti. I <b>logaritmi naturali</b> (base e ≈ 2,718) si scrivono <b>ln</b> e sono i più usati in analisi.",
+      "spiegazioni_alternative": [
+        "Due basi sono così comuni da avere il proprio simbolo: log senza base indica base 10 (decibel, magnitudo dei terremoti, pH), ln indica la base e ≈ 2,718 (crescita continua, analisi)."
+      ],
+      "esempio_svolto": [
+        "log 1000 = 3",
+        "log 0,01 = −2",
+        "ln e = 1",
+        "ln 1 = 0"
+      ],
+      "prova": {
+        "domanda": "ln e² = ?",
+        "opzioni": [
+          "2",
+          "e",
+          "1",
+          "2e"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "e² = e², l'esponente è 2."
+      },
+      "perche": "La base 10 è comoda per il sistema decimale. La base e rende semplice la derivata, e per questo domina l'analisi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "log₃ 81 = ?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "3⁴ = 81.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "log₂ (1/4) = ?",
+      "risposta_numerica": -2,
+      "tolleranza": 0.01,
+      "suggerimento": "1/4 = 2⁻².",
+      "spiegazione": "−2."
+    },
+    {
+      "domanda": "log₅ 5 = ?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "5¹ = 5.",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "Quale logaritmo non esiste?",
+      "opzioni": [
+        "log₂ (−4)",
+        "log₂ 4",
+        "log₂ 1",
+        "log₂ (1/4)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "log₂ (−4)",
+      "spiegazione": "L'argomento deve essere positivo."
+    },
+    {
+      "domanda": "Il grafico di log_a x e quello di aˣ sono simmetrici rispetto a…",
+      "opzioni": [
+        "y = x",
+        "l'asse x",
+        "l'asse y",
+        "l'origine"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = x",
+      "spiegazione": "Sono funzioni inverse."
+    }
+  ]
+}

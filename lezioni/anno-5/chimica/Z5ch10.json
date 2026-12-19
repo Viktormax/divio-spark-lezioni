@@ -1,0 +1,425 @@
+{
+  "id": "Z5ch10",
+  "titolo": "Stereoisomeria: conformazioni, cis-trans ed E/Z",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nella retina dell'occhio, una molecola si piega per effetto di un solo fotone di luce: il doppio legame cambia da «cis» a «trans» e il nervo ottico riceve un segnale. Stessa formula, stessi legami: soltanto la forma nello spazio è diversa. Che cosa significa, per una molecola, avere una «forma»?",
+    "goals": [
+      "Distinguere isomeri conformazionali e configurazionali",
+      "Spiegare l'isomeria cis-trans con la rigidità del doppio legame",
+      "Assegnare E/Z con le priorità CIP",
+      "Collegare cis e trans a proprietà reali (acidi grassi, visione)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Stereoisomeri</b>: stessa sequenza di legami, disposizione nello spazio diversa. Si dividono in:<br>• <b>conformazioni</b>: si interconvertono con una semplice rotazione attorno a un legame singolo (etano sfalsato o eclissato);<br>• <b>configurazioni</b>: per passare dall'una all'altra bisogna rompere dei legami (cis/trans, enantiomeri).<br>Intorno al legame C–C dell'etano la rotazione costa circa <b>12 kJ/mol</b>, poco più dell'energia termica a 25 °C (RT = 2,5 kJ/mol): le molecole ruotano continuamente e le conformazioni non si possono separare.",
+      "esempio_svolto": [
+        "Perché non si può isolare una conformazione dell'etano?",
+        "La barriera di rotazione è di circa 12 kJ/mol.",
+        "L'energia termica a 25 °C è RT = 8,314 · 298 ≈ 2,5 kJ/mol.",
+        "Rapporto: 12 / 2,5 ≈ 5: l'agitazione termica supera spesso la barriera.",
+        "La rotazione è rapidissima: le conformazioni si scambiano continuamente."
+      ],
+      "prova": {
+        "domanda": "Quale forma di stereoisomeria si può eliminare con una semplice rotazione attorno a un legame singolo?",
+        "opzioni": [
+          "Conformazionale",
+          "Cis-trans",
+          "Enantiomeria",
+          "Di catena"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le conformazioni si scambiano per rotazione; le configurazioni richiedono la rottura di legami."
+      },
+      "perche": "Se due forme si trasformano da sole a temperatura ambiente, sono la stessa sostanza. Sono isomeri distinti solo se la barriera è molto alta."
+    },
+    {
+      "testo": "Il doppio legame C=C <b>non ruota</b>: per farlo bisognerebbe rompere il legame π. Se ciascuno dei due C del doppio legame ha <b>due sostituenti diversi</b>, esistono due isomeri geometrici: <b>cis</b> (sostituenti uguali dalla stessa parte) e <b>trans</b> (da parti opposte).<br>Il 2-butene CH₃–CH=CH–CH₃: cis (3,7 °C) e trans (0,9 °C). Nel 1-butene un C ha due H uguali: nessuna cis-trans.<br><b>Acido maleico</b> (cis, fonde a 135 °C, molto solubile in acqua) e <b>acido fumarico</b> (trans, molto meno solubile, fonde a oltre 280 °C): sostanze diverse. Il fumarato è un intermedio del ciclo di Krebs.",
+      "esempio_svolto": [
+        "Quale tra propene, 2-butene e 2-metilpropene mostra isomeria cis-trans?",
+        "Propene CH₃–CH=CH₂: un C ha due H uguali. No.",
+        "2-metilpropene (CH₃)₂C=CH₂: un C ha due CH₃ uguali. No.",
+        "2-butene: ogni C ha un H e un CH₃, diversi. <b>Sì</b>.",
+        "Regola: serve la coppia «sostituente diverso» su entrambi gli estremi."
+      ],
+      "prova": {
+        "domanda": "Quale di queste molecole può avere isomeri cis e trans?",
+        "opzioni": [
+          "CH₂=CH–CH₃",
+          "CH₃–CH₂–CH₃",
+          "CH₂=CH₂",
+          "CH₃–CH=CH–CH₃"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Ogni C del doppio legame ha due sostituenti diversi (H e CH₃)."
+      },
+      "perche": "La rigidità del doppio legame «blocca» la geometria: per questo cis e trans sono sostanze separabili, con punti di fusione e solubilità diversi."
+    },
+    {
+      "testo": "Quando i sostituenti sono più di due tipi diversi si usa <b>E/Z</b>, con le regole CIP (Cahn, Ingold, Prelog). Su ciascun C del doppio legame si dà la <b>priorità</b> al sostituente con <b>numero atomico più alto</b> (Br &gt; Cl &gt; O &gt; N &gt; C &gt; H). Se i due sostituenti prioritari stanno dalla <b>stessa parte</b> è <b>Z</b> (<i>zusammen</i>, insieme); se da parti <b>opposte</b> è <b>E</b> (<i>entgegen</i>, opposti).<br>Esempio: (Z)-1-bromo-2-cloroetene: Br e Cl dalla stessa parte.",
+      "esempio_svolto": [
+        "Che cosa è il (E)-2-butene in termini cis/trans?",
+        "Su ciascun C: il sostituente con numero atomico maggiore è CH₃ (C &gt; H).",
+        "E = i due CH₃ da parti opposte.",
+        "Gruppi uguali da parti opposte = <b>trans</b>.",
+        "Per il 2-butene, E equivale a trans e Z a cis. Non vale sempre: E/Z è la regola generale."
+      ],
+      "prova": {
+        "domanda": "In (Z)-1-bromo-2-cloroetene, i due atomi di bromo e cloro sono:",
+        "opzioni": [
+          "Da parti opposte del legame",
+          "Dalla stessa parte del doppio legame",
+          "Sullo stesso atomo di carbonio",
+          "Legati tra loro con un legame"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Z significa «insieme»: i due sostituenti prioritari stanno dallo stesso lato."
+      },
+      "perche": "Cis/trans si usa quando ci sono due gruppi uguali (di solito H). E/Z funziona sempre, perché si basa su una regola oggettiva."
+    },
+    {
+      "testo": "<b>Acidi grassi cis e trans.</b> L'<b>acido oleico</b> (olio d'oliva) ha un doppio legame <b>cis</b> in posizione 9: la catena si piega, le molecole non si impilano bene e fonde a circa 13 °C (liquido). Il suo isomero trans, l'<b>acido elaidico</b>, è dritto, si impila e fonde a circa 45 °C (solido).<br>L'<b>idrogenazione parziale</b> degli oli (per fare margarine) può trasformare doppi legami cis in trans. Gli <b>acidi grassi trans</b> prodotti industrialmente sono associati a maggior rischio cardiovascolare: l'OMS ne raccomanda l'eliminazione.",
+      "esempio_svolto": [
+        "Perché l'olio d'oliva è liquido a temperatura ambiente e il burro no?",
+        "L'olio d'oliva contiene molto acido oleico, con una piega cis.",
+        "La catena piegata non si accosta bene alle altre: poche forze di London, bassa fusione.",
+        "Il burro contiene molti acidi saturi: catene dritte e ben impilate, fusione alta.",
+        "I trans sono dritti come i saturi: per questo si comportano da «grassi solidi»."
+      ],
+      "prova": {
+        "domanda": "Perché l'acido elaidico (trans) fonde a una temperatura più alta dell'oleico (cis)?",
+        "opzioni": [
+          "Ha più atomi di carbonio in catena",
+          "Catena più dritta, impilata meglio",
+          "Contiene più doppi legami cis",
+          "È un acido molto più forte"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Stessa formula: cambia solo la forma. La catena trans si impacca meglio."
+      },
+      "perche": "La forma della catena decide quanto sono impilabili le molecole: è la stessa idea che spiega i punti di fusione degli alcani."
+    },
+    {
+      "testo": "<b>Visione.</b> Il <b>retinale</b> nella retina è un'aldeide con diversi doppi legami. Il doppio legame in posizione 11 è <b>cis</b> (11-cis-retinale). Un fotone lo trasforma in <b>trans</b> (tutto-trans): cambia la forma della proteina che lo lega e parte il segnale nervoso.<br>Perché serve la luce e non basta il calore? Per ruotare un C=C servono circa <b>250 kJ/mol</b>, mentre l'energia termica è di 2,5 kJ/mol. Una mole di fotoni verdi (500 nm) porta circa <b>239 kJ</b>: lo stesso ordine di grandezza.",
+      "esempio_svolto": [
+        "Calcola l'energia di una mole di fotoni di 500 nm. (h = 6,626·10⁻³⁴ J·s; c = 3,00·10⁸ m/s; N<sub>A</sub> = 6,022·10²³)",
+        "Energia di un fotone: E = hc/λ = 6,626·10⁻³⁴ · 3,00·10⁸ / (500·10⁻⁹) = 3,98·10⁻¹⁹ J.",
+        "Per una mole: 3,98·10⁻¹⁹ · 6,022·10²³ = 2,39·10⁵ J.",
+        "Risultato: <b>239 kJ/mol</b>, abbastanza per ruotare un doppio legame (circa 250 kJ/mol)."
+      ],
+      "prova": {
+        "domanda": "Che cosa succede al retinale quando assorbe un fotone?",
+        "opzioni": [
+          "Perde una molecola d'acqua",
+          "Si ossida ad acido carbossilico",
+          "Si lega a un atomo di ferro",
+          "Passa dalla forma cis alla trans"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È un'isomerizzazione cis-trans, che avvia il segnale visivo."
+      },
+      "perche": "Un doppio legame ruota solo se riceve molta energia: il calore ambientale non basta, un fotone di luce visibile sì."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti stereoisomeri ha il 2,4-esadiene CH₃–CH=CH–CH=CH–CH₃?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.1,
+      "suggerimento": "I due doppi legami sono equivalenti per simmetria: E,E / Z,Z / E,Z.",
+      "spiegazione": "Sono 3, non 4: le forme (E,Z) e (Z,E) coincidono."
+    },
+    {
+      "domanda": "Quanti stereoisomeri (cis/trans) ha il 2-butene?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Cis e trans.",
+      "spiegazione": "Due: cis-2-butene e trans-2-butene."
+    },
+    {
+      "domanda": "Quale molecola NON ha isomeri cis-trans?",
+      "opzioni": [
+        "1-butene",
+        "2-butene",
+        "2-pentene",
+        "1,2-dicloroetene"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1-butene",
+      "spiegazione": "In 1-butene un C del doppio legame ha due H identici."
+    },
+    {
+      "domanda": "Perché cis e trans sono sostanze diverse e separabili?",
+      "opzioni": [
+        "Hanno formule molecolari diverse",
+        "Hanno gruppi funzionali diversi tra loro",
+        "Il C=C non ruota senza rompere il π",
+        "Sono sempre un solido e un gas"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il C=C non ruota senza rompere il π",
+      "spiegazione": "La rigidità fissa la geometria: serve molta energia per passare dall'una all'altra."
+    },
+    {
+      "domanda": "Qual è l'energia di una mole di fotoni di 500 nm, in kJ/mol (arrotondata all'intero)?",
+      "risposta_numerica": 239,
+      "tolleranza": 2,
+      "suggerimento": "E = hc/λ; poi moltiplica per N_A.",
+      "spiegazione": "3,98·10⁻¹⁹ J · 6,022·10²³ = 2,39·10⁵ J = 239 kJ."
+    },
+    {
+      "domanda": "Nel sistema E/Z, quali gruppi si confrontano?",
+      "opzioni": [
+        "Quelli più leggeri su ciascun C",
+        "Quelli con la catena più lunga",
+        "Quelli legati al carbonio numero 1",
+        "Quelli con Z più alto su ciascun C"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Quelli con Z più alto su ciascun C",
+      "spiegazione": "La priorità CIP segue il numero atomico degli atomi legati direttamente."
+    },
+    {
+      "domanda": "Quale affermazione sugli acidi grassi trans è corretta?",
+      "opzioni": [
+        "Sono sempre liquidi a temperatura ambiente",
+        "Non esistono in natura né nell'industria",
+        "Hanno catene dritte che si impilano bene",
+        "Hanno formula diversa dai cis"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Hanno catene dritte che si impilano bene",
+      "spiegazione": "Gli isomeri cis e trans hanno la stessa formula; il trans è lineare."
+    },
+    {
+      "domanda": "L'energia termica a 25 °C è RT = 8,314 J/(mol·K) · 298 K. Quanto vale in kJ/mol, con un decimale?",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.1,
+      "suggerimento": "8,314 · 298 = 2477 J.",
+      "spiegazione": "2477 J/mol = 2,5 kJ/mol."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-10-b",
+      "type": "completa",
+      "lez": "Z5ch10",
+      "liv": "base",
+      "titolo": "Cis, trans e stereoisomeri",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Il doppio legame C=C {{s:ruota liberamente|*non ruota senza rompere il legame π|ruota solo se è saturo}}.",
+        "Due gruppi uguali dalla stessa parte: isomero {{t:cis}}.",
+        "Due gruppi uguali da parti opposte: isomero {{t:trans}}.",
+        "Nel sistema E/Z, «dalla stessa parte» si indica con la lettera {{t:Z}}.",
+        "Gli isomeri che si trasformano per rotazione attorno a un legame singolo sono {{s:*conformazionali|geometrici|ottici}}."
+      ]
+    },
+    {
+      "id": "esz5ch-10-m",
+      "type": "problema",
+      "lez": "Z5ch10",
+      "liv": "medio",
+      "titolo": "Quanti stereoisomeri?",
+      "min": 6,
+      "q": "Conta gli stereoisomeri (geometrici) di queste molecole.",
+      "parti": [
+        {
+          "q": "Quanti ne ha il 2-butene CH₃–CH=CH–CH₃?",
+          "sol": {
+            "v": 2
+          },
+          "svolto": [
+            "Cis e trans."
+          ]
+        },
+        {
+          "q": "Quanti ne ha il 1-butene CH₂=CH–CH₂–CH₃?",
+          "sol": {
+            "v": 1
+          },
+          "hint": [
+            "Un C del doppio legame ha due H uguali."
+          ],
+          "svolto": [
+            "Un solo stereoisomero: non c'è isomeria geometrica."
+          ]
+        },
+        {
+          "q": "Quanti ne ha il 2,4-esadiene CH₃–CH=CH–CH=CH–CH₃?",
+          "sol": {
+            "v": 3
+          },
+          "hint": [
+            "Le due estremità sono uguali: (E,Z) e (Z,E) coincidono."
+          ],
+          "errs": [
+            {
+              "v": 4,
+              "msg": "Il massimo è 2² = 4, ma la molecola è simmetrica: (E,Z) e (Z,E) sono la stessa molecola."
+            }
+          ],
+          "svolto": [
+            "(E,E), (Z,Z) ed (E,Z): 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-10-v",
+      "type": "problema",
+      "lez": "Z5ch10",
+      "liv": "verifica",
+      "titolo": "Fotoni e doppi legami",
+      "min": 9,
+      "q": "Per ruotare un doppio legame C=C servono circa 250 kJ/mol. Confronta con la luce. Usa h = 6,626·10⁻³⁴ J·s, c = 3,00·10⁸ m/s, N_A = 6,022·10²³ mol⁻¹.",
+      "parti": [
+        {
+          "q": "Quanti kJ porta una mole di fotoni di 400 nm?",
+          "sol": {
+            "v": 299,
+            "u": "kJ/mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "E = hc/λ per un fotone, poi per N_A."
+          ],
+          "errs": [
+            {
+              "v": 199,
+              "msg": "199 kJ/mol è il valore per 600 nm: controlla la lunghezza d'onda."
+            }
+          ],
+          "svolto": [
+            "E = 4,97·10⁻¹⁹ J; per mole 4,97·10⁻¹⁹ · 6,022·10²³ = 2,99·10⁵ J = 299 kJ/mol."
+          ]
+        },
+        {
+          "q": "Quanti kJ porta una mole di fotoni di 700 nm?",
+          "sol": {
+            "v": 171,
+            "u": "kJ/mol",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "E = 2,84·10⁻¹⁹ J; per mole 171 kJ."
+          ]
+        },
+        {
+          "q": "Quale luce può ruotare il doppio legame (250 kJ/mol)?",
+          "kind": "scelta",
+          "o": [
+            "Quella di 400 nm",
+            "Quella di 700 nm",
+            "Entrambe",
+            "Nessuna delle due"
+          ],
+          "a": 0,
+          "hint": [
+            "Confronta 299 e 171 con 250."
+          ]
+        },
+        {
+          "q": "Quante volte l'energia termica a 25 °C (2,5 kJ/mol) sta in 250 kJ/mol?",
+          "sol": {
+            "v": 100
+          },
+          "svolto": [
+            "250 / 2,5 = 100: il calore ambientale non basta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-10-o",
+      "type": "ordina",
+      "lez": "Z5ch10",
+      "liv": "base",
+      "titolo": "Dal più liquido al più solido",
+      "q": "Ordina gli acidi grassi C18 dal punto di fusione più basso al più alto.",
+      "items": [
+        "Acido linolenico, 3 C=C cis (−11 °C)",
+        "Acido linoleico, 2 C=C cis (−5 °C)",
+        "Acido oleico, 1 C=C cis (13 °C)",
+        "Acido stearico, saturo (70 °C)"
+      ],
+      "nota": "Ogni doppio legame cis piega la catena e riduce l'impilamento: la fusione si abbassa.",
+      "min": 3
+    },
+    {
+      "id": "esz5ch-10-ap",
+      "type": "aperta",
+      "lez": "Z5ch10",
+      "liv": "medio",
+      "titolo": "Grassi cis e trans",
+      "q": "Perché l'acido oleico (cis) è liquido a temperatura ambiente e il suo isomero trans (acido elaidico) è solido?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Come è fatta la catena nei due casi?",
+        "Che cosa cambia nelle forze tra le molecole?"
+      ],
+      "modello": "L'acido oleico ha un doppio legame cis: la catena è piegata e le molecole non riescono ad avvicinarsi molto. Le forze di London sono quindi più deboli e l'acido fonde a bassa temperatura, circa 13 °C. L'acido elaidico ha un doppio legame trans: la catena è quasi dritta, simile a quella di un acido saturo, si impila bene e le forze tra le molecole sono più forti. Per questo fonde a circa 45 °C ed è solido. La formula è la stessa: cambia solo la forma.",
+      "concetti": [
+        {
+          "k": "cis",
+          "nome": "Cis: catena piegata",
+          "sin": [
+            "piega",
+            "piegata",
+            "curva"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "tra",
+          "nome": "Trans: catena dritta",
+          "sin": [
+            "dritta",
+            "lineare",
+            "allungata"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "imp",
+          "nome": "Impilamento",
+          "sin": [
+            "impila",
+            "impilar",
+            "avvicin",
+            "compatt"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "for",
+          "nome": "Forze di London più deboli o più forti",
+          "sin": [
+            "london",
+            "forze",
+            "intermolecolari"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "fus",
+          "nome": "Punto di fusione",
+          "sin": [
+            "fusione",
+            "fonde",
+            "liquido",
+            "solido"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

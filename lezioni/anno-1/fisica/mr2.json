@@ -1,0 +1,322 @@
+{
+  "id": "mr2",
+  "titolo": "Accelerazione e moto uniformemente accelerato",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Quando un'auto parte, frena o prende una curva, la velocità cambia. L'accelerazione misura quanto in fretta cambia. È la grandezza che spiega perché la frenata costa più metri a velocità alta.",
+    "goals": [
+      "Definire l'accelerazione e leggerne il segno",
+      "Usare le leggi del moto uniformemente accelerato",
+      "Capire da dove nasce il ½ in ½at²",
+      "Calcolare distanze di frenata e di sicurezza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>accelerazione media</b> è la variazione di velocità nel tempo: <b>a = Δv / Δt</b>. L'unità è il <b>m/s²</b>, che si legge \"metri al secondo, <b>ogni secondo</b>\": a = 2 m/s² vuol dire che la velocità aumenta di 2 m/s a ogni secondo che passa (0, 2, 4, 6, 8 m/s…). Nella simulazione i puntini si allontanano sempre di più: la velocità cresce.",
+      "spiegazioni_alternative": [
+        "Metti i numeri in fila: a = 3 m/s², parti da fermo. t = 0 → v = 0; t = 1 → 3; t = 2 → 6; t = 3 → 9. Ogni secondo aggiungi sempre 3.",
+        "Il \"²\" nei m/s² spaventa: pensa a (m/s)/s, cioè \"variazione di velocità per ogni secondo\"."
+      ],
+      "esempio_svolto": [
+        "Un treno passa da 10 m/s a 25 m/s in 6 s",
+        "Δv = 25 − 10 = 15 m/s",
+        "a = 15 / 6 = <b>2,5 m/s²</b>"
+      ],
+      "prova": {
+        "domanda": "Da 0 a 20 m/s in 5 s. L'accelerazione media è…",
+        "opzioni": [
+          "4 m/s²",
+          "100 m/s²",
+          "0,25 m/s²",
+          "15 m/s²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "20 / 5 = 4."
+      },
+      "perche": "Un'auto \"da 0 a 100 km/h in 8 s\" ha un'accelerazione media di 27,8/8 ≈ 3,5 m/s². L'accelerazione non è la velocità: puoi andare a 200 km/h con a = 0 (velocità costante) o essere fermo un istante con a ≠ 0 (al semaforo che scatta).",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>segno</b> dell'accelerazione dice dove \"spinge\", ma per sapere se un corpo accelera o frena si confronta con il verso della velocità. <b>v e a concordi</b> (stesso segno): la velocità <b>aumenta</b>. <b>v e a discordi</b>: il corpo <b>frena</b>. Una frenata decisa può continuare fino a fermare il corpo e poi farlo ripartire all'indietro, se a resta uguale (palla lanciata in alto).",
+      "spiegazioni_alternative": [
+        "Prova la simulazione con v = 12 e a = −3: sul display vedi che la velocità scende fino a 0 (a 4 s) e poi diventa negativa: l'auto torna indietro.",
+        "Regola: segni uguali = acceleri; segni diversi = freni."
+      ],
+      "esempio_svolto": [
+        "v₀ = +20 m/s, a = −4 m/s²",
+        "v = 20 − 4t. Si ferma a t = 5 s.",
+        "Dopo 8 s: v = 20 − 32 = <b>−12 m/s</b> (sta tornando indietro)."
+      ],
+      "prova": {
+        "domanda": "v = −6 m/s e a = −2 m/s². Il corpo…",
+        "opzioni": [
+          "accelera all'indietro",
+          "frena",
+          "è fermo",
+          "va a velocità costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Segni uguali: la velocità cresce in modulo (verso negativo)."
+      },
+      "perche": "Molti pensano che \"a negativa = rallento\": non è vero. Se vai indietro (v &lt; 0) e a è negativa, la tua velocità diventa ancora più negativa, cioè acceleri all'indietro. Conta il rapporto tra i segni, non il segno da solo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Moto uniformemente accelerato (MRUA)</b>: l'accelerazione è costante. La velocità cresce linearmente: <b>v(t) = v₀ + a·t</b>. Nel grafico v-t è una <b>retta</b> e la sua <b>pendenza è a</b>. Dalla definizione a = Δv/Δt si ricava subito: Δv = a·Δt, quindi v = v₀ + a·t.",
+      "spiegazioni_alternative": [
+        "Come il contachilometri di un'auto che sale di 5 km/h ogni secondo: dopo t secondi è salito di 5·t.",
+        "Prova la simulazione con a = 2 e v₀ = 0: nel grafico in basso v(t) è una retta che parte da 0."
+      ],
+      "esempio_svolto": [
+        "Parti da fermo con a = 3 m/s²",
+        "Dopo 4 s: v = 0 + 3 · 4 = <b>12 m/s</b> (43 km/h)",
+        "Dopo 10 s: <b>30 m/s</b> = 108 km/h"
+      ],
+      "prova": {
+        "domanda": "v₀ = 5 m/s, a = 2 m/s². Velocità dopo 6 s?",
+        "opzioni": [
+          "17 m/s",
+          "12 m/s",
+          "11 m/s",
+          "30 m/s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5 + 2 · 6 = 17."
+      },
+      "perche": "Basta riscrivere la definizione di accelerazione. La retta nel grafico significa che ogni secondo la velocità aumenta della stessa quantità. Il punto in cui la retta incrocia l'asse del tempo è l'istante in cui il corpo si ferma (v = 0).",
+      "interattivo": true
+    },
+    {
+      "testo": "E lo <b>spazio</b>? Nel MRUA lo spostamento è l'<b>area sotto il grafico v-t</b>. Partendo da fermo, l'area è un triangolo di base t e altezza v = a·t: area = ½ · t · (a·t) = <b>½ a t²</b>. In generale: <b>x(t) = x₀ + v₀·t + ½·a·t²</b>. Il \"½\" non è un capriccio: viene dal fatto che la velocità <b>media</b> è la metà di quella finale (parti da 0).",
+      "spiegazioni_alternative": [
+        "Metodo del trapezio: se parti con v₀ e arrivi a v, la velocità media è (v₀ + v)/2 e lo spazio è velocità media × tempo. Se sostituisci v = v₀ + at ottieni la stessa formula.",
+        "Parti da fermo, a = 2 m/s²: x = ½·2·t² = t². Dopo 1 s: 1 m; 2 s: 4 m; 3 s: 9 m; 4 s: 16 m. Gli spazi crescono come i quadrati."
+      ],
+      "esempio_svolto": [
+        "Auto da ferma con a = 3 m/s²",
+        "x(5) = ½ · 3 · 25 = <b>37,5 m</b>",
+        "Velocità: v = 3 · 5 = 15 m/s. Controllo con la velocità media: (0 + 15)/2 · 5 = 37,5 ✓"
+      ],
+      "prova": {
+        "domanda": "Da fermo, a = 4 m/s², in 5 s percorri…",
+        "opzioni": [
+          "50 m",
+          "100 m",
+          "20 m",
+          "25 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "½ · 4 · 25 = 50."
+      },
+      "perche": "Raddoppiando il tempo, lo spazio percorso diventa <b>quattro volte</b> (t²): dopo 1 s hai fatto 1 m, dopo 2 s 4 m, dopo 3 s 9 m (con a = 2). Il grafico x-t non è più una retta ma una <b>parabola</b>: la pendenza (la velocità) cresce.",
+      "interattivo": true
+    },
+    {
+      "testo": "Spesso non si conosce il tempo (frenata: \"quanti metri servono per fermarsi?\"). Eliminando t dalle due formule si ottiene: <b>v² = v₀² + 2·a·Δx</b>. Per una frenata fino a fermarsi (v = 0) con decelerazione |a|: <b>Δx = v₀² / (2·|a|)</b>. Attenzione: la distanza di frenata dipende dal <b>quadrato</b> della velocità.",
+      "spiegazioni_alternative": [
+        "Provalo nella simulazione: v = 20 m/s, a = −5: l'auto si ferma dopo 4 s e a 40 m (il puntino di arresto). Ora metti v = 10: si ferma a 10 m. Metà della velocità, un quarto dello spazio.",
+        "Scegli la formula in base ai dati: conosci il tempo? Usa v = v₀ + at e x = x₀ + v₀t + ½at². Non conosci il tempo? Usa v² = v₀² + 2aΔx."
+      ],
+      "esempio_svolto": [
+        "Auto a 72 km/h (= 20 m/s) frena con a = −5 m/s²",
+        "Δx = v₀² / (2|a|) = 400 / 10 = <b>40 m</b>",
+        "A 144 km/h (40 m/s): 1600/10 = <b>160 m</b>. Doppia velocità, spazio ×4."
+      ],
+      "prova": {
+        "domanda": "v₀ = 10 m/s, frena con a = −5 m/s². Si ferma dopo…",
+        "opzioni": [
+          "10 m",
+          "20 m",
+          "5 m",
+          "2 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "100 / 10 = 10 m."
+      },
+      "perche": "Raddoppiare la velocità non raddoppia lo spazio per fermarsi: lo <b>quadruplica</b>. Per questo i limiti di velocità in città (50 km/h) e non in autostrada sono così importanti: a 100 km/h servono quattro volte i metri di 50 km/h.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>distanza di sicurezza</b> è la somma di due pezzi: la <b>distanza di reazione</b> (il tempo che impieghi a premere il freno, circa 1 s, durante cui vai a velocità costante) e la <b>distanza di frenata</b>. A 50 km/h (13,9 m/s) con a = −6 m/s²: reazione 13,9 m + frenata 16,1 m = <b>≈ 30 m</b>. A 100 km/h (27,8 m/s): reazione 27,8 m + frenata 64,3 m = <b>≈ 92 m</b>.",
+      "spiegazioni_alternative": [
+        "Per risolvere: tratto 1 (reazione) → x = v · t_reazione. Tratto 2 (frenata) → x = v²/(2|a|). Somma i due.",
+        "Tabella tipica con 1 s di reazione e a = −6: 30 km/h ≈ 16 m; 50 km/h ≈ 30 m; 90 km/h ≈ 77 m; 130 km/h ≈ 163 m."
+      ],
+      "esempio_svolto": [
+        "Auto a 20 m/s, reazione 1 s, a = −5",
+        "Reazione: 20 · 1 = <b>20 m</b>",
+        "Frenata: 400/10 = <b>40 m</b>",
+        "Totale: <b>60 m</b>"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la velocità, la sola distanza di frenata diventa…",
+        "opzioni": [
+          "quattro volte maggiore",
+          "doppia",
+          "metà",
+          "uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δx ∝ v²."
+      },
+      "perche": "Il moto si divide in due fasi con leggi diverse: prima un MRU (reazione), poi un MRUA (frenata). Dividere un problema in tratti è il metodo di tutta la cinematica. Sul bagnato l'attrito è minore, quindi |a| scende (ad esempio a −3) e la frenata raddoppia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un motorino passa da 0 a 15 m/s in 5 s. Accelerazione media in m/s²:",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "Δv/Δt.",
+      "spiegazione": "15/5 = 3."
+    },
+    {
+      "domanda": "v₀ = 8 m/s, a = 2 m/s². Velocità dopo 5 s in m/s:",
+      "risposta_numerica": 18,
+      "tolleranza": 0.1,
+      "suggerimento": "v = v₀ + at.",
+      "spiegazione": "8 + 10 = 18."
+    },
+    {
+      "domanda": "Da fermo, a = 2 m/s². Spazio percorso in 6 s in metri:",
+      "risposta_numerica": 36,
+      "tolleranza": 0.1,
+      "suggerimento": "½ a t².",
+      "spiegazione": "½ · 2 · 36 = 36."
+    },
+    {
+      "domanda": "Un corpo ha v = +10 m/s e a = −2 m/s². Che cosa fa?",
+      "opzioni": [
+        "frena",
+        "accelera",
+        "va a velocità costante",
+        "è fermo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "frena",
+      "spiegazione": "Segni opposti: |v| diminuisce."
+    },
+    {
+      "domanda": "Frenata da 30 m/s con a = −6 m/s². Distanza in metri:",
+      "risposta_numerica": 75,
+      "tolleranza": 0.5,
+      "suggerimento": "v²/(2|a|).",
+      "spiegazione": "900/12 = 75."
+    },
+    {
+      "domanda": "La distanza di frenata, a parità di |a|, è proporzionale a…",
+      "opzioni": [
+        "v²",
+        "v",
+        "√v",
+        "1/v"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "v²",
+      "spiegazione": "Δx = v₀²/(2|a|)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-mr2-a",
+      "type": "problema",
+      "lez": "mr2",
+      "liv": "medio",
+      "titolo": "Da 0 a 100 km/h",
+      "q": "Un’auto parte da ferma e raggiunge 100 km/h in 8,0 s con accelerazione costante.",
+      "dati": [
+        "v₀ = 0",
+        "v = 100 km/h",
+        "t = 8,0 s"
+      ],
+      "parti": [
+        {
+          "q": "Converti 100 km/h in m/s (due decimali).",
+          "sol": {
+            "v": 27.78,
+            "u": "m/s",
+            "tolRel": 0.002
+          },
+          "svolto": [
+            "100 / 3,6 ≈ 27,78 m/s."
+          ]
+        },
+        {
+          "q": "Calcola l’accelerazione.",
+          "sol": {
+            "v": 3.47,
+            "u": "m/s^2",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "a = Δv / Δt."
+          ],
+          "errs": [
+            {
+              "v": 12.5,
+              "msg": "Hai diviso 100 per 8 senza convertire i km/h in m/s."
+            }
+          ],
+          "svolto": [
+            "a = 27,78 / 8,0 ≈ 3,47 m/s²."
+          ]
+        },
+        {
+          "q": "Quanti metri percorre in quegli 8,0 s?",
+          "sol": {
+            "v": 111,
+            "u": "m",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "s = ½ a t² (partendo da fermo)."
+          ],
+          "svolto": [
+            "s = ½ · 3,47 · 8,0² ≈ 111 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esf1-fi-a",
+      "type": "problema",
+      "lez": "mr2",
+      "liv": "verifica",
+      "titolo": "Formule inverse",
+      "q": "Nel moto uniformemente accelerato lo spazio percorso è s = u·t + ½·a·t², dove u è la velocità iniziale.",
+      "parti": [
+        {
+          "q": "Ricava l’accelerazione a in funzione di s, u e t.",
+          "kind": "formula",
+          "sol": {
+            "f": "2*(s-u*t)/t^2"
+          },
+          "hint": [
+            "Porta u·t a sinistra, poi moltiplica per 2 e dividi per t²."
+          ],
+          "svolto": [
+            "s − u·t = ½·a·t², quindi a = 2(s − u·t)/t²."
+          ]
+        },
+        {
+          "q": "Calcola a con s = 100 m, u = 10 m/s, t = 5,0 s.",
+          "sol": {
+            "v": 6,
+            "u": "m/s^2"
+          },
+          "errs": [
+            {
+              "v": 20,
+              "msg": "Hai dimenticato di sottrarre u·t, oppure di dividere per t²."
+            }
+          ],
+          "svolto": [
+            "a = 2(100 − 50)/25 = 4 m/s²."
+          ]
+        }
+      ]
+    }
+  ]
+}

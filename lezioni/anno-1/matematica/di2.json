@@ -1,0 +1,121 @@
+{
+  "id": "di2",
+  "titolo": "Sistemi di disequazioni",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "\"Il peso deve essere più di 5 kg e meno di 12 kg.\" Due condizioni insieme: un sistema. La soluzione è la parte in comune dei due insiemi.",
+    "goals": [
+      "Risolvere ogni disequazione",
+      "Tracciare le soluzioni sulla retta",
+      "Prendere la parte comune"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>sistema</b> di disequazioni chiede che <b>tutte</b> siano vere insieme. Risolvi ciascuna e poi prendi l'<b>intersezione</b>: la parte comune alle soluzioni.",
+      "spiegazioni_alternative": [
+        "Un sistema di disequazioni richiede che siano vere tutte insieme. Risolvi ogni disequazione, disegnale su rette sovrapposte e tieni solo la zona dove tutte sono vere."
+      ],
+      "esempio_svolto": [
+        "x − 1 &gt; 2 e 2x ≤ 12",
+        "Prima: x &gt; 3. Seconda: x ≤ 6.",
+        "Parte comune: <b>3 &lt; x ≤ 6</b>."
+      ],
+      "prova": {
+        "domanda": "Sistema x &gt; 2 e x &lt; 5: la soluzione è…",
+        "opzioni": [
+          "2 < x < 5",
+          "x > 5",
+          "x < 2",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Parte comune."
+      },
+      "perche": "Come in A ∩ B: stare in entrambe le soluzioni vuol dire soddisfare entrambe le condizioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se le soluzioni non hanno punti in comune il sistema è <b>impossibile</b>: x &lt; 1 e x &gt; 3 non possono essere vere insieme.",
+      "spiegazioni_alternative": [
+        "Se le zone non si sovrappongono mai, nessun numero soddisfa tutto: sistema impossibile. Esempio: x < 1 e x > 3 non hanno punti in comune."
+      ],
+      "prova": {
+        "domanda": "x ≥ 4 e x ≤ 4 ha soluzione?",
+        "opzioni": [
+          "Sì, solo x = 4",
+          "No",
+          "Infinite",
+          "Solo x = 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli estremi inclusi si toccano in un punto."
+      },
+      "perche": "Nessun numero è contemporaneamente minore di 1 e maggiore di 3."
+    },
+    {
+      "testo": "Il caso <b>doppia disuguaglianza</b>: −1 &lt; 2x + 3 ≤ 7 è un sistema nascosto. Puoi lavorare su tutti e tre i membri insieme: sottrai 3 e dividi per 2.",
+      "spiegazioni_alternative": [
+        "Una doppia disuguaglianza è un sistema in forma compatta: −1 < 2x + 3 ≤ 7. Puoi lavorare sui tre pezzi insieme: togli 3 ovunque (−4 < 2x ≤ 4), dividi per 2 (−2 < x ≤ 2)."
+      ],
+      "esempio_svolto": [
+        "−1 &lt; 2x + 3 ≤ 7",
+        "Sottraggo 3: −4 &lt; 2x ≤ 4.",
+        "Divido per 2: <b>−2 &lt; x ≤ 2</b>."
+      ],
+      "prova": {
+        "domanda": "1 ≤ x + 2 &lt; 5: soluzione?",
+        "opzioni": [
+          "−1 ≤ x < 3",
+          "1 ≤ x < 5",
+          "3 ≤ x < 7",
+          "−1 < x ≤ 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sottraggo 2 ai tre membri."
+      },
+      "perche": "Le operazioni vanno fatte a tutti i membri, nello stesso modo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "x &gt; 1 e x &gt; 4: la soluzione è…",
+      "opzioni": [
+        "x > 4",
+        "x > 1",
+        "1 < x < 4",
+        "nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x > 4",
+      "spiegazione": "La più restrittiva."
+    },
+    {
+      "domanda": "x &lt; 3 e x &gt; 7 ha soluzione?",
+      "opzioni": [
+        "No",
+        "Sì",
+        "Solo x = 5",
+        "Infinite"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "Nessun punto in comune."
+    },
+    {
+      "domanda": "−3 ≤ 2x − 1 ≤ 5: il più grande intero soluzione?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "−2 ≤ 2x ≤ 6.",
+      "spiegazione": "−1 ≤ x ≤ 3."
+    },
+    {
+      "domanda": "Quanti interi soddisfano 1 &lt; x ≤ 5?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "2, 3, 4, 5.",
+      "spiegazione": "4."
+    }
+  ]
+}

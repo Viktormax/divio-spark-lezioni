@@ -1,0 +1,132 @@
+{
+  "id": "r1",
+  "titolo": "La pendenza di una retta",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una pista da sci ha una pendenza, e sui cartelli stradali leggi \"pendenza 10%\". In matematica la pendenza di una retta si chiama coefficiente angolare, e si indica con m. Dice di quanto sale (o scende) la retta per ogni passo verso destra.",
+    "goals": [
+      "Calcolare la pendenza da due punti",
+      "Leggere il segno di m dal disegno",
+      "Collegare m alla tangente dell'angolo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Prendi due punti A e B su una retta. La pendenza è <b>m = Δy / Δx</b>: quanto sali diviso quanto avanzi. Trascina i punti e osserva m.",
+      "spiegazioni_alternative": [
+        "Come una rampa: sale 2 metri ogni 4 metri avanzati. La pendenza è 2/4 = 1/2, comunque la prolunghi."
+      ],
+      "prova": {
+        "domanda": "Una retta passa per A(0, 1) e B(4, 9). Quanto vale m?",
+        "opzioni": [
+          "2",
+          "1/2",
+          "8",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δy = 8, Δx = 4, m = 8/4 = 2."
+      },
+      "perche": "Perché un rapporto e non una differenza? Vogliamo un numero che non dipenda da quanto sono lontani i due punti. Sulla stessa retta il rapporto resta sempre uguale (triangoli simili).",
+      "interattivo": true
+    },
+    {
+      "testo": "Il segno di m: se è <b>positivo</b> la retta sale (guardandola da sinistra a destra), se è <b>negativo</b> scende, se è <b>zero</b> è orizzontale. Per una retta verticale Δx = 0 e m <b>non esiste</b>.",
+      "spiegazioni_alternative": [
+        "Leggi sempre da sinistra a destra: se sali m > 0, se scendi m < 0."
+      ],
+      "esempio_svolto": [
+        "Pendenza della retta per A(1, 2) e B(4, 8)",
+        "Δy = 8 − 2 = <b>6</b>.",
+        "Δx = 4 − 1 = <b>3</b>.",
+        "m = 6/3 = <b>2</b>: la retta sale."
+      ],
+      "prova": {
+        "domanda": "Una retta orizzontale ha pendenza…",
+        "opzioni": [
+          "infinita",
+          "uguale a 1",
+          "zero",
+          "negativa"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Δy = 0 per ogni Δx ≠ 0: m = 0."
+      },
+      "perche": "Dividere per Δx = 0 è impossibile: è lo stesso motivo per cui tan 90° non esiste.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il collegamento con la trigonometria: <b>m = tan α</b>, dove α è l'angolo della retta con l'asse x. Per questo la tangente si chiama \"pendenza\". Guarda l'angolo α nel riquadro mentre muovi i punti.",
+      "approfondimento": "Da m ricavi l'angolo: α = arctan(m). Per m = 1 ottieni 45°, per m = √3 ottieni 60°, per m = 0 ottieni 0°.",
+      "spiegazioni_alternative": [
+        "Una retta a 45° sale 1 per ogni 1 avanzato: m = 1 = tan 45°. Se è più ripida a 60°, m = √3 ≈ 1,73."
+      ],
+      "prova": {
+        "domanda": "Una retta ha pendenza m = √3. Che angolo forma con l'asse x?",
+        "opzioni": [
+          "30°",
+          "60°",
+          "45°",
+          "90°"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "m = tan α = √3, quindi α = 60°."
+      },
+      "perche": "Nel triangolo rettangolo che costruisci con Δx e Δy, la tangente dell'angolo è proprio cateto opposto / cateto adiacente = Δy / Δx.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Pendenza della retta per A(0, 1) e B(4, 9)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Δy/Δx = 8/4.",
+      "spiegazione": "m = 2."
+    },
+    {
+      "domanda": "Una retta che scende da sinistra a destra ha pendenza…",
+      "opzioni": [
+        "positiva",
+        "negativa",
+        "zero",
+        "non esiste"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "negativa",
+      "spiegazione": "Scendendo, Δy < 0."
+    },
+    {
+      "domanda": "Pendenza di una retta verticale:",
+      "opzioni": [
+        "pari a zero",
+        "pari a uno",
+        "non esiste",
+        "pari a meno uno"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "non esiste",
+      "spiegazione": "Δx = 0 e non si divide per zero."
+    },
+    {
+      "domanda": "Una retta forma 45° con l'asse x. Quanto vale m?",
+      "opzioni": [
+        "0",
+        "1",
+        "√3",
+        "non esiste"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "m = tan 45° = 1."
+    },
+    {
+      "domanda": "A(−1, 2) e B(3, −2). Quanto vale m?",
+      "risposta_numerica": -1,
+      "tolleranza": 0.01,
+      "suggerimento": "Δy = −4, Δx = 4.",
+      "spiegazione": "m = −4/4 = −1."
+    }
+  ]
+}

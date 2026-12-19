@@ -1,0 +1,138 @@
+{
+  "id": "se3",
+  "titolo": "Entropia e disordine",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "C'è una grandezza che cresce sempre nei processi reali e che misura quanto un sistema sia \"disordinato\" o, meglio, quanti modi ha di essere com'è. È l'entropia.",
+    "goals": [
+      "Definire la variazione di entropia ΔS = Q/T",
+      "Enunciare l'aumento di entropia",
+      "Interpretare S come disordine (molteplicità)",
+      "Calcolare ΔS in un passaggio di stato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Entropia</b>: funzione di stato S (J/K). Per una trasformazione reversibile isoterma: <b>ΔS = Q/T</b>. Per sistemi isolati: <b>ΔS ≥ 0</b>; = 0 per processi reversibili, &gt; 0 per i processi irreversibili. È una formulazione equivalente del secondo principio: l'entropia dell'universo non può diminuire. Esempio: fondere 1 kg di ghiaccio a 273 K: ΔS = 334 000/273 ≈ <b>1223 J/K</b>.",
+      "spiegazioni_alternative": [
+        "S del sistema può diminuire (un frigo, la vita), ma solo a spese di un aumento maggiore nell'ambiente."
+      ],
+      "esempio_svolto": [
+        "Un oggetto cede 600 J a 300 K a un altro a 200 K",
+        "ΔS_caldo = −600/300 = −2 J/K",
+        "ΔS_freddo = +600/200 = +3 J/K",
+        "ΔS_tot = <b>+1 J/K</b> &gt; 0 (spontaneo)"
+      ],
+      "prova": {
+        "domanda": "In un sistema isolato, l'entropia…",
+        "opzioni": [
+          "non diminuisce mai",
+          "diminuisce sempre",
+          "resta sempre costante",
+          "oscilla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔS ≥ 0."
+      },
+      "perche": "Quando 1 J di calore passa da un corpo a 400 K a uno a 300 K, la sorgente perde 1/400 J/K e il ricevente guadagna 1/300 J/K: la somma è positiva. Il calore che scorre spontaneamente fa crescere l'entropia totale."
+    },
+    {
+      "testo": "<b>Entropia e disordine</b>. Boltzmann: <b>S = k_B·ln W</b>, con <b>W</b> il numero di <b>microstati</b> (configurazioni microscopiche) compatibili con lo stato macroscopico. Un gas che occupa tutta la stanza ha molti più microstati di uno concentrato in un angolo: per questo si espande spontaneamente e non si concentra mai. L'entropia misura la \"probabilità\" di uno stato: il disordine è semplicemente lo stato più probabile.",
+      "spiegazioni_alternative": [
+        "Una stanza ordinata ha pochi stati possibili; disordinata, tantissimi. Per questo si disordina da sola e non il contrario."
+      ],
+      "esempio_svolto": [
+        "4 monete: combinazioni con 2 teste",
+        "W = 6 (su 16 totali), con 4 teste: W = 1.",
+        "Lo stato \"2 teste e 2 croci\" è <b>6 volte</b> più probabile."
+      ],
+      "prova": {
+        "domanda": "La formula di Boltzmann è…",
+        "opzioni": [
+          "S = k ln W",
+          "S = Q/T",
+          "S = pV",
+          "S = mc²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Microstati."
+      },
+      "perche": "Non è una legge nuova della natura: è statistica. Lanciando 100 monete è possibilissimo avere 50 testa e 50 croce (molte combinazioni) e quasi impossibile avere 100 teste (una sola). Con 10²³ molecole la differenza diventa abissale."
+    },
+    {
+      "testo": "<b>Freccia del tempo e morte termica</b>. L'entropia dà una direzione al tempo: i processi spontanei vanno verso stati di maggior entropia. Estrapolato all'intero universo, porta all'ipotesi della <b>morte termica</b>: un equilibrio uniforme in cui non si possono più fare lavori. Localmente l'entropia può diminuire (cristalli, esseri viventi) a patto di aumentare quella dell'ambiente (la Terra riceve luce a bassa entropia dal Sole e ne irraggia a più alta).",
+      "spiegazioni_alternative": [
+        "\"L'entropia aumenta\" vale per sistemi isolati, non per ogni sistema."
+      ],
+      "esempio_svolto": [
+        "Un frigo che raffredda 1 kg d'acqua riduce l'entropia dell'acqua",
+        "Ma la cucina si scalda di più: ΔS totale &gt; 0."
+      ],
+      "prova": {
+        "domanda": "L'entropia di un sistema non isolato può diminuire?",
+        "opzioni": [
+          "Sì, se aumenta altrove",
+          "Mai",
+          "Solo a 0 K",
+          "Solo nei gas"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ΔS_universo ≥ 0."
+      },
+      "perche": "La vita non viola il secondo principio: gli organismi mantengono il loro ordine consumando energia utile (cibo, luce) e rilasciando calore e rifiuti, aumentando l'entropia totale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Fusione di 0,5 kg di ghiaccio (L = 334 kJ/kg) a 273 K: ΔS (J/K)",
+      "risposta_numerica": 612,
+      "tolleranza": 5,
+      "suggerimento": "mL/T.",
+      "spiegazione": "167000/273."
+    },
+    {
+      "domanda": "Q = 1000 J ceduto a T = 500 K: ΔS (J/K)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "Q/T.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Stato con più microstati ha entropia…",
+      "opzioni": [
+        "maggiore",
+        "minore",
+        "uguale",
+        "nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "maggiore",
+      "spiegazione": "S = k ln W."
+    },
+    {
+      "domanda": "Un gas si espande liberamente nel vuoto: ΔS è…",
+      "opzioni": [
+        "positiva",
+        "negativa",
+        "nulla",
+        "infinita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "positiva",
+      "spiegazione": "Più microstati."
+    },
+    {
+      "domanda": "Processo reversibile in un sistema isolato: ΔS =",
+      "opzioni": [
+        "0",
+        "positiva",
+        "negativa",
+        "indefinita"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "Limite del secondo principio."
+    }
+  ]
+}

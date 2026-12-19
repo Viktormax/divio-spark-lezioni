@@ -1,0 +1,408 @@
+{
+  "id": "Z5ch08",
+  "titolo": "Ammine, polimeri e riconoscimento dei gruppi",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Perché si spreme il limone sul pesce? L'odore «di pesce» è dovuto a ammine volatili. Il limone è acido: trasforma le ammine in sali, che non evaporano. Chimica della cucina, e porta a molecole più grandi: ammine, nylon, farmaci.",
+    "goals": [
+      "Classificare e nominare le ammine e spiegare la loro basicità",
+      "Distinguere polimeri di addizione e di condensazione",
+      "Riconoscere i gruppi funzionali in molecole reali",
+      "Collegare la chimica organica a storia ed educazione civica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ammine</b> R–NH₂ (primarie), R₂NH (secondarie), R₃N (terziarie): il numero di C <b>legati all'azoto</b> (diversamente dagli alcoli). Nome: -ammina (metilammina, etanammina, trimetilammina) oppure alchil-ammina. L'N ha una <b>coppia di elettroni liberi</b> e forma una piramide. Per questo le ammine sono <b>basi deboli</b>: R–NH₂ + H₂O ⇌ R–NH₃⁺ + OH⁻. La metilammina ha K<sub>b</sub> = 4,4·10⁻⁴. Con un acido forma un <b>sale di ammonio</b>, non volatile.",
+      "spiegazioni_alternative": [
+        "L'azoto «accoglie» un protone come un portatore di H⁺ aggiunto: da molecola neutra a ione."
+      ],
+      "esempio_svolto": [
+        "Perché il limone riduce l'odore del pesce?",
+        "L'odore è dovuto a ammine volatili (come la trimetilammina).",
+        "L'acido del limone dona H⁺ all'azoto: R₃N + H⁺ → R₃NH⁺.",
+        "Il sale di ammonio è ionico, non evapora e non arriva al naso.",
+        "Stesso principio: la base volatile diventa un sale."
+      ],
+      "prova": {
+        "domanda": "Come si classifica (CH₃)₂NH?",
+        "opzioni": [
+          "Ammina primaria",
+          "Ammina terziaria",
+          "Ammina secondaria",
+          "Ammide"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'azoto è legato a due atomi di carbonio."
+      },
+      "perche": "La basicità delle ammine viene dalla coppia di elettroni non condivisa dell'azoto."
+    },
+    {
+      "testo": "Le ammine sono ovunque nei viventi: gli <b>amminoacidi</b> (gruppo –NH₂), le <b>basi azotate</b>, i <b>neurotrasmettitori</b> (dopamina, serotonina, adrenalina) e gli <b>alcaloidi</b> (caffeina, nicotina, morfina). Il nome «alcaloide» significa «simile a un alcali», cioè a una base. Molti farmaci sono ammine, spesso somministrate come sali (cloridrati) perché si sciolgono in acqua.",
+      "esempio_svolto": [
+        "Perché la maggior parte dei farmaci ammine è venduta come cloridrato?",
+        "L'ammina libera è poco solubile in acqua.",
+        "Con HCl si forma R–NH₃⁺ Cl⁻, un sale.",
+        "Il sale si scioglie bene in acqua e si assorbe meglio.",
+        "Dentro l'organismo il sale può tornare ammina libera."
+      ],
+      "prova": {
+        "domanda": "Quale di queste molecole è una ammina?",
+        "opzioni": [
+          "Dopamina",
+          "Glicerolo",
+          "Acetone",
+          "Etanolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La dopamina ha un gruppo –NH₂."
+      },
+      "perche": "La stessa molecola può esistere come base libera (volatile, poco solubile) o come sale (solubile, stabile)."
+    },
+    {
+      "testo": "<b>Polimeri di condensazione.</b> Nelle reazioni di addizione (lezione 3) la massa del polimero è n volte il monomero. Nella <b>policondensazione</b> due monomeri con <b>due gruppi reattivi</b> si legano e ad ogni legame esce una molecola piccola (spesso acqua).<br><b>Nylon-6,6</b>: esametilendiammina H₂N–(CH₂)₆–NH₂ + acido adipico HOOC–(CH₂)₄–COOH → poliammide + H₂O (legami ammidici).<br><b>PET</b>: acido tereftalico + glicole etilenico → poliestere (legami estere).<br>Seta e proteine sono poliammidi naturali.",
+      "esempio_svolto": [
+        "Calcola la massa molare dell'unità ripetente del nylon-6,6 (diammina 116 g/mol, diacido 146 g/mol, acqua 18 g/mol).",
+        "Un'unità = 1 diammina + 1 diacido.",
+        "Ogni unità contiene due legami ammidici: per formarli escono 2 molecole di H₂O (in una catena lunga, trascurando le estremità).",
+        "Massa dell'unità: 116 + 146 − 2 · 18 = <b>226 g/mol</b>.",
+        "Formula dell'unità: C₁₂H₂₂N₂O₂."
+      ],
+      "prova": {
+        "domanda": "Quale piccola molecola si libera nella formazione del nylon-6,6?",
+        "opzioni": [
+          "Cloro",
+          "Anidride carbonica",
+          "Idrogeno",
+          "Acqua"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Ogni legame ammidico si forma con perdita di H₂O."
+      },
+      "perche": "Nella policondensazione la massa del polimero è minore della somma dei monomeri, perché escono piccole molecole."
+    },
+    {
+      "testo": "<b>Riconoscere i gruppi.</b> Nelle molecole reali si ritrovano insieme.<br><b>Aspirina</b> C₉H₈O₄: anello aromatico, acido carbossilico, estere.<br><b>Paracetamolo</b> C₈H₉NO₂: anello aromatico, fenolo (–OH sull'anello), ammide.<br><b>Adrenalina</b> C₉H₁₃NO₃: anello con due –OH (fenoli), alcol secondario, ammina secondaria.<br>Per ogni gruppo si può prevedere una proprietà: acidità, basicità, solubilità, reattività.",
+      "esempio_svolto": [
+        "Calcola la massa molare del paracetamolo C₈H₉NO₂ (C 12, H 1, N 14, O 16).",
+        "C: 8 · 12 = 96.",
+        "H: 9 · 1 = 9. N: 14. O: 2 · 16 = 32.",
+        "Somma: 96 + 9 + 14 + 32 = <b>151 g/mol</b>.",
+        "Una compressa da 500 mg contiene 0,500 / 151 = 3,3 mmol."
+      ],
+      "prova": {
+        "domanda": "Quale gruppo NON è presente nel paracetamolo?",
+        "opzioni": [
+          "Alcol primario",
+          "Acido carbossilico",
+          "Estere di un acido",
+          "Ammina primaria"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il paracetamolo ha un'ammide, un fenolo e un anello aromatico, ma non –COOH."
+      },
+      "perche": "Leggere una molecola significa elencare i suoi gruppi: da lì si leggono acidità, solubilità e reattività."
+    },
+    {
+      "testo": "<b>Per il colloquio: collegamenti.</b><br>• <b>Storia/Filosofia</b>: nel 1828 Wöhler ottenne l'urea (un composto dell'organismo) scaldando cianato d'ammonio, un composto «inorganico». Mise in crisi il vitalismo, e si inserisce nel clima positivista.<br>• <b>Educazione civica</b>: plastica e riciclo. In Europa la direttiva 2019/904 limita alcuni prodotti monouso in plastica.<br>• <b>Salute</b>: farmaci e dosi come massa molare e mol.<br>• <b>Fisica</b>: polarità e legami a idrogeno.",
+      "esempio_svolto": [
+        "L'urea CH₄N₂O e il cianato d'ammonio NH₄OCN hanno la stessa formula. Come si chiama questo rapporto?",
+        "Stessa formula molecolare, atomi legati in modo diverso.",
+        "Sono <b>isomeri</b>: nel 1828 si passò da uno all'altro scaldando.",
+        "Anticipa la lezione sull'isomeria."
+      ],
+      "prova": {
+        "domanda": "Che cosa dimostrò la sintesi dell'urea di Wöhler (1828)?",
+        "opzioni": [
+          "L'urea è un metallo che conduce",
+          "Un composto organico nasce da inorganici",
+          "Il carbonio non forma legami doppi",
+          "Le proteine sono polimeri dei lipidi"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Cadde l'idea che i composti organici richiedessero una «forza vitale»."
+      },
+      "perche": "La sintesi dell'urea mostrò che le sostanze degli esseri viventi si possono fare in laboratorio, senza una «forza vitale»."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Calcola la massa molare dell'unità del nylon-6,6 se diammina = 116, diacido = 146 e acqua = 18 g/mol.",
+      "risposta_numerica": 226,
+      "tolleranza": 0.5,
+      "suggerimento": "116 + 146 − 2·18.",
+      "spiegazione": "262 − 36 = 226 g/mol."
+    },
+    {
+      "domanda": "Calcola la massa molare della metilammina CH₅N (C 12, H 1, N 14), in g/mol.",
+      "risposta_numerica": 31,
+      "tolleranza": 0.1,
+      "suggerimento": "12 + 5 + 14.",
+      "spiegazione": "12 + 5 + 14 = 31 g/mol."
+    },
+    {
+      "domanda": "Quale proprietà ha una ammina in acqua?",
+      "opzioni": [
+        "Si comporta da acido forte",
+        "Non reagisce mai",
+        "Si comporta da sale",
+        "Si comporta da base debole"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Si comporta da base debole",
+      "spiegazione": "L'azoto accetta un H⁺ con la coppia di elettroni."
+    },
+    {
+      "domanda": "Quanti legami ammidici contiene l'unità ripetente del nylon-6,6?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Un'unità = diammina + diacido.",
+      "spiegazione": "Due: uno per ogni gruppo amminico."
+    },
+    {
+      "domanda": "Quale reazione forma il PET?",
+      "opzioni": [
+        "Policondensazione di diacido e diolo",
+        "Poliaddizione dell'etene a catena",
+        "Idrogenazione del benzene a freddo",
+        "Combustione dell'etilene in aria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Policondensazione di diacido e diolo",
+      "spiegazione": "Acido tereftalico e glicole etilenico formano legami estere con perdita di acqua."
+    },
+    {
+      "domanda": "Quanti mmol di paracetamolo (151 g/mol) ci sono in una compressa da 500 mg? Con un decimale.",
+      "risposta_numerica": 3.3,
+      "tolleranza": 0.1,
+      "suggerimento": "0,500 g / 151 g/mol, in mmol.",
+      "spiegazione": "0,500/151 = 3,3·10⁻³ mol = 3,3 mmol."
+    },
+    {
+      "domanda": "Quale gruppo funzionale ha un'ammina primaria?",
+      "opzioni": [
+        "–CONH₂",
+        "–COOH",
+        "–NH₂",
+        "–OH"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "–NH₂",
+      "spiegazione": "R–NH₂: un azoto con due H e un C."
+    },
+    {
+      "domanda": "Perché l'urea e il cianato d'ammonio sono isomeri?",
+      "opzioni": [
+        "Hanno la stessa massa e la stessa struttura",
+        "Sono entrambe sostanze ioniche solide",
+        "Sono entrambi composti inorganici",
+        "Stessa formula, atomi legati diversamente"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Stessa formula, atomi legati diversamente",
+      "spiegazione": "CH₄N₂O per entrambe, con connessioni diverse."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-08-b",
+      "type": "problema",
+      "lez": "Z5ch08",
+      "liv": "base",
+      "titolo": "Una compressa di paracetamolo",
+      "min": 6,
+      "q": "Il paracetamolo ha formula C₈H₉NO₂. Una compressa contiene 500 mg.",
+      "dati": [
+        "C 12; H 1; N 14; O 16"
+      ],
+      "parti": [
+        {
+          "q": "Qual è la massa molare?",
+          "sol": {
+            "v": 151,
+            "u": "g/mol"
+          },
+          "svolto": [
+            "96 + 9 + 14 + 32 = 151 g/mol."
+          ]
+        },
+        {
+          "q": "Quante millimoli contiene una compressa? (mmol, un decimale)",
+          "sol": {
+            "v": 3.3,
+            "tol": 0.1
+          },
+          "hint": [
+            "0,500 g / 151 g/mol, poi ×1000."
+          ],
+          "svolto": [
+            "0,500 / 151 = 3,31·10⁻³ mol = 3,3 mmol."
+          ]
+        },
+        {
+          "q": "Quali gruppi funzionali contiene oltre all'anello aromatico?",
+          "kind": "scelta",
+          "o": [
+            "Acido carbossilico ed estere",
+            "Aldeide e chetone",
+            "Ammina ed etere",
+            "Fenolo e ammide"
+          ],
+          "a": 3
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-08-m",
+      "type": "problema",
+      "lez": "Z5ch08",
+      "liv": "medio",
+      "titolo": "Il nylon-6,6",
+      "min": 7,
+      "q": "Il nylon-6,6 si forma da esametilendiammina (116 g/mol) e acido adipico (146 g/mol), con perdita di acqua (18 g/mol).",
+      "parti": [
+        {
+          "q": "Quante molecole d'acqua si perdono per ogni unità ripetente?",
+          "sol": {
+            "v": 2
+          },
+          "hint": [
+            "Un'unità ha due legami ammidici."
+          ],
+          "svolto": [
+            "Due legami ammidici: 2 H₂O."
+          ]
+        },
+        {
+          "q": "Qual è la massa molare dell'unità?",
+          "sol": {
+            "v": 226,
+            "u": "g/mol"
+          },
+          "hint": [
+            "116 + 146 − 2 · 18."
+          ],
+          "errs": [
+            {
+              "v": 262,
+              "msg": "262 è la somma dei monomeri: togli le due molecole d'acqua."
+            }
+          ],
+          "svolto": [
+            "262 − 36 = 226 g/mol."
+          ]
+        },
+        {
+          "q": "Qual è la massa molare di una catena di 100 unità (estremi trascurati)?",
+          "sol": {
+            "v": 22600,
+            "u": "g/mol"
+          },
+          "svolto": [
+            "100 · 226 = 22 600 g/mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-08-c",
+      "type": "completa",
+      "lez": "Z5ch08",
+      "liv": "medio",
+      "titolo": "Classificare le ammine",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "CH₃–NH₂ è una ammina {{s:*primaria|secondaria|terziaria}}.",
+        "(CH₃)₂NH è una ammina {{s:primaria|*secondaria|terziaria}}.",
+        "(CH₃)₃N è una ammina {{s:primaria|secondaria|*terziaria}}.",
+        "Le ammine sono {{s:acidi forti|*basi deboli|sostanze neutre}} in acqua."
+      ]
+    },
+    {
+      "id": "esz5ch-08-v",
+      "type": "completa",
+      "lez": "Z5ch08",
+      "liv": "verifica",
+      "titolo": "Riconoscere i gruppi in un farmaco",
+      "min": 7,
+      "q": "Associa ogni molecola ai gruppi funzionali che contiene.",
+      "righe": [
+        "Aspirina: anello aromatico, un estere e un {{s:*acido carbossilico|alcol|ammina}}.",
+        "Paracetamolo: anello aromatico, un fenolo e una {{s:*ammide|ammina|aldeide}}.",
+        "Adrenalina: due fenoli, un alcol e una {{s:*ammina|ammide|chetone}}.",
+        "Una molecola con il gruppo –COO– fra due catene di carbonio è un {{s:*estere|etere|acido}}."
+      ]
+    },
+    {
+      "id": "esz5ch-08-ap",
+      "type": "aperta",
+      "lez": "Z5ch08",
+      "liv": "medio",
+      "titolo": "La sintesi dell'urea",
+      "q": "Spiega perché la sintesi dell'urea fatta da Wöhler nel 1828 è considerata una svolta per la chimica organica.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa si pensava prima dei composti organici?",
+        "Da quale composto partì Wöhler?"
+      ],
+      "modello": "Prima del 1828 molti pensavano che i composti dei viventi si potessero formare solo grazie a una forza vitale. Wöhler ottenne l'urea, che è presente nelle urine, scaldando il cianato di ammonio, un composto di origine inorganica. La sintesi dimostrò che una sostanza organica si può produrre in laboratorio da composti non viventi. Fu un colpo all'idea del vitalismo. Urea e cianato di ammonio hanno la stessa formula e sono isomeri.",
+      "concetti": [
+        {
+          "k": "vit",
+          "nome": "Vitalismo, forza vitale",
+          "sin": [
+            "vitalismo",
+            "forza vitale",
+            "vitale"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "ure",
+          "nome": "Urea",
+          "sin": [
+            "urea"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "cia",
+          "nome": "Cianato di ammonio (inorganico)",
+          "sin": [
+            "cianato",
+            "inorganic"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "lab",
+          "nome": "Sintesi in laboratorio",
+          "sin": [
+            "laboratorio",
+            "sintesi",
+            "sintetizz",
+            "ottenne",
+            "prodotta"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "iso",
+          "nome": "Isomeri",
+          "sin": [
+            "isomer",
+            "stessa formula"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

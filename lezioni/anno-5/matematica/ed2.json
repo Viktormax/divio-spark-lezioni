@@ -1,0 +1,125 @@
+{
+  "id": "ed2",
+  "titolo": "Crescita e decadimento esponenziale",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una popolazione che cresce proporzionalmente a se stessa, un farmaco che si smaltisce, un oggetto che si raffredda: sono tutti descritti da y′ = k·y. Una sola equazione, infiniti fenomeni.",
+    "goals": [
+      "Risolvere y′ = k·y",
+      "Interpretare la costante k",
+      "Applicare a crescita, decadimento, raffreddamento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se la velocità di variazione è <b>proporzionale</b> alla quantità, <b>y′ = k·y</b>, la soluzione è <b>y(t) = y₀·e^(kt)</b>. Se k &gt; 0 si ha crescita, se k &lt; 0 decadimento.",
+      "spiegazioni_alternative": [
+        "y′ = k y significa \"la velocità di variazione è proporzionale alla quantità\": più ce n'è, più cresce. La soluzione è un esponenziale. Se k è positivo cresce (batteri, interessi), se è negativo decade (radioattività)."
+      ],
+      "esempio_svolto": [
+        "Una cultura batterica raddoppia ogni 3 ore, parte da 100",
+        "y = 100·e^(kt), con y(3) = 200: e^(3k) = 2, k = ln2/3 ≈ 0,231.",
+        "Dopo 9 ore: 100·2³ = <b>800</b>."
+      ],
+      "prova": {
+        "domanda": "y′ = −0,5y con y(0) = 10: la soluzione è…",
+        "opzioni": [
+          "10·e^(−0,5t)",
+          "10·e^(0,5t)",
+          "−0,5·e^(10t)",
+          "10 − 0,5t"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y₀·e^(kt)."
+      },
+      "perche": "Più ce n'è, più cresce: è il meccanismo dell'interesse composto e delle popolazioni senza limiti. L'esponenziale è l'unica funzione uguale alla propria derivata (a meno di k).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Tempo di dimezzamento</b>: per il decadimento, il tempo T per cui y si riduce a y₀/2 è <b>T = ln 2 / |k|</b>. Non dipende da y₀: ogni intervallo T dimezza la quantità, qualunque ne sia il valore di partenza.",
+      "spiegazioni_alternative": [
+        "Il tempo di dimezzamento è il tempo per ridurre la quantità alla metà: T = ln 2/|k|. Non dipende da quanto ne hai all'inizio: da 100 a 50 ci vuole lo stesso tempo che da 10 a 5."
+      ],
+      "esempio_svolto": [
+        "Una sostanza decade con k = −0,1 al giorno",
+        "T = ln 2 / 0,1 ≈ <b>6,9 giorni</b>."
+      ],
+      "prova": {
+        "domanda": "k = −ln2 / 4 ore⁻¹: il tempo di dimezzamento è…",
+        "opzioni": [
+          "4 ore",
+          "2 ore",
+          "ln 2 ore",
+          "8 ore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "T = ln2/|k|."
+      },
+      "perche": "Questa è la proprietà che si usa per datare i fossili con il carbonio-14 (T ≈ 5730 anni)."
+    },
+    {
+      "testo": "<b>Raffreddamento di Newton</b>: la temperatura T di un corpo in un ambiente a T_a varia come T′ = −k(T − T_a). Pone u = T − T_a: u′ = −k·u, quindi <b>T(t) = T_a + (T₀ − T_a)·e^(−kt)</b>. La temperatura tende a quella ambiente.",
+      "spiegazioni_alternative": [
+        "Un corpo caldo si raffredda tanto più in fretta quanto è più caldo dell'ambiente. Se u = T − T_a (la differenza), u′ = −k u: è un decadimento esponenziale. Quindi la temperatura tende a quella dell'ambiente, senza mai superarla."
+      ],
+      "esempio_svolto": [
+        "Un caffè a 90 °C in una stanza a 20 °C, k = 0,1 al minuto",
+        "T(t) = 20 + 70·e^(−0,1t).",
+        "Dopo 10 minuti: 20 + 70·e^(−1) ≈ <b>45,8 °C</b>."
+      ],
+      "prova": {
+        "domanda": "Per t → ∞ la temperatura del caffè tende a…",
+        "opzioni": [
+          "quella dell'ambiente",
+          "0 °C",
+          "quella iniziale",
+          "+∞"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "e^(−kt) → 0."
+      },
+      "perche": "La differenza di temperatura decade esponenzialmente: all'inizio il caffè si raffredda in fretta, poi sempre più lentamente."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "y′ = 3y, y(0) = 2: y(0) e k.",
+      "opzioni": [
+        "2 e 3",
+        "3 e 2",
+        "2 e −3",
+        "0 e 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 e 3",
+      "spiegazione": "y = 2·e^(3t)."
+    },
+    {
+      "domanda": "Tempo di dimezzamento con k = −0,2 (ln 2 ≈ 0,693).",
+      "risposta_numerica": 3.47,
+      "tolleranza": 0.05,
+      "suggerimento": "0,693/0,2.",
+      "spiegazione": "3,47."
+    },
+    {
+      "domanda": "y′ = ky con k &lt; 0 descrive…",
+      "opzioni": [
+        "un decadimento",
+        "una crescita",
+        "una costante",
+        "un'oscillazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un decadimento",
+      "spiegazione": "y diminuisce."
+    },
+    {
+      "domanda": "Un capitale cresce con k = 0,05/anno: dopo 20 anni moltiplicato per e^1 ≈…",
+      "risposta_numerica": 2.72,
+      "tolleranza": 0.05,
+      "suggerimento": "e^(0,05·20).",
+      "spiegazione": "2,72."
+    }
+  ]
+}

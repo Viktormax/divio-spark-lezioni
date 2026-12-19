@@ -1,0 +1,426 @@
+{
+  "id": "Z4fi14",
+  "titolo": "Hume: l'io, la morale e la religione",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Prova a cercare dentro di te il tuo «io» senza imbatterti in un pensiero, un ricordo o una sensazione: lo trovi? Hume ci prova e non lo trova.",
+    "goals": [
+      "Spiegare l'io come fascio di percezioni",
+      "Spiegare «la ragione è schiava delle passioni» e la morale del sentimento",
+      "Distinguere essere e dover essere",
+      "Descrivere il criterio sui miracoli",
+      "Collegare a Kant («sonno dogmatico»)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per Cartesio l'io è una sostanza pensante, evidente a se stessa. Per Locke è coscienza e memoria. Hume prova a osservare: guarda dentro di sé alla ricerca dell'«io». Che cosa trova? Sempre una percezione particolare: caldo o freddo, luce o ombra, amore o odio, dolore o piacere. Mai l'io da solo.",
+      "prova": {
+        "domanda": "Che cosa trova Hume quando osserva se stesso?",
+        "opzioni": [
+          "Sempre percezioni particolari, mai un io separato",
+          "Un'anima immortale e sempre uguale a se stessa",
+          "Una sostanza pensante e semplice",
+          "Un'idea innata dell'io"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Trova solo percezioni."
+      },
+      "perche": "Se ogni idea viene da un'impressione, l'idea di un io unico dovrebbe avere un'impressione: Hume non la trova."
+    },
+    {
+      "testo": "Leggi la parafrasi del passo del <i>Trattato</i> sull'identità personale.",
+      "perche": "È una critica dell'io come sostanza, non un rifiuto di vivere come persone.",
+      "interattivo": true
+    },
+    {
+      "testo": "Che cosa ci spinge ad agire? Per Hume non la ragione da sola. La ragione stabilisce fatti e relazioni (che mezzo serve per un fine), ma non crea il desiderio. Ciò che ci muove sono le passioni. Perciò scrive: «la ragione è, e deve essere, solo la schiava delle passioni». Non vuol dire che sia inutile: ha un compito di servizio.",
+      "esempio_svolto": [
+        "Chi decide?",
+        "Ho voglia di stare in salute: è un desiderio.",
+        "La ragione mi dice che, per stare in salute, devo muovermi: mezzo e fine.",
+        "Senza il desiderio la ragione da sola non mi spinge a correre.",
+        "Il motore è il desiderio; la ragione indica la strada."
+      ],
+      "prova": {
+        "domanda": "Che ruolo ha la ragione nell'azione secondo Hume?",
+        "opzioni": [
+          "Crea da sola i desideri e decide quali fini perseguire",
+          "Indica i mezzi per raggiungere fini voluti dalle passioni",
+          "Non serve a nulla e va eliminata del tutto",
+          "Decide sempre da sola e senza passioni"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È al servizio delle passioni."
+      },
+      "perche": "Trattato, II, 3, 3."
+    },
+    {
+      "testo": "Se la ragione non muove, non può fondare la morale. Per Hume giudichiamo giusto o ingiusto ciò che ci provoca approvazione o disapprovazione: un <b>sentimento</b> (la «simpatia» ci fa sentire ciò che provano gli altri). Inoltre fa un'osservazione logica: molti autori passano da frasi con «è» a frasi con «deve» senza spiegare il passaggio. Da ciò che <b>è</b> non segue logicamente ciò che <b>si deve</b>.",
+      "esempio_svolto": [
+        "Essere e dover essere",
+        "«Molte persone mentono per convenienza»: un fatto.",
+        "«Quindi è giusto mentire»: un dover essere.",
+        "Il passaggio non è giustificato: serve una premessa morale in più."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene un salto dall'essere al dover essere?",
+        "opzioni": [
+          "Molti guidano oltre il limite, e questo è un fatto",
+          "Guidare oltre il limite è pericoloso",
+          "Alcuni autisti rispettano il limite",
+          "Molti guidano oltre il limite, quindi è giusto farlo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Dal fatto si passa direttamente al dovere."
+      },
+      "perche": "Hume invita a notare questi salti. Non dice che la morale non esista."
+    },
+    {
+      "testo": "Nella <i>Ricerca</i> (sezione X) Hume discute i miracoli, definiti come violazioni delle leggi di natura. Il criterio è probabilistico: la testimonianza di un evento va confrontata con l'esperienza uniforme che le leggi di natura valgono sempre. Una testimonianza basta per un miracolo solo se la sua falsità sarebbe più «miracolosa», cioè più improbabile, del fatto che racconta. Hume propone un criterio di valutazione delle prove.",
+      "esempio_svolto": [
+        "Il criterio",
+        "Qualcuno dice: «Ho visto un uomo volare senza aiuto».",
+        "Ipotesi A: ha visto davvero un fatto che viola le leggi di natura.",
+        "Ipotesi B: si è sbagliato, ha mentito o è stato ingannato.",
+        "Hume: se B è meno improbabile di A, conviene credere a B."
+      ],
+      "prova": {
+        "domanda": "Quale criterio usa Hume per valutare una testimonianza straordinaria?",
+        "opzioni": [
+          "Confronta l'improbabilità del fatto con quella di un errore o di un inganno",
+          "Si fida sempre di chi parla se sembra una persona onesta e sincera",
+          "Rifiuta ogni testimonianza senza esaminarla",
+          "Conta il numero di testimoni e sceglie la maggioranza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È un confronto di probabilità."
+      },
+      "perche": "Il tono è neutro: si espone un criterio, senza giudicare le persone o le fedi."
+    },
+    {
+      "testo": "Hume cambia la filosofia moderna. Kant scrive nei <i>Prolegomeni</i> (1783) che il richiamo di Hume interruppe il suo «sonno dogmatico», cioè la fiducia che la ragione conosca tutto con i propri mezzi. Kant però non accetta la conclusione: pensa che causalità e necessità siano forme con cui la nostra mente organizza l'esperienza. Ne parlerà nel modulo su Kant.",
+      "prova": {
+        "domanda": "Che cosa intende Kant con «sonno dogmatico»?",
+        "opzioni": [
+          "Il sonno notturno del filosofo che studia troppo a lungo",
+          "Il dubbio metodico di Cartesio sulle idee",
+          "La fiducia che la ragione conosca tutto senza esaminare i propri limiti",
+          "La fede cieca nella religione rivelata"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Fiducia acritica nella ragione."
+      },
+      "perche": "<table><tr><th></th><th>Locke</th><th>Hume</th></tr><tr><td>Fonte</td><td>sensazione e riflessione</td><td>impressioni e idee</td></tr><tr><td>Io</td><td>coscienza e memoria</td><td>fascio di percezioni</td></tr><tr><td>Causa</td><td>potere delle cose</td><td>abitudine</td></tr></table>"
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cos'è l'io per Hume?",
+      "opzioni": [
+        "Una sostanza semplice",
+        "Un'anima immortale",
+        "Un fascio di percezioni",
+        "Un'idea innata"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un fascio di percezioni",
+      "spiegazione": "Non trova altro che percezioni."
+    },
+    {
+      "domanda": "Chi direbbe: «Non posso spiegare che cosa mi muove senza partire dal desiderio»?",
+      "opzioni": [
+        "Hume",
+        "Un razionalista che affida tutto alla ragione",
+        "Cartesio",
+        "Un aristotelico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Hume",
+      "spiegazione": "La ragione è al servizio delle passioni."
+    },
+    {
+      "domanda": "Quale affermazione è sbagliata?",
+      "opzioni": [
+        "Hume considera la ragione al servizio delle passioni",
+        "Hume fonda la morale sul sentimento",
+        "Hume distingue essere e dover essere",
+        "Hume sostiene che la ragione sia inutile"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Hume sostiene che la ragione sia inutile",
+      "spiegazione": "La ragione ha un ruolo di servizio, non è inutile."
+    },
+    {
+      "domanda": "Quale frase contiene un salto dall'essere al dover essere?",
+      "opzioni": [
+        "Alcuni lo fanno",
+        "Tutti lo fanno, dunque si deve fare",
+        "Questo evento è accaduto ieri",
+        "La somma è 15"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Tutti lo fanno, dunque si deve fare",
+      "spiegazione": "Dal fatto al dovere senza premessa."
+    },
+    {
+      "domanda": "Qual è il criterio di Hume sui miracoli?",
+      "opzioni": [
+        "Credere sempre alla testimonianza di più persone credibili e oneste",
+        "Credere alla testimonianza solo se la sua falsità sarebbe più improbabile del fatto",
+        "Non credere mai a nessuna testimonianza, qualunque sia l'evento raccontato",
+        "Contare i testimoni e credere alla maggioranza"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Credere alla testimonianza solo se la sua falsità sarebbe più improbabile del fatto",
+      "spiegazione": "Si confrontano due improbabilità."
+    },
+    {
+      "domanda": "Che cosa fa Kant dopo Hume?",
+      "opzioni": [
+        "Lo ignora e prosegue con Cartesio",
+        "Lo condivide in tutto e per tutto",
+        "Torna alla filosofia di Cartesio",
+        "Accetta il problema ma non la conclusione"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Accetta il problema ma non la conclusione",
+      "spiegazione": "Risponde con le forme a priori."
+    },
+    {
+      "domanda": "Quale confronto è corretto?",
+      "opzioni": [
+        "Per Locke l'io è coscienza e memoria, per Hume un fascio di percezioni",
+        "Per Locke l'io è un fascio di percezioni, per Hume coscienza e memoria",
+        "Per entrambi l'io è un'anima immortale e semplice",
+        "Nessuno dei due si occupa dell'identità personale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Per Locke l'io è coscienza e memoria, per Hume un fascio di percezioni",
+      "spiegazione": "Hume radicalizza Locke."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi14-a",
+      "type": "completa",
+      "lez": "Z4fi14",
+      "mod": "fi4emp",
+      "liv": "base",
+      "titolo": "L’io, la ragione, Kant",
+      "q": "Completa.",
+      "righe": [
+        "Per Hume l’io è un {{t:fascio di percezioni|fascio}}.",
+        "La ragione è «schiava delle {{t:passioni}}».",
+        "Il passaggio da ciò che è a ciò che si deve è il problema dell’«essere e {{t:dover essere}}».",
+        "Kant dice che Hume interruppe il suo «sonno {{t:dogmatico}}»."
+      ],
+      "nota": "Trattato I.4.6, II.3.3; Prolegomeni 1783."
+    },
+    {
+      "id": "esfi4-z4fi14-b",
+      "type": "problema",
+      "lez": "Z4fi14",
+      "mod": "fi4emp",
+      "liv": "verifica",
+      "titolo": "Locke o Hume?",
+      "q": "Attribuisci la tesi.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«L’identità personale dipende dalla coscienza e dalla memoria.»",
+          "o": [
+            "Hume",
+            "Locke",
+            "Cartesio",
+            "Bacone"
+          ],
+          "a": 1,
+          "svolto": [
+            "È la tesi di Locke (Saggio II.27)."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«L’io è un fascio di percezioni in continua successione.»",
+          "o": [
+            "Locke",
+            "Hume",
+            "Cartesio",
+            "Galileo"
+          ],
+          "a": 1,
+          "svolto": [
+            "Trattato I.4.6."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«La mente è un foglio bianco, le idee vengono dall’esperienza.»",
+          "o": [
+            "Hume",
+            "Pascal",
+            "Machiavelli",
+            "Locke"
+          ],
+          "a": 3,
+          "svolto": [
+            "Saggio II.1.2."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Non possiamo dimostrare con la ragione che il futuro somiglierà al passato.»",
+          "o": [
+            "Hume",
+            "Locke",
+            "Cartesio",
+            "Pico"
+          ],
+          "a": 0,
+          "svolto": [
+            "Ricerca IV: problema dell’induzione."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi14-ap",
+      "type": "aperta",
+      "lez": "Z4fi14",
+      "mod": "fi4emp",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "L’io secondo Hume",
+      "q": "Spiega che cosa intende Hume quando dice che l’io è un fascio di percezioni e in che cosa si distingue da Cartesio.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa trova Hume quando osserva se stesso?",
+        "Che cosa pensava Cartesio dell’io?"
+      ],
+      "modello": "Hume osserva se stesso e trova sempre percezioni particolari, come caldo, freddo, amore o dolore, ma mai un io separato da esse. Per questo conclude che l’io è un fascio di percezioni che si succedono in fretta. Cartesio invece considerava l’io una sostanza pensante, evidente a se stessa e sempre uguale. Hume applica il suo principio empirista: se un’idea non nasce da un’impressione, non possiamo giustificarla. Non nega però di vivere come persone, nega che si possa osservare una sostanza semplice.",
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene l’autore",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Assente",
+            "Parziale",
+            "Chiara"
+          ],
+          "desc": "Le idee principali ci sono, anche con parole tue."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Assente",
+            "Elenca soltanto",
+            "Collega le ragioni"
+          ],
+          "desc": "Valuta tu: non basta dire che cosa, devi dire perché."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copia dal testo",
+            "Mista",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi tue, maiuscole e punteggiatura a posto."
+        }
+      ],
+      "concetti": [
+        {
+          "k": "fas",
+          "nome": "Fascio di percezioni",
+          "sin": [
+            "fascio",
+            "insieme di percezioni",
+            "percezioni che si succedono",
+            "percezioni particolari",
+            "succession"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "nul",
+          "nome": "Non trova un io separato",
+          "sin": [
+            "mai un io",
+            "non trova",
+            "non trova un io",
+            "non osserva",
+            "non riesce a cogliere",
+            "non esiste una sostanza",
+            "nega che si possa"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "car",
+          "nome": "Cartesio: sostanza pensante",
+          "sin": [
+            "sostanza pensante",
+            "sostanza",
+            "cartesio"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "imp",
+          "nome": "Impressioni",
+          "sin": [
+            "impression"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "emp",
+          "nome": "Empirismo",
+          "sin": [
+            "empiris",
+            "esperienza"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Hume era ateo",
+            "Hume nega di esistere"
+          ],
+          "msg": "Hume non nega di esistere: critica l’idea di un io come sostanza semplice."
+        }
+      ]
+    }
+  ]
+}

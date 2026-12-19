@@ -1,0 +1,329 @@
+{
+  "id": "Z5ch06",
+  "titolo": "Aldeidi e chetoni: il gruppo carbonile",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "La vaniglia, la cannella e il profumo di mandorla amara contengono tutte un'aldeide. Il solvente per lo smalto è un chetone. Un gruppo C=O in fondo alla catena o nel mezzo fa una differenza enorme: le aldeidi si ossidano facilmente, i chetoni no.",
+    "goals": [
+      "Riconoscere il carbonile e distinguere aldeidi e chetoni",
+      "Nominare aldeidi (-ale) e chetoni (-one)",
+      "Spiegare perché le aldeidi si ossidano e i chetoni no",
+      "Usare i saggi di Tollens e Fehling e fare un calcolo stechiometrico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>carbonile</b> C=O: il C è sp² (planare, 120°). L'ossigeno è più elettronegativo: C è <b>δ+</b>, O è <b>δ−</b>. Nelle <b>aldeidi</b> il carbonile è <b>a fine catena</b> (R–CHO, con un H). Nei <b>chetoni</b> è <b>nel mezzo</b> (R–CO–R′, due gruppi di carbonio).<br>Nomi: <b>-ale</b> (metanale o formaldeide, etanale o acetaldeide, propanale, <b>benzaldeide</b>) e <b>-one</b> (<b>propanone</b> o acetone, butanone, 2-pentanone). Il C=O dell'aldeide è sempre il C1: non serve il numero.",
+      "esempio_svolto": [
+        "Dai un nome a CH₃–CH₂–CH₂–CHO e a CH₃–CO–CH₂–CH₃.",
+        "Il primo ha –CHO a fine catena: aldeide con 4 C, <b>butanale</b>.",
+        "Il secondo ha C=O in posizione 2 di una catena di 4 C: chetone, <b>butanone</b> (2-butanone).",
+        "Sono isomeri? Il primo è C₄H₈O, il secondo C₄H₈O: sì, isomeri di gruppo funzionale."
+      ],
+      "prova": {
+        "domanda": "Come si chiama CH₃–CH₂–CHO?",
+        "opzioni": [
+          "Propanone",
+          "Propanale",
+          "Propanolo",
+          "Acido propanoico"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Aldeide con 3 atomi di carbonio."
+      },
+      "perche": "Aldeide e chetone con lo stesso numero di C sono isomeri: stessa formula, ma il C=O sta in una posizione diversa."
+    },
+    {
+      "testo": "Aldeidi e chetoni sono polari (dipolo del C=O), ma <b>non hanno H legato a O</b>: non fanno legami a idrogeno tra loro. I punti di ebollizione stanno nel mezzo. Confronto con composti di massa simile:<br>butano (58 g/mol) −1 °C · propanale (58) 48 °C · propanone (58) 56 °C · 1-propanolo (60) 97 °C.<br>Possono però accettare legami a idrogeno dall'acqua: i primi termini sono solubili, l'acetone è miscibile con acqua in ogni proporzione.",
+      "esempio_svolto": [
+        "Disponi propanone, butano e 1-propanolo in ordine di punto di ebollizione crescente.",
+        "Butano: solo forze di London. Il più basso.",
+        "Propanone: dipolo C=O, un po' più forte.",
+        "1-propanolo: legami a idrogeno tra molecole. Il più alto.",
+        "Ordine: <b>butano &lt; propanone &lt; 1-propanolo</b>."
+      ],
+      "prova": {
+        "domanda": "Perché l'acetone si mescola con l'acqua?",
+        "opzioni": [
+          "Contiene un gruppo –OH come gli alcoli",
+          "È una sostanza ionica come i sali",
+          "Reagisce con l'acqua formando un acido",
+          "Il C=O accetta legami a idrogeno"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'ossigeno del carbonile ha coppie solitarie e forma legami a idrogeno con l'H dell'acqua."
+      },
+      "perche": "Più la forza intermolecolare è intensa, più alta è la temperatura di ebollizione: London &lt; dipolo-dipolo &lt; legame a idrogeno."
+    },
+    {
+      "testo": "<b>Ossidazione.</b> Le aldeidi si ossidano facilmente ad <b>acidi carbossilici</b>; i chetoni no (non hanno l'H legato al carbonile). Questo permette di distinguerli.<br><b>Saggio di Tollens</b>: l'aldeide riduce lo ione argento a argento metallico, che forma lo «specchio d'argento». RCHO + 2 Ag⁺ + 3 OH⁻ → RCOO⁻ + 2 Ag + 2 H₂O (con ammoniaca).<br><b>Saggio di Fehling</b>: lo ione Cu²⁺ (azzurro) diventa Cu₂O, un precipitato rosso mattone.<br><b>Riduzione.</b> Con H₂ (catalizzatore) o NaBH₄: aldeide → alcol primario; chetone → alcol secondario.",
+      "spiegazioni_alternative": [
+        "L'aldeide «cede» elettroni all'argento: lei si ossida, l'argento si riduce. Un redox, come quelli studiati in 4° anno."
+      ],
+      "esempio_svolto": [
+        "Quanto argento si deposita da 0,50 mol di propanale con reattivo di Tollens in eccesso? (Ag 107,9)",
+        "Per ogni mol di aldeide si formano 2 mol di Ag.",
+        "Moli di Ag: 2 · 0,50 = 1,0 mol.",
+        "Massa: 1,0 mol · 107,9 g/mol = <b>107,9 g</b>.",
+        "Con un chetone (acetone) non si forma lo specchio."
+      ],
+      "prova": {
+        "domanda": "Quale composto dà lo specchio d'argento con il reattivo di Tollens?",
+        "opzioni": [
+          "Propanone",
+          "Etere dimetilico",
+          "Etanale",
+          "Esano"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Solo le aldeidi (e gli zuccheri riducenti) riducono l'ione argento."
+      },
+      "perche": "Lo specchio d'argento è un test: se compare, c'era un'aldeide (o uno zucchero con gruppo aldeidico libero)."
+    },
+    {
+      "testo": "<b>Addizione nucleofila.</b> Il C del carbonile, δ+, è attaccato da gruppi ricchi di elettroni (<b>nucleofili</b>), per esempio l'ossigeno di un alcol. Aldeide + alcol → <b>emiacetale</b>: R–CH(OH)–OR′. Con un secondo alcol (in ambiente acido) si ottiene un <b>acetale</b>. Se il gruppo –OH e il carbonile stanno sulla stessa catena, l'emiacetale si forma <b>dentro la molecola</b> e dà un anello: è ciò che fanno gli zuccheri, nella lezione sui carboidrati.<br>In natura: la <b>vanillina</b>, la <b>cinnamaldeide</b>, il <b>retinale</b> (visione) sono aldeidi; l'acetone è uno dei «corpi chetonici» che si formano a digiuno.",
+      "esempio_svolto": [
+        "Perché il glucosio, che ha un gruppo aldeidico e molti –OH, in acqua forma anelli?",
+        "Nel glucosio il C1 è un'aldeide.",
+        "L'–OH del C5 è alla distanza giusta: attacca il C1.",
+        "Si forma un emiacetale ciclico a 6 atomi (5 C + 1 O).",
+        "In soluzione quasi tutte le molecole di glucosio sono cicliche."
+      ],
+      "prova": {
+        "domanda": "Che cosa si forma facendo reagire un'aldeide con un alcol?",
+        "opzioni": [
+          "Un emiacetale",
+          "Un estere",
+          "Un etere",
+          "Un acido carbossilico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ossigeno dell'alcol attacca il carbonile: R–CH(OH)–OR′."
+      },
+      "perche": "L'emiacetale è la chiave dei carboidrati: un'aldeide (o un chetone) più un alcol, nella stessa molecola, fa un anello."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è la massa molare dell'acetone C₃H₆O (C 12, H 1, O 16), in g/mol?",
+      "risposta_numerica": 58,
+      "tolleranza": 0.1,
+      "suggerimento": "3·12 + 6 + 16.",
+      "spiegazione": "36 + 6 + 16 = 58 g/mol."
+    },
+    {
+      "domanda": "Quale gruppo si trova alla fine della catena nelle aldeidi?",
+      "opzioni": [
+        "–CO–",
+        "–OH",
+        "–COOH",
+        "–CHO"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "–CHO",
+      "spiegazione": "L'aldeide è R–CHO: il carbonile è legato a un H."
+    },
+    {
+      "domanda": "Quanti g di Ag si formano da 0,10 mol di etanale con Tollens in eccesso? (Ag 107,9)",
+      "risposta_numerica": 21.6,
+      "tolleranza": 0.2,
+      "suggerimento": "1 mol di aldeide dà 2 mol di Ag.",
+      "spiegazione": "2 · 0,10 = 0,20 mol; 0,20 · 107,9 = 21,6 g."
+    },
+    {
+      "domanda": "Come si chiama CH₃–CO–CH₂–CH₂–CH₃?",
+      "opzioni": [
+        "3-pentanone",
+        "2-pentanone",
+        "Pentanale",
+        "2-pentanolo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "2-pentanone",
+      "spiegazione": "Chetone: C=O sul C2 di una catena a 5 atomi."
+    },
+    {
+      "domanda": "Quale affermazione sui chetoni è vera?",
+      "opzioni": [
+        "Si ossidano più delle aldeidi",
+        "Non si ossidano facilmente",
+        "Danno lo specchio d'argento",
+        "Hanno un H sul carbonile"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Non si ossidano facilmente",
+      "spiegazione": "Il carbonio del carbonile non ha H da perdere."
+    },
+    {
+      "domanda": "Quale prodotto si ottiene riducendo il propanone?",
+      "opzioni": [
+        "1-propanolo",
+        "Propanale",
+        "Propano",
+        "2-propanolo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "2-propanolo",
+      "spiegazione": "Chetone → alcol secondario: CH₃–CH(OH)–CH₃."
+    },
+    {
+      "domanda": "Quanti isomeri di formula C₃H₆O appartengono alla famiglia delle aldeidi o a quella dei chetoni?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Propanale e propanone.",
+      "spiegazione": "Un'aldeide (propanale) e un chetone (propanone): 2."
+    },
+    {
+      "domanda": "Perché la 4-idrossibutanale può formare un anello?",
+      "opzioni": [
+        "Il suo –OH può attaccare il carbonile dell'aldeide",
+        "Perde una molecola d'acqua e si spezza",
+        "Contiene un doppio legame carbonio-carbonio",
+        "Ha un gruppo amminico libero nell'anello"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il suo –OH può attaccare il carbonile dell'aldeide",
+      "spiegazione": "Aldeide e alcol nella stessa molecola formano un emiacetale ciclico."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-06-b",
+      "type": "completa",
+      "lez": "Z5ch06",
+      "liv": "base",
+      "titolo": "Aldeidi e chetoni",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "CH₃–CH₂–CHO è il {{t:propanale}}.",
+        "CH₃–CO–CH₃ è il {{t:propanone|acetone}}.",
+        "Il carbonile alla fine della catena caratterizza le {{s:*aldeidi|chetoni|ammine}}.",
+        "CH₃–CO–CH₂–CH₃ è il {{t:butanone|2-butanone}}."
+      ]
+    },
+    {
+      "id": "esz5ch-06-m",
+      "type": "problema",
+      "lez": "Z5ch06",
+      "liv": "medio",
+      "titolo": "Specchio d'argento",
+      "min": 6,
+      "q": "Si fa reagire con il reattivo di Tollens 14,5 g di propanale (CH₃CH₂CHO). RCHO + 2 Ag⁺ + 3 OH⁻ → RCOO⁻ + 2 Ag + 2 H₂O.",
+      "dati": [
+        "C 12; H 1; O 16; Ag 107,9"
+      ],
+      "parti": [
+        {
+          "q": "Qual è la massa molare del propanale?",
+          "sol": {
+            "v": 58,
+            "u": "g/mol"
+          },
+          "svolto": [
+            "36 + 6 + 16 = 58 g/mol."
+          ]
+        },
+        {
+          "q": "Quante moli sono 14,5 g?",
+          "sol": {
+            "v": 0.25,
+            "u": "mol"
+          },
+          "svolto": [
+            "14,5 / 58 = 0,25 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di argento si depositano?",
+          "sol": {
+            "v": 53.95,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "2 mol di Ag per mole di aldeide."
+          ],
+          "errs": [
+            {
+              "v": 27,
+              "msg": "Hai contato 1 Ag per aldeide: sono 2."
+            }
+          ],
+          "svolto": [
+            "0,25 · 2 = 0,50 mol; 0,50 · 107,9 = 53,95 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-06-v",
+      "type": "problema",
+      "lez": "Z5ch06",
+      "liv": "verifica",
+      "titolo": "Quale composto è?",
+      "min": 7,
+      "q": "Un composto C₃H₆O non dà lo specchio d'argento e, ridotto con H₂, forma un alcol secondario.",
+      "dati": [
+        "C 12; H 1; O 16"
+      ],
+      "parti": [
+        {
+          "q": "Di quale composto si tratta?",
+          "kind": "scelta",
+          "o": [
+            "Propanone",
+            "Propanale",
+            "1-propanolo",
+            "Acido propanoico"
+          ],
+          "a": 0,
+          "hint": [
+            "Non è un'aldeide."
+          ]
+        },
+        {
+          "q": "Quale alcol si forma dalla riduzione?",
+          "kind": "scelta",
+          "o": [
+            "1-propanolo",
+            "Etanolo",
+            "Propano",
+            "2-propanolo"
+          ],
+          "a": 3
+        },
+        {
+          "q": "Quanti grammi di alcol (60 g/mol) si ottengono da 5,8 g di composto (58 g/mol) con resa del 100%?",
+          "sol": {
+            "v": 6,
+            "u": "g"
+          },
+          "hint": [
+            "5,8 / 58 = 0,10 mol."
+          ],
+          "svolto": [
+            "0,10 mol · 60 = 6,0 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-06-o",
+      "type": "ordina",
+      "lez": "Z5ch06",
+      "liv": "base",
+      "titolo": "Forze intermolecolari",
+      "q": "Ordina dal punto di ebollizione più basso al più alto (massa molare 58-60 g/mol).",
+      "items": [
+        "Butano (−1 °C)",
+        "Propanale (48 °C)",
+        "Propanone (56 °C)",
+        "1-propanolo (97 °C)"
+      ],
+      "nota": "Solo l'alcol forma legami a idrogeno tra le molecole. Aldeidi e chetoni hanno un dipolo, ma non un H legato a O.",
+      "min": 3
+    }
+  ]
+}

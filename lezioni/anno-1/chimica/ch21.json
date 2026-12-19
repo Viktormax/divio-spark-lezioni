@@ -1,0 +1,117 @@
+{
+  "id": "ch21",
+  "titolo": "Solido, liquido, aeriforme",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Tutto ciò che vedi è fatto di materia, e la materia si presenta in tre stati. La differenza sta in come sono disposte e come si muovono le particelle.",
+    "goals": [
+      "Descrivere i tre stati",
+      "Collegare proprietà macroscopiche e modello particellare",
+      "Distinguere gas e vapore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Solido</b>: forma e volume propri; le particelle sono vicinissime, ordinate e vibrano ma non si spostano. <b>Liquido</b>: volume proprio ma forma del recipiente; particelle vicine ma libere di scorrere. <b>Aeriforme</b>: né forma né volume propri; particelle lontane e in moto veloce. I solidi e i liquidi sono quasi <b>incomprimibili</b>, i gas sono <b>comprimibili</b>.",
+      "spiegazioni_alternative": [
+        "Pensa a persone: in un solido sono in fila ferme, in un liquido in una folla che scorre, in un gas sparse in un campo che corrono."
+      ],
+      "prova": {
+        "domanda": "Quale stato è facilmente comprimibile?",
+        "opzioni": [
+          "aeriforme",
+          "solido",
+          "liquido",
+          "nessuno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Molto spazio tra le particelle."
+      },
+      "perche": "Il modello particellare spiega il comportamento che osserviamo: il gas si comprime perché tra le particelle c'è molto spazio vuoto."
+    },
+    {
+      "testo": "Le proprietà di un <b>solido cristallino</b> (sale, quarzo) sono ordinate: le particelle formano un reticolo e la fusione avviene a una temperatura definita. Un <b>solido amorfo</b> (vetro, plastica) non ha ordine regolare e ammorbidisce gradualmente. Un <b>gas</b> è ciò che a temperatura ambiente è aeriforme (ossigeno); un <b>vapore</b> è lo stato aeriforme di una sostanza che a temperatura ambiente è liquida o solida (vapore acqueo).",
+      "spiegazioni_alternative": [
+        "Gas = per natura aeriforme a 20 °C. Vapore = una sostanza che di solito è liquida ma ora è in aria."
+      ],
+      "prova": {
+        "domanda": "Il vetro è…",
+        "opzioni": [
+          "un solido amorfo",
+          "un solido cristallino",
+          "un liquido ordinato",
+          "un gas"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non ha reticolo regolare."
+      },
+      "perche": "La differenza tra gas e vapore è pratica: un vapore si può liquefare con la sola compressione a temperatura ambiente, un gas no."
+    },
+    {
+      "testo": "<b>Fluidi</b> sono liquidi e aeriformi: scorrono. Tre caratteristiche macroscopiche da ricordare: <b>forma</b>, <b>volume</b> e <b>comprimibilità</b>. Esiste anche il <b>plasma</b> (gas ionizzato, come nelle stelle e nelle lampade al neon), spesso detto \"quarto stato\".",
+      "prova": {
+        "domanda": "Un liquido ha…",
+        "opzioni": [
+          "volume proprio e forma variabile",
+          "forma e volume propri",
+          "né forma né volume",
+          "forma propria e volume variabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si adatta al recipiente."
+      },
+      "perche": "La distinzione in stati è un modello utile, non assoluto: alcune sostanze (gel, schiume) stanno a metà."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale stato ha forma e volume propri?",
+      "opzioni": [
+        "solido",
+        "liquido",
+        "aeriforme",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "solido",
+      "spiegazione": "Particelle ordinate e ferme nel reticolo."
+    },
+    {
+      "domanda": "Le particelle di un gas sono…",
+      "opzioni": [
+        "lontane e in moto veloce",
+        "vicine e ferme",
+        "vicine e scorrevoli",
+        "ordinate"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lontane e in moto veloce",
+      "spiegazione": "Molto spazio vuoto."
+    },
+    {
+      "domanda": "Il vapore acqueo è…",
+      "opzioni": [
+        "acqua allo stato aeriforme",
+        "ghiaccio",
+        "una miscela di gas",
+        "acqua liquida"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "acqua allo stato aeriforme",
+      "spiegazione": "Stato aeriforme di una sostanza liquida a T ambiente."
+    },
+    {
+      "domanda": "Un solido cristallino fonde…",
+      "opzioni": [
+        "a una temperatura definita",
+        "gradualmente",
+        "mai",
+        "a ogni temperatura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a una temperatura definita",
+      "spiegazione": "Reticolo regolare."
+    }
+  ]
+}

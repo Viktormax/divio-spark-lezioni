@@ -1,0 +1,109 @@
+{
+  "id": "ch53",
+  "titolo": "Massa atomica e massa molecolare",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Gli atomi sono così piccoli che non si possono pesare uno a uno. Si confrontano tra loro con una scala relativa.",
+    "goals": [
+      "Definire l'unità di massa atomica",
+      "Usare le masse atomiche della tavola periodica",
+      "Calcolare masse molecolari"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>unità di massa atomica (u)</b> è 1/12 della massa dell'atomo di carbonio-12: vale circa 1,66 × 10⁻²⁷ kg. La <b>massa atomica</b> di un elemento esprime quante volte il suo atomo è più pesante di 1 u: H ≈ 1,0 u; C = 12,0 u; N ≈ 14,0; O ≈ 16,0; Na ≈ 23,0; S ≈ 32,0; Cl ≈ 35,5; Ca ≈ 40,0. Si trova sulla tavola periodica.",
+      "spiegazioni_alternative": [
+        "Come dire \"una persona pesa quanto 70 pacchi di pasta\": prendi un riferimento e confronta. Qui il riferimento è 1/12 di C-12."
+      ],
+      "prova": {
+        "domanda": "Un atomo di ossigeno è circa quante volte più pesante di uno di idrogeno?",
+        "opzioni": [
+          "16",
+          "8",
+          "2",
+          "32"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "16 u / 1 u."
+      },
+      "perche": "Una scala relativa è più pratica di quella assoluta: dire \"O pesa 16 volte H\" è più comodo di dire \"2,7 × 10⁻²⁶ kg\"."
+    },
+    {
+      "testo": "La <b>massa molecolare</b> (o massa formula) è la somma delle masse atomiche di tutti gli atomi in una molecola. H₂O: 2 × 1 + 16 = <b>18 u</b>. CO₂: 12 + 2 × 16 = <b>44 u</b>. H₂SO₄: 2 × 1 + 32 + 4 × 16 = <b>98 u</b>. Ca(OH)₂: 40 + 2 × (16 + 1) = <b>74 u</b>.",
+      "spiegazioni_alternative": [
+        "Metodo: conta gli atomi di ogni tipo nella formula, moltiplica per la massa atomica, somma. Fai una piccola tabella."
+      ],
+      "esempio_svolto": [
+        "Massa molecolare di NaOH",
+        "Na 23 + O 16 + H 1 = <b>40 u</b>"
+      ],
+      "prova": {
+        "domanda": "La massa molecolare di CO₂ è…",
+        "opzioni": [
+          "44 u",
+          "28 u",
+          "32 u",
+          "56 u"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "12 + 32."
+      },
+      "perche": "La massa molecolare è il primo passo verso la mole: la stessa cifra diventa la massa molare in g/mol."
+    },
+    {
+      "testo": "<b>Massa atomica media</b>: l'elemento in natura è una miscela di <b>isotopi</b> (atomi con ugual numero di protoni ma diverso numero di neutroni). Per questo le masse in tavola non sono numeri interi: il cloro vale 35,5 perché in natura circa 75% è ³⁵Cl e 25% è ³⁷Cl.",
+      "spiegazioni_alternative": [
+        "Se in una classe il 75% ha 35 anni e il 25% ne ha 37, l'età media è 35,5: stessa idea."
+      ],
+      "prova": {
+        "domanda": "Perché la massa atomica del cloro è 35,5?",
+        "opzioni": [
+          "media degli isotopi in natura",
+          "un errore di misura",
+          "somma di due atomi",
+          "massa di una molecola"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Isotopi ³⁵Cl e ³⁷Cl."
+      },
+      "perche": "La massa riportata è una media pesata sull'abbondanza degli isotopi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Massa molecolare di H₂SO₄ (H=1, S=32, O=16), in u:",
+      "risposta_numerica": 98,
+      "tolleranza": 0.5,
+      "suggerimento": "2·1 + 32 + 4·16.",
+      "spiegazione": "2 + 32 + 64 = 98."
+    },
+    {
+      "domanda": "Massa molecolare di NH₃ (N=14, H=1), in u:",
+      "risposta_numerica": 17,
+      "tolleranza": 0.5,
+      "suggerimento": "14 + 3.",
+      "spiegazione": "17 u."
+    },
+    {
+      "domanda": "Massa molecolare di Ca(OH)₂ (Ca=40, O=16, H=1), in u:",
+      "risposta_numerica": 74,
+      "tolleranza": 0.5,
+      "suggerimento": "40 + 2·(16+1).",
+      "spiegazione": "40 + 34 = 74."
+    },
+    {
+      "domanda": "Un isotopo è un atomo…",
+      "opzioni": [
+        "dello stesso elemento, con neutroni diversi",
+        "di un altro elemento con la stessa massa",
+        "senza elettroni, quindi positivo",
+        "con più protoni dell'elemento originale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dello stesso elemento, con neutroni diversi",
+      "spiegazione": "Stesso Z, diversa A."
+    }
+  ]
+}

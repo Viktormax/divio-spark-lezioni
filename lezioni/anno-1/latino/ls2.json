@@ -1,0 +1,146 @@
+{
+  "id": "ls2",
+  "titolo": "Presente indicativo: 1ª e 2ª coniugazione",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "I verbi latini si dividono in quattro coniugazioni, riconoscibili dall'infinito. Cominci con le due più ordinate: -are e -ēre.",
+    "goals": [
+      "Riconoscere la coniugazione dall'infinito",
+      "Coniugare amo e moneo",
+      "Ricavare il tema del presente",
+      "Tradurre frasi al presente"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>tema del presente</b> si ottiene togliendo <b>-re</b> dall'infinito: <b>ama-re</b> → tema <b>ama-</b>; <b>mone-re</b> → <b>mone-</b>. Desinenze personali: <b>-o/-m, -s, -t, -mus, -tis, -nt</b>. <b>1ª coniugazione</b> (-are): <b>amo</b>, amas, amat, amamus, amatis, amant. <b>2ª coniugazione</b> (-ēre, e lunga): <b>moneo</b>, mones, monet, monemus, monetis, monent. La vocale tematica (a, e) si vede in tutte le forme tranne amo (a + o si fondono) e moneo.",
+      "spiegazioni_alternative": [
+        "Per il verbo in dizionario guarda le prime due forme: amo, amas (1ª); moneo, mones (2ª)."
+      ],
+      "esempio_svolto": [
+        "<b>Magister pueros monet.</b> Il maestro ammonisce i ragazzi.",
+        "<b>Puella patriam amat.</b> La ragazza ama la patria.",
+        "<b>Laudamus deos.</b> Lodiamo gli dèi."
+      ],
+      "prova": {
+        "domanda": "\"Amatis\" è…",
+        "opzioni": [
+          "2ª plurale di amo",
+          "3ª singolare",
+          "1ª plurale",
+          "3ª plurale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-tis = voi."
+      },
+      "perche": "Le desinenze personali sono quelle che hai già visto in sum (-s, -t, -mus, -tis, -nt): in latino sono costanti in tutti i tempi attivi. Impararle una volta sola vale per tutto il verbo."
+    },
+    {
+      "testo": "<b>Verbi comuni 1ª</b>: <b>amo</b> (amare), <b>laudo</b> (lodare), <b>voco</b> (chiamare), <b>porto</b> (portare), <b>do</b> (dare; irregolare: das, dat, damus, datis, dant, con a breve), <b>pugno</b> (combattere), <b>laboro</b> (lavorare), <b>navigo</b>, <b>habito</b> (abitare), <b>specto</b> (guardare). <b>Verbi comuni 2ª</b>: <b>moneo</b> (ammonire), <b>video</b> (vedere), <b>habeo</b> (avere), <b>teneo</b> (tenere), <b>timeo</b> (temere), <b>doceo</b> (insegnare), <b>respondeo</b> (rispondere), <b>sedeo</b> (stare seduto), <b>deleo</b> (distruggere).",
+      "spiegazioni_alternative": [
+        "Per memorizzare: associa ogni verbo a una parola italiana (laudo → lode, porto → portare/trasporto, video → video, timeo → timore)."
+      ],
+      "esempio_svolto": [
+        "<b>Nautae tempestatem timent.</b> I marinai temono la tempesta.",
+        "<b>Servus aquam portat, dominus villam spectat.</b> Il servo porta l'acqua, il padrone guarda la villa."
+      ],
+      "prova": {
+        "domanda": "\"Timemus\" significa…",
+        "opzioni": [
+          "temiamo",
+          "temete",
+          "temono",
+          "temo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-mus = noi."
+      },
+      "perche": "Un buon vocabolario di base è più utile di mille regole: con questi verbi puoi già costruire quasi tutte le frasi semplici."
+    },
+    {
+      "testo": "<b>Presente: sintassi e traduzione</b>. Il presente latino traduce il presente italiano (e anche \"sto + gerundio\"): <b>laboro</b> = \"lavoro / sto lavorando\". Con soggetto plurale il verbo è plurale (<b>nautae navigant</b>), con soggetto singolare è singolare. Se i soggetti sono due (<b>Marcus et Gaius</b>), il verbo va al plurale. La negazione è <b>non</b> davanti al verbo: <b>Servus non laborat</b>. Domanda: <b>-ne</b> aggiunta alla prima parola: <b>Amasne puellam?</b> (Ami la ragazza?).",
+      "spiegazioni_alternative": [
+        "Il -ne non si traduce: serve solo a segnalare la domanda."
+      ],
+      "esempio_svolto": [
+        "<b>Magister pueros non laudat.</b> Il maestro non loda i ragazzi.",
+        "<b>Videtisne insulam?</b> Vedete l'isola?"
+      ],
+      "prova": {
+        "domanda": "\"Amat\" con \"non\" davanti…",
+        "opzioni": [
+          "non ama",
+          "non amo",
+          "non amate",
+          "non amano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3ª sing."
+      },
+      "perche": "In latino non esiste una forma progressiva (\"sto lavorando\"): un solo presente copre i due significati. È il contesto a scegliere la traduzione migliore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "3ª plurale di \"porto\":",
+      "opzioni": [
+        "portant",
+        "portat",
+        "portamus",
+        "portatis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "portant",
+      "spiegazione": "-nt."
+    },
+    {
+      "domanda": "2ª singolare di \"moneo\":",
+      "opzioni": [
+        "mones",
+        "monet",
+        "monemus",
+        "monetis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "mones",
+      "spiegazione": "-s."
+    },
+    {
+      "domanda": "L'infinito di \"video\" è…",
+      "opzioni": [
+        "videre",
+        "videare",
+        "videere",
+        "vidire"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "videre",
+      "spiegazione": "2ª coniugazione."
+    },
+    {
+      "domanda": "Traduci \"Laudatis\".",
+      "opzioni": [
+        "Voi lodate",
+        "Tu lodi",
+        "Noi lodiamo",
+        "Essi lodano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Voi lodate",
+      "spiegazione": "-tis."
+    },
+    {
+      "domanda": "Come si forma la domanda semplice con -ne?",
+      "opzioni": [
+        "Si aggiunge -ne alla prima parola",
+        "Si cambia l'ordine delle parole",
+        "Si usa \"non\" davanti al verbo",
+        "Si usa il congiuntivo del verbo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Si aggiunge -ne alla prima parola",
+      "spiegazione": "Amasne?"
+    }
+  ]
+}

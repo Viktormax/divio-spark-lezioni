@@ -1,0 +1,135 @@
+{
+  "id": "cm1",
+  "titolo": "Campo magnetico e forza di Lorentz",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una bussola, un altoparlante, un acceleratore di particelle, l'aurora boreale: tutto funziona con il campo magnetico, che agisce solo sulle cariche in moto.",
+    "goals": [
+      "Descrivere poli e linee del campo B",
+      "Calcolare la forza di Lorentz",
+      "Usare la regola della mano destra",
+      "Descrivere il moto circolare di una carica in B"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un magnete ha due poli, <b>nord</b> e <b>sud</b>: poli uguali si respingono, opposti si attraggono, e non esistono poli isolati (spezzando un magnete ne ottieni due più piccoli). Il <b>campo magnetico B</b> (tesla, T) ha linee <b>chiuse</b>: escono dal nord ed entrano nel sud. La Terra è un grande magnete (≈ 5×10⁻⁵ T alla superficie); un magnete da frigo dà circa 5 mT, una risonanza magnetica 1,5-3 T.",
+      "spiegazioni_alternative": [
+        "Il polo nord di una bussola punta verso il polo nord geografico, che è in realtà un polo sud magnetico.",
+        "Un campo \"uscente dalla pagina\" si disegna con puntini ·, \"entrante\" con crocette ×."
+      ],
+      "esempio_svolto": [
+        "Confronto: campo terrestre 5×10⁻⁵ T e risonanza 1,5 T",
+        "Rapporto: 1,5/5×10⁻⁵ = <b>30 000</b> volte"
+      ],
+      "prova": {
+        "domanda": "Le linee di campo magnetico sono…",
+        "opzioni": [
+          "chiuse",
+          "aperte dal nord",
+          "radiali",
+          "assenti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Niente monopoli."
+      },
+      "perche": "A differenza del campo elettrico, le linee di B non iniziano né finiscono mai: non esistono \"cariche magnetiche\" (monopoli). È l'equazione di Gauss per B: il flusso attraverso una superficie chiusa è sempre nullo."
+    },
+    {
+      "testo": "<b>Forza di Lorentz</b>: su una carica q con velocità v in un campo B agisce <b>F = q·v·B·sinθ</b> (θ = angolo tra v e B). La direzione è ⟂ sia a v sia a B (regola della mano destra: pollice v, indice B, medio la forza per q positiva; invertire per q negativa). Se v ∥ B la forza è nulla; una carica ferma non sente alcuna forza magnetica. Nella simulazione cambia B e velocità e osserva il moto.",
+      "spiegazioni_alternative": [
+        "Mano destra: pollice = v, indice = B, medio = F (cariche positive). Per le negative, F opposta.",
+        "Perché non fa lavoro? Perché spostamento e forza sono sempre ⟂: W = F·s·cos90° = 0."
+      ],
+      "esempio_svolto": [
+        "Protone v = 3×10⁶ m/s ⟂ B = 0,5 T",
+        "F = 1,6×10⁻¹⁹·3×10⁶·0,5 = <b>2,4×10⁻¹³ N</b>"
+      ],
+      "prova": {
+        "domanda": "Una carica che si muove parallelamente a B subisce una forza…",
+        "opzioni": [
+          "nulla",
+          "massima",
+          "radiale",
+          "dipende da q"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin0° = 0."
+      },
+      "perche": "La forza è sempre ⟂ alla velocità, quindi non compie lavoro: l'energia cinetica e il modulo di v non cambiano, cambia solo la direzione. Il campo magnetico curva, non accelera.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Moto circolare in un campo uniforme</b>: se v ⟂ B la forza di Lorentz fa da forza centripeta: qvB = mv²/r, quindi <b>r = m·v/(q·B)</b>, periodo <b>T = 2π·m/(q·B)</b>, indipendente dalla velocità. Se v ha anche una componente ∥ B, il moto è un'<b>elica</b>. Applicazioni: <b>spettrometro di massa</b> (separa ioni per m/q), <b>ciclotrone</b>, tubi catodici, aurore (particelle del vento solare incanalate dal campo terrestre ai poli).",
+      "spiegazioni_alternative": [
+        "r ∝ m: particelle pesanti descrivono cerchi più grandi. r ∝ 1/B: campo forte = curva stretta.",
+        "Elettrone e protone nello stesso campo: cerchi di verso opposto e raggio molto diverso (l'elettrone è ~1836 volte più leggero)."
+      ],
+      "esempio_svolto": [
+        "Protone da 10⁶ m/s in B = 0,1 T",
+        "r = 1,67×10⁻²⁷·10⁶/(1,6×10⁻¹⁹·0,1) = <b>0,104 m</b>",
+        "T = 2π·1,67×10⁻²⁷/(1,6×10⁻¹⁹·0,1) = 6,6×10⁻⁷ s"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la velocità, il periodo T…",
+        "opzioni": [
+          "resta uguale",
+          "raddoppia",
+          "si dimezza",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "T = 2πm/qB."
+      },
+      "perche": "Più veloce la particella, più grande il cerchio, ma anche il percorso è più lungo: le due cose si compensano e il periodo non cambia. Questa è la chiave del ciclotrone: la frequenza di accelerazione resta costante."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "q = 2 µC, v = 500 m/s ⟂ B = 0,4 T: F (mN)",
+      "risposta_numerica": 0.4,
+      "tolleranza": 0.01,
+      "suggerimento": "qvB.",
+      "spiegazione": "4×10⁻⁴ N = 0,4 mN."
+    },
+    {
+      "domanda": "Elettrone v = 2×10⁷ m/s in B = 1 mT: r (cm)",
+      "risposta_numerica": 11.4,
+      "tolleranza": 0.3,
+      "suggerimento": "mv/(eB).",
+      "spiegazione": "≈ 11,4 cm."
+    },
+    {
+      "domanda": "Il campo magnetico compie lavoro sulla carica?",
+      "opzioni": [
+        "No: F ⟂ v",
+        "Sì, sempre",
+        "Solo se v grande",
+        "Solo per cariche negative"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No: F ⟂ v",
+      "spiegazione": "F ⟂ spostamento."
+    },
+    {
+      "domanda": "Protone in B = 0,5 T: T (ns)",
+      "risposta_numerica": 131,
+      "tolleranza": 2,
+      "suggerimento": "2πm/(qB).",
+      "spiegazione": "131 ns."
+    },
+    {
+      "domanda": "Raddoppiando B (v fisso), r…",
+      "opzioni": [
+        "si dimezza",
+        "raddoppia",
+        "resta",
+        "quadruplica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si dimezza",
+      "spiegazione": "r ∝ 1/B."
+    }
+  ]
+}

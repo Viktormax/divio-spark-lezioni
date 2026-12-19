@@ -1,0 +1,432 @@
+{
+  "id": "Z2ch01",
+  "titolo": "Dentro l'atomo: elettroni, protoni, neutroni",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nel 1808 Dalton aveva detto che l'atomo non si può dividere. Nel 1897 un fisico inglese svuota un tubo di vetro, ci fa passare la corrente e vede un raggio che un magnete piega. Quel raggio è fatto di pezzi di atomo. Che cosa c'è dentro, allora?",
+    "goals": [
+      "Raccontare gli esperimenti di Thomson e di Rutherford e che cosa hanno provato",
+      "Distinguere protoni, neutroni ed elettroni per carica, massa e posizione",
+      "Usare il numero atomico Z e il numero di massa A",
+      "Contare protoni, neutroni ed elettroni in atomi, isotopi e ioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Thomson usa un tubo con pochissimo gas e due elettrodi. Dal polo negativo parte un raggio. Un magnete o una piastra carica lo deviano verso il polo <b>positivo</b>: il raggio è fatto di particelle <b>negative</b>. Cambiando gas o metallo, le particelle restano uguali. Sono gli <b>elettroni</b> (1897). Ogni atomo ne contiene. Ma l'atomo è neutro, quindi ci deve essere anche carica positiva. Thomson la immagina come una sfera con gli elettroni dentro, come l'uvetta nel panettone.",
+      "spiegazioni_alternative": [
+        "Pensa a una pallina neutra da cui escono cariche negative: per restare neutra, la pallina deve contenere anche cariche positive."
+      ],
+      "esempio_svolto": [
+        "Perché il raggio catodico mostra che l'atomo si può dividere?",
+        "Il raggio esce dal metallo del polo negativo, qualunque metallo si usi.",
+        "Le particelle hanno sempre carica negativa e massa piccolissima.",
+        "Allora gli elettroni sono una parte di tutti gli atomi: l'atomo di Dalton non è indivisibile."
+      ],
+      "prova": {
+        "domanda": "Che cosa dimostrò il tubo a raggi catodici?",
+        "opzioni": [
+          "Che l'atomo ha un nucleo positivo",
+          "Che l'atomo è indivisibile",
+          "Che l'atomo ha particelle negative",
+          "Che esistono i neutroni"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il raggio deviato è fatto di elettroni, comuni a tutti gli atomi. Il nucleo si scoprirà nel 1911, i neutroni nel 1932."
+      },
+      "perche": "Gli elettroni sono negativi e l'atomo è neutro: serve una carica positiva che li compensi. Nel panettone di Thomson è sparsa dappertutto."
+    },
+    {
+      "testo": "Rutherford fa colpire una lamina d'oro sottilissima da particelle α (positive, molto veloci). Con il panettone ci si aspetta che passino quasi tutte quasi dritte. Il risultato (1911, esperimento di Geiger e Marsden): <b>quasi tutte passano</b>, alcune deviano, <b>pochissime tornano indietro</b>. Conclusione: carica positiva e quasi tutta la massa sono in un <b>nucleo</b> minuscolo. Gli elettroni stanno intorno, nel vuoto.",
+      "spiegazioni_alternative": [
+        "È come tirare palline contro una rete molto larga con un palo solo: quasi tutte passano, poche rimbalzano sul palo."
+      ],
+      "esempio_svolto": [
+        "Quanto è piccolo il nucleo rispetto all'atomo? Nucleo circa 10⁻¹⁵ m, atomo circa 10⁻¹⁰ m.",
+        "Rapporto dei diametri: 10⁻¹⁰ / 10⁻¹⁵ = 10⁵ = 100 000.",
+        "Se il nucleo fosse una pallina di 1 cm, l'atomo sarebbe largo 10⁵ cm.",
+        "10⁵ cm = 1000 m: <b>un chilometro</b>. Un atomo è quasi tutto vuoto."
+      ],
+      "prova": {
+        "domanda": "Perché poche particelle α tornano indietro?",
+        "opzioni": [
+          "Colpiscono un nucleo piccolo e positivo",
+          "Incontrano elettroni molto pesanti",
+          "L'oro è troppo sottile per fermarle",
+          "Vengono attratte dagli elettroni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo un urto quasi frontale con il nucleo, positivo come le α, le fa rimbalzare. Gli elettroni sono leggerissimi e non le respingono."
+      },
+      "perche": "Le α passano perché in mezzo c'è quasi solo vuoto. Tornano indietro solo se colpiscono in pieno il nucleo, che è piccolo, pesante e positivo come loro."
+    },
+    {
+      "testo": "L'atomo contiene tre particelle.<br><b>Protone</b>: carica +1, massa circa 1 u, nel nucleo.<br><b>Neutrone</b>: carica 0, massa circa 1 u, nel nucleo (scoperto da Chadwick nel 1932).<br><b>Elettrone</b>: carica −1, massa circa 1/1836 u, intorno al nucleo.<br>La carica +1 è la carica elementare, circa 1,6·10⁻¹⁹ C. Quasi tutta la massa dell'atomo è nel nucleo.",
+      "esempio_svolto": [
+        "Quante volte un protone è più pesante di un elettrone?",
+        "Il protone pesa circa 1 u, l'elettrone circa 1/1836 u.",
+        "Rapporto: 1 : (1/1836) = 1836.",
+        "Un protone pesa circa <b>1836</b> elettroni: gli elettroni contano pochissimo nella massa."
+      ],
+      "prova": {
+        "domanda": "Quale coppia di particelle ha massa quasi uguale?",
+        "opzioni": [
+          "Protone ed elettrone",
+          "Neutrone ed elettrone",
+          "Nessuna coppia",
+          "Protone e neutrone"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Protone e neutrone pesano circa 1 u ciascuno. L'elettrone pesa circa 1836 volte meno."
+      },
+      "perche": "Per questo la massa di un atomo si calcola contando solo protoni e neutroni. Gli elettroni decidono invece come l'atomo si lega agli altri."
+    },
+    {
+      "testo": "Il <b>numero atomico Z</b> è il numero di protoni: dice di quale elemento si tratta (Z = 6 è sempre carbonio). Il <b>numero di massa A</b> è protoni più neutroni. I neutroni sono <b>N = A − Z</b>. In un atomo neutro gli elettroni sono uguali ai protoni: <b>e = Z</b>. Si scrive per esempio ²³Na (o sodio-23): A = 23. Gli <b>isotopi</b> hanno stesso Z e diverso N.",
+      "spiegazioni_alternative": [
+        "Z è la «carta d'identità» dell'atomo. A è il «peso» del nucleo in u, arrotondato a un intero."
+      ],
+      "esempio_svolto": [
+        "Il sodio-23 ha Z = 11. Quante particelle contiene?",
+        "Protoni: Z = <b>11</b>.",
+        "Neutroni: N = A − Z = 23 − 11 = <b>12</b>.",
+        "Elettroni, atomo neutro: <b>11</b>.",
+        "Il cloro-35 e il cloro-37 hanno Z = 17: 18 e 20 neutroni. Sono isotopi."
+      ],
+      "prova": {
+        "domanda": "Quanti neutroni ha il ferro-56 (Z = 26)?",
+        "opzioni": [
+          "26",
+          "30",
+          "56",
+          "82"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "N = A − Z = 56 − 26 = 30."
+      },
+      "perche": "Z identifica l'elemento e non cambia mai. A cambia da un isotopo all'altro perché cambiano i neutroni."
+    },
+    {
+      "testo": "Se un atomo perde o acquista elettroni diventa uno <b>ione</b>. I protoni non cambiano. Catione: carica positiva, ha perso elettroni (Na⁺ ha 11 protoni e 10 elettroni). Anione: carica negativa, ha preso elettroni (Cl⁻ ha 17 protoni e 18 elettroni). La carica dello ione è <b>protoni − elettroni</b>.",
+      "esempio_svolto": [
+        "Quanti elettroni hanno Mg²⁺ (Z = 12) e S²⁻ (Z = 16)?",
+        "Mg²⁺: carica +2, cioè 2 elettroni in meno di 12: <b>10</b>.",
+        "S²⁻: carica −2, cioè 2 elettroni in più di 16: <b>18</b>.",
+        "Controllo con carica = p − e: 12 − 10 = +2 e 16 − 18 = −2."
+      ],
+      "prova": {
+        "domanda": "Quanti elettroni ha lo ione Al³⁺ (Z = 13)?",
+        "opzioni": [
+          "16",
+          "10",
+          "13",
+          "3"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Carica +3: ha perso 3 elettroni, 13 − 3 = 10."
+      },
+      "perche": "I protoni stanno nel nucleo e le reazioni chimiche non li toccano. Cambiano solo gli elettroni più esterni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nell'esperimento di Rutherford la maggior parte delle particelle α attraversa la lamina d'oro quasi senza deviare. Che cosa indica?",
+      "opzioni": [
+        "Gli elettroni sono molto pesanti",
+        "Il nucleo occupa tutto l'atomo",
+        "Le particelle α sono neutre",
+        "L'atomo è quasi tutto vuoto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "L'atomo è quasi tutto vuoto",
+      "spiegazione": "Passano perché lungo il loro cammino trovano quasi solo spazio vuoto."
+    },
+    {
+      "domanda": "Quale particella è stata scoperta per ultima, tra elettrone, nucleo e neutrone?",
+      "opzioni": [
+        "Il neutrone",
+        "Il nucleo",
+        "L'elettrone",
+        "Sono state scoperte insieme"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il neutrone",
+      "spiegazione": "Elettrone 1897, nucleo 1911, neutrone 1932."
+    },
+    {
+      "domanda": "Un atomo ha 17 protoni e 18 neutroni. Quanto vale il numero di massa A?",
+      "risposta_numerica": 35,
+      "tolleranza": 0.1,
+      "suggerimento": "A = protoni + neutroni.",
+      "spiegazione": "17 + 18 = 35. È cloro-35."
+    },
+    {
+      "domanda": "Quanti neutroni ha il carbonio-14 (Z = 6)?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "N = A − Z.",
+      "spiegazione": "14 − 6 = 8 neutroni."
+    },
+    {
+      "domanda": "Quanti elettroni ha lo ione S²⁻ (Z = 16)?",
+      "risposta_numerica": 18,
+      "tolleranza": 0.1,
+      "suggerimento": "Carica negativa: ha preso elettroni.",
+      "spiegazione": "16 + 2 = 18 elettroni."
+    },
+    {
+      "domanda": "Se il nucleo fosse una pallina di 1 cm, l'atomo (100 000 volte più largo) misurerebbe in metri:",
+      "risposta_numerica": 1000,
+      "tolleranza": 1,
+      "suggerimento": "10⁵ cm. 100 cm = 1 m.",
+      "spiegazione": "100 000 cm = 1000 m."
+    },
+    {
+      "domanda": "Due atomi hanno Z = 8. Uno ha A = 16 e l'altro A = 18. Che cosa sono?",
+      "opzioni": [
+        "Due elementi diversi tra loro",
+        "Un atomo e un suo ione",
+        "Isotopi dello stesso elemento",
+        "Due anioni dello stesso tipo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Isotopi dello stesso elemento",
+      "spiegazione": "Stesso Z: stesso elemento, ossigeno. Neutroni diversi (8 e 10): isotopi."
+    },
+    {
+      "domanda": "Lo ione Ca²⁺ ha 18 elettroni. Quanti protoni ha?",
+      "opzioni": [
+        "18",
+        "22",
+        "2",
+        "20"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "20",
+      "spiegazione": "Carica +2 = p − e, quindi p = 18 + 2 = 20. È calcio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-01-b",
+      "type": "problema",
+      "lez": "Z2ch01",
+      "liv": "base",
+      "titolo": "Le particelle del sodio-23",
+      "min": 5,
+      "q": "Un atomo neutro di sodio-23 ha numero atomico Z = 11.",
+      "dati": [
+        "Z = 11",
+        "A = 23"
+      ],
+      "parti": [
+        {
+          "q": "Quanti protoni ha?",
+          "sol": {
+            "v": 11
+          },
+          "hint": [
+            "I protoni sono uguali a Z."
+          ],
+          "svolto": [
+            "Protoni = Z = 11."
+          ]
+        },
+        {
+          "q": "Quanti neutroni ha?",
+          "sol": {
+            "v": 12
+          },
+          "hint": [
+            "N = A − Z."
+          ],
+          "errs": [
+            {
+              "v": 23,
+              "msg": "23 è il numero di massa A. I neutroni sono A − Z."
+            }
+          ],
+          "svolto": [
+            "N = 23 − 11 = 12."
+          ]
+        },
+        {
+          "q": "Quanti elettroni ha?",
+          "sol": {
+            "v": 11
+          },
+          "hint": [
+            "L'atomo è neutro."
+          ],
+          "svolto": [
+            "In un atomo neutro gli elettroni sono uguali ai protoni: 11."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-01-m",
+      "type": "completa",
+      "lez": "Z2ch01",
+      "liv": "medio",
+      "titolo": "Protoni, neutroni ed elettroni di atomi e ioni",
+      "min": 6,
+      "q": "Completa i numeri.",
+      "righe": [
+        "Ferro-56 (Z = 26): protoni {{n:26}}, neutroni {{n:30}}, elettroni {{n:26}}.",
+        "Cl⁻ con Z = 17 e A = 35: neutroni {{n:18}}, elettroni {{n:18}}.",
+        "Al³⁺ con Z = 13 e A = 27: neutroni {{n:14}}, elettroni {{n:10}}.",
+        "Ca²⁺ ha 18 elettroni: i suoi protoni sono {{n:20}}."
+      ]
+    },
+    {
+      "id": "esz2ch-01-v",
+      "type": "problema",
+      "lez": "Z2ch01",
+      "liv": "verifica",
+      "titolo": "I due isotopi del rame",
+      "min": 8,
+      "q": "Il rame (Z = 29) ha due isotopi stabili, rame-63 e rame-65.",
+      "dati": [
+        "Z = 29",
+        "A = 63 e A = 65"
+      ],
+      "parti": [
+        {
+          "q": "Quanti neutroni ha il rame-63?",
+          "sol": {
+            "v": 34
+          },
+          "hint": [
+            "N = A − Z."
+          ],
+          "errs": [
+            {
+              "v": 63,
+              "msg": "63 è A, non N."
+            }
+          ]
+        },
+        {
+          "q": "Quanti neutroni ha il rame-65?",
+          "sol": {
+            "v": 36
+          },
+          "hint": [
+            "Stessa formula con A = 65."
+          ]
+        },
+        {
+          "q": "Quanti elettroni ha lo ione Cu²⁺?",
+          "sol": {
+            "v": 27
+          },
+          "hint": [
+            "Carica +2: due elettroni in meno rispetto a Z."
+          ],
+          "errs": [
+            {
+              "v": 31,
+              "msg": "Un catione ha meno elettroni dell'atomo, non di più."
+            }
+          ]
+        },
+        {
+          "q": "Che cosa cambia tra i due isotopi?",
+          "kind": "scelta",
+          "o": [
+            "Il numero di protoni",
+            "Il numero di neutroni",
+            "Il numero di elettroni dell'atomo neutro",
+            "Il numero atomico"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-01-o",
+      "type": "ordina",
+      "lez": "Z2ch01",
+      "liv": "base",
+      "titolo": "Dalla storia dell'atomo",
+      "q": "Ordina le scoperte dalla più antica alla più recente.",
+      "items": [
+        "Dalton (1808): l'atomo è indivisibile",
+        "Thomson (1897): l'atomo contiene elettroni",
+        "Rutherford (1911): al centro dell'atomo c'è un nucleo",
+        "Chadwick (1932): nel nucleo ci sono i neutroni"
+      ],
+      "nota": "Ogni modello nasce da un esperimento che il precedente non riusciva a spiegare.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-01-ap",
+      "type": "aperta",
+      "lez": "Z2ch01",
+      "liv": "medio",
+      "titolo": "L'esperimento di Rutherford",
+      "q": "Descrivi l'esperimento della lamina d'oro e spiega che cosa ne dedusse Rutherford sulla struttura dell'atomo.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa succede alla maggior parte delle particelle?",
+        "Perché alcune tornano indietro?"
+      ],
+      "modello": "Rutherford fece colpire una lamina d'oro sottilissima da particelle alfa, che hanno carica positiva. La maggior parte delle particelle attraversò la lamina senza deviare, qualcuna fu deviata e pochissime tornarono indietro. Questo mostra che l'atomo è quasi tutto vuoto e che la carica positiva e quasi tutta la massa sono concentrate in un nucleo molto piccolo. Le particelle tornano indietro solo se colpiscono il nucleo. Gli elettroni stanno intorno al nucleo.",
+      "concetti": [
+        {
+          "k": "pas",
+          "nome": "La maggior parte passa (atomo quasi vuoto)",
+          "sin": [
+            "attravers",
+            "passa",
+            "vuoto",
+            "senza dev"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "nuc",
+          "nome": "Il nucleo piccolo e denso",
+          "sin": [
+            "nucleo"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "pos",
+          "nome": "Nucleo con carica positiva",
+          "sin": [
+            "positiv"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ind",
+          "nome": "Poche tornano indietro",
+          "sin": [
+            "tornano indietro",
+            "tornar",
+            "rimbalz",
+            "indietro"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "alf",
+          "nome": "Particelle alfa",
+          "sin": [
+            "alfa"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "id": "z3l07",
+  "titolo": "Cum: indicativo e congiuntivo",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Una parola, quattro significati: quando, poiché, benché, mentre.",
+    "goals": [
+      "Riconoscere cum temporale, narrativo, causale, concessivo",
+      "Scegliere il modo",
+      "Tradurre con «quando», «poiché», «benché»",
+      "Applicare la consecutio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Cum</b> è una parola con più vite. Seguita dall'<b>ablativo</b> è una preposizione: <i>cum amicis</i>, «con gli amici». Seguita da un verbo è una <b>congiunzione</b>. Il <b>cum temporale</b> regge l'<b>indicativo</b> e dice quando accade un fatto, o ogni quanto si ripete: <i>Cum Romam venio, amicum video</i>, «Quando arrivo a Roma, vedo l'amico»; <i>Cum rediit, laetus erat</i>, «Ogni volta che tornava, era lieto». Con <i>cum primum</i> significa «appena»: <i>Cum primum venit, laetus fuit</i>.",
+      "spiegazioni_alternative": [
+        "Cum + ablativo = «con».",
+        "Cum temporale + indicativo = «quando, ogni volta che»."
+      ],
+      "esempio_svolto": [
+        "Preposizione o congiunzione?",
+        "Cum amicis: cum + ablativo, «con».",
+        "Cum venio: cum + verbo, «quando».",
+        "Indicativo: fatto semplicemente collocato nel tempo."
+      ],
+      "prova": {
+        "domanda": "Quando «cum» è una preposizione?",
+        "opzioni": [
+          "Quando regge l'indicativo, come in cum venit",
+          "Quando regge un ablativo, come in cum amicis",
+          "Quando regge il congiuntivo, come in cum veniret",
+          "Quando sta a inizio frase"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Cum + ablativo è «con»; cum + verbo è una congiunzione."
+      },
+      "perche": "Se dopo cum c'è un nome all'ablativo, è «con». Se c'è un soggetto e un verbo, è una congiunzione: «quando»."
+    },
+    {
+      "testo": "<b>Cum narrativo.</b> Nel racconto al passato, cum + <b>imperfetto o piuccheperfetto congiuntivo</b> presenta le circostanze in cui avviene il fatto principale. L'<b>imperfetto</b> indica un fatto <b>contemporaneo</b>; il <b>piuccheperfetto</b> un fatto <b>anteriore</b>. Cesare scrive (BG I,7): <i>Caesari cum id nuntiatum esset, eos per provinciam nostram iter facere conari, maturat ab urbe proficisci.</i> «Quando fu annunciato a Cesare che essi cercavano di passare per la nostra provincia, si affretta a partire da Roma». <i>Nuntiatum esset</i> è un piuccheperfetto congiuntivo passivo. In italiano si traduce con «quando», «dopo che» o con un participio («avendo saputo»).",
+      "spiegazioni_alternative": [
+        "Cum narrativo: imperfetto (contemporaneo) o piuccheperfetto (anteriore) congiuntivo.",
+        "Si usa nel racconto al passato."
+      ],
+      "esempio_svolto": [
+        "Tradurre il cum narrativo",
+        "Cum + piuccheperfetto: fatto anteriore.",
+        "Cum + imperfetto: fatto contemporaneo.",
+        "Italiano: «quando», «dopo che», participio."
+      ],
+      "prova": {
+        "domanda": "Che tempo ha il verbo di un cum narrativo che indica un fatto anteriore?",
+        "opzioni": [
+          "Piuccheperfetto congiuntivo",
+          "Futuro anteriore",
+          "Perfetto indicativo",
+          "Imperfetto congiuntivo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il cum narrativo anteriore ha il piuccheperfetto congiuntivo; il contemporaneo l'imperfetto congiuntivo."
+      },
+      "perche": "Il cum narrativo non cambia il significato dei fatti: cambia il modo di raccontarli. L'indicativo dice «in quel momento»; il congiuntivo dice «nella situazione in cui»."
+    },
+    {
+      "testo": "<b>Cum causale e concessivo.</b> Con il congiuntivo (in tutti i tempi, non solo nel passato) cum può avere valore <b>causale</b> («poiché, dal momento che») o <b>concessivo</b> («benché, sebbene»). <i>Cum Caesar fortis sit, omnes eum laudant</i>: «Poiché Cesare è forte, tutti lo lodano». <i>Cum pauci essent, tamen fortiter pugnaverunt</i>: «Benché fossero pochi, tuttavia combatterono con coraggio». Nel concessivo spesso c'è <i>tamen</i> nella reggente. Per decidere si legge il senso: se la frase spiega il perché è causale; se contrasta con la reggente è concessiva.",
+      "spiegazioni_alternative": [
+        "Cum causale: «poiché». Cum concessivo: «benché», con tamen.",
+        "Entrambi con il congiuntivo."
+      ],
+      "esempio_svolto": [
+        "Causale o concessivo?",
+        "Cum sit...laudant: la lode è causata dalla forza.",
+        "Cum essent...tamen pugnaverunt: contrasto, benché.",
+        "Il segnale: tamen nella reggente."
+      ],
+      "prova": {
+        "domanda": "In «Cum pauci essent, tamen vicerunt» il cum è:",
+        "opzioni": [
+          "una preposizione",
+          "causale: «poiché»",
+          "concessivo: «benché»",
+          "temporale con l'indicativo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il contrasto con la reggente e tamen indicano il valore concessivo."
+      },
+      "perche": "Se il congiuntivo è al presente o al perfetto, il cum non può essere narrativo (il narrativo è solo al passato): è causale o concessivo."
+    },
+    {
+      "testo": "<b>Schema.</b> Per scegliere il modo basta riconoscere il valore: <b>indicativo</b> per il cum temporale puro (e per <i>cum primum</i>, «appena»); <b>congiuntivo</b> per il cum narrativo, causale e concessivo. La tabella riassume modo e traduzione. Un trucco: se nella reggente c'è <i>tamen</i> è concessivo; se il tempo è presente è causale o concessivo; se il verbo è al passato e racconta la scena è narrativo.",
+      "spiegazioni_alternative": [
+        "Temporale: indicativo. Narrativo, causale, concessivo: congiuntivo.",
+        "Presente congiuntivo: mai narrativo."
+      ],
+      "esempio_svolto": [
+        "Scegliere il modo",
+        "Cum primum: indicativo, «appena».",
+        "Cum + imperfetto in racconto: narrativo.",
+        "Cum + presente congiuntivo: causale."
+      ],
+      "prova": {
+        "domanda": "Quale tipo di cum richiede sempre l'indicativo?",
+        "opzioni": [
+          "Il cum temporale",
+          "Il cum narrativo",
+          "Il cum concessivo",
+          "Il cum causale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo il cum temporale puro (e cum primum) ha l'indicativo."
+      },
+      "perche": "Nel latino scritto, il cum con l'indicativo e il cum con il congiuntivo non sono intercambiabili: il modo comunica come l'autore presenta il fatto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Analisi di una frase.</b> Guarda l'analisi a passi di una frase con un cum narrativo. Metodo: 1) cerca <i>cum</i>; 2) guarda il modo del verbo; 3) cerca <i>tamen</i> o <i>nunc</i>; 4) chiediti se la frase risponde a «quando?», «perché?», «benché?». Dopo cum narrativo il tempo segue la reggente: reggente al perfetto o al presente storico, imperfetto o piuccheperfetto congiuntivo.",
+      "spiegazioni_alternative": [
+        "Cum narrativo: reggente storica → imperfetto o piuccheperfetto.",
+        "Metodo: cum, modo, tamen, senso."
+      ],
+      "esempio_svolto": [
+        "Leggere un periodo con cum",
+        "Cum + appropinquarent: narrativo, contemporaneo.",
+        "Reggente: reduxit, perfetto.",
+        "«Quando i nemici si avvicinarono...»"
+      ],
+      "prova": {
+        "domanda": "«Cum hostes appropinquarent»: che tempo e valore ha appropinquarent?",
+        "opzioni": [
+          "Imperfetto congiuntivo, cum narrativo contemporaneo",
+          "Imperfetto indicativo, cum temporale",
+          "Piuccheperfetto congiuntivo, cum anteriore",
+          "Perfetto congiuntivo, cum causale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-arent è il segno dell'imperfetto congiuntivo; il fatto è contemporaneo a reduxit."
+      },
+      "perche": "Il cum narrativo spesso si traduce con un gerundio o un participio: «avvicinandosi i nemici», «conosciuto il fatto».",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Cum Caesar fortis sit, omnes eum laudant»: cum è:",
+      "opzioni": [
+        "temporale con indicativo: «quando»",
+        "causale: «poiché»",
+        "concessivo: «benché»",
+        "narrativo: «quando era»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "causale: «poiché»",
+      "spiegazione": "Il congiuntivo presente esclude il cum narrativo; il senso è la causa: «poiché è forte»."
+    },
+    {
+      "domanda": "«Cum primum» + indicativo significa:",
+      "opzioni": [
+        "ogni volta che",
+        "poiché",
+        "appena",
+        "benché"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "appena",
+      "spiegazione": "Cum primum introduce un fatto immediatamente precedente: «appena»."
+    },
+    {
+      "domanda": "Quale frase ha un cum concessivo?",
+      "opzioni": [
+        "Cum pauci essent, tamen vicerunt.",
+        "Cum Romam venit, amicum vidit.",
+        "Cum primum venit, laetus fuit.",
+        "Cum amicis ambulat."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cum pauci essent, tamen vicerunt.",
+      "spiegazione": "Congiuntivo e tamen indicano il valore concessivo; le altre sono temporale, preposizione, «appena»."
+    },
+    {
+      "domanda": "Quale coppia di tempi del cum narrativo è corretta?",
+      "opzioni": [
+        "presente = contemporaneo; perfetto = anteriore",
+        "imperfetto = contemporaneo; piuccheperfetto = anteriore",
+        "perfetto = contemporaneo; imperfetto = anteriore",
+        "imperfetto = anteriore; piuccheperfetto = contemporaneo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "imperfetto = contemporaneo; piuccheperfetto = anteriore",
+      "spiegazione": "Il narrativo usa solo imperfetto (contemporaneo) e piuccheperfetto (anteriore)."
+    },
+    {
+      "domanda": "In «Caesari cum id nuntiatum esset» il verbo è:",
+      "opzioni": [
+        "un futuro anteriore passivo",
+        "un perfetto indicativo passivo",
+        "un piuccheperfetto congiuntivo passivo",
+        "un imperfetto congiuntivo passivo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un piuccheperfetto congiuntivo passivo",
+      "spiegazione": "Nuntiatum esset: participio + esset, piuccheperfetto congiuntivo passivo: il fatto è anteriore a maturat."
+    },
+    {
+      "domanda": "Come si traduce «Cum Romam venissem, amicum vidi»?",
+      "opzioni": [
+        "Benché andassi a Roma, vidi l'amico",
+        "Poiché vengo a Roma, vedo l'amico",
+        "Quando verrò a Roma, vedrò l'amico",
+        "Quando fui giunto a Roma, vidi l'amico"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Quando fui giunto a Roma, vidi l'amico",
+      "spiegazione": "Piuccheperfetto congiuntivo dopo un perfetto: cum narrativo di anteriorità."
+    },
+    {
+      "domanda": "Quanti di questi cum hanno il verbo al congiuntivo? cum venisset, cum venit, cum veniret, cum veniet",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Venisset e veniret sono congiuntivi.",
+      "spiegazione": "Cum venisset (piuccheperfetto) e cum veniret (imperfetto) hanno il congiuntivo; venit e veniet sono indicativi."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l07-a",
+      "type": "completa",
+      "lez": "z3l07",
+      "liv": "base",
+      "titolo": "Traduci i cum",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Cum Romam venio, amicum video.</i> «{{r:Quando|Ogni volta che}} arrivo a Roma, {{r:vedo}} l'amico.»",
+        "<i>Cum Caesar fortis sit, omnes eum laudant.</i> «{{r:Poiché|Dal momento che|Dato che}} Cesare è forte, tutti lo {{r:lodano}}.»",
+        "<i>Cum pauci essent, tamen vicerunt.</i> «{{r:Benché|Sebbene|Per quanto}} fossero pochi, {{r:tuttavia|comunque|nondimeno}} vinsero.»",
+        "Il cum temporale puro regge {{s:*l'indicativo|il congiuntivo|l'infinito}}.",
+        "Cum narrativo, fatto anteriore: {{s:imperfetto narrativo|*piuccheperfetto|perfetto}} congiuntivo."
+      ],
+      "hint": [
+        "Cum + indicativo: «quando».",
+        "Il congiuntivo presente esclude il narrativo.",
+        "Tamen segnala la concessione."
+      ],
+      "svolto": [
+        "Cum + indicativo: temporale.",
+        "Congiuntivo presente: causale.",
+        "Tamen: concessivo.",
+        "Temporale puro: indicativo.",
+        "Anteriorità: piuccheperfetto."
+      ]
+    },
+    {
+      "id": "esla3-z3l07-b",
+      "type": "problema",
+      "lez": "z3l07",
+      "liv": "medio",
+      "titolo": "Un cum narrativo",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Cum Caesar Genavam pervenisset, pontem rescidit.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Pervenisset» è:",
+          "o": [
+            "piuccheperfetto indicativo di pervenio, 3ª singolare",
+            "imperfetto congiuntivo di pervenio, 3ª singolare",
+            "perfetto congiuntivo di pervenio, 3ª singolare",
+            "piuccheperfetto congiuntivo di pervenio, 3ª singolare"
+          ],
+          "a": 3,
+          "svolto": [
+            "Pervenisse + t: segno -isse-."
+          ],
+          "hint": [
+            "Cerca il segno -isse-."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il cum è:",
+          "o": [
+            "concessivo",
+            "temporale puro con indicativo",
+            "causale, con fatto contemporaneo",
+            "narrativo, con fatto anteriore"
+          ],
+          "a": 3,
+          "svolto": [
+            "Racconto al passato, piuccheperfetto congiuntivo: cum narrativo di anteriorità."
+          ],
+          "hint": [
+            "Reggente al perfetto, subordinata al piuccheperfetto."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Quando Cesare arriverà a Ginevra, taglierà il ponte",
+            "Poiché Cesare giunge a Ginevra, taglia il ponte",
+            "Quando Cesare fu giunto a Ginevra, tagliò il ponte",
+            "Benché Cesare fosse giunto a Ginevra, tagliò il ponte"
+          ],
+          "a": 2,
+          "svolto": [
+            "Piuccheperfetto congiuntivo dopo un perfetto: «quando fu giunto»."
+          ],
+          "hint": [
+            "Il fatto è anteriore."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l07-c",
+      "type": "problema",
+      "lez": "z3l07",
+      "liv": "verifica",
+      "titolo": "Un cum concessivo",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Cum pauci essent, tamen fortiter pugnaverunt.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Essent» è:",
+          "o": [
+            "imperfetto indicativo di sum, 3ª plurale",
+            "perfetto congiuntivo di sum, 3ª plurale",
+            "presente congiuntivo di sum, 3ª plurale",
+            "imperfetto congiuntivo di sum, 3ª plurale"
+          ],
+          "a": 3,
+          "svolto": [
+            "Esse + nt dà essent."
+          ],
+          "hint": [
+            "Imperfetto: infinito + nt."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il cum è:",
+          "o": [
+            "temporale con l'indicativo",
+            "causale",
+            "narrativo",
+            "concessivo"
+          ],
+          "a": 3,
+          "svolto": [
+            "Il contrasto con la reggente e tamen segnalano la concessione."
+          ],
+          "hint": [
+            "Che cosa indica tamen?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Se erano pochi, combatterono con coraggio",
+            "Poiché erano pochi, combatterono con coraggio",
+            "Benché fossero pochi, combatterono con coraggio",
+            "Quando erano pochi, combatterono con coraggio"
+          ],
+          "a": 2,
+          "svolto": [
+            "Cum concessivo + tamen: «benché ... tuttavia»."
+          ],
+          "hint": [
+            "Contrasto tra pochi e coraggio."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l07-ap",
+      "type": "aperta",
+      "lez": "z3l07",
+      "liv": "medio",
+      "titolo": "Cum con indicativo e con congiuntivo",
+      "q": "Che differenza c'è fra cum + indicativo e cum + congiuntivo? Fai almeno un esempio latino con la traduzione.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "Cum + indicativo è un cum temporale: dice quando accade un fatto, o ogni volta che si ripete, come in <i>Cum Romam venio, amicum video</i>, «quando arrivo a Roma, vedo l'amico». Cum + congiuntivo non indica solo il tempo: può essere narrativo (imperfetto o piuccheperfetto, nel racconto al passato), causale («poiché») o concessivo («benché»). Per esempio <i>Cum pauci essent, tamen vicerunt</i>: «benché fossero pochi, vinsero». Per scegliere si guarda il modo del verbo e il senso della frase.",
+      "concetti": [
+        {
+          "k": "ind",
+          "nome": "Cum + indicativo: temporale («quando», «ogni volta che»)",
+          "sin": [
+            "indicativo",
+            "temporale",
+            "quando"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "con",
+          "nome": "Cum + congiuntivo: narrativo, causale, concessivo",
+          "sin": [
+            "congiuntivo",
+            "narrativo",
+            "causale",
+            "concessivo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "tra",
+          "nome": "Traduzioni: quando, poiché, benché",
+          "sin": [
+            "quando",
+            "poiché",
+            "benché",
+            "sebbene",
+            "dal momento che"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ctx",
+          "nome": "Il senso decide",
+          "sin": [
+            "senso",
+            "contesto",
+            "tamen"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "ex",
+          "nome": "Esempio latino con traduzione",
+          "sin": [
+            "cum romam",
+            "cum pauci",
+            "amicum",
+            "vincere",
+            "vinsero",
+            "fossero pochi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini: narrativo, causale, concessivo, cum",
+          "sin": [
+            "narrativo",
+            "causale",
+            "concessivo",
+            "cum",
+            "congiuntivo",
+            "imperfetto",
+            "piuccheperfetto"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Che modo ha il cum temporale?",
+        "Quali valori ha il cum con il congiuntivo?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: modo e valori di cum",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: temporale, narrativo, causale, concessivo",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio latino con traduzione",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

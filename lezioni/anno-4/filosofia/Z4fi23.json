@@ -1,0 +1,466 @@
+{
+  "id": "Z4fi23",
+  "titolo": "Diritti e leggi: Montesquieu, Beccaria, Wollstonecraft",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Perché una pena sia giusta, basta che sia dura? Cesare Beccaria, a ventisei anni, sostiene il contrario: deve essere certa, rapida e proporzionata. Il suo libro del 1764 fa il giro d'Europa e cambia le leggi. Come la ragione entra nel diritto?",
+    "goals": [
+      "Spiegare la separazione dei poteri (1748)",
+      "Spiegare Beccaria: contro tortura e pena di morte (1764)",
+      "Spiegare la Rivendicazione dei diritti della donna (1792) e il ruolo dell'istruzione",
+      "Collegare queste idee alle rivoluzioni americana e francese"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Montesquieu</b> (1689-1755) pubblica nel 1748 <i>Lo spirito delle leggi</i>. Una tesi: chiunque ha potere tende ad abusarne, finché non trova un limite. Per questo propone la <b>separazione dei poteri</b>: <b>legislativo</b> (fa le leggi), <b>esecutivo</b> (le applica), <b>giudiziario</b> (giudica). Quando sono nelle stesse mani, la libertà è in pericolo. La formula famosa è che «il potere arresti il potere».",
+      "spiegazioni_alternative": [
+        "Tre poteri: legislativo (leggi), esecutivo (governo), giudiziario (tribunali). Separati, si controllano."
+      ],
+      "esempio_svolto": [
+        "Chi fa che cosa",
+        "Il Parlamento vota una legge sul furto.",
+        "Il governo la fa applicare con la polizia.",
+        "Un tribunale giudica se una persona ha rubato."
+      ],
+      "prova": {
+        "domanda": "Quale potere giudica se una legge è stata violata?",
+        "opzioni": [
+          "Il potere giudiziario",
+          "Il potere legislativo",
+          "Il potere esecutivo",
+          "Il potere costituente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I tribunali applicano la legge ai casi concreti."
+      },
+      "perche": "Locke aveva distinto legislativo ed esecutivo; Montesquieu aggiunge il potere giudiziario come terzo potere indipendente. Il modello influenza le costituzioni successive."
+    },
+    {
+      "testo": "<b>Cesare Beccaria</b> (1738-1794), milanese, scrive <i>Dei delitti e delle pene</i> (1764). Le sue idee: le pene devono essere stabilite <b>solo dalla legge</b>; la <b>tortura</b> non serve, perché un innocente può confessare e un colpevole resistere; la <b>pena di morte</b> non è necessaria né utile. Quello che frena davvero è la <b>certezza</b> della pena, non la sua durezza. Leggi la conclusione del libro (estratto con grafia modernizzata).",
+      "spiegazioni_alternative": [
+        "Pena giusta = prevista dalla legge, pubblica, pronta, necessaria, proporzionata.",
+        "Certezza > durezza: se sai che sarai punito, il reato conviene meno."
+      ],
+      "esempio_svolto": [
+        "Certezza o durezza?",
+        "Caso A: pena durissima, ma quasi nessuno viene scoperto.",
+        "Caso B: pena moderata, ma quasi tutti i colpevoli sono puniti.",
+        "Per Beccaria il caso B ha più effetto deterrente."
+      ],
+      "prova": {
+        "domanda": "Che cosa afferma Beccaria sulla pena di morte?",
+        "opzioni": [
+          "È l'unico deterrente efficace",
+          "È un diritto naturale dello Stato",
+          "Non è né necessaria né utile",
+          "Va applicata solo ai ricchi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Per Beccaria la certezza della pena frena più della sua durezza; la pena di morte non è utile."
+      },
+      "perche": "Beccaria sposta il centro dalla vendetta alla prevenzione: la pena serve a evitare nuovi reati, non a far soffrire. Il suo argomento chiave è la proporzione tra pena e reato.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le idee di Beccaria hanno effetti concreti. Nel <b>1786</b> il granduca di Toscana Pietro Leopoldo abolisce la pena di morte e la tortura: è fra i primi Stati a farlo. Intanto le rivoluzioni cambiano il rapporto fra cittadini e Stato: nel 1776 la Dichiarazione d'indipendenza americana, nel 1789 la Dichiarazione dei diritti dell'uomo e del cittadino. Usa la linea del tempo per collegare teorie e fatti.",
+      "spiegazioni_alternative": [
+        "1748 Montesquieu → 1764 Beccaria → 1776 America → 1786 Toscana → 1789 Francia → 1792 Wollstonecraft."
+      ],
+      "esempio_svolto": [
+        "In che ordine?",
+        "Prima la teoria: Montesquieu (1748), Beccaria (1764).",
+        "Poi la pratica: Toscana (1786), Francia (1789).",
+        "Dal libro di Beccaria alla Dichiarazione francese passano 25 anni (1789 - 1764)."
+      ],
+      "prova": {
+        "domanda": "Quale Stato abolisce per primo la pena di morte, dopo Beccaria?",
+        "opzioni": [
+          "La Francia rivoluzionaria, nel 1789",
+          "La Gran Bretagna, nel 1800",
+          "Gli Stati Uniti, nel 1776",
+          "Il Granducato di Toscana, nel 1786"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Pietro Leopoldo la abolisce nel 1786, con una riforma del codice penale."
+      },
+      "perche": "Le idee illuministe diventano leggi, ma con tempi lenti e con limiti: la Dichiarazione del 1789 parla di «uomo e cittadino», e le donne ne restano escluse.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Mary Wollstonecraft</b> (1759-1797) scrive nel 1792 la <i>Rivendicazione dei diritti della donna</i>. La tesi: le donne appaiono meno razionali perché sono educate a piacere e non a pensare, non perché siano meno capaci. Chiede istruzione uguale, in scuole nazionali frequentate da ragazzi e ragazze insieme. Critica anche Rousseau, che nell'<i>Emilio</i> prevede per Sofia un'educazione diversa da quella di Emilio. Per lei i diritti dipendono dalla ragione, che appartiene a tutti.",
+      "approfondimento": "Nel 1791 Olympe de Gouges aveva già scritto una «Dichiarazione dei diritti della donna e della cittadina». Fu ghigliottinata nel 1793. Le due autrici sono fra le fondatrici del pensiero femminista.",
+      "spiegazioni_alternative": [
+        "Wollstonecraft: le donne non sono meno razionali, sono meno istruite. Soluzione: istruzione uguale."
+      ],
+      "esempio_svolto": [
+        "Che differenza fa l'educazione?",
+        "Due ragazzi hanno la stessa intelligenza.",
+        "Uno studia matematica, l'altra solo buone maniere.",
+        "Dopo dieci anni il primo sa ragionare meglio: per Wollstonecraft è colpa dell'educazione, non della natura."
+      ],
+      "prova": {
+        "domanda": "Che cosa sostiene Wollstonecraft sulle donne?",
+        "opzioni": [
+          "Sono per natura meno capaci degli uomini",
+          "Sembrano meno razionali per l'educazione che ricevono",
+          "Devono essere educate solo alla vita domestica",
+          "Non hanno bisogno dell'istruzione per essere felici"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Per lei la differenza dipende dall'istruzione."
+      },
+      "perche": "L'argomento è tutto illuminista: la ragione è universale, quindi i diritti devono esserlo. Wollstonecraft applica ai diritti di genere ciò che altri dicevano dei diritti degli uomini."
+    },
+    {
+      "testo": "Un riepilogo per autore. <b>Montesquieu</b>: dividere i poteri per limitare gli abusi. <b>Beccaria</b>: pene certe, rapide, proporzionate; niente tortura né pena di morte. <b>Wollstonecraft</b>: istruzione uguale per fondare diritti uguali. Tre idee diverse, un solo metodo: usare la ragione per criticare le leggi esistenti. Attenzione ai fraintendimenti: Montesquieu non inventa la sovranità popolare (è tema di Rousseau) e l'Enciclopedia non fu scritta da Voltaire.",
+      "spiegazioni_alternative": [
+        "Montesquieu = poteri. Beccaria = pene. Wollstonecraft = istruzione e diritti delle donne."
+      ],
+      "esempio_svolto": [
+        "Chi direbbe che cosa?",
+        "«Una pena deve essere certa e proporzionata»: Beccaria.",
+        "«Il potere deve fermare il potere»: Montesquieu.",
+        "«Le donne devono ricevere la stessa istruzione»: Wollstonecraft."
+      ],
+      "prova": {
+        "domanda": "Chi sostiene che il potere va diviso per evitare abusi?",
+        "opzioni": [
+          "Beccaria",
+          "Wollstonecraft",
+          "Voltaire",
+          "Montesquieu"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È la teoria della separazione dei poteri."
+      },
+      "perche": "Un autore si riconosce dal problema che affronta. Montesquieu: l'abuso di potere. Beccaria: la crudeltà delle pene. Wollstonecraft: l'esclusione delle donne dall'istruzione."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quali sono i tre poteri di Montesquieu?",
+      "opzioni": [
+        "Religioso, civile, militare",
+        "Legislativo, esecutivo, giudiziario",
+        "Nobiliare, popolare, regio",
+        "Federale, regionale, locale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Legislativo, esecutivo, giudiziario",
+      "spiegazione": "Sono i tre poteri dello Stato moderno."
+    },
+    {
+      "domanda": "Quale frase riassume la tesi centrale di Beccaria?",
+      "opzioni": [
+        "La pena dev'essere certa, rapida e proporzionata",
+        "La pena è giusta quando fa paura a tutti",
+        "Il sovrano decide caso per caso la pena",
+        "La tortura è utile per ottenere la verità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La pena dev'essere certa, rapida e proporzionata",
+      "spiegazione": "Per Beccaria conta la certezza, non la crudeltà."
+    },
+    {
+      "domanda": "Perché Beccaria è contrario alla tortura?",
+      "opzioni": [
+        "Perché costa troppo allo Stato",
+        "Perché è vietata dalla Bibbia",
+        "Può far confessare un innocente",
+        "Perché i giudici non la sanno applicare"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Può far confessare un innocente",
+      "spiegazione": "La tortura non distingue innocenti e colpevoli."
+    },
+    {
+      "domanda": "Dalla pubblicazione di Dei delitti e delle pene (1764) all'abolizione della pena di morte in Toscana (1786) passano…",
+      "risposta_numerica": 22,
+      "tolleranza": 0,
+      "suggerimento": "1786 meno 1764.",
+      "spiegazione": "1786 - 1764 = 22 anni."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "Montesquieu scrisse Lo spirito delle leggi nel 1748",
+        "Beccaria era milanese",
+        "Voltaire diresse l'Enciclopedia",
+        "Wollstonecraft scrisse nel 1792"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Voltaire diresse l'Enciclopedia",
+      "spiegazione": "L'Enciclopedia fu diretta da Diderot e d'Alembert."
+    },
+    {
+      "domanda": "Una legge permette a un solo organo di scrivere, applicare e giudicare le leggi. Che cosa direbbe Montesquieu?",
+      "opzioni": [
+        "Che la libertà è in pericolo",
+        "Che il sistema è molto efficiente",
+        "Che è la scelta ideale",
+        "Che non ci sono rischi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Che la libertà è in pericolo",
+      "spiegazione": "Per lui l'unione dei poteri porta all'abuso."
+    },
+    {
+      "domanda": "Perché Wollstonecraft critica Rousseau?",
+      "opzioni": [
+        "Perché nega che esistano diritti naturali",
+        "Perché difende il sovrano assoluto",
+        "Perché rifiuta ogni forma di istruzione",
+        "Perché prevede per Sofia un'educazione diversa"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché prevede per Sofia un'educazione diversa",
+      "spiegazione": "Per Wollstonecraft l'educazione diversa produce la presunta inferiorità."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi23-a",
+      "type": "completa",
+      "lez": "Z4fi23",
+      "liv": "base",
+      "titolo": "I tre poteri di Montesquieu",
+      "q": "Completa la separazione dei poteri.",
+      "righe": [
+        "Il potere {{s:*legislativo|esecutivo|giudiziario}} fa le leggi.",
+        "Il potere {{s:legislativo|*esecutivo|giudiziario}} le applica e governa.",
+        "Il potere {{s:legislativo|esecutivo|*giudiziario}} giudica le controversie.",
+        "Montesquieu scrive <i>Lo spirito delle {{t:leggi}}</i> nel 1748.",
+        "Separare i poteri serve a evitare l’{{t:abuso|dispotismo}}."
+      ],
+      "hint": [
+        "Pensa a parlamento, governo, magistrati."
+      ],
+      "svolto": [
+        "Legislativo: leggi. Esecutivo: governo. Giudiziario: giudici."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi23-b",
+      "type": "problema",
+      "lez": "Z4fi23",
+      "liv": "base",
+      "titolo": "Autore e idea",
+      "q": "Collega ogni autore alla sua idea principale.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Voltaire:",
+          "o": [
+            "la tolleranza religiosa",
+            "la sovranità popolare",
+            "la pena proporzionata"
+          ],
+          "a": 0,
+          "hint": [
+            "Caso Calas."
+          ],
+          "svolto": [
+            "Voltaire: tolleranza."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Beccaria:",
+          "o": [
+            "la separazione dei poteri e il governo misto",
+            "l’istruzione delle donne e dei poveri",
+            "pene certe, proporzionate e senza tortura"
+          ],
+          "a": 2,
+          "hint": [
+            "Dei delitti e delle pene."
+          ],
+          "svolto": [
+            "Beccaria: pene proporzionate e contro tortura e pena di morte."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Mary Wollstonecraft:",
+          "o": [
+            "il diritto delle donne all’istruzione",
+            "la libertà assoluta del sovrano",
+            "la monarchia di diritto divino"
+          ],
+          "a": 0,
+          "hint": [
+            "Rivendicazione dei diritti della donna (1792)."
+          ],
+          "svolto": [
+            "Wollstonecraft: istruzione e diritti delle donne."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Montesquieu:",
+          "o": [
+            "la divisione dei poteri",
+            "il contratto sociale",
+            "la volontà generale"
+          ],
+          "a": 0,
+          "hint": [
+            "Lo spirito delle leggi."
+          ],
+          "svolto": [
+            "Montesquieu: divisione dei poteri."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi23-c",
+      "type": "problema",
+      "lez": "Z4fi23",
+      "liv": "medio",
+      "titolo": "Date dell’Illuminismo",
+      "q": "Usa le date: <i>Lo spirito delle leggi</i> 1748, <i>Dei delitti e delle pene</i> 1764, Rivoluzione francese 1789.",
+      "parti": [
+        {
+          "q": "Quanti anni passano da Lo spirito delle leggi alla Rivoluzione francese?",
+          "sol": {
+            "v": 41,
+            "tol": 0
+          },
+          "hint": [
+            "1789 - 1748."
+          ],
+          "svolto": [
+            "1789 - 1748 = 41 anni."
+          ]
+        },
+        {
+          "q": "Quanti anni passano da Lo spirito delle leggi a Dei delitti e delle pene?",
+          "sol": {
+            "v": 16,
+            "tol": 0
+          },
+          "hint": [
+            "1764 - 1748."
+          ],
+          "svolto": [
+            "1764 - 1748 = 16 anni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi23-ap",
+      "type": "aperta",
+      "lez": "Z4fi23",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "Beccaria e la pena di morte",
+      "q": "Perché Beccaria è contro la pena di morte?",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa deve garantire la pena?",
+        "Che cosa pensa del diritto dello Stato?",
+        "Che cosa dice della tortura?"
+      ],
+      "modello": "Beccaria sostiene che la pena deve essere certa e proporzionata al delitto, più che crudele. La pena di morte non è un diritto dello Stato: nel contratto sociale nessuno cede il diritto alla propria vita. Inoltre non è efficace, perché un lungo lavoro forzato spaventa più di una morte rapida. Beccaria condanna anche la tortura, che punisce prima della sentenza e mette sullo stesso piano innocenti e colpevoli.",
+      "concetti": [
+        {
+          "k": "cer",
+          "nome": "Certezza e proporzione della pena",
+          "sin": [
+            "certa",
+            "certezza",
+            "proporzionat",
+            "proporzione"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dir",
+          "nome": "Lo Stato non ha il diritto di uccidere",
+          "sin": [
+            "diritto",
+            "contratto sociale",
+            "nessuno cede",
+            "cede"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "tor",
+          "nome": "Condanna la tortura",
+          "sin": [
+            "tortura"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "eff",
+          "nome": "Non è efficace",
+          "sin": [
+            "efficace",
+            "spaventa",
+            "lavoro forzato",
+            "deterrente"
+          ],
+          "peso": 2
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene Beccaria",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Contrario alla pena di morte e alla tortura."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego diritto, efficacia e proporzione"
+          ],
+          "desc": "Valuta tu."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Contratto sociale, diritto."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

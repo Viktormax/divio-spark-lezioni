@@ -1,0 +1,273 @@
+{
+  "id": "Z5ib12",
+  "titolo": "La prima prova dell’Esame di Stato",
+  "anno": 5,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Sei ore, sette tracce, un solo foglio da riempire. La prima prova non si supera con l’ispirazione ma con un metodo: sapere che cosa ti chiedono, scegliere in fretta, distribuire il tempo. Da dove si comincia?",
+    "goals": [
+      "Descrivere struttura e durata della prima prova",
+      "Distinguere le tre tipologie A, B, C",
+      "Leggere gli indicatori della griglia di valutazione",
+      "Pianificare le sei ore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La prima prova dell’Esame di Stato dura al massimo <b>6 ore</b>. Il candidato sceglie <b>una</b> traccia fra <b>sette</b>: due di <b>tipologia A</b>, tre di <b>tipologia B</b>, due di <b>tipologia C</b>. Il punteggio massimo è <b>20 punti</b>. Le tre tipologie: <b>A</b> analisi e interpretazione di un testo letterario italiano; <b>B</b> analisi e produzione di un testo argomentativo; <b>C</b> riflessione critica di carattere espositivo-argomentativo su tematiche di attualità.",
+      "esempio_svolto": [
+        "Ricordare i numeri",
+        "6 ore al massimo.",
+        "7 tracce: 2 + 3 + 2.",
+        "1 sola traccia da svolgere.",
+        "20 punti."
+      ],
+      "prova": {
+        "domanda": "Quante tracce può svolgere il candidato?",
+        "opzioni": [
+          "Due",
+          "Tre",
+          "Una",
+          "Tutte e sette"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Ne sceglie una sola fra le sette proposte."
+      },
+      "perche": "Chi scrive una traccia di tipologia A non può cavarsela con un tema generico: la traccia contiene domande e vincoli da rispettare. In tipologia B e C si lavora su un argomento e su una tesi propria.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Come scegliere la traccia.</b> Dedica a questa fase circa mezz’ora. Fai tre domande per ogni traccia. 1) Conosco l’autore o l’argomento abbastanza da dire cose precise? 2) Capisco che cosa mi chiedono di fare? 3) So già quale sarà la mia tesi o il mio filo conduttore? La traccia giusta è quella in cui rispondi «sì» al maggior numero di domande, non la più «bella».",
+      "esempio_svolto": [
+        "Test rapido",
+        "Autore o argomento: lo conosco?",
+        "Richiesta: l’ho capita?",
+        "Tesi: ho già un’idea?"
+      ],
+      "prova": {
+        "domanda": "Quale criterio è più utile per scegliere la traccia?",
+        "opzioni": [
+          "Quante cose precise so dire su quell’argomento",
+          "Quanto è breve la traccia",
+          "Quale è stata scelta da più studenti",
+          "Quale ha meno domande"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Conta la padronanza di contenuti e la comprensione della consegna."
+      },
+      "perche": "Errore comune: scegliere una traccia perché il tema «sembra facile». Una traccia sembra facile quando non ci hai ancora pensato. Fai una scaletta di prova di cinque righe: se non la riempi, cambia traccia.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>griglia di valutazione</b> ha 100 punti, poi divisi per cinque per ottenere il voto in ventesimi. Sono <b>60 punti</b> di indicatori generali (uguali per tutti): ideazione, pianificazione e organizzazione; coesione e coerenza; ricchezza e padronanza lessicale; correttezza grammaticale e punteggiatura; ampiezza e precisione delle conoscenze; giudizi critici e valutazioni personali. Altri <b>40 punti</b> riguardano gli indicatori specifici della tipologia scelta.",
+      "esempio_svolto": [
+        "I numeri della griglia",
+        "60 punti generali.",
+        "40 punti specifici.",
+        "100 diviso 5 = 20."
+      ],
+      "prova": {
+        "domanda": "Come si passa dai 100 punti della griglia al voto in ventesimi?",
+        "opzioni": [
+          "Si moltiplicano per cinque",
+          "Si dividono per due",
+          "Si sommano 20",
+          "Si dividono per cinque"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "100 diviso 5 fa 20."
+      },
+      "perche": "Dentro i 60 punti generali c’è moltissimo del tuo lavoro di revisione: ortografia, punteggiatura, coesione. Significa che la qualità della forma conta quanto quella del contenuto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Le sei ore.</b> Un piano possibile: lettura e scelta, 30 minuti; scaletta, 30; stesura, 3 ore e mezza (210 minuti); revisione, 1 ora; margine, 30 minuti. La somma è di 360 minuti. Abbina ogni fase alla sua durata. Tieni l’orologio sul banco: è lo strumento più utile.",
+      "esempio_svolto": [
+        "Il piano",
+        "30’ scelta.",
+        "30’ scaletta.",
+        "210’ stesura.",
+        "60’ revisione.",
+        "30’ margine."
+      ],
+      "prova": {
+        "domanda": "Quanto tempo resta per la revisione nel piano proposto?",
+        "opzioni": [
+          "15 minuti",
+          "60 minuti",
+          "180 minuti",
+          "5 minuti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono 60 minuti su 360."
+      },
+      "perche": "La revisione è l’ora più redditizia. Cercare gli errori si fa meglio dopo un po’ di distanza: leggi ad alta voce, a bassa voce, e segna ciò che ti suona male.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Collegamenti.</b> Le tracce attingono a tutte le discipline: letteratura (A), saggi di storia, filosofia, scienza, società (B), temi di cittadinanza, ambiente, tecnologia (C). Educazione civica: cittadinanza attiva e informazione. Per prepararti: leggi ogni giorno un articolo di quotidiano, segna una tesi e un argomento, riscrivili in due righe.",
+      "esempio_svolto": [
+        "Allenarsi",
+        "Ogni giorno: un articolo.",
+        "Ogni settimana: una scaletta.",
+        "Ogni due settimane: un elaborato."
+      ],
+      "prova": {
+        "domanda": "Qual è un buon allenamento regolare?",
+        "opzioni": [
+          "Studiare a memoria dieci tracce già svolte in classe",
+          "Leggere un articolo al giorno e sintetizzarne la tesi",
+          "Scrivere tutto soltanto la notte prima della prova",
+          "Evitare di rileggere gli elaborati già corretti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La lettura attiva e la sintesi allenano comprensione e argomentazione."
+      },
+      "perche": "L’allenamento più efficace è breve e regolare: dieci minuti al giorno di lettura attiva, una scaletta a settimana, un elaborato completo ogni due settimane."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto dura al massimo la prima prova?",
+      "opzioni": [
+        "4 ore",
+        "8 ore",
+        "3 ore",
+        "6 ore"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "6 ore",
+      "spiegazione": "La durata massima è di sei ore."
+    },
+    {
+      "domanda": "Quante tracce di tipologia B sono proposte?",
+      "opzioni": [
+        "Tre",
+        "Due",
+        "Quattro",
+        "Una"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Tre",
+      "spiegazione": "Le tracce sono 2 di A, 3 di B, 2 di C."
+    },
+    {
+      "domanda": "Che cosa richiede la tipologia A?",
+      "opzioni": [
+        "Un saggio storico con documenti e fonti",
+        "Un articolo di cronaca su un fatto recente",
+        "Analisi e interpretazione di un testo letterario",
+        "Una relazione scientifica con dati e grafici"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Analisi e interpretazione di un testo letterario",
+      "spiegazione": "La A riguarda un testo letterario italiano."
+    },
+    {
+      "domanda": "Quale non è un indicatore generale?",
+      "opzioni": [
+        "Ricchezza e padronanza lessicale",
+        "Coesione e coerenza del testo",
+        "Correttezza della metrica",
+        "Ideazione e pianificazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Correttezza della metrica",
+      "spiegazione": "La metrica è un aspetto della tipologia A, non un indicatore generale."
+    },
+    {
+      "domanda": "Quanti punti valgono gli indicatori specifici?",
+      "opzioni": [
+        "40 su 100",
+        "60 su 100",
+        "20 su 100",
+        "10 su 100"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "40 su 100",
+      "spiegazione": "I generali valgono 60, gli specifici 40."
+    },
+    {
+      "domanda": "Perché è importante la revisione?",
+      "opzioni": [
+        "Perché la revisione dà diritto a più righe",
+        "Perché permette di cambiare traccia all’ultimo",
+        "Perché la revisione è obbligatoria per regolamento",
+        "Perché ortografia e coerenza pesano sulla griglia"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché ortografia e coerenza pesano sulla griglia",
+      "spiegazione": "I 60 punti generali includono forma e coesione."
+    },
+    {
+      "domanda": "Quale strategia è più adatta alla scelta della traccia?",
+      "opzioni": [
+        "Scegliere la traccia a caso",
+        "Fare una mini-scaletta di prova",
+        "Scegliere la traccia più lunga",
+        "Copiare l’impostazione dal vicino"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Fare una mini-scaletta di prova",
+      "spiegazione": "Una scaletta di cinque righe dice subito se la traccia è praticabile."
+    },
+    {
+      "domanda": "Se hai 360 minuti e dedichi 30 alla scelta e 30 alla scaletta, quanti minuti restano per stesura, revisione e margine?",
+      "risposta_numerica": 300,
+      "tolleranza": 0,
+      "suggerimento": "Scrivi solo il numero.",
+      "spiegazione": "360 meno 30 meno 30 fa 300."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ib-12a",
+      "type": "completa",
+      "lez": "Z5ib12",
+      "liv": "base",
+      "titolo": "La prima prova in numeri",
+      "q": "Completa.",
+      "righe": [
+        "La durata massima è di {{n:6}} ore.",
+        "Le tracce sono {{n:7}}.",
+        "Si svolge {{n:1}} traccia.",
+        "La griglia ha {{n:100}} punti, divisi per {{n:5}}.",
+        "Gli indicatori generali valgono {{n:60}} punti."
+      ],
+      "mod": "z5itbsc"
+    },
+    {
+      "id": "esz5ib-12b",
+      "type": "ordina",
+      "lez": "Z5ib12",
+      "liv": "medio",
+      "titolo": "Le fasi della prova",
+      "q": "Ordina le fasi.",
+      "items": [
+        "Lettura e scelta della traccia",
+        "Scaletta",
+        "Stesura",
+        "Revisione",
+        "Controllo finale"
+      ],
+      "nota": "La revisione è una fase vera e propria.",
+      "mod": "z5itbsc"
+    },
+    {
+      "id": "esz5ib-12c",
+      "type": "completa",
+      "lez": "Z5ib12",
+      "liv": "verifica",
+      "titolo": "Il piano e il voto",
+      "q": "Completa: il piano è 30 + 30 + 210 + 60 + 30 minuti.",
+      "righe": [
+        "Il totale è {{n:360}} minuti.",
+        "Dopo scelta e scaletta restano {{n:300}} minuti.",
+        "Un punteggio di 70 su 100 vale {{n:14}} su 20.",
+        "La tipologia B parte da un {{s:*testo dato|tema libero|poesia}}.",
+        "La tipologia C chiede una riflessione su un tema di {{t:attualità}}."
+      ],
+      "mod": "z5itbsc"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "cl1",
+  "titolo": "La circonferenza e i suoi elementi",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La circonferenza è l'insieme dei punti a distanza fissa da un centro. Da qui discendono corde, archi, tangenti: il vocabolario che serve per i teoremi di questa parte.",
+    "goals": [
+      "Definire circonferenza e cerchio",
+      "Riconoscere corde, archi, diametri",
+      "Posizioni reciproche retta-circonferenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Circonferenza</b>: luogo dei punti a distanza r dal centro O. La <b>corda</b> unisce due suoi punti; il <b>diametro</b> è la corda più lunga (passa per il centro, d = 2r). Un <b>arco</b> è una parte di circonferenza; un <b>angolo al centro</b> ha il vertice in O.",
+      "spiegazioni_alternative": [
+        "La circonferenza è il bordo, il cerchio è l'interno. Tutti i punti stanno alla stessa distanza r dal centro. La corda collega due punti; il diametro è la corda più lunga, uguale a 2r. Un angolo al centro ha il vertice nel centro."
+      ],
+      "prova": {
+        "domanda": "La corda più lunga è…",
+        "opzioni": [
+          "il diametro",
+          "il raggio",
+          "l'arco",
+          "la tangente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Passa per il centro."
+      },
+      "perche": "Ogni arco corrisponde a un angolo al centro: sono la stessa informazione, in misura diversa.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Teoremi sulle corde</b>: il diametro perpendicolare a una corda la divide a metà; l'asse di una corda passa per il centro; corde uguali hanno distanze uguali dal centro (e viceversa).",
+      "spiegazioni_alternative": [
+        "Il diametro perpendicolare a una corda la taglia a metà. L'asse di una corda passa sempre per il centro. Corde uguali sono alla stessa distanza dal centro. Sono tutte conseguenze della simmetria del cerchio."
+      ],
+      "esempio_svolto": [
+        "Corda di lunghezza 8 in una circonferenza di raggio 5",
+        "La distanza dal centro è d: d² + 4² = 5², d = <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "Raggio 13 e corda 24: distanza dal centro?",
+        "opzioni": [
+          "5",
+          "12",
+          "1",
+          "18"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(13² − 12²)."
+      },
+      "perche": "Il triangolo formato da due raggi e la corda è isoscele: altezza e mediana coincidono."
+    },
+    {
+      "testo": "<b>Retta e circonferenza</b>: se la distanza d dal centro è minore del raggio la retta è <b>secante</b> (2 punti); se d = r è <b>tangente</b> (1 punto, perpendicolare al raggio nel punto di contatto); se d &gt; r è <b>esterna</b> (nessun punto).",
+      "spiegazioni_alternative": [
+        "Confronta la distanza d dal centro alla retta con il raggio r: d < r (secante, due punti), d = r (tangente, un punto: la tangente è perpendicolare al raggio), d > r (esterna)."
+      ],
+      "prova": {
+        "domanda": "Una retta tangente è…",
+        "opzioni": [
+          "perpendicolare al raggio nel punto di contatto",
+          "parallela al raggio",
+          "passa per il centro",
+          "ha due punti in comune"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Proprietà della tangente."
+      },
+      "perche": "Confrontare d con r dice tutto: è la stessa idea della disuguaglianza triangolare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Raggio 5, corda 6: distanza dal centro?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "√(25 − 9).",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "d = 3, r = 3: la retta è…",
+      "opzioni": [
+        "tangente",
+        "secante",
+        "esterna",
+        "impossibile"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tangente",
+      "spiegazione": "d = r."
+    },
+    {
+      "domanda": "Diametro 14: raggio?",
+      "risposta_numerica": 7,
+      "tolleranza": 0.01,
+      "suggerimento": "Metà.",
+      "spiegazione": "7."
+    },
+    {
+      "domanda": "Da un punto esterno si possono condurre quante tangenti?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Due, uguali tra loro.",
+      "spiegazione": "2."
+    }
+  ]
+}

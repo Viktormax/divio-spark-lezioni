@@ -1,0 +1,203 @@
+{
+  "id": "y3f2",
+  "titolo": "Propagazione delle incertezze e misure ripetute",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Ogni misura è un intervallo, non un numero esatto. Ma quando con più misure si calcola una grandezza nuova, come l'area di un rettangolo o l'accelerazione di gravità dal periodo di un pendolo, anche il risultato è un intervallo. Qui impari a calcolare quanto vale.",
+    "goals": [
+      "Distinguere errori casuali e sistematici e usare la media di misure ripetute",
+      "Calcolare incertezza assoluta, relativa e percentuale",
+      "Propagare l'incertezza in somme, differenze, prodotti, quozienti e potenze",
+      "Scrivere il risultato di una misura indiretta con le cifre corrette"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Misure ripetute</b>. Se ripeti la stessa misura n volte ottieni valori un po' diversi (<b>errori casuali</b>). Il valore migliore è la <b>media</b>; come incertezza si usa la <b>semidispersione</b> (valore max − valore min)/2. Esempio: 2,31 s, 2,28 s, 2,33 s, 2,30 s, 2,29 s: media 2,302 s, semidispersione (2,33 − 2,28)/2 = 0,025 s. Risultato: T = (2,30 ± 0,03) s. Gli <b>errori sistematici</b> (strumento starato, zero sbagliato) spostano tutte le misure nello stesso verso e <b>non si riducono con la media</b>.",
+      "spiegazioni_alternative": [
+        "Una misura va sempre scritta come (valore ± incertezza) unità, con l'incertezza con una sola cifra significativa (al massimo due)."
+      ],
+      "esempio_svolto": [
+        "Cinque misure: 2,31; 2,28; 2,33; 2,30; 2,29 s. Media, semidispersione e risultato.",
+        "Somma 11,51; media 11,51/5 = <b>2,302 s</b>.",
+        "Semidispersione (2,33 − 2,28)/2 = <b>0,025 s</b> ≈ 0,03 s.",
+        "Risultato (2,30 ± 0,03) s."
+      ],
+      "prova": {
+        "domanda": "Quale tipo di errore NON si riduce facendo la media di molte misure?",
+        "opzioni": [
+          "sistematico",
+          "casuale",
+          "di lettura",
+          "di sensibilità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il sistematico sposta tutte le misure nello stesso verso: la media lo conserva."
+      },
+      "perche": "Ripetere la misura riduce solo gli errori casuali. Un cronometro che anticipa sempre di 0,1 s darebbe dati precisi ma non accurati: precisione e accuratezza sono due cose diverse."
+    },
+    {
+      "testo": "<b>Errore assoluto, relativo, percentuale</b>. Per x ± Δx: <b>errore relativo ε = Δx/x</b> (numero puro), <b>percentuale = ε · 100</b>. Serve a confrontare la qualità di misure di grandezze diverse: 1 m ± 1 cm (1%) è meglio di 10 cm ± 5 mm (5%). Una misura con ε piccolo è precisa. Esempio: a = (12,5 ± 0,1) cm: ε = 0,1/12,5 = 0,8%.",
+      "esempio_svolto": [
+        "a = (12,5 ± 0,1) cm; b = (8,0 ± 0,1) cm. Errori relativi percentuali.",
+        "ε(a) = 0,1/12,5 = <b>0,80%</b>.",
+        "ε(b) = 0,1/8,0 = <b>1,25%</b>: b è misurato peggio di a, anche se l'errore assoluto è lo stesso."
+      ],
+      "prova": {
+        "domanda": "Quale misura è relativamente più precisa?",
+        "opzioni": [
+          "20 cm ± 1 cm",
+          "500 m ± 1 m",
+          "5,0 s ± 0,5 s",
+          "10 kg ± 1 kg"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ε = 1/500 = 0,2%, gli altri sono 5%, 10%, 10%."
+      },
+      "perche": "L'errore assoluto ha l'unità della grandezza; il relativo no. Per questo si può confrontare l'errore su una lunghezza con quello su un tempo."
+    },
+    {
+      "testo": "<b>Somme e differenze</b>: gli <b>errori assoluti si sommano</b>. a + b = (12,5 + 8,0) ± (0,1 + 0,1) = <b>(20,5 ± 0,2) cm</b>. Anche per la differenza si sommano: a − b = (4,5 ± 0,2) cm, con errore relativo 0,2/4,5 ≈ 4,4%, molto peggiore dei dati. È il motivo per cui sottrarre due grandezze quasi uguali amplifica l'errore relativo (cancellazione). Nella simulazione scegli \"somma\" e varia gli errori.",
+      "esempio_svolto": [
+        "Misuri 1,200 m ± 0,002 m e 1,185 m ± 0,002 m. Differenza e errore relativo.",
+        "1,200 − 1,185 = 0,015 m; incertezza 0,002 + 0,002 = 0,004 m.",
+        "(0,015 ± 0,004) m: errore relativo 0,004/0,015 ≈ <b>27%</b> (i dati avevano 0,2%)."
+      ],
+      "prova": {
+        "domanda": "(10,0 ± 0,2) cm + (4,0 ± 0,1) cm =",
+        "opzioni": [
+          "(14,0 ± 0,1) cm",
+          "(14,0 ± 0,2) cm",
+          "(14,0 ± 0,02) cm",
+          "(14,0 ± 0,3) cm"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Gli errori assoluti si sommano: 0,2 + 0,1 = 0,3."
+      },
+      "perche": "Si sommano anche nella differenza perché nel caso peggiore la prima misura è sbagliata per eccesso e la seconda per difetto: l'incertezza non può diminuire.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Prodotti e quozienti</b>: si sommano gli <b>errori relativi</b>. Area A = a·b con a = (12,5 ± 0,1) cm, b = (8,0 ± 0,1) cm: A = 100,0 cm²; ε = 0,8% + 1,25% = 2,05%; ΔA = 100,0 · 0,0205 ≈ 2,05 cm². Risultato: A = (100 ± 2) cm². Per le potenze l'errore relativo si moltiplica per l'esponente: x² ha ε = 2·ε(x); √x ha ε/2. Nel quoziente, per esempio v = s/t, si sommano ancora gli errori relativi.",
+      "approfondimento": "La somma lineare degli errori (caso peggiore) è prudente. In laboratorio più avanzato si usa la somma in quadratura, che dà incertezze minori; in 1° anno si usa il caso peggiore.",
+      "esempio_svolto": [
+        "v = s/t con s = (50,0 ± 0,1) m, t = (4,0 ± 0,1) s. Velocità con incertezza.",
+        "v = 12,5 m/s. ε(s) = 0,2%, ε(t) = 2,5%: totale 2,7%.",
+        "Δv = 12,5 · 0,027 = 0,34 m/s: v = <b>(12,5 ± 0,3) m/s</b>."
+      ],
+      "prova": {
+        "domanda": "Se il lato di un quadrato è misurato con errore relativo del 2%, l'area ha errore relativo circa…",
+        "opzioni": [
+          "4%",
+          "2%",
+          "1%",
+          "8%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A = l²: ε(A) = 2 · ε(l) = 4%."
+      },
+      "perche": "Nel prodotto cambia solo l'unità e ciò che si somma sono le percentuali: se un lato è sbagliato dell'1% e l'altro del 2%, l'area è sbagliata fino al 3% nel caso peggiore.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Esempio completo: g con il pendolo</b>. Si misura L = (0,800 ± 0,002) m e il tempo di 10 oscillazioni, 17,9 ± 0,1 s. Il periodo è T = 1,79 s con incertezza 0,1/10 = <b>0,01 s</b> (misurare 10 oscillazioni divide per 10 l'errore del cronometro). Da T = 2π√(L/g): g = 4π²L/T². Errore relativo: ε(L) = 0,002/0,800 = 0,25%; ε(T) = 0,01/1,79 = 0,56%, che entra due volte (T²): 1,12%. Totale 1,37%. g = 9,857 m/s²; Δg = 9,857 · 0,0137 = 0,135. Risultato: <b>g = (9,86 ± 0,14) m/s²</b>, compatibile con 9,81 m/s². L'intervallo è da 9,72 a 9,99 m/s².",
+      "spiegazioni_alternative": [
+        "Con 20 oscillazioni l'incertezza sul periodo scende a 0,005 s e quella su g quasi dimezza."
+      ],
+      "esempio_svolto": [
+        "Con L = 0,800 ± 0,002 m e T = 1,79 ± 0,01 s calcola g e la sua incertezza.",
+        "g = 4π²·0,800/1,79² = <b>9,857 m/s²</b>.",
+        "ε totale = 0,25% + 2·0,56% = 1,37% → Δg ≈ <b>0,14 m/s²</b>.",
+        "Il valore 9,81 cade dentro l'intervallo (9,72; 9,99): la misura è compatibile."
+      ],
+      "prova": {
+        "domanda": "Nell'esperimento del pendolo, quale grandezza contribuisce di più all'errore su g?",
+        "opzioni": [
+          "la lunghezza",
+          "la costante 4π²",
+          "il periodo (al quadrato)",
+          "nessuna: si compensano"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "0,56% · 2 = 1,12% contro 0,25%."
+      },
+      "perche": "L'incertezza dominante è quella sul periodo, non sulla lunghezza: sapere quale misura pesa di più dice dove conviene migliorare l'esperimento (qui: contare più oscillazioni)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Media delle misure 2,31; 2,28; 2,33; 2,30; 2,29 s (in s):",
+      "risposta_numerica": 2.302,
+      "tolleranza": 0.001,
+      "suggerimento": "Somma e dividi per 5.",
+      "spiegazione": "11,51/5 = 2,302."
+    },
+    {
+      "domanda": "Semidispersione (in s) delle stesse cinque misure:",
+      "risposta_numerica": 0.025,
+      "tolleranza": 0.001,
+      "suggerimento": "(max − min)/2.",
+      "spiegazione": "(2,33 − 2,28)/2 = 0,025."
+    },
+    {
+      "domanda": "a = (12,5 ± 0,1) cm. Errore relativo percentuale:",
+      "risposta_numerica": 0.8,
+      "tolleranza": 0.01,
+      "suggerimento": "Δa/a · 100.",
+      "spiegazione": "0,1/12,5 = 0,008 = 0,8%."
+    },
+    {
+      "domanda": "(12,5 ± 0,1) cm · (8,0 ± 0,1) cm: incertezza dell'area in cm² (valore arrotondato a 2,05):",
+      "risposta_numerica": 2.05,
+      "tolleranza": 0.05,
+      "suggerimento": "Somma gli errori relativi e moltiplica per l'area.",
+      "spiegazione": "ε = 0,8% + 1,25% = 2,05% di 100 cm² = 2,05 cm²."
+    },
+    {
+      "domanda": "Con L = 0,800 m e T = 1,79 s calcola g = 4π²L/T² in m/s²:",
+      "risposta_numerica": 9.86,
+      "tolleranza": 0.02,
+      "suggerimento": "Usa π = 3,14159.",
+      "spiegazione": "4·9,8696·0,800/3,2041 = 9,857."
+    },
+    {
+      "domanda": "Per il pendolo: errore relativo percentuale totale su g (L ± 0,002 m con L = 0,800 m; T ± 0,01 s con T = 1,79 s):",
+      "risposta_numerica": 1.37,
+      "tolleranza": 0.05,
+      "suggerimento": "ε(L) + 2·ε(T).",
+      "spiegazione": "0,25% + 2 · 0,559% = 1,37%."
+    },
+    {
+      "domanda": "Misure indirette: per un prodotto di due grandezze si sommano…",
+      "opzioni": [
+        "gli errori relativi",
+        "gli errori assoluti",
+        "le medie",
+        "i valori in quadratura sempre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "gli errori relativi",
+      "spiegazione": "Nel prodotto e nel quoziente gli errori relativi si sommano."
+    },
+    {
+      "domanda": "Quale misura è più accurata se il valore vero è 5,00 m?",
+      "opzioni": [
+        "(5,50 ± 0,01) m",
+        "(4,60 ± 0,02) m",
+        "(5,40 ± 0,01) m",
+        "(5,01 ± 0,05) m"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "(5,01 ± 0,05) m",
+      "spiegazione": "L'accuratezza riguarda la vicinanza al valore vero; le altre sono precise ma lontane."
+    },
+    {
+      "domanda": "1,200 m − 1,185 m: errore relativo percentuale della differenza se ciascuna misura ha incertezza 0,002 m (arrotonda all'intero):",
+      "risposta_numerica": 27,
+      "tolleranza": 1,
+      "suggerimento": "L'errore assoluto della differenza è 0,004 m.",
+      "spiegazione": "0,004/0,015 = 26,7%."
+    }
+  ]
+}

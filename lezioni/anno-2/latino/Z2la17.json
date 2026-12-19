@@ -1,0 +1,248 @@
+{
+  "id": "Z2la17",
+  "titolo": "Comparativi irregolari, paragone di uguaglianza e usi speciali",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Bene, meglio, ottimo: tre parole italiane che non si somigliano. Succede lo stesso in latino: bonus, melior, optimus. Sono pochi aggettivi, ma sono quelli che incontri più spesso.",
+    "goals": [
+      "Conoscere i comparativi e superlativi irregolari",
+      "Usare plus, plures, plurimi",
+      "Costruire il paragone di uguaglianza (tam... quam)",
+      "Usare quam + superlativo, quo... eo, ablativo di misura"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Cinque aggettivi frequentissimi hanno comparativo e superlativo che <b>non somigliano</b> al positivo. <b>Bonus</b> (buono): <b>melior</b>, <b>optimus</b>. <b>Malus</b> (cattivo): <b>peior</b>, <b>pessimus</b>. <b>Magnus</b> (grande): <b>maior</b>, <b>maximus</b>. <b>Parvus</b> (piccolo): <b>minor</b>, <b>minimus</b>. <b>Multus</b> (molto): <b>plus</b> (neutro), <b>plurimus</b>. Anche gli avverbi: <b>bene, melius, optime</b>; <b>male, peius, pessime</b>; <b>magnopere, magis, maxime</b>; <b>parum, minus, minime</b>; <b>multum, plus, plurimum</b>. Sono derivati: «migliore», «peggiore», «maggiore», «minore», «ottimo», «pessimo», «massimo», «minimo».",
+      "spiegazioni_alternative": [
+        "bonus/melior/optimus; malus/peior/pessimus; magnus/maior/maximus; parvus/minor/minimus; multus/plus/plurimus.",
+        "Avverbi: bene/melius/optime; male/peius/pessime."
+      ],
+      "esempio_svolto": [
+        "Dare il superlativo di «malus»",
+        "Malus: peior, pessimus.",
+        "Superlativo: <b>pessimus</b>.",
+        "«Pessimo, il peggiore»."
+      ],
+      "prova": {
+        "domanda": "Qual è il comparativo di «parvus»?",
+        "opzioni": [
+          "minor",
+          "minimus",
+          "parvior",
+          "minus (maschile)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il comparativo di parvus è minor (neutro minus)."
+      },
+      "perche": "Impara le tre forme come un blocco. Noterai che molte somigliano alle parole italiane: melior → migliore, maximus → massimo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Plus</b> è un comparativo particolare. Al singolare è solo <b>neutro</b> e si comporta come un sostantivo: «<b>plus vini</b>» = «più vino» (genitivo partitivo): plus (nominativo e accusativo), pluris (genitivo), pluri o plure (ablativo); il dativo manca. Al plurale è un aggettivo: <b>plures, plura</b> («più, parecchi»): «<b>plures</b> milites» = «più soldati». Il genitivo plurale è <b>plurium</b>, dativo e ablativo <b>pluribus</b>. Il superlativo <b>plurimus</b> = «moltissimo», plurale <b>plurimi</b> = «moltissimi». Esempi: «Hodie <b>plus</b> laboravi» («oggi ho lavorato di più»); «<b>Plurimi</b> cives in foro erant» («moltissimi cittadini erano nel foro»).",
+      "approfondimento": "Il comparativo plus ha una forma sola al singolare perché è un nome (la «quantità»): per questo ha il genitivo partitivo («plus vini»).",
+      "spiegazioni_alternative": [
+        "plus + genitivo = più (quantità); plures = più (numero).",
+        "plurimus = moltissimo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Pueri plus aquae bibunt»",
+        "<b>Plus aquae</b>: «più acqua» (genitivo partitivo).",
+        "<b>Bibunt</b>: presente, 3ª plurale.",
+        "«I ragazzi bevono più acqua»."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa «plures homines»?",
+        "opzioni": [
+          "Molto uomo, uno solo",
+          "Più uomini (più persone)",
+          "Un uomo in più, uno solo",
+          "Uomini peggiori degli altri"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "plures è il nominativo plurale di plus: «più, in maggior numero»."
+      },
+      "perche": "Plus + genitivo = «più di». Plus quam + numero = «più di». «Plus quam decem»: più di dieci."
+    },
+    {
+      "testo": "Il <b>paragone di uguaglianza</b> usa coppie di <b>correlativi</b>. <b>Tam... quam</b> = «tanto... quanto» (con aggettivi e avverbi): «Marcus <b>tam</b> fortis est <b>quam</b> Paulus» = «Marco è forte <b>quanto</b> Paolo». <b>Tantus... quantus</b> = «tanto grande... quanto». <b>Tot... quot</b> = «tanti... quanti»: «<b>Tot</b> homines, <b>quot</b> sententiae» (Quanti uomini, tante opinioni: proverbio che deriva da Terenzio). <b>Talis... qualis</b> = «tale... quale». <b>Idem... qui</b>, <b>idem... ac</b> = «lo stesso... che». Il secondo termine ha lo stesso caso del primo, come con quam.",
+      "spiegazioni_alternative": [
+        "tam... quam; tantus... quantus; tot... quot; talis... qualis.",
+        "Il secondo termine ripete il caso del primo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Puella tam alta est quam frater»",
+        "<b>Tam alta</b>: «tanto alta».",
+        "<b>Quam frater</b>: «quanto il fratello» (nominativo).",
+        "«La ragazza è alta quanto il fratello»."
+      ],
+      "prova": {
+        "domanda": "Quale coppia significa «tanti... quanti»?",
+        "opzioni": [
+          "tantus... quantus",
+          "talis... qualis",
+          "tot... quot",
+          "tam... quam"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "tot = tanti; quot = quanti."
+      },
+      "perche": "Tam e quam sono come «tanto» e «quanto»: tam prepara l'aggettivo, quam introduce il confronto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tre costruzioni utili. <b>1) Quam + superlativo</b>: «il più... possibile». «<b>Quam celerrime</b> currere» = «correre il più velocemente possibile»; «<b>quam plurimi</b>» = «il maggior numero possibile». <b>2) Quo... eo + comparativo</b>: «quanto più... tanto più». «<b>Quo plura</b> habet, <b>eo plura</b> cupit» = «Quanto più ha, tanto più desidera». <b>3) Ablativo di misura</b> con il comparativo: «<b>multo</b> altior» (molto più alto), «<b>paulo</b> minor» (di poco più piccolo), «<b>tribus pedibus</b> altior» (più alto di tre piedi).",
+      "spiegazioni_alternative": [
+        "quam + superlativo = il più... possibile; quo... eo = quanto più... tanto più.",
+        "multo, paulo + comparativo = molto / poco più."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Marcus multo fortior est quam Paulus»",
+        "<b>Multo</b>: ablativo di misura: «molto».",
+        "<b>Fortior</b>: più forte.",
+        "«Marco è molto più forte di Paolo»."
+      ],
+      "prova": {
+        "domanda": "«Quam celerrime venit» significa:",
+        "opzioni": [
+          "Venne molto velocemente",
+          "Venne il più velocemente possibile",
+          "Venne più velocemente di altri",
+          "Venne piuttosto velocemente"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "quam + superlativo = «il più... possibile»."
+      },
+      "perche": "Multo, paulo, tanto, quanto sono ablativi di misura: dicono di quanto una cosa supera l'altra.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il superlativo di «bonus»?",
+      "opzioni": [
+        "melior",
+        "bonissimus",
+        "optimus",
+        "maximus"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "optimus",
+      "spiegazione": "bonus, melior, optimus."
+    },
+    {
+      "domanda": "«Pueri plus vini bibunt» significa:",
+      "opzioni": [
+        "I ragazzi bevono poco vino",
+        "I ragazzi bevono molti vini",
+        "I ragazzi bevono più vino",
+        "I ragazzi bevono vino migliore"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I ragazzi bevono più vino",
+      "spiegazione": "plus vini = «più vino» (genitivo partitivo)."
+    },
+    {
+      "domanda": "Come si traduce «Marcus tam altus est quam pater»?",
+      "opzioni": [
+        "Marco è il più alto del padre",
+        "Marco è più alto del padre",
+        "Il padre è tanto alto quanto Marco molto",
+        "Marco è alto quanto il padre"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Marco è alto quanto il padre",
+      "spiegazione": "tam... quam = tanto... quanto."
+    },
+    {
+      "domanda": "«Quo plura habet, eo plura cupit» significa:",
+      "opzioni": [
+        "Più cose ha, meno le vuole",
+        "Quanto più ha, tanto più desidera",
+        "Ha poche cose e ne vuole tante",
+        "Quanto più desidera, meno ha"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Quanto più ha, tanto più desidera",
+      "spiegazione": "quo... eo + comparativo = quanto più... tanto più."
+    },
+    {
+      "domanda": "Qual è il comparativo di «magnus»?",
+      "opzioni": [
+        "magis",
+        "magnior",
+        "maximus",
+        "maior"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "maior",
+      "spiegazione": "magnus, maior, maximus."
+    },
+    {
+      "domanda": "Quanti di questi sono forme di «bonus» (comparativo o superlativo): melior, optimus, bene, melius, optime, peior?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Cerca solo comparativo e superlativo dell'aggettivo, non gli avverbi.",
+      "spiegazione": "melior e optimus (2). melius e optime sono avverbi; peior appartiene a malus."
+    },
+    {
+      "domanda": "«Quam plurimi» significa:",
+      "opzioni": [
+        "Il maggior numero possibile",
+        "Molti di più, ma pochi",
+        "Troppi, più del dovuto",
+        "Pochi, il minimo possibile"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il maggior numero possibile",
+      "spiegazione": "quam + superlativo = il più... possibile."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-17-a",
+      "type": "completa",
+      "lez": "Z2la17",
+      "liv": "base",
+      "titolo": "Gradi irregolari",
+      "q": "Completa.",
+      "righe": [
+        "bonus → {{t:melior}} → {{t:optimus}}",
+        "malus → {{t:peior}} → {{t:pessimus}}",
+        "magnus → {{t:maior}} → {{t:maximus}}",
+        "parvus → {{t:minor}} → {{t:minimus}}"
+      ]
+    },
+    {
+      "id": "esz2la-17-b",
+      "type": "completa",
+      "lez": "Z2la17",
+      "liv": "medio",
+      "titolo": "Costruzioni particolari",
+      "q": "Traduci.",
+      "righe": [
+        "<b>Marcus tam fortis est quam Paulus.</b>",
+        "Traduci: {{r:Marco è forte quanto Paolo|Marco è tanto forte quanto Paolo|Marco è forte come Paolo}}",
+        "<b>Quo plura habet, eo plura cupit.</b>",
+        "Traduci: {{r:Quanto più ha, tanto più desidera|Più ha, più desidera|Quanto più possiede, tanto più desidera}}",
+        "<b>Quam celerrime venit.</b>",
+        "Traduci: {{r:Venne il più velocemente possibile|Venne il più in fretta possibile|Viene il più velocemente possibile|Venne il più rapidamente possibile}}"
+      ]
+    },
+    {
+      "id": "esz2la-17-c",
+      "type": "completa",
+      "lez": "Z2la17",
+      "liv": "verifica",
+      "titolo": "Gradi e avverbi irregolari",
+      "q": "Completa.",
+      "righe": [
+        "Avverbio comparativo di «bene»: {{t:melius}}",
+        "Avverbio superlativo di «male»: {{t:pessime}}",
+        "Comparativo di «multus» (neutro singolare): {{t:plus}}",
+        "«Plures homines» significa {{s:*più uomini|uomini peggiori|molti uomini}}."
+      ]
+    }
+  ]
+}

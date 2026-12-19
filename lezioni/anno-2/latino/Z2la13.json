@@ -1,0 +1,352 @@
+{
+  "id": "Z2la13",
+  "titolo": "La proposizione infinitiva",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Dico che il ragazzo viene.» In italiano «che» e un verbo. In latino non c'è «che»: il ragazzo passa all'accusativo e il verbo all'infinito. Una frase breve contiene un'intera proposizione.",
+    "goals": [
+      "Riconoscere accusativo soggetto + infinito",
+      "Distinguere i verbi che reggono l'infinitiva",
+      "Scegliere il tempo dell'infinito",
+      "Usare se per lo stesso soggetto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>proposizione infinitiva</b> è una subordinata che dipende da un verbo di dire, pensare o sentire. Il suo <b>soggetto</b> va all'<b>accusativo</b>; il suo <b>verbo</b> all'<b>infinito</b>. «Dico <b>puellam venire</b>» = «Dico <b>che la ragazza viene</b>». Non c'è congiunzione. Per tradurre: 1) trova il reggente (dico); 2) trova l'accusativo (puellam) e l'infinito (venire); 3) traduci con «che» + soggetto + verbo finito. «Servus dicit <b>dominum in agro laborare</b>» = «Il servo dice che il padrone lavora nel campo».",
+      "spiegazioni_alternative": [
+        "Infinitiva = verbo di dire/pensare/sentire + accusativo + infinito.",
+        "Si traduce con «che» + verbo finito."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Puto Marcum venire»",
+        "Reggente: puto (penso).",
+        "Infinitiva: Marcum (accusativo soggetto) + venire.",
+        "«Penso che Marco venga» (o «che Marco viene»)."
+      ],
+      "prova": {
+        "domanda": "In «Scio puellam currere» il soggetto di «currere» è:",
+        "opzioni": [
+          "scio",
+          "nessuno",
+          "puellam (accusativo)",
+          "puella (nominativo)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Nell'infinitiva il soggetto è all'accusativo: «So che la ragazza corre»."
+      },
+      "perche": "L'accusativo soggetto è la parte più strana. Ricordati: nell'infinitiva il soggetto non è al nominativo!",
+      "interattivo": true
+    },
+    {
+      "testo": "Quali verbi reggono l'infinitiva? Verbi di <b>dire</b> (dicendi): <b>dico, nego</b> (dico di no), <b>narro, nuntio, respondeo, scribo</b>. Verbi di <b>pensare</b> (putandi): <b>puto, credo, existimo, spero, scio</b>. Verbi di <b>sentire</b> (sentiendi): <b>video, audio, sentio, intellego, cognosco</b>. Anche espressioni come «<b>constat</b>» (è noto) e «<b>apparet</b>» (è chiaro). Esempi: «<b>Credo</b> Romanos fortes esse» (Credo che i Romani siano forti). «<b>Audio</b> Marcum venire» (Sento che Marco viene). «<b>Nego</b> me venire» (Dico che non vengo). Ricorda: la subordinata è l'oggetto del verbo reggente.",
+      "spiegazioni_alternative": [
+        "dicendi: dico, nego, narro, nuntio, scribo. putandi: puto, credo, spero, scio. sentiendi: video, audio, sentio.",
+        "Reggente + acc. + inf. = infinitiva."
+      ],
+      "esempio_svolto": [
+        "Riconoscere i verbi in «Audio pueros in horto ludere»",
+        "<b>Audio</b>: verbo di sentire.",
+        "<b>Pueros ludere</b>: accusativo + infinito.",
+        "«Sento che i ragazzi giocano nell'orto»."
+      ],
+      "prova": {
+        "domanda": "Quale verbo NON regge l'infinitiva?",
+        "opzioni": [
+          "curro (correre)",
+          "credo (credere)",
+          "dico (dire)",
+          "audio (sentire)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "curro non è un verbo di dire, pensare, sentire. Gli altri reggono l'infinitiva."
+      },
+      "perche": "Se un verbo di dire o pensare è seguito da un accusativo e un infinito, è un'infinitiva. Se è seguito da ut o ne, è un'altra costruzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>tempo dell'infinito</b> è relativo al verbo reggente. Con il reggente al <b>presente</b> («dicit»): infinito presente «che viene», perfetto «che è venuto», futuro «che verrà». Con il reggente al <b>passato</b> («dixit»): infinito presente «che veniva», perfetto «che era venuto», futuro «che sarebbe venuto». L'infinito resta lo stesso: cambia il verbo italiano. Tabella: <b>venire</b> (contemporaneo), <b>venisse</b> (anteriore), <b>venturum esse</b> (posteriore). Nell'infinito perfetto e futuro il participio concorda con il soggetto: «Dicit puellam <b>venturam esse</b>».",
+      "spiegazioni_alternative": [
+        "presente → contemporaneo; perfetto → anteriore; futuro → posteriore.",
+        "Participio concordato con il soggetto accusativo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Dixit puellas venisse»",
+        "Reggente: dixit (passato).",
+        "Infinito perfetto: anteriore.",
+        "«Disse che le ragazze erano venute»."
+      ],
+      "prova": {
+        "domanda": "«Dicit Marcum venisse» e «Dixit Marcum venire»: qual è la differenza?",
+        "opzioni": [
+          "Il primo: che verrà; il secondo: che venne",
+          "Nessuna: sono sinonimi",
+          "Il primo: che è venuto; il secondo: che veniva",
+          "Il primo: che veniva; il secondo: che è venuto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "venisse è anteriore a dicit (presente): «è venuto». Con dixit (passato), venire è contemporaneo: «veniva»."
+      },
+      "perche": "Un modo semplice: traduci prima il reggente, poi scegli il verbo italiano in base all'infinito (insieme, prima, dopo).",
+      "interattivo": true
+    },
+    {
+      "testo": "Se il soggetto dell'infinitiva è <b>lo stesso</b> del reggente, si usa <b>se</b> (riflessivo, accusativo). «<b>Marcus dicit se venire</b>» = «Marco dice <b>che egli stesso</b> viene» → «Marco dice di venire». Se invece è un'altra persona, si usa <b>eum</b>: «Marcus dicit <b>eum</b> venire» = «Marco dice che <b>un altro</b> viene». Un predicativo o aggettivo concorda con il soggetto accusativo: «Puella dicit se <b>beatam</b> esse» = «La ragazza dice di essere <b>felice</b>»; «Marcus dicit se <b>beatum</b> esse». Lo stesso soggetto: se. Soggetto diverso: eum, eam, eos, eas.",
+      "spiegazioni_alternative": [
+        "Stesso soggetto del reggente: se. Soggetto diverso: eum/eam/eos/eas.",
+        "Il predicativo concorda con il soggetto accusativo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Pueri dicunt se in horto ludere»",
+        "<b>Se</b>: i ragazzi stessi (stesso soggetto).",
+        "<b>Ludere</b>: infinito.",
+        "«I ragazzi dicono di giocare nell'orto»."
+      ],
+      "prova": {
+        "domanda": "«Marcus dicit eum venire» significa:",
+        "opzioni": [
+          "Marco dice di venire",
+          "Marco dice di essere venuto",
+          "Marco dice che sé stesso viene",
+          "Marco dice che un altro viene"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "eum indica un'altra persona. Per lo stesso soggetto si userebbe se."
+      },
+      "perche": "In italiano diciamo «dice di essere felice». In latino sembra più lungo ma contiene lo stesso concetto: dice (che) sé essere felice."
+    },
+    {
+      "testo": "Un altro esempio con un <b>passivo</b>: «Scio urbem ab hostibus captam esse» = «So che la città è stata presa dai nemici». <b>Urbem</b> = accusativo soggetto; <b>captam esse</b> = infinito perfetto passivo (participio concordato + esse); <b>ab hostibus</b> = complemento d'agente. Nota: il participio <b>captam</b> concorda con <b>urbem</b> (accusativo femminile singolare). Se il soggetto fosse al maschile plurale, sarebbe <i>captos</i>. Altri esempi per esercizio: «Romanos fortes esse scio» (So che i Romani sono forti); «Puto pueros in horto esse» (Penso che i ragazzi siano nell'orto).",
+      "spiegazioni_alternative": [
+        "Infinito perfetto passivo: participio (concordato) + esse.",
+        "Il complemento d'agente resta ab + ablativo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Audio milites ab hostibus victos esse»",
+        "Reggente: audio.",
+        "Infinitiva: milites (soggetto) + victos esse (perfetto passivo).",
+        "«Sento che i soldati sono stati vinti dai nemici»."
+      ],
+      "prova": {
+        "domanda": "In «Scio urbem captam esse» il participio «captam» è:",
+        "opzioni": [
+          "Nominativo femminile singolare, soggetto",
+          "Genitivo plurale, di più città",
+          "Accusativo maschile singolare, come urbs",
+          "Accusativo femminile singolare, concorda con urbem"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il participio concorda con il soggetto accusativo: urbem captam."
+      },
+      "perche": "Con l'infinito passivo perfetto, il participio concorda sempre con il soggetto accusativo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Credo Romanos fortes esse» significa:",
+      "opzioni": [
+        "Credo i forti Romani",
+        "Credo che i Romani siano forti",
+        "I Romani credono di essere forti",
+        "Credo che i Romani furono forti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Credo che i Romani siano forti",
+      "spiegazione": "Infinitiva: Romanos (acc. soggetto) + fortes esse."
+    },
+    {
+      "domanda": "Come si traduce «Pater dicit filium venisse»?",
+      "opzioni": [
+        "Il padre dice che il figlio è venuto",
+        "Il padre dice che il figlio viene",
+        "Il padre dice che il figlio verrà",
+        "Il padre disse che il figlio veniva"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il padre dice che il figlio è venuto",
+      "spiegazione": "venisse è anteriore al reggente presente."
+    },
+    {
+      "domanda": "«Marcus dicit se venire»: chi viene?",
+      "opzioni": [
+        "Nessuno",
+        "Un altro",
+        "Marco",
+        "Tutti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Marco",
+      "spiegazione": "se è riflessivo: stesso soggetto del reggente."
+    },
+    {
+      "domanda": "Quale forma è corretta per «So che la ragazza è felice»?",
+      "opzioni": [
+        "Scio puellam beatam esse",
+        "Scio puellam beatus esse",
+        "Scio puella beata est",
+        "Scio puellae beatae esse"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Scio puellam beatam esse",
+      "spiegazione": "Soggetto accusativo e predicativo concordato (beatam), infinito esse."
+    },
+    {
+      "domanda": "Nell'infinitiva «Audio pueros ludere», «pueros» è:",
+      "opzioni": [
+        "Nominativo plurale, soggetto di audio",
+        "Dativo",
+        "Accusativo plurale, soggetto dell'infinitiva",
+        "Genitivo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Accusativo plurale, soggetto dell'infinitiva",
+      "spiegazione": "Il soggetto dell'infinitiva è all'accusativo; il soggetto di audio è implicito (io)."
+    },
+    {
+      "domanda": "Quante infinitive contiene «Dico te venire, credo Marcum venisse, nego me errare»?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Conta le coppie accusativo + infinito.",
+      "spiegazione": "te venire, Marcum venisse, me errare (3)."
+    },
+    {
+      "domanda": "«Dixit hostes fugisse» significa:",
+      "opzioni": [
+        "Disse che i nemici erano fuggiti",
+        "Disse che i nemici sarebbero fuggiti",
+        "Disse che i nemici fuggivano",
+        "Dice che i nemici fuggono"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Disse che i nemici erano fuggiti",
+      "spiegazione": "fugisse è infinito perfetto: anteriore a dixit (passato): trapassato italiano."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-13-a",
+      "type": "completa",
+      "lez": "Z2la13",
+      "liv": "base",
+      "titolo": "Accusativo e infinito",
+      "q": "Individua i due elementi dell'infinitiva.",
+      "righe": [
+        "<b>Dico puellam venire.</b> Soggetto dell'infinitiva: {{t:puellam}}",
+        "<b>Credo Romanos fortes esse.</b> Infinito: {{t:esse}}",
+        "<b>Audio pueros ludere.</b> Verbo reggente: {{t:audio}}"
+      ]
+    },
+    {
+      "id": "esz2la-13-b",
+      "type": "completa",
+      "lez": "Z2la13",
+      "liv": "medio",
+      "titolo": "Tradurre le infinitive",
+      "q": "Traduci. Sono accettate più varianti.",
+      "righe": [
+        "<b>Servus dicit dominum in agro laborare.</b>",
+        "Traduci: {{r:Il servo dice che il padrone lavora nel campo|Lo schiavo dice che il padrone lavora nel campo|Il servo dice che il signore lavora nel campo}}",
+        "<b>Dixit Marcum venisse.</b>",
+        "Traduci: {{r:Disse che Marco era venuto|Disse che Marco fosse venuto}}",
+        "<b>Marcus dicit se beatum esse.</b>",
+        "Traduci: {{r:Marco dice di essere felice|Marco dice che egli è felice|Marco dice che è felice}}"
+      ]
+    },
+    {
+      "id": "esz2la-13-c",
+      "type": "completa",
+      "lez": "Z2la13",
+      "liv": "verifica",
+      "titolo": "Se o eum?",
+      "q": "Scegli il pronome giusto.",
+      "righe": [
+        "Marco dice di venire (lui stesso): <b>Marcus dicit {{s:*se|eum|eam}} venire.</b>",
+        "Marco dice che un altro viene: <b>Marcus dicit {{s:se|*eum|ei}} venire.</b>",
+        "La ragazza dice di essere felice: <b>Puella dicit se {{s:beatus|*beatam|beatum}} esse.</b>",
+        "So che la città è stata presa: <b>Scio urbem {{s:*captam|captus|captum}} esse.</b>"
+      ]
+    },
+    {
+      "id": "esz2la-13-ap",
+      "type": "aperta",
+      "lez": "Z2la13",
+      "liv": "medio",
+      "titolo": "La proposizione infinitiva",
+      "q": "Come è fatta una proposizione infinitiva latina? Spiega la costruzione con un esempio.",
+      "parole": [
+        30,
+        100
+      ],
+      "modello": "La proposizione infinitiva dipende da un verbo di dire, pensare o sentire. Il soggetto va all'accusativo e il verbo all'infinito. Per esempio «Dico puellam venire» significa «Dico che la ragazza viene». Il tempo dell'infinito è relativo: il presente indica contemporaneità, il perfetto anteriorità, il futuro posteriorità.",
+      "concetti": [
+        {
+          "k": "acc",
+          "nome": "Soggetto all'accusativo",
+          "sin": [
+            "accusativo"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "inf",
+          "nome": "Verbo all'infinito",
+          "sin": [
+            "infinito"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "reg",
+          "nome": "Verbo di dire, pensare, sentire",
+          "sin": [
+            "dire",
+            "pensare",
+            "sentire",
+            "dicendi",
+            "putandi",
+            "sentiendi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "tem",
+          "nome": "Tempo relativo",
+          "sin": [
+            "contemporaneità",
+            "anteriorità",
+            "posteriorità",
+            "tempo+relativo",
+            "relativo",
+            "contemporanea",
+            "anteriore",
+            "posteriore"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio",
+          "sin": [
+            "dico",
+            "puellam",
+            "venire",
+            "esempio",
+            "per esempio"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "soggetto+nominativo+infinitiva"
+          ],
+          "msg": "Nell'infinitiva il soggetto è all'accusativo."
+        }
+      ]
+    }
+  ]
+}

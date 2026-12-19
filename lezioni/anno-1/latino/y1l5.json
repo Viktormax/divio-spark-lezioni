@@ -1,0 +1,174 @@
+{
+  "id": "y1l5",
+  "titolo": "La quinta declinazione e il quadro delle cinque",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "La quinta declinazione ha pochissimi nomi, ma tra questi ci sono res («cosa»), dies («giorno»), fides, spes: parole che incontrerai in ogni testo.",
+    "goals": [
+      "Declinare res e dies",
+      "Riconoscere i nomi di quinta dall'enunciato (-ei)",
+      "Riassumere le cinque declinazioni con i genitivi",
+      "Individuare derivati italiani (rebus, meridiano, fede, speranza)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>quinta declinazione</b> ha il genitivo singolare in <b>-ei</b>. Nomi tipici: <b>res, rei, f.</b> (cosa), <b>dies, diei, m.</b> (giorno), <b>spes, spei, f.</b> (speranza), <b>fides, fidei, f.</b> (fede, fiducia), <b>facies, faciei, f.</b> (aspetto), <b>acies, aciei, f.</b> (schiera), <b>species</b>, <b>series</b>. Quasi tutti sono <b>femminili</b>; fanno eccezione <b>dies</b> (maschile; al singolare può essere femminile quando indica una data o un termine fissato) e <b>meridies</b>, «mezzogiorno», maschile. Desinenze: singolare <b>-es, -ei, -ei, -em, -e, -es</b>; plurale <b>-es, -erum, -ebus, -es, -ebus, -es</b>. Per <b>res</b>: res, rei, rei, rem, re, res; plurale res, rerum, rebus, res, rebus, res. Il tema è <b>re-</b> (res = r + es). Solo <b>res</b> e <b>dies</b> hanno il plurale completo e comune; molti altri nomi della quinta (spes, fides) hanno il plurale raro o assente.",
+      "approfondimento": "Il significato di <b>res</b> è ampio: «cosa», «fatto», «affare», «beni», «situazione». Le espressioni <i>res publica</i> («lo Stato»), <i>res gestae</i> («le imprese compiute»), <i>res novae</i> («le novità», cioè la rivoluzione), <i>res adversae</i> («le avversità»). Per tradurla serve sempre il contesto: non esiste un'unica traduzione.",
+      "spiegazioni_alternative": [
+        "Quinta declinazione: gen. sing. in -ei. Quasi tutti femminili (dies è l'eccezione).",
+        "res: res, rei, rei, rem, re. Plurale: res, rerum, rebus, res, rebus."
+      ],
+      "esempio_svolto": [
+        "Declinare dies al dativo plurale",
+        "Enunciato: dies, diei, m. Tema: di-.",
+        "Dativo plurale: desinenza -ebus.",
+        "Forma: <b>diebus</b>, «ai giorni» (o «nei giorni», se è ablativo)."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un genitivo plurale di «res»?",
+        "opzioni": [
+          "rerum, con la desinenza -erum",
+          "rei, con la desinenza -ei",
+          "rebus, con la desinenza -ebus",
+          "rem, con la desinenza -em"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il genitivo plurale della 5ª è -erum: rerum, come in «De rerum natura» di Lucrezio. Rei è genitivo e dativo singolare."
+      },
+      "perche": "I nomi della quinta sono pochi: la declinazione era piccola già in latino, e alcuni suoi nomi hanno un doppione di 1ª (materies/materia, luxuries/luxuria). Il lessico che resta è però molto frequente: capire res e dies significa capire un buon numero di frasi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una difficoltà della quinta declinazione sono i <b>falsi riconoscimenti</b>. <b>Res</b> occupa cinque posti nella tabella: nominativo e vocativo singolare; nominativo, accusativo e vocativo plurale. <b>Rei</b> è genitivo e dativo singolare; <b>re</b> è ablativo singolare. La <b>-e-</b> di tutta la declinazione è un buon indizio: se vedi -ei, -em, -e, -erum, -ebus, pensa alla quinta. Ma attenzione a <b>-es</b>: è il nominativo plurale della 3ª (<i>reges, milites</i>), ma anche il nominativo singolare e plurale della 5ª (<i>dies</i>). Per decidere guarda il <b>genitivo</b> nel dizionario: se è -ei, è la quinta. Esempio: <b>Dies fuit longus.</b> dies = soggetto, «Il giorno fu lungo». <b>Multos dies Romani in castris manserunt.</b> <i>dies</i> è accusativo plurale (tempo continuato, «per molti giorni»): <i>multos</i> è l'accusativo plurale maschile che lo accompagna. Il maschile plurale <i>multos dies</i> conferma che il plurale di dies è maschile.",
+      "approfondimento": "Un'osservazione utile: i nomi della quinta in -ies sono quasi tutti astratti (facies, species, series, acies). Quando incontri un nome astratto in -es che non conosci, controlla il genitivo nel dizionario: è un indizio, ma non una regola, perché molti nomi in -es appartengono alla 3ª (nubes, nubis; caedes, caedis).",
+      "spiegazioni_alternative": [
+        "Accusativo di tempo continuato: multos dies = per molti giorni.",
+        "Nomi in -es: 5ª se il genitivo è -ei (dies, diei), 3ª se è -is (nubes, nubis)."
+      ],
+      "esempio_svolto": [
+        "Distinguere nubes e res",
+        "nubes, nubis, f. (nube): genitivo in -is, quindi 3ª declinazione.",
+        "res, rei, f. (cosa): genitivo in -ei, quindi 5ª declinazione.",
+        "Entrambi finiscono in -es al nominativo: solo il genitivo li distingue."
+      ],
+      "prova": {
+        "domanda": "«Multos dies» in una frase al passato significa:",
+        "opzioni": [
+          "molti giorni di fila, ma complemento oggetto",
+          "per molti giorni, durata nel tempo",
+          "di molti giorni, specificazione",
+          "in molti giorni, stato in luogo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'accusativo senza preposizione risponde a «per quanto tempo?»: tempo continuato. La specificazione sarebbe il genitivo (multorum dierum)."
+      },
+      "perche": "Il metodo resta lo stesso: dal verbo al soggetto, dal soggetto ai complementi. La cosa nuova è che un nome senza preposizione all'accusativo può indicare una durata (<i>multos dies</i>, «per molti giorni») oltre al complemento oggetto: il verbo (qui manserunt, che non regge un oggetto) dice quale delle due letture è giusta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il quadro delle cinque declinazioni.</b> Per sapere a quale appartiene un nome guarda il <b>genitivo singolare</b> (la seconda voce del dizionario): <b>-ae</b> → 1ª (rosa, rosae); <b>-i</b> → 2ª (lupus, lupi); <b>-is</b> → 3ª (rex, regis); <b>-us</b> → 4ª (fructus, fructus); <b>-ei</b> → 5ª (res, rei). L'<b>ablativo singolare</b> riflette la vocale tematica: <b>-a, -o, -e (o -i), -u, -e</b>. Anche il nominativo plurale ha una desinenza diversa per declinazione: <b>-ae, -i, -es, -us, -es</b>. Ricordare questi due elementi è più utile che memorizzare 30 forme. Il <b>vocativo</b> coincide con il nominativo, tranne nei nomi in -us della 2ª (lupus → lupe). I <b>neutri</b> hanno nominativo = accusativo = vocativo e il plurale in -a (templa, nomina, cornua; la 5ª non ha neutri). Alcuni derivati italiani mostrano la persistenza: <b>rebus</b> (dall'ablativo plurale di res, «con le cose»: il gioco con figure al posto delle parole), <b>meridiano</b> (da meridies), <b>fede</b> (fides), <b>speranza</b> (spes), <b>faccia</b> (facies).",
+      "approfondimento": "Nelle liste scolastiche si dice che la 3ª declinazione ha il genitivo in -is. È vero per l'enunciato di quasi tutti i nomi; i casi in cui un nome in -es è di 3ª o di 5ª (nubes/res) mostrano perché serve sempre la seconda voce. Nei dizionari gli enunciati dei nomi sono quindi più informativi dei nominativi.",
+      "spiegazioni_alternative": [
+        "Genitivo: -ae (1ª), -i (2ª), -is (3ª), -us (4ª), -ei (5ª).",
+        "Nominativo plurale: -ae, -i, -es, -us, -es."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la declinazione di aciei",
+        "Desinenza -ei: genitivo o dativo singolare di un nome di 5ª.",
+        "Nominativo: acies, aciei, f. («schiera, formazione di battaglia»).",
+        "In «aciei» il dativo risponde a «a chi?»: <i>aciei praeest</i>, «comanda la schiera»."
+      ],
+      "prova": {
+        "domanda": "Un nome ha l'enunciato «dies, diei, m.». Come lo si assegna?",
+        "opzioni": [
+          "Seconda declinazione, perché è maschile",
+          "Terza declinazione, perché il nominativo è in -es",
+          "Quinta declinazione, perché il genitivo è -ei",
+          "Quarta declinazione, perché ha il tema in u"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Si guarda il genitivo singolare: -ei = quinta. Il nominativo in -es compare anche nella 3ª (nubes, nubis) ma ha un genitivo diverso."
+      },
+      "perche": "Imparare il quadro serve a ridurre il lavoro: se sai riconoscere la declinazione dal genitivo, ti bastano i modelli. I nomi nuovi che incontri non sono mai davvero nuovi: sono rose, lupi, re, frutti o cose.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale genitivo singolare caratterizza la quinta declinazione?",
+      "opzioni": [
+        "-us, come in fructus",
+        "-is, come in regis",
+        "-ae, come in rosae",
+        "-ei, come in rei"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "-ei, come in rei",
+      "spiegazione": "Il genitivo singolare in -ei distingue la 5ª. -us è la 4ª, -is la 3ª, -ae la 1ª."
+    },
+    {
+      "domanda": "Traduci «rerum natura».",
+      "opzioni": [
+        "la natura delle cose",
+        "la natura della cosa",
+        "le cose della natura",
+        "la cosa naturale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la natura delle cose",
+      "spiegazione": "rerum è genitivo plurale di res: «delle cose». Rei sarebbe «della cosa»."
+    },
+    {
+      "domanda": "Di quale declinazione è «nubes, nubis, f.» (nube)?",
+      "opzioni": [
+        "Quinta, perché termina in -es come dies",
+        "Terza, perché il genitivo nubis termina in -is",
+        "Quarta, perché ha il tema in -u-",
+        "Prima, perché è femminile come rosa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Terza, perché il genitivo nubis termina in -is",
+      "spiegazione": "Il genitivo -is indica la 3ª declinazione. Il nominativo in -es come dies può trarre in inganno: decide il genitivo."
+    },
+    {
+      "domanda": "Traduci «Romani multos dies in castris manserunt».",
+      "opzioni": [
+        "I Romani rimangono molti giorni nell'accampamento",
+        "I Romani rimasero in molti giorni nell'accampamento",
+        "I Romani rimasero per molti giorni nell'accampamento",
+        "Molti giorni rimasero i Romani all'accampamento"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I Romani rimasero per molti giorni nell'accampamento",
+      "spiegazione": "multos dies è accusativo di tempo continuato: «per molti giorni». manserunt è perfetto: «rimasero». in castris: ablativo, stato in luogo."
+    },
+    {
+      "domanda": "Quante forme diverse ha «res» in tutta la declinazione (singolare e plurale, vocativo incluso)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0,
+      "suggerimento": "Elenca res, rei, rem, re, rerum, rebus.",
+      "spiegazione": "Sei: res, rei, rem, re (singolare e plurale), rerum, rebus (solo plurale)."
+    },
+    {
+      "domanda": "Su 9 nomi (rosa, lupus, rex, fructus, res, dies, manus, spes, nubes), quanti appartengono alla 5ª declinazione?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Controlla i genitivi: res → rei, dies → diei, spes → spei. Nubes ha nubis.",
+      "spiegazione": "res, dies e spes: 3. Nubes è di 3ª, manus di 4ª."
+    },
+    {
+      "domanda": "Qual è la desinenza dell'ablativo singolare nella quarta e nella quinta declinazione?",
+      "opzioni": [
+        "-u (4ª) e -i (5ª)",
+        "-e (4ª) e -u (5ª)",
+        "-o (4ª) e -e (5ª)",
+        "-u (4ª) e -e (5ª)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "-u (4ª) e -e (5ª)",
+      "spiegazione": "4ª: fructu, manu. 5ª: re, die. La vocale tematica si legge nell'ablativo singolare."
+    }
+  ]
+}

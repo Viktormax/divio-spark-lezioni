@@ -1,0 +1,150 @@
+{
+  "id": "q2",
+  "titolo": "Proprietà e semplificazione",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Nei risultati di trigonometria incontri √8/4 o √12/2 e ti chiedi se vanno bene così. Servono per semplificarli e riconoscere i valori noti come √2/2 e √3. Qui impari le regole e l'errore più comune.",
+    "goals": [
+      "Portare un fattore fuori dalla radice",
+      "Usare prodotto e quoziente di radici",
+      "Evitare l'errore √(a + b) = √a + √b"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il prodotto sta dentro e fuori: <b>√(a·b) = √a · √b</b> (con a, b ≥ 0). Si usa per semplificare: √50 = √(25 · 2) = 5√2.",
+      "spiegazioni_alternative": [
+        "Cerca i quadrati perfetti (4, 9, 16, 25, 36…) dentro il numero. Quelli escono dalla radice."
+      ],
+      "esempio_svolto": [
+        "Semplificare √50",
+        "Cerca un quadrato perfetto che divida 50: 25.",
+        "Scrivi 50 = 25 · 2, quindi √50 = √25 · √2.",
+        "√25 = 5, quindi <b>√50 = 5√2</b>."
+      ],
+      "prova": {
+        "domanda": "√98 =",
+        "opzioni": [
+          "2√7",
+          "7√2",
+          "49√2",
+          "14√2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "98 = 49 · 2."
+      },
+      "perche": "Perché funziona? Eleva al quadrato i due lati: (√a · √b)² = a · b. Quindi √a · √b è proprio la radice di ab."
+    },
+    {
+      "testo": "Attenzione all'errore più frequente: <b>√(a + b) NON è √a + √b</b>. Con numeri veri: √(9 + 16) = √25 = 5, ma √9 + √16 = 3 + 4 = 7. Il quoziente invece funziona: <b>√(a/b) = √a / √b</b>.",
+      "spiegazioni_alternative": [
+        "Test rapido contro l'errore: prova con numeri facili (9 e 16). Se la regola non funziona lì, non funziona mai."
+      ],
+      "esempio_svolto": [
+        "Calcolare √(9/16)",
+        "La radice passa sul quoziente: √9 / √16.",
+        "√9 = 3 e √16 = 4.",
+        "<b>√(9/16) = 3/4</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale √9 + √16?",
+        "opzioni": [
+          "5",
+          "7",
+          "25",
+          "12"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "3 + 4 = 7. Mentre √(9 + 16) = 5."
+      },
+      "perche": "La radice \"passa\" sui prodotti e sui quozienti perché sono operazioni dello stesso tipo del quadrato. Sulle somme non c'è nessuna regola semplice."
+    },
+    {
+      "testo": "Per portare fuori un fattore da una radice grande, <b>scomponi in fattori primi</b>: ogni coppia di fattori uguali esce dalla radice come un solo fattore. √72 = √(2³ · 3²) = 2 · 3 · √2 = 6√2.",
+      "spiegazioni_alternative": [
+        "Come una gara a coppie: chi trova il compagno esce dalla radice, chi resta solo rimane dentro."
+      ],
+      "esempio_svolto": [
+        "Semplificare √72",
+        "Scomponi: 72 = 2 · 2 · 2 · 3 · 3.",
+        "Una coppia di 2 e una coppia di 3 escono: 2 · 3 = 6.",
+        "Resta un 2 dentro: <b>√72 = 6√2</b>."
+      ],
+      "prova": {
+        "domanda": "√48 =",
+        "opzioni": [
+          "6√2",
+          "16√3",
+          "4√3",
+          "8√6"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "48 = 16 · 3."
+      },
+      "perche": "Una coppia di fattori uguali è un quadrato (2·2 = 2²), e la radice di un quadrato \"toglie\" il quadrato."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "√50 =",
+      "opzioni": [
+        "5√2",
+        "25√2",
+        "2√5",
+        "10√5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "5√2",
+      "spiegazione": "50 = 25 · 2."
+    },
+    {
+      "domanda": "√72 =",
+      "opzioni": [
+        "6√2",
+        "8√3",
+        "12√6",
+        "36√2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "6√2",
+      "spiegazione": "72 = 36 · 2."
+    },
+    {
+      "domanda": "√9 + √16 =",
+      "opzioni": [
+        "5",
+        "7",
+        "25",
+        "12"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "7",
+      "spiegazione": "3 + 4 = 7, mentre √(9 + 16) = 5."
+    },
+    {
+      "domanda": "√(9/16) =",
+      "opzioni": [
+        "3/4",
+        "9/4",
+        "3/16",
+        "4/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3/4",
+      "spiegazione": "√9/√16 = 3/4."
+    },
+    {
+      "domanda": "Quale delle seguenti NON è una regola corretta?",
+      "opzioni": [
+        "√(a·b) = √a·√b",
+        "√(a + b) = √a + √b",
+        "√(a/b) = √a/√b",
+        "√(a²) = |a|"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "√(a + b) = √a + √b",
+      "spiegazione": "La radice non passa sulle somme."
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "y3m1",
+  "titolo": "Relazioni tra insiemi e loro proprietà",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Amico di, multiplo di, nato nello stesso anno di: ogni giorno colleghiamo elementi di insiemi. La matematica dà a queste connessioni una forma precisa, e permette di capire quali hanno proprietà utili, come quella di mettere in ordine o di raggruppare.",
+    "goals": [
+      "Rappresentare una relazione con elenco di coppie, diagramma a frecce, tabella e grafico",
+      "Verificare riflessività, simmetria, antisimmetria e transitività",
+      "Riconoscere relazioni di equivalenza (e le classi) e relazioni d'ordine",
+      "Contare coppie e sottoinsiemi con il prodotto cartesiano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>prodotto cartesiano</b> A × B è l'insieme di tutte le <b>coppie ordinate</b> (a; b) con a ∈ A e b ∈ B. Una <b>relazione</b> R da A a B è un <b>sottoinsieme</b> di A × B: le coppie \"collegate\". Se A = {1; 2; 3} e B = {2; 4; 6; 7}, la relazione \"a è la metà di b\" è R = {(1; 2); (2; 4); (3; 6)}. Gli elementi di A sono a sinistra e quelli di B a destra: l'ordine conta, (1; 2) ≠ (2; 1).",
+      "spiegazioni_alternative": [
+        "Pensa a una tabella a doppia entrata con le righe per A e le colonne per B. Metti una crocetta dove la regola è vera: le crocette sono la relazione.",
+        "Con il diagramma a frecce: due \"nuvole\", una per A e una per B, e una freccia da a a b per ogni coppia (a; b) della relazione."
+      ],
+      "esempio_svolto": [
+        "A = {1; 2; 3}, B = {2; 4; 6; 7}: quante coppie in A × B e quante nella relazione \"a è la metà di b\"?",
+        "|A × B| = |A|·|B| = 3 · 4 = <b>12</b> coppie possibili.",
+        "Controllo ogni a: 1 → 2 (1 è la metà di 2); 2 → 4; 3 → 6. Per 7 nessun elemento di A è la sua metà.",
+        "R = {(1; 2); (2; 4); (3; 6)}: <b>3 coppie</b> su 12.",
+        "Relazione inversa R⁻¹ (si scambiano le coppie): {(2; 1); (4; 2); (6; 3)}, da B ad A."
+      ],
+      "prova": {
+        "domanda": "Se A ha 4 elementi e B ne ha 5, quante coppie ha A × B?",
+        "opzioni": [
+          "9",
+          "20",
+          "25",
+          "10"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Si moltiplica: 4 · 5 = 20."
+      },
+      "perche": "Una relazione è una scelta: tra tutte le coppie possibili tieni solo quelle che soddisfano una regola. Per questo il numero di coppie possibili è sempre |A|·|B|, e le relazioni possibili sono tante quanti i sottoinsiemi di A × B.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una relazione <b>in un insieme</b> A collega elementi di A con elementi di A (R ⊆ A × A). Si disegna con un <b>grafo</b>: un punto per elemento e una freccia per ogni coppia; se un elemento è in relazione con se stesso la freccia torna su di lui (un <b>cappio</b>). Esempio in A = {1; …; 6}: \"x divide y\". Le coppie sono 14: 6 con x = 1 (1 divide tutto), 3 con x = 2 (2, 4, 6), 2 con x = 3 (3, 6) e una per 4, 5, 6.",
+      "spiegazioni_alternative": [
+        "Per x che divide y conta i multipli di x fino a 6: 6 per l'1, 3 per il 2, 2 per il 3 e 1 per ciascuno degli altri.",
+        "Tabella 6 × 6 con una crocetta nella casella (riga x, colonna y) se x divide y: ottieni un \"triangolo\" di crocette sopra la diagonale e la diagonale piena."
+      ],
+      "esempio_svolto": [
+        "Quante coppie ha \"x divide y\" in A = {1; …; 8}?",
+        "Per x = 1: i multipli fino a 8 sono 8 → 8 coppie.",
+        "x = 2: 2, 4, 6, 8 → 4. x = 3: 3, 6 → 2. x = 4: 4, 8 → 2.",
+        "x = 5, 6, 7, 8: solo se stesso → 1 ciascuno, quindi 4.",
+        "Totale: 8 + 4 + 2 + 2 + 4 = <b>20</b> coppie."
+      ],
+      "prova": {
+        "domanda": "In A = {1; 2; 3; 4} la relazione \"x divide y\" ha come coppia di partenza 2 la coppia…",
+        "opzioni": [
+          "(4; 2)",
+          "(3; 2)",
+          "(2; 4)",
+          "(2; 3)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2 divide 4, quindi (2; 4) è nella relazione; (4; 2) no."
+      },
+      "perche": "Il conto per righe (fissa x, conta le y) è il modo sicuro per non perdere coppie e per non contarne due volte. Il grafo ti fa vedere subito i cappi: qui ce n'è uno su ogni elemento, perché ogni numero divide se stesso."
+    },
+    {
+      "testo": "Quattro <b>proprietà</b> di una relazione R in A. <b>Riflessiva</b>: ogni x è in relazione con se stesso (x R x per ogni x). <b>Simmetrica</b>: se x R y allora y R x. <b>Antisimmetrica</b>: se x R y e y R x allora x = y. <b>Transitiva</b>: se x R y e y R z allora x R z. Una proprietà vale solo se è vera per <b>tutti</b> i casi; per negarla basta <b>un controesempio</b>. Attenzione: antisimmetrica non vuol dire \"non simmetrica\".",
+      "approfondimento": "Antisimmetrica e simmetrica non sono opposte: la relazione \"=\" è sia simmetrica sia antisimmetrica, mentre \"x è fratello di y\" (con sorelle) può non essere né l'una né l'altra. \"x &lt; y\" è antisimmetrica in modo \"vuoto\": non esiste nessuna coppia con x R y e y R x, quindi l'implicazione non viene mai contraddetta.",
+      "spiegazioni_alternative": [
+        "Riflessiva = ogni punto ha un cappio. Simmetrica = ogni freccia ha la freccia di ritorno. Transitiva = se vai da x a z passando per y, esiste anche la scorciatoia diretta.",
+        "Metodo: per ogni proprietà prova a trovare un controesempio. Se non ne trovi dopo aver considerato tutti i casi (o dopo un ragionamento generale) la proprietà vale."
+      ],
+      "esempio_svolto": [
+        "In N, \"x ≤ y\" ha quali proprietà?",
+        "Riflessiva: x ≤ x è vera per ogni x → <b>sì</b>.",
+        "Simmetrica: 2 ≤ 5 ma 5 ≤ 2 è falsa → <b>no</b> (controesempio).",
+        "Antisimmetrica: se x ≤ y e y ≤ x allora x = y → <b>sì</b>.",
+        "Transitiva: x ≤ y e y ≤ z danno x ≤ z → <b>sì</b>. (È una relazione d'ordine, vedi la scheda 5.)"
+      ],
+      "prova": {
+        "domanda": "La relazione \"x &lt; y\" in N è riflessiva?",
+        "opzioni": [
+          "No, perché x < x è sempre falso",
+          "Sì, perché ogni numero è uguale a sé",
+          "Sì, perché x < y è vera per molte coppie",
+          "Solo per i numeri pari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Riflessiva richiede x R x per ogni x; con \"<\" non vale per nessun numero."
+      },
+      "perche": "Il \"per ogni\" è il cuore del problema. Per dimostrare che \"x &lt; y\" è transitiva devi ragionare su qualunque terna di numeri, non su un esempio; per negare che \"x divide y\" sia simmetrica ti basta mostrare 2 | 4 ma 4 ∤ 2."
+    },
+    {
+      "testo": "Una relazione che è <b>riflessiva, simmetrica e transitiva</b> si chiama <b>relazione di equivalenza</b>. Dice quando due elementi sono \"uguali per un certo aspetto\". Raggruppa gli elementi in <b>classi di equivalenza</b>: ogni elemento sta in una sola classe e le classi sono a due a due disgiunte. Questo si chiama <b>partizione</b> dell'insieme. Esempio: in {1; …; 10}, \"x e y hanno lo stesso resto nella divisione per 3\" crea 3 classi: {3; 6; 9}, {1; 4; 7; 10} e {2; 5; 8}.",
+      "spiegazioni_alternative": [
+        "Un'equivalenza è un modo di <b>etichettare</b>: persone con lo stesso anno di nascita, rette parallele con la stessa direzione, frazioni con lo stesso valore. Chi ha la stessa etichetta sta nella stessa classe.",
+        "Per contare le classi di \"stesso resto nella divisione per n\" basta contare i possibili resti: n classi."
+      ],
+      "esempio_svolto": [
+        "Mostra che \"x + y è pari\" in Z è una relazione di equivalenza e trova le classi.",
+        "Riflessiva: x + x = 2x è pari.",
+        "Simmetrica: x + y = y + x, quindi se è pari lo è in entrambi i versi.",
+        "Transitiva: (x + y) + (y + z) = x + z + 2y. Se i due addendi sono pari, la somma è pari, e togliendo 2y (pari) resta pari: x + z è pari.",
+        "Classi: due numeri sono in relazione quando hanno la stessa parità → <b>2 classi</b>: pari e dispari."
+      ],
+      "prova": {
+        "domanda": "Una partizione di A = {1; 2; 3; 4} è…",
+        "opzioni": [
+          "{1; 2} e {2; 3; 4}",
+          "{1; 3} e {4}",
+          "{1}, {2; 3} e {2; 4}",
+          "{1; 2} e {3; 4}"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I sottoinsiemi devono essere disgiunti e la loro unione deve dare tutto A."
+      },
+      "perche": "Capire una relazione di equivalenza significa smettere di guardare i singoli elementi e guardare le classi. Le frazioni 1/2, 2/4 e 3/6 sono tre scritture della stessa classe: così nascono i numeri razionali. I resti sono la base dell'aritmetica dell'orologio."
+    },
+    {
+      "testo": "Una relazione <b>riflessiva, antisimmetrica e transitiva</b> è una <b>relazione d'ordine (larga)</b>: \"≤\" nei numeri, \"⊆\" tra insiemi, \"divide\" tra i naturali non nulli. L'ordine è <b>totale</b> se due elementi qualsiasi sono confrontabili (con \"≤\" sì), <b>parziale</b> altrimenti (con \"divide\" 2 e 3 non sono confrontabili: nessuno dei due divide l'altro). Con \"&lt;\" (non riflessiva) si parla di ordine <b>stretto</b>.",
+      "spiegazioni_alternative": [
+        "L'ordine alfabetico del dizionario è totale: per due parole, una viene prima. L'essere \"discendente di\" tra persone è un ordine parziale: due cugini non sono confrontabili."
+      ],
+      "esempio_svolto": [
+        "In D = {1; 2; 3; 4; 6; 12} con la relazione \"divide\", quali coppie non sono confrontabili?",
+        "Elementi di D: i divisori di 12.",
+        "2 e 3: 2 ∤ 3 e 3 ∤ 2 → non confrontabili.",
+        "3 e 4: né 3 | 4 né 4 | 3 → non confrontabili.",
+        "4 e 6: né 4 | 6 né 6 | 4 → non confrontabili.",
+        "Quindi l'ordine è <b>parziale</b>; 1 divide tutti (minimo), 12 è diviso da tutti (massimo)."
+      ],
+      "prova": {
+        "domanda": "Quale relazione in N è una relazione d'ordine larga?",
+        "opzioni": [
+          "x ≠ y",
+          "x ≤ y",
+          "x < y",
+          "x e y hanno la stessa parità"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "\"≤\" è riflessiva, antisimmetrica e transitiva."
+      },
+      "perche": "Un ordine totale mette gli elementi in fila, un ordine parziale li mette in uno schema \"ad albero\". Per questo in un insieme di numeri interi esiste sempre il minimo, mentre i sottoinsiemi di un insieme non hanno sempre un \"primo\"."
+    },
+    {
+      "testo": "<b>Insieme delle parti</b> P(A): l'insieme di tutti i sottoinsiemi di A (compresi ∅ e A stesso). Se A ha n elementi, P(A) ne ha <b>2ⁿ</b>: per ogni elemento scegli se metterlo dentro o fuori. Questo dà un modo per contare le relazioni: una relazione da A a B è un sottoinsieme di A × B, quindi se |A| = 2 e |B| = 3 le relazioni possibili sono 2<sup>2·3</sup> = <b>64</b>.",
+      "esempio_svolto": [
+        "Quanti sottoinsiemi ha {a; b; c; d}, e quanti di questi hanno esattamente 2 elementi?",
+        "Totale: 2⁴ = <b>16</b>.",
+        "Sottoinsiemi di 2 elementi: {a;b}, {a;c}, {a;d}, {b;c}, {b;d}, {c;d} = <b>6</b> (si scelgono 2 elementi su 4 senza ordine: 4·3/2).",
+        "Controllo: 1 (vuoto) + 4 (1 elemento) + 6 + 4 (3 elementi) + 1 (tutto) = 16 ✓."
+      ],
+      "prova": {
+        "domanda": "Quanti sottoinsiemi ha un insieme di 5 elementi?",
+        "opzioni": [
+          "10",
+          "25",
+          "32",
+          "16"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2⁵ = 32."
+      },
+      "perche": "Ogni elemento ha due scelte indipendenti (dentro/fuori): il numero totale è il prodotto 2·2·…·2. È lo stesso schema delle cifre binarie: n interruttori accesi o spenti."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nella relazione \"x è multiplo di y\" in {1; 2; 3; 4; 6}, quale coppia (x; y) appartiene a R?",
+      "opzioni": [
+        "(6; 3)",
+        "(3; 6)",
+        "(2; 3)",
+        "(4; 6)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(6; 3)",
+      "spiegazione": "6 è multiplo di 3 (6 = 3 · 2). Nelle altre coppie il primo numero non è multiplo del secondo."
+    },
+    {
+      "domanda": "A = {1; 2; 3; 4; 5; 6; 7; 8}. Quante coppie (x; y) ∈ A × A verificano \"x divide y\"?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.1,
+      "suggerimento": "Fissa x e conta i suoi multipli fino a 8.",
+      "spiegazione": "x = 1: 8; x = 2: 4; x = 3: 2; x = 4: 2; x = 5, 6, 7, 8: 1 ciascuno. Totale 8 + 4 + 2 + 2 + 4 = 20."
+    },
+    {
+      "domanda": "La relazione \"x &lt; y\" in N è…",
+      "opzioni": [
+        "riflessiva e transitiva",
+        "antisimmetrica e transitiva",
+        "simmetrica e transitiva",
+        "antisimmetrica e riflessiva"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "antisimmetrica e transitiva",
+      "spiegazione": "Non è riflessiva (x < x è falso), non è simmetrica; è transitiva e antisimmetrica (non esiste alcuna coppia con x < y e y < x)."
+    },
+    {
+      "domanda": "Quante sono le relazioni diverse da A a B se |A| = 2 e |B| = 3?",
+      "risposta_numerica": 64,
+      "tolleranza": 0.1,
+      "suggerimento": "Una relazione è un sottoinsieme di A × B: quante coppie ha A × B?",
+      "spiegazione": "A × B ha 6 coppie e i suoi sottoinsiemi sono 2⁶ = 64."
+    },
+    {
+      "domanda": "Nell'insieme {1; 2; …; 6} la relazione \"x + y è pari\" ha quante coppie (x; y)?",
+      "risposta_numerica": 18,
+      "tolleranza": 0.1,
+      "suggerimento": "Una somma è pari se i due numeri sono entrambi pari o entrambi dispari. Quanti sono i pari e quanti i dispari?",
+      "spiegazione": "3 pari e 3 dispari: coppie pari-pari 3 · 3 = 9 e dispari-dispari 3 · 3 = 9, totale 18."
+    },
+    {
+      "domanda": "La relazione \"x e y hanno lo stesso resto nella divisione per 5\" è un'equivalenza in Z. Quante classi di equivalenza ha?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "Quanti resti possibili ci sono dividendo per 5?",
+      "spiegazione": "I resti possibili sono 0, 1, 2, 3, 4: cinque classi."
+    },
+    {
+      "domanda": "\"x e y sono rette parallele (o coincidenti)\" nell'insieme delle rette del piano è…",
+      "opzioni": [
+        "una relazione d'ordine",
+        "solo simmetrica",
+        "solo transitiva",
+        "una relazione di equivalenza"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "una relazione di equivalenza",
+      "spiegazione": "È riflessiva (se si ammette la coincidenza), simmetrica e transitiva. Le classi sono le direzioni."
+    },
+    {
+      "domanda": "Un insieme ha 6 elementi. Quanti suoi sottoinsiemi hanno esattamente 2 elementi?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "Scegli 2 elementi su 6 senza ordine: 6·5 coppie ordinate, ciascuna contata due volte.",
+      "spiegazione": "6 · 5 / 2 = 15."
+    },
+    {
+      "domanda": "La relazione R in {1; 2; 3} data da {(1; 1); (2; 2); (3; 3); (1; 2); (2; 1)} è…",
+      "opzioni": [
+        "solo riflessiva e transitiva",
+        "d'ordine",
+        "di equivalenza",
+        "simmetrica ma non riflessiva"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "di equivalenza",
+      "spiegazione": "Riflessiva (ci sono i tre cappi), simmetrica ((1; 2) e (2; 1)) e transitiva. Le classi sono {1; 2} e {3}."
+    }
+  ]
+}

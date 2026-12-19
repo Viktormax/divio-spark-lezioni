@@ -1,0 +1,154 @@
+{
+  "id": "mp1",
+  "titolo": "Moto nel piano e composizione dei moti",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una barca attraversa un fiume mentre la corrente la trascina. Dove arriva? I due movimenti non si disturbano: si sommano come vettori. È l'idea che permetterà di capire il lancio di un sasso.",
+    "goals": [
+      "Scrivere posizione e velocità come vettori",
+      "Applicare il principio di indipendenza dei moti",
+      "Comporre velocità (velocità relativa)",
+      "Risolvere il problema della barca nel fiume"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel piano la posizione è un <b>vettore</b> (x, y) e cambia nel tempo. La <b>velocità vettoriale</b> è lo spostamento diviso il tempo: <b>v = Δr/Δt</b>, con componenti vₓ = Δx/Δt e vᵧ = Δy/Δt. La direzione della velocità è sempre <b>tangente alla traiettoria</b>. Il suo modulo è <b>v = √(vₓ² + vᵧ²)</b>.",
+      "spiegazioni_alternative": [
+        "Pensa alla pallina su un tavolo: vₓ è quanto va avanti, vᵧ quanto va di lato. Insieme danno la direzione vera.",
+        "Se in un secondo avanzi di 3 m in x e 4 m in y, hai percorso 5 m in obliquo (Pitagora)."
+      ],
+      "esempio_svolto": [
+        "vₓ = 3 m/s, vᵧ = 4 m/s",
+        "v = √(9 + 16) = <b>5 m/s</b>",
+        "Angolo: tanθ = 4/3 → θ ≈ 53° sopra l'asse x."
+      ],
+      "prova": {
+        "domanda": "La velocità vettoriale è sempre…",
+        "opzioni": [
+          "tangente alla traiettoria",
+          "perpendicolare alla traiettoria",
+          "verso il centro",
+          "orizzontale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È la direzione istantanea del moto."
+      },
+      "perche": "In una dimensione bastava il segno (+/−). In due dimensioni servono due numeri: ognuno descrive il moto lungo un asse. Non è una complicazione: si ripete due volte il moto rettilineo."
+    },
+    {
+      "testo": "<b>Principio di indipendenza dei moti</b> (Galileo): se un corpo partecipa a due moti, ciascuno procede come se l'altro non esistesse; il moto reale è la <b>sovrapposizione</b> dei due. Una barca che punta dritto con velocità v_b su un fiume con corrente v_c: attraversa lo stesso tempo che impiegherebbe in acqua ferma (t = L/v_b), ma nel frattempo viene portata a valle di v_c·t. Cambia i parametri e osserva dove arriva.",
+      "spiegazioni_alternative": [
+        "Tempo di traversata: dipende solo dalla componente della velocità della barca perpendicolare alle rive. La corrente non la rallenta né la accelera.",
+        "La corrente sposta solo lungo le rive."
+      ],
+      "esempio_svolto": [
+        "Fiume largo 120 m, barca a 4 m/s perpendicolare, corrente 3 m/s",
+        "t = 120/4 = <b>30 s</b>",
+        "Deriva = 3 · 30 = <b>90 m</b>",
+        "Velocità reale: √(16 + 9) = 5 m/s."
+      ],
+      "prova": {
+        "domanda": "La corrente di un fiume cambia il tempo di traversata (barca perpendicolare)?",
+        "opzioni": [
+          "No",
+          "Sì, lo aumenta",
+          "Sì, lo riduce",
+          "Dipende dal vento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Moti indipendenti."
+      },
+      "perche": "Galileo lo verificò immaginando una nave: una palla lasciata cadere dall'albero maestro cade ai piedi dell'albero, sia che la nave sia ferma sia che si muova uniformemente. Orizzontale e verticale non si influenzano.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Velocità relativa</b>. La velocità di un corpo dipende dal sistema di riferimento. Se A viaggia a v_A rispetto alla terra e B a v_B, la velocità di A rispetto a B è <b>v_A − v_B</b> (differenza vettoriale). In treno a 100 km/h in cui cammini a 5 km/h verso la testa: rispetto al suolo vai a 105 km/h. Due auto nello stesso senso a 100 e 80 km/h: relativa 20 km/h; in versi opposti: 180 km/h.",
+      "spiegazioni_alternative": [
+        "Per trovare la velocità di A vista da B: \"ferma B\" sottraendo la sua velocità a entrambi."
+      ],
+      "esempio_svolto": [
+        "Treno A 30 m/s verso est, treno B 20 m/s verso ovest. Velocità di A vista da B",
+        "Est positivo: 30 − (−20) = <b>50 m/s</b> verso est."
+      ],
+      "prova": {
+        "domanda": "Due auto vanno in versi opposti a 90 km/h ciascuna. Velocità relativa:",
+        "opzioni": [
+          "180 km/h",
+          "0",
+          "90 km/h",
+          "45 km/h"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si sommano i moduli."
+      },
+      "perche": "Per questo la fisica non ha una velocità \"assoluta\": non esiste un riferimento privilegiato. Questa idea (relatività galileiana) è il preludio a Einstein."
+    },
+    {
+      "testo": "<b>Barca che compensa la corrente</b>. Per arrivare esattamente di fronte, la barca deve puntare un po' controcorrente: la componente della sua velocità lungo la riva deve annullare v_c. Con velocità propria v_b e corrente v_c: <b>sinφ = v_c/v_b</b> (φ rispetto alla perpendicolare). Funziona solo se v_b &gt; v_c; il tempo allora diventa t = L/(v_b·cosφ) = L/√(v_b² − v_c²), <b>più lungo</b>.",
+      "spiegazioni_alternative": [
+        "Se ti metti a puntare controcorrente, parte della tua velocità è \"sprecata\" a contrastare la corrente: la traversata dura di più."
+      ],
+      "esempio_svolto": [
+        "v_b = 5 m/s, v_c = 3 m/s, larghezza 80 m",
+        "sinφ = 3/5 → φ ≈ 36,9°",
+        "Velocità effettiva attraverso: √(25 − 9) = 4 m/s → t = 80/4 = <b>20 s</b>"
+      ],
+      "prova": {
+        "domanda": "Per attraversare \"di fronte\" servono v_b…",
+        "opzioni": [
+          "maggiore di v_c",
+          "uguale a v_c",
+          "minore di v_c",
+          "qualunque"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sinφ = v_c/v_b ≤ 1."
+      },
+      "perche": "Si scompone la velocità della barca: una parte (v_b cosφ) attraversa il fiume, l'altra (v_b sinφ) lotta contro la corrente. Se v_b ≤ v_c non si arriva mai di fronte: la corrente è troppo forte."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "vₓ = 6, vᵧ = 8 m/s: modulo",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "Pitagora.",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "Barca perpendicolare 5 m/s, fiume largo 100 m: tempo (s)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "L/v.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "Stessa barca, corrente 2 m/s: deriva (m)",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "v_c·t.",
+      "spiegazione": "2·20 = 40."
+    },
+    {
+      "domanda": "Due auto nello stesso verso a 120 e 90 km/h: velocità relativa (km/h)",
+      "risposta_numerica": 30,
+      "tolleranza": 0.1,
+      "suggerimento": "Differenza.",
+      "spiegazione": "30."
+    },
+    {
+      "domanda": "Il moto orizzontale e quello verticale di un lancio sono…",
+      "opzioni": [
+        "indipendenti",
+        "sempre uguali",
+        "proporzionali",
+        "opposti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "indipendenti",
+      "spiegazione": "Indipendenza dei moti."
+    }
+  ]
+}

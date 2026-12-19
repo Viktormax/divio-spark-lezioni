@@ -1,0 +1,199 @@
+{
+  "id": "y3c1",
+  "titolo": "Grandezze, unità e analisi dimensionale nei problemi di chimica",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "In chimica ogni calcolo parte da una misura con la sua unità. Molti errori nascono dalle conversioni e dalla densità usata nel verso sbagliato. Impari un metodo, l'analisi dimensionale, che permette di controllare ogni passaggio guardando solo le unità.",
+    "goals": [
+      "Usare i fattori di conversione per le unità composte (g/mL, kg/m³, mL/min)",
+      "Calcolare e usare la densità per massa, volume e identificazione di materiali",
+      "Convertire temperature tra °C e K e distinguere le scale",
+      "Esprimere i risultati con cifre significative coerenti con i dati"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Analisi dimensionale</b>. Si scrive la grandezza da convertire e la si moltiplica per frazioni uguali a 1 scelte in modo che le unità indesiderate si semplifichino. Esempio: 2,5 L di etanolo, d = 0,789 g/mL; massa in kg: 2,5 L · (1000 mL/1 L) · (0,789 g/1 mL) · (1 kg/1000 g) = <b>1,97 kg</b>. Se le unità finali sono quelle attese, il passaggio è corretto.",
+      "esempio_svolto": [
+        "Una sostanza ha d = 0,789 g/mL. Massa di 2,5 L e volume di 75 g.",
+        "m = 2500 mL · 0,789 g/mL = 1972,5 g = <b>1,97 kg</b>.",
+        "V = 75 g / 0,789 g/mL = <b>95,1 mL</b>.",
+        "Controllo: 0,789 g/mL è meno di 1: l'etanolo galleggia sull'acqua e 75 g occupano più di 75 mL."
+      ],
+      "prova": {
+        "domanda": "Per ottenere il volume da una massa e una densità si usa…",
+        "opzioni": [
+          "V = m · d",
+          "V = d/m",
+          "V = m/d",
+          "V = m − d"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "d = m/V → V = m/d: le unità g/(g/mL) danno mL."
+      },
+      "perche": "Le unità funzionano come numeri nei calcoli: se alla fine ottieni mL/g invece di g, hai usato la densità capovolta. È un controllo gratuito che trova metà degli errori."
+    },
+    {
+      "testo": "<b>Densità</b>. d = m/V. Unità consuete: g/mL = g/cm³ = 10³ kg/m³. Per i materiali è una proprietà intensiva (non dipende dalla quantità) e permette di identificare un materiale: oro 19,3 g/cm³, rame 8,96, zinco 7,14, alluminio 2,70. Una barra d'oro di 1,0 kg ha volume 1000/19,3 = <b>51,8 cm³</b>. Per un solido irregolare il volume si misura per spostamento d'acqua.",
+      "spiegazioni_alternative": [
+        "Un oggetto galleggia in un liquido se la sua densità media è minore di quella del liquido."
+      ],
+      "esempio_svolto": [
+        "Una lega contiene 50 g di rame (8,96 g/cm³) e 50 g di zinco (7,14 g/cm³). Densità della lega (supponendo volumi additivi).",
+        "V(Cu) = 50/8,96 = 5,58 cm³; V(Zn) = 50/7,14 = 7,00 cm³.",
+        "V totale = 12,58 cm³; m totale = 100 g.",
+        "d = 100/12,58 = <b>7,95 g/cm³</b> (non la media 8,05: non è la media delle densità!)."
+      ],
+      "prova": {
+        "domanda": "Un cubetto da 27 g occupa 10 cm³. Qual è la densità?",
+        "opzioni": [
+          "0,37 g/cm³",
+          "2,7 g/cm³",
+          "270 g/cm³",
+          "37 g/cm³"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "27/10 = 2,7: è alluminio."
+      },
+      "perche": "Se due campioni hanno la stessa densità non è detto siano lo stesso materiale, ma se hanno densità diversa non lo sono: la densità è un test di esclusione, come il punto di fusione."
+    },
+    {
+      "testo": "<b>Temperatura assoluta</b>. La scala Kelvin parte dallo zero assoluto: <b>T(K) = t(°C) + 273,15</b>. Gli intervalli sono uguali: 1 K = 1 °C di differenza. 25 °C = 298,15 K ≈ 298 K; 37 °C = 310,15 K. Le temperature in K sono sempre positive e sono quelle richieste dalle leggi dei gas. Non esiste \"−5 K\". Una variazione di 10 °C equivale a 10 K, ma il rapporto tra temperature ha senso solo in kelvin: 20 °C non è \"il doppio\" di 10 °C.",
+      "esempio_svolto": [
+        "Converti 25 °C, −196 °C (azoto liquido) e 100 °C in kelvin.",
+        "25 + 273,15 = <b>298,15 K</b>.",
+        "−196 + 273,15 = <b>77,15 K</b>.",
+        "100 + 273,15 = <b>373,15 K</b>."
+      ],
+      "prova": {
+        "domanda": "0 K corrisponde a…",
+        "opzioni": [
+          "−273,15 °C",
+          "0 °C",
+          "−100 °C",
+          "273,15 °C"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lo zero assoluto è −273,15 °C."
+      },
+      "perche": "Zero assoluto = nessuna energia termica disponibile da cedere: la scala parte da lì per avere un senso fisico nei rapporti. È la ragione per cui nelle formule dei gas non si usano mai i °C."
+    },
+    {
+      "testo": "<b>Cifre significative nei calcoli</b>. Nei prodotti e quozienti il risultato ha le cifre significative del dato meno preciso. Per m = 12,50 g e V = 4,3 mL: d = 12,50/4,3 = 2,907… → <b>2,9 g/mL</b> (2 cifre). Un valore esatto (per definizione, come 1000 mL = 1 L) non limita le cifre. Il numero di cifre mostra la precisione dello strumento: una bilancia al centesimo di grammo dà 12,50 g, un cilindro graduato da 1 mL dà 4 mL al più due cifre.",
+      "esempio_svolto": [
+        "m = 12,50 g; V = 4,3 mL. Densità con le cifre corrette.",
+        "Calcolatrice: 2,9069…",
+        "Dato meno preciso: 4,3 (2 cifre).",
+        "d = <b>2,9 g/mL</b>."
+      ],
+      "prova": {
+        "domanda": "Moltiplicando 3,00 (3 cifre) per 0,25 (2 cifre) il risultato avrà…",
+        "opzioni": [
+          "2 cifre significative",
+          "1 cifra significativa",
+          "3 cifre significative",
+          "5 cifre significative"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Conta il dato con meno cifre significative: 2."
+      },
+      "perche": "La precisione del risultato non può superare quella dei dati. Riportare 2,9070 g/mL farebbe credere di aver misurato il volume al decimillesimo."
+    },
+    {
+      "testo": "<b>Esercizio completo</b>. Un liquido incognito ha massa 78,9 g e volume 100,0 mL a 20 °C: d = 0,789 g/mL, valore dell'etanolo. Un recipiente contiene 8,0 L di quel liquido: massa = 8000 mL · 0,789 g/mL = 6312 g ≈ <b>6,3 kg</b>. Se la temperatura sale, il volume aumenta e la densità <b>diminuisce</b> (massa costante): per questo la densità si riporta sempre con la temperatura.",
+      "esempio_svolto": [
+        "Etanolo a 20 °C (0,789 g/mL): massa di 8,0 L e volume di un campione di 500 g.",
+        "8,0 L = 8000 mL: m = 8000 · 0,789 = 6312 g ≈ <b>6,3 kg</b> (2 cifre).",
+        "V = 500/0,789 = <b>634 mL</b>."
+      ],
+      "prova": {
+        "domanda": "Scaldando un liquido a massa costante la densità…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta uguale",
+          "diventa nulla"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il volume cresce, la massa no: d = m/V diminuisce."
+      },
+      "perche": "Il volume dipende dalla temperatura, la massa no: per misure di precisione si preferisce pesare. Nei laboratori si preparano le soluzioni per massa e non per volume proprio per questo motivo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Massa (g) di 2,5 L di etanolo (d = 0,789 g/mL):",
+      "risposta_numerica": 1972.5,
+      "tolleranza": 1,
+      "suggerimento": "Converti 2,5 L in mL.",
+      "spiegazione": "2500 · 0,789 = 1972,5."
+    },
+    {
+      "domanda": "Volume (mL) occupato da 75 g di etanolo (d = 0,789 g/mL):",
+      "risposta_numerica": 95.1,
+      "tolleranza": 0.2,
+      "suggerimento": "V = m/d.",
+      "spiegazione": "75/0,789 = 95,06."
+    },
+    {
+      "domanda": "Volume (cm³) di una barra d'oro di 1,0 kg (d = 19,3 g/cm³):",
+      "risposta_numerica": 51.8,
+      "tolleranza": 0.1,
+      "suggerimento": "Converti kg in g.",
+      "spiegazione": "1000/19,3 = 51,8."
+    },
+    {
+      "domanda": "Densità (g/cm³) di una lega fatta da 50 g di rame (8,96 g/cm³) e 50 g di zinco (7,14 g/cm³), con volumi additivi:",
+      "risposta_numerica": 7.95,
+      "tolleranza": 0.02,
+      "suggerimento": "Somma i volumi, non le densità.",
+      "spiegazione": "100/12,58 = 7,95."
+    },
+    {
+      "domanda": "Temperatura in K corrispondente a −196 °C (arrotonda all'intero):",
+      "risposta_numerica": 77,
+      "tolleranza": 0.6,
+      "suggerimento": "T = t + 273,15.",
+      "spiegazione": "77,15 K."
+    },
+    {
+      "domanda": "Un blocco da 810 g ha volume 300 cm³. Densità in kg/m³:",
+      "risposta_numerica": 2700,
+      "tolleranza": 1,
+      "suggerimento": "1 g/cm³ = 1000 kg/m³.",
+      "spiegazione": "810/300 = 2,7 g/cm³ = 2700 kg/m³."
+    },
+    {
+      "domanda": "Quale scrittura ha il numero corretto di cifre significative per 12,50 g / 4,3 mL?",
+      "opzioni": [
+        "2,907 g/mL",
+        "2,9 g/mL",
+        "2,9070 g/mL",
+        "3 g/mL"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "2,9 g/mL",
+      "spiegazione": "Il dato con meno cifre (4,3) ne ha 2."
+    },
+    {
+      "domanda": "Una variazione di temperatura di 10 °C equivale a…",
+      "opzioni": [
+        "10 K",
+        "283 K",
+        "−263 K",
+        "10,15 K"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "10 K",
+      "spiegazione": "Gli intervalli di °C e K coincidono."
+    },
+    {
+      "domanda": "Un liquido ha d = 1,26 g/mL. Quanti mL occorrono per 0,50 kg?",
+      "risposta_numerica": 397,
+      "tolleranza": 1,
+      "suggerimento": "0,50 kg = 500 g.",
+      "spiegazione": "500/1,26 = 396,8."
+    }
+  ]
+}

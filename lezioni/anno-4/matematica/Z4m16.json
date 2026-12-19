@@ -1,0 +1,360 @@
+{
+  "id": "Z4m16",
+  "titolo": "Tronchi di piramide e di cono",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quanta acqua entra in un secchio? Il secchio non è un cilindro e non è un cono: è un cono a cui hanno tagliato la punta. Si chiama tronco di cono.",
+    "goals": [
+      "Usare la similitudine tra sezione e base (rapporti k, k², k³)",
+      "Ricavare il tronco come differenza di due solidi",
+      "Calcolare volume e superficie del tronco",
+      "Applicare le formule a secchi, bicchieri e paralumi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Taglia una piramide (o un cono) con un piano <b>parallelo alla base</b>. La sezione è simile alla base. Se dista d dal vertice e l'altezza totale è H, il rapporto di similitudine è <b>k = d/H</b>. Le lunghezze stanno nel rapporto <b>k</b>, le aree nel rapporto <b>k²</b>, i volumi nel rapporto <b>k³</b>. La parte che resta tra sezione e base è il <b>tronco</b>.",
+      "esempio_svolto": [
+        "Piramide a base quadrata di lato 6 e altezza 12, tagliata a 8 dal vertice.",
+        "k = 8/12 = 2/3.",
+        "Lato della sezione: 6·2/3 = <b>4</b>; area 16 = 36·(2/3)² ✓.",
+        "Volume della punta: 16·8/3 = 128/3 ≈ 42,67, cioè 144·(2/3)³ (144 è il volume dell'intera)."
+      ],
+      "prova": {
+        "domanda": "Una piramide con base di area 100 viene tagliata a metà altezza. Area della sezione?",
+        "opzioni": [
+          "50",
+          "25",
+          "12,5",
+          "75"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "k = 1/2, quindi l'area è 100·k² = 25."
+      },
+      "perche": "Se dimezzi tutte le lunghezze l'area diventa un quarto (due dimensioni) e il volume un ottavo (tre dimensioni). Il tronco non è simile al solido intero, la punta tagliata sì."
+    },
+    {
+      "testo": "Il volume del tronco è la <b>differenza</b> tra il solido intero e la punta. Con aree delle basi A₁ (maggiore) e A₂ (minore) e altezza h del tronco: <b>V = h/3·(A₁ + A₂ + √(A₁·A₂))</b>. Per il tronco di cono di raggi r₁ e r₂: <b>V = πh/3·(r₁² + r₂² + r₁·r₂)</b>.",
+      "esempio_svolto": [
+        "Tronco di piramide con basi quadrate di lati 6 e 3, altezza 4.",
+        "A₁ = 36, A₂ = 9, √(A₁A₂) = 18.",
+        "V = 4/3·(36 + 9 + 18) = 4/3·63 = <b>84</b>.",
+        "Controllo come differenza: la punta ha lato 3, metà di 6, quindi altezza metà dell'intera: H − H/2 = 4, H = 8.",
+        "Intera: 36·8/3 = 96; punta: 9·4/3 = 12; 96 − 12 = <b>84</b> ✓."
+      ],
+      "prova": {
+        "domanda": "Tronco di piramide con basi di area 16 e 1 e altezza 9. Volume?",
+        "opzioni": [
+          "76,5",
+          "51",
+          "153",
+          "63"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "V = 9/3·(16 + 1 + 4) = 3·21 = 63. Il valore 76,5 userebbe la media delle aree."
+      },
+      "perche": "La formula si ottiene da V grande − V piccolo con la similitudine. Se A₂ = 0 si ritrova la piramide, h/3·A₁. Se A₁ = A₂ = A si ritrova il prisma: h/3·3A = hA.",
+      "interattivo": true
+    },
+    {
+      "testo": "Superficie laterale del <b>tronco di cono</b>: <b>S = π(r₁ + r₂)·a</b>, dove <b>a</b> è l'apotema, a = √(h² + (r₁ − r₂)²). La superficie totale aggiunge πr₁² + πr₂². Per un <b>tronco di piramide regolare</b>: S<sub>lat</sub> = ½(P₁ + P₂)·a, con P₁ e P₂ perimetri delle basi e a apotema del tronco.",
+      "esempio_svolto": [
+        "Tronco di cono con r₁ = 5, r₂ = 2, h = 4.",
+        "Apotema a = √(4² + 3²) = <b>5</b>.",
+        "S<sub>lat</sub> = π·(5 + 2)·5 = <b>35π ≈ 109,96</b>.",
+        "Volume = π·4/3·(25 + 4 + 10) = <b>52π ≈ 163,36</b>.",
+        "Superficie totale = 35π + 25π + 4π = <b>64π ≈ 201,06</b>."
+      ],
+      "prova": {
+        "domanda": "Tronco di cono con r₁ = 5, r₂ = 2 e apotema 5. Superficie laterale?",
+        "opzioni": [
+          "35π",
+          "70π",
+          "25π",
+          "17,5π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "π·(5 + 2)·5 = 35π. Il valore 70π userebbe 2π invece di π."
+      },
+      "perche": "Srotolata, la superficie laterale è un trapezio circolare: media delle due circonferenze (2πr₁ e 2πr₂) per il lato obliquo. È la regola del trapezio, (base maggiore + base minore)/2 · altezza."
+    },
+    {
+      "testo": "Secchi, bicchieri, vasi, paralumi: sono tronchi di cono. Per la <b>capacità</b> serve il volume (1 dm³ = 1 litro = 1000 cm³). Per il <b>materiale</b> (lamiera, stoffa) serve la superficie laterale; per il fondo si aggiunge πr² del cerchio minore. Se manca una misura si usa la similitudine o Pitagora sull'apotema.",
+      "esempio_svolto": [
+        "Secchio: raggio della bocca 15 cm, del fondo 10 cm, altezza 24 cm.",
+        "V = π·24/3·(225 + 100 + 150) = 8π·475 = <b>3800π ≈ 11 938 cm³ ≈ 11,94 L</b>.",
+        "Apotema a = √(24² + 5²) = √601 ≈ 24,52 cm.",
+        "Lamiera laterale = π·(15 + 10)·24,52 ≈ <b>1925 cm²</b>.",
+        "Con il fondo (π·10² ≈ 314 cm²): circa <b>2240 cm²</b>."
+      ],
+      "prova": {
+        "domanda": "Un tronco di cono ha volume 11 938 cm³. In litri è circa…",
+        "opzioni": [
+          "119 L",
+          "1,19 L",
+          "11,9 L",
+          "11 938 L"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "1 litro = 1000 cm³, quindi 11 938 cm³ = 11,938 L."
+      },
+      "perche": "L'errore più comune è il passaggio da cm³ a litri: 11 938 cm³ sono 11,938 dm³, cioè quasi 12 litri. Un secchio ha un solo fondo e di solito è aperto sopra."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Tronco di piramide con basi quadrate di lati 8 e 2 e altezza 6. Volume?",
+      "risposta_numerica": 168,
+      "tolleranza": 0.05,
+      "suggerimento": "V = h/3·(A₁ + A₂ + √(A₁A₂)).",
+      "spiegazione": "A₁ = 64, A₂ = 4, √ = 16: 2·84 = 168."
+    },
+    {
+      "domanda": "Bicchiere a forma di tronco di cono: raggio della bocca 4 cm, del fondo 3 cm, altezza 10 cm. Capacità in cm³ (un decimale).",
+      "risposta_numerica": 387.5,
+      "tolleranza": 0.6,
+      "suggerimento": "V = πh/3·(r₁² + r₂² + r₁r₂).",
+      "spiegazione": "10π/3·(16 + 9 + 12) = 370π/3 ≈ 387,5."
+    },
+    {
+      "domanda": "Paralume: tronco di cono con r₁ = 10 cm, r₂ = 5 cm, h = 12 cm. Superficie laterale in cm² (un decimale).",
+      "risposta_numerica": 612.6,
+      "tolleranza": 0.5,
+      "suggerimento": "Prima l'apotema: √(h² + (r₁ − r₂)²).",
+      "spiegazione": "a = 13, S = π·15·13 = 195π ≈ 612,6."
+    },
+    {
+      "domanda": "Una piramide viene tagliata a un terzo dell'altezza a partire dal vertice. Il volume della punta è … dell'intera.",
+      "opzioni": [
+        "1/9",
+        "1/27",
+        "1/3",
+        "1/6"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "1/27",
+      "spiegazione": "k = 1/3 e i volumi stanno come k³ = 1/27."
+    },
+    {
+      "domanda": "Qual è l'errore in V = h·(A₁ + A₂)/2 per un tronco di piramide?",
+      "opzioni": [
+        "La media delle aree sovrastima il volume",
+        "È la formula giusta",
+        "Manca il fattore 1/3 sulla somma",
+        "Va usato solo A₁"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La media delle aree sovrastima il volume",
+      "spiegazione": "Con basi 36 e 9 e h = 4 dà 90, mentre il volume è 84: la sezione diminuisce come k², non linearmente."
+    },
+    {
+      "domanda": "Piramide con base di area 144 tagliata a un terzo dell'altezza dal vertice. Area della sezione.",
+      "risposta_numerica": 16,
+      "tolleranza": 0.01,
+      "suggerimento": "Aree nel rapporto k².",
+      "spiegazione": "144·(1/3)² = 16."
+    },
+    {
+      "domanda": "Tronco di cono con r₁ = 6, r₂ = 3, h = 4. Volume in unità di π.",
+      "risposta_numerica": 84,
+      "tolleranza": 0.01,
+      "suggerimento": "V = πh/3·(r₁² + r₂² + r₁r₂).",
+      "spiegazione": "4/3·(36 + 9 + 18) = 84."
+    },
+    {
+      "domanda": "Nella formula del tronco, se A₂ = 0 (la punta tagliata sparisce) si ottiene…",
+      "opzioni": [
+        "il volume di un prisma",
+        "un volume nullo",
+        "il doppio della piramide",
+        "il volume della piramide intera"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il volume della piramide intera",
+      "spiegazione": "V = h/3·(A₁ + 0 + 0) = h/3·A₁."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m2-16a",
+      "type": "problema",
+      "lez": "Z4m16",
+      "mod": "gs",
+      "liv": "base",
+      "titolo": "Tronco di piramide quadrata",
+      "min": 7,
+      "q": "Un tronco di piramide ha per basi due quadrati di lati 10 cm e 4 cm. L’altezza del tronco è 6 cm.",
+      "dati": [
+        "L₁ = 10 cm",
+        "L₂ = 4 cm",
+        "h = 6 cm"
+      ],
+      "parti": [
+        {
+          "q": "Rapporto di similitudine k tra la punta tagliata e la piramide intera.",
+          "sol": {
+            "v": 0.4
+          },
+          "hint": [
+            "k è il rapporto tra i lati delle basi: 4/10."
+          ],
+          "svolto": [
+            "k = 4/10 = 0,4."
+          ]
+        },
+        {
+          "q": "Altezza dell’intera piramide (cm).",
+          "sol": {
+            "v": 10,
+            "u": "cm"
+          },
+          "hint": [
+            "H − 0,4H = 6."
+          ],
+          "svolto": [
+            "0,6·H = 6, quindi H = 10 cm."
+          ]
+        },
+        {
+          "q": "Volume del tronco (cm³).",
+          "sol": {
+            "v": 312,
+            "u": "cm^3"
+          },
+          "hint": [
+            "V = h/3·(A₁ + A₂ + √(A₁A₂)): A₁ = 100, A₂ = 16."
+          ],
+          "errs": [
+            {
+              "v": 348,
+              "msg": "Hai usato la media delle aree per l’altezza ((100 + 16)/2·6): manca il termine con la radice e il fattore 1/3."
+            }
+          ],
+          "svolto": [
+            "V = 6/3·(100 + 16 + 40) = 2·156 = 312 cm³.",
+            "Controllo: 100·10/3 − 16·4/3 = 333,33 − 21,33 = 312."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-16b",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "Z4m16",
+      "mod": "gs",
+      "liv": "medio",
+      "titolo": "Lato incognito della base minore",
+      "q": "Un tronco di piramide ha basi quadrate di lati 6 cm e x cm, altezza 4 cm e volume 84 cm³. Scrivi le soluzioni dell’equazione; solo una ha senso geometrico.",
+      "eq": "4/3*(36+x^2+6*x)=84",
+      "sol": [
+        "-9",
+        "3"
+      ],
+      "min": 6,
+      "hint": [
+        "Moltiplica per 3/4: 36 + x² + 6x = 63."
+      ],
+      "svolto": [
+        {
+          "e": "x^2+6*x-27=0",
+          "c": "porto tutto a sinistra"
+        },
+        {
+          "e": "(x+9)*(x-3)=0",
+          "c": "scompongo"
+        },
+        {
+          "e": "x=-9; x=3",
+          "c": "x = 3 è l’unica accettabile"
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-16c",
+      "type": "problema",
+      "lez": "Z4m16",
+      "mod": "gs",
+      "liv": "verifica",
+      "titolo": "Il secchio",
+      "min": 10,
+      "q": "Un secchio è un tronco di cono: raggio della bocca 15 cm, del fondo 9 cm, altezza 8 cm.",
+      "dati": [
+        "r₁ = 15 cm",
+        "r₂ = 9 cm",
+        "h = 8 cm"
+      ],
+      "parti": [
+        {
+          "q": "Apotema del tronco.",
+          "sol": {
+            "v": 10,
+            "u": "cm"
+          },
+          "hint": [
+            "a = √(h² + (r₁ − r₂)²)."
+          ],
+          "svolto": [
+            "a = √(64 + 36) = 10 cm."
+          ]
+        },
+        {
+          "q": "Volume (cm³, un decimale).",
+          "sol": {
+            "v": 3694.5,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "V = πh/3·(r₁² + r₂² + r₁r₂)."
+          ],
+          "svolto": [
+            "V = π·8/3·(225 + 81 + 135) = π·8/3·441 = 1176π ≈ 3694,5 cm³.",
+            "Controllo: cono intero con H = 20, π/3·(225·20 − 81·12) = 1176π ✓."
+          ]
+        },
+        {
+          "q": "Capacità in litri (due decimali).",
+          "sol": {
+            "v": 3.69,
+            "u": "L",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "1 litro = 1000 cm³."
+          ],
+          "errs": [
+            {
+              "v": 3694.5,
+              "msg": "Hai dato i cm³: dividi per 1000 per avere i litri."
+            }
+          ],
+          "svolto": [
+            "3694,5 cm³ = 3,69 L."
+          ]
+        },
+        {
+          "q": "Lamiera per la superficie laterale e il fondo (cm², un decimale).",
+          "sol": {
+            "v": 1008.5,
+            "u": "cm^2",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Laterale π(r₁ + r₂)·a, più il cerchio minore."
+          ],
+          "errs": [
+            {
+              "v": 1460.8,
+              "msg": "Il fondo è il cerchio di raggio minore (9 cm), non quello della bocca."
+            }
+          ],
+          "svolto": [
+            "Laterale: π·24·10 = 240π; fondo: π·81 = 81π; totale 321π ≈ 1008,5 cm²."
+          ]
+        }
+      ]
+    }
+  ]
+}

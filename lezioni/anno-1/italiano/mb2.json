@@ -1,0 +1,138 @@
+{
+  "id": "mb2",
+  "titolo": "La Bibbia come testo letterario",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "La Bibbia è il libro più diffuso al mondo e una miniera di storie, immagini e modi di dire: \"il diluvio universale\", \"il giudizio di Salomone\", \"la parabola del figliol prodigo\". Qui la leggiamo come letteratura, indipendentemente dalla fede.",
+    "goals": [
+      "Descrivere la struttura della Bibbia",
+      "Riconoscere i generi letterari",
+      "Conoscere alcune storie e il loro significato",
+      "Riconoscere modi di dire di origine biblica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>Bibbia</b> (\"i libri\") è una raccolta di testi scritti in secoli diversi. Si divide in <b>Antico Testamento</b> (scritto in ebraico, sacro per gli ebrei e i cristiani: 46 libri nel canone cattolico) e <b>Nuovo Testamento</b> (in greco, solo cristiano: 4 Vangeli, Atti, Lettere, Apocalisse: 27 libri). I <b>generi</b>: racconti (Genesi, Esodo), leggi (Levitico), libri storici, poesia (Salmi, Cantico dei cantici), sapienza (Proverbi, Giobbe), profezia, vangeli, lettere.",
+      "spiegazioni_alternative": [
+        "\"Biblia\" in greco = i libri. Genesi = origine. Esodo = uscita dall'Egitto. Vangelo = buona notizia."
+      ],
+      "esempio_svolto": [
+        "Genesi, inizio: due racconti della creazione. Diluvio e arca di Noè. Torre di Babele. Abramo.",
+        "Esodo: Mosè libera il popolo dall'Egitto e riceve le Tavole della Legge."
+      ],
+      "prova": {
+        "domanda": "La parola \"Vangelo\" significa…",
+        "opzioni": [
+          "buona notizia",
+          "libro",
+          "legge",
+          "profezia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dal greco euangélion."
+      },
+      "perche": "Non è un libro unico ma una \"biblioteca\": ogni libro ha autori, tempi e generi diversi. Va letto tenendo conto del genere: una parabola non è un resoconto storico, un salmo è una preghiera in versi."
+    },
+    {
+      "testo": "<b>Il linguaggio biblico</b>: usa molte <b>immagini</b> concrete (il pastore, il deserto, la vigna), il <b>parallelismo</b> (ripetizione dello stesso concetto con parole diverse, tipico dei Salmi), i <b>simboli</b> (acqua, fuoco, numeri 3, 7, 12, 40) e le <b>parabole</b>: brevi storie con un insegnamento (il buon samaritano, il figliol prodigo, il seminatore). Non spiega: racconta, lasciando al lettore il compito di capire.",
+      "spiegazioni_alternative": [
+        "Il 40 ricorre spesso (40 giorni di diluvio, 40 anni nel deserto): indica un periodo di prova."
+      ],
+      "esempio_svolto": [
+        "Parabola del buon samaritano (in sintesi): un viandante aggredito viene ignorato da due persone rispettabili e soccorso da uno straniero disprezzato. Messaggio: il prossimo è chi si prende cura, non chi è del nostro gruppo."
+      ],
+      "prova": {
+        "domanda": "Una parabola è…",
+        "opzioni": [
+          "una breve storia con un insegnamento",
+          "una preghiera in versi",
+          "una legge",
+          "un elenco di re"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Racconto simbolico."
+      },
+      "perche": "Le immagini concrete rendevano il messaggio memorabile per chi non sapeva leggere: il pastore che cerca la pecora smarrita dice la cura di Dio per ogni persona in un'immagine che tutti capiscono."
+    },
+    {
+      "testo": "<b>La Bibbia nella lingua e nella cultura</b>. Modi di dire di origine biblica: <b>il capro espiatorio</b>, <b>la manna dal cielo</b>, <b>Davide contro Golia</b> (piccoli che sfidano i grandi), <b>il giudizio di Salomone</b>, <b>porgere l'altra guancia</b>, <b>lavarsene le mani</b> (Ponzio Pilato), <b>il figliol prodigo</b>. E poi l'arte: Michelangelo, Caravaggio, Dante e Milton si sono nutriti delle storie bibliche. Sapere queste storie permette di capire la letteratura e la pittura europea.",
+      "spiegazioni_alternative": [
+        "Quando trovi un riferimento biblico in un testo, chiediti: a quale storia rimanda? Che cosa aggiunge al significato?"
+      ],
+      "esempio_svolto": [
+        "\"Lavarsene le mani\" = rifiutare ogni responsabilità, come Pilato che si lava le mani davanti alla folla (Vangelo)."
+      ],
+      "prova": {
+        "domanda": "\"Davide contro Golia\" indica…",
+        "opzioni": [
+          "un piccolo che sfida un grande",
+          "un'alleanza",
+          "un tradimento",
+          "una festa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il pastorello batte il gigante."
+      },
+      "perche": "Per secoli la Bibbia è stata il serbatoio di immagini di tutta la cultura occidentale: senza conoscerla, perdi un pezzo di Dante, di Manzoni, di Leopardi e di molti film."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti libri ha circa il Nuovo Testamento?",
+      "risposta_numerica": 27,
+      "tolleranza": 0.5,
+      "suggerimento": "Vangeli, Atti, lettere, Apocalisse.",
+      "spiegazione": "27."
+    },
+    {
+      "domanda": "Il Nuovo Testamento è scritto in…",
+      "opzioni": [
+        "greco",
+        "ebraico",
+        "latino",
+        "aramaico soltanto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "greco",
+      "spiegazione": "Greco koiné."
+    },
+    {
+      "domanda": "Esodo racconta…",
+      "opzioni": [
+        "l'uscita dall'Egitto",
+        "la creazione",
+        "il diluvio",
+        "la nascita di Gesù"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'uscita dall'Egitto",
+      "spiegazione": "Mosè."
+    },
+    {
+      "domanda": "Il parallelismo è tipico…",
+      "opzioni": [
+        "dei Salmi",
+        "delle lettere",
+        "dei vangeli",
+        "delle leggi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dei Salmi",
+      "spiegazione": "Poesia ebraica."
+    },
+    {
+      "domanda": "La Bibbia, letta come letteratura, è…",
+      "opzioni": [
+        "una raccolta di testi di vari generi",
+        "un romanzo unico con un solo autore",
+        "un trattato scientifico sull'origine del mondo",
+        "un diario personale di un solo profeta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una raccolta di testi di vari generi",
+      "spiegazione": "Biblioteca."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "it32",
+  "titolo": "I complementi indiretti più comuni",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "I complementi indiretti sono le informazioni \"extra\" che arrivano con una preposizione: a chi, di chi, dove, quando, con che cosa. Sono tanti, ma i principali si riconoscono con una domanda.",
+    "goals": [
+      "Riconoscere specificazione, termine e agente",
+      "Riconoscere i complementi di luogo e tempo",
+      "Riconoscere mezzo, modo, causa, compagnia"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Specificazione</b> (di chi? di che cosa?): <b>il libro di Marco</b>. <b>Termine</b> (a chi? a che cosa?): <b>do il libro a Luca</b>. <b>Agente</b> (da chi? con verbo passivo): <b>La casa è costruita dall'architetto</b>. <b>Causa efficiente</b>: con passivo e cosa che causa (<b>La strada è allagata dalla pioggia</b>).",
+      "spiegazioni_alternative": [
+        "Sostituisci con la domanda. \"La borsa di Anna\" → di chi? → specificazione. \"Ho scritto ad Anna\" → a chi? → termine."
+      ],
+      "esempio_svolto": [
+        "\"Il libro di Marco è piaciuto a Luca\"",
+        "di Marco: specificazione. a Luca: termine."
+      ],
+      "prova": {
+        "domanda": "\"Ho regalato un libro a Marta\": \"a Marta\" è…",
+        "opzioni": [
+          "complemento di termine",
+          "specificazione",
+          "agente",
+          "luogo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A chi ho regalato?"
+      },
+      "perche": "Ogni complemento risponde a una domanda: usala come test. Non basta guardare la preposizione, perché \"di\" e \"a\" hanno molti usi."
+    },
+    {
+      "testo": "<b>Luogo</b>: stato (<b>sono a Roma</b>), moto a (<b>vado a Roma</b>), moto da (<b>vengo da Roma</b>), moto per (<b>passo per Firenze</b>). <b>Tempo</b>: determinato (<b>arrivo alle otto</b>), continuato (<b>dormo per otto ore</b>). <b>Mezzo</b> (con che cosa?): <b>scrivo con la penna</b>. <b>Modo</b> (come?): <b>parla con calma</b>.",
+      "spiegazioni_alternative": [
+        "Per i complementi di luogo fai la domanda con il verbo di moto: \"Vado dove?\" → moto a luogo. \"Vengo da dove?\" → moto da luogo."
+      ],
+      "esempio_svolto": [
+        "\"Marta torna da Milano a casa\"",
+        "da Milano: moto da luogo. a casa: moto a luogo."
+      ],
+      "prova": {
+        "domanda": "\"Scrivo con la matita\": \"con la matita\" è…",
+        "opzioni": [
+          "complemento di mezzo",
+          "di modo",
+          "di compagnia",
+          "di causa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con che cosa scrivo?"
+      },
+      "perche": "Il complemento di luogo si divide in quattro tipi: lo stesso luogo può essere meta, partenza, passaggio o punto fermo."
+    },
+    {
+      "testo": "<b>Compagnia</b> (con chi?): <b>vado al cinema con Anna</b>. <b>Unione</b> (con che cosa, unito a?): <b>un caffè con latte</b>. <b>Causa</b> (perché?): <b>tremo per il freddo</b>. <b>Fine</b> (a quale scopo?): <b>studio per il diploma</b>. <b>Argomento</b> (di che cosa si parla?): <b>parlo di storia</b>. <b>Materia</b> (di che materiale?): <b>un anello d'oro</b>.",
+      "spiegazioni_alternative": [
+        "Cerca la domanda: \"con chi?\" compagnia, \"perché?\" causa, \"per quale scopo?\" fine, \"di che cosa è fatto?\" materia."
+      ],
+      "prova": {
+        "domanda": "\"Un tavolo di legno\": \"di legno\" è…",
+        "opzioni": [
+          "complemento di materia",
+          "di specificazione",
+          "di causa",
+          "di mezzo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Di che materiale è fatto?"
+      },
+      "perche": "Questi complementi arricchiscono la frase: il lettore capisce chi, perché, per cosa."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"La macchina di mio padre\": \"di mio padre\" è…",
+      "opzioni": [
+        "specificazione (di chi?)",
+        "termine (a chi o a che cosa?)",
+        "agente (da chi è fatta?)",
+        "luogo (in quale luogo?)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "specificazione (di chi?)",
+      "spiegazione": "Di chi?"
+    },
+    {
+      "domanda": "\"Vado a scuola in bicicletta\": \"in bicicletta\" è…",
+      "opzioni": [
+        "mezzo",
+        "modo",
+        "luogo",
+        "compagnia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "mezzo",
+      "spiegazione": "Con quale mezzo?"
+    },
+    {
+      "domanda": "\"Rido per la gioia\": \"per la gioia\" è…",
+      "opzioni": [
+        "causa",
+        "fine",
+        "mezzo",
+        "tempo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "causa",
+      "spiegazione": "Perché rido?"
+    },
+    {
+      "domanda": "\"Sono stato accompagnato dal professore\": \"dal professore\" è…",
+      "opzioni": [
+        "complemento d'agente",
+        "complemento di luogo",
+        "di termine",
+        "di specificazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "complemento d'agente",
+      "spiegazione": "Passivo + da."
+    }
+  ]
+}

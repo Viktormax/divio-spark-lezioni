@@ -1,0 +1,306 @@
+{
+  "id": "po3",
+  "titolo": "Prodotti notevoli",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Certi prodotti compaiono così spesso che conviene impararli a memoria: (a + b)² non è a² + b². Sono scorciatoie che ti salvano da lunghi calcoli, e le userai anche per scomporre.",
+    "goals": [
+      "Sviluppare il quadrato di un binomio",
+      "Riconoscere la somma per differenza",
+      "Vedere perché valgono con i quadrati di aree"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Quadrato di un binomio</b>: <b>(a + b)² = a² + 2ab + b²</b>. Non dimenticare il <b>doppio prodotto</b> 2ab. Il quadrato di una differenza è (a − b)² = a² − 2ab + b². Guarda il quadrato diviso in quattro pezzi.",
+      "spiegazioni_alternative": [
+        "(a + b)² non è a² + b²: manca il doppio prodotto 2ab. Disegna un quadrato di lato a + b: contiene un quadrato a², un quadrato b² e due rettangoli ab. Per la differenza, (a − b)² = a² − 2ab + b²."
+      ],
+      "esempio_svolto": [
+        "(2x + 3)²",
+        "a = 2x, b = 3.",
+        "a² = 4x², 2ab = 12x, b² = 9.",
+        "<b>4x² + 12x + 9</b>."
+      ],
+      "prova": {
+        "domanda": "(x + 5)² = ?",
+        "opzioni": [
+          "x² + 10x + 25",
+          "x² + 25",
+          "x² + 5x + 25",
+          "x² + 10x + 10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 · x · 5 = 10x."
+      },
+      "perche": "Un quadrato di lato a + b contiene un quadrato a², uno b² e due rettangoli ab. L'errore \"a² + b²\" dimentica i due rettangoli.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Somma per differenza</b>: <b>(a + b)(a − b) = a² − b²</b>. I termini in ab si annullano. Muovi i cursori: l'area a² − b² ha la stessa area di un rettangolo (a + b)(a − b).",
+      "spiegazioni_alternative": [
+        "Somma per differenza: (a + b)(a − b) = a² − ab + ab − b² = a² − b². I termini di mezzo si annullano. Esempio: 51 · 49 = (50+1)(50−1) = 2500 − 1 = 2499."
+      ],
+      "esempio_svolto": [
+        "(3x + 2)(3x − 2)",
+        "a = 3x, b = 2.",
+        "<b>9x² − 4</b>."
+      ],
+      "prova": {
+        "domanda": "(x − 7)(x + 7) = ?",
+        "opzioni": [
+          "x² − 49",
+          "x² + 49",
+          "x² − 14x + 49",
+          "x² − 14"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Differenza di quadrati."
+      },
+      "perche": "Se togli il quadratino b² dall'angolo di un quadrato a², l'avanzo a forma di L si può tagliare e riordinare in un rettangolo di lati a + b e a − b.",
+      "interattivo": true
+    },
+    {
+      "testo": "Altri prodotti utili: <b>cubo di un binomio</b> (a + b)³ = a³ + 3a²b + 3ab² + b³, e il <b>quadrato di un trinomio</b> (a + b + c)² = a² + b² + c² + 2ab + 2ac + 2bc. Servono meno, ma compaiono in algebra avanzata.",
+      "spiegazioni_alternative": [
+        "Il cubo del binomio ha quattro termini con i coefficienti 1, 3, 3, 1 (riga del triangolo di Tartaglia). Il quadrato del trinomio ha i tre quadrati e i tre doppi prodotti a coppie."
+      ],
+      "prova": {
+        "domanda": "Quanto vale il coefficiente di a²b in (a + b)³?",
+        "opzioni": [
+          "3",
+          "1",
+          "2",
+          "6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I coefficienti sono 1, 3, 3, 1."
+      },
+      "perche": "Seguono lo stesso schema: ogni termine moltiplicato con tutti gli altri. I coefficienti 1, 3, 3, 1 sono i numeri del triangolo di Tartaglia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(x − 4)² = ?",
+      "opzioni": [
+        "x² − 8x + 16",
+        "x² − 16",
+        "x² + 16",
+        "x² − 8x − 16"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x² − 8x + 16",
+      "spiegazione": "2 · x · 4 = 8x."
+    },
+    {
+      "domanda": "(5a + 1)(5a − 1) = ?",
+      "opzioni": [
+        "25a² − 1",
+        "10a² − 1",
+        "25a² + 1",
+        "25a² − 10a + 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "25a² − 1",
+      "spiegazione": "Somma per differenza."
+    },
+    {
+      "domanda": "Quanto vale 101² con (100 + 1)²?",
+      "risposta_numerica": 10201,
+      "tolleranza": 0.01,
+      "suggerimento": "10000 + 200 + 1.",
+      "spiegazione": "10201."
+    },
+    {
+      "domanda": "Quanto vale 99 · 101 con (100 − 1)(100 + 1)?",
+      "risposta_numerica": 9999,
+      "tolleranza": 0.01,
+      "suggerimento": "100² − 1.",
+      "spiegazione": "9999."
+    },
+    {
+      "domanda": "(2x + 3y)² contiene il termine…",
+      "opzioni": [
+        "12xy",
+        "6xy",
+        "5xy",
+        "9xy"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "12xy",
+      "spiegazione": "2 · 2x · 3y."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-po3-a",
+      "type": "espressione",
+      "lez": "po3",
+      "liv": "base",
+      "titolo": "Quadrato di un binomio e riduzione",
+      "q": "Svolgi e riduci.",
+      "start": "(x+2)^2-(x-1)(x+3)",
+      "forma": "ridotta",
+      "hint": [
+        "Sviluppa il quadrato: (a+b)² = a²+2ab+b².",
+        "Poi il prodotto (x−1)(x+3) e togli le parentesi con il segno giusto."
+      ],
+      "svolto": [
+        {
+          "e": "x^2+4x+4-(x^2+2x-3)",
+          "c": "sviluppo i due prodotti"
+        },
+        {
+          "e": "x^2+4x+4-x^2-2x+3",
+          "c": "tolgo le parentesi cambiando i segni"
+        },
+        {
+          "e": "2x+7",
+          "c": "sommo i termini simili"
+        }
+      ],
+      "min": 5,
+      "errs": [
+        {
+          "e": "x^2+4x+4-x^2-2x-3",
+          "msg": "Il meno davanti alla parentesi cambia il segno di tutti i termini, anche dell’ultimo."
+        }
+      ]
+    },
+    {
+      "id": "esm1-ord-a",
+      "type": "ordina",
+      "lez": "po3",
+      "liv": "base",
+      "titolo": "Dimostrazione guidata",
+      "q": "Dimostra che (a+b)² = a²+2ab+b².",
+      "items": [
+        "(a+b)² = (a+b)(a+b)",
+        "= a·a + a·b + b·a + b·b",
+        "= a² + ab + ab + b²",
+        "= a² + 2ab + b²"
+      ]
+    },
+    {
+      "id": "esm1-po3-b",
+      "type": "espressione",
+      "lez": "po3",
+      "liv": "medio",
+      "titolo": "Differenza di due quadrati di binomio",
+      "q": "Svolgi e riduci.",
+      "start": "(2a-3b)^2-(2a+3b)^2",
+      "forma": "ridotta",
+      "hint": [
+        "Sviluppa i due quadrati: nel primo il doppio prodotto è negativo, nel secondo positivo."
+      ],
+      "svolto": [
+        {
+          "e": "4a^2-12ab+9b^2-(4a^2+12ab+9b^2)",
+          "c": "sviluppo i due quadrati"
+        },
+        {
+          "e": "4a^2-12ab+9b^2-4a^2-12ab-9b^2",
+          "c": "tolgo la parentesi"
+        },
+        {
+          "e": "-24ab",
+          "c": "resta solo il doppio prodotto, due volte"
+        }
+      ],
+      "min": 2,
+      "errs": [
+        {
+          "e": "0",
+          "msg": "I due quadrati hanno i doppi prodotti con segno opposto: non si annullano a vicenda."
+        },
+        {
+          "e": "-12ab",
+          "msg": "Il doppio prodotto compare due volte, una per ogni quadrato: −12ab −12ab."
+        }
+      ]
+    },
+    {
+      "id": "esm1-po3-c",
+      "type": "espressione",
+      "lez": "po3",
+      "liv": "medio",
+      "titolo": "Somma per differenza e quadrato",
+      "q": "Svolgi e riduci, poi scrivi in ordine decrescente.",
+      "start": "(x+3)(x-3)+(x-2)^2-2x(x-1)",
+      "forma": [
+        "ridotta",
+        "ordinata"
+      ],
+      "hint": [
+        "(x+3)(x−3) è somma per differenza: x² − 9."
+      ],
+      "svolto": [
+        {
+          "e": "x^2-9+x^2-4x+4-2x^2+2x",
+          "c": "sviluppo i tre termini"
+        },
+        {
+          "e": "-2x-5",
+          "c": "sommo i termini simili: i quadrati si annullano"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "x^2-9+x^2-4x+4-2x^2-2x",
+          "msg": "Il prodotto −2x·(x−1) vale −2x² + 2x: il secondo termine è positivo."
+        }
+      ]
+    },
+    {
+      "id": "esm1-po3-d",
+      "type": "espressione",
+      "lez": "po3",
+      "liv": "verifica",
+      "titolo": "Cubo di binomio",
+      "q": "Riduci l’espressione.",
+      "start": "(x+1)^3-(x-1)^3",
+      "forma": [
+        "ridotta",
+        "ordinata"
+      ],
+      "hint": [
+        "(a+b)³ = a³ + 3a²b + 3ab² + b³. Per (x−1)³ cambiano i segni dei termini con esponente dispari di −1."
+      ],
+      "svolto": [
+        {
+          "e": "x^3+3x^2+3x+1-(x^3-3x^2+3x-1)",
+          "c": "sviluppo i due cubi"
+        },
+        {
+          "e": "x^3+3x^2+3x+1-x^3+3x^2-3x+1",
+          "c": "tolgo la parentesi"
+        },
+        {
+          "e": "6x^2+2",
+          "c": "si annullano x³ e 3x"
+        }
+      ],
+      "min": 2
+    },
+    {
+      "id": "esm1-cmp-a",
+      "type": "completa",
+      "lez": "po3",
+      "liv": "base",
+      "titolo": "Prodotti notevoli da completare",
+      "q": "Completa le formule.",
+      "vars": [
+        "a",
+        "b"
+      ],
+      "righe": [
+        "(a+b)² = a² + {{e:2ab}} + b²",
+        "(a−b)(a+b) = {{e:a^2-b^2}}",
+        "(a−b)³ = a³ − 3a²b + {{e:3ab^2}} − b³",
+        "a³ − b³ = (a − b)({{e:a^2+ab+b^2}})"
+      ]
+    }
+  ]
+}

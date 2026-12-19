@@ -1,0 +1,124 @@
+{
+  "id": "it12",
+  "titolo": "Apostrofo, elisione e maiuscole",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Un apostrofo fuori posto salta all'occhio. Imparare quando si usa evita gli errori più comuni di quinta elementare ancora presenti in prima superiore.",
+    "goals": [
+      "Distinguere elisione e troncamento",
+      "Usare correttamente l'apostrofo con \"un\" e \"qual\"",
+      "Scrivere le maiuscole"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Elisione</b>: cade la vocale finale davanti a un'altra vocale e si segna l'apostrofo (<b>l'amica, dell'albero, un'ora</b>). <b>Troncamento</b>: cade una vocale o una sillaba finale e <b>non si usa l'apostrofo</b> (<b>un amico, qual è, buon anno, un po'</b>, dove l'apostrofo è eccezione perché po' è abbreviazione di poco).",
+      "spiegazioni_alternative": [
+        "Trucco: metti la parola al maschile. Se funziona senza apostrofo (\"un amico\"), al femminile serve l'apostrofo (\"un'amica\").",
+        "\"Qual è\" non ha mai l'apostrofo: davanti a vocale si tronca. Con l'apostrofo si scrive solo \"qual'è\" per errore."
+      ],
+      "esempio_svolto": [
+        "Scegli la forma corretta",
+        "un'amica / un amica → <b>un'amica</b>",
+        "un amico / un'amico → <b>un amico</b>",
+        "qual è / qual'è → <b>qual è</b>"
+      ],
+      "prova": {
+        "domanda": "Quale forma è corretta?",
+        "opzioni": [
+          "un'amica",
+          "un amica",
+          "un'amico",
+          "unn'amica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Femminile con elisione."
+      },
+      "perche": "Con \"un\" maschile non c'è apostrofo (un amico); con il femminile sì (un'amica) perché \"una\" perde la a, e la a è finale femminile."
+    },
+    {
+      "testo": "<b>Maiuscola</b> a inizio frase dopo il punto, per i <b>nomi propri</b> (Marco, Roma, il Po), per titoli e istituzioni (la Repubblica) e per i nomi di feste e di secoli quando scritti per esteso (il Medioevo, il Novecento). I <b>mesi</b> e i <b>giorni</b> in italiano si scrivono con la minuscola, come i nomi dei popoli usati come aggettivi (italiano, francese).",
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Il lunedì vado a Milano",
+          "Il Lunedì vado a Milano",
+          "il lunedì Vado a milano",
+          "Il lunedì vado a milano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Minuscolo per i giorni, maiuscolo per i nomi di città."
+      },
+      "perche": "In inglese lunedì è Monday con maiuscola, in italiano lunedì. Non importare le regole di un'altra lingua."
+    },
+    {
+      "testo": "<b>Errori comuni</b>: <b>c'è</b> (ci è) vs <b>ce</b>; <b>ho/hai/ha/hanno</b> (verbo avere, con la h) vs <b>o, ai, a, anno</b>; <b>l'ho</b> (lo + ho), <b>qui</b> e <b>qua</b> non hanno accento; <b>scuola, quadro, cuore</b> con <b>cu</b> e <b>qu</b> ma non \"cqu\" salvo in <b>acqua, acquistare</b> e pochi altri; <b>pronuncia</b> con la i (non \"pronunzia\" nel registro corrente).",
+      "spiegazioni_alternative": [
+        "Per capire se serve la h: prova a sostituire con \"avevo/avevi/aveva/avevano\". Se funziona, è il verbo avere e serve la h. \"Ho fame\" → \"avevo fame\" funziona. \"Vado a casa\" → \"vado avevo casa\" no, quindi \"a\" senza h."
+      ],
+      "prova": {
+        "domanda": "\"Marco ___ perso il treno.\" Quale?",
+        "opzioni": [
+          "ha",
+          "a",
+          "ah",
+          "à"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "\"Aveva perso\" funziona: serve la h."
+      },
+      "perche": "L'h in \"ho, hai, ha, hanno\" non si pronuncia: serve solo a distinguere il verbo dalle altre parole."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Qual è il tuo nome?\" Che regola vale?",
+      "opzioni": [
+        "Troncamento: niente apostrofo",
+        "Elisione: ci vuole l'apostrofo",
+        "Serve l'accento su qual",
+        "Serve la maiuscola dopo \"qual\""
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Troncamento: niente apostrofo",
+      "spiegazione": "Qual è si scrive senza apostrofo."
+    },
+    {
+      "domanda": "Quale frase è giusta?",
+      "opzioni": [
+        "Un'ora fa ho visto un amico",
+        "Un ora fa ho visto un'amico",
+        "Un'ora fa ho visto un'amico",
+        "Un ora fa ho visto un amico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Un'ora fa ho visto un amico",
+      "spiegazione": "Un'ora (femminile) e un amico (maschile)."
+    },
+    {
+      "domanda": "Quale è scritta bene?",
+      "opzioni": [
+        "Hanno chiamato Luca",
+        "Anno chiamato Luca",
+        "Ano chiamato Luca",
+        "Hano chiamato Luca"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Hanno chiamato Luca",
+      "spiegazione": "Verbo avere: hanno."
+    },
+    {
+      "domanda": "Quale parola va con la maiuscola?",
+      "opzioni": [
+        "Torino",
+        "martedì",
+        "settembre",
+        "italiano (aggettivo)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Torino",
+      "spiegazione": "I nomi propri di città sì."
+    }
+  ]
+}

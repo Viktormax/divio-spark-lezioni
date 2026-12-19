@@ -1,0 +1,149 @@
+{
+  "id": "dq1",
+  "titolo": "Disequazioni di secondo grado",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "x² − 4 > 0. Basta spostare un termine? No: i numeri x che funzionano non sono uno solo, sono intere zone della retta. Il trucco è guardare la parabola e chiedersi dove sta sopra o sotto l'asse.",
+    "goals": [
+      "Collegare disequazione e grafico della parabola",
+      "Risolvere ax² + bx + c ≷ 0 nei tre casi del discriminante",
+      "Scrivere la soluzione come intervalli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La disequazione <b>ax² + bx + c &gt; 0</b> chiede: per quali x la parabola y = ax² + bx + c sta <b>sopra l'asse x</b>? Con <b>&lt; 0</b> chiede dove sta <b>sotto</b>. La parte rossa sull'asse è l'insieme delle soluzioni. Prova a cambiare i coefficienti.",
+      "spiegazioni_alternative": [
+        "Disegna solo uno schizzo: una parabola (verso l'alto o il basso) e le due radici sull'asse. Il resto si legge."
+      ],
+      "esempio_svolto": [
+        "x² − 4 > 0",
+        "Radici: x² = 4, quindi x = −2 e x = 2.",
+        "Parabola con a > 0: sta sopra l'asse fuori dalle radici.",
+        "Soluzione: <b>x &lt; −2 oppure x &gt; 2</b>."
+      ],
+      "prova": {
+        "domanda": "Per x² − 9 < 0 la parabola sta sotto l'asse tra le radici. Quali sono?",
+        "opzioni": [
+          "−3 < x < 3",
+          "x < −3 oppure x > 3",
+          "x < 3",
+          "x > −3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Radici ±3; con a > 0 la parabola è sotto l'asse tra le radici."
+      },
+      "perche": "Il valore y = ax² + bx + c è il segno che cerchiamo. Se il punto del grafico è sopra l'asse, y è positivo; se è sotto, y è negativo. Le radici sono i punti dove il segno cambia.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tutto dipende dal <b>discriminante Δ = b² − 4ac</b>. Con Δ &gt; 0 la parabola taglia l'asse in due punti. Con Δ = 0 lo tocca in uno solo. Con Δ &lt; 0 non lo tocca mai: sta tutta sopra o tutta sotto. Metti Δ = 0 e poi Δ &lt; 0 e guarda la soluzione.",
+      "approfondimento": "x² − 4x + 4 = (x − 2)² è un quadrato: non è mai negativo, e vale 0 solo in x = 2. Per questo la disequazione \">\" lascia fuori proprio quel punto.",
+      "spiegazioni_alternative": [
+        "Disegna la parabola. Se taglia l'asse in due punti, c'è un tratto sopra e uno sotto. Se lo tocca in un punto solo, sta tutta da una parte (tranne quel punto). Se non lo tocca, sta tutta da una parte: tutta sopra o tutta sotto l'asse."
+      ],
+      "esempio_svolto": [
+        "x² − 4x + 4 > 0",
+        "Δ = 16 − 16 = 0, radice doppia x = 2.",
+        "La parabola tocca l'asse in x = 2 e per il resto sta sopra.",
+        "Soluzione: <b>ogni x tranne 2</b>.",
+        "Con x² − 4x + 4 ≥ 0 basterebbe dire \"ogni x\"."
+      ],
+      "prova": {
+        "domanda": "x² + 1 > 0 ha Δ = −4 < 0 e a > 0. Soluzione?",
+        "opzioni": [
+          "Ogni x reale",
+          "Nessun x",
+          "x > 1",
+          "x ≠ 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La parabola sta tutta sopra l'asse."
+      },
+      "perche": "Se la parabola non tocca l'asse non cambia mai segno, quindi la disequazione o è sempre vera o non è mai vera.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo in tre passi</b>. 1) Porta tutto a un lato e, se a &lt; 0, moltiplica per −1 <b>invertendo il verso</b>. 2) Trova le radici. 3) Leggi: con \"&gt; 0\" prendi le zone <b>esterne</b>, con \"&lt; 0\" la zona <b>interna</b> (quando a &gt; 0 e Δ &gt; 0).",
+      "spiegazioni_alternative": [
+        "Ricorda un'immagine: la parabola con la concavità verso l'alto è un sorriso. Positiva significa sopra l'asse, cioè le due \"braccia\" esterne. Negativa significa sotto l'asse, cioè la parte tra le due radici. Se è girata verso il basso, cambia segno a tutto e inverti il verso."
+      ],
+      "esempio_svolto": [
+        "−x² + x + 6 > 0",
+        "Moltiplico per −1 e inverto: x² − x − 6 < 0.",
+        "Radici: (x − 3)(x + 2) = 0, quindi x = 3 e x = −2.",
+        "Con \"< 0\" si prende l'interno: <b>−2 &lt; x &lt; 3</b>."
+      ],
+      "prova": {
+        "domanda": "2x² − 3x − 2 ≥ 0 ha radici −1/2 e 2. Soluzione?",
+        "opzioni": [
+          "x ≤ −1/2 oppure x ≥ 2",
+          "−1/2 ≤ x ≤ 2",
+          "x ≥ 2",
+          "x ≤ −1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con \"≥ 0\" e a > 0 si prendono le zone esterne, estremi compresi."
+      },
+      "perche": "Moltiplicare per un numero negativo ribalta la disuguaglianza, come 2 &lt; 5 ma −2 &gt; −5. Dopo il passo 1 la parabola guarda sempre verso l'alto e la lettura è la stessa ogni volta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "x² − 1 > 0 ha come soluzione…",
+      "opzioni": [
+        "x < −1 oppure x > 1",
+        "x < −1 oppure x > 0",
+        "x < −2 oppure x > 1",
+        "−1 < x < 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x < −1 oppure x > 1",
+      "spiegazione": "Radici ±1, zone esterne."
+    },
+    {
+      "domanda": "x² − 5x + 6 ≤ 0 ha come soluzione…",
+      "opzioni": [
+        "2 ≤ x ≤ 3",
+        "x ≤ 2 oppure x ≥ 3",
+        "x ≤ 3",
+        "x ≥ 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 ≤ x ≤ 3",
+      "spiegazione": "Radici 2 e 3, zona interna con estremi."
+    },
+    {
+      "domanda": "x² + 4 < 0 ha come soluzione…",
+      "opzioni": [
+        "Nessuna soluzione",
+        "Ogni numero reale",
+        "x < −2 oppure x > 2",
+        "−2 < x < 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nessuna soluzione",
+      "spiegazione": "x² + 4 è sempre positivo."
+    },
+    {
+      "domanda": "x² − 6x + 9 > 0 ha come soluzione…",
+      "opzioni": [
+        "Ogni x tranne 3",
+        "Ogni x",
+        "Solo x = 3",
+        "Nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ogni x tranne 3",
+      "spiegazione": "È (x − 3)², positivo tranne in x = 3."
+    },
+    {
+      "domanda": "−x² + 4 > 0: quanti numeri interi la risolvono?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Diventa x² − 4 < 0, quindi −2 < x < 2.",
+      "spiegazione": "−1, 0, 1: sono 3."
+    }
+  ]
+}

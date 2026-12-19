@@ -1,0 +1,252 @@
+{
+  "id": "Z2it01",
+  "titolo": "Il periodo complesso: gradi di subordinazione",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Un vocale della nonna: «Ti ho detto che, se esci, devi prendere l’ombrello perché dicono che pioverà.» Un solo respiro e cinque verbi. Chi dipende da chi? Se lo capisci, sai leggere anche il periodo più lungo di un libro.",
+    "goals": [
+      "Indicare il grado di una subordinata",
+      "Riconoscere le coordinate alla subordinata",
+      "Riconoscere il tipo di subordinata dal connettivo",
+      "Analizzare un periodo con un metodo in cinque passi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Ogni verbo di modo finito è il centro di una <b>proposizione</b>. La <b>principale</b> sta in piedi da sola. Le <b>subordinate</b> dipendono da un’altra proposizione, la <b>reggente</b>. Il <b>grado</b> dice quanti passi ci sono fra la subordinata e la principale: <b>1° grado</b> se dipende dalla principale, <b>2° grado</b> se dipende da una subordinata di 1° grado, e così via.",
+      "spiegazioni_alternative": [
+        "Principale = grado 0. Chi dipende dalla principale = 1°. Chi dipende da un 1° = 2°. Si sale come su una scala."
+      ],
+      "esempio_svolto": [
+        "Trovare il grado",
+        "«Penso che Anna sappia che io ho vinto.»",
+        "«Penso» è la principale. «che Anna sappia» dipende da «penso»: 1° grado.",
+        "«che io ho vinto» dipende da «sappia»: 2° grado."
+      ],
+      "prova": {
+        "domanda": "Nel periodo «Spero che tu capisca che ho ragione», di che grado è «che ho ragione»?",
+        "opzioni": [
+          "1° grado, dipende da «spero»",
+          "2° grado, dipende da «capisca»",
+          "È la principale",
+          "3° grado, dipende da «tu»"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "«Che ho ragione» è oggetto di «capisca», che a sua volta è oggetto di «spero». Due passi dalla principale: secondo grado."
+      },
+      "perche": "Il grado si trova guardando <b>da chi dipende</b> la proposizione, non quanto è lontana nella riga. Si risale la catena fino alla principale e si contano i passi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Una proposizione coordinata a una subordinata ha <b>lo stesso grado</b> di quella a cui è unita. Nel periodo <i>Penso che sia tardi e che tu debba andare</i>, «e che tu debba andare» è coordinata a «che sia tardi»: entrambe sono oggettive di 1° grado. La coordinata si riconosce perché ripete lo stesso schema (un secondo «che», un secondo «perché»).",
+      "spiegazioni_alternative": [
+        "Gemelle: stessa funzione, stesso grado. Per riconoscerle togli la prima e controlla se la seconda funzionerebbe al suo posto."
+      ],
+      "esempio_svolto": [
+        "A chi è coordinata?",
+        "«Ti scrivo perché mi manchi e perché voglio sapere come stai.»",
+        "«e perché voglio sapere» ripete «perché»: è coordinata alla causale «perché mi manchi».",
+        "Entrambe sono causali di 1° grado."
+      ],
+      "prova": {
+        "domanda": "In «Dico che ho studiato e che sono pronto», «e che sono pronto» è…",
+        "opzioni": [
+          "Oggettiva di 2° grado, dipendente",
+          "Coordinata alla principale",
+          "Causale di 1° grado, coordinata",
+          "Oggettiva di 1° grado, coordinata"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il secondo «che» ha la stessa funzione del primo: due oggettive di 1° grado unite da «e»."
+      },
+      "perche": "Se la coordinata riprende lo stesso connettivo, sta con la subordinata. Se è una frase autonoma, sta con la principale.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per capire che tipo di subordinata hai davanti, guarda il <b>connettivo</b> e fai una domanda al verbo. <b>Perché</b> (causa) → causale. <b>Affinché</b> (scopo) → finale. <b>Benché</b> (nonostante) → concessiva. <b>Se</b> (condizione) → condizionale. <b>Cosicché</b> (conseguenza) → consecutiva. Attenzione: «che» e «come» possono introdurre cose diverse, quindi conta anche il senso.",
+      "spiegazioni_alternative": [
+        "Le sei domande: Quando? Perché? A che scopo? Nonostante cosa? A che condizione? Con quale effetto?"
+      ],
+      "esempio_svolto": [
+        "Il connettivo non basta",
+        "«Sono uscito mentre pioveva.» Domanda: quando? Risposta: durante la pioggia, temporale.",
+        "«Lui ride, mentre io piango.» Domanda: quando? Non ha senso. È un confronto: avversativa."
+      ],
+      "prova": {
+        "domanda": "Qual è il tipo di «affinché tutti sentano» in «Parlo forte affinché tutti sentano»?",
+        "opzioni": [
+          "Finale",
+          "Causale",
+          "Concessiva",
+          "Consecutiva"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "«Affinché» introduce lo scopo: a che scopo parlo forte? Perché tutti sentano. Finale, con il congiuntivo."
+      },
+      "perche": "Il connettivo è un indizio, non una prova: «mentre» può dire il tempo («mentre studio») o il contrasto («lui ride, mentre io piango»). Chiediti sempre: quando? perché? a che scopo? nonostante che cosa?",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Metodo in cinque passi.</b> 1) Sottolinea i verbi di modo finito. 2) Taglia il periodo con una barra prima di ogni verbo e del suo connettivo. 3) Trova la principale (quella che reggerebbe da sola). 4) Per ognuna delle altre chiedi: <i>da chi dipende?</i> e scrivi il grado. 5) Dai il nome al tipo e controlla le coordinate.",
+      "spiegazioni_alternative": [
+        "Verbi, barre, principale, gradi, nomi. Cinque parole da ricordare."
+      ],
+      "esempio_svolto": [
+        "Analisi svolta",
+        "«Mi dice che verrà quando avrà finito.»",
+        "Verbi: dice, verrà, avrà finito. Principale: «mi dice».",
+        "«che verrà»: oggettiva, 1° grado. «quando avrà finito»: temporale, dipende da «verrà»: 2° grado."
+      ],
+      "prova": {
+        "domanda": "Nel periodo «Dico che verrò se posso», di che tipo e grado è «se posso»?",
+        "opzioni": [
+          "Condizionale di 1° grado",
+          "Oggettiva di 1° grado",
+          "Condizionale di 2° grado",
+          "Causale di 2° grado"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "«Se posso» spiega a che condizione «verrò»: dipende dall’oggettiva «che verrò», quindi 2° grado."
+      },
+      "perche": "Lavorare con un ordine fisso evita di perdersi. Puoi metterlo in pratica su qualunque periodo, anche in una lingua straniera.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In «Mi dice che pensa che io sbagli», di che grado è «che io sbagli»?",
+      "opzioni": [
+        "1° grado",
+        "3° grado",
+        "2° grado",
+        "È la principale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2° grado",
+      "spiegazione": "«Che io sbagli» dipende da «pensa», a sua volta dipendente da «mi dice»."
+    },
+    {
+      "domanda": "Una proposizione coordinata a una subordinata di 2° grado è di grado…",
+      "opzioni": [
+        "2°",
+        "1°",
+        "3°",
+        "Dipende dal verbo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2°",
+      "spiegazione": "La coordinata ha lo stesso grado della proposizione a cui è unita."
+    },
+    {
+      "domanda": "«Studio molto affinché i miei genitori siano contenti» contiene una subordinata…",
+      "opzioni": [
+        "Causale",
+        "Consecutiva",
+        "Temporale",
+        "Finale"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Finale",
+      "spiegazione": "«Affinché» indica lo scopo: finale, con il verbo al congiuntivo."
+    },
+    {
+      "domanda": "Quante proposizioni ha «Quando arrivi, chiamami perché sono preoccupata»?",
+      "opzioni": [
+        "Due",
+        "Tre",
+        "Quattro",
+        "Una"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Tre",
+      "spiegazione": "Tre verbi di modo finito: arrivi, chiamami, sono. La principale è «chiamami»."
+    },
+    {
+      "domanda": "Quale frase contiene una subordinata di 2° grado?",
+      "opzioni": [
+        "Penso che sia tardi e che piova.",
+        "Penso che tu sappia che è tardi.",
+        "Esco quando arrivi, perché piove.",
+        "Resto perché piove e fa freddo."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Penso che tu sappia che è tardi.",
+      "spiegazione": "Solo la prima ha una catena di due passi: penso → che tu sappia → che è tardi."
+    },
+    {
+      "domanda": "«Lui ride, mentre io piango» ha «mentre» con valore…",
+      "opzioni": [
+        "Temporale (indica il quando)",
+        "Causale (indica il perché)",
+        "Finale (indica lo scopo)",
+        "Avversativo (confronto)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Avversativo (confronto)",
+      "spiegazione": "Non indica quando, ma contrappone due azioni."
+    },
+    {
+      "domanda": "Il primo passo del metodo di analisi del periodo è…",
+      "opzioni": [
+        "Sottolineare i verbi di modo finito",
+        "Dare un nome alle subordinate",
+        "Contare le virgole",
+        "Cercare la parola più lunga"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sottolineare i verbi di modo finito",
+      "spiegazione": "Dai verbi si capisce quante proposizioni ci sono."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2it-01a",
+      "type": "completa",
+      "lez": "Z2it01",
+      "liv": "base",
+      "titolo": "Gradi e reggenti",
+      "q": "Completa.",
+      "righe": [
+        "In «Dico che esco» la subordinata «che esco» è di {{n:1}}° grado.",
+        "In «Penso che sappia che è tardi», «che è tardi» è di {{n:2}}° grado.",
+        "La proposizione che regge da sola è la {{t:principale}}.",
+        "La proposizione da cui dipende una subordinata si chiama {{t:reggente}}.",
+        "Una coordinata a una subordinata ha lo {{s:*stesso|diverso}} grado di quella a cui è unita."
+      ],
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-01b",
+      "type": "ordina",
+      "lez": "Z2it01",
+      "liv": "medio",
+      "titolo": "Il metodo in cinque passi",
+      "q": "Ordina i passi per analizzare un periodo.",
+      "items": [
+        "Sottolineo i verbi di modo finito",
+        "Separo le proposizioni con delle barre",
+        "Trovo la principale",
+        "Per ogni subordinata scrivo da chi dipende (il grado)",
+        "Do un nome a ciascuna e controllo le coordinate"
+      ],
+      "nota": "Si parte dai verbi, perché dicono quante proposizioni ci sono.",
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-01c",
+      "type": "completa",
+      "lez": "Z2it01",
+      "liv": "verifica",
+      "titolo": "Analisi di un periodo a più gradi",
+      "q": "Periodo: «Ti dico che, se vieni, porto il pane, perché so che ti piace.» Completa l’analisi.",
+      "righe": [
+        "«se vieni» è una subordinata {{s:*condizionale|causale|finale}} di {{n:2}}° grado.",
+        "«perché so» è di {{n:2}}° grado e dipende da «{{t:porto|porto il pane}}».",
+        "«che ti piace» è di {{n:3}}° grado e dipende da «{{t:so}}».",
+        "La principale è «Ti {{t:dico}}»."
+      ],
+      "mod": "z2itape"
+    }
+  ]
+}

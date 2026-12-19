@@ -1,0 +1,134 @@
+{
+  "id": "gr1",
+  "titolo": "Le leggi di Keplero",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Per millenni si è pensato che i pianeti girassero in cerchi perfetti. Kepler, analizzando le misure di Tycho Brahe, scoprì che non è così: le orbite sono ellissi, e ci sono regole precise sulla velocità.",
+    "goals": [
+      "Enunciare le tre leggi di Keplero",
+      "Collegare la seconda legge alla velocità",
+      "Applicare la terza legge",
+      "Usare le unità astronomiche"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Prima legge</b>: i pianeti descrivono orbite <b>ellittiche</b> di cui il <b>Sole occupa uno dei fuochi</b>. L'ellisse è definita dal semiasse maggiore a e dall'eccentricità e (0 = cerchio). Le orbite dei pianeti sono quasi circolari (la Terra ha e ≈ 0,017). <b>Seconda legge</b> (delle aree): il segmento che unisce il Sole al pianeta spazza <b>aree uguali in tempi uguali</b>. Muovi l'eccentricità nella simulazione.",
+      "spiegazioni_alternative": [
+        "Come un pattinatore che ruota: se avvicina le braccia accelera. Il pianeta vicino al Sole \"accelera\".",
+        "Nell'orbita circolare (e = 0) velocità e distanza sono costanti."
+      ],
+      "esempio_svolto": [
+        "Perielio 1,47×10¹¹ m, afelio 1,52×10¹¹ m. Rapporto delle velocità",
+        "v_p/v_a = r_a/r_p = 1,52/1,47 ≈ <b>1,03</b>",
+        "La Terra va solo del 3% più veloce a gennaio che a luglio."
+      ],
+      "prova": {
+        "domanda": "La velocità di un pianeta è massima…",
+        "opzioni": [
+          "al perielio",
+          "all'afelio",
+          "a metà",
+          "è costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Più vicino al Sole."
+      },
+      "perche": "Se il raggio vettore è più corto (pianeta vicino al Sole) per spazzare la stessa area il pianeta deve muoversi più in fretta: velocità massima al <b>perielio</b>, minima all'<b>afelio</b>. Questa legge sarà poi spiegata dalla conservazione del momento angolare.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Terza legge</b>: il quadrato del periodo di rivoluzione T è proporzionale al cubo del semiasse maggiore a: <b>T²/a³ = costante</b> (la stessa per tutti i pianeti del Sole). Con T in anni e a in unità astronomiche (1 UA = distanza Terra-Sole), per il Sole la costante è 1: <b>T² = a³</b>. Marte: a = 1,52 UA → T = √(1,52³) ≈ 1,87 anni.",
+      "spiegazioni_alternative": [
+        "Se conosci T di un pianeta puoi trovare a, e viceversa, senza misure complicate.",
+        "Per i satelliti della Terra vale la stessa legge, con una costante diversa (dipende dalla massa della Terra)."
+      ],
+      "esempio_svolto": [
+        "Giove ha a = 5,2 UA. Periodo?",
+        "T = √(5,2³) = √140,6 ≈ <b>11,9 anni</b>"
+      ],
+      "prova": {
+        "domanda": "Se a quadruplica, T diventa…",
+        "opzioni": [
+          "8 volte",
+          "4 volte",
+          "16 volte",
+          "2 volte"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "T ∝ a^(3/2): 4^1,5 = 8."
+      },
+      "perche": "Più il pianeta è lontano, più lenta è l'orbita e più lunga la strada: T cresce più della distanza (come a^1,5). Keplero la scoprì per via empirica, Newton la derivò dalla gravitazione universale."
+    },
+    {
+      "testo": "<b>Il significato storico</b>. Keplero rimpiazzò la perfezione dei cerchi con le ellissi proprio perché i dati di Brahe (precisi al primo d'arco) non tornavano con altri modelli. Con le tre leggi la <b>cinematica</b> del sistema solare è completa, ma manca la <b>causa</b>: perché i pianeti si muovono così? La risposta (la forza gravitazionale) arriva con Newton.",
+      "spiegazioni_alternative": [
+        "Keplero descrive \"come\", Newton spiega \"perché\"."
+      ],
+      "esempio_svolto": [
+        "Una cometa con T = 76 anni (Halley). Semiasse?",
+        "a³ = 76² = 5776 → a = <b>17,9 UA</b>"
+      ],
+      "prova": {
+        "domanda": "Le leggi di Keplero descrivono…",
+        "opzioni": [
+          "come si muovono i pianeti",
+          "perché esiste la gravità",
+          "la massa del Sole",
+          "la forma della Terra"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono leggi cinematiche."
+      },
+      "perche": "Il metodo scientifico in azione: dati precisi → regolarità → legge matematica → spiegazione causale. La fisica moderna procede così."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Pianeta con a = 4 UA: periodo in anni (T²=a³)",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "√64.",
+      "spiegazione": "8."
+    },
+    {
+      "domanda": "Periodo 27 anni: semiasse (UA)",
+      "risposta_numerica": 9,
+      "tolleranza": 0.1,
+      "suggerimento": "a = T^(2/3).",
+      "spiegazione": "9."
+    },
+    {
+      "domanda": "Nell'orbita ellittica il Sole è…",
+      "opzioni": [
+        "in un fuoco",
+        "al centro",
+        "sul bordo",
+        "fuori dal piano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "in un fuoco",
+      "spiegazione": "Prima legge."
+    },
+    {
+      "domanda": "Afelio rispetto a perielio: velocità…",
+      "opzioni": [
+        "minore",
+        "maggiore",
+        "uguale",
+        "nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore",
+      "spiegazione": "Seconda legge."
+    },
+    {
+      "domanda": "Se r_p = 1 e r_a = 2 (UA), rapporto v_p/v_a:",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "r_a/r_p.",
+      "spiegazione": "2."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "ar3",
+  "titolo": "Energia e risonanza",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un'altalena spinta al momento giusto sale sempre di più; un bicchiere si rompe a una nota precisa; un ponte ha oscillato fino a crollare. Il segreto: dare energia con il ritmo giusto.",
+    "goals": [
+      "Conservare l'energia nell'oscillatore",
+      "Descrivere lo smorzamento",
+      "Spiegare la risonanza",
+      "Riconoscere i rischi della risonanza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Energia dell'oscillatore</b>. Eₖ = ½mv² e U = ½kx². La somma è costante: <b>E = ½·k·A²</b>. Al centro è tutta cinetica (E = ½mv_max²), agli estremi tutta potenziale. L'energia totale dipende dal <b>quadrato dell'ampiezza</b>: raddoppiando A, E quadruplica. In ogni istante Eₖ + U = costante (senza attrito).",
+      "spiegazioni_alternative": [
+        "La molla scambia energia tra cinetica e potenziale due volte per periodo."
+      ],
+      "esempio_svolto": [
+        "k = 100 N/m, A = 0,1 m",
+        "E = ½·100·0,01 = <b>0,5 J</b>",
+        "Con m = 0,5 kg: v_max = √(2E/m) = <b>1,41 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando l'ampiezza, l'energia totale…",
+        "opzioni": [
+          "quadruplica",
+          "raddoppia",
+          "resta",
+          "si dimezza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "E ∝ A²."
+      },
+      "perche": "Ottieni v_max = A·ω da ½mv² = ½kA²: ω = √(k/m). Un doppio controllo del risultato: energia e cinematica danno la stessa velocità massima."
+    },
+    {
+      "testo": "<b>Oscillazioni smorzate</b>. Con attrito o resistenza dell'aria l'ampiezza decresce nel tempo (spesso in modo esponenziale): l'energia meccanica diventa calore. Il periodo cambia poco finché lo smorzamento è debole. Se lo smorzamento è forte il corpo non oscilla più e torna all'equilibrio lentamente (<b>sovrasmorzato</b>); il caso limite si chiama smorzamento critico (ammortizzatori, porte che si chiudono senza sbattere).",
+      "spiegazioni_alternative": [
+        "Senza smorzamento un'oscillazione durerebbe per sempre (modello ideale)."
+      ],
+      "esempio_svolto": [
+        "Un pendolo perde il 5% dell'ampiezza a ogni oscillazione",
+        "Dopo 14 oscillazioni: 0,95¹⁴ ≈ <b>49%</b> dell'ampiezza iniziale."
+      ],
+      "prova": {
+        "domanda": "In un oscillatore smorzato l'ampiezza…",
+        "opzioni": [
+          "diminuisce nel tempo",
+          "aumenta",
+          "resta",
+          "oscilla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Perdita di energia."
+      },
+      "perche": "Gli ammortizzatori di un'auto sono progettati per lo smorzamento critico: dopo una buca la ruota torna a posto senza rimbalzare."
+    },
+    {
+      "testo": "<b>Risonanza</b>. Se una forza periodica di frequenza f_ext agisce su un oscillatore con frequenza propria f₀, l'ampiezza è massima quando <b>f_ext ≈ f₀</b>. A quella frequenza la forza spinge sempre \"al momento giusto\", fornendo energia ad ogni ciclo. Esempi: altalena, ponti, strumenti musicali, microonde, risonanza magnetica. Il ponte di Tacoma Narrows (1940) crollò per un effetto di questo tipo.",
+      "spiegazioni_alternative": [
+        "Spingi un'altalena sincronizzato con il suo ritmo e sale; spingendo a caso non va da nessuna parte.",
+        "Un soldato che marcia su un ponte rompe il passo proprio per evitare la risonanza."
+      ],
+      "esempio_svolto": [
+        "Una molla con f₀ = 2 Hz spinta con f_ext = 2 Hz",
+        "Ampiezza massima: <b>risonanza</b>.",
+        "Con f_ext = 1 Hz o 4 Hz: ampiezza molto minore."
+      ],
+      "prova": {
+        "domanda": "L'ampiezza è massima quando la frequenza forzante è…",
+        "opzioni": [
+          "uguale a quella propria",
+          "doppia",
+          "metà",
+          "zero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Risonanza."
+      },
+      "perche": "In risonanza l'energia fornita ad ogni periodo si accumula (finché lo smorzamento la bilancia). Fuori risonanza la forza è a volte a favore e a volte contro il moto e non riesce ad accumulare ampiezza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "k = 200 N/m, A = 0,1 m: energia totale (J)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "½kA².",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "Stessa molla con m = 2 kg: v_max (m/s)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "√(2E/m).",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "Se A triplica, E…",
+      "opzioni": [
+        "diventa 9 volte",
+        "triplica",
+        "resta",
+        "diventa 6 volte"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diventa 9 volte",
+      "spiegazione": "E ∝ A²."
+    },
+    {
+      "domanda": "La risonanza si ha quando…",
+      "opzioni": [
+        "f_ext = f₀",
+        "f_ext = 2f₀",
+        "f_ext = 0",
+        "l'ampiezza è nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "f_ext = f₀",
+      "spiegazione": "Sincronismo."
+    },
+    {
+      "domanda": "Gli ammortizzatori servono a…",
+      "opzioni": [
+        "smorzare le oscillazioni",
+        "aumentare la risonanza",
+        "ridurre la massa",
+        "creare energia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "smorzare le oscillazioni",
+      "spiegazione": "Dissipano."
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "id": "Z5sc15",
+  "titolo": "La sintesi moderna: popolazioni, deriva, flusso genico, selezione",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Se in una popolazione nessuna forza agisce, le frequenze degli alleli restano identiche per sempre. Sembra un risultato banale, ma è lo strumento più potente della genetica di popolazione: se le frequenze cambiano, qualcosa sta agendo. Qui si misurano le forze dell'evoluzione e si impara quando prevale il caso e quando la selezione.",
+    "goals": [
+      "Definire evoluzione come cambiamento delle frequenze alleliche e usare Hardy-Weinberg come modello nullo",
+      "Calcolare gli effetti della deriva (eterozigosi, fissazione)",
+      "Calcolare equilibri sotto selezione, con il vantaggio dell'eterozigote",
+      "Applicare flusso genico e consanguineità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b> (2° anno: Darwin e selezione; 4° anno: mutazioni e Hardy-Weinberg). Negli anni '20-'40 del Novecento Fisher, Haldane e Wright (genetica delle popolazioni), Dobzhansky (genetica e natura), Mayr (specie) e Simpson (paleontologia) uniscono la selezione naturale di Darwin e la genetica di Mendel: è la <b>sintesi moderna</b>. Idea centrale: la <b>popolazione</b>, non l'individuo, evolve. <b>Evoluzione = cambiamento delle frequenze alleliche nel tempo.</b> La <b>legge di Hardy-Weinberg</b> descrive l'assenza di cambiamento: con due alleli, p + q = 1 e genotipi p² + 2pq + q² = 1, se la popolazione è grande, gli incroci casuali, e non agiscono mutazione, migrazione e selezione. Il modello serve come <b>ipotesi nulla</b>. Esempio: se i portatori di un allele recessivo sono il 10% (ipotesi illustrativa): 2pq = 0,10 → q = 0,0528; i malati attesi sono q² = 0,0028, cioè circa 1 su 359. Fibrosi cistica in Europa: 1/2500 → q = 0,02 e portatori 2pq = 0,039.",
+      "spiegazioni_alternative": [
+        "Evoluzione = cambio di frequenze alleliche. HW = situazione senza cambiamento.",
+        "p + q = 1; p² + 2pq + q² = 1."
+      ],
+      "esempio_svolto": [
+        "2pq = 0,10: q = (1 − √(1 − 4 · 0,05))/2 = 0,0528.",
+        "q² = 0,0528² = 0,00279: circa 1 su 359."
+      ],
+      "prova": {
+        "domanda": "Una popolazione non è in equilibrio di Hardy-Weinberg. Che cosa significa?",
+        "opzioni": [
+          "che la popolazione è formata da una sola specie biologica",
+          "che agisce una forza evolutiva o gli incroci non sono casuali",
+          "che i genotipi sono tutti uguali e manca variabilità",
+          "che la legge di Mendel non vale per quella popolazione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "HW è il modello senza forze: una deviazione segnala selezione, migrazione, deriva, mutazione o incroci non casuali."
+      },
+      "perche": "La sintesi moderna ha una conseguenza: l'evoluzione si può misurare e prevedere con modelli matematici, come ogni altro processo fisico. Dobzhansky (1973): «nulla in biologia ha senso se non alla luce dell'evoluzione»."
+    },
+    {
+      "testo": "<b>La variabilità e le forze.</b> Sorgenti di variabilità: la <b>mutazione</b> (negli esseri umani circa 1,2·10⁻⁸ per base e per generazione, quindi circa 2 · 3,1·10⁹ · 1,2·10⁻⁸ = <b>74</b> nuove mutazioni per persona e per generazione, valore vicino alle stime sperimentali di circa 60-70), la <b>ricombinazione</b> e la riproduzione sessuata (meiosi), il <b>flusso genico</b>. Le forze che cambiano le frequenze: (1) <b>mutazione</b>, lenta; (2) <b>deriva genetica</b>, casuale; (3) <b>flusso genico</b> (migrazione); (4) <b>selezione naturale</b>, l'unica che porta all'adattamento; (5) <b>incroci non casuali</b> (per esempio la consanguineità), che cambiano i genotipi ma non le frequenze alleliche. La selezione agisce sul <b>fenotipo</b> ma cambia le frequenze dei geni. La <b>fitness</b> (successo riproduttivo) è il contributo di un genotipo alla generazione successiva, non la forza o la longevità.",
+      "spiegazioni_alternative": [
+        "Mutazione, deriva, flusso genico, selezione: cambiano le frequenze. Incroci non casuali: cambiano i genotipi.",
+        "Fitness = figli fertili lasciati."
+      ],
+      "esempio_svolto": [
+        "2 · 3,1·10⁹ · 1,2·10⁻⁸ = 74,4 nuove mutazioni.",
+        "Un allele di colore delle penne che si diffonde per caso in un piccolo gruppo non è un adattamento."
+      ],
+      "prova": {
+        "domanda": "Quale forza evolutiva produce adattamento?",
+        "opzioni": [
+          "la deriva genetica",
+          "il flusso genico",
+          "la mutazione",
+          "la selezione naturale"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Soltanto la selezione orienta i cambiamenti verso una maggiore adattamento all'ambiente."
+      },
+      "perche": "Solo la selezione produce adattamenti. Deriva, flusso e mutazione possono far cambiare le frequenze senza che il carattere sia «utile». Non tutto ciò che si osserva è adattamento."
+    },
+    {
+      "testo": "<b>Deriva genetica.</b> In una popolazione finita gli alleli passano alla generazione successiva con un campionamento casuale (come estrarre biglie da un'urna). Gli effetti sono forti nelle popolazioni piccole. Un nuovo allele neutro, presente in una sola copia, ha probabilità di diventare fisso uguale a <b>1/(2N)</b> (N individui diploidi): N = 100 → <b>0,5%</b>; N = 1000 → 0,05%. L'<b>eterozigosi</b> (variabilità) cala nel tempo secondo <b>H<sub>t</sub> = H₀ (1 − 1/(2N))<sup>t</sup></b>: in 100 generazioni la frazione residua è <b>90%</b> se N = 500, <b>37%</b> se N = 50, <b>0,6%</b> se N = 10. Due casi tipici: il <b>collo di bottiglia</b> (la popolazione si riduce di molto: l'elefante marino settentrionale fu ridotto a circa 20-30 individui nell'Ottocento e oggi ha pochissima variabilità genetica) e l'<b>effetto del fondatore</b> (pochi individui fondano una nuova popolazione). La storia della Sardegna, un'isola abitata da popolazioni relativamente isolate, è oggetto di studi genetici sul peso di deriva e isolamento.",
+      "spiegazioni_alternative": [
+        "Probabilità di fissazione di un neutro nuovo: 1/(2N).",
+        "H cala come (1 − 1/(2N))ᵗ. Più piccola N, più rapido il declino."
+      ],
+      "esempio_svolto": [
+        "N = 50, t = 100: (0,99)¹⁰⁰ = 0,366.",
+        "N = 10, t = 100: (0,95)¹⁰⁰ = 0,0059."
+      ],
+      "prova": {
+        "domanda": "In quale popolazione la deriva genetica ha effetti più marcati?",
+        "opzioni": [
+          "in una popolazione piccola",
+          "in una popolazione molto grande",
+          "in una popolazione dove avviene solo selezione",
+          "in una popolazione dove tutti gli individui sono uguali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il campionamento casuale conta di più quando N è piccolo."
+      },
+      "perche": "Chi studia le popolazioni distingue spesso fra «forza» e «caso»: se N è piccolo la deriva può dominare anche su selezioni deboli. La regola di massima: selezione prevale se s ≫ 1/(2N)."
+    },
+    {
+      "testo": "<b>Selezione.</b> Modi: <b>direzionale</b> (favorisce un estremo, es. resistenza agli antibiotici), <b>stabilizzante</b> (favorisce i valori intermedi, es. peso alla nascita), <b>divergente</b> (favorisce i due estremi), <b>sessuale</b> (successo nell'accoppiamento). Tempo: un allele con vantaggio s su una popolazione di organismi aploidi parte da p = 0,01; il rapporto p/(1 − p) cresce di (1+s) a ogni generazione: con s = 0,05 serve <b>94 generazioni</b> per arrivare a 50%; con s = 0,01 servono 462. Contro un recessivo <b>letale</b>, la frequenza cala come <b>q<sub>n</sub> = q₀/(1 + n q₀)</b>: per dimezzarla ci vogliono 1/q₀ generazioni, cioè 50 se q₀ = 0,02: la selezione contro i recessivi rari è molto lenta, perché gli alleli si nascondono negli eterozigoti. <b>Vantaggio dell'eterozigote</b>: se AA ha fitness 1 − s, AS ha 1 e SS ha 1 − t, l'equilibrio è <b>q = s/(s + t)</b>. Con s = 0,15 (AA più esposto alla malaria) e t = 1 (SS grave) si ha q = 0,13 e portatori 2pq = 0,23: è l'anemia falciforme nelle zone di malaria. In Sardegna, β-talassemia e favismo si sono diffusi con una logica simile (4° anno).",
+      "spiegazioni_alternative": [
+        "q equilibrio = s/(s + t). Recessivo letale: qₙ = q₀/(1 + n q₀).",
+        "Selezione contro un recessivo raro è lentissima."
+      ],
+      "esempio_svolto": [
+        "s = 0,15; t = 1: q = 0,15/1,15 = 0,130; 2pq = 0,227.",
+        "q₀ = 0,02: dimezzare richiede 50 generazioni."
+      ],
+      "prova": {
+        "domanda": "Perché l'allele falciforme resta frequente dove c'è la malaria?",
+        "opzioni": [
+          "perché la mutazione è frequentissima e ricompare sempre uguale",
+          "perché la malaria rende l'allele falciforme meno dannoso",
+          "perché gli eterozigoti sono più protetti dalla malaria degli omozigoti normali",
+          "perché i portatori si riproducono più degli altri nelle zone non malariche"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Fitness degli eterozigoti più alta di entrambi gli omozigoti."
+      },
+      "perche": "Il vantaggio dell'eterozigote spiega perché alleli dannosi allo stato omozigote restano frequenti: il costo per chi ha due copie è compensato dal beneficio per chi ne ha una.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Flusso genico e consanguineità.</b> Se una frazione <i>m</i> della popolazione è composta da migranti con frequenza allelica <i>p<sub>m</sub></i>, la nuova frequenza è <b>p′ = (1 − m)p + m p<sub>m</sub></b>. Con p = 0,8, p<sub>m</sub> = 0,2 e m = 0,1: p′ = 0,9 · 0,8 + 0,1 · 0,2 = <b>0,74</b>. Il flusso genico rende le popolazioni più simili. La <b>consanguineità</b> non cambia le frequenze alleliche, ma aumenta gli <b>omozigoti</b>: con coefficiente F, la frequenza degli omozigoti recessivi è <b>q² + Fpq</b>. Per figli di cugini di primo grado F = 1/16 = 0,0625. Con q = 0,02: q² = 0,0004; con F: 0,0004 + 0,0625 · 0,98 · 0,02 = <b>0,0016</b>, cioè circa <b>4 volte</b> di più. Per questo le malattie recessive rare compaiono più spesso nelle unioni fra consanguinei, e per questo le popolazioni piccole e isolate hanno rischio maggiore.",
+      "spiegazioni_alternative": [
+        "p′ = (1 − m)p + m p_m. Omozigoti recessivi con inbreeding: q² + Fpq.",
+        "F (cugini primi) = 1/16."
+      ],
+      "esempio_svolto": [
+        "0,0004 + 0,0625 · 0,98 · 0,02 = 0,001625.",
+        "0,001625/0,0004 = 4,06."
+      ],
+      "prova": {
+        "domanda": "Che cosa fa la consanguineità alle frequenze degli alleli?",
+        "opzioni": [
+          "le cambia sempre in favore degli alleli dominanti",
+          "le cambia in modo da eliminare gli alleli recessivi",
+          "non le cambia, ma aumenta la frequenza degli omozigoti",
+          "non cambia né alleli né genotipi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Cambia le combinazioni (genotipi), non le frequenze alleliche."
+      },
+      "perche": "Una popolazione piccola e isolata somma gli effetti di deriva e consanguineità: la variabilità cala e gli omozigoti aumentano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa significa che «la popolazione, non l'individuo, evolve»?",
+      "opzioni": [
+        "cambia la frequenza degli alleli nel gruppo di individui che si incrociano",
+        "gli individui cambiano il proprio genoma durante la vita",
+        "ogni individuo si adatta e passa i caratteri acquisiti ai figli",
+        "la specie decide quale direzione evolutiva prendere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "cambia la frequenza degli alleli nel gruppo di individui che si incrociano",
+      "spiegazione": "Gli individui non cambiano il DNA ereditario: cambia la composizione della popolazione."
+    },
+    {
+      "domanda": "Se 2pq = 0,10, quanto vale q (due decimali di tolleranza)? Dai tre decimali.",
+      "risposta_numerica": 0.053,
+      "tolleranza": 0.003,
+      "suggerimento": "p + q = 1, 2q(1 − q) = 0,10.",
+      "spiegazione": "q = 0,0528."
+    },
+    {
+      "domanda": "Probabilità di fissazione di un nuovo allele neutro in una popolazione di 250 individui diploidi: 1/(2N). Percentuale?",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.01,
+      "suggerimento": "1/500.",
+      "spiegazione": "1/500 = 0,2%."
+    },
+    {
+      "domanda": "N = 50 e t = 100 generazioni: quale frazione dell'eterozigosi iniziale resta? Percentuale.",
+      "risposta_numerica": 36.6,
+      "tolleranza": 0.5,
+      "suggerimento": "(1 − 1/100)¹⁰⁰.",
+      "spiegazione": "0,99¹⁰⁰ = 0,366: 36,6%."
+    },
+    {
+      "domanda": "Quale forza evolutiva può portare un allele «inutile» a diffondersi in una piccola popolazione?",
+      "opzioni": [
+        "la selezione naturale",
+        "la mutazione ricorrente",
+        "la ricombinazione",
+        "la deriva genetica"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la deriva genetica",
+      "spiegazione": "La deriva è casuale: non richiede alcun vantaggio."
+    },
+    {
+      "domanda": "Fitness AA = 0,85, AS = 1, SS = 0. Frequenza di equilibrio dell'allele S (q)? Tre decimali.",
+      "risposta_numerica": 0.13,
+      "tolleranza": 0.005,
+      "suggerimento": "q = s/(s + t) con s = 0,15 e t = 1.",
+      "spiegazione": "0,15/1,15 = 0,130."
+    },
+    {
+      "domanda": "Cugini di primo grado (F = 1/16), q = 0,02. Frequenza degli omozigoti recessivi: q² + Fpq. Dai il valore in per mille.",
+      "risposta_numerica": 1.6,
+      "tolleranza": 0.1,
+      "suggerimento": "Fpq = 0,0625 · 0,98 · 0,02.",
+      "spiegazione": "0,0004 + 0,001225 = 0,001625 = 1,6‰."
+    },
+    {
+      "domanda": "Quale di queste è una forza che cambia le frequenze alleliche ed è sempre casuale rispetto all'adattamento?",
+      "opzioni": [
+        "la selezione naturale",
+        "la deriva genetica",
+        "la selezione sessuale",
+        "l'adattamento al clima"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "la deriva genetica",
+      "spiegazione": "Deriva: campionamento casuale di alleli."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-15a",
+      "type": "problema",
+      "lez": "Z5sc15",
+      "liv": "base",
+      "titolo": "Hardy-Weinberg e fibrosi cistica",
+      "q": "La fibrosi cistica è recessiva e in Europa colpisce circa 1 persona su 2500 (q² = 1/2500). Si assume l'equilibrio di Hardy-Weinberg.",
+      "dati": [
+        "q² = 0,0004",
+        "p + q = 1",
+        "portatori = 2pq"
+      ],
+      "parti": [
+        {
+          "q": "Frequenza q dell'allele (tre decimali).",
+          "sol": {
+            "v": 0.02,
+            "tol": 0.001
+          },
+          "hint": [
+            "q = √0,0004."
+          ],
+          "svolto": [
+            "q = 0,02."
+          ]
+        },
+        {
+          "q": "Frequenza dei portatori 2pq, in % con un decimale.",
+          "sol": {
+            "v": 3.9,
+            "tol": 0.1
+          },
+          "hint": [
+            "2 · 0,98 · 0,02."
+          ],
+          "svolto": [
+            "2 · 0,98 · 0,02 = 0,0392: 3,9%."
+          ]
+        },
+        {
+          "q": "Un portatore ogni quante persone (arrotonda all'intero)?",
+          "sol": {
+            "v": 26,
+            "tol": 1
+          },
+          "hint": [
+            "1 ÷ 0,0392."
+          ],
+          "svolto": [
+            "1 ÷ 0,0392 = 25,5: circa 1 persona su 26."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-15b",
+      "type": "completa",
+      "lez": "Z5sc15",
+      "liv": "medio",
+      "titolo": "Le forze dell'evoluzione",
+      "q": "Completa.",
+      "righe": [
+        "Soltanto la {{s:*selezione naturale|deriva genetica|mutazione}} produce adattamenti.",
+        "La deriva ha effetti più forti quando la popolazione è {{s:*piccola|grande}}.",
+        "Il flusso genico rende le popolazioni {{s:*più simili|più diverse}}.",
+        "La consanguineità cambia le {{s:frequenze alleliche|*frequenze dei genotipi}}."
+      ]
+    },
+    {
+      "id": "esz5sc-15c",
+      "type": "problema",
+      "lez": "Z5sc15",
+      "liv": "verifica",
+      "titolo": "Deriva, selezione e flusso genico",
+      "q": "L'eterozigosi cala come H_t = H₀ · (1 − 1/(2N))ᵗ. Con vantaggio dell'eterozigote (AA 1 − s, AS 1, SS 1 − t) l'equilibrio è q = s/(s + t). Con flusso genico p′ = (1 − m) p + m p_m.",
+      "dati": [
+        "t = 100 generazioni",
+        "s = 0,15; t = 1",
+        "p = 0,8; p_m = 0,2; m = 0,1"
+      ],
+      "parti": [
+        {
+          "q": "Eterozigosi residua con N = 50 dopo 100 generazioni (%).",
+          "sol": {
+            "v": 36.6,
+            "tol": 0.3
+          },
+          "hint": [
+            "(1 − 1/100)¹⁰⁰."
+          ],
+          "svolto": [
+            "0,99¹⁰⁰ = 0,366: 36,6%."
+          ]
+        },
+        {
+          "q": "Eterozigosi residua con N = 500 dopo 100 generazioni (%).",
+          "sol": {
+            "v": 90.5,
+            "tol": 0.3
+          },
+          "hint": [
+            "(1 − 1/1000)¹⁰⁰."
+          ],
+          "svolto": [
+            "0,999¹⁰⁰ = 0,905: 90,5%."
+          ]
+        },
+        {
+          "q": "Eterozigosi residua con N = 10 dopo 100 generazioni (%), due decimali.",
+          "sol": {
+            "v": 0.59,
+            "tol": 0.03
+          },
+          "hint": [
+            "(1 − 1/20)¹⁰⁰."
+          ],
+          "svolto": [
+            "0,95¹⁰⁰ = 0,0059: 0,59%."
+          ]
+        },
+        {
+          "q": "Frequenza di equilibrio dell'allele S (tre decimali).",
+          "sol": {
+            "v": 0.13,
+            "tol": 0.005
+          },
+          "hint": [
+            "0,15 ÷ 1,15."
+          ],
+          "svolto": [
+            "q = 0,130."
+          ]
+        },
+        {
+          "q": "Nuova frequenza p′ dopo la migrazione.",
+          "sol": {
+            "v": 0.74,
+            "tol": 0.005
+          },
+          "hint": [
+            "0,9 · 0,8 + 0,1 · 0,2."
+          ],
+          "svolto": [
+            "0,72 + 0,02 = 0,74."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-15ap",
+      "type": "aperta",
+      "lez": "Z5sc15",
+      "liv": "medio",
+      "titolo": "Deriva e selezione a confronto",
+      "q": "Confronta deriva genetica e selezione naturale: che cosa le distingue e in quali popolazioni la deriva è più importante.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Una delle due è casuale?",
+        "Chi produce adattamento?"
+      ],
+      "modello": "La selezione naturale è l'effetto sulla frequenza degli alleli del diverso successo riproduttivo dei genotipi: è l'unica forza che produce adattamenti. La deriva genetica è invece un cambiamento casuale delle frequenze alleliche dovuto al campionamento dei gameti in una popolazione finita, e non porta necessariamente a un vantaggio. La deriva è molto più forte nelle popolazioni piccole, per esempio dopo un collo di bottiglia o con un effetto del fondatore, dove può fissare o perdere alleli anche neutri e ridurre la variabilità.",
+      "concetti": [
+        {
+          "k": "sel",
+          "nome": "Selezione e successo riproduttivo",
+          "sin": [
+            "successo riproduttivo",
+            "fitness",
+            "selezione naturale"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ada",
+          "nome": "Selezione produce adattamento",
+          "sin": [
+            "adattament"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cas",
+          "nome": "Deriva casuale",
+          "sin": [
+            "casual",
+            "campionamento"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pic",
+          "nome": "Popolazioni piccole",
+          "sin": [
+            "piccol"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "bot",
+          "nome": "Collo di bottiglia o fondatore",
+          "sin": [
+            "collo di bottiglia",
+            "fondatore"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

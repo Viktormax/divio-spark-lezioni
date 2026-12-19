@@ -1,0 +1,161 @@
+{
+  "id": "fa1",
+  "titolo": "Condizioni di esistenza e semplificazione",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una frazione con le lettere si comporta come una frazione con i numeri, ma ha una regola in più: il denominatore non deve mai essere zero. Prima si decide per quali valori la frazione esiste, poi si semplifica.",
+    "goals": [
+      "Trovare le condizioni di esistenza",
+      "Semplificare scomponendo",
+      "Evitare di semplificare addendi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>frazione algebrica</b> è un rapporto di polinomi, A/B. Esiste solo se <b>B ≠ 0</b>. Le <b>condizioni di esistenza</b> (C.E.) sono i valori da escludere: si trovano imponendo che ogni denominatore non sia zero.",
+      "spiegazioni_alternative": [
+        "Una frazione algebrica è una frazione con polinomi. Non puoi dividere per zero, quindi bisogna escludere i valori di x che annullano il denominatore. Esempio: 1/(x − 3) esiste per x ≠ 3."
+      ],
+      "esempio_svolto": [
+        "C.E. di (x + 1) / (x² − 4)",
+        "Denominatore: x² − 4 = (x − 2)(x + 2).",
+        "Diverso da zero: x ≠ 2 e x ≠ −2.",
+        "<b>C.E.: x ≠ ±2</b>."
+      ],
+      "prova": {
+        "domanda": "Per quale valore non esiste 5/(x − 3)?",
+        "opzioni": [
+          "x = 3",
+          "x = −3",
+          "x = 0",
+          "x = 5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il denominatore si annulla per x = 3."
+      },
+      "perche": "Dividere per zero non ha senso. Per questo prima di fare qualsiasi calcolo si scrivono i valori proibiti."
+    },
+    {
+      "testo": "Per <b>semplificare</b> scomponi numeratore e denominatore in fattori e <b>cancella i fattori uguali</b>. Si semplificano solo i <b>fattori</b> (cose moltiplicate), mai gli addendi.",
+      "spiegazioni_alternative": [
+        "Semplificare è eliminare un fattore uguale sopra e sotto, ma solo se è un fattore (prodotto). Quindi scomponi prima. (x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2. Mai \"tagliare\" un addendo."
+      ],
+      "esempio_svolto": [
+        "(x² − 9) / (x² + 3x)",
+        "Numeratore: (x − 3)(x + 3). Denominatore: x(x + 3).",
+        "Cancello (x + 3): <b>(x − 3)/x</b>.",
+        "C.E. dalla frazione di partenza: x ≠ 0 e x ≠ −3."
+      ],
+      "prova": {
+        "domanda": "(x + 4)/4 si può semplificare in x + 1?",
+        "opzioni": [
+          "No, 4 è un addendo",
+          "Sì",
+          "Sì, se x = 0",
+          "Sì, sempre"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si semplificano solo i fattori."
+      },
+      "perche": "Cancellare un fattore comune vuol dire dividere sopra e sotto per lo stesso numero. Con un addendo non si può: (x + 2)/2 non è x + 1."
+    },
+    {
+      "testo": "Le condizioni di esistenza si scrivono <b>prima</b> di semplificare e restano valide dopo: la frazione semplificata può esistere in punti dove quella di partenza no.",
+      "spiegazioni_alternative": [
+        "Scrivi le condizioni di esistenza sulla frazione originale. Dopo la semplificazione la frazione sembra più \"innocente\", ma i valori esclusi all'inizio restano esclusi. Esempio: (x² − 4)/(x − 2) = x + 2 ma solo per x ≠ 2."
+      ],
+      "prova": {
+        "domanda": "Dopo aver semplificato (x² − 1)/(x − 1) in x + 1, per x = 1 la frazione di partenza…",
+        "opzioni": [
+          "non esiste",
+          "vale 2",
+          "vale 0",
+          "vale 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il denominatore di partenza vale 0 per x = 1."
+      },
+      "perche": "(x − 3)x / x² sembra uguale a (x − 3)/x, ma la prima non esiste per x = 0 e la seconda neppure: se perdessi la C.E. potresti accettare valori non ammessi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "C.E. di 3/(x + 5).",
+      "opzioni": [
+        "x ≠ −5",
+        "x ≠ 5",
+        "x ≠ 0",
+        "x ≠ 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≠ −5",
+      "spiegazione": "x + 5 ≠ 0."
+    },
+    {
+      "domanda": "Semplifica (2x + 4)/(x + 2).",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Raccogli 2 al numeratore.",
+      "spiegazione": "2(x + 2)/(x + 2) = 2."
+    },
+    {
+      "domanda": "Semplifica (x² − 1)/(x + 1).",
+      "opzioni": [
+        "x − 1",
+        "x + 1",
+        "x² − 1",
+        "1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x − 1",
+      "spiegazione": "(x − 1)(x + 1)/(x + 1)."
+    },
+    {
+      "domanda": "C.E. di 1/(x(x − 2)): quanti valori esclusi?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "x = 0 e x = 2.",
+      "spiegazione": "2."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-fa1-a",
+      "type": "espressione",
+      "lez": "fa1",
+      "liv": "medio",
+      "titolo": "Semplificazione di una frazione algebrica",
+      "q": "Semplifica la frazione fino a ridurla ai minimi termini.",
+      "start": "(x^2-9)/(x^2-6x+9)",
+      "forma": "minimi",
+      "hint": [
+        "Scomponi numeratore e denominatore, poi semplifica i fattori uguali."
+      ],
+      "svolto": [
+        {
+          "e": "((x-3)(x+3))/((x-3)^2)",
+          "c": "scompongo: differenza di quadrati e quadrato di binomio"
+        },
+        {
+          "e": "(x+3)/(x-3)",
+          "c": "semplifico x − 3 (con x ≠ 3)"
+        }
+      ],
+      "min": 1
+    },
+    {
+      "id": "esm1-cmp-b",
+      "type": "completa",
+      "lez": "fa1",
+      "liv": "base",
+      "titolo": "Condizioni di esistenza",
+      "q": "Completa.",
+      "righe": [
+        "La frazione (x+1)/(x−2) esiste per x ≠ {{n:2}}.",
+        "La frazione 3/(x²−9) non esiste per x = 3 e per x = {{n:-3}}.",
+        "Una frazione algebrica si semplifica dopo aver {{s:sommato i termini|*scomposto numeratore e denominatore|moltiplicato per zero}}."
+      ]
+    }
+  ]
+}

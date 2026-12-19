@@ -1,0 +1,419 @@
+{
+  "id": "Z2sc07",
+  "titolo": "Energia della cellula: ATP, fotosintesi e respirazione",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un pezzo di pane masticato a lungo diventa dolce e dà energia. Un'insalata cresce al sole e lo trasforma in cibo. La cellula usa una moneta energetica, l'ATP, e due processi che si completano: la fotosintesi costruisce, la respirazione demolisce.",
+    "goals": [
+      "Descrivere l'ATP come moneta energetica",
+      "Confrontare fotosintesi e respirazione cellulare",
+      "Fare bilanci di massa con le equazioni",
+      "Spiegare la fermentazione e perché rende meno"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>ATP</b> (adenosina trifosfato) è una molecola con tre gruppi fosfato. Staccando l'ultimo fosfato si ottiene <b>ADP + P</b> e si libera energia (circa 30,5 kJ per mole nelle condizioni standard). La cellula usa l'ATP per muovere, costruire molecole, pompare ioni. L'ATP non si accumula in grandi quantità: una cellula lo riforma di continuo. In un giorno un adulto produce e usa una quantità di ATP uguale a quasi il suo peso corporeo, riciclando le stesse molecole.",
+      "spiegazioni_alternative": [
+        "ATP → ADP + P + energia.",
+        "L'ATP si rigenera di continuo."
+      ],
+      "esempio_svolto": [
+        "Contrazione muscolare: ATP → ADP + P, la miosina si muove.",
+        "Respirando, il muscolo rigenera ATP da ADP + P."
+      ],
+      "prova": {
+        "domanda": "Che cosa si libera quando l'ATP perde un gruppo fosfato?",
+        "opzioni": [
+          "glucosio e ossigeno liberi",
+          "DNA e RNA messaggero",
+          "energia utilizzabile e ADP",
+          "amminoacidi e acqua"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "ATP → ADP + P: la rottura del legame libera energia che la cellula usa."
+      },
+      "perche": "È una moneta: non conservi molte monete in tasca, le spendi e le ricarichi. Il «salvadanaio» a lungo termine sono i grassi e il glicogeno."
+    },
+    {
+      "testo": "<b>Fotosintesi</b>, nei cloroplasti: <b>6 CO₂ + 6 H₂O + luce → C₆H₁₂O₆ + 6 O₂</b>. Due fasi. <b>Fase luminosa</b> (nelle membrane dei tilacoidi): la luce spezza l'acqua, libera ossigeno e produce ATP e un trasportatore di elettroni. <b>Ciclo di Calvin</b> (nello stroma): usa ATP e trasportatori per fissare la CO₂ in zuccheri. L'ossigeno prodotto viene dall'acqua, non dalla CO₂. È un processo anabolico: costruisce molecole complesse, assorbe energia.",
+      "spiegazioni_alternative": [
+        "CO₂ + H₂O + luce → glucosio + O₂.",
+        "Fase luminosa: ATP e O₂. Ciclo di Calvin: zuccheri."
+      ],
+      "esempio_svolto": [
+        "Dove avviene la fase luminosa? Nei tilacoidi.",
+        "Da dove viene l'O₂? Dall'acqua."
+      ],
+      "prova": {
+        "domanda": "Da quale molecola proviene l'ossigeno liberato nella fotosintesi?",
+        "opzioni": [
+          "H₂O",
+          "CO₂",
+          "glucosio",
+          "ATP"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La luce scinde l'acqua: l'ossigeno liberato viene da lì."
+      },
+      "perche": "Nel 1941 Samuel Ruben e Martin Kamen lo dimostrarono con l'ossigeno-18, un isotopo pesante: se si marca l'acqua, l'ossigeno liberato è marcato; se si marca la CO₂, no."
+    },
+    {
+      "testo": "<b>Respirazione cellulare aerobia</b>: <b>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia</b> (ATP e calore). Tre tappe. <b>Glicolisi</b> (nel citoplasma): il glucosio diventa 2 molecole di piruvato, con un guadagno netto di 2 ATP. <b>Ciclo di Krebs</b> (nella matrice del mitocondrio): il piruvato è completamente ossidato a CO₂. <b>Catena respiratoria</b> (nella membrana interna): usa l'ossigeno e produce la maggior parte dell'ATP. Totale: circa 30-32 ATP per glucosio (stime più vecchie dicevano 36-38). È il processo opposto della fotosintesi.",
+      "spiegazioni_alternative": [
+        "Glicolisi: citoplasma. Krebs e catena: mitocondri.",
+        "Circa 30-32 ATP per glucosio."
+      ],
+      "esempio_svolto": [
+        "Una cellula con pochi mitocondri produce meno ATP per glucosio.",
+        "Senza ossigeno la catena respiratoria si blocca."
+      ],
+      "prova": {
+        "domanda": "Dove avviene la maggior parte della produzione di ATP nella respirazione aerobia?",
+        "opzioni": [
+          "nel citoplasma, fuori dai mitocondri",
+          "nella membrana interna dei mitocondri",
+          "nel nucleo, insieme al DNA",
+          "nei cloroplasti delle cellule vegetali"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La catena respiratoria, nella membrana interna del mitocondrio, produce la maggior parte dell'ATP."
+      },
+      "perche": "Quasi tutta l'energia che usiamo viene dal Sole, passa dal glucosio e arriva all'ATP. Quando respiriamo, restituiamo come CO₂ il carbonio che una pianta ha fissato.",
+      "interattivo": true
+    },
+    {
+      "testo": "Senza ossigeno resta la <b>glicolisi</b>, che dà solo 2 ATP, e il piruvato va in <b>fermentazione</b>. <b>Fermentazione lattica</b> (muscoli sotto sforzo, yogurt): glucosio → acido lattico. <b>Fermentazione alcolica</b> (lieviti): glucosio → etanolo + CO₂; la CO₂ fa lievitare il pane. Rende molto meno: 2 ATP contro circa 30. Ma è veloce e non richiede ossigeno. Per questo un velocista usa la fermentazione per qualche decina di secondi, poi deve recuperare l'ossigeno.",
+      "spiegazioni_alternative": [
+        "Fermentazione: solo glicolisi, 2 ATP, senza O₂.",
+        "Lattica: muscoli e yogurt. Alcolica: lieviti, pane e vino."
+      ],
+      "esempio_svolto": [
+        "Lievito + zucchero + acqua: bolle di CO₂, odore di alcol.",
+        "Fermentazione alcolica."
+      ],
+      "prova": {
+        "domanda": "Quante molecole di ATP si ottengono, in netto, dalla sola glicolisi di una molecola di glucosio?",
+        "opzioni": [
+          "30",
+          "0",
+          "38",
+          "2"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La glicolisi dà un guadagno netto di 2 ATP; il resto richiede ossigeno e mitocondri."
+      },
+      "perche": "Durante lo sforzo intenso si accumula acido lattico (lattato), ma la fatica ha più cause. Il lattato viene poi riutilizzato dal fegato e dai muscoli stessi."
+    },
+    {
+      "testo": "<b>Bilanci</b>. Massa molare del glucosio C₆H₁₂O₆: 6·12,01 + 12·1,008 + 6·16,00 = <b>180,16 g/mol</b>. Per ogni mole di glucosio respirato: 6 mol di O₂ e 6 mol di CO₂. In massa, <b>1 g di glucosio</b> consuma 6·32,00 ÷ 180,16 = <b>1,07 g di O₂</b> e produce 6·44,01 ÷ 180,16 = <b>1,47 g di CO₂</b>. Energia: la combustione completa di 1 mol di glucosio libera circa 2870 kJ. Con 30 ATP da circa 30,5 kJ ciascuno si conserva 915 kJ: circa il <b>32%</b>. Il resto si disperde come calore, che nei mammiferi mantiene la temperatura corporea.",
+      "spiegazioni_alternative": [
+        "1 g glucosio → 1,07 g O₂ consumati e 1,47 g CO₂ prodotti.",
+        "Efficienza: energia conservata ÷ energia disponibile."
+      ],
+      "esempio_svolto": [
+        "18 g di glucosio: 18 ÷ 180,16 ≈ 0,10 mol.",
+        "CO₂ prodotta: 0,6 mol, circa 4,4 g."
+      ],
+      "prova": {
+        "domanda": "Quante moli di CO₂ si producono respirando 1 mol di glucosio?",
+        "opzioni": [
+          "6",
+          "1",
+          "2",
+          "12"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O: sei moli di CO₂."
+      },
+      "perche": "Il rendimento di un motore a benzina è simile, intorno al 25-35%. Il calore perso non è un difetto: per noi è utile."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa fa la cellula con l'ATP?",
+      "opzioni": [
+        "lo accumula in grandi riserve per anni",
+        "lo trasforma in DNA",
+        "ne usa l'energia e lo rigenera di continuo",
+        "lo elimina come scarto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "ne usa l'energia e lo rigenera di continuo",
+      "spiegazione": "L'ATP è una moneta energetica: si spende e si ricarica di continuo."
+    },
+    {
+      "domanda": "La fotosintesi avviene…",
+      "opzioni": [
+        "nei mitocondri",
+        "nel nucleo",
+        "nei cloroplasti",
+        "nel reticolo liscio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "nei cloroplasti",
+      "spiegazione": "I cloroplasti contengono clorofilla e le strutture della fotosintesi."
+    },
+    {
+      "domanda": "Da dove viene l'ossigeno liberato dalla fotosintesi?",
+      "opzioni": [
+        "dall'acqua",
+        "dalla CO₂",
+        "dal glucosio",
+        "dall'ATP"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dall'acqua",
+      "spiegazione": "La luce scinde le molecole di acqua nella fase luminosa."
+    },
+    {
+      "domanda": "Massa molare del glucosio C₆H₁₂O₆ con C = 12,01, H = 1,008, O = 16,00 (g/mol).",
+      "risposta_numerica": 180.16,
+      "tolleranza": 0.2,
+      "suggerimento": "Somma: 6 C, 12 H, 6 O.",
+      "spiegazione": "72,06 + 12,10 + 96,00 = 180,16 g/mol."
+    },
+    {
+      "domanda": "Quanti grammi di O₂ consuma la respirazione di 1 g di glucosio? (O₂ = 32,00 g/mol; un decimale)",
+      "risposta_numerica": 1.07,
+      "tolleranza": 0.03,
+      "suggerimento": "6 mol di O₂ per 1 mol di glucosio (180,16 g).",
+      "spiegazione": "6·32,00 ÷ 180,16 = 1,07 g."
+    },
+    {
+      "domanda": "Una cellula ricava 30 ATP da 1 mol di glucosio, con 30,5 kJ per ATP. Quanta energia è conservata? (kJ)",
+      "risposta_numerica": 915,
+      "tolleranza": 5,
+      "suggerimento": "Moltiplica.",
+      "spiegazione": "30 × 30,5 = 915 kJ."
+    },
+    {
+      "domanda": "Un muscolo sotto sforzo, con poco ossigeno, produce…",
+      "opzioni": [
+        "etanolo e CO₂",
+        "glucosio",
+        "ossigeno",
+        "acido lattico"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "acido lattico",
+      "spiegazione": "La fermentazione lattica rigenera NAD⁺ e permette alla glicolisi di continuare."
+    },
+    {
+      "domanda": "Perché la fermentazione rende meno della respirazione aerobia?",
+      "opzioni": [
+        "perché dura troppo a lungo per la cellula",
+        "ossida solo in parte il glucosio, 2 ATP contro circa 30",
+        "perché produce molta più CO₂ della respirazione",
+        "perché avviene all'interno dei mitocondri"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ossida solo in parte il glucosio, 2 ATP contro circa 30",
+      "spiegazione": "Senza ossigeno il glucosio non viene completamente ossidato: resta energia nelle molecole prodotte."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-07a",
+      "type": "problema",
+      "lez": "Z2sc07",
+      "liv": "base",
+      "titolo": "Respirazione di 36 g di glucosio",
+      "q": "La respirazione: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Massa molare del glucosio 180,16 g/mol; O₂ 32,00 g/mol; CO₂ 44,01 g/mol.",
+      "dati": [
+        "glucosio: 36,0 g"
+      ],
+      "parti": [
+        {
+          "q": "Moli di glucosio.",
+          "sol": {
+            "v": 0.2,
+            "tol": 0.003
+          },
+          "hint": [
+            "36 ÷ 180,16."
+          ],
+          "svolto": [
+            "36,0 ÷ 180,16 = 0,200 mol."
+          ]
+        },
+        {
+          "q": "Grammi di O₂ consumati.",
+          "sol": {
+            "v": 38.4,
+            "tol": 0.5
+          },
+          "hint": [
+            "6 mol di O₂ per ogni mol di glucosio."
+          ],
+          "svolto": [
+            "6 · 0,1998 · 32,00 = 38,4 g."
+          ]
+        },
+        {
+          "q": "Grammi di CO₂ prodotti.",
+          "sol": {
+            "v": 52.8,
+            "tol": 0.5
+          },
+          "hint": [
+            "6 mol di CO₂ per ogni mol di glucosio."
+          ],
+          "svolto": [
+            "6 · 0,1998 · 44,01 = 52,8 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-07b",
+      "type": "completa",
+      "lez": "Z2sc07",
+      "liv": "medio",
+      "titolo": "Fotosintesi e respirazione",
+      "q": "Completa i vuoti.",
+      "righe": [
+        "Fotosintesi: 6 CO₂ + 6 H₂O + luce → C₆H₁₂O₆ + {{n:6}} O₂.",
+        "La fotosintesi avviene nei {{s:*cloroplasti|mitocondri|lisosomi}}.",
+        "L'ossigeno liberato nella fotosintesi proviene da {{s:CO₂|*H₂O|glucosio}}.",
+        "La glicolisi, in netto, produce {{n:2}} ATP per molecola di glucosio.",
+        "La respirazione aerobia completa produce circa {{n:30~2}} ATP per glucosio.",
+        "Senza ossigeno il piruvato va in {{t:fermentazione}}."
+      ]
+    },
+    {
+      "id": "esz2sc-07c",
+      "type": "problema",
+      "lez": "Z2sc07",
+      "liv": "verifica",
+      "titolo": "Quanta energia si conserva",
+      "q": "Da 1 mol di glucosio la combustione libera circa 2870 kJ. Un ATP conserva circa 30,5 kJ.",
+      "dati": [
+        "2870 kJ/mol",
+        "30,5 kJ per ATP"
+      ],
+      "parti": [
+        {
+          "q": "Energia conservata dalla respirazione, con 30 ATP (kJ).",
+          "sol": {
+            "v": 915,
+            "tol": 5
+          },
+          "hint": [
+            "30 · 30,5."
+          ],
+          "svolto": [
+            "30 · 30,5 = 915 kJ."
+          ]
+        },
+        {
+          "q": "Efficienza della respirazione (%).",
+          "sol": {
+            "v": 31.9,
+            "tol": 0.5
+          },
+          "hint": [
+            "915 ÷ 2870 × 100."
+          ],
+          "svolto": [
+            "915 ÷ 2870 = 0,319: 31,9%."
+          ]
+        },
+        {
+          "q": "Efficienza della fermentazione, con 2 ATP (%, una cifra decimale).",
+          "sol": {
+            "v": 2.1,
+            "tol": 0.1
+          },
+          "hint": [
+            "61 ÷ 2870."
+          ],
+          "svolto": [
+            "2 · 30,5 = 61 kJ; 61 ÷ 2870 = 2,1%."
+          ]
+        },
+        {
+          "q": "Quante volte più ATP dà la respirazione rispetto alla fermentazione?",
+          "sol": {
+            "v": 15,
+            "tol": 0.2
+          },
+          "hint": [
+            "30 ÷ 2."
+          ],
+          "svolto": [
+            "30 ÷ 2 = 15."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-07ap",
+      "type": "aperta",
+      "lez": "Z2sc07",
+      "liv": "medio",
+      "titolo": "Fotosintesi e respirazione a confronto",
+      "q": "Confronta fotosintesi e respirazione cellulare: dove avvengono, che cosa consumano e producono.",
+      "parole": [
+        50,
+        110
+      ],
+      "traccia": [
+        "In quale organulo avviene ciascun processo?",
+        "Che cosa hanno in comune le due equazioni?"
+      ],
+      "modello": "La fotosintesi avviene nei cloroplasti: usa luce, anidride carbonica e acqua e produce glucosio e ossigeno, quindi assorbe energia. La respirazione cellulare avviene in parte nel citoplasma e soprattutto nei mitocondri: usa glucosio e ossigeno, produce anidride carbonica, acqua e ATP, quindi libera energia. I prodotti di un processo sono i reagenti dell'altro. Le piante fanno entrambi i processi, gli animali solo la respirazione.",
+      "concetti": [
+        {
+          "k": "clo",
+          "nome": "Cloroplasti",
+          "sin": [
+            "cloroplast"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "mit",
+          "nome": "Mitocondri",
+          "sin": [
+            "mitocondri"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "glu",
+          "nome": "Glucosio",
+          "sin": [
+            "glucosio",
+            "zucchero",
+            "zuccheri"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "atp",
+          "nome": "ATP (energia)",
+          "sin": [
+            "atp",
+            "energia"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ope",
+          "nome": "Processi opposti",
+          "sin": [
+            "opposti",
+            "reagenti",
+            "inverso",
+            "complementari"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

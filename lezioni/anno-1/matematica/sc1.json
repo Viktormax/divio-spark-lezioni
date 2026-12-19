@@ -1,0 +1,184 @@
+{
+  "id": "sc1",
+  "titolo": "Raccoglimento",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Scomporre è l'opposto di moltiplicare: da una somma a un prodotto. È la tecnica che trasforma equazioni difficili in fattori semplici, e che serve per semplificare le frazioni algebriche.",
+    "goals": [
+      "Raccogliere un fattore comune totale",
+      "Raccogliere a fattor comune parzialmente",
+      "Controllare la scomposizione moltiplicando"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Raccoglimento totale</b>: se tutti i termini hanno un fattore comune, lo metti fuori parentesi. Cerca il MCD dei coefficienti e le lettere comuni con il <b>minimo esponente</b>. Poi dividi ogni termine.",
+      "spiegazioni_alternative": [
+        "Cerca ciò che tutti i termini hanno in comune (numero e lettere con l'esponente più piccolo), mettilo fuori parentesi e dentro scrivi cosa resta dividendo. Esempio: 6x³ − 9x² = 3x²(2x − 3)."
+      ],
+      "esempio_svolto": [
+        "6x³ − 9x²",
+        "Coefficienti: MCD(6; 9) = 3.",
+        "Lettere: x con minimo esponente 2.",
+        "Fattore comune: 3x².",
+        "<b>3x²(2x − 3)</b>. Controllo: 3x² · 2x = 6x³ e 3x² · (−3) = −9x². Torna."
+      ],
+      "prova": {
+        "domanda": "4a²b + 6ab² = ?",
+        "opzioni": [
+          "2ab(2a + 3b)",
+          "2a(2ab + 3b²)",
+          "ab(4a + 6b)",
+          "4ab(a + b)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La scomposizione più completa estrae 2ab."
+      },
+      "perche": "Moltiplicare per distribuzione è l'operazione inversa. 6x² + 9x = 3x(2x + 3): se riapri la parentesi, ritrovi la somma."
+    },
+    {
+      "testo": "<b>Raccoglimento parziale</b>: con quattro termini, raggruppali a coppie, raccogli in ciascuna coppia, e se resta la <b>stessa parentesi</b> la raccogli a sua volta.",
+      "spiegazioni_alternative": [
+        "Con quattro termini, prova a formare due coppie e a raccogliere in ognuna. Se dentro le due parentesi trovi lo stesso polinomio, lo raccogli. Esempio: ax + ay + bx + by = a(x + y) + b(x + y) = (a + b)(x + y)."
+      ],
+      "esempio_svolto": [
+        "ax + ay + bx + by",
+        "Coppie: a(x + y) + b(x + y).",
+        "Raccolgo (x + y): <b>(x + y)(a + b)</b>."
+      ],
+      "prova": {
+        "domanda": "x³ + x² + x + 1 = ?",
+        "opzioni": [
+          "(x + 1)(x² + 1)",
+          "x(x + 1)",
+          "(x² + 1)(x² + 1)",
+          "(x + 1)²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x²(x + 1) + (x + 1)."
+      },
+      "perche": "Dopo i due raccoglimenti dentro le coppie compare un fattore comune che non era visibile: è la parentesi uguale."
+    },
+    {
+      "testo": "Controlla sempre moltiplicando: se riottieni il polinomio di partenza la scomposizione è giusta. Controlla anche che sia <b>completa</b>: nessun fattore deve poter essere ancora scomposto.",
+      "spiegazioni_alternative": [
+        "Per controllare una scomposizione, moltiplica i fattori: devi ritrovare il polinomio di partenza. E guarda se ogni fattore può ancora essere scomposto: la scomposizione è completa solo quando non si può andare oltre."
+      ],
+      "prova": {
+        "domanda": "2x² − 8x = 2(x² − 4x). È completa?",
+        "opzioni": [
+          "No: si può estrarre ancora x",
+          "Sì",
+          "No, è sbagliata",
+          "Dipende da x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Completa: 2x(x − 4)."
+      },
+      "perche": "Una scomposizione incompleta non è sbagliata, ma non è finita: 4x² − 8x = 2(2x² − 4x) non è completa, perché in parentesi resta un 2x da estrarre."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Scomponi 10x² − 5x.",
+      "opzioni": [
+        "5x(2x − 1)",
+        "x(10x − 5)",
+        "5(2x² − x)",
+        "10x(x − 1)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "5x(2x − 1)",
+      "spiegazione": "MCD 5, lettera x."
+    },
+    {
+      "domanda": "Scomponi a² + ab + 3a + 3b: uno dei fattori è…",
+      "opzioni": [
+        "(a + 3)",
+        "(a − 3)",
+        "(b + 3)",
+        "(a + b + 3)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(a + 3)",
+      "spiegazione": "a(a + b) + 3(a + b) = (a + b)(a + 3)."
+    },
+    {
+      "domanda": "9a³ − 6a²: il fattore comune è…",
+      "opzioni": [
+        "3a²",
+        "3a",
+        "9a²",
+        "a³"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3a²",
+      "spiegazione": "MCD 3 e a con minimo esponente 2."
+    },
+    {
+      "domanda": "Come si controlla una scomposizione?",
+      "opzioni": [
+        "Moltiplicando i fattori",
+        "Dividendo per x",
+        "Sommando i coefficienti",
+        "Non si controlla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Moltiplicando i fattori",
+      "spiegazione": "Deve tornare il polinomio iniziale."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-sc1-a",
+      "type": "espressione",
+      "lez": "sc1",
+      "liv": "base",
+      "titolo": "Raccoglimento totale",
+      "q": "Scomponi in fattori il polinomio.",
+      "start": "6x^3y-9x^2y^2",
+      "forma": "scomposta",
+      "hint": [
+        "Cerca il massimo comun divisore dei coefficienti e le lettere comuni con l’esponente più piccolo."
+      ],
+      "svolto": [
+        {
+          "e": "3x^2y(2x-3y)",
+          "c": "raccolgo 3x²y"
+        }
+      ],
+      "min": 1,
+      "errs": [
+        {
+          "e": "3xy(2x^2-3xy)",
+          "msg": "Hai raccolto poco: dentro la parentesi c’è ancora un fattore comune, x. Raccogli il massimo possibile."
+        }
+      ]
+    },
+    {
+      "id": "esm1-sc1-b",
+      "type": "espressione",
+      "lez": "sc1",
+      "liv": "medio",
+      "titolo": "Raccoglimento parziale",
+      "q": "Scomponi in fattori.",
+      "start": "ax+ay+bx+by",
+      "forma": "scomposta",
+      "hint": [
+        "Raccogli a nei primi due termini e b negli ultimi due."
+      ],
+      "svolto": [
+        {
+          "e": "a(x+y)+b(x+y)",
+          "c": "raccolgo a e b a coppie"
+        },
+        {
+          "e": "(a+b)(x+y)",
+          "c": "raccolgo il fattore comune x+y"
+        }
+      ],
+      "min": 1
+    }
+  ]
+}

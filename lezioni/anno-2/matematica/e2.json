@@ -1,0 +1,145 @@
+{
+  "id": "e2",
+  "titolo": "Scorciatoie e scomposizione",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Non serve sempre la formula: spesso c'è una scorciatoia più veloce e meno soggetta a errori. Imparerai a riconoscere i casi speciali e un trucco con somma e prodotto delle radici.",
+    "goals": [
+      "Risolvere equazioni spurie e pure",
+      "Usare la somma e il prodotto delle radici",
+      "Scegliere il metodo più rapido"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Equazione <b>spuria</b>: manca il termine noto, ax² + bx = 0. Raccogli x: <b>x(ax + b) = 0</b>. Un prodotto è zero quando un fattore è zero: x = 0 oppure x = −b/a.",
+      "spiegazioni_alternative": [
+        "Senza termine noto, x = 0 è sempre una soluzione. L'altra si trova dividendo."
+      ],
+      "esempio_svolto": [
+        "Risolvere x² − 4x = 0",
+        "Raccogli x: x(x − 4) = 0.",
+        "Primo fattore: <b>x = 0</b>.",
+        "Secondo fattore: x − 4 = 0, quindi <b>x = 4</b>."
+      ],
+      "prova": {
+        "domanda": "x² − 4x = 0 ha soluzioni…",
+        "opzioni": [
+          "0 e 4",
+          "2 e 2",
+          "−4 e 0",
+          "4 soltanto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x(x − 4) = 0."
+      },
+      "perche": "La legge di annullamento del prodotto dice: se A · B = 0 allora A = 0 oppure B = 0. È la chiave di tutte le scomposizioni."
+    },
+    {
+      "testo": "Equazione <b>pura</b>: manca il termine in x, ax² + c = 0. Isola x²: <b>x² = −c/a</b>. Se il secondo membro è positivo ci sono due radici opposte ±√(−c/a), se è negativo non ci sono soluzioni reali.",
+      "spiegazioni_alternative": [
+        "Se isolando x² trovi un numero negativo, la risposta è \"nessuna soluzione reale\"."
+      ],
+      "esempio_svolto": [
+        "Risolvere x² − 9 = 0",
+        "Isola x²: x² = 9.",
+        "Radice con ±: <b>x = ±3</b>."
+      ],
+      "prova": {
+        "domanda": "x² + 4x = 0 ha soluzioni…",
+        "opzioni": [
+          "0 e 4",
+          "0 e −4",
+          "−4 soltanto",
+          "2 e 2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "x(x + 4) = 0: x = 0 oppure x = −4."
+      },
+      "perche": "Un quadrato non può essere negativo: se vuoi x² = −4, nessun numero reale va bene."
+    },
+    {
+      "testo": "<b>Somma e prodotto</b> delle radici di ax² + bx + c = 0: <b>x₁ + x₂ = −b/a</b> e <b>x₁ · x₂ = c/a</b>. Con a = 1 cerchi due numeri che sommano a −b e moltiplicano a c.",
+      "spiegazioni_alternative": [
+        "Parti dal prodotto: 6 si fa 2·3 oppure 1·6. Poi controlla quale coppia somma a 5."
+      ],
+      "esempio_svolto": [
+        "Risolvere x² − 5x + 6 = 0 a occhio",
+        "Cerco due numeri con somma <b>5</b> e prodotto <b>6</b>.",
+        "2 + 3 = 5 e 2 · 3 = 6.",
+        "Le radici sono <b>2</b> e <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "x² − 7x + 12 = 0: due numeri con somma 7 e prodotto 12 sono…",
+        "opzioni": [
+          "3 e 4",
+          "2 e 6",
+          "1 e 12",
+          "−3 e −4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3 + 4 = 7 e 3 · 4 = 12."
+      },
+      "perche": "Se le radici sono x₁ e x₂, l'equazione si può scrivere (x − x₁)(x − x₂) = 0 = x² − (x₁ + x₂)x + x₁x₂. Confrontando i coefficienti escono somma e prodotto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Le soluzioni di x² − 4x = 0 sono…",
+      "opzioni": [
+        "0 e 4",
+        "2 e 2",
+        "−4 e 0",
+        "4 soltanto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 e 4",
+      "spiegazione": "x(x − 4) = 0."
+    },
+    {
+      "domanda": "x² − 9 = 0 ha soluzioni…",
+      "opzioni": [
+        "±3",
+        "3",
+        "9",
+        "±9"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "±3",
+      "spiegazione": "x² = 9."
+    },
+    {
+      "domanda": "x² + 4 = 0 ha…",
+      "opzioni": [
+        "nessuna soluzione reale",
+        "due soluzioni reali: x = ±2",
+        "una soluzione reale: x = 2",
+        "una soluzione reale: x = −2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nessuna soluzione reale",
+      "spiegazione": "x² = −4 impossibile."
+    },
+    {
+      "domanda": "Somma delle radici di x² − 5x + 6 = 0:",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "−b/a.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "x² − 7x + 12 = 0 ha radici…",
+      "opzioni": [
+        "3 e 4",
+        "2 e 6",
+        "1 e 12",
+        "−3 e −4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3 e 4",
+      "spiegazione": "3 + 4 = 7 e 3 · 4 = 12."
+    }
+  ]
+}

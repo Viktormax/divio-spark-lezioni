@@ -1,0 +1,195 @@
+{
+  "id": "it61",
+  "titolo": "Che cos’è l’epica e l’Iliade",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Prima della scrittura le storie si cantavano. L'epica è il più antico modo di raccontare le imprese di eroi e dei: l'Iliade ne è il primo grande esempio europeo.",
+    "goals": [
+      "Definire il genere epico",
+      "Collocare l'Iliade nel tempo e nella trama",
+      "Riconoscere i valori dell'eroe omerico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>epica</b> è un genere narrativo in versi che racconta le imprese di eroi, spesso legate alla storia di un popolo e all'intervento degli dei. Nasce in <b>forma orale</b>: gli <b>aedi</b> la cantavano a memoria nei banchetti. Per i testi omerici si parla di <b>questione omerica</b>: non sappiamo con certezza se Omero sia stato una persona sola.",
+      "spiegazioni_alternative": [
+        "Pensa a una canzone che sai a memoria: le parti che si ripetono sono più facili da ricordare. Lo stesso vale per i poemi orali."
+      ],
+      "prova": {
+        "domanda": "Gli aedi erano…",
+        "opzioni": [
+          "cantori che recitavano a memoria i poemi",
+          "scribi di corte",
+          "guerrieri",
+          "sacerdoti di Apollo soltanto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Trasmissione orale."
+      },
+      "perche": "Un testo che si tramanda a voce usa ripetizioni e formule: aiutano chi canta a ricordare e chi ascolta a seguire."
+    },
+    {
+      "testo": "<b>L'Iliade</b> racconta un breve periodo (poche settimane) dell'ultimo anno della guerra di Troia. Il tema è l'<b>ira di Achille</b>, offeso dal comandante Agamennone, che si ritira dal combattimento. Senza di lui i Greci sono in difficoltà; muore Patroclo, amico di Achille, ucciso da Ettore. Achille torna a combattere e uccide Ettore, poi restituisce il corpo al padre Priamo. Il poema si chiude con i funerali di Ettore.",
+      "spiegazioni_alternative": [
+        "Schema in quattro passi: offesa → ritiro di Achille → morte di Patroclo → duello con Ettore e restituzione del corpo."
+      ],
+      "prova": {
+        "domanda": "Che cosa spinge Achille a tornare a combattere?",
+        "opzioni": [
+          "la morte dell'amico Patroclo",
+          "un ordine degli dei",
+          "la fine della guerra",
+          "una ricompensa in oro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il dolore per Patroclo."
+      },
+      "perche": "Il poema non racconta tutta la guerra né la caduta di Troia: si concentra su un tema, l'ira, e sulle sue conseguenze."
+    },
+    {
+      "testo": "<b>Valori dell'eroe omerico</b>: il coraggio, la ricerca della <b>gloria</b> (kleos) che dura oltre la morte, l'<b>onore</b> (timè) riconosciuto dagli altri, l'<b>amicizia</b>, il rispetto per gli dei e per gli ospiti. L'episodio del finale mostra anche la <b>pietà</b>: Achille capisce il dolore di Priamo e gli rende il figlio.",
+      "spiegazioni_alternative": [
+        "Gloria = essere ricordati. Onore = essere rispettati ora. Per un eroe antico erano più importanti della vita stessa."
+      ],
+      "prova": {
+        "domanda": "La \"gloria\" per l'eroe omerico è…",
+        "opzioni": [
+          "il ricordo che resta dopo la morte",
+          "la ricchezza",
+          "la vittoria in ogni caso",
+          "il potere politico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Immortalità nel ricordo."
+      },
+      "perche": "Anche l'eroe più forte è mortale. Questo rende l'epica una riflessione sul limite umano oltre che una storia di guerra."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il tema centrale dell'Iliade è…",
+      "opzioni": [
+        "l'ira di Achille",
+        "il ritorno di Ulisse",
+        "la fondazione di Roma",
+        "la caduta di Troia in dettaglio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'ira di Achille",
+      "spiegazione": "Così inizia il poema."
+    },
+    {
+      "domanda": "Chi uccide Patroclo?",
+      "opzioni": [
+        "Ettore",
+        "Paride",
+        "Enea",
+        "Priamo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ettore",
+      "spiegazione": "Nel poema è Ettore."
+    },
+    {
+      "domanda": "Quale valore guida l'eroe omerico?",
+      "opzioni": [
+        "la gloria",
+        "il guadagno",
+        "la prudenza a ogni costo",
+        "l'obbedienza assoluta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la gloria",
+      "spiegazione": "Ricordo duraturo."
+    },
+    {
+      "domanda": "La questione omerica riguarda…",
+      "opzioni": [
+        "chi fosse Omero e come siano nati i poemi",
+        "la data della guerra di Troia",
+        "il numero dei libri",
+        "la lingua parlata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "chi fosse Omero e come siano nati i poemi",
+      "spiegazione": "Autore incerto."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit1-it61-ap",
+      "type": "aperta",
+      "lez": "it61",
+      "liv": "medio",
+      "titolo": "Gli epiteti nell’epica",
+      "q": "Nell’epica troviamo espressioni come «Achille piè veloce». Spiega che cosa sono gli epiteti e perché servivano a chi raccontava queste storie.",
+      "parole": [
+        40,
+        110
+      ],
+      "modello": "L’epiteto è un aggettivo o una breve espressione che accompagna un nome e ne ripete una caratteristica, come «piè veloce» per Achille. I poemi epici nacquero in un tempo senza scrittura: i cantori li recitavano a memoria e li componevano mentre cantavano. Le formule ripetute li aiutavano a ricordare e a riempire il verso con il ritmo giusto. Gli epiteti, inoltre, fissano il carattere dell’eroe e lo rendono riconoscibile al pubblico.",
+      "concetti": [
+        {
+          "k": "def",
+          "nome": "Aggettivo o espressione fissa legata a un nome",
+          "sin": [
+            "aggettivo",
+            "espressione fissa",
+            "formula",
+            "accompagna+nome",
+            "ripet"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ora",
+          "nome": "Tradizione orale, senza scrittura",
+          "sin": [
+            "orale",
+            "oralità",
+            "senza scrittura",
+            "recitav",
+            "cantor",
+            "aedi",
+            "a voce"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mem",
+          "nome": "Aiutano a memorizzare",
+          "sin": [
+            "memoria",
+            "memorizz",
+            "ricordare"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "met",
+          "nome": "Si adattano al verso e al ritmo",
+          "sin": [
+            "verso",
+            "ritmo",
+            "metro",
+            "esametro"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "car",
+          "nome": "Caratterizzano l’eroe",
+          "sin": [
+            "caratter",
+            "riconosc",
+            "identifica",
+            "qualità"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "z3l15",
+  "titolo": "Nominativo, vocativo, accusativo: usi particolari",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Casi che sembrano gli stessi e fanno cose diverse.",
+    "goals": [
+      "Riconoscere nominativo con infinito e videor",
+      "Riconoscere doppio accusativo e accusativo di relazione",
+      "Riconoscere accusativo di estensione ed esclamativo",
+      "Riconoscere i verbi impersonali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Nominativo con l'infinito.</b> Con i passivi di dire e pensare (<i>dicor, fertur, traditur, putor, existimor</i>) e con <i>videor</i> («sembro») il soggetto resta al <b>nominativo</b> e il verbo va all'<b>infinito</b>: <i>Caesar fortis esse dicitur</i>, «Si dice che Cesare sia forte» (lett. «Cesare è detto essere forte»); <i>Hannibal victor esse videtur</i>, «Annibale sembra essere vincitore». Con il verbo attivo si usa invece l'accusativo + infinito: <i>Dicunt Caesarem fortem esse</i>. Il nominativo + infinito è la forma personale: in italiano si traduce con una costruzione impersonale («si dice che»).",
+      "spiegazioni_alternative": [
+        "Passivi di dire e pensare + nominativo + infinito.",
+        "Si traduce con «si dice che», «sembra che»."
+      ],
+      "esempio_svolto": [
+        "Tradurre il nominativo + infinito",
+        "Fertur: «si dice».",
+        "Caesar: soggetto, nominativo.",
+        "Esse: infinito: «Si dice che Cesare sia...»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Caesar fortis esse dicitur»?",
+        "opzioni": [
+          "Cesare è detto forte da tutti, perché lo è",
+          "Dicono Cesare forte",
+          "Cesare dice di essere forte",
+          "Si dice che Cesare sia forte"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È un nominativo + infinito: il passivo dicitur con il soggetto Caesar al nominativo."
+      },
+      "perche": "Per riconoscerlo: un verbo passivo di dire o pensare, un nominativo accanto, un infinito. Il predicato (fortis) resta al nominativo."
+    },
+    {
+      "testo": "<b>Doppio accusativo.</b> Alcuni verbi reggono due accusativi. Con i verbi di <b>nomina e scelta</b> (<i>creo, appello, nomino, facio, habeo, puto</i>) il secondo accusativo è un <b>predicativo</b> dell'oggetto: <i>Cives Ciceronem consulem creaverunt</i>, «I cittadini elessero Cicerone console». Con <b>doceo, rogo, celo</b> i due accusativi sono <b>persona</b> e <b>cosa</b>: <i>Magister pueros grammaticam docet</i>, «Il maestro insegna la grammatica ai ragazzi»; <i>Te sententiam rogo</i>, «Ti chiedo il parere». L'<b>accusativo di relazione</b> (poetico, di tipo greco) dice in che parte: <i>os umerosque deo similis</i>, «simile a un dio nel volto e nelle spalle» (Verg., Aen. I,589).",
+      "spiegazioni_alternative": [
+        "Nomina e scelta: oggetto + predicativo.",
+        "Doceo, rogo, celo: persona e cosa."
+      ],
+      "esempio_svolto": [
+        "Riconoscere due accusativi",
+        "Ciceronem consulem: stesso individuo, predicativo.",
+        "Pueros grammaticam: persona e cosa.",
+        "Italiano: «elessero console», «insegna a»."
+      ],
+      "prova": {
+        "domanda": "Nel doppio accusativo «Ciceronem consulem creaverunt», consulem è:",
+        "opzioni": [
+          "complemento di termine",
+          "soggetto",
+          "predicativo dell'oggetto",
+          "oggetto diretto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Consulem dice che cosa è diventato Cicerone: è predicativo dell'oggetto."
+      },
+      "perche": "Per sapere se il secondo accusativo è predicativo o cosa, chiediti se descrive la stessa persona dell'oggetto (consulem = Cicerone) o è un'altra cosa (grammaticam).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Accusativo di estensione e di tempo continuato.</b> L'accusativo senza preposizione indica <b>quanto è lungo, largo, alto, profondo</b> qualcosa (<i>fossa decem pedes lata</i>, «un fossato largo dieci piedi») e <b>quanto dura</b> un'azione (<i>tres annos vixit</i>, «visse tre anni»; <i>decem annos natus</i>, «di dieci anni»). L'<b>accusativo esclamativo</b> si usa con o senza <i>o</i>: <i>O me miserum!</i> «Povero me!». Nell'esclamazione ciceroniana <i>O tempora, o mores!</i> (Cat. I,2) le forme possono essere lette come accusativi esclamativi o come vocativi: nel plurale neutro e maschile le forme coincidono. Alcuni accusativi hanno valore di avverbio: <i>multum, nihil, quid</i> («perché»).",
+      "spiegazioni_alternative": [
+        "Accusativo: estensione e durata (senza preposizione).",
+        "Esclamativo: o me miserum!"
+      ],
+      "esempio_svolto": [
+        "Per quanto tempo?",
+        "Tres annos vixit: tempo continuato.",
+        "Fossa decem pedes lata: estensione.",
+        "O me miserum: esclamazione."
+      ],
+      "prova": {
+        "domanda": "«Tres annos vixit»: tres annos è:",
+        "opzioni": [
+          "ablativo di tempo determinato",
+          "accusativo di estensione nello spazio",
+          "accusativo di tempo continuato",
+          "accusativo di relazione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Risponde a «per quanto tempo?»: tempo continuato."
+      },
+      "perche": "L'accusativo di tempo continuato risponde a «per quanto tempo?». L'ablativo di tempo determinato risponde a «quando?». Sono due domande diverse."
+    },
+    {
+      "testo": "<b>Verbi impersonali.</b> Alcuni verbi hanno solo la 3ª persona singolare e non hanno un soggetto di persona. <b>Pudet, piget, paenitet, taedet, miseret</b> reggono l'<b>accusativo</b> della persona che prova il sentimento e il <b>genitivo</b> della causa: <i>Me pudet culpae</i>, «Mi vergogno della colpa»; <i>Me paenitet facti</i>, «Mi pento del fatto»; <i>Me taedet vitae</i>, «Sono stanco della vita»; <i>Me miseret tui</i>, «Ho compassione di te». <b>Licet</b> regge il dativo e l'infinito: <i>Mihi licet ire</i>, «Mi è lecito andare». <b>Oportet</b> e <b>decet</b> reggono l'accusativo + infinito: <i>Te oportet venire</i>, «Bisogna che tu venga».",
+      "spiegazioni_alternative": [
+        "Pudet, piget, paenitet, taedet, miseret + accusativo + genitivo.",
+        "Licet + dativo; oportet + accusativo + infinito."
+      ],
+      "esempio_svolto": [
+        "Capire l'impersonale",
+        "Me pudet culpae: «mi vergogno della colpa».",
+        "Persona: me, accusativo.",
+        "Causa: culpae, genitivo."
+      ],
+      "prova": {
+        "domanda": "«Me pudet culpae» significa:",
+        "opzioni": [
+          "La mia colpa è vergognosa",
+          "Mi tolgono la colpa",
+          "La colpa mi accusa",
+          "Mi vergogno della colpa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Me (accusativo) è la persona che prova vergogna, culpae (genitivo) è la causa."
+      },
+      "perche": "Quando in italiano diciamo «mi vergogno», il latino dice letteralmente «vergogna me della colpa». La persona è all'accusativo, non al nominativo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale costruzione ha «Caesar fortis esse dicitur»?",
+      "opzioni": [
+        "Doppio accusativo: «dice Cesare forte»",
+        "Nominativo con infinito: «si dice che Cesare sia forte»",
+        "Accusativo con infinito: «dicono Cesare forte»",
+        "Ablativo assoluto: «detto Cesare forte»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Nominativo con infinito: «si dice che Cesare sia forte»",
+      "spiegazione": "Il passivo dicitur con il soggetto al nominativo e l'infinito esse."
+    },
+    {
+      "domanda": "Nel doppio accusativo «Ciceronem consulem creaverunt», consulem è:",
+      "opzioni": [
+        "oggetto diretto",
+        "complemento di termine",
+        "predicativo dell'oggetto",
+        "soggetto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "predicativo dell'oggetto",
+      "spiegazione": "Consulem indica che cosa è diventato Cicerone."
+    },
+    {
+      "domanda": "Quale verbo regge un accusativo di persona e uno di cosa?",
+      "opzioni": [
+        "doceo",
+        "amo",
+        "video",
+        "laudo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "doceo",
+      "spiegazione": "Doceo («insegno») ha persona e cosa all'accusativo: «pueros grammaticam»."
+    },
+    {
+      "domanda": "«Me pudet culpae» significa:",
+      "opzioni": [
+        "La mia colpa è vergognosa",
+        "La colpa mi accusa",
+        "Mi tolgono la colpa",
+        "Mi vergogno della colpa"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Mi vergogno della colpa",
+      "spiegazione": "Me è la persona all'accusativo, culpae la causa al genitivo."
+    },
+    {
+      "domanda": "«Tres annos vixit»: tres annos è:",
+      "opzioni": [
+        "accusativo di estensione nello spazio",
+        "accusativo di relazione",
+        "ablativo di tempo determinato",
+        "accusativo di tempo continuato"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "accusativo di tempo continuato",
+      "spiegazione": "Risponde a «per quanto tempo?»"
+    },
+    {
+      "domanda": "Quale verbo impersonale regge il dativo + infinito?",
+      "opzioni": [
+        "taedet",
+        "licet",
+        "pudet",
+        "paenitet"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "licet",
+      "spiegazione": "Licet regge il dativo della persona e l'infinito. Gli altri reggono accusativo + genitivo."
+    },
+    {
+      "domanda": "Quanti accusativi ci sono in «Magister pueros grammaticam docet»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Pueros e grammaticam.",
+      "spiegazione": "I due accusativi sono pueros (persona) e grammaticam (cosa)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l15-a",
+      "type": "completa",
+      "lez": "z3l15",
+      "liv": "base",
+      "titolo": "Casi e costrutti",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Caesar fortis esse dicitur.</i> «{{r:Si dice|Si racconta|Dicono}} che Cesare {{r:sia|è}} forte.»",
+        "<i>Me pudet culpae.</i> «{{r:Mi vergogno|Ho vergogna}} della colpa.»",
+        "<i>Magister pueros grammaticam docet.</i> «Il maestro {{r:insegna}} la grammatica ai {{r:ragazzi|bambini|fanciulli}}.»",
+        "<i>Cives Ciceronem consulem creaverunt.</i> «I cittadini elessero Cicerone {{r:console}}.»",
+        "Quale verbo impersonale regge il dativo e l'infinito? {{s:pudet|*licet|taedet}}"
+      ],
+      "hint": [
+        "Dicitur + nominativo + infinito: «si dice che».",
+        "Pudet: persona all'accusativo."
+      ],
+      "svolto": [
+        "Nominativo + infinito: «si dice che».",
+        "Me (acc.) + culpae (gen.): «mi vergogno».",
+        "Doceo: persona e cosa all'accusativo.",
+        "Predicativo: «console».",
+        "Licet + dativo + infinito."
+      ]
+    },
+    {
+      "id": "esla3-z3l15-b",
+      "type": "problema",
+      "lez": "z3l15",
+      "liv": "medio",
+      "titolo": "Un nominativo con infinito",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Hannibal victor esse videtur.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Hannibal» è:",
+          "o": [
+            "ablativo di mezzo",
+            "nominativo, soggetto di videtur",
+            "vocativo",
+            "accusativo, soggetto dell'infinito"
+          ],
+          "a": 1,
+          "svolto": [
+            "Con videor il soggetto resta al nominativo."
+          ],
+          "hint": [
+            "Il soggetto del verbo personale videtur."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Victor esse videtur» è:",
+          "o": [
+            "un nominativo con infinito",
+            "un accusativo con infinito",
+            "un ablativo assoluto",
+            "una consecutiva"
+          ],
+          "a": 0,
+          "svolto": [
+            "Videor + infinito: costruzione personale, nominativo + infinito."
+          ],
+          "hint": [
+            "Il soggetto non è all'accusativo."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Si vede che Annibale vince",
+            "Sembrano Annibale vincitore",
+            "Annibale sembra essere vincitore",
+            "Annibale è visto da vincitore"
+          ],
+          "a": 2,
+          "svolto": [
+            "Nominativo + infinito: «sembra essere»."
+          ],
+          "hint": [
+            "Videor = «sembro»."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l15-c",
+      "type": "problema",
+      "lez": "z3l15",
+      "liv": "verifica",
+      "titolo": "Un doppio accusativo",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Cives Ciceronem consulem creaverunt.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Ciceronem» è:",
+          "o": [
+            "accusativo, predicativo",
+            "genitivo di specificazione",
+            "accusativo, oggetto di creaverunt",
+            "nominativo, soggetto"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ciceronem è l'oggetto del verbo creo."
+          ],
+          "hint": [
+            "Chi viene eletto?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Consulem» è:",
+          "o": [
+            "accusativo, oggetto diretto",
+            "predicativo dell'oggetto",
+            "nominativo, soggetto",
+            "ablativo di qualità"
+          ],
+          "a": 1,
+          "svolto": [
+            "Consulem dice che cosa diventa Cicerone."
+          ],
+          "hint": [
+            "È lo stesso individuo di Ciceronem."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Il console elesse i cittadini",
+            "I cittadini elessero il console di Cicerone",
+            "I cittadini elessero Cicerone console",
+            "I cittadini crearono Cicerone dal console"
+          ],
+          "a": 2,
+          "svolto": [
+            "Doppio accusativo: oggetto + predicativo."
+          ],
+          "hint": [
+            "Creo: «eleggo»."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

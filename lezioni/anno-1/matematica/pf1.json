@@ -1,0 +1,195 @@
+{
+  "id": "pf1",
+  "titolo": "Proporzioni, percentuali e formule inverse",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Metà delle formule di fisica sono proporzioni travestite. Saper isolare una lettera e capire \"se raddoppio questo, che cosa succede a quello\" vale più di mille formule a memoria.",
+    "goals": [
+      "Riconoscere proporzionalità diretta e inversa",
+      "Isolare una grandezza in una formula",
+      "Calcolare con proporzioni e percentuali",
+      "Prevedere come cambia una grandezza quando ne cambia un'altra"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due grandezze sono <b>direttamente proporzionali</b> se il loro rapporto è costante: <b>y = k·x</b> (raddoppi x, raddoppia y; il grafico è una retta per l'origine). Sono <b>inversamente proporzionali</b> se il prodotto è costante: <b>y = k/x</b> (raddoppi x, y si dimezza; il grafico è un'iperbole). Sono <b>quadratiche</b> se y = k·x² (raddoppi x, y quadruplica). Prova nella simulazione.",
+      "spiegazioni_alternative": [
+        "Test veloce: raddoppia x. Se anche y raddoppia è diretta; se si dimezza è inversa; se quadruplica è quadratica.",
+        "In fisica: spazio = velocità × tempo (diretta in t), tempo = spazio / velocità (inversa in v), energia cinetica = ½·m·v² (quadratica in v)."
+      ],
+      "esempio_svolto": [
+        "Auto a velocità costante: 60 km in 45 min. Quanti km in 2 ore?",
+        "2 h = 120 min; la distanza è proporzionale al tempo: 60·120/45 = <b>160 km</b>"
+      ],
+      "prova": {
+        "domanda": "Se la velocità raddoppia, il tempo per percorrere una distanza fissa…",
+        "opzioni": [
+          "si dimezza",
+          "raddoppia",
+          "resta",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "t = s/v, inversa."
+      },
+      "perche": "Il rapporto y/x costante dice che ogni unità di x \"pesa\" sempre uguale su y: è come il prezzo al chilo, che resta uguale comprando 1 o 5 chili. Nell'inversa è il prodotto a restare fisso: con 12 km da fare, più vai veloce meno tempo impieghi, ma velocità × tempo resta 12.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Isolare una lettera</b>. Una formula è un'equazione: si risolve rispetto a un'incognita facendo la stessa operazione su entrambi i membri. Da <b>v = s/t</b>: moltiplico per t → s = v·t; divido per v → t = s/v. Da <b>F = m·a</b>: a = F/m, m = F/a. Da <b>E = ½mv²</b>: v² = 2E/m, quindi <b>v = √(2E/m)</b>. Regola: ciò che moltiplica passa dividendo, ciò che divide passa moltiplicando; le potenze si \"tolgono\" con le radici.",
+      "spiegazioni_alternative": [
+        "Per non sbagliare, sostituisci alla fine: se ottieni t = s/v e s = 100, v = 20, t = 5 e 20·5 = 100: torna."
+      ],
+      "esempio_svolto": [
+        "Da E = ½·m·v² ricava m",
+        "moltiplico per 2: 2E = m·v²; divido per v²: <b>m = 2E/v²</b>",
+        "Con E = 50 J, v = 10 m/s: m = 100/100 = 1 kg."
+      ],
+      "prova": {
+        "domanda": "Da F = m·a, la massa è…",
+        "opzioni": [
+          "F/a",
+          "F·a",
+          "a/F",
+          "F − a"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Divido per a."
+      },
+      "perche": "Non esiste \"passare dall'altra parte\": si compie la stessa operazione a destra e a sinistra, per tenere l'uguaglianza vera. Dire \"passa dividendo\" è solo un'abbreviazione."
+    },
+    {
+      "testo": "<b>Percentuali e proporzioni</b>. Il <b>p%</b> di un valore V è V·p/100. Una variazione percentuale è (nuovo − vecchio)/vecchio·100. Se un valore aumenta del 20% si moltiplica per 1,2; se cala del 20% per 0,8. <b>Attenzione</b>: aumento del 50% seguito da calo del 50% non riporta al punto di partenza (1,5·0,5 = 0,75). In fisica servono per gli <b>errori relativi</b> e i rendimenti: un motore con rendimento 30% trasforma in lavoro il 30% dell'energia.",
+      "spiegazioni_alternative": [
+        "Per aumentare del p%: moltiplica per (1 + p/100). Per diminuire: per (1 − p/100)."
+      ],
+      "esempio_svolto": [
+        "Una lampada da 40 W consuma il 25% in meno di una da 60 W?",
+        "Variazione: (40 − 60)/60 = −0,333 → <b>−33%</b>, non −25%."
+      ],
+      "prova": {
+        "domanda": "Aumento del 10% e poi calo del 10%: il risultato finale è…",
+        "opzioni": [
+          "il 99% dell'originale",
+          "uguale",
+          "101%",
+          "90%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1,1·0,9 = 0,99."
+      },
+      "perche": "Le percentuali sono sempre riferite a un valore di partenza: se cambia la base, cambia il risultato. Per questo +50% e −50% non si annullano."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "y è inversamente proporzionale a x; x = 4 → y = 6. Per x = 3, y vale",
+      "risposta_numerica": 8,
+      "tolleranza": 0.05,
+      "suggerimento": "Prodotto costante: 24.",
+      "spiegazione": "24/3 = 8."
+    },
+    {
+      "domanda": "Da v = s/t con s = 150 e v = 30: t",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "s/v.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Da E = ½mv²: E = 200, m = 4: v (m/s)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "√(2E/m) = √100.",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "Un prezzo passa da 80 a 92: aumento percentuale",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "12/80.",
+      "spiegazione": "15%."
+    },
+    {
+      "domanda": "Se x triplica in y = k·x², y…",
+      "opzioni": [
+        "diventa 9 volte",
+        "triplica",
+        "diventa 6 volte",
+        "resta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diventa 9 volte",
+      "spiegazione": "3² = 9."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-pf1-a",
+      "type": "problema",
+      "lez": "pf1",
+      "liv": "verifica",
+      "titolo": "Due sconti di fila",
+      "q": "Un paio di scarpe costa 80 €. Viene applicato uno sconto del 15%. Poi, sul nuovo prezzo, un ulteriore sconto del 10%.",
+      "dati": [
+        "Prezzo iniziale = 80 €",
+        "Primo sconto 15%",
+        "Secondo sconto 10% sul prezzo già scontato"
+      ],
+      "parti": [
+        {
+          "q": "Quanto costano dopo il primo sconto?",
+          "sol": {
+            "v": 68,
+            "u": "€",
+            "tol": 0.01
+          },
+          "hint": [
+            "Pagare dopo uno sconto del 15% significa pagare l’85%: 80·0,85."
+          ],
+          "svolto": [
+            "80 · 0,85 = 68 €."
+          ]
+        },
+        {
+          "q": "Quanto costano dopo il secondo sconto?",
+          "sol": {
+            "v": 61.2,
+            "u": "€",
+            "tol": 0.01
+          },
+          "errs": [
+            {
+              "v": 60,
+              "msg": "Hai sottratto il 25% di 80. Il 10% va calcolato sul prezzo già scontato (68 €), non su 80 €."
+            }
+          ],
+          "svolto": [
+            "68 · 0,90 = 61,20 €."
+          ]
+        },
+        {
+          "q": "Qual è lo sconto complessivo in percentuale?",
+          "sol": {
+            "v": 23.5,
+            "tol": 0.05
+          },
+          "hint": [
+            "Sconto totale = 1 − 61,2/80."
+          ],
+          "errs": [
+            {
+              "v": 25,
+              "msg": "Gli sconti percentuali non si sommano: il secondo si applica a un prezzo più basso."
+            }
+          ],
+          "svolto": [
+            "1 − 61,2/80 = 1 − 0,765 = 0,235, cioè 23,5%."
+          ]
+        }
+      ]
+    }
+  ]
+}

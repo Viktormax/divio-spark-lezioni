@@ -1,0 +1,440 @@
+{
+  "id": "Z4fi09",
+  "titolo": "Il cogito, Dio e il mondo",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Hai dubitato dei sensi, dei sogni, perfino della matematica. C'è qualcosa che non puoi più mettere in dubbio? Cartesio risponde: sì. Posso dubitare di tutto, tranne che sto dubitando.",
+    "goals": [
+      "Ricostruire il cogito come argomento",
+      "Distinguere res cogitans e res extensa",
+      "Distinguere idee innate, avventizie, fattizie",
+      "Ricostruire le prove di Dio e il criterio di chiarezza e distinzione",
+      "Riconoscere il circolo cartesiano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se anche un genio maligno mi inganna, ci deve essere qualcuno che viene ingannato. E per essere ingannato bisogna esistere. Questo è il punto fermo che Cartesio cercava: il <b>cogito</b>.",
+      "approfondimento": "Già Agostino aveva scritto «se mi sbaglio, esisto» (Città di Dio, XI, 26). Ma lo usava nella ricerca interiore di Dio; Cartesio ne fa il punto di partenza di tutta la conoscenza.",
+      "prova": {
+        "domanda": "Che cosa resiste anche al dubbio più radicale?",
+        "opzioni": [
+          "L'esistenza del mio corpo, con tutti i suoi sensi",
+          "Le verità della geometria e dell'aritmetica di base",
+          "Il fatto che io, mentre dubito, esisto come essere che pensa",
+          "L'esistenza del mondo esterno e degli altri"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il dubbio stesso è un atto di pensiero."
+      },
+      "perche": "Il dubbio più radicale non intacca un fatto: che io, mentre dubito, esisto come essere che pensa."
+    },
+    {
+      "testo": "Il cogito è un argomento in poche righe. <b>1.</b> Posso dubitare di tutto. <b>2.</b> Ma dubitare è pensare. <b>3.</b> Se penso, qualcosa che pensa esiste. <b>Conclusione</b>: io, finché penso, esisto. Nel <i>Discorso</i> (1637) la formula è in francese, «Penso, dunque sono»; nei <i>Principi</i> (1644) è il latino <i>cogito, ergo sum</i>.",
+      "esempio_svolto": [
+        "Il cogito passo per passo",
+        "Dubito di avere un corpo: potrebbe essere un sogno.",
+        "Dubito della matematica: potrebbe ingannarmi un genio.",
+        "Non posso dubitare di dubitare: sto pensando.",
+        "Dunque esisto, almeno come cosa che pensa."
+      ],
+      "prova": {
+        "domanda": "Quale premessa regge il cogito?",
+        "opzioni": [
+          "Per pensare serve un corpo",
+          "Per dubitare serve un maestro",
+          "Per dubitare bisogna pensare",
+          "Per esistere serve Dio"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dubitare è un atto del pensiero."
+      },
+      "perche": "Per Cartesio non è un ragionamento lungo ma un'intuizione immediata. Vale anche se il genio maligno mi inganna: per ingannarmi devo esistere."
+    },
+    {
+      "testo": "Leggi la parafrasi del passo delle <i>Meditazioni</i> in cui il cogito prende forma.",
+      "perche": "Il cogito prova l'esistenza di un io che pensa, non ancora quella del corpo o del mondo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Che cosa sono io? Una cosa che pensa: dubita, comprende, vuole, sente. Cartesio la chiama <b>res cogitans</b>, «sostanza pensante». Il corpo e il mondo materiale sono <b>res extensa</b>, «sostanza estesa»: occupano spazio e si misurano. Anche le idee sono di tre tipi: <b>innate</b> (nate con me: Dio, le verità matematiche), <b>avventizie</b> (vengono dai sensi), <b>fattizie</b> (le costruisco io, come una sirena).",
+      "spiegazioni_alternative": [
+        "Idee innate = nate con me. Avventizie = arrivate da fuori. Fattizie = fabbricate da me."
+      ],
+      "esempio_svolto": [
+        "Classifico le idee",
+        "Il caldo che sento vicino al fuoco: avventizia, viene dai sensi.",
+        "Un drago: fattizia, combino idee che già ho.",
+        "L'idea di triangolo con tre lati: innata, evidente alla ragione."
+      ],
+      "prova": {
+        "domanda": "L'idea di un cavallo con le ali è...",
+        "opzioni": [
+          "innata",
+          "fattizia",
+          "avventizia",
+          "una verità matematica"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La costruisco combinando idee diverse."
+      },
+      "perche": "La distinzione fra le due sostanze porterà al problema dell'interazione (prossima lezione)."
+    },
+    {
+      "testo": "Il cogito dà una prima certezza: io esisto. Ma come si esce dal «solo io»? Serve un criterio di verità: sarà vero ciò che concepisco in modo <b>chiaro e distinto</b>. Per fidarsi del criterio, Cartesio cerca una garanzia: <b>Dio</b>. Prova 1: ho in me l'idea di un essere infinito e perfetto; io, finito, non posso averla prodotta da solo, quindi me l'ha data un essere infinito. Prova 2 (ontologica): l'idea di un essere perfettissimo include l'esistenza, perché esistere è una perfezione.",
+      "esempio_svolto": [
+        "Dopo Dio, il mondo",
+        "Dio è perfetto, quindi non è ingannatore.",
+        "Dunque la ragione, usata bene, non mi inganna.",
+        "Percepisco chiaramente un mondo di corpi con estensione.",
+        "Dunque i corpi esistono."
+      ],
+      "prova": {
+        "domanda": "Quale ruolo ha Dio nel sistema di Cartesio?",
+        "opzioni": [
+          "Sostituisce il cogito come prima verità",
+          "Garantisce che l'evidenza non inganna",
+          "Spiega la caduta dei corpi pesanti",
+          "Prova l'esistenza dell'io pensante"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È la garanzia del criterio di verità."
+      },
+      "perche": "Il criterio di evidenza è garantito da un Dio veritiero."
+    },
+    {
+      "testo": "Alle <i>Meditazioni</i> furono mandate obiezioni da vari studiosi. Il teologo Antoine Arnauld notò un <b>circolo</b>: per provare Dio Cartesio usa idee chiare e distinte, ma per fidarsi delle idee chiare e distinte usa Dio. Cartesio rispose che le evidenze che abbiamo davanti (come il cogito) non hanno bisogno di Dio; Dio serve per fidarsi della memoria delle dimostrazioni. Gli storici discutono ancora se la risposta funzioni.",
+      "prova": {
+        "domanda": "Perché si parla di «circolo» cartesiano?",
+        "opzioni": [
+          "Perché il cogito è una dimostrazione circolare",
+          "Perché le orbite dei pianeti sono circolari",
+          "Perché il dubbio non ha mai fine e ritorna",
+          "Perché Dio garantisce l'evidenza usata per provare Dio"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La prova usa ciò che deve garantire."
+      },
+      "perche": "Il cogito non prova Dio. Cartesio non è scettico. Il circolo riguarda la garanzia dell'evidenza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale ordine corretto ha il cogito?",
+      "opzioni": [
+        "Dubito, dunque penso, dunque esisto",
+        "Esisto, dunque penso, dunque dubito",
+        "Penso, dunque Dio esiste",
+        "Dubito, dunque il mondo esiste"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Dubito, dunque penso, dunque esisto",
+      "spiegazione": "Si parte dal dubbio e si arriva all'esistenza."
+    },
+    {
+      "domanda": "Chi direbbe: «Anche se tutto fosse un'illusione, qualcuno deve esistere per farsi illudere»?",
+      "opzioni": [
+        "Un empirista che nega ogni evidenza",
+        "Un fautore del genio maligno",
+        "Cartesio",
+        "Un seguace della morale provvisoria"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Cartesio",
+      "spiegazione": "Esprime il cogito."
+    },
+    {
+      "domanda": "Quale tipo di idea è «Dio» per Cartesio?",
+      "opzioni": [
+        "Fattizia",
+        "Avventizia",
+        "Innata",
+        "Una sensazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Innata",
+      "spiegazione": "Per Cartesio l'idea di Dio è innata."
+    },
+    {
+      "domanda": "Quale affermazione è sbagliata?",
+      "opzioni": [
+        "Il cogito dimostra l'esistenza di Dio",
+        "Il cogito dimostra che esisto come essere pensante",
+        "Il cogito resiste al genio maligno",
+        "Il cogito è un'intuizione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il cogito dimostra l'esistenza di Dio",
+      "spiegazione": "Il cogito prova l'io, non Dio."
+    },
+    {
+      "domanda": "Che cosa distingue la res cogitans dalla res extensa?",
+      "opzioni": [
+        "La prima occupa spazio, la seconda pensa",
+        "Sono uguali",
+        "La seconda è immateriale",
+        "La prima pensa, la seconda occupa spazio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La prima pensa, la seconda occupa spazio",
+      "spiegazione": "Pensiero contro estensione."
+    },
+    {
+      "domanda": "Il «drago» che immagino è un'idea...",
+      "opzioni": [
+        "avventizia",
+        "fattizia",
+        "innata",
+        "necessaria"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "fattizia",
+      "spiegazione": "La costruisco io."
+    },
+    {
+      "domanda": "Che cosa nota Arnauld?",
+      "opzioni": [
+        "Che Dio non è perfetto e quindi non può garantire nulla",
+        "Un circolo fra la prova di Dio e il criterio di evidenza",
+        "Che il cogito è falso come ragionamento",
+        "Che i sensi ingannano più della ragione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un circolo fra la prova di Dio e il criterio di evidenza",
+      "spiegazione": "È l'obiezione del circolo."
+    },
+    {
+      "domanda": "Dove compare la formula latina «cogito, ergo sum»?",
+      "opzioni": [
+        "Nella Meditazione seconda, parola per parola",
+        "Nel Discorso, in latino",
+        "Nella Geometria",
+        "Nei Principi della filosofia (1644)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Nei Principi della filosofia (1644)",
+      "spiegazione": "Nelle Meditazioni c'è «io sono, io esisto»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi09-a",
+      "type": "ordina",
+      "lez": "Z4fi09",
+      "mod": "fi4car",
+      "liv": "base",
+      "titolo": "Dal dubbio al cogito",
+      "q": "Ordina il ragionamento del cogito.",
+      "items": [
+        "Dubito di tutto, anche dei sensi e della matematica.",
+        "Se mi inganno, devo comunque esistere per essere ingannato.",
+        "Dunque penso, dunque sono: questa verità resiste al dubbio.",
+        "Sono una cosa che pensa, una sostanza pensante.",
+        "Da questa certezza cerco di fondare altre verità."
+      ],
+      "nota": "Una verità che nessun dubbio può scalzare."
+    },
+    {
+      "id": "esfi4-z4fi09-b",
+      "type": "problema",
+      "lez": "Z4fi09",
+      "mod": "fi4car",
+      "liv": "verifica",
+      "titolo": "Che cosa dice Cartesio?",
+      "q": "Per ciascuna affermazione scegli la risposta corretta.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Che cosa prova il cogito?",
+          "o": [
+            "Che esiste Dio",
+            "Che il mondo esterno esiste",
+            "Che il corpo è una macchina",
+            "Che esisto come cosa che pensa"
+          ],
+          "a": 3,
+          "svolto": [
+            "Il cogito dimostra l’esistenza dell’io pensante, non altro."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Qual è il criterio di verità per Cartesio?",
+          "o": [
+            "Chiarezza e distinzione",
+            "Esperienza sensibile",
+            "Autorità degli antichi",
+            "Maggioranza"
+          ],
+          "a": 0,
+          "svolto": [
+            "Ciò che si concepisce in modo chiaro e distinto è vero."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Qual è la critica del «circolo cartesiano»?",
+          "o": [
+            "Il cogito dimostra l’esistenza di Dio stesso",
+            "Il dubbio è un procedimento circolare",
+            "Dio garantisce l’evidenza e l’evidenza prova Dio",
+            "La matematica non si fonda su niente"
+          ],
+          "a": 2,
+          "svolto": [
+            "Arnauld: si dimostra Dio con l’evidenza e l’evidenza con Dio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Cartesio è uno scettico?",
+          "o": [
+            "Sì, dubita sempre e di tutto",
+            "Sì, nega l’esistenza di ogni verità",
+            "No: usa il dubbio per arrivare a certezze",
+            "Non parla mai di dubbio"
+          ],
+          "a": 2,
+          "svolto": [
+            "Il suo è dubbio metodico, non scetticismo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi09-ap",
+      "type": "aperta",
+      "lez": "Z4fi09",
+      "mod": "fi4car",
+      "liv": "medio",
+      "titolo": "Il cogito",
+      "q": "Spiega perché per Cartesio il «penso, dunque sono» resiste al dubbio più radicale.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa succede se io mi sbaglio?",
+        "Che cosa prova esattamente il cogito?"
+      ],
+      "modello": "Cartesio dubita di tutto, persino dei sensi e della matematica, immaginando un genio maligno che lo inganni sempre. Ma anche se fosse ingannato, dovrebbe esistere per essere ingannato: nel momento in cui dubita o pensa, esiste. Per questo la verità «penso, dunque sono» non può essere messa in dubbio. Il cogito prova però solo l’esistenza di un io che pensa, una sostanza pensante, e da questa prima certezza Cartesio cerca di costruire il resto della conoscenza.",
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene l’autore",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Assente",
+            "Parziale",
+            "Chiara"
+          ],
+          "desc": "Le idee principali ci sono, anche con parole tue."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Assente",
+            "Elenca soltanto",
+            "Collega le ragioni"
+          ],
+          "desc": "Valuta tu: non basta dire che cosa, devi dire perché."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copia dal testo",
+            "Mista",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi tue, maiuscole e punteggiatura a posto."
+        }
+      ],
+      "concetti": [
+        {
+          "k": "dub",
+          "nome": "Dubbio radicale / genio maligno",
+          "sin": [
+            "dubit",
+            "dubbio",
+            "genio maligno",
+            "ingann"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "esi",
+          "nome": "Per essere ingannato devo esistere",
+          "sin": [
+            "devo esistere",
+            "esisto",
+            "esiste",
+            "esistere",
+            "sono"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pen",
+          "nome": "Prova solo l’io che pensa",
+          "sin": [
+            "io che pensa",
+            "sostanza pensante",
+            "cosa che pensa",
+            "solo l’esistenza",
+            "res cogitans"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cog",
+          "nome": "Cogito",
+          "sin": [
+            "cogito",
+            "penso"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "ev",
+          "nome": "Fondamento della conoscenza",
+          "sin": [
+            "fondamento",
+            "prima certezza",
+            "prima verità",
+            "punto di partenza"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "il cogito prova Dio",
+            "il cogito dimostra Dio"
+          ],
+          "msg": "Il cogito prova l’esistenza dell’io pensante; Dio viene dopo, con un altro argomento."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "cg2",
+  "titolo": "Triangoli e criteri di congruenza",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Due triangoli sono congruenti se si sovrappongono perfettamente. Non serve confrontare tutti i sei elementi: bastano tre dati scelti bene. Sono i tre criteri di congruenza, da cui discende gran parte della geometria.",
+    "goals": [
+      "Riconoscere triangoli per lati e per angoli",
+      "Applicare i tre criteri di congruenza",
+      "Sapere quando tre lati formano un triangolo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un triangolo ha 3 lati e 3 angoli, e la somma degli angoli interni è <b>180°</b>. Per i lati: <b>equilatero</b> (3 uguali), <b>isoscele</b> (2 uguali), <b>scaleno</b>. Per gli angoli: acutangolo, rettangolo, ottusangolo. Con tre segmenti dati si costruisce un triangolo solo se vale la <b>disuguaglianza triangolare</b>: ogni lato è minore della somma degli altri due.",
+      "spiegazioni_alternative": [
+        "Un triangolo ha somma degli angoli 180°. Si classifica per i lati (equilatero, isoscele, scaleno) e per gli angoli (acutangolo, rettangolo, ottusangolo). Per esistere, ogni lato deve essere minore della somma degli altri due: 2, 3, 6 non formano un triangolo."
+      ],
+      "prova": {
+        "domanda": "Esiste un triangolo con lati 2, 3 e 6?",
+        "opzioni": [
+          "No, 6 non è minore di 2 + 3",
+          "Sì",
+          "Solo se è isoscele",
+          "Sì, ottusangolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 + 3 = 5 &lt; 6."
+      },
+      "perche": "La strada più breve tra due punti è il segmento: andare da A a B passando per C non può essere più corto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Criteri di congruenza</b>: due triangoli sono congruenti se hanno ordinatamente uguali: <b>1° criterio (LAL)</b> due lati e l'angolo tra essi; <b>2° (ALA)</b> un lato e i due angoli adiacenti; <b>3° (LLL)</b> i tre lati.",
+      "spiegazioni_alternative": [
+        "Tre criteri per dire che due triangoli sono identici: LAL (due lati e l'angolo compreso), ALA (un lato e i due angoli ai suoi estremi), LLL (tre lati). Non basta avere tre angoli uguali: quello descrive triangoli simili, non uguali."
+      ],
+      "esempio_svolto": [
+        "ABC e DEF hanno AB = DE, AC = DF e A = D",
+        "Sono due lati e l'angolo compreso: <b>1° criterio</b>.",
+        "I triangoli sono congruenti, quindi anche BC = EF."
+      ],
+      "prova": {
+        "domanda": "Tre lati uguali a tre lati: quale criterio?",
+        "opzioni": [
+          "Il terzo",
+          "Il primo",
+          "Il secondo",
+          "Nessuno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "LLL."
+      },
+      "perche": "Tre dati scelti bene fissano il triangolo: non c'è più libertà. Due lati e un angolo \"non tra loro\" invece non bastano (come nel caso ambiguo della trigonometria)."
+    },
+    {
+      "testo": "Cosa fare con la congruenza: <b>dimostrare</b> che due segmenti o angoli sono uguali mostrando che stanno in due triangoli congruenti. Si scrive: <b>ipotesi</b> (quello che sai), <b>tesi</b> (quello che vuoi), <b>dimostrazione</b> (i passaggi).",
+      "spiegazioni_alternative": [
+        "Una dimostrazione ha tre parti: ipotesi (ciò che è dato), tesi (ciò che devi mostrare) e passaggi logici. Spesso il trucco è trovare due triangoli congruenti: se hanno parti uguali, anche le altre parti corrispondenti sono uguali."
+      ],
+      "esempio_svolto": [
+        "Se in un triangolo due lati sono uguali (AC = BC) allora gli angoli opposti sono uguali (A = B).",
+        "Traccio la bisettrice CH: i triangoli ACH e BCH hanno CH in comune, AC = BC e ACH = BCH.",
+        "Per il 1° criterio sono congruenti, quindi <b>A = B</b>."
+      ],
+      "prova": {
+        "domanda": "Nel triangolo isoscele ABC (AC = BC) la bisettrice CH forma i triangoli ACH e BCH. L'angolo A appartiene…",
+        "opzioni": [
+          "al triangolo BCH",
+          "al triangolo ACH",
+          "a entrambi",
+          "a nessuno dei due"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "A è un vertice di ACH e non di BCH."
+      },
+      "perche": "Una dimostrazione è una catena di conseguenze che parte dall'ipotesi: ogni passo ha una ragione, che citi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Due lati e l'angolo tra essi uguali: criterio…",
+      "opzioni": [
+        "1°",
+        "2°",
+        "3°",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1°",
+      "spiegazione": "LAL."
+    },
+    {
+      "domanda": "Angoli di un triangolo: 50° e 60°. Il terzo?",
+      "risposta_numerica": 70,
+      "tolleranza": 0.01,
+      "suggerimento": "180° − 110°.",
+      "spiegazione": "70°."
+    },
+    {
+      "domanda": "Lati 3, 4, 5: che triangolo è?",
+      "opzioni": [
+        "rettangolo scaleno",
+        "equilatero acutangolo",
+        "isoscele ottusangolo",
+        "non esiste: 3 + 4 < 5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "rettangolo scaleno",
+      "spiegazione": "3² + 4² = 5²."
+    },
+    {
+      "domanda": "Esiste un triangolo con lati 4, 4, 8?",
+      "opzioni": [
+        "No",
+        "Sì",
+        "Solo isoscele",
+        "Solo equilatero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "4 + 4 = 8, non maggiore."
+    }
+  ]
+}

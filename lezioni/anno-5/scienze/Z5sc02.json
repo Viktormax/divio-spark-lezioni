@@ -1,0 +1,346 @@
+{
+  "id": "Z5sc02",
+  "titolo": "La macchina climatica: celle, venti, correnti e ENSO",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Perché a Cagliari l'estate è asciutta e a Manaus piove ogni giorno? Perché il Sahara e il Sahel si trovano alla stessa latitudine dei grandi deserti del mondo? La risposta è una gigantesca macchina termica che sposta energia dall'equatore ai poli.",
+    "goals": [
+      "Spiegare perché i tropici ricevono più energia dei poli",
+      "Descrivere le tre celle di circolazione e le fasce di pressione",
+      "Calcolare la velocità del vento geostrofico",
+      "Descrivere la circolazione termoalina, l'AMOC e l'ENSO"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Il motore.</b> L'energia solare arriva inclinata alle alte latitudini. Per un raggio a latitudine φ, a mezzogiorno all'equinozio, il flusso per m² di superficie è proporzionale a <b>cos φ</b>: all'equatore 1, a 60° è <b>0,5</b> (cos 60° = 0,5), ai poli quasi zero. Inoltre i poli sono ricoperti di ghiaccio con albedo alto. Risultato: <b>surplus di energia ai tropici e deficit ai poli</b>. Per compensare, atmosfera e oceani trasportano calore verso i poli (flusso totale dell'ordine di 5 PW, 5·10¹⁵ W, alle latitudini medie). Senza questo trasporto l'equatore sarebbe molto più caldo e i poli molto più freddi. Il Mediterraneo sta in una fascia di transizione, dove l'influenza di entrambe le zone si alterna nel corso dell'anno.",
+      "spiegazioni_alternative": [
+        "Flusso ∝ cos φ: 1 all'equatore, 0,5 a 60°.",
+        "Surplus ai tropici, deficit ai poli: venti e correnti trasportano calore."
+      ],
+      "esempio_svolto": [
+        "Latitudine 45°: cos 45° = 0,71, circa 71% del flusso equatoriale.",
+        "Latitudine 80°: cos 80° = 0,17, circa 17%."
+      ],
+      "prova": {
+        "domanda": "A 60° di latitudine, all'equinozio e a mezzogiorno, quale frazione del flusso equatoriale (per m² di suolo) arriva?",
+        "opzioni": [
+          "un quarto",
+          "la metà",
+          "il 25% in più",
+          "quasi zero"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "cos 60° = 0,5."
+      },
+      "perche": "La differenza di temperatura equatore-poli (circa 40 °C alla superficie) è la «batteria» che alimenta venti e correnti. Se la differenza cambia, cambiano anche le correnti a getto."
+    },
+    {
+      "testo": "<b>Le tre celle.</b> Aria calda sale all'equatore (<b>fascia di convergenza intertropicale, ITCZ</b>), crea nubi e piogge intense; in quota va verso i poli e a circa <b>30°</b> scende, secca e calda, creando le alte pressioni subtropicali (deserti, Sahara, Atacama; anticiclone delle Azzorre). Questa è la <b>cella di Hadley</b> (0°-30°). Al suolo il ritorno verso l'equatore è deviato dalla rotazione terrestre: nascono gli <b>alisei</b> da est. La <b>cella di Ferrel</b> (30°-60°) produce i venti occidentali delle medie latitudini; la <b>cella polare</b> (60°-90°) è fredda e secca. Il clima mediterraneo ha estati secche perché in estate l'anticiclone subtropicale si sposta verso nord, sopra di noi; in inverno si ritira e arrivano le perturbazioni atlantiche.",
+      "spiegazioni_alternative": [
+        "Sale all'equatore (piogge), scende a 30° (deserti).",
+        "Hadley 0-30°, Ferrel 30-60°, polare 60-90°."
+      ],
+      "esempio_svolto": [
+        "Fasce subtropicali con alta pressione: Sahara, Arabia, Australia centrale, Atacama.",
+        "Cagliari: estate secca per l'anticiclone subtropicale."
+      ],
+      "prova": {
+        "domanda": "Perché molti grandi deserti si trovano a circa 30° di latitudine?",
+        "opzioni": [
+          "vi arriva troppo poca luce solare per formare nubi",
+          "vi si forma sempre un alto strato di ozono",
+          "è la fascia più vicina ai poli con poca acqua",
+          "vi scende aria secca dal ramo discendente della cella di Hadley"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'aria che scende si riscalda e si secca: non forma nubi."
+      },
+      "perche": "Il climogramma mostra il risultato: Manaus (vicina all'equatore, ITCZ) ha piogge tutto l'anno; il Cairo (circa 30° N, ramo discendente) è un deserto; Cagliari ha estate secca e inverno piovoso.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Coriolis e vento geostrofico.</b> Una differenza di pressione spinge l'aria da alta a bassa pressione. Ma l'aria è in un sistema che ruota: la forza di <b>Coriolis</b>, <b>f = 2Ω sen φ</b> (Ω = 7,292·10⁻⁵ s⁻¹), la devia a destra nell'emisfero nord e a sinistra nel sud. Se il vento è stabile, le due forze si bilanciano e il vento soffia <b>parallelo alle isobare</b>: è il <b>vento geostrofico</b>, <b>v = (1/ρf) · ΔP/Δx</b>. Esempio a 45° N, con ρ = 1,2 kg/m³ e un gradiente di 2 hPa ogni 100 km (200 Pa su 10⁵ m): f = 1,03·10⁻⁴ s⁻¹, <b>v ≈ 16 m/s</b> (circa 58 km/h). All'equatore f = 0: il modello non vale, e i cicloni tropicali non si formano a meno di 5° di latitudine.",
+      "spiegazioni_alternative": [
+        "Gradiente di pressione ↔ Coriolis: vento lungo le isobare.",
+        "v = ΔP/(ρ f Δx)."
+      ],
+      "esempio_svolto": [
+        "f(45°) = 2 · 7,292·10⁻⁵ · 0,707 = 1,03·10⁻⁴ s⁻¹.",
+        "v = 200/(1,2 · 1,03·10⁻⁴ · 10⁵) = 16,2 m/s."
+      ],
+      "prova": {
+        "domanda": "Nell'emisfero nord, il vento liberamente in moto viene deviato…",
+        "opzioni": [
+          "verso sinistra rispetto alla direzione del moto",
+          "verso l'equatore",
+          "verso il basso, in direzione della Terra",
+          "verso destra rispetto alla direzione del moto"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nell'emisfero nord la deviazione di Coriolis è a destra, nel sud a sinistra."
+      },
+      "perche": "Per questo l'aria in una depressione ruota in senso antiorario nell'emisfero nord e orario nell'emisfero sud.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Gli oceani.</b> Le <b>correnti superficiali</b> sono guidate dai venti e deviate da Coriolis: formano grandi vortici (<i>gyres</i>), orari a nord e antiorari a sud. La Corrente del Golfo porta acqua calda verso l'Europa. In profondità c'è la <b>circolazione termoalina</b>: l'acqua fredda e salata (cioè densa) affonda nel Nord Atlantico e attorno all'Antartide, e scorre in profondità; risale altrove dopo secoli. La parte atlantica è l'<b>AMOC</b>. Alla latitudine di 26,5° N trasporta circa <b>17 Sv</b> (1 Sverdrup = 10⁶ m³/s): circa 17 milioni di m³ al secondo, quasi <b>80 volte la portata media del Rio delle Amazzoni</b> (circa 209 000 m³/s). I tempi di ricambio delle acque profonde sono di <b>centinaia di anni</b> (stime fino a circa 1000 anni).",
+      "spiegazioni_alternative": [
+        "AMOC ≈ 17 Sv = 17·10⁶ m³/s ≈ 80 Rio delle Amazzoni.",
+        "Acqua densa (fredda e salata) affonda; il fondo oceanico si rinnova in secoli."
+      ],
+      "esempio_svolto": [
+        "17·10⁶ / 209 000 = 81 Amazzoni.",
+        "17·10⁶ m³/s · 3,156·10⁷ s/anno ≈ 5,4·10¹⁴ m³/anno."
+      ],
+      "prova": {
+        "domanda": "Che cosa fa affondare l'acqua nel Nord Atlantico?",
+        "opzioni": [
+          "l'attrazione gravitazionale della Luna in quella zona",
+          "l'acqua fredda e salata è più densa di quella circostante",
+          "il vento che spinge verso il basso la superficie",
+          "la forte evaporazione che rende l'acqua più leggera"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Freddo e sale aumentano la densità: la colonna d'acqua diventa instabile e affonda."
+      },
+      "perche": "Dal rapporto IPCC AR6 (2021): è molto probabile che l'AMOC si indebolisca nel XXI secolo; un collasso brusco prima del 2100 è considerato improbabile (confidenza media). I modelli e le misure continue (come la serie RAPID dal 2004) servono a monitorarlo."
+    },
+    {
+      "testo": "<b>ENSO e monsoni.</b> Nel Pacifico, in condizioni normali gli alisei spingono l'acqua calda verso ovest (Indonesia) e in Sudamerica risale acqua fredda (circolazione di Walker). Ogni 2-7 anni questo equilibrio si altera: in <b>El Niño</b> gli alisei si indeboliscono, l'acqua calda si sposta verso est e il Perù ha piogge, mentre l'Indonesia e l'Australia hanno siccità. In <b>La Niña</b> accade il contrario. Si definiscono con l'indice <b>Niño 3.4</b>: anomalia della temperatura del mare oltre <b>+0,5 °C</b> (El Niño) o sotto <b>−0,5 °C</b> (La Niña) per alcuni mesi consecutivi (definizione NOAA). Il <b>monsone</b> è un'inversione stagionale dei venti dovuta al contrasto terra-mare: in India porta in giugno-settembre la maggior parte delle piogge annue (circa tre quarti, stima IMD).",
+      "spiegazioni_alternative": [
+        "El Niño: alisei deboli, acqua calda a est. La Niña: il contrario.",
+        "Anomalia Niño 3.4 oltre ±0,5 °C per alcuni mesi."
+      ],
+      "esempio_svolto": [
+        "Periodo irregolare: ogni 2-7 anni.",
+        "Monsone indiano: giugno-settembre."
+      ],
+      "prova": {
+        "domanda": "Durante un El Niño gli alisei del Pacifico…",
+        "opzioni": [
+          "si rafforzano e l'acqua calda resta in Indonesia",
+          "cambiano direzione e vanno verso il polo nord",
+          "si indeboliscono e l'acqua calda si sposta verso est",
+          "si fermano del tutto per tutto l'anno"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Alisei più deboli: l'acqua calda non resta accumulata a ovest."
+      },
+      "perche": "Il record di caldo del 2024 è stato favorito anche da El Niño (2023-24). Il 2025 è stato un po' meno caldo con condizioni di La Niña (WMO). L'ENSO sposta di qualche decimo di grado la temperatura di un singolo anno; la tendenza di fondo è un'altra cosa.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "A 60° di latitudine, all'equinozio, il flusso solare per m² di suolo a mezzogiorno è…",
+      "opzioni": [
+        "la metà di quello all'equatore",
+        "uguale a quello all'equatore",
+        "il doppio di quello all'equatore",
+        "un decimo di quello all'equatore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la metà di quello all'equatore",
+      "spiegazione": "Il flusso è proporzionale a cos φ: cos 60° = 0,5."
+    },
+    {
+      "domanda": "Dove, in media, l'aria sale e si formano piogge intense?",
+      "opzioni": [
+        "lungo i 30° di latitudine nord e sud",
+        "lungo la fascia di convergenza intertropicale (ITCZ)",
+        "lungo i poli, dove l'aria è fredda",
+        "lungo il 60° parallelo, nella cella di Ferrel"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "lungo la fascia di convergenza intertropicale (ITCZ)",
+      "spiegazione": "L'aria calda e umida sale in corrispondenza dell'ITCZ: scarica pioggia."
+    },
+    {
+      "domanda": "Vento geostrofico a 45° N: ρ = 1,2 kg/m³, f = 1,03·10⁻⁴ s⁻¹, gradiente 1 hPa ogni 100 km. Quanti m/s? Un decimale.",
+      "risposta_numerica": 8.1,
+      "tolleranza": 0.3,
+      "suggerimento": "v = (ΔP/Δx)/(ρ f), con ΔP = 100 Pa e Δx = 10⁵ m.",
+      "spiegazione": "10⁻³ Pa/m ÷ (1,2 · 1,03·10⁻⁴) = 8,1 m/s."
+    },
+    {
+      "domanda": "Perché i cicloni tropicali non si formano a latitudini molto basse, entro circa 5° dall'equatore?",
+      "opzioni": [
+        "perché in quella fascia l'acqua del mare è sempre fredda",
+        "perché lì non c'è mai abbastanza vapore acqueo",
+        "perché il vento soffia sempre da ovest",
+        "perché la forza di Coriolis è quasi nulla e il vortice non si organizza"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "perché la forza di Coriolis è quasi nulla e il vortice non si organizza",
+      "spiegazione": "Coriolis ∝ sen φ: vicino all'equatore è molto piccola."
+    },
+    {
+      "domanda": "L'AMOC trasporta 17 Sv. Quanti m³ al secondo? Esprimi in milioni di m³/s.",
+      "risposta_numerica": 17,
+      "tolleranza": 0.1,
+      "suggerimento": "1 Sv = 1 milione di m³/s.",
+      "spiegazione": "17 Sv = 17 milioni di m³/s."
+    },
+    {
+      "domanda": "Come si definisce, in termini operativi, un evento di El Niño?",
+      "opzioni": [
+        "anomalia della temperatura del mare (Niño 3.4) oltre +0,5 °C per alcuni mesi consecutivi",
+        "temperatura media globale oltre 1,5 °C sul periodo preindustriale in un anno",
+        "pioggia doppia del normale in Perù in una sola stagione",
+        "variazione del livello del mare oltre 5 mm in un anno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "anomalia della temperatura del mare (Niño 3.4) oltre +0,5 °C per alcuni mesi consecutivi",
+      "spiegazione": "Si usa l'indice Niño 3.4, anomalia in una zona centrale del Pacifico equatoriale."
+    },
+    {
+      "domanda": "Perché in estate in Sardegna piove poco?",
+      "opzioni": [
+        "perché il mare estivo è più freddo dell'aria e impedisce ogni evaporazione dal Mediterraneo",
+        "perché in estate i venti occidentali atlantici portano solo aria secca che viene dal Sahara",
+        "perché l'anticiclone subtropicale, con aria discendente, si sposta sopra il Mediterraneo",
+        "perché la Sardegna si trova tutto l'anno in una zona di bassa pressione con nubi persistenti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "perché l'anticiclone subtropicale, con aria discendente, si sposta sopra il Mediterraneo",
+      "spiegazione": "L'aria che scende è secca: impedisce la formazione di nubi. In inverno l'anticiclone si ritira."
+    },
+    {
+      "domanda": "Quale affermazione sull'AMOC è coerente con il rapporto IPCC AR6?",
+      "opzioni": [
+        "è certo che si fermerà del tutto entro il 2050, secondo tutte le stime concordi dei modelli",
+        "si sta rafforzando in modo netto e porterà ancora più calore verso le coste europee",
+        "è molto probabile che si indebolisca nel XXI secolo, un collasso improvviso è giudicato improbabile",
+        "non esistono né misure dirette né modelli che lo riguardino, quindi nulla si può dire"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "è molto probabile che si indebolisca nel XXI secolo, un collasso improvviso è giudicato improbabile",
+      "spiegazione": "AR6: indebolimento molto probabile; collasso entro il 2100 improbabile (confidenza media)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-02a",
+      "type": "problema",
+      "lez": "Z5sc02",
+      "liv": "base",
+      "titolo": "Vento geostrofico",
+      "q": "A 45° di latitudine il parametro di Coriolis è f = 1,03·10⁻⁴ s⁻¹ e la densità dell'aria è ρ = 1,2 kg/m³. Il vento geostrofico è v = Δp/(ρ · f · d).",
+      "dati": [
+        "f = 1,03·10⁻⁴ s⁻¹",
+        "ρ = 1,2 kg/m³",
+        "d = 100 km = 10⁵ m",
+        "1 hPa = 100 Pa"
+      ],
+      "parti": [
+        {
+          "q": "Velocità con Δp = 2 hPa su 100 km (m/s).",
+          "sol": {
+            "v": 16.2,
+            "tol": 0.2
+          },
+          "hint": [
+            "Δp = 200 Pa."
+          ],
+          "svolto": [
+            "200 ÷ (1,2 · 1,03·10⁻⁴ · 10⁵) = 16,2 m/s."
+          ]
+        },
+        {
+          "q": "Velocità con Δp = 1 hPa su 100 km (m/s).",
+          "sol": {
+            "v": 8.1,
+            "tol": 0.1
+          },
+          "hint": [
+            "Dimezza la differenza di pressione."
+          ],
+          "svolto": [
+            "100 ÷ 12,36 = 8,1 m/s: la metà."
+          ]
+        },
+        {
+          "q": "Velocità con Δp = 3 hPa su 100 km (m/s).",
+          "sol": {
+            "v": 24.3,
+            "tol": 0.3
+          },
+          "hint": [
+            "Δp = 300 Pa."
+          ],
+          "svolto": [
+            "300 ÷ 12,36 = 24,3 m/s."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-02b",
+      "type": "ordina",
+      "lez": "Z5sc02",
+      "liv": "medio",
+      "titolo": "La cella di Hadley",
+      "q": "Ordina le fasi della circolazione di una cella di Hadley, partendo dall'equatore.",
+      "items": [
+        "L'aria calda e umida sale all'equatore e forma nubi e piogge",
+        "In alta quota l'aria si dirige verso i poli e si raffredda",
+        "Intorno ai 30° di latitudine l'aria scende, secca, e forma alte pressioni",
+        "Al suolo l'aria torna verso l'equatore come aliseo"
+      ],
+      "nota": "Sotto la zona di discesa si trovano i grandi deserti (Sahara, Arabia, Atacama)."
+    },
+    {
+      "id": "esz5sc-02c",
+      "type": "problema",
+      "lez": "Z5sc02",
+      "liv": "verifica",
+      "titolo": "Quanta acqua porta l'AMOC",
+      "q": "La circolazione atlantica (AMOC) trasporta circa 17 Sv, con 1 Sv = 10⁶ m³/s. La portata media del Rio delle Amazzoni è circa 209 000 m³/s. Un anno ha 3,156·10⁷ s.",
+      "dati": [
+        "17 Sv = 1,7·10⁷ m³/s",
+        "Amazzoni: 209 000 m³/s"
+      ],
+      "parti": [
+        {
+          "q": "Quante volte l'AMOC è più grande del Rio delle Amazzoni?",
+          "sol": {
+            "v": 81.3,
+            "tol": 0.5
+          },
+          "hint": [
+            "17·10⁶ ÷ 209 000."
+          ],
+          "svolto": [
+            "17 000 000 ÷ 209 000 = 81,3."
+          ]
+        },
+        {
+          "q": "Volume trasportato in un anno, in migliaia di km³ (1 km³ = 10⁹ m³).",
+          "sol": {
+            "v": 536.5,
+            "tol": 3
+          },
+          "hint": [
+            "Moltiplica per i secondi in un anno, poi dividi per 10⁹ e per 1000."
+          ],
+          "svolto": [
+            "1,7·10⁷ · 3,156·10⁷ = 5,365·10¹⁴ m³ = 536 500 km³: circa 536,5 migliaia di km³."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se l'AMOC fosse di 20 Sv, il rapporto con le Amazzoni sarebbe circa…",
+          "o": [
+            "96",
+            "81",
+            "48",
+            "200"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

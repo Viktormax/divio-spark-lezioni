@@ -1,0 +1,163 @@
+{
+  "id": "y2geo5",
+  "titolo": "L'economia: settori, PIL e sviluppo",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Un paese è «ricco» perché produce molto o perché ha molta gente? E come si misura lo sviluppo? Imparerai a leggere tre dati chiave: la quota dei settori, il PIL e l'indice di sviluppo umano.",
+    "goals": [
+      "Distinguere settore primario, secondario, terziario (e quaternario)",
+      "Leggere la composizione di un'economia",
+      "Calcolare PIL pro capite",
+      "Capire i limiti del PIL e che cosa aggiunge l'ISU"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>settori economici</b>: <b>primario</b> (agricoltura, allevamento, pesca, estrazione di risorse), <b>secondario</b> (industria e costruzioni: trasforma materie prime in prodotti), <b>terziario</b> (servizi: commercio, trasporti, turismo, sanità, istruzione, finanza). Si parla anche di <b>quaternario</b> per le attività di ricerca e innovazione. Nel passaggio verso economie più ricche, la quota del primario cala, quella del secondario cresce e poi cala, quella del terziario cresce. Il grafico mostra la quota dei settori sul valore aggiunto (cioè il valore che ogni settore aggiunge ai beni e ai servizi) di alcuni paesi; seleziona un paese per leggere i valori.",
+      "approfondimento": "Casi limite. Quota del PIL e quota degli occupati non coincidono: in molti paesi a basso reddito il primario ha il 25 % del valore ma impiega più della metà dei lavoratori, perché la produttività è bassa. L'industria moderna usa servizi (progettazione, logistica) e i servizi usano industria (macchinari): i confini sono sfumati. I dati sono arrotondati e variano con l'anno e le definizioni. Errore tipico: dire che un paese con poco primario «non ha agricoltura»: può produrre molto con pochi addetti (Stati Uniti).",
+      "spiegazioni_alternative": [
+        "Primario = prende dalla natura. Secondario = trasforma. Terziario = servizi. Quaternario = ricerca e innovazione.",
+        "Più ricco → meno primario, più terziario (in generale)."
+      ],
+      "esempio_svolto": [
+        "Classifica le attività",
+        "1) Allevatore di mucche: primario. 2) Operaio in una fabbrica di scarpe: secondario. 3) Infermiera: terziario. 4) Ricercatore di un laboratorio di biotecnologie: quaternario.",
+        "Regola: se estrai o coltivi è primario; se trasformi è secondario; se offri un servizio è terziario."
+      ],
+      "prova": {
+        "domanda": "Un'impiegata di banca lavora nel settore…",
+        "opzioni": [
+          "primario",
+          "secondario",
+          "minerario",
+          "terziario"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I servizi finanziari appartengono al terziario."
+      },
+      "perche": "La composizione dell'economia mostra le fasi dello sviluppo: dove il primario pesa molto, molte persone vivono di agricoltura; nelle economie avanzate prevalgono i servizi. È un modo di leggere un paese con pochi numeri.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>PIL</b> (prodotto interno lordo) misura il valore dei beni e servizi finali prodotti in un paese in un anno. Il <b>PIL pro capite</b> è il PIL diviso per il numero di abitanti: <b>PIL pro capite = PIL / popolazione</b>. Se un paese ha un PIL di 1.800 miliardi di dollari e 60 milioni di abitanti, il PIL pro capite è 1.800.000.000.000 / 60.000.000 = 30.000 dollari. Il PIL pro capite è una <b>media</b>: non dice come sono distribuiti i redditi. Per confrontare paesi con prezzi diversi si usa spesso il PIL «a parità di potere d'acquisto».",
+      "approfondimento": "Casi limite. Il PIL non misura il lavoro domestico non pagato, l'economia sommersa, il degrado ambientale, la qualità della vita. Un disastro con ricostruzione aumenta il PIL. Il PIL pro capite medio può nascondere forti disuguaglianze: due paesi con lo stesso valore possono avere distribuzioni molto diverse. Errore tipico: confrontare PIL di anni diversi senza considerare l'inflazione (si usa il PIL reale).",
+      "spiegazioni_alternative": [
+        "PIL pro capite = PIL ÷ numero di abitanti (stesso anno, stessa moneta).",
+        "Controlla le unità: miliardi, milioni, dollari."
+      ],
+      "esempio_svolto": [
+        "Calcola il PIL pro capite",
+        "Paese A: PIL 900 miliardi di dollari, 30 milioni di abitanti.",
+        "900 miliardi = 900.000 milioni.",
+        "900.000 milioni / 30 milioni = 30.000 dollari.",
+        "Paese B: PIL 3.000 miliardi, 300 milioni di abitanti → 10.000 dollari: PIL totale più alto ma pro capite più basso."
+      ],
+      "prova": {
+        "domanda": "Un paese ha PIL di 600 miliardi di dollari e 20 milioni di abitanti. Qual è il PIL pro capite?",
+        "opzioni": [
+          "12.000 dollari",
+          "30.000 dollari",
+          "3.000 dollari",
+          "300.000 dollari"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "600.000 milioni / 20 milioni = 30.000 dollari."
+      },
+      "perche": "Il PIL totale dice quanto produce l'economia; il PIL pro capite dice, in media, quanto «spetta» a ciascuno. Confondere i due porta a conclusioni sbagliate, ad esempio considerare «ricco» un paese solo perché grande.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>indice di sviluppo umano</b> (ISU, o HDI, usato dall'ONU) combina tre dimensioni: <b>salute</b> (speranza di vita alla nascita), <b>istruzione</b> (anni di scolarizzazione) e <b>reddito</b> (reddito nazionale lordo pro capite). Il valore va da 0 a 1; più è alto, più lo sviluppo è alto. L'ISU permette di notare che un paese con lo stesso reddito di un altro può avere risultati molto diversi in salute e istruzione. Altri indicatori: tasso di alfabetizzazione, mortalità infantile, accesso all'acqua potabile, coefficiente di Gini (disuguaglianza).",
+      "approfondimento": "Casi limite. Anche l'ISU ha limiti: non misura la disuguaglianza interna né l'impatto ambientale. Esistono versioni corrette per la disuguaglianza. I valori si aggiornano ogni anno, quindi la graduatoria cambia. Errore tipico: dire che l'ISU misura «la felicità»: misura tre aspetti materiali dello sviluppo.",
+      "spiegazioni_alternative": [
+        "ISU = salute + istruzione + reddito (valore tra 0 e 1).",
+        "Paesi con ISU molto alto = oltre 0,8 (circa)."
+      ],
+      "esempio_svolto": [
+        "Confronta due paesi",
+        "Paese X: reddito alto, speranza di vita 70 anni, istruzione bassa. Paese Y: reddito medio, speranza di vita 80 anni, istruzione alta.",
+        "Il PIL pro capite indica X più ricco.",
+        "L'ISU, che include salute e istruzione, può collocare Y più in alto.",
+        "Conclusione: il reddito non basta a descrivere lo sviluppo."
+      ],
+      "prova": {
+        "domanda": "Quale dei seguenti NON è una dimensione dell'ISU?",
+        "opzioni": [
+          "Estensione del territorio",
+          "Salute e speranza di vita",
+          "Istruzione e scolarizzazione",
+          "Reddito nazionale lordo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ISU considera salute, istruzione e reddito; l'estensione del territorio non c'entra."
+      },
+      "perche": "Il reddito da solo non basta per dire come si vive: un paese con molte risorse petrolifere può avere un reddito alto ma poca istruzione. Con l'ISU il confronto è più completo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il PIL di un paese è 2.400 miliardi di dollari e vi abitano 80 milioni di persone. Qual è il PIL pro capite in dollari?",
+      "risposta_numerica": 30000,
+      "tolleranza": 0,
+      "suggerimento": "2.400 miliardi = 2.400.000 milioni.",
+      "spiegazione": "2.400.000 milioni / 80 milioni = 30.000 dollari."
+    },
+    {
+      "domanda": "Un'economia ha PIL di 1.800 miliardi. Se i servizi sono il 74 % del valore aggiunto, quanti miliardi producono?",
+      "risposta_numerica": 1332,
+      "tolleranza": 1,
+      "suggerimento": "1.800 × 0,74.",
+      "spiegazione": "1.800 × 0,74 = 1.332 miliardi."
+    },
+    {
+      "domanda": "In un paese il primario pesa il 25 % del PIL e occupa il 60 % dei lavoratori. Che cosa indica?",
+      "opzioni": [
+        "Una forte industria pesante",
+        "Un terziario fortemente dominante",
+        "Una produttività bassa nel primario",
+        "Una produttività altissima nel primario"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Una produttività bassa nel primario",
+      "spiegazione": "Molti addetti producono una quota relativamente piccola: la produttività per lavoratore è bassa."
+    },
+    {
+      "domanda": "Perché il PIL pro capite non basta a descrivere il benessere?",
+      "opzioni": [
+        "Non dipende dalla popolazione del paese",
+        "Si calcola solo per i paesi poveri",
+        "Non include mai l'agricoltura",
+        "È una media e non dice come è distribuito"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "È una media e non dice come è distribuito",
+      "spiegazione": "La media può nascondere forti disuguaglianze."
+    },
+    {
+      "domanda": "Quale attività appartiene al secondario?",
+      "opzioni": [
+        "Insegnamento in un'università",
+        "Assemblaggio di automobili in fabbrica",
+        "Coltivazione del grano in pianura",
+        "Consulenza finanziaria per imprese"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Assemblaggio di automobili in fabbrica",
+      "spiegazione": "Trasforma materiali in prodotti: industria, secondario."
+    },
+    {
+      "domanda": "Due paesi hanno lo stesso PIL pro capite. Per capire quale è più sviluppato, quale dato aggiungeresti?",
+      "opzioni": [
+        "Altitudine media del paese",
+        "Speranza di vita e anni di istruzione",
+        "Estensione del territorio nazionale",
+        "Numero totale di fiumi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Speranza di vita e anni di istruzione",
+      "spiegazione": "Sono le dimensioni che l'ISU aggiunge al reddito."
+    }
+  ]
+}

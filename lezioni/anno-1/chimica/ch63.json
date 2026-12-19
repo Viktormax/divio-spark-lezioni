@@ -1,0 +1,148 @@
+{
+  "id": "ch63",
+  "titolo": "Volume molare e problemi di sintesi",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Pesare un gas è scomodo. Ma una mole di qualunque gas, nelle stesse condizioni, occupa sempre lo stesso volume.",
+    "goals": [
+      "Usare il volume molare",
+      "Collegare grammi, moli, particelle e litri",
+      "Risolvere un problema completo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ipotesi di Avogadro</b>: volumi uguali di gas diversi, nelle stesse condizioni di temperatura e pressione, contengono lo stesso numero di molecole. Conseguenza: in <b>condizioni normali (0 °C e 1 atm, spesso indicate come STP)</b> una mole di qualunque gas occupa <b>22,4 L</b>: è il <b>volume molare</b>. (A 25 °C e 1 atm è circa 24,5 L.) Attenzione: oggi l'IUPAC definisce come standard 0 °C e 1 bar, e lì il volume molare è 22,7 L (circa l'1,3% in più). Molti libri di scuola usano ancora 0 °C e 1 atm: l'app usa questa convenzione ovunque, anche in Fisica, quindi 22,4 L. Le leggi dei gas si vedranno in 3° anno.",
+      "spiegazioni_alternative": [
+        "22,4 L = circa un palloncino da 22 litri: una mole di gas ci sta, che sia idrogeno, ossigeno o anidride carbonica."
+      ],
+      "esempio_svolto": [
+        "Volume di 0,5 mol di O₂ a STP",
+        "V = 0,5 × 22,4 = <b>11,2 L</b>"
+      ],
+      "prova": {
+        "domanda": "1 mol di gas a STP occupa…",
+        "opzioni": [
+          "22,4 L",
+          "1 L",
+          "24,5 L",
+          "100 L"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Volume molare."
+      },
+      "perche": "Per i gas basta misurare il volume per sapere quante moli si hanno, senza pesarli."
+    },
+    {
+      "testo": "<b>Problema tipo</b>: quante molecole e quanto volume a STP ci sono in 8,8 g di CO₂ (M = 44 g/mol)? n = 8,8 / 44 = <b>0,20 mol</b>. N = 0,20 × 6,02 × 10²³ = <b>1,2 × 10²³</b> molecole. V = 0,20 × 22,4 = <b>4,48 L</b>.",
+      "spiegazioni_alternative": [
+        "Parti sempre dalle moli: da qualsiasi dato (g, particelle, litri) passa a n, poi vai dove serve."
+      ],
+      "prova": {
+        "domanda": "Il primo passo di una conversione è calcolare…",
+        "opzioni": [
+          "le moli",
+          "il volume",
+          "la densità",
+          "la temperatura"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La mole è il ponte."
+      },
+      "perche": "Con le tre relazioni n = m/M, N = n·Nₐ e V = n·22,4 si risolve qualsiasi conversione di questo modulo."
+    },
+    {
+      "testo": "<b>Verso la stechiometria</b>: nel 2° anno si useranno i coefficienti delle reazioni bilanciate. Ad esempio 2 H₂ + O₂ → 2 H₂O: 4 g di H₂ (2 mol) con 32 g di O₂ (1 mol) danno 36 g di H₂O (2 mol). Si controlla con Lavoisier: 4 + 32 = 36.",
+      "prova": {
+        "domanda": "Nella reazione 2 H₂ + O₂ → 2 H₂O, 2 mol di H₂ reagiscono con…",
+        "opzioni": [
+          "1 mol di O₂",
+          "2 mol di O₂",
+          "0,5 mol di O₂",
+          "4 mol di O₂"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Coefficiente 1."
+      },
+      "perche": "Il cerchio si chiude: leggi ponderali, atomi, moli. Una stessa reazione si legge in massa, in moli e in molecole."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Volume di 2 mol di gas a STP, in L:",
+      "risposta_numerica": 44.8,
+      "tolleranza": 0.2,
+      "suggerimento": "2 · 22,4.",
+      "spiegazione": "44,8 L."
+    },
+    {
+      "domanda": "Moli in 5,6 L di gas a STP:",
+      "risposta_numerica": 0.25,
+      "tolleranza": 0.01,
+      "suggerimento": "5,6 / 22,4.",
+      "spiegazione": "0,25 mol."
+    },
+    {
+      "domanda": "Moli di O₂ in 16 g (M = 32 g/mol):",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "16 / 32.",
+      "spiegazione": "0,5 mol."
+    },
+    {
+      "domanda": "Due gas diversi, stesso volume, stessa T e p, contengono…",
+      "opzioni": [
+        "lo stesso numero di molecole",
+        "la stessa massa",
+        "lo stesso numero di atomi sempre",
+        "la stessa densità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lo stesso numero di molecole",
+      "spiegazione": "Ipotesi di Avogadro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esc1-ch63-a",
+      "type": "problema",
+      "lez": "ch63",
+      "liv": "medio",
+      "titolo": "Volume di un gas",
+      "q": "Considera la CO₂ (M = 44 g/mol) in condizioni standard, volume molare 22,4 L/mol.",
+      "dati": [
+        "M(CO₂) = 44 g/mol",
+        "V molare = 22,4 L/mol"
+      ],
+      "parti": [
+        {
+          "q": "Che volume occupano 11 g di CO₂?",
+          "sol": {
+            "v": 5.6,
+            "u": "L"
+          },
+          "hint": [
+            "Prima calcola le moli: 11/44."
+          ],
+          "svolto": [
+            "n = 11/44 = 0,25 mol; V = 0,25 · 22,4 = 5,6 L."
+          ]
+        },
+        {
+          "q": "Quanti grammi di ossigeno O₂ (M = 32 g/mol) occupano 11,2 L nelle stesse condizioni?",
+          "sol": {
+            "v": 16,
+            "u": "g"
+          },
+          "hint": [
+            "n = V / 22,4, poi m = n · M."
+          ],
+          "svolto": [
+            "n = 11,2/22,4 = 0,50 mol; m = 0,50 · 32 = 16 g."
+          ]
+        }
+      ]
+    }
+  ]
+}

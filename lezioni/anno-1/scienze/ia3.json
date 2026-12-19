@@ -1,0 +1,143 @@
+{
+  "id": "ia3",
+  "titolo": "Tempo, clima e riscaldamento globale",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Oggi piove: è il tempo. A Cagliari d'estate fa caldo e secco: è il clima. Sembra una sfumatura, ma è la differenza su cui si fondano tanti equivoci sul clima.",
+    "goals": [
+      "Distinguere tempo e clima",
+      "Spiegare vento e perturbazioni con la pressione",
+      "Descrivere l'effetto serra",
+      "Collegare CO₂ e riscaldamento globale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>tempo meteorologico</b> è lo stato dell'atmosfera in un luogo in un dato momento (temperatura, pioggia, vento, nubi). Il <b>clima</b> è l'insieme dei valori medi di questi elementi su un lungo periodo, di solito <b>30 anni</b>. Un inverno freddo non smentisce il riscaldamento globale: è tempo, non clima. Gli elementi del clima: temperatura, precipitazioni, umidità, pressione, venti. I fattori che lo determinano: <b>latitudine</b>, <b>altitudine</b>, <b>vicinanza al mare</b>, correnti, rilievi. Nel clima mediterraneo, come in Sardegna, gli inverni sono miti e piovosi e le estati calde e secche.",
+      "spiegazioni_alternative": [
+        "Tempo = cosa c'è oggi fuori. Clima = cosa c'è di solito in quel posto."
+      ],
+      "esempio_svolto": [
+        "Tempo o clima?",
+        "\"Oggi a Sassari piove\" → tempo.",
+        "\"In Sardegna le estati sono calde e asciutte\" → clima."
+      ],
+      "prova": {
+        "domanda": "\"A Milano in gennaio la temperatura media è bassa\" descrive…",
+        "opzioni": [
+          "il clima",
+          "il tempo",
+          "un'ipotesi",
+          "un fenomeno singolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È una media su più anni."
+      },
+      "perche": "Una giornata non fa un clima, come un voto non fa una media. Confondere i due piani porta a conclusioni sbagliate."
+    },
+    {
+      "testo": "Il <b>vento</b> è aria che si muove da una zona di <b>alta pressione</b> (anticiclone: aria che scende, di solito bel tempo) verso una di <b>bassa pressione</b> (ciclone o depressione: aria calda che sale, nuvole e piogge). Più grande è la differenza di pressione su una distanza breve, più forte è il vento. Il Sole scalda in modo diverso terra e mare: di giorno la terra si scalda prima e si crea la <b>brezza</b> dal mare verso terra; di notte il contrario. Le <b>nuvole</b> si formano quando l'aria umida sale, si raffredda e il vapore condensa. L'<b>umidità relativa</b> è il rapporto percentuale tra il vapore presente e quello massimo possibile a quella temperatura.",
+      "spiegazioni_alternative": [
+        "Alta pressione = di solito sereno. Bassa pressione = di solito nuvole e pioggia.",
+        "Aria calda sale; aria fredda scende."
+      ],
+      "esempio_svolto": [
+        "La brezza di mare",
+        "Di giorno la terra è più calda → l'aria sopra sale, bassa pressione → l'aria fresca dal mare viene verso terra."
+      ],
+      "prova": {
+        "domanda": "Il vento soffia dalle zone di…",
+        "opzioni": [
+          "alta pressione a bassa pressione",
+          "bassa pressione ad alta pressione",
+          "terra verso mare sempre",
+          "nuvole verso sereno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'aria si sposta verso dove la pressione è minore."
+      },
+      "perche": "L'atmosfera cerca di eliminare le differenze di pressione: il vento è questo tentativo. L'aria calda è meno densa, sale, e lascia dietro di sé una bassa pressione."
+    },
+    {
+      "testo": "L'<b>effetto serra</b> naturale: l'atmosfera lascia passare la luce solare, ma trattiene parte del calore emesso dalla Terra grazie ai <b>gas serra</b> (vapore acqueo, anidride carbonica CO₂, metano CH₄, protossido di azoto). Senza, la temperatura media sarebbe di circa −18 °C; con, è di circa +15 °C. Il problema è l'<b>aumento</b> dei gas serra dovuto alle attività umane, soprattutto bruciando <b>combustibili fossili</b> e con la deforestazione. La concentrazione di CO₂ è passata da circa <b>280 ppm</b> prima della rivoluzione industriale a oltre <b>420 ppm</b>, e la temperatura media globale è cresciuta di oltre <b>1 °C</b>. Conseguenze: scioglimento di ghiacciai e calotte, innalzamento del livello dei mari, eventi estremi più frequenti, siccità.",
+      "spiegazioni_alternative": [
+        "Effetto serra naturale = coperta che ci tiene al caldo. Riscaldamento globale = coperta troppo spessa.",
+        "ppm = parti per milione: 420 ppm = 0,042%."
+      ],
+      "esempio_svolto": [
+        "Aumento della CO₂",
+        "Da 280 a 420 ppm: aumento = 140 ppm, cioè 140/280 = 0,5 → <b>+50%</b>."
+      ],
+      "prova": {
+        "domanda": "Quale attività aumenta di più la CO₂ in atmosfera?",
+        "opzioni": [
+          "La combustione di combustibili fossili",
+          "La fotosintesi",
+          "Le maree",
+          "Le eruzioni solari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Carbone, petrolio e gas."
+      },
+      "perche": "Il riscaldamento globale non è l'effetto serra in sé, che serve alla vita, ma il suo rafforzamento. L'accordo scientifico è molto ampio: le misure vengono da molte fonti indipendenti (termometri, ghiacci, satelliti, anelli degli alberi)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il clima di un luogo si valuta su…",
+      "opzioni": [
+        "un periodo di molti anni, circa 30",
+        "una sola giornata di osservazioni",
+        "una settimana di misure continue",
+        "un'ora di misure ravvicinate"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un periodo di molti anni, circa 30",
+      "spiegazione": "È una media di lungo periodo."
+    },
+    {
+      "domanda": "In un anticiclone l'aria…",
+      "opzioni": [
+        "scende e di solito il tempo è sereno",
+        "sale e di solito porta pioggia e vento",
+        "non si muove e il cielo è nuvoloso",
+        "si scalda sempre e fa salire l'aria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "scende e di solito il tempo è sereno",
+      "spiegazione": "Alta pressione: aria che scende."
+    },
+    {
+      "domanda": "Quale gas non è un gas serra?",
+      "opzioni": [
+        "Argon",
+        "Anidride carbonica",
+        "Metano",
+        "Vapore acqueo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Argon",
+      "spiegazione": "L'argon è inerte e non assorbe il calore infrarosso in modo rilevante."
+    },
+    {
+      "domanda": "Un inverno molto freddo in una regione smentisce il riscaldamento globale?",
+      "opzioni": [
+        "No: è tempo, il clima si valuta sul lungo periodo",
+        "Sì, perché dimostra che il pianeta non si scalda",
+        "Sì, perché i dati scientifici sono sbagliati",
+        "Solo se il freddo dura almeno un mese intero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No: è tempo, il clima si valuta sul lungo periodo",
+      "spiegazione": "Un singolo evento non cambia le medie di decenni."
+    },
+    {
+      "domanda": "La CO₂ passa da 280 a 420 ppm. Di che percentuale è aumentata?",
+      "risposta_numerica": 50,
+      "tolleranza": 1,
+      "suggerimento": "(420 − 280) / 280 · 100.",
+      "spiegazione": "140/280 = 0,5 = 50%."
+    }
+  ]
+}

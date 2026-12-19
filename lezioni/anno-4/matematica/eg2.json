@@ -1,0 +1,178 @@
+{
+  "id": "eg2",
+  "titolo": "tan x = a e argomenti composti",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La tangente è la più comoda: una sola famiglia di soluzioni. E se dentro c'è 2x o x + π/3? Basta un cambio di variabile e poi torni indietro: è il trucco che userai in quasi ogni equazione.",
+    "goals": [
+      "Risolvere tan x = a",
+      "Risolvere equazioni come sin 2x = a",
+      "Gestire il periodo quando l'argomento è composto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>tan x = a</b> ha soluzione per qualsiasi a. La retta per l'origine e per il punto della tangente taglia il cerchio in due punti opposti: α e α + π. Basta una sola famiglia: <b>x = α + kπ</b>.",
+      "spiegazioni_alternative": [
+        "La tangente è la pendenza della retta che parte dall'origine. Una retta passa per due punti opposti della circonferenza, quindi due angoli distanti π hanno la stessa tangente: basta scrivere una sola famiglia, x = α + kπ."
+      ],
+      "esempio_svolto": [
+        "Risolvere tan x = −1",
+        "tan(π/4) = 1, quindi l'angolo di riferimento è π/4. Il segno negativo porta al secondo quadrante: 3π/4.",
+        "<b>x = 3π/4 + kπ</b>."
+      ],
+      "prova": {
+        "domanda": "tan x = √3: x = ?",
+        "opzioni": [
+          "π/3 + kπ",
+          "π/6 + kπ",
+          "π/3 + 2kπ",
+          "2π/3 + kπ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tan(π/3) = √3 e il periodo è π."
+      },
+      "perche": "La tangente ha periodo π, quindi ogni π le soluzioni si ripetono. Le due del giro si scrivono insieme.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Argomento composto</b>, per esempio <b>sin 2x = 1/2</b>. 1) Poni <b>u = 2x</b> e risolvi sin u = 1/2. 2) Scrivi le soluzioni in u. 3) Torna a x dividendo <b>tutto, anche il 2kπ</b>.",
+      "spiegazioni_alternative": [
+        "Errore classico: dividere solo π/6 e dimenticare il 2kπ. Quando l'argomento è 2x l'onda va due volte più veloce e si ripete più spesso."
+      ],
+      "esempio_svolto": [
+        "sin 2x = 1/2",
+        "u = 2x: sin u = 1/2, quindi u = π/6 + 2kπ oppure u = 5π/6 + 2kπ.",
+        "Dividi per 2: <b>x = π/12 + kπ</b> oppure <b>x = 5π/12 + kπ</b>.",
+        "Controllo con x = π/12: sin(π/6) = 1/2 ✓."
+      ],
+      "prova": {
+        "domanda": "Ogni quanto si ripetono le soluzioni di sin 2x = 1/2?",
+        "opzioni": [
+          "π",
+          "2π",
+          "4π",
+          "π/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il periodo di sin 2x è 2π/2 = π."
+      },
+      "perche": "Dividere anche 2kπ per 2 dà kπ: il periodo di sin 2x è π, la metà di quello di sin x."
+    },
+    {
+      "testo": "<b>Con uno sfasamento</b>: sin(x + π/3) = 1/2. Poni u = x + π/3: u = π/6 + 2kπ oppure u = 5π/6 + 2kπ. Poi x = u − π/3. Qui il periodo resta 2π: stai solo traslando.",
+      "spiegazioni_alternative": [
+        "Quando dentro il seno c'è \"x + qualcosa\", sostituisci tutto con una lettera nuova (u). Risolvi l'equazione semplice in u, poi torna indietro a x togliendo ciò che avevi aggiunto. Il periodo non cambia: la curva è solo spostata di lato."
+      ],
+      "esempio_svolto": [
+        "sin(x + π/3) = 1/2",
+        "x + π/3 = π/6 + 2kπ → x = π/6 − π/3 = −π/6 + 2kπ.",
+        "x + π/3 = 5π/6 + 2kπ → x = 5π/6 − π/3 = π/2 + 2kπ.",
+        "<b>x = −π/6 + 2kπ</b> oppure <b>x = π/2 + 2kπ</b>.",
+        "Controllo con x = π/2: sin(5π/6) = 1/2 ✓."
+      ],
+      "prova": {
+        "domanda": "cos(x − π/4) = 1: x = ?",
+        "opzioni": [
+          "π/4 + 2kπ",
+          "−π/4 + 2kπ",
+          "2kπ",
+          "π/4 + kπ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos u = 1 → u = 2kπ. Poi x = u + π/4."
+      },
+      "perche": "Sommare una costante sposta il grafico ma non cambia la distanza tra due soluzioni uguali."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "tan x = 1: x = ?",
+      "opzioni": [
+        "π/4 + kπ",
+        "π/4 + 2kπ",
+        "π/4 e 3π/4",
+        "kπ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/4 + kπ",
+      "spiegazione": "tan(π/4) = 1 e il periodo è π."
+    },
+    {
+      "domanda": "Soluzioni di sin 2x = 1 con 0 ≤ x < 2π?",
+      "opzioni": [
+        "π/4 e 5π/4",
+        "π/2 e 3π/2",
+        "π/4 soltanto",
+        "π/2 soltanto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/4 e 5π/4",
+      "spiegazione": "2x = π/2 + 2kπ → x = π/4 + kπ."
+    },
+    {
+      "domanda": "cos 2x = 0: x = ?",
+      "opzioni": [
+        "π/4 + kπ/2",
+        "π/2 + kπ",
+        "π/4 + kπ",
+        "kπ/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/4 + kπ/2",
+      "spiegazione": "2x = π/2 + kπ → x = π/4 + kπ/2."
+    },
+    {
+      "domanda": "tan 3x = 1: x = π/12 + ?",
+      "opzioni": [
+        "kπ/3",
+        "kπ",
+        "2kπ/3",
+        "3kπ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "kπ/3",
+      "spiegazione": "3x = π/4 + kπ → x = π/12 + kπ/3."
+    },
+    {
+      "domanda": "sin(x − π/2) = 0: x = ?",
+      "opzioni": [
+        "π/2 + kπ",
+        "kπ",
+        "π + 2kπ",
+        "π/2 + 2kπ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/2 + kπ",
+      "spiegazione": "x − π/2 = kπ → x = π/2 + kπ."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-eg2-a",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "eg2",
+      "liv": "base",
+      "titolo": "tan x = 1",
+      "q": "Risolvi nell’intervallo [0; 2π).",
+      "eq": "tan(x)=1",
+      "int": [
+        "0",
+        "2*pi"
+      ],
+      "intTxt": "[0; 2π)",
+      "sol": [
+        "pi/4",
+        "5*pi/4"
+      ],
+      "hint": [
+        "La tangente ha periodo π: dopo una soluzione, aggiungi π."
+      ],
+      "svolto": [
+        "tan x = 1 per x = π/4; con il periodo π anche x = π/4 + π = 5π/4."
+      ]
+    }
+  ]
+}

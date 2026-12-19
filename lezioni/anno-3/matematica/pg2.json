@@ -1,0 +1,144 @@
+{
+  "id": "pg2",
+  "titolo": "Progressioni aritmetiche",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Si racconta che il piccolo Gauss, a scuola, sommò i numeri da 1 a 100 in pochi istanti. Il suo trucco funziona per ogni successione in cui i termini crescono di una quantità costante.",
+    "goals": [
+      "Riconoscere una progressione aritmetica e la sua ragione",
+      "Usare il termine generale aₙ = a₁ + (n−1)d",
+      "Calcolare la somma dei primi n termini",
+      "Risolvere problemi con la progressione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>progressione aritmetica</b> è una successione in cui la differenza tra due termini consecutivi è costante: aₙ₊₁ = aₙ + d. Il numero <b>d</b> è la <b>ragione</b>. Se d &gt; 0 cresce, se d &lt; 0 decresce, se d = 0 è costante. Il termine generale è <b>aₙ = a₁ + (n − 1)·d</b>: per arrivare al posto n si fanno n − 1 \"salti\" di d. Ogni termine (tranne gli estremi) è la <b>media</b> dei due vicini: aₙ = (aₙ₋₁ + aₙ₊₁)/2. I punti (n, aₙ) stanno su una <b>retta</b>: è una funzione lineare definita solo sui numeri naturali. Prova il simulatore con \"Aritmetica\".",
+      "spiegazioni_alternative": [
+        "Aritmetica = si somma sempre lo stesso numero d.",
+        "Per il posto n si fanno n−1 salti, non n: il primo termine c'è già."
+      ],
+      "esempio_svolto": [
+        "Termine generale",
+        "3, 7, 11, 15, …: a₁ = 3, d = 4. a₂₀ = 3 + 19·4 = <b>79</b>."
+      ],
+      "prova": {
+        "domanda": "In una progressione aritmetica con a₁ = 2 e d = 4, quanto vale a₈?",
+        "opzioni": [
+          "34",
+          "26",
+          "30",
+          "32"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2 + 7·4 = 30."
+      },
+      "perche": "\"Aggiungere sempre la stessa quantità\" è una crescita lineare: ogni mese +50 euro di risparmio, ogni gradino +17 cm di altezza. La ragione d è la pendenza della retta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Somma dei primi n termini</b>: <b>Sₙ = n·(a₁ + aₙ)/2</b>. Il trucco di Gauss: scrivi la somma due volte, la seconda in ordine inverso, e somma colonna per colonna: ogni coppia dà a₁ + aₙ, e le coppie sono n, quindi 2Sₙ = n(a₁ + aₙ). Per 1 + 2 + … + 100: a₁ = 1, a₁₀₀ = 100, S = 100·101/2 = <b>5050</b>. Si possono usare anche i termini estremi equidistanti: la loro somma è sempre la stessa (a₁ + aₙ = a₂ + aₙ₋₁ = …).",
+      "spiegazioni_alternative": [
+        "Somma = n × (primo + ultimo) ÷ 2.",
+        "Gauss: 1+100 = 101, 2+99 = 101, … in 50 coppie: 50·101 = 5050."
+      ],
+      "esempio_svolto": [
+        "Somma di 20 termini",
+        "3, 7, 11, … con a₂₀ = 79: S₂₀ = 20·(3 + 79)/2 = <b>820</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale 1 + 2 + 3 + … + 50?",
+        "opzioni": [
+          "1275",
+          "1250",
+          "1300",
+          "2550"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "50·51/2 = 1275."
+      },
+      "perche": "La somma è \"il numero di termini per la loro media\": poiché i termini sono equidistribuiti, la media è proprio (a₁ + aₙ)/2."
+    },
+    {
+      "testo": "Nei problemi si scrive ciò che si conosce e si usa la formula giusta, anche \"al contrario\". Quanti termini ci sono tra 4 e 100 se la ragione è 6? Da aₙ = a₁ + (n−1)d si ricava <b>n = (aₙ − a₁)/d + 1</b> = (100 − 4)/6 + 1 = <b>17</b>. Se si conoscono due termini, per esempio a₃ = 11 e a₈ = 31, la ragione è d = (31 − 11)/(8 − 3) = 4. Applicazioni: risparmio che cresce di una cifra fissa, file di posti a teatro con una poltrona in più per fila, gradini di una scala, piramidi di tronchi.",
+      "spiegazioni_alternative": [
+        "n = (ultimo − primo) ÷ d + 1. Il \"+1\" serve perché si contano anche gli estremi.",
+        "Dati due termini: d = (differenza dei termini) ÷ (differenza dei posti)."
+      ],
+      "esempio_svolto": [
+        "Teatro",
+        "La prima fila ha 12 posti, ogni fila successiva 2 in più. La fila 15 ha 12 + 14·2 = <b>40</b> posti. In tutto 15 file: S = 15·(12 + 40)/2 = <b>390</b> posti."
+      ],
+      "prova": {
+        "domanda": "Quanti termini ha la progressione 4, 10, 16, …, 100?",
+        "opzioni": [
+          "17",
+          "16",
+          "18",
+          "96"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(100 − 4)/6 + 1 = 17."
+      },
+      "perche": "Capire quale grandezza sia la ragione e quale il primo termine è metà del problema. Quando la variazione è costante nel tempo, si usa una progressione aritmetica; quando è una percentuale costante, una geometrica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In una progressione aritmetica con a₁ = 5 e d = 3, quanto vale a₁₀?",
+      "risposta_numerica": 32,
+      "tolleranza": 0,
+      "suggerimento": "a₁ + 9d.",
+      "spiegazione": "5 + 27 = 32."
+    },
+    {
+      "domanda": "La somma dei primi 10 termini della stessa progressione (a₁ = 5, a₁₀ = 32) è…",
+      "opzioni": [
+        "185",
+        "370",
+        "160",
+        "320"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "185",
+      "spiegazione": "10·(5 + 32)/2 = 185."
+    },
+    {
+      "domanda": "1 + 2 + 3 + … + 50 vale…",
+      "opzioni": [
+        "1275",
+        "1250",
+        "2550",
+        "1300"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1275",
+      "spiegazione": "50·51/2 = 1275."
+    },
+    {
+      "domanda": "Quanti termini ha 4, 10, 16, …, 100?",
+      "opzioni": [
+        "17",
+        "16",
+        "18",
+        "15"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "17",
+      "spiegazione": "(100 − 4)/6 + 1 = 17."
+    },
+    {
+      "domanda": "In una progressione aritmetica, ogni termine è…",
+      "opzioni": [
+        "la media dei due termini vicini",
+        "il doppio del precedente",
+        "il quadrato del precedente",
+        "la somma di tutti i precedenti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la media dei due termini vicini",
+      "spiegazione": "aₙ = (aₙ₋₁ + aₙ₊₁)/2."
+    }
+  ]
+}

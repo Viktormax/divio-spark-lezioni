@@ -1,0 +1,245 @@
+{
+  "id": "Z2la12",
+  "titolo": "L'infinito: presente, perfetto e futuro",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Amare, aver amato, essere sul punto di amare. In italiano l'infinito ha tre tempi. In latino ne ha tre, ma con una novità: ognuno ha anche la forma passiva. Servono per una costruzione molto usata: la proposizione infinitiva.",
+    "goals": [
+      "Formare l'infinito presente, perfetto e futuro attivo",
+      "Formare l'infinito passivo",
+      "Conoscere gli infiniti di sum, possum, eo, fero, volo",
+      "Leggere il tempo relativo dell'infinito"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>infinito presente attivo</b> è la quinta voce dell'enunciato: <b>amare, monere, regere, audire, capere</b>. Il <b>perfetto attivo</b> si forma dalla terza voce togliendo -i e aggiungendo <b>-isse</b>: <b>amavisse</b>, <b>monuisse</b>, <b>rexisse</b>, <b>audivisse</b>, <b>cepisse</b>. Il <b>futuro attivo</b> è il participio futuro (concordato con il soggetto) + <b>esse</b>: <b>amaturum esse</b>, <b>moniturum esse</b>. Passivo: presente <b>amari, moneri, regi, audiri, capi</b>; perfetto <b>amatum esse</b> (participio perfetto + esse); futuro <b>amatum iri</b> (poco usato).",
+      "spiegazioni_alternative": [
+        "Presente: 5ª voce. Perfetto: terza voce - i + isse. Futuro: participio futuro + esse.",
+        "Passivo: presente -ri/-i; perfetto: participio + esse."
+      ],
+      "esempio_svolto": [
+        "Formare l'infinito perfetto di rego",
+        "Terza voce: rexi.",
+        "Togli -i e aggiungi -isse: rex-isse.",
+        "Infinito perfetto: <b>rexisse</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è l'infinito perfetto di «audio, audivi, auditum, audire»?",
+        "opzioni": [
+          "audire",
+          "auditurum esse",
+          "audivisse",
+          "audiri"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dalla terza voce audivi si forma audivisse. audire è presente; auditurum esse è futuro."
+      },
+      "perche": "Il perfetto attivo ha sempre -isse; il passivo si fa con il participio. La forma più frequente nei testi è il presente: poi il perfetto, poi il futuro.",
+      "interattivo": true
+    },
+    {
+      "testo": "Alcuni verbi hanno infiniti propri. <b>Sum</b>: <b>esse</b>, <b>fuisse</b>, <b>futurum esse</b> (anche <b>fore</b>). <b>Possum</b>: <b>posse</b>, <b>potuisse</b> (non ha futuro). <b>Eo</b>: <b>ire</b>, <b>isse</b> (o ivisse), <b>iturum esse</b>. <b>Fero</b>: <b>ferre</b>, <b>tulisse</b>, <b>laturum esse</b>. <b>Volo</b>: <b>velle</b>, <b>voluisse</b>. <b>Nolo</b>: <b>nolle</b>, <b>noluisse</b>. Attenzione: <b>esse</b> è sia infinito di sum sia di edo («mangiare»). Il contesto decide: «Edere pomum» è «mangiare una mela»; «Beatus esse» è «essere felice».",
+      "spiegazioni_alternative": [
+        "Sum: esse, fuisse, futurum esse (fore). Possum: posse, potuisse.",
+        "fero: ferre, tulisse; volo: velle, voluisse."
+      ],
+      "esempio_svolto": [
+        "Dare l'infinito presente e perfetto di possum",
+        "Presente: <b>posse</b>.",
+        "Perfetto: <b>potuisse</b> (da potui).",
+        "Futuro: non esiste."
+      ],
+      "prova": {
+        "domanda": "Qual è l'infinito presente di «fero»?",
+        "opzioni": [
+          "ferire",
+          "ferrere",
+          "ferre",
+          "fere"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "fero, fers, tuli, latum, ferre: infinito presente ferre."
+      },
+      "perche": "I verbi irregolari hanno infiniti irregolari. Quasi tutti si ricavano dal presente: ferre da fero, velle da volo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>tempo</b> dell'infinito è <b>relativo</b> al verbo reggente. <b>Presente</b> = azione <b>contemporanea</b>. <b>Perfetto</b> = azione <b>anteriore</b>. <b>Futuro</b> = azione <b>posteriore</b>. «Dico Marcum <b>venire</b>» = «Dico che Marco <b>viene</b>». «Dico Marcum <b>venisse</b>» = «Dico che Marco <b>è venuto</b>». «Dico Marcum <b>venturum esse</b>» = «Dico che Marco <b>verrà</b>». Se il verbo reggente è al passato, la traduzione italiana cambia: «Dixi Marcum venire» = «Dissi che Marco <b>veniva</b>». Il latino non cambia l'infinito: la differenza la fa il verbo reggente.",
+      "spiegazioni_alternative": [
+        "Infinito presente = contemporaneo; perfetto = anteriore; futuro = posteriore.",
+        "Reggente al passato: l'italiano usa imperfetto, trapassato, condizionale composto."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Dixit Marcum venisse»",
+        "Reggente: dixit, perfetto.",
+        "Infinito perfetto: venisse, anteriore.",
+        "«Disse che Marco era venuto»."
+      ],
+      "prova": {
+        "domanda": "«Dixit se venturum esse» significa:",
+        "opzioni": [
+          "Disse che veniva",
+          "Dice che è venuto",
+          "Disse che sarebbe venuto",
+          "Disse che era venuto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "venturum esse è infinito futuro: azione posteriore al verbo dixit."
+      },
+      "perche": "Questo è il segreto delle infinitive: l'infinito esprime solo il rapporto di tempo (insieme, prima, dopo). Il tempo assoluto lo dà il verbo reggente."
+    },
+    {
+      "testo": "L'infinito ha anche usi <b>indipendenti</b> dalla proposizione infinitiva. Fa da <b>soggetto</b>: «<b>Errare</b> humanum est» = «<b>Sbagliare</b> è umano» (è un proverbio). Fa da <b>complemento oggetto</b> con i verbi di capacità, volontà, dovere: «<b>Venire</b> possum» = «Posso <b>venire</b>». Fa da <b>soggetto</b> anche in frasi come «Legere utile est» («Leggere è utile»). Con questi verbi il soggetto è lo stesso: l'infinito non vuole l'accusativo. Per questo «Marcus venire vult» significa «Marco vuole venire» (stesso soggetto).",
+      "spiegazioni_alternative": [
+        "Infinito soggetto: «Errare humanum est».",
+        "Dopo possum, debeo, volo, nolo, cupio: infinito senza soggetto proprio."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Pueri laborare debent»",
+        "Soggetto: pueri (nominativo).",
+        "<b>Laborare</b>: infinito dopo debent; stesso soggetto.",
+        "«I ragazzi devono lavorare»."
+      ],
+      "prova": {
+        "domanda": "«Errare humanum est» significa:",
+        "opzioni": [
+          "Errare è da umani sempre",
+          "Si sbaglia come gli uomini",
+          "Gli uomini sbagliano",
+          "Sbagliare è umano"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "errare è l'infinito soggetto: «sbagliare». Humanum est = è umano."
+      },
+      "perche": "Un infinito senza soggetto in accusativo vale come un infinito italiano. Un infinito con il soggetto in accusativo è una proposizione infinitiva (lezione successiva)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale forma è l'infinito perfetto attivo di «moneo»?",
+      "opzioni": [
+        "moneri",
+        "monuisse",
+        "monere",
+        "moniturum esse"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "monuisse",
+      "spiegazione": "monui + -isse = monuisse."
+    },
+    {
+      "domanda": "Qual è l'infinito presente passivo di «amo»?",
+      "opzioni": [
+        "amari",
+        "amare",
+        "amaturum esse",
+        "amatum esse"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "amari",
+      "spiegazione": "Il presente passivo della prima coniugazione è -ari."
+    },
+    {
+      "domanda": "«Dicit Marcum venisse» significa:",
+      "opzioni": [
+        "Dice che Marco verrà",
+        "Dice che Marco viene",
+        "Dice che Marco veniva",
+        "Dice che Marco è venuto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Dice che Marco è venuto",
+      "spiegazione": "venisse è infinito perfetto: anteriore al verbo dicit (presente)."
+    },
+    {
+      "domanda": "Come si traduce «Dixit se venturum esse»?",
+      "opzioni": [
+        "Disse che sarebbe venuto",
+        "Disse che veniva",
+        "Disse che era venuto",
+        "Dice che verrà"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Disse che sarebbe venuto",
+      "spiegazione": "Infinito futuro = posteriorità. Con reggente al passato: condizionale composto."
+    },
+    {
+      "domanda": "Quale infinito non esiste?",
+      "opzioni": [
+        "Il presente di fero",
+        "Il presente di sum",
+        "Il futuro di possum",
+        "Il perfetto di volo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il futuro di possum",
+      "spiegazione": "possum non ha infinito futuro: posse e potuisse sono le sole forme."
+    },
+    {
+      "domanda": "Quante di queste forme sono infiniti perfetti: amavisse, regere, rexisse, audiri, tulisse, esse, monuisse?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Cerca la desinenza -isse.",
+      "spiegazione": "amavisse, rexisse, tulisse, monuisse (4)."
+    },
+    {
+      "domanda": "«Laborare debemus» significa:",
+      "opzioni": [
+        "Dobbiamo aver lavorato",
+        "Lavoriamo il debito",
+        "Dobbiamo lavorare ieri",
+        "Dobbiamo lavorare"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Dobbiamo lavorare",
+      "spiegazione": "laborare è infinito presente dopo debemus: stesso soggetto."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-12-a",
+      "type": "completa",
+      "lez": "Z2la12",
+      "liv": "base",
+      "titolo": "Formare gli infiniti",
+      "q": "Completa con l'infinito richiesto.",
+      "righe": [
+        "Infinito perfetto attivo di «amo, amavi»: {{t:amavisse}}",
+        "Infinito perfetto attivo di «rego, rexi»: {{t:rexisse}}",
+        "Infinito presente passivo di «amo»: {{t:amari}}",
+        "Infinito presente di «fero»: {{t:ferre}}",
+        "Infinito perfetto di «sum»: {{t:fuisse}}"
+      ]
+    },
+    {
+      "id": "esz2la-12-b",
+      "type": "completa",
+      "lez": "Z2la12",
+      "liv": "medio",
+      "titolo": "Il tempo dell'infinito",
+      "q": "Collega ogni infinito al suo valore.",
+      "righe": [
+        "<b>venire</b> esprime un'azione {{s:*contemporanea|anteriore|posteriore}}.",
+        "<b>venisse</b> esprime un'azione {{s:contemporanea|*anteriore|posteriore}}.",
+        "<b>venturum esse</b> esprime un'azione {{s:contemporanea|anteriore|*posteriore}}.",
+        "«Dixit se venturum esse». Traduci: {{r:Disse che sarebbe venuto|Disse che egli sarebbe venuto}}"
+      ]
+    },
+    {
+      "id": "esz2la-12-c",
+      "type": "completa",
+      "lez": "Z2la12",
+      "liv": "verifica",
+      "titolo": "Infiniti di rego e di audio",
+      "q": "Completa le forme dell'infinito attivo.",
+      "righe": [
+        "rego, regis, rexi, rectum, regere: infinito perfetto {{t:rexisse}}",
+        "rego: infinito futuro {{t:recturum esse}}",
+        "audio, audis, audivi, auditum, audire: infinito futuro {{t:auditurum esse}}",
+        "audio: infinito perfetto passivo {{t:auditum esse}}"
+      ]
+    }
+  ]
+}

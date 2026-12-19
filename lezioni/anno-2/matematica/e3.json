@@ -1,0 +1,121 @@
+{
+  "id": "e3",
+  "titolo": "Problemi di secondo grado",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un rettangolo ha perimetro 20 cm e area 24 cm²: quali sono i suoi lati? Problemi come questo nascono da un'equazione di secondo grado. Il segreto è tradurre le parole in una equazione.",
+    "goals": [
+      "Tradurre un problema in un'equazione",
+      "Scartare le soluzioni non accettabili",
+      "Combinare Pitagora ed equazioni di secondo grado"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Metodo: 1) scegli l'<b>incognita</b> x e di' cosa rappresenta, 2) esprimi gli altri dati in funzione di x, 3) scrivi l'equazione, 4) risolvi, 5) controlla le soluzioni rispetto al problema.",
+      "spiegazioni_alternative": [
+        "Scrivi in una riga cosa chiede il problema e in una riga i dati. Poi collega i dati con un'equazione."
+      ],
+      "esempio_svolto": [
+        "Rettangolo con perimetro 20 e area 24",
+        "Un lato è x. Il semiperimetro è 10, quindi l'altro lato è 10 − x.",
+        "Area: x(10 − x) = 24, cioè <b>x² − 10x + 24 = 0</b>.",
+        "Somma 10, prodotto 24: le radici sono <b>4</b> e <b>6</b>.",
+        "I lati misurano <b>4 e 6</b>."
+      ],
+      "prova": {
+        "domanda": "Due numeri hanno somma 10 e prodotto 24. Sono…",
+        "opzioni": [
+          "4 e 6",
+          "3 e 7",
+          "2 e 8",
+          "5 e 5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 + 6 = 10 e 4 · 6 = 24."
+      },
+      "perche": "Senza dire cosa è x, il resto non ha senso. Un problema ben tradotto è già mezzo risolto."
+    },
+    {
+      "testo": "Non tutte le soluzioni vanno bene: una <b>lunghezza non può essere negativa</b>, e un numero di persone deve essere intero positivo. Controlla sempre le soluzioni rispetto al contesto.",
+      "spiegazioni_alternative": [
+        "Quando una soluzione è negativa in un problema di lunghezze, scrivila e poi dichiara \"non accettabile\"."
+      ],
+      "prova": {
+        "domanda": "x² + x − 12 = 0 con x lunghezza. Soluzioni 3 e −4. Quale vale?",
+        "opzioni": [
+          "3",
+          "−4",
+          "entrambe",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una lunghezza non è negativa."
+      },
+      "perche": "L'equazione è un modello matematico: ammette soluzioni che il problema reale esclude. Sta a te scartarle."
+    },
+    {
+      "testo": "Pitagora + secondo grado: nelle figure compare spesso un triangolo rettangolo con lati in funzione di x. Pitagora porta a un'equazione di secondo grado.",
+      "spiegazioni_alternative": [
+        "Se riconosci la terna 3-4-5, hai già la risposta. Il metodo serve per quando i numeri non sono comodi."
+      ],
+      "esempio_svolto": [
+        "Cateti x e x + 1, ipotenusa 5",
+        "Pitagora: x² + (x + 1)² = 25.",
+        "Sviluppa: 2x² + 2x + 1 = 25, cioè <b>x² + x − 12 = 0</b>.",
+        "Soluzioni: x = 3 oppure x = −4 (da scartare).",
+        "I cateti sono <b>3 e 4</b>."
+      ],
+      "perche": "Pitagora è già un'equazione quadratica: a² + b² = c². Se un lato dipende da x, il risultato è di secondo grado.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Rettangolo con perimetro 20 e area 24: il lato minore è…",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "x(10 − x) = 24.",
+      "spiegazione": "x² − 10x + 24 = 0, radici 4 e 6."
+    },
+    {
+      "domanda": "Perché alcune soluzioni vanno scartate?",
+      "opzioni": [
+        "Perché non hanno senso nel problema reale",
+        "Perché sono numeri irrazionali, quindi inesatti",
+        "Perché il discriminante Δ è zero in quel caso",
+        "Mai: le soluzioni si accettano sempre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Perché non hanno senso nel problema reale",
+      "spiegazione": "Per esempio una lunghezza negativa."
+    },
+    {
+      "domanda": "x² + x − 12 = 0 con x lunghezza: la soluzione accettabile è…",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "(x − 3)(x + 4) = 0.",
+      "spiegazione": "x = 3 (−4 non è accettabile)."
+    },
+    {
+      "domanda": "Cateti x e x + 1, ipotenusa 5: x vale…",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "x² + (x + 1)² = 25.",
+      "spiegazione": "2x² + 2x − 24 = 0 → x = 3."
+    },
+    {
+      "domanda": "Qual è il primo passo di un problema?",
+      "opzioni": [
+        "Scegliere e definire l'incognita",
+        "Usare la formula risolutiva",
+        "Calcolare Δ",
+        "Scartare le soluzioni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Scegliere e definire l'incognita",
+      "spiegazione": "Senza l'incognita non puoi scrivere l'equazione."
+    }
+  ]
+}

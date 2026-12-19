@@ -1,0 +1,127 @@
+{
+  "id": "rt2",
+  "titolo": "Dilatazione dei tempi e contrazione delle lunghezze",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "I muoni cosmici vivono 2,2 µs e dovrebbero percorrere 660 m, ma arrivano al suolo dopo aver attraversato 15 km. La relatività spiega perché: il loro tempo scorre più lento.",
+    "goals": [
+      "Derivare la dilatazione dei tempi",
+      "Calcolare la contrazione delle lunghezze",
+      "Spiegare l'esperimento dei muoni",
+      "Capire il paradosso dei gemelli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Dilatazione dei tempi</b>: un orologio in moto va più lento rispetto a quelli del sistema di riferimento in cui l'osservatore è fermo. Intervallo di <b>tempo proprio</b> Δt₀ (misurato da chi è nello stesso posto dei due eventi) e intervallo Δt misurato da chi vede l'orologio in moto: <b>Δt = γ·Δt₀</b>. Nella simulazione, l'orologio a luce: il raggio fa un percorso più lungo, ma va sempre a c.",
+      "spiegazioni_alternative": [
+        "Non è un difetto dell'orologio: è il tempo stesso a scorrere diversamente.",
+        "Effetto reciproco: ognuno vede rallentare l'orologio dell'altro."
+      ],
+      "esempio_svolto": [
+        "Razzo a 0,8c: 1 ora a bordo",
+        "γ = 1,667 → Δt = <b>1 h 40 min</b> per chi è a terra"
+      ],
+      "prova": {
+        "domanda": "Un orologio in moto, visto da terra, appare…",
+        "opzioni": [
+          "più lento",
+          "più veloce",
+          "uguale",
+          "fermo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δt = γΔt₀."
+      },
+      "perche": "Orologio a luce: Δt₀ = 2d/c a riposo. In moto il fotone fa una diagonale: (cΔt/2)² = d² + (vΔt/2)² → Δt = Δt₀/√(1−v²/c²) = γΔt₀. Il Teorema di Pitagora basta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Contrazione delle lunghezze</b>: la lunghezza di un oggetto misurata da chi lo vede in moto, lungo la direzione del moto, è minore: <b>L = L₀/γ</b> (L₀ = lunghezza propria, misurata a riposo). Le dimensioni ⟂ non cambiano. <b>Muoni</b>: nel sistema Terra vivono γ·2,2 µs (a 0,998c: γ ≈ 16, quindi 35 µs, 10 km); nel sistema del muone sono vivi solo 2,2 µs ma lo spessore dell'atmosfera è contratto di 16 volte. I due punti di vista coincidono.",
+      "spiegazioni_alternative": [
+        "Più vai veloce, più il mondo lungo la direzione di moto ti appare schiacciato."
+      ],
+      "esempio_svolto": [
+        "Asta di 10 m a 0,6c (γ = 1,25)",
+        "L = 10/1,25 = <b>8 m</b>"
+      ],
+      "prova": {
+        "domanda": "La contrazione riguarda le lunghezze…",
+        "opzioni": [
+          "nella direzione del moto",
+          "perpendicolari",
+          "tutte",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L = L₀/γ."
+      },
+      "perche": "Distanza e tempo si trasformano insieme: se il tempo si dilata la lunghezza si contrae, perché la velocità relativa v = L/Δt dev'essere la stessa in entrambi i punti di vista."
+    },
+    {
+      "testo": "<b>Paradosso dei gemelli</b>: un gemello parte su un razzo e torna; l'altro resta a terra. Chi ha viaggiato è più giovane. Non è simmetrico perché chi viaggia <b>accelera</b> (inverte la rotta): il suo sistema non è sempre inerziale. Il fenomeno è verificato: orologi atomici su aerei (Hafele-Keating 1971), muoni in anelli di accumulo, e i satelliti <b>GPS</b>, che senza correzioni relativistiche accumulerebbero errori di ~10 km al giorno.",
+      "spiegazioni_alternative": [
+        "Non è magia da fantascienza: GPS, acceleratori e raggi cosmici la usano ogni giorno."
+      ],
+      "esempio_svolto": [
+        "Gemello a 0,8c per 5 anni di bordo (andata e ritorno)",
+        "Sulla Terra passano γ·5 = <b>8,3 anni</b>"
+      ],
+      "prova": {
+        "domanda": "Il gemello che torna è…",
+        "opzioni": [
+          "più giovane",
+          "più vecchio",
+          "uguale",
+          "non torna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tempo proprio minore."
+      },
+      "perche": "Il tempo proprio è il \"tempo che segna l'orologio sul proprio percorso\"; il percorso rettilineo in uno spaziotempo relativistico dà il tempo più lungo. Chi cambia sistema inerziale non è equivalente a chi resta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "v = 0,6c, Δt₀ = 10 s: Δt (s)",
+      "risposta_numerica": 12.5,
+      "tolleranza": 0.1,
+      "suggerimento": "γΔt₀.",
+      "spiegazione": "12,5 s."
+    },
+    {
+      "domanda": "L₀ = 20 m, v = 0,8c: L (m)",
+      "risposta_numerica": 12,
+      "tolleranza": 0.1,
+      "suggerimento": "L₀/γ.",
+      "spiegazione": "12 m."
+    },
+    {
+      "domanda": "Muone 2,2 µs a γ = 10: vita dal laboratorio (µs)",
+      "risposta_numerica": 22,
+      "tolleranza": 0.2,
+      "suggerimento": "γτ.",
+      "spiegazione": "22 µs."
+    },
+    {
+      "domanda": "γ = 2: v/c = √(1−1/γ²)",
+      "risposta_numerica": 0.866,
+      "tolleranza": 0.005,
+      "suggerimento": "√(0,75).",
+      "spiegazione": "0,866."
+    },
+    {
+      "domanda": "Nel paradosso dei gemelli chi accelera è…",
+      "opzioni": [
+        "quello che viaggia",
+        "quello a terra",
+        "entrambi",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quello che viaggia",
+      "spiegazione": "Rompe la simmetria."
+    }
+  ]
+}

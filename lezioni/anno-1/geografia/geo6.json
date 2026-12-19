@@ -1,0 +1,103 @@
+{
+  "id": "geo6",
+  "titolo": "Risorse e sviluppo sostenibile",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "L'acqua, l'energia, il cibo: chi li ha e chi no? E come usarli senza toglierli alle generazioni future?",
+    "goals": [
+      "Distinguere risorse rinnovabili e non",
+      "Capire le disuguaglianze di sviluppo",
+      "Leggere l'indice di sviluppo umano (ISU)",
+      "Conoscere gli obiettivi dell'Agenda 2030"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Risorse naturali</b>: <b>rinnovabili</b> (sole, vento, acqua, legno se ben gestito) e <b>non rinnovabili</b> (petrolio, gas, carbone, minerali) che si formano in milioni di anni. L'<b>energia</b>: nel mondo prevalgono ancora i combustibili fossili (circa l'80% dell'energia primaria). <b>Acqua</b>: solo circa il 2,5% è dolce e di questa la maggior parte è nei ghiacciai; circa 2 miliardi di persone vivono con scarso accesso ad acqua sicura. <b>Suolo</b>: serve per il cibo, si forma molto lentamente e si perde con erosione e cementificazione. Chi consuma di più: i Paesi ricchi; l'impronta ecologica misura quanta superficie serve per sostenere uno stile di vita.",
+      "spiegazioni_alternative": [
+        "Rinnovabile = si rigenera in tempi umani.",
+        "Fossili = non rinnovabili ed emettono CO₂."
+      ],
+      "esempio_svolto": [
+        "Classifica",
+        "Sole, vento, geotermia: rinnovabili. Gas, carbone, uranio: non rinnovabili."
+      ],
+      "prova": {
+        "domanda": "Quale è una risorsa non rinnovabile?",
+        "opzioni": [
+          "Il petrolio",
+          "Il vento",
+          "L'energia solare",
+          "L'energia idroelettrica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si forma in milioni di anni."
+      },
+      "perche": "La stessa risorsa può essere rinnovabile o no a seconda del ritmo di consumo: una foresta tagliata più in fretta di quanto ricresce si esaurisce."
+    },
+    {
+      "testo": "<b>Sviluppo.</b> Il PIL pro capite misura la ricchezza media, ma non dice come è distribuita. L'<b>ISU</b> (Indice di sviluppo umano, ONU) combina <b>salute</b> (speranza di vita), <b>istruzione</b> e <b>reddito</b>: va da 0 a 1; sopra 0,8 è «molto alto» (Norvegia, Svizzera, Italia circa 0,9). Il divario Nord-Sud del mondo è fra Paesi ad alto e basso reddito, ma al loro interno ci sono grandi differenze. <b>Sviluppo sostenibile</b>: soddisfare i bisogni di oggi senza compromettere quelli delle generazioni future (Rapporto Brundtland, 1987). L'<b>Agenda 2030</b> dell'ONU (2015) fissa <b>17 obiettivi</b>: fra gli altri sconfiggere la povertà, la fame, garantire istruzione e acqua, energia pulita, lotta al cambiamento climatico.",
+      "spiegazioni_alternative": [
+        "ISU = salute + istruzione + reddito.",
+        "Agenda 2030: 17 obiettivi."
+      ],
+      "esempio_svolto": [
+        "Perché non solo PIL?",
+        "Un Paese può avere PIL alto per il petrolio e istruzione bassa: l'ISU lo evidenzia."
+      ],
+      "prova": {
+        "domanda": "Gli obiettivi dell'Agenda 2030 sono…",
+        "opzioni": [
+          "17",
+          "10",
+          "8",
+          "30"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sustainable Development Goals."
+      },
+      "perche": "Per sapere se un Paese sta migliorando, un solo numero non basta: servono più indicatori e il confronto nel tempo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L'ISU considera…",
+      "opzioni": [
+        "salute, istruzione, reddito",
+        "solo il PIL",
+        "solo la popolazione",
+        "le emissioni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "salute, istruzione, reddito",
+      "spiegazione": "Tre dimensioni."
+    },
+    {
+      "domanda": "Quanti sono gli obiettivi dell'Agenda 2030?",
+      "risposta_numerica": 17,
+      "tolleranza": 0,
+      "suggerimento": "Dopo il sedici.",
+      "spiegazione": "17."
+    },
+    {
+      "domanda": "Circa quale percentuale dell'acqua è dolce?",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.5,
+      "suggerimento": "Molto poca.",
+      "spiegazione": "Circa 2,5%."
+    },
+    {
+      "domanda": "Sviluppo sostenibile significa…",
+      "opzioni": [
+        "soddisfare i bisogni presenti senza compromettere il futuro",
+        "crescere senza limiti, consumando tutte le risorse",
+        "ridurre la popolazione mondiale fino a dimezzarla",
+        "non usare più alcuna forma di energia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "soddisfare i bisogni presenti senza compromettere il futuro",
+      "spiegazione": "Definizione Brundtland."
+    }
+  ]
+}

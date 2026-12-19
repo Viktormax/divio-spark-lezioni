@@ -1,0 +1,198 @@
+{
+  "id": "y3c3",
+  "titolo": "Miscugli, composizione percentuale e tecniche di separazione",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Quasi tutta la materia intorno a noi è un miscuglio. Per separare i componenti serve sapere in che cosa differiscono: dimensioni, densità, solubilità, temperatura di ebollizione. In laboratorio il lavoro non finisce con la separazione: bisogna anche dire quanto si è ottenuto.",
+    "goals": [
+      "Distinguere miscugli omogenei, eterogenei, colloidi e sostanze pure",
+      "Scegliere la tecnica di separazione in base alla proprietà fisica che differisce",
+      "Calcolare composizione percentuale in massa, resa e purezza",
+      "Interpretare una cromatografia calcolando Rf"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Classificazione</b>. Un <b>miscuglio eterogeneo</b> ha più fasi visibili (sabbia e acqua, olio e acqua); un <b>miscuglio omogeneo</b> (soluzione) ha una sola fase (sale sciolto in acqua, aria, ottone). Un <b>colloide</b> (latte, nebbia, gelatina) sembra omogeneo ma le particelle (1 nm–1 μm) disperdono la luce: l'effetto Tyndall lo distingue da una soluzione vera. Una <b>sostanza pura</b> ha composizione fissa e proprietà costanti: ha una temperatura di fusione e di ebollizione ben definite. Un miscuglio fonde e bolle in un intervallo.",
+      "esempio_svolto": [
+        "Classifica: aria, latte, sale da cucina, ottone, acqua e olio.",
+        "Aria: miscuglio omogeneo (soluzione gassosa).",
+        "Latte: colloide (dimostrabile con l'effetto Tyndall).",
+        "Sale da cucina: sostanza pura (composto). Ottone: soluzione solida. Acqua e olio: eterogeneo."
+      ],
+      "prova": {
+        "domanda": "Un fascio di luce attraversa un liquido e se ne vede la traccia. Il liquido è probabilmente…",
+        "opzioni": [
+          "una soluzione vera",
+          "un colloide",
+          "una sostanza pura",
+          "un gas"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'effetto Tyndall indica particelle abbastanza grandi da diffondere la luce."
+      },
+      "perche": "Una sostanza pura può essere un elemento o un composto; un composto non si separa con metodi fisici (serve una reazione), un miscuglio sì. Il passaggio di stato è il test: l'acqua distillata bolle a 100 °C costanti, l'acqua salata sale lentamente."
+    },
+    {
+      "testo": "<b>Tecniche di separazione</b>. Si sceglie in base alla proprietà fisica diversa: <b>filtrazione</b> (dimensioni: solido da liquido); <b>decantazione</b> e <b>centrifugazione</b> (densità); <b>separazione magnetica</b>; <b>estrazione con solvente</b> (solubilità diversa); <b>evaporazione/cristallizzazione</b> (soluto da solvente); <b>distillazione</b> (punti di ebollizione diversi: etanolo 78 °C, acqua 100 °C); <b>cromatografia</b> (diversa affinità con una fase fissa). Sabbia + sale + limatura di ferro: magnete (ferro), acqua e filtrazione (sabbia resta sul filtro), evaporazione (sale).",
+      "spiegazioni_alternative": [
+        "Ordine logico: prima la tecnica più selettiva e meno invasiva (magnete), poi la solubilità, infine evaporazione."
+      ],
+      "esempio_svolto": [
+        "Miscela di sabbia, sale da cucina e limatura di ferro. Sequenza di separazione.",
+        "Magnete: si estrae il <b>ferro</b>.",
+        "Aggiunta di acqua e filtrazione: la <b>sabbia</b> resta sul filtro.",
+        "Evaporazione del filtrato: si recupera il <b>sale</b>."
+      ],
+      "prova": {
+        "domanda": "Per separare etanolo e acqua si usa…",
+        "opzioni": [
+          "la filtrazione",
+          "la distillazione",
+          "la decantazione",
+          "il magnete"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "I punti di ebollizione sono diversi (78 e 100 °C)."
+      },
+      "perche": "Ogni tecnica sfrutta una sola differenza. Se due componenti hanno proprietà simili in una, serve un'altra tecnica: distillazione frazionata per liquidi con punti di ebollizione vicini, cromatografia per sostanze quasi identiche."
+    },
+    {
+      "testo": "<b>Composizione percentuale e purezza</b>. Percentuale in massa di un componente = (massa componente / massa totale) · 100. Una miscela di 250 g contiene 45 g di sabbia, 30 g di sale e 175 g di acqua: sabbia 18,0%, sale 12,0%, acqua 70,0% (somma 100,0%). Purezza = massa di sostanza pura / massa del campione · 100: un campione da 25,0 g che contiene 21,5 g di sostanza pura è puro all'86,0%. <b>Resa</b> = (massa ottenuta / massa attesa) · 100.",
+      "esempio_svolto": [
+        "In 250 g di miscela ci sono 45 g di sabbia e 30 g di sale. Percentuali in massa; massa d'acqua.",
+        "Sabbia: 45/250 = <b>18%</b>. Sale: 30/250 = <b>12%</b>.",
+        "Acqua: 250 − 75 = 175 g, cioè <b>70%</b>.",
+        "Verifica: 18 + 12 + 70 = 100."
+      ],
+      "prova": {
+        "domanda": "Un reagente da 40,0 g contiene 38,0 g di sostanza pura. La purezza è…",
+        "opzioni": [
+          "5,0%",
+          "90,0%",
+          "105%",
+          "95,0%"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "38/40 · 100 = 95."
+      },
+      "perche": "La somma delle percentuali dei componenti deve dare 100: è un controllo gratuito. La purezza è un'informazione essenziale in farmacia e in laboratorio: un reagente \"al 98%\" ha un 2% di impurezze che si propagano nei calcoli."
+    },
+    {
+      "testo": "<b>Cromatografia e Rf</b>. In cromatografia su carta o su strato sottile i componenti salgono con il solvente (fase mobile) in misura diversa. Si calcola <b>Rf = distanza percorsa dalla macchia / distanza percorsa dal solvente</b>: numero tra 0 e 1, caratteristico di una sostanza per dato solvente e supporto. Macchia a 3,6 cm, fronte del solvente a 7,5 cm: Rf = 0,48. Confrontando gli Rf con campioni noti si identificano i componenti. Se il solvente cambia, anche Rf cambia: il confronto vale a parità di condizioni.",
+      "esempio_svolto": [
+        "Un colorante sale di 3,6 cm; il solvente di 7,5 cm. Rf; poi quanto sale una macchia con Rf = 0,30 nella stessa lastra?",
+        "Rf = 3,6/7,5 = <b>0,48</b>.",
+        "Distanza = 0,30 · 7,5 = <b>2,25 cm</b>."
+      ],
+      "prova": {
+        "domanda": "Una macchia ha Rf = 0,80. Rispetto a una con Rf = 0,20 questa sostanza è…",
+        "opzioni": [
+          "più attratta dal solvente",
+          "più attratta dalla carta",
+          "più densa",
+          "più pura"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rf maggiore = sale di più, quindi interagisce più con la fase mobile."
+      },
+      "perche": "Più una sostanza è attratta dalla fase mobile (solvente) e meno dalla fase fissa (carta), più sale e maggiore è Rf. È una separazione basata su un equilibrio, per questo funziona anche con componenti quasi uguali."
+    },
+    {
+      "testo": "<b>Esempio guidato e errori tipici</b>. Da 10,0 g di una miscela con l'85,0% di sale si recuperano per evaporazione 8,2 g di sale. Sale atteso: 8,50 g; resa = 8,2/8,50 = <b>96,5%</b>. Errori tipici: (1) dare per puro un campione solo perché \"ha un aspetto uniforme\"; (2) calcolare la percentuale sul componente invece che sul totale; (3) dimenticare che l'acqua è un componente; (4) usare Rf &gt; 1; (5) distillare due liquidi che formano una miscela azeotropica (etanolo-acqua si ferma al 96% circa).",
+      "esempio_svolto": [
+        "Da 10,0 g di miscela all'85,0% di sale se ne recuperano 8,2 g. Resa.",
+        "Sale atteso: 10,0 · 0,850 = 8,50 g.",
+        "Resa = 8,2/8,50 · 100 = <b>96,5%</b> (97% con 2 cifre)."
+      ],
+      "prova": {
+        "domanda": "Una resa maggiore del 100% indica probabilmente…",
+        "opzioni": [
+          "reazione perfetta",
+          "prodotto non asciutto o impuro",
+          "errore di bilancia nullo",
+          "una purezza del 200%"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Si pesa anche solvente residuo o impurezze."
+      },
+      "perche": "Una resa del 100% è un caso ideale: perdite sulle pareti, sul filtro e per evaporazione parziale riducono sempre il recuperato. Una resa &gt; 100% indica che il prodotto non è asciutto o non è puro."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In 250 g di miscela ci sono 45 g di sabbia. Percentuale in massa della sabbia:",
+      "risposta_numerica": 18,
+      "tolleranza": 0.1,
+      "suggerimento": "Parte/totale · 100.",
+      "spiegazione": "45/250 = 0,18."
+    },
+    {
+      "domanda": "Un campione da 25,0 g contiene 21,5 g di sostanza pura. Purezza (%):",
+      "risposta_numerica": 86,
+      "tolleranza": 0.1,
+      "suggerimento": "Massa pura/massa totale · 100.",
+      "spiegazione": "21,5/25,0 = 0,860."
+    },
+    {
+      "domanda": "Macchia a 3,6 cm; fronte del solvente a 7,5 cm. Rf:",
+      "risposta_numerica": 0.48,
+      "tolleranza": 0.01,
+      "suggerimento": "Rf = d(macchia)/d(solvente).",
+      "spiegazione": "3,6/7,5 = 0,48."
+    },
+    {
+      "domanda": "Su una lastra il solvente sale di 8,0 cm. A che altezza (cm) arriva una macchia con Rf = 0,35?",
+      "risposta_numerica": 2.8,
+      "tolleranza": 0.02,
+      "suggerimento": "d = Rf · d(solvente).",
+      "spiegazione": "0,35 · 8,0 = 2,8."
+    },
+    {
+      "domanda": "Resa (%) se si recuperano 8,2 g di sale da 10,0 g di miscela all'85,0%:",
+      "risposta_numerica": 96.5,
+      "tolleranza": 0.3,
+      "suggerimento": "Prima la massa attesa.",
+      "spiegazione": "8,2/8,50 = 96,5%."
+    },
+    {
+      "domanda": "Una soluzione si prepara con 12,0 g di sale e 188 g di acqua. Percentuale in massa del sale:",
+      "risposta_numerica": 6,
+      "tolleranza": 0.05,
+      "suggerimento": "Massa totale = 200 g.",
+      "spiegazione": "12/200 = 6,0%."
+    },
+    {
+      "domanda": "Quale tecnica separa i componenti di un miscuglio in base alla diversa temperatura di ebollizione?",
+      "opzioni": [
+        "filtrazione",
+        "decantazione",
+        "distillazione",
+        "cristallizzazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "distillazione",
+      "spiegazione": "La distillazione sfrutta i punti di ebollizione diversi."
+    },
+    {
+      "domanda": "Quale prova distingue un colloide da una soluzione vera?",
+      "opzioni": [
+        "filtrazione semplice",
+        "pesata",
+        "misura del pH",
+        "effetto Tyndall"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "effetto Tyndall",
+      "spiegazione": "Un colloide diffonde un fascio di luce."
+    },
+    {
+      "domanda": "Un campione puro all'80,0% in massa ha una massa totale di 3,50 kg. Massa (kg) di sostanza pura:",
+      "risposta_numerica": 2.8,
+      "tolleranza": 0.01,
+      "suggerimento": "Moltiplica per 0,800.",
+      "spiegazione": "3,50 · 0,800 = 2,80."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "fd3",
+  "titolo": "Spinta di Archimede e galleggiamento",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una nave d'acciaio galleggia, un chiodo d'acciaio affonda. Non è questione di materiale ma di quanta acqua sposti: un principio di duemila anni fa spiega tutto.",
+    "goals": [
+      "Enunciare il principio di Archimede",
+      "Calcolare la spinta",
+      "Prevedere galleggiamento o affondamento",
+      "Spiegare perché una nave galleggia"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Principio di Archimede</b>: un corpo immerso (anche solo in parte) in un fluido riceve una spinta verso l'alto, <b>uguale al peso del fluido spostato</b>: <b>S = ρ_fluido · g · V_immerso</b>. La spinta nasce dalla differenza di pressione tra la parte bassa (più profonda, più pressione) e quella alta del corpo. Il peso del corpo invece dipende dalla sua densità: P = ρ_corpo · g · V.",
+      "spiegazioni_alternative": [
+        "Spinta = peso del liquido che sposti. Un corpo di 1 litro completamente immerso in acqua sposta 1 kg d'acqua: spinta di circa 9,8 N.",
+        "La spinta dipende dal volume immerso e dalla densità del fluido, non dalla profondità né dalla massa del corpo."
+      ],
+      "esempio_svolto": [
+        "Sfera con V = 2 L (0,002 m³) immersa in acqua",
+        "S = 1000 · 9,8 · 0,002 = <b>19,6 N</b>"
+      ],
+      "prova": {
+        "domanda": "La spinta di Archimede dipende dal volume…",
+        "opzioni": [
+          "immerso",
+          "totale",
+          "del fluido nel recipiente",
+          "dell'aria"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Peso del fluido spostato."
+      },
+      "perche": "Il fluido spostato \"sapeva\" sostenere sé stesso: se al posto del corpo ci fosse stata acqua, sarebbe stata in equilibrio. Quindi la spinta deve valere quanto il peso di quell'acqua. Il corpo, a parità di volume, riceve la stessa spinta qualunque sia il suo materiale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Galleggia o affonda?</b> Confronta S con il peso P. Corpo <b>completamente immerso</b>: se ρ_corpo &lt; ρ_fluido, S &gt; P e <b>sale</b>; se ρ_corpo &gt; ρ_fluido, <b>affonda</b>; se sono uguali, resta in <b>equilibrio</b> (come un sommergibile). Un corpo che galleggia con una parte emersa: la frazione immersa è <b>ρ_corpo/ρ_fluido</b>. Il ghiaccio (ρ = 920) in acqua (1000) ha il 92% immerso: \"la punta dell'iceberg\".",
+      "spiegazioni_alternative": [
+        "Densità minore del liquido → galleggia. Densità maggiore → affonda.",
+        "Nel Mar Morto (acqua molto salata, ρ ≈ 1240) si galleggia senza sforzo: ρ_fluido è maggiore."
+      ],
+      "esempio_svolto": [
+        "Blocco di legno ρ = 600 in acqua. Parte immersa?",
+        "600/1000 = <b>60%</b>",
+        "In olio (ρ = 800): 75%."
+      ],
+      "prova": {
+        "domanda": "Un corpo con ρ = 500 in acqua (1000) ha immersa…",
+        "opzioni": [
+          "metà",
+          "un quarto",
+          "tutto",
+          "niente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "500/1000."
+      },
+      "perche": "In equilibrio la spinta bilancia il peso: ρ_f · g · V_imm = ρ_c · g · V → V_imm/V = ρ_c/ρ_f. L'iceberg ha ragione di essere pericoloso: il 92% è nascosto."
+    },
+    {
+      "testo": "<b>Perché galleggia una nave?</b> Una barra d'acciaio (ρ = 7800) affonda. Ma se la forgi a scafo vuoto, il volume totale (acciaio + aria interna) aumenta moltissimo e la <b>densità media</b> della nave diventa minore di quella dell'acqua. Galleggia finché il peso totale è uguale alla spinta: più carico si mette, più la nave si immerge (la linea di galleggiamento sale). Un sommergibile cambia la densità media riempiendo e svuotando i serbatoi di zavorra.",
+      "spiegazioni_alternative": [
+        "Densità media = massa totale / volume totale. Rendi lo scafo più \"gonfio\" e la densità media cala."
+      ],
+      "esempio_svolto": [
+        "Nave: massa totale 10 000 t = 10⁷ kg. Che volume d'acqua sposta (ρ = 1000)?",
+        "V = m/ρ = 10⁷/1000 = <b>10⁴ m³</b>"
+      ],
+      "prova": {
+        "domanda": "Una nave d'acciaio galleggia perché…",
+        "opzioni": [
+          "la sua densità media è minore di quella dell'acqua",
+          "l'acciaio è leggero",
+          "l'acqua è salata",
+          "la spinta dipende dal materiale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Peso totale = spinta."
+      },
+      "perche": "Quello che conta è la densità <b>media</b> di tutto l'oggetto, aria compresa. Per questo la stessa quantità di acciaio può affondare o galleggiare a seconda della forma."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Corpo di 5 L immerso in acqua (g=10). Spinta (N)",
+      "risposta_numerica": 50,
+      "tolleranza": 0.5,
+      "suggerimento": "1000·10·0,005.",
+      "spiegazione": "50 N."
+    },
+    {
+      "domanda": "Un oggetto ρ = 750 in acqua (1000): frazione immersa in %",
+      "risposta_numerica": 75,
+      "tolleranza": 0.5,
+      "suggerimento": "750/1000.",
+      "spiegazione": "75%."
+    },
+    {
+      "domanda": "Un corpo completamente immerso con ρ_c &gt; ρ_f…",
+      "opzioni": [
+        "affonda",
+        "sale",
+        "resta fermo",
+        "oscilla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "affonda",
+      "spiegazione": "S &lt; P."
+    },
+    {
+      "domanda": "La spinta di Archimede dipende dalla profondità?",
+      "opzioni": [
+        "no",
+        "sì, cresce",
+        "sì, diminuisce",
+        "solo per i gas"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "no",
+      "spiegazione": "Dipende dal volume spostato."
+    },
+    {
+      "domanda": "Un iceberg (ρ=920) in acqua di mare (1030): frazione immersa in %",
+      "risposta_numerica": 89,
+      "tolleranza": 1,
+      "suggerimento": "920/1030.",
+      "spiegazione": "≈ 89%."
+    }
+  ]
+}

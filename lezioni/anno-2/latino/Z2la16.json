@@ -1,0 +1,293 @@
+{
+  "id": "Z2la16",
+  "titolo": "Il superlativo, relativo e assoluto",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Il più alto», «altissimo»: in italiano due cose diverse. In latino la forma è una sola, altissimus, ma si traduce in due modi. Basta vedere se dopo c'è un «di tutti» o no.",
+    "goals": [
+      "Formare il superlativo in -issimus",
+      "Formare il superlativo degli aggettivi in -er e in -lis",
+      "Distinguere superlativo relativo e assoluto",
+      "Formare l'avverbio superlativo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>superlativo</b> si forma aggiungendo al tema <b>-issimus, -a, -um</b>: <b>altissimus</b> (altissimo, il più alto), <b>fortissimus</b>, <b>felicissimus</b>. Si declina come un aggettivo della prima classe (bonus). Due gruppi hanno regole proprie. <b>Aggettivi in -er</b>: si aggiunge <b>-rimus</b> al nominativo: pulcher → <b>pulcherrimus</b>; acer → acerrimus; miser → miserrimus; celer → celerrimus. <b>Sei aggettivi in -lis</b>: <b>facilis, difficilis, similis, dissimilis, humilis, gracilis</b> → <b>facillimus, difficillimus, simillimus, dissimillimus, humillimus, gracillimus</b>.",
+      "spiegazioni_alternative": [
+        "Regolare: -issimus. Aggettivi in -er: -errimus. Facilis, difficilis, similis, dissimilis, humilis, gracilis: -illimus.",
+        "Gli altri aggettivi in -lis sono regolari."
+      ],
+      "esempio_svolto": [
+        "Formare il superlativo di «miser»",
+        "Aggettivo in -er: si aggiunge -rimus al nominativo.",
+        "<b>Miser</b> + rimus = <b>miserrimus</b>.",
+        "«Infelicissimo, il più infelice»."
+      ],
+      "prova": {
+        "domanda": "Qual è il superlativo di «pulcher»?",
+        "opzioni": [
+          "pulcherissimus",
+          "pulcherrimus",
+          "pulchrimus",
+          "pulchrissimus"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli aggettivi in -er aggiungono -rimus al nominativo: pulcher + rimus."
+      },
+      "perche": "Tre modelli di superlativo: -issimus (regolare), -rimus (aggettivi in -er), -limus (sei aggettivi in -lis). Gli altri aggettivi in -lis (come nobilis) sono regolari: nobilissimus.",
+      "interattivo": true
+    },
+    {
+      "testo": "Ecco il quadro dei tre gradi. <b>Altus, altior, altissimus</b> (alto, più alto, altissimo). <b>Fortis, fortior, fortissimus</b>. <b>Felix, felicior, felicissimus</b>. <b>Pulcher, pulchrior, pulcherrimus</b>. <b>Facilis, facilior, facillimus</b>. Per costruire il superlativo parti sempre dal tema del genitivo: <b>felix, felicis</b> → felic-issimus. Per costruire il comparativo, lo stesso tema: felic-ior. Quindi: tema del genitivo + -ior, + -issimus. Le eccezioni sono quelle viste prima.",
+      "spiegazioni_alternative": [
+        "Tema del genitivo + -ior; + -issimus.",
+        "Aggettivi regolari: gradi paralleli."
+      ],
+      "esempio_svolto": [
+        "Dare i tre gradi di «felix, felicis»",
+        "Positivo: felix. Tema: felic-.",
+        "Comparativo: <b>felicior</b>.",
+        "Superlativo: <b>felicissimus</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è il comparativo di «facilis»?",
+        "opzioni": [
+          "facilissimus",
+          "facilior",
+          "facilius (maschile)",
+          "facillimus"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il comparativo è regolare: facilior. È il superlativo che è irregolare: facillimus."
+      },
+      "perche": "Una buona regola: impara l'aggettivo con i suoi tre gradi, come un'unica serie. Così non devi calcolarli ogni volta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il superlativo ha <b>due valori</b>. <b>Superlativo relativo</b>: «il più...». Si accompagna a un secondo termine di appartenenza: genitivo plurale (<b>omnium</b>, <b>puerorum</b>), oppure <b>ex</b> o <b>inter</b> + ablativo/accusativo. «Marcus <b>puerorum fortissimus</b> est» = «Marco è <b>il più forte dei ragazzi</b>». «Mons <b>altissimus omnium</b> est» = «Il monte è <b>il più alto di tutti</b>». <b>Superlativo assoluto</b>: «molto...», «...issimo», senza paragone. «Vir <b>sapientissimus</b>» = «un uomo <b>sapientissimo</b>» (molto saggio). Come distinguere? Guarda se c'è un gruppo di confronto. Se c'è, relativo; se non c'è, assoluto.",
+      "spiegazioni_alternative": [
+        "Superlativo + genitivo plurale (o ex/inter) = relativo; senza paragone = assoluto.",
+        "Concordanza col soggetto, non col genitivo."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Roma urbium pulcherrima est»",
+        "<b>Urbium</b>: genitivo plurale: secondo termine del superlativo relativo.",
+        "<b>Pulcherrima</b>: femminile come Roma.",
+        "«Roma è la più bella delle città»."
+      ],
+      "prova": {
+        "domanda": "«Canis fidelissimus est» (senza altri termini) significa:",
+        "opzioni": [
+          "Il cane è il più fedele di tutti",
+          "Il cane è più fedele",
+          "Il cane è piuttosto fedele",
+          "Il cane è fedelissimo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Senza gruppo di confronto, il superlativo ha valore assoluto."
+      },
+      "perche": "Il superlativo concorda con il soggetto, non con il genitivo: «Marcus fortissimus puerorum» (fortissimus è maschile singolare come Marcus).",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>avverbio superlativo</b> si forma dal superlativo dell'aggettivo cambiando -us in <b>-e</b>: altissimus → <b>altissime</b>; fortissimus → <b>fortissime</b>; celerrimus → <b>celerrime</b>; facillimus → <b>facillime</b>. Significa «moltissimo, il più...». Esempio: «Milites <b>fortissime</b> pugnaverunt» = «I soldati combatterono <b>molto valorosamente</b>». Non confondere: l'aggettivo concorda con un nome (<i>fortissimi milites</i>), l'avverbio determina il verbo (<i>fortissime pugnaverunt</i>). Per l'avverbio la parola chiave è «come?»: se rispondi alla domanda «in che modo?», è un avverbio.",
+      "spiegazioni_alternative": [
+        "Avverbio superlativo = superlativo in -e: altissime, fortissime, celerrime.",
+        "Avverbio: risponde a «come?»."
+      ],
+      "esempio_svolto": [
+        "Formare l'avverbio superlativo di «celer»",
+        "Superlativo: celerrimus.",
+        "Togli -us, aggiungi -e: <b>celerrime</b>.",
+        "«Molto velocemente»."
+      ],
+      "prova": {
+        "domanda": "Qual è l'avverbio di «facillimus»?",
+        "opzioni": [
+          "facilius",
+          "facillime",
+          "facile",
+          "facillimus"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il superlativo facillimus dà l'avverbio facillime."
+      },
+      "perche": "Se una parola in -e accompagna un verbo, probabilmente è un avverbio. Se concorda con un nome in genere e numero, è un aggettivo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Mons altissimus omnium est» significa:",
+      "opzioni": [
+        "Il monte è altissimo e solo",
+        "Tutti sono monti alti",
+        "Il monte è il più alto di tutti",
+        "Il monte è più alto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il monte è il più alto di tutti",
+      "spiegazione": "omnium è il secondo termine del superlativo relativo."
+    },
+    {
+      "domanda": "Qual è il superlativo di «celer»?",
+      "opzioni": [
+        "celerrimus",
+        "celerissimus",
+        "celerior",
+        "celerimus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "celerrimus",
+      "spiegazione": "Gli aggettivi in -er aggiungono -rimus."
+    },
+    {
+      "domanda": "Qual è il superlativo di «similis»?",
+      "opzioni": [
+        "similrimus",
+        "similissimus",
+        "similimus",
+        "simillimus"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "simillimus",
+      "spiegazione": "similis è tra i sei aggettivi in -lis: simillimus."
+    },
+    {
+      "domanda": "«Puella pulcherrima» (senza secondo termine) vale:",
+      "opzioni": [
+        "Una ragazza bella come un'altra",
+        "La più bella delle ragazze",
+        "Una ragazza bellissima",
+        "Una ragazza piuttosto bella"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Una ragazza bellissima",
+      "spiegazione": "Superlativo assoluto: nessun gruppo di confronto."
+    },
+    {
+      "domanda": "«Optimus» è il superlativo di:",
+      "opzioni": [
+        "malus",
+        "parvus",
+        "bonus",
+        "magnus"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "bonus",
+      "spiegazione": "bonus, melior, optimus."
+    },
+    {
+      "domanda": "Quanti di questi sono superlativi: fortissimus, altior, pulcherrimus, facillimus, felicior, celerrime?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Cerca -issimus, -rimus, -limus. Celerrime è un avverbio.",
+      "spiegazione": "fortissimus, pulcherrimus, facillimus (3). celerrime è un avverbio."
+    },
+    {
+      "domanda": "«Milites fortissime pugnaverunt». Che cos'è «fortissime»?",
+      "opzioni": [
+        "Avverbio superlativo",
+        "Aggettivo femminile",
+        "Aggettivo maschile plurale",
+        "Comparativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Avverbio superlativo",
+      "spiegazione": "fortissime è un avverbio: determina il verbo pugnaverunt."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-16-a",
+      "type": "completa",
+      "lez": "Z2la16",
+      "liv": "base",
+      "titolo": "Formare il superlativo",
+      "q": "Completa con il superlativo.",
+      "righe": [
+        "altus → {{t:altissimus}}",
+        "fortis → {{t:fortissimus}}",
+        "pulcher → {{t:pulcherrimus}}",
+        "facilis → {{t:facillimus}}",
+        "celer → {{t:celerrimus}}"
+      ]
+    },
+    {
+      "id": "esz2la-16-b",
+      "type": "completa",
+      "lez": "Z2la16",
+      "liv": "medio",
+      "titolo": "Relativo o assoluto?",
+      "q": "Indica il valore del superlativo e traduci.",
+      "righe": [
+        "<b>Marcus puerorum fortissimus est.</b> È un superlativo {{s:*relativo|assoluto}}.",
+        "Traduci: {{r:Marco è il più forte dei ragazzi|Marco è il più forte tra i ragazzi|Marco è il più valoroso dei ragazzi}}",
+        "<b>Vir sapientissimus venit.</b> È un superlativo {{s:relativo|*assoluto}}.",
+        "Traduci: {{r:Viene un uomo sapientissimo|Viene un uomo molto saggio|Un uomo sapientissimo viene|Un uomo molto saggio viene}}"
+      ]
+    },
+    {
+      "id": "esz2la-16-ap",
+      "type": "aperta",
+      "lez": "Z2la16",
+      "liv": "medio",
+      "titolo": "Superlativo relativo e assoluto",
+      "q": "Qual è la differenza tra superlativo relativo e superlativo assoluto? Fai un esempio per ciascuno.",
+      "parole": [
+        30,
+        100
+      ],
+      "modello": "Il superlativo relativo indica il grado più alto in un gruppo, per esempio «Marcus puerorum fortissimus est», cioè il più forte dei ragazzi, e di solito è seguito da un genitivo plurale. Il superlativo assoluto indica solo un grado molto alto, senza confronto, per esempio «vir sapientissimus», un uomo sapientissimo.",
+      "concetti": [
+        {
+          "k": "rel",
+          "nome": "Relativo: il più... di un gruppo",
+          "sin": [
+            "relativo",
+            "il più",
+            "di tutti",
+            "gruppo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ass",
+          "nome": "Assoluto: molto, senza confronto",
+          "sin": [
+            "assoluto",
+            "molto",
+            "senza confronto",
+            "senza paragone"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "gen",
+          "nome": "Genitivo plurale / secondo termine",
+          "sin": [
+            "genitivo",
+            "ex",
+            "inter",
+            "omnium",
+            "puerorum"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "ese",
+          "nome": "Esempi",
+          "sin": [
+            "fortissimus",
+            "sapientissimus",
+            "esempio",
+            "per esempio"
+          ],
+          "peso": 2
+        }
+      ],
+      "errori": []
+    }
+  ]
+}

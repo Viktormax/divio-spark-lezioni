@@ -1,0 +1,235 @@
+{
+  "id": "y1s6",
+  "titolo": "I Gracchi: terra, soldati e violenza politica",
+  "anno": 1,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Due fratelli, tribuni della plebe, provano a riformare Roma dall'interno. Muoiono tutti e due, uccisi da altri romani. Da quel momento in politica la violenza non è più un tabù.",
+    "goals": [
+      "Spiegare il problema agrario e militare del II secolo a.C.",
+      "Descrivere la legge agraria di Tiberio e le riforme di Gaio",
+      "Valutare le fonti, tutte di parte",
+      "Capire perché la morte dei Gracchi è un precedente pericoloso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel 133 a.C. il problema è questo: molti cittadini poveri non hanno terra, e senza terra non possono servire come soldati (l'esercito di Roma arruola chi possiede un campo). Una parte dell'<b>ager publicus</b> (le terre pubbliche conquistate) è occupata dai ricchi, ben oltre il limite di <b>500 iugeri</b> fissato nel 367 a.C. Un iugero misura circa 2500 metri quadrati: 500 iugeri sono circa <b>125 ettari</b>. Il tribuno della plebe <b>Tiberio Sempronio Gracco</b> propone una legge agraria: nessuno può tenere più di 500 iugeri (più 250 per ciascuno dei due figli, al massimo 1000). Il resto torna allo Stato ed è diviso in <b>lotti di 30 iugeri</b> ai cittadini poveri.",
+      "approfondimento": "Quanti ne beneficiarono? Non si sa con precisione. I censimenti dei cittadini maschi adulti passano da circa 318 000 (131-130 a.C.) a circa 395 000 (125-124): quasi 77 000 in più. Alcuni studiosi collegano l'aumento ai nuovi lotti, che permettevano a molti poveri di rientrare nel censo. Altri pensano a cause diverse (nuove iscrizioni, cambi nel modo di contare). Il dato è un indizio, non una prova.",
+      "spiegazioni_alternative": [
+        "Problema: contadini senza terra = meno soldati. Soluzione di Tiberio: limitare l'ager publicus occupato dai ricchi e redistribuirlo in lotti da 30 iugeri.",
+        "500 iugeri ≈ 125 ettari. 30 iugeri ≈ 7,5 ettari, il podere di una famiglia."
+      ],
+      "esempio_svolto": [
+        "Calcola i lotti",
+        "Un proprietario occupa 650 iugeri di terra pubblica, ha due figli.",
+        "Il suo limite è 500 + 250 + 250 = 1000 iugeri: la legge non lo tocca.",
+        "Se invece occupasse 1400 iugeri, ne dovrebbe restituire 400: 400 : 30 = 13 lotti, cioè 13 famiglie."
+      ],
+      "prova": {
+        "domanda": "Quanti iugeri di ager publicus può tenere al massimo un cittadino con due figli secondo Tiberio?",
+        "opzioni": [
+          "500, senza distinguere tra i figli",
+          "1000, cioè 500 più 250 per ciascun figlio",
+          "2000, cioè 500 per ogni familiare",
+          "750, cioè 500 più 250 in tutto"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "500 + 250 + 250 = 1000."
+      },
+      "perche": "Il problema è insieme <b>sociale</b> (terra ai poveri) e <b>militare</b> (soldati per l'esercito). Tiberio non propone un'idea nuova: chiede di far rispettare un limite già esistente. Il vero scandalo è che i ricchi lo avevano ignorato per due secoli.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un altro tribuno, <b>Marco Ottavio</b>, pone il <b>veto</b> e blocca la legge. Tiberio fa votare l'assemblea per la sua <b>destituzione</b>: Ottavio è rimosso, la legge è approvata. È una mossa senza precedenti: un tribuno è sacro e inviolabile, e rimuoverlo viola il principio che i tribuni si limitano a vicenda. Per pagare i lotti Tiberio propone anche di usare l'eredità di <b>Attalo III</b> di Pergamo. Il Senato si sente scavalcato. Quando Tiberio si ricandida come tribuno per l'anno dopo, una cosa mai fatta, un gruppo di senatori guidato da <b>Scipione Nasica</b> lo uccide a colpi di bastone con i suoi seguaci. Nella scheda sei tu Tiberio.",
+      "approfondimento": "Il suo primo atto illegale, secondo i suoi nemici, è stato destituire un collega. Il secondo, la ricandidatura. Ma anche gli oppositori usarono la violenza, senza processo: i senatori che uccisero Tiberio non furono puniti. È il primo omicidio politico di massa a Roma dopo la fine della monarchia. Il precedente è più grave del merito della legge agraria.",
+      "spiegazioni_alternative": [
+        "Tiberio: legge agraria 133. Ottavio pone il veto, Tiberio lo fa destituire. Si ricandida, viene ucciso.",
+        "Il problema politico: per far passare una riforma giusta ha rotto una regola che proteggeva tutti. Può una causa giusta giustificare mezzi illegali?"
+      ],
+      "esempio_svolto": [
+        "Guarda il conflitto da due lati",
+        "Per Tiberio: il Senato blocca da decenni la redistribuzione. Il veto di Ottavio è un abuso a favore dei ricchi.",
+        "Per i senatori: un tribuno non può essere rimosso. Se oggi si destituisce Ottavio, domani si potrà destituire chiunque.",
+        "Lo storico non decide chi aveva ragione: spiega perché ciascuno agisce come agisce."
+      ],
+      "prova": {
+        "domanda": "Perché la destituzione di Ottavio era controversa?",
+        "opzioni": [
+          "Era vietata dal re di Pergamo",
+          "Contrastava una legge scritta nelle XII Tavole",
+          "Violava il principio che i tribuni sono sacri e inviolabili",
+          "Dipendeva da una decisione dei consoli"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La rimozione di un tribuno da parte dell'assemblea non aveva precedenti."
+      },
+      "perche": "La questione non è solo se Tiberio avesse ragione sul merito, ma <b>con quali mezzi</b>. Per i suoi avversari la destituzione di Ottavio rompeva le regole che proteggevano tutti, anche loro; per i suoi sostenitori, il Senato impediva da decenni ogni riforma.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Gaio Gracco</b>, fratello minore, è tribuno nel <b>123</b> e nel <b>122 a.C.</b> Ha un programma più ampio. <b>Legge frumentaria</b>: grano venduto dallo Stato a prezzo più basso del mercato. <b>Legge agraria</b> rinnovata e nuove <b>colonie</b> (anche una a Cartagine). Una riforma dei <b>tribunali</b> che giudicano gli abusi dei governatori: i giurati sono presi dai <b>cavalieri</b> e non più dai senatori. Il governo delle tasse in Asia viene affidato a società di cavalieri. Gaio cerca così alleati nella classe dei cavalieri e nella plebe urbana. Quando propone di estendere la <b>cittadinanza</b> agli alleati latini, perde molto consenso: la plebe urbana non vuole dividere con altri privilegi come il grano.",
+      "approfondimento": "Nel 121 il console <b>Lucio Opimio</b> ottiene dal Senato un decreto che gli dà poteri straordinari (il <i>senatus consultum ultimum</i>): i consoli devono «provvedere che la Repubblica non subisca danno». Dopo uno scontro Gaio muore (si fa uccidere da uno schiavo per non cadere vivo). Secondo Plutarco furono uccisi circa tremila suoi seguaci. È la prima volta che si usa quello strumento, che permette di uccidere cittadini senza processo.",
+      "spiegazioni_alternative": [
+        "Gaio: grano, terre, colonie, tribunali ai cavalieri, cittadinanza ai Latini. Perde la plebe urbana sulla cittadinanza.",
+        "121 a.C.: senatus consultum ultimum = poteri eccezionali ai consoli. Gaio è ucciso con i suoi."
+      ],
+      "esempio_svolto": [
+        "Perché la proposta di cittadinanza fa perdere consenso a Gaio?",
+        "La plebe urbana gode di privilegi (voto, grano a prezzo basso).",
+        "Estendere la cittadinanza ai Latini significa dividere i privilegi con più persone.",
+        "Un avversario (Livio Druso) propone di più di Gaio e gli sottrae sostenitori: Gaio non è rieletto."
+      ],
+      "prova": {
+        "domanda": "Che cosa permetteva il senatus consultum ultimum?",
+        "opzioni": [
+          "Ai cavalieri di giudicare i senatori",
+          "Al Senato di eleggere un re per un anno",
+          "Ai tribuni di annullare le leggi del Senato",
+          "Ai consoli di usare poteri d'emergenza"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Era un'autorizzazione di emergenza, usata nel 121 a.C. contro Gaio."
+      },
+      "perche": "Gaio fa una cosa nuova: costruisce un'alleanza fra gruppi con interessi diversi (plebe, cavalieri, Italici) contro il Senato. Ma ogni gruppo vuole qualcosa che gli altri non vogliono concedere. Il Senato sfrutta queste divisioni facendo proposte ancora più generose.",
+      "interattivo": true
+    },
+    {
+      "testo": "Che cosa dicono le fonti sui Gracchi? Nessuna è neutrale. <b>Plutarco</b> (I-II secolo d.C.) scrive la loro biografia con simpatia e riporta il discorso in cui Tiberio dice che le belve hanno una tana ma i soldati d'Italia solo aria e luce. <b>Appiano</b> (II secolo d.C.) racconta le guerre civili partendo dai Gracchi, con attenzione al problema agrario. <b>Cicerone</b> (I secolo a.C.), uomo del Senato, giudica la morte di Tiberio un fatto che ha diviso Roma in due parti, e non lo difende. Nessuno era presente.",
+      "approfondimento": "Quasi tutte le fonti che abbiamo sui Gracchi sono scritte da autori favorevoli all'ordine costituito o da autori di età imperiale che ripensano la storia con il senno di poi. Noi non abbiamo i discorsi autentici dei Gracchi, ma solo frammenti. In Plutarco il discorso sulle belve e i soldati è attribuito a Tiberio: può essere vero nel contenuto, ma le parole esatte non sono certe.",
+      "spiegazioni_alternative": [
+        "Plutarco = simpatia per i Gracchi. Appiano = attenzione alla terra. Cicerone = punto di vista dei senatori.",
+        "Nessuna fonte è un testimone. Tutte scrivono decenni o secoli dopo."
+      ],
+      "esempio_svolto": [
+        "Come usare Cicerone",
+        "Chi è? Un senatore, difensore della costituzione romana.",
+        "Quando scrive? Circa 80 anni dopo i fatti.",
+        "Perché? Vuole mostrare quanto sia importante l'equilibrio fra i poteri. Quindi giudica i Gracchi per aver rotto l'equilibrio, non per le loro intenzioni."
+      ],
+      "prova": {
+        "domanda": "Perché Cicerone non è una fonte neutrale sui Gracchi?",
+        "opzioni": [
+          "Scrive da senatore e difende l'ordine",
+          "Scrive in greco e non conosce il latino",
+          "Era un sostenitore di Tiberio Gracco",
+          "Era presente alla sua uccisione nel 133"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il suo punto di vista è quello dei senatori conservatori."
+      },
+      "perche": "La stessa vicenda appare diversa secondo chi la racconta: per Plutarco una tragedia, per Cicerone una rottura dell'ordine. Nessuno dei due ha «torto»; ciascuno risponde a un'altra domanda. Il lavoro dello storico è mettere le versioni a confronto.",
+      "interattivo": true
+    },
+    {
+      "testo": "La morte dei Gracchi lascia due eredità. La prima è politica: si formano due modi di fare politica. I <b>populares</b> cercano il consenso nelle assemblee del popolo e nel tribunato, spesso contro il Senato. Gli <b>optimates</b> («i migliori») difendono l'autorità del Senato. Non sono partiti organizzati: sono due metodi, usati da politici diversi anche con obiettivi personali. La seconda è la <b>violenza</b>: dal 133 e dal 121 a.C. è un'arma politica. Chi la usa è senatore o tribuno, console o generale. Il problema agrario non è risolto e riemerge con i veterani di Mario e Cesare.",
+      "approfondimento": "La parola «violenza» va considerata con precisione. Prima dei Gracchi la politica romana aveva liti, processi, qualche esilio. Dopo il 133 e il 121 si apre una stagione in cui i capi usano soldati, folle armate e liste di nemici. Per capire perché Mario e Silla poterono marciare su Roma con le legioni (lezione successiva), bisogna partire da qui: i Gracchi non causarono da soli la crisi, ma mostrarono che le regole potevano essere infrante senza pagare un prezzo.",
+      "spiegazioni_alternative": [
+        "Populares = politici che cercano il consenso del popolo. Optimates = difensori del Senato. Sono metodi, non partiti.",
+        "Eredità dei Gracchi: due metodi politici contrapposti e la violenza come strumento."
+      ],
+      "esempio_svolto": [
+        "Classifica queste azioni",
+        "Proporre una legge agraria in assemblea: metodo dei populares.",
+        "Ottenere un decreto del Senato che dà poteri eccezionali ai consoli: metodo degli optimates.",
+        "Far uccidere un avversario senza processo: violazione delle regole, attribuita a entrambi i fronti nel corso della crisi."
+      ],
+      "prova": {
+        "domanda": "Che cosa sono i populares?",
+        "opzioni": [
+          "I soldati veterani che ricevono terre dai generali",
+          "Politici che cercano consenso nelle assemblee popolari",
+          "Il partito organizzato dei contadini e dei cavalieri",
+          "I magistrati che presiedono le assemblee del Senato"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È un metodo politico, non un partito vero e proprio."
+      },
+      "perche": "Questa distinzione è utile per leggere i prossimi cent'anni di storia romana, ma va usata con cautela. Molti populares (come Cesare) sono nobili, e molti optimates cercano ambizioni personali. Le etichette descrivono un metodo, non una classe sociale.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un proprietario ha 2 figli. Quanti iugeri di ager publicus gli lascia la legge di Tiberio (500 più 250 per ciascun figlio)?",
+      "risposta_numerica": 1000,
+      "tolleranza": 0,
+      "suggerimento": "Somma 500 e due volte 250.",
+      "spiegazione": "500 + 250 + 250 = 1000 iugeri."
+    },
+    {
+      "domanda": "Da una proprietà di 1200 iugeri recuperati si ricavano lotti da 30 iugeri. Quanti lotti si ottengono?",
+      "risposta_numerica": 40,
+      "tolleranza": 0,
+      "suggerimento": "Dividi 1200 per 30.",
+      "spiegazione": "1200 : 30 = 40 lotti, cioè 40 famiglie."
+    },
+    {
+      "domanda": "Perché la legge agraria era anche un problema militare per Roma?",
+      "opzioni": [
+        "I ricchi non volevano pagare i soldati con le terre pubbliche",
+        "I contadini erano obbligati a servire senza essere pagati",
+        "Le legioni arruolavano chi aveva un campo, e i poveri ne erano esclusi",
+        "Le legioni erano composte solo da cavalieri e senatori"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Le legioni arruolavano chi aveva un campo, e i poveri ne erano esclusi",
+      "spiegazione": "L'esercito si reclutava tra i proprietari; senza terra, meno cittadini-soldati."
+    },
+    {
+      "domanda": "Quale scelta di Tiberio fu considerata la più grave violazione delle regole?",
+      "opzioni": [
+        "La richiesta di fondi dall'eredità di Attalo",
+        "La proposta di una legge agraria",
+        "Il discorso sul destino dei soldati d'Italia",
+        "La destituzione del tribuno Ottavio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La destituzione del tribuno Ottavio",
+      "spiegazione": "Un tribuno non poteva essere rimosso: era sacro e inviolabile."
+    },
+    {
+      "domanda": "Perché Gaio Gracco perse consenso proponendo la cittadinanza ai Latini?",
+      "opzioni": [
+        "La plebe urbana non voleva dividere i propri privilegi con altri",
+        "I senatori erano già d'accordo e non servivano più i voti",
+        "I cavalieri chiesero di sciogliere le loro società",
+        "I Latini rifiutarono la proposta tramite un'ambasceria"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La plebe urbana non voleva dividere i propri privilegi con altri",
+      "spiegazione": "Voto e grano a prezzo ridotto erano vantaggi per i cittadini romani."
+    },
+    {
+      "domanda": "Tiberio morì nel 133 a.C., Gaio nel 121. Quanti anni dopo il fratello morì Gaio?",
+      "risposta_numerica": 12,
+      "tolleranza": 0,
+      "suggerimento": "Sottrai 121 da 133.",
+      "spiegazione": "133 - 121 = 12 anni."
+    },
+    {
+      "domanda": "Perché Cicerone non è una fonte neutrale sui Gracchi?",
+      "opzioni": [
+        "Scrive molti secoli dopo, e per questo non sa nulla dei fatti",
+        "Scrive da senatore e valuta soprattutto la rottura dell'ordine costituito",
+        "Era un sostenitore dichiarato dei tribuni della plebe",
+        "Non ha mai trattato la politica di Roma nei suoi scritti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Scrive da senatore e valuta soprattutto la rottura dell'ordine costituito",
+      "spiegazione": "Il suo punto di vista è quello dei senatori."
+    },
+    {
+      "domanda": "Quale eredità lasciò la morte dei Gracchi, oltre al problema agrario non risolto?",
+      "opzioni": [
+        "La nascita di un esercito di soli volontari pagati dallo Stato",
+        "La fine dei tribuni della plebe e la nascita di un partito unico",
+        "La violenza come strumento politico e due metodi opposti, populares e optimates",
+        "L'estensione della cittadinanza a tutti gli abitanti dell'Italia"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La violenza come strumento politico e due metodi opposti, populares e optimates",
+      "spiegazione": "Dopo il 133 e il 121 la violenza entra nella politica romana."
+    }
+  ]
+}

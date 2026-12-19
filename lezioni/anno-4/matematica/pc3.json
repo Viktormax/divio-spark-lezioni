@@ -1,0 +1,131 @@
+{
+  "id": "pc3",
+  "titolo": "Prove ripetute e valore atteso",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Lanci un dado dieci volte: quante volte ti aspetti un 6? Quante volte uscirà davvero? Le prove ripetute danno la formula per calcolare esattamente la probabilità di ogni numero di successi.",
+    "goals": [
+      "Usare la formula delle prove ripetute (binomiale)",
+      "Calcolare un valore atteso",
+      "Capire la legge dei grandi numeri"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se ripeti <b>n prove indipendenti</b> in cui il successo ha probabilità <b>p</b>, la probabilità di <b>k successi</b> è <b>C(n; k) · pᵏ · (1 − p)ⁿ⁻ᵏ</b>. Il coefficiente conta in quanti ordini possono capitare i k successi.",
+      "spiegazioni_alternative": [
+        "Per k successi su n prove: ogni sequenza specifica ha probabilità pᵏ qⁿ⁻ᵏ (q = 1 − p). Le sequenze possibili sono C(n, k). Moltiplichi: il numero di sequenze per la probabilità di ciascuna."
+      ],
+      "esempio_svolto": [
+        "3 lanci di moneta: probabilità di esattamente 2 teste",
+        "C(3; 2) = 3 ordini: TTC, TCT, CTT.",
+        "Ognuno vale (1/2)³ = 1/8.",
+        "<b>p = 3/8</b>."
+      ],
+      "prova": {
+        "domanda": "4 lanci di moneta: probabilità di esattamente 1 testa?",
+        "opzioni": [
+          "1/4",
+          "1/2",
+          "1/16",
+          "3/8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "C(4; 1) · (1/2)⁴ = 4/16."
+      },
+      "perche": "Una sequenza precisa con k successi e n−k insuccessi ha probabilità pᵏ qⁿ⁻ᵏ per indipendenza. Le sequenze diverse con k successi sono C(n; k), tutte con la stessa probabilità: le sommi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Esempio con un dado: <b>due 6 in quattro lanci</b>. Qui p = 1/6 e q = 5/6.",
+      "spiegazioni_alternative": [
+        "Due 6 in quattro lanci: scegli quali due lanci danno 6 (C(4;2) = 6 modi), probabilità di ciascun modo (1/6)²(5/6)². Totale: 6 · (1/36) · (25/36) = 150/1296 ≈ 0,116."
+      ],
+      "esempio_svolto": [
+        "n = 4, k = 2, p = 1/6",
+        "C(4; 2) = 6.",
+        "Probabilità di una sequenza: (1/6)² · (5/6)² = 25/1296.",
+        "<b>p = 6 · 25/1296 = 150/1296 ≈ 0,116</b>."
+      ],
+      "prova": {
+        "domanda": "Probabilità di nessun 6 in quattro lanci?",
+        "opzioni": [
+          "(5/6)⁴",
+          "(1/6)⁴",
+          "4/6",
+          "1 − (1/6)⁴"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "k = 0: C(4; 0) · (5/6)⁴ = (5/6)⁴ ≈ 0,48."
+      },
+      "perche": "Stessa formula: scegli quali due lanci sono 6 e moltiplichi le probabilità."
+    },
+    {
+      "testo": "Il <b>valore atteso</b> è la media che ti aspetti sul lungo periodo: <b>E = Σ x · p(x)</b>. Per un dado è 3,5. Per n prove con probabilità p di successo, il numero atteso di successi è <b>n · p</b>. La <b>legge dei grandi numeri</b> dice che la frequenza si avvicina alla probabilità se ripeti molto. Lancia 100 volte.",
+      "spiegazioni_alternative": [
+        "Il valore atteso è la media pesata dei risultati possibili. Per un dado: (1+2+3+4+5+6)/6 = 3,5. Con n prove e probabilità p ti aspetti n·p successi: 60 lanci di un dado ti fanno aspettare 10 sei. Sul lungo periodo la frequenza si avvicina alla probabilità."
+      ],
+      "esempio_svolto": [
+        "Valore atteso di un dado",
+        "E = 1 · 1/6 + 2 · 1/6 + … + 6 · 1/6.",
+        "E = (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6 = <b>3,5</b>."
+      ],
+      "prova": {
+        "domanda": "10 prove con p = 0,3. Quanti successi ti aspetti in media?",
+        "opzioni": [
+          "3",
+          "0,3",
+          "7",
+          "10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n · p = 10 · 0,3."
+      },
+      "perche": "Con poche prove la frequenza oscilla molto. Con tante prove le oscillazioni si compensano e la frequenza si stabilizza vicino alla probabilità.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "3 lanci di moneta: probabilità di 3 teste.",
+      "risposta_numerica": 0.125,
+      "tolleranza": 0.005,
+      "suggerimento": "(1/2)³.",
+      "spiegazione": "1/8 = 0,125."
+    },
+    {
+      "domanda": "Valore atteso del lancio di una moneta se testa vale 1 e croce 0.",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "1 · ½ + 0 · ½.",
+      "spiegazione": "0,5."
+    },
+    {
+      "domanda": "C(5; 2) = ?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "5 · 4 / 2.",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "100 lanci di un dado: quanti 6 ti aspetti in media? (arrotonda)",
+      "risposta_numerica": 16.7,
+      "tolleranza": 0.3,
+      "suggerimento": "100 · 1/6.",
+      "spiegazione": "≈ 16,7."
+    },
+    {
+      "domanda": "La frequenza di un evento, con molte prove, tende a…",
+      "opzioni": [
+        "la probabilità dell'evento",
+        "zero, qualunque sia l'evento",
+        "uno, qualunque sia l'evento",
+        "0,5 in ogni caso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la probabilità dell'evento",
+      "spiegazione": "Legge dei grandi numeri."
+    }
+  ]
+}

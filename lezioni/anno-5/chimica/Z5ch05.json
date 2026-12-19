@@ -1,0 +1,438 @@
+{
+  "id": "Z5ch05",
+  "titolo": "Alogenoderivati, alcoli, fenoli ed eteri",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il gel igienizzante, il vino e l'etilometro parlano tutti di «alcol». In chimica però «alcol» è un'intera famiglia di molecole. E basta cambiare il modo in cui è legato un solo atomo di ossigeno per passare da un liquido (etanolo) a un gas (etere dimetilico). Che cosa decide il comportamento di una molecola organica?",
+    "goals": [
+      "Riconoscere i principali gruppi funzionali e il loro suffisso",
+      "Nominare gli alcoli e classificarli (primari, secondari, terziari)",
+      "Spiegare il punto di ebollizione con il legame a idrogeno",
+      "Scrivere l'ossidazione degli alcoli e calcolare la massa di etanolo in una bevanda"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>gruppo funzionale</b> è l'atomo o gruppo di atomi che decide come reagisce una molecola. La catena di carbonio è lo scheletro, il gruppo funzionale è il «carattere».<br><b>–OH</b> alcol (-olo) · <b>–O–</b> etere (-ossi) · <b>–Cl, –Br</b> alogenuro (cloro-, bromo-) · <b>C=O</b> aldeide (-ale) e chetone (-one) · <b>–COOH</b> acido carbossilico (-oico) · <b>–COO–</b> estere (-oato) · <b>–CONH₂</b> ammide · <b>–NH₂</b> ammina.<br>Molecole con lo stesso gruppo hanno proprietà simili: è per questo che si studiano per famiglie.",
+      "esempio_svolto": [
+        "Individua i gruppi funzionali in CH₃–CH₂–OH e in CH₃–CO–CH₃.",
+        "Il primo contiene –OH legato a un carbonio: è un <b>alcol</b> (etanolo).",
+        "Il secondo contiene un C=O in mezzo alla catena: è un <b>chetone</b> (propanone, l'acetone).",
+        "Il primo si nomina -olo, il secondo -one: il suffisso rivela la famiglia."
+      ],
+      "prova": {
+        "domanda": "Quale gruppo funzionale è presente in CH₃–CH₂–COOH?",
+        "opzioni": [
+          "Alcol primario",
+          "Acido carbossilico",
+          "Estere di un acido",
+          "Ammina primaria"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il gruppo –COOH (carbonile + ossidrile sullo stesso C) caratterizza gli acidi carbossilici."
+      },
+      "perche": "Sapere riconoscere il gruppo funzionale permette di prevedere la reattività anche di molecole mai viste."
+    },
+    {
+      "testo": "<b>Alcoli</b> R–OH. Nome: catena base con desinenza <b>-olo</b> e numero che dà la posizione di –OH: metanolo, etanolo, <b>1-propanolo</b>, <b>2-propanolo</b>. Con più –OH: <b>glicerolo</b> (1,2,3-propantriolo) ed <b>etilenglicole</b>.<br>In base al carbonio che porta –OH: <b>primario</b> (legato a 1 altro C), <b>secondario</b> (2), <b>terziario</b> (3).<br>Il gruppo –OH forma <b>legami a idrogeno</b>: gli alcoli bollono molto più in alto degli idrocarburi di massa simile e i primi si sciolgono in acqua.",
+      "spiegazioni_alternative": [
+        "Gli alcoli sono «appiccicosi» come l'acqua: le molecole si tengono per mano con gli O–H. Gli eteri no."
+      ],
+      "esempio_svolto": [
+        "L'etanolo (46 g/mol) bolle a 78 °C. L'etere dimetilico CH₃–O–CH₃ (stessa formula, 46 g/mol) a −25 °C. Perché?",
+        "Nell'etanolo l'H dell'–OH si lega all'O di un'altra molecola: legame a idrogeno.",
+        "Nell'etere non c'è H legato a O: nessun legame a idrogeno tra le molecole.",
+        "Per separare le molecole di etanolo serve più energia: il liquido bolle molto più in alto.",
+        "Differenza: circa 100 °C, a parità di massa e formula."
+      ],
+      "prova": {
+        "domanda": "Come si classifica il 2-propanolo CH₃–CH(OH)–CH₃?",
+        "opzioni": [
+          "Alcol primario",
+          "Alcol terziario",
+          "Etere",
+          "Alcol secondario"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il C che porta –OH è legato ad altri due C: secondario."
+      },
+      "perche": "A parità di massa molare conta il tipo di forze intermolecolari: il legame a idrogeno è molto più forte delle semplici forze di London."
+    },
+    {
+      "testo": "<b>Ossidazione degli alcoli</b> (per esempio con dicromato K₂Cr₂O₇ in acido, che passa da arancio a verde).<br>• <b>Primario</b> → aldeide → acido carbossilico. CH₃CH₂OH → CH₃CHO → CH₃COOH (da etanolo ad aceto).<br>• <b>Secondario</b> → chetone. CH₃CH(OH)CH₃ → CH₃COCH₃.<br>• <b>Terziario</b>: nessuna ossidazione (nessun H sul carbonio con –OH).<br>Il vino che diventa aceto è la stessa trasformazione, fatta da batteri con l'ossigeno dell'aria. Con acido solforico caldo un alcol perde acqua (<b>disidratazione</b>) e forma un alchene.",
+      "esempio_svolto": [
+        "Qual è il prodotto dell'ossidazione del 2-butanolo?",
+        "2-butanolo: CH₃–CH(OH)–CH₂–CH₃, alcol secondario.",
+        "Il C–OH perde un H e l'H dell'ossidrile.",
+        "Si forma un C=O in mezzo alla catena: un chetone.",
+        "Prodotto: <b>butanone</b> CH₃–CO–CH₂–CH₃."
+      ],
+      "prova": {
+        "domanda": "Quale alcol non si ossida con il dicromato?",
+        "opzioni": [
+          "2-metil-2-propanolo",
+          "Etanolo (alcol primario)",
+          "1-propanolo (primario)",
+          "2-propanolo (secondario)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È un alcol terziario: il C–OH non ha atomi di H da perdere."
+      },
+      "perche": "L'ossidazione toglie idrogeno dal carbonio che porta –OH. Un alcol terziario non ne ha: per questo resiste."
+    },
+    {
+      "testo": "<b>Eteri</b> R–O–R′: due gruppi alchilici legati a un ossigeno. Nome: ossi- + alcano (metossietano) oppure nomi d'uso (dietiletere). Poco polari, volatili e infiammabili; il dietiletere (bolle a 35 °C) fu usato come anestetico dal 1846.<br><b>Alogenoderivati</b> R–X: clorometano, triclorometano (cloroformio). I CFC, clorofluorocarburi, distruggono l'ozono stratosferico: il Protocollo di Montréal (1987) ne ha vietato la produzione.<br><b>Fenoli</b>: –OH legato all'anello aromatico. Sono più acidi degli alcoli (pKa circa 10 contro circa 16 per l'etanolo) e sono antisettici.",
+      "esempio_svolto": [
+        "Dai un nome a CH₃–O–CH₂–CH₃.",
+        "Ossigeno tra un metile e un etile.",
+        "Il gruppo più corto è «metossi», la catena più lunga è etano.",
+        "Nome: <b>metossietano</b> (formula C₃H₈O).",
+        "È isomero di 1-propanolo e 2-propanolo (stessa formula, gruppo funzionale diverso)."
+      ],
+      "prova": {
+        "domanda": "Quale famiglia contiene il triclorometano?",
+        "opzioni": [
+          "Eteri (R–O–R)",
+          "Fenoli (Ar–OH)",
+          "Alogenoderivati",
+          "Alcoli (R–OH)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È CHCl₃: un alogenuro alchilico."
+      },
+      "perche": "Alcoli ed eteri con lo stesso numero di atomi sono isomeri di gruppo funzionale: l'ossigeno è nello stesso numero, ma legato in modo diverso."
+    },
+    {
+      "testo": "<b>Grado alcolico.</b> È la percentuale in <b>volume</b> di etanolo. Un vino a 12% vol contiene 12 mL di etanolo ogni 100 mL. L'etanolo ha densità 0,789 g/mL e massa molare 46 g/mol. In Italia una «unità alcolica» corrisponde a circa 12 g di etanolo.",
+      "esempio_svolto": [
+        "Quanto etanolo c'è in una bottiglia da 750 mL di vino a 12% vol?",
+        "Volume di etanolo: 750 · 0,12 = <b>90 mL</b>.",
+        "Massa: 90 mL · 0,789 g/mL = <b>71 g</b>.",
+        "Moli: 71 / 46 = <b>1,5 mol</b>.",
+        "Unità alcoliche: 71 / 12 ≈ <b>5,9</b>."
+      ],
+      "prova": {
+        "domanda": "Quanti mL di etanolo ci sono in 500 mL di birra al 5% vol?",
+        "opzioni": [
+          "5 mL",
+          "50 mL",
+          "250 mL",
+          "25 mL"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "500 · 0,05 = 25 mL."
+      },
+      "perche": "Il grado alcolico dice il volume, non la massa. Per passare alla massa serve la densità."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale suffisso indica un alcol?",
+      "opzioni": [
+        "-ale",
+        "-one",
+        "-olo",
+        "-oico"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "-olo",
+      "spiegazione": "-olo: alcoli. -ale: aldeidi. -one: chetoni. -oico: acidi carbossilici."
+    },
+    {
+      "domanda": "Calcola la massa molare dell'etanolo C₂H₆O (C 12, H 1, O 16), in g/mol.",
+      "risposta_numerica": 46,
+      "tolleranza": 0.1,
+      "suggerimento": "2·12 + 6 + 16.",
+      "spiegazione": "24 + 6 + 16 = 46 g/mol."
+    },
+    {
+      "domanda": "Quanti mL di etanolo ci sono in 250 mL di un liquore al 40% vol?",
+      "risposta_numerica": 100,
+      "tolleranza": 0.5,
+      "suggerimento": "250 · 0,40.",
+      "spiegazione": "250 · 0,40 = 100 mL."
+    },
+    {
+      "domanda": "Quale sostanza ha la temperatura di ebollizione più alta?",
+      "opzioni": [
+        "Etere dimetilico",
+        "Etanolo",
+        "Etano",
+        "Propano"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Etanolo",
+      "spiegazione": "Solo l'etanolo forma legami a idrogeno tra le molecole."
+    },
+    {
+      "domanda": "Quale prodotto si forma ossidando il 2-propanolo?",
+      "opzioni": [
+        "Propanone",
+        "Propanale",
+        "Acido propanoico",
+        "Nessun prodotto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Propanone",
+      "spiegazione": "Alcol secondario → chetone: CH₃–CO–CH₃."
+    },
+    {
+      "domanda": "Quanti isomeri alcolici ha la formula C₃H₈O?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Posizione di –OH su una catena di 3 C.",
+      "spiegazione": "1-propanolo e 2-propanolo. Il terzo isomero C₃H₈O è un etere."
+    },
+    {
+      "domanda": "Perché un alcol terziario non si ossida?",
+      "opzioni": [
+        "Il carbonio con –OH non ha H da perdere",
+        "Non contiene alcun atomo di ossigeno",
+        "Non è solubile in acqua per nulla",
+        "Ha un doppio legame carbonio-carbonio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il carbonio con –OH non ha H da perdere",
+      "spiegazione": "L'ossidazione richiede un H sul carbonio che porta –OH."
+    },
+    {
+      "domanda": "Quale classe di composti ha contribuito al buco dell'ozono ed è stata regolata dal Protocollo di Montréal?",
+      "opzioni": [
+        "Alcoli",
+        "Eteri",
+        "CFC",
+        "Alcani lineari"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "CFC",
+      "spiegazione": "I clorofluorocarburi liberano cloro nella stratosfera e distruggono l'ozono."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-05-b",
+      "type": "completa",
+      "lez": "Z5ch05",
+      "liv": "base",
+      "titolo": "Gruppi e suffissi",
+      "min": 5,
+      "q": "Completa abbinando famiglia e gruppo.",
+      "righe": [
+        "Gli alcoli hanno il gruppo {{s:*–OH|–COOH|–NH₂}} e il suffisso {{s:*-olo|-ale|-one}}.",
+        "Gli acidi carbossilici hanno il gruppo {{s:–OH|*–COOH|–CHO}} e il suffisso {{s:-olo|-one|*-oico}}.",
+        "CH₃–CH₂–CH₂–OH è il {{t:1-propanolo|propanolo|propan-1-olo}}.",
+        "CH₃–O–CH₃ è un {{s:alcol|*etere|estere}}."
+      ]
+    },
+    {
+      "id": "esz5ch-05-m",
+      "type": "problema",
+      "lez": "Z5ch05",
+      "liv": "medio",
+      "titolo": "Grado alcolico di un liquore",
+      "min": 7,
+      "q": "Una bottiglia da 700 mL di liquore ha 40% vol di etanolo.",
+      "dati": [
+        "Densità etanolo 0,789 g/mL",
+        "Massa molare etanolo 46 g/mol",
+        "1 unità alcolica ≈ 12 g di etanolo"
+      ],
+      "parti": [
+        {
+          "q": "Quanti mL di etanolo ci sono?",
+          "sol": {
+            "v": 280,
+            "u": "mL"
+          },
+          "hint": [
+            "700 · 0,40."
+          ],
+          "errs": [
+            {
+              "v": 40,
+              "msg": "40 è la percentuale. Il volume è il 40% di 700 mL."
+            }
+          ],
+          "svolto": [
+            "700 · 0,40 = 280 mL."
+          ]
+        },
+        {
+          "q": "Quanti grammi di etanolo?",
+          "sol": {
+            "v": 221,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Volume · densità."
+          ],
+          "svolto": [
+            "280 · 0,789 = 220,9 ≈ 221 g."
+          ]
+        },
+        {
+          "q": "Quante unità alcoliche (12 g ciascuna) contiene la bottiglia?",
+          "sol": {
+            "v": 18.4,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "221 / 12."
+          ],
+          "svolto": [
+            "221 / 12 ≈ 18,4."
+          ]
+        },
+        {
+          "q": "Quante moli di etanolo?",
+          "sol": {
+            "v": 4.8,
+            "u": "mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "221 / 46."
+          ],
+          "svolto": [
+            "221 / 46 = 4,80 mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-05-v",
+      "type": "problema",
+      "lez": "Z5ch05",
+      "liv": "verifica",
+      "titolo": "Ossidazione degli alcoli",
+      "min": 6,
+      "q": "Prevedi il prodotto di ossidazione con dicromato in ambiente acido.",
+      "parti": [
+        {
+          "q": "Che cosa si ottiene dal 2-propanolo?",
+          "kind": "scelta",
+          "o": [
+            "Propanone",
+            "Propanale",
+            "Acido propanoico",
+            "Nessun prodotto"
+          ],
+          "a": 0,
+          "hint": [
+            "Alcol secondario."
+          ]
+        },
+        {
+          "q": "Che cosa si ottiene da 1-propanolo con ossidazione completa?",
+          "kind": "scelta",
+          "o": [
+            "Propanone",
+            "2-propanolo",
+            "Acido propanoico",
+            "Nessun prodotto"
+          ],
+          "a": 2,
+          "hint": [
+            "Alcol primario: aldeide, poi acido."
+          ]
+        },
+        {
+          "q": "Che cosa si ottiene dal 2-metil-2-propanolo?",
+          "kind": "scelta",
+          "o": [
+            "Butanone (chetone)",
+            "Acido butanoico",
+            "Nessuna ossidazione",
+            "Butanale (aldeide)"
+          ],
+          "a": 2,
+          "hint": [
+            "Alcol terziario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-05-o",
+      "type": "ordina",
+      "lez": "Z5ch05",
+      "liv": "base",
+      "titolo": "Punti di ebollizione a parità di massa",
+      "q": "Ordina dal punto di ebollizione più basso al più alto (tutti con massa molare 44-46 g/mol).",
+      "items": [
+        "Propano (−42 °C)",
+        "Etere dimetilico (−25 °C)",
+        "Etanolo (78 °C)",
+        "Acido formico (101 °C)"
+      ],
+      "nota": "Cresce il numero e la forza dei legami a idrogeno: assenti nel propano e nell'etere, presenti nell'etanolo, doppi nei dimeri dell'acido.",
+      "min": 3
+    },
+    {
+      "id": "esz5ch-05-ap",
+      "type": "aperta",
+      "lez": "Z5ch05",
+      "liv": "medio",
+      "titolo": "Etanolo ed etere dimetilico",
+      "q": "L'etanolo e l'etere dimetilico hanno la stessa formula C₂H₆O ma temperature di ebollizione molto diverse. Spiega perché.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che tipo di forza c'è tra le molecole di etanolo?",
+        "Perché l'etere non può formarla?"
+      ],
+      "modello": "L'etanolo ha un gruppo –OH: l'idrogeno legato all'ossigeno forma legami a idrogeno con l'ossigeno di un'altra molecola. Servono più energia e una temperatura più alta per separare le molecole, e per questo l'etanolo bolle a circa 78 °C. L'etere dimetilico non ha idrogeno legato all'ossigeno e fra le molecole ci sono solo forze deboli: bolle a circa −25 °C ed è un gas. Le due sostanze sono isomeri di gruppo funzionale.",
+      "concetti": [
+        {
+          "k": "ih",
+          "nome": "Legame a idrogeno",
+          "sin": [
+            "legame a idrogeno",
+            "legami a idrogeno",
+            "ponte a idrogeno",
+            "legami idrogeno"
+          ],
+          "peso": 4,
+          "les": true
+        },
+        {
+          "k": "oh",
+          "nome": "Gruppo –OH nell'etanolo",
+          "sin": [
+            "–OH",
+            "-OH",
+            "ossidrile",
+            "idrogeno legato all",
+            "alcol"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "eth",
+          "nome": "L'etere non forma legami a idrogeno",
+          "sin": [
+            "etere",
+            "non ha idrogeno",
+            "forze deboli",
+            "forze di london"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ebo",
+          "nome": "Temperatura di ebollizione",
+          "sin": [
+            "ebollizione",
+            "bolle",
+            "gas"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

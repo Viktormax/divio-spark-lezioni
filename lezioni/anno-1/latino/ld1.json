@@ -1,0 +1,178 @@
+{
+  "id": "ld1",
+  "titolo": "Prima declinazione",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Rosa, penna, acqua: molti nomi latini in -a diventano parole italiane con pochi cambiamenti. Impari qui le prime sei desinenze, quelle che si ripetono nelle altre declinazioni.",
+    "goals": [
+      "Declinare i nomi della 1ª declinazione",
+      "Riconoscere i casi dalle desinenze",
+      "Tradurre i nomi singolari e plurali",
+      "Conoscere i maschili in -a (agricola, nauta, poeta)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>1ª declinazione</b> comprende i nomi con genitivo singolare in <b>-ae</b>: <b>rosa, rosae</b> (f.). Tema <b>ros-</b>, desinenze: <b>sing.</b> -a (nom.), -ae (gen.), -ae (dat.), -am (acc.), -a (voc.), -ā (abl.); <b>plur.</b> -ae, -arum, -is, -as, -ae, -is. Esempio: rosa, rosae, rosae, rosam, rosa, rosā; rosae, rosarum, rosis, rosas, rosae, rosis. Sono quasi tutti femminili.",
+      "spiegazioni_alternative": [
+        "Le forme uguali in -ae sono ambigue: genitivo sing., dativo sing., nominativo plur. Solo il contesto dice quale.",
+        "-is è sia dativo sia ablativo plurale."
+      ],
+      "esempio_svolto": [
+        "<b>Puella rosam amat</b>: la ragazza ama la rosa.",
+        "<b>Puellae rosas amant</b>: le ragazze amano le rose.",
+        "<b>Villa puellarum</b>: la villa delle ragazze."
+      ],
+      "prova": {
+        "domanda": "\"Rosarum\" è…",
+        "opzioni": [
+          "genitivo plurale",
+          "accusativo singolare",
+          "dativo plurale",
+          "nominativo plurale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-arum = gen. plur."
+      },
+      "perche": "Non servono 12 forme da memorizzare a caso: nominativo e genitivo in -ae ti dicono subito la declinazione, e le desinenze si ripetono (-am, -as: accusativo; -ae, -arum, -is: gruppo del plurale)."
+    },
+    {
+      "testo": "<b>Maschili della 1ª declinazione</b>: <b>agricola</b> (contadino), <b>nauta</b> (marinaio), <b>poeta</b>, <b>incola</b> (abitante), <b>pirata</b>. Hanno le stesse desinenze di rosa ma sono maschili: gli aggettivi che li accompagnano vanno al maschile (<b>agricola bonus</b>: un buon contadino). Alcuni nomi femminili hanno plurale con significato particolare: <b>aqua</b> (acqua), <b>copia</b> (abbondanza) / <b>copiae</b> (truppe), <b>littera</b> (lettera) / <b>litterae</b> (lettera = epistola).",
+      "spiegazioni_alternative": [
+        "Quando traduci, controlla il genere nel dizionario: ti serve per gli aggettivi che si accordano."
+      ],
+      "esempio_svolto": [
+        "<b>Nautae</b> insulam amant: i marinai amano l'isola. Nautae = nom. pl. (verbo plurale).",
+        "<b>Poeta rosam laudat</b>: il poeta loda la rosa."
+      ],
+      "prova": {
+        "domanda": "\"Agricola\" è…",
+        "opzioni": [
+          "maschile di 1ª declinazione",
+          "femminile",
+          "neutro",
+          "di 2ª declinazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "m. in -a."
+      },
+      "perche": "Nella declinazione conta la forma, non il genere naturale: il contadino è maschio, ma agricola finisce in -a e segue la 1ª declinazione. Il genere grammaticale va imparato dal dizionario (m. o f.)."
+    },
+    {
+      "testo": "<b>Esercitarsi a riconoscere</b>. Una forma può avere più analisi: <b>rosae</b> = gen. sing. / dat. sing. / nom. plur.; <b>rosa</b> = nom. sing. / voc. sing. / abl. sing. (con ā lunga). Per scegliere: (1) guarda il verbo (singolare/plurale); (2) guarda le preposizioni; (3) guarda il significato. Vocabolario utile 1ª decl.: <b>terra, silva, via, vita, patria, fama, insula, aqua, causa, porta, puella, filia, ancilla, fortuna, victoria, gloria</b>.",
+      "spiegazioni_alternative": [
+        "In un elenco di forme in -ae chiediti: \"chi fa che cosa?\" e prova prima il nominativo plurale."
+      ],
+      "esempio_svolto": [
+        "<b>Puellae rosas dant</b>: puellae è soggetto (verbo plurale \"dant\") → nom. plur.: le ragazze danno rose.",
+        "<b>Domus puellae</b> (domus è 4ª, ma qui non importa): puellae = gen. sing.: la casa della ragazza."
+      ],
+      "prova": {
+        "domanda": "In \"Puellae rosam dat\", puellae è…",
+        "opzioni": [
+          "dativo singolare",
+          "nominativo plurale",
+          "accusativo",
+          "ablativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "dat = verbo singolare, c'è già un oggetto."
+      },
+      "perche": "La stessa desinenza in più casi è la difficoltà più frequente: serve l'abitudine di considerare tutte le possibilità e poi di scegliere quella coerente col resto della frase."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Accusativo plurale di \"terra\":",
+      "opzioni": [
+        "terras",
+        "terram",
+        "terrae",
+        "terris"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "terras",
+      "spiegazione": "-as."
+    },
+    {
+      "domanda": "Genitivo plurale di \"silva\":",
+      "opzioni": [
+        "silvarum",
+        "silvae",
+        "silvis",
+        "silvam"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "silvarum",
+      "spiegazione": "-arum."
+    },
+    {
+      "domanda": "\"Nautae\" in \"Nautae ad insulam navigant\" è…",
+      "opzioni": [
+        "nominativo plurale",
+        "genitivo singolare",
+        "dativo singolare",
+        "accusativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nominativo plurale",
+      "spiegazione": "Verbo plurale."
+    },
+    {
+      "domanda": "\"Agricolam\" è…",
+      "opzioni": [
+        "accusativo singolare",
+        "nominativo plurale",
+        "genitivo plurale",
+        "ablativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "accusativo singolare",
+      "spiegazione": "-am."
+    },
+    {
+      "domanda": "Traduci: \"Puella viam spectat\"",
+      "opzioni": [
+        "La ragazza guarda la strada",
+        "La strada guarda la ragazza",
+        "Le ragazze guardano la via",
+        "La ragazza è sulla via"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La ragazza guarda la strada",
+      "spiegazione": "puella nom., viam acc."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esl1-ld1-a",
+      "type": "completa",
+      "lez": "ld1",
+      "liv": "base",
+      "titolo": "La declinazione di rosa",
+      "q": "Completa la declinazione di «rosa, rosae».",
+      "righe": [
+        "Genitivo singolare: {{t:rosae}}",
+        "Accusativo singolare: {{t:rosam}}",
+        "Ablativo singolare: {{t:rosa}}",
+        "Nominativo plurale: {{t:rosae}}",
+        "Ablativo plurale: {{t:rosis}}"
+      ]
+    },
+    {
+      "id": "esl1-tr-a",
+      "type": "completa",
+      "lez": "ld1",
+      "liv": "base",
+      "titolo": "Traduci e analizza (1)",
+      "q": "Analizza e traduci le frasi. Le varianti accettate usano articoli diversi o sinonimi comuni.",
+      "righe": [
+        "<b>Puella rosam amat.</b> Il soggetto è {{t:puella}} e il caso di «rosam» è l’{{s:nominativo|*accusativo|genitivo}}.",
+        "Traduci: {{r:La ragazza ama la rosa|La fanciulla ama la rosa|Una ragazza ama una rosa|La ragazza ama una rosa|Una ragazza ama la rosa|La bambina ama la rosa}}",
+        "<b>Agricolae in agro laborant.</b> Il verbo «laborant» è alla {{s:prima|seconda|*terza}} persona plurale.",
+        "Traduci: {{r:I contadini lavorano nel campo|Gli agricoltori lavorano nel campo|I contadini lavorano in campagna|Gli agricoltori lavorano in campagna|I contadini lavorano in un campo}}"
+      ]
+    }
+  ]
+}

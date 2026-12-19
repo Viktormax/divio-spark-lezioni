@@ -1,0 +1,143 @@
+{
+  "id": "tp3",
+  "titolo": "La metrica: contare le sillabe e sentire il ritmo",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Un endecasillabo \"suona\" in un modo che il tuo orecchio riconosce anche senza contare. Ma per capire perché, bisogna imparare a contare le sillabe come fa un poeta, non come si fa a scuola di grammatica.",
+    "goals": [
+      "Contare le sillabe metriche di un verso",
+      "Applicare sinalefe, dialefe, sineresi e dieresi",
+      "Riconoscere versi piani, tronchi e sdruccioli",
+      "Spiegare accento, cesura ed enjambement"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In poesia le sillabe si contano in modo <b>metrico</b>, non grammaticale. Regola base: l'<b>ultimo accento</b> di un verso cade sempre sulla <b>penultima sillaba</b> metrica. Se la parola finale è <b>piana</b> (accento sulla penultima, come \"mare\") il conto metrico coincide con quello grammaticale. Se è <b>tronca</b> (accento sull'ultima, come \"virtù\") si <b>aggiunge</b> una sillaba. Se è <b>sdrucciola</b> (accento sulla terzultima, come \"tavolo\") se ne <b>toglie</b> una (due se è bisdrucciola). Il nome del verso dipende dal numero di sillabe metriche: quinario 5, settenario 7, ottonario 8, novenario 9, decasillabo 10, <b>endecasillabo 11</b>.",
+      "spiegazioni_alternative": [
+        "Tronco: +1. Piano: +0. Sdrucciolo: −1. Poi si dà il nome al verso.",
+        "Il verso termina sempre con l'ultimo accento sulla penultima sillaba: nel quinario sulla 4ª, nel settenario sulla 6ª, nell'endecasillabo sulla 10ª."
+      ],
+      "esempio_svolto": [
+        "Tronco o sdrucciolo?",
+        "Verso con 6 sillabe grammaticali che finisce con \"virtù\" (tronca): 6 + 1 = <b>7</b> sillabe metriche → settenario.",
+        "Verso con 8 sillabe grammaticali che finisce con \"tavolo\" (sdrucciola): 8 − 1 = <b>7</b> → settenario."
+      ],
+      "prova": {
+        "domanda": "Un verso termina con una parola tronca. Per il conto metrico si…",
+        "opzioni": [
+          "aggiunge una sillaba",
+          "toglie una sillaba",
+          "non cambia nulla",
+          "raddoppia il numero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tronca: +1. Sdrucciola: −1."
+      },
+      "perche": "La metrica conta come se ogni verso finisse con una parola piana: è una convenzione che rende uniforme il ritmo, perché la fine del verso è dove cadono la pausa e la rima."
+    },
+    {
+      "testo": "Per far tornare il conto, la poesia usa quattro figure. <b>Sinalefe</b>: la vocale finale di una parola e quella iniziale della successiva si fondono in <b>una sola sillaba</b> (come un: co-me un → \"co-meun\", 2 sillabe invece di 3). <b>Dialefe</b>: le due vocali restano <b>separate</b>, per esempio quando c'è una pausa o la parola è accentata. <b>Sineresi</b>: due vocali vicine dentro una parola, normalmente in iato, si contano come <b>una</b> (pa-e-se → \"pae-se\"). <b>Dieresi</b>: il contrario, un dittongo si scioglie in due sillabe (stu-dio → \"stu-di-o\"). Il poeta sceglie, e il lettore capisce dal numero di sillabe che il verso deve avere.",
+      "spiegazioni_alternative": [
+        "Sinalefe e sineresi fondono le vocali: il verso ha una sillaba in meno. Dialefe e dieresi le tengono separate: una sillaba in più.",
+        "La sinalefe rende il verso più scorrevole, la dialefe lo rallenta."
+      ],
+      "esempio_svolto": [
+        "Sinalefe",
+        "\"come un\": co-me un = 3 sillabe grammaticali. Con sinalefe: co-meun = <b>2</b> sillabe metriche."
+      ],
+      "prova": {
+        "domanda": "La fusione in una sillaba della vocale finale di una parola con la vocale iniziale della successiva si chiama…",
+        "opzioni": [
+          "sinalefe",
+          "dialefe",
+          "dieresi",
+          "rima"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sinalefe = unione tra parole."
+      },
+      "perche": "Il verso tradizionale ha un numero fisso di sillabe. Queste figure sono gli strumenti con cui la lingua parlata, che ha vocali accostate, si adatta a quel numero."
+    },
+    {
+      "testo": "Un verso ha anche un ritmo, dato dagli <b>accenti</b>. Oltre all'ultimo, fisso, ci sono accenti interni che variano e danno al verso la sua musicalità. La <b>cesura</b> è una pausa naturale a metà verso, per esempio dopo una virgola. L'<b>enjambement</b> (\"spezzatura\") si ha quando la frase continua nel verso successivo, spezzando un legame forte (soggetto/verbo, aggettivo/nome), e mette in rilievo le parole poste a fine o a inizio verso. Un verso che coincide con la fine della frase si dice, al contrario, <b>chiuso</b>. Per percepire il ritmo: leggi ad alta voce, batti il tempo sulle sillabe accentate, rispetta le pause.",
+      "spiegazioni_alternative": [
+        "Cesura = pausa dentro il verso. Enjambement = la frase scavalca la fine del verso."
+      ],
+      "esempio_svolto": [
+        "Leggere con il corpo",
+        "Batti un colpo sulle sillabe accentate di un endecasillabo: ne senti sempre almeno due, e l'ultimo cade sulla 10ª."
+      ],
+      "prova": {
+        "domanda": "Quando la frase continua nel verso successivo, spezzando il legame sintattico, si ha…",
+        "opzioni": [
+          "un enjambement",
+          "una cesura",
+          "una rima",
+          "un'allitterazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È la \"spezzatura\" del verso."
+      },
+      "perche": "La poesia è fatta per essere detta: ritmo e pause sono parte del significato. L'enjambement, per esempio, può creare sospensione, sorpresa o ritardare una parola importante."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si chiama un verso di 7 sillabe metriche?",
+      "opzioni": [
+        "Settenario",
+        "Ottonario",
+        "Senario",
+        "Endecasillabo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Settenario",
+      "spiegazione": "Sette sillabe: settenario."
+    },
+    {
+      "domanda": "Un verso finisce con una parola sdrucciola. Rispetto alle sillabe grammaticali, quelle metriche sono…",
+      "opzioni": [
+        "una in meno",
+        "una in più",
+        "uguali",
+        "due in più"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una in meno",
+      "spiegazione": "Sdrucciola: −1."
+    },
+    {
+      "domanda": "In \"pa-e-se\" contato come \"pae-se\" c'è…",
+      "opzioni": [
+        "una sineresi",
+        "una sinalefe",
+        "una dieresi",
+        "un enjambement"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una sineresi",
+      "spiegazione": "Due vocali in iato contate come una."
+    },
+    {
+      "domanda": "Su quale sillaba cade l'ultimo accento di un endecasillabo?",
+      "opzioni": [
+        "La decima",
+        "La nona",
+        "La settima",
+        "L'undicesima"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La decima",
+      "spiegazione": "Penultima sillaba metrica: la 10ª."
+    },
+    {
+      "domanda": "Un verso ha 6 sillabe grammaticali e finisce con una parola tronca. Quante sono le sillabe metriche?",
+      "risposta_numerica": 7,
+      "tolleranza": 0,
+      "suggerimento": "Tronco: +1.",
+      "spiegazione": "6 + 1 = 7."
+    }
+  ]
+}

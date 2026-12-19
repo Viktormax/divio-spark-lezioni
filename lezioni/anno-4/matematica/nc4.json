@@ -1,0 +1,143 @@
+{
+  "id": "nc4",
+  "titolo": "Potenze e radici",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se moltiplicare significa ruotare e ingrandire, elevare a potenza significa farlo più volte. Le radici fanno il percorso inverso: un numero complesso ha n radici n-esime, disposte come i vertici di un poligono regolare.",
+    "goals": [
+      "Usare la formula di De Moivre",
+      "Calcolare le radici n-esime di un numero complesso",
+      "Vedere che le radici formano un poligono regolare"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Formula di De Moivre</b>: [ρ(cos θ + i sin θ)]ⁿ = ρⁿ(cos nθ + i sin nθ). Si elevano i moduli e si <b>moltiplicano gli angoli</b> per n.",
+      "spiegazioni_alternative": [
+        "Controllo: (1 + i)² = 2i, (1 + i)⁴ = −4, (1 + i)⁸ = 16."
+      ],
+      "esempio_svolto": [
+        "Calcolare (1 + i)⁸",
+        "1 + i = √2(cos 45° + i sin 45°).",
+        "(√2)⁸ = 16 e 8 · 45° = 360°.",
+        "(1 + i)⁸ = 16(cos 360° + i sin 360°) = <b>16</b>."
+      ],
+      "prova": {
+        "domanda": "z ha modulo 2 e argomento 30°. z³ ha modulo e argomento…",
+        "opzioni": [
+          "8 e 90°",
+          "6 e 90°",
+          "8 e 30°",
+          "2 e 90°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2³ = 8 e 3 · 30° = 90°."
+      },
+      "perche": "È il prodotto di z per se stesso n volte: i moduli si moltiplicano (ρⁿ) e gli angoli si sommano n volte (nθ)."
+    },
+    {
+      "testo": "<b>Radici n-esime</b>: i numeri w con wⁿ = z sono esattamente <b>n</b>. Se z = ρ(cos θ + i sin θ), allora w_k = ⁿ√ρ [cos((θ + 2kπ)/n) + i sin((θ + 2kπ)/n)] per k = 0, 1, …, n − 1. Trascina z e cambia n: le radici formano un poligono regolare.",
+      "approfondimento": "Le radici dell'unità (z = 1) sono i vertici di un poligono regolare inscritto nel cerchio unitario, con un vertice in 1. Sono alla base della trasformata di Fourier e di buona parte del segnale digitale.",
+      "spiegazioni_alternative": [
+        "Parti dalla prima radice (angolo θ/n), poi ottieni le altre ruotando ogni volta di 360°/n."
+      ],
+      "prova": {
+        "domanda": "Quante radici quarte ha un numero complesso non nullo?",
+        "opzioni": [
+          "4",
+          "2",
+          "1",
+          "Infinite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sempre n radici n-esime."
+      },
+      "perche": "Aggiungere 2π all'argomento non cambia z, ma dopo la divisione per n dà un angolo diverso: per questo le soluzioni sono n. Dopo n passi i valori ricominciano.",
+      "interattivo": true
+    },
+    {
+      "testo": "Esempio completo: le <b>radici cubiche di 8</b>. Poiché 8 = 8(cos 0 + i sin 0), le radici hanno modulo ∛8 = 2 e angoli 0°, 120°, 240°.",
+      "spiegazioni_alternative": [
+        "Un'equazione z³ = 8 ha tre soluzioni complesse, equidistanti sulla circonferenza di raggio 2. Divisa la circonferenza in 3 parti uguali (360°/3 = 120°) parti da 0° e ottieni tre punti: 2, 2(cos 120° + i sin 120°), 2(cos 240° + i sin 240°)."
+      ],
+      "esempio_svolto": [
+        "Risolvere z³ = 8",
+        "Modulo: ∛8 = 2.",
+        "Angoli: (0° + 360°k)/3 = 0°, 120°, 240°.",
+        "w₀ = 2, w₁ = 2(cos 120° + i sin 120°) = −1 + i√3, w₂ = −1 − i√3.",
+        "Sono i vertici di un triangolo equilatero di raggio 2."
+      ],
+      "prova": {
+        "domanda": "Le radici quarte di 1 sono…",
+        "opzioni": [
+          "1, i, −1, −i",
+          "1 e −1",
+          "1, 2, 3, 4",
+          "1 e i"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Vertici di un quadrato: angoli 0°, 90°, 180°, 270°."
+      },
+      "perche": "Una sola radice è reale (la solita ∛8 = 2). Le altre due sono complesse e coniugate.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(1 + i)² = ?",
+      "opzioni": [
+        "2i",
+        "2",
+        "1 + 2i",
+        "0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2i",
+      "spiegazione": "1 + 2i + i² = 2i."
+    },
+    {
+      "domanda": "z = 2(cos 20° + i sin 20°). L'argomento di z³ è…",
+      "opzioni": [
+        "60°",
+        "23°",
+        "20°",
+        "8°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "60°",
+      "spiegazione": "3 · 20°."
+    },
+    {
+      "domanda": "Quante radici seste ha il numero 64?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "Tante quanto l'indice.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Le radici cubiche di 1 sono ai vertici di…",
+      "opzioni": [
+        "un triangolo equilatero inscritto",
+        "un quadrato inscritto nel cerchio",
+        "un esagono regolare inscritto",
+        "un segmento sull'asse reale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un triangolo equilatero inscritto",
+      "spiegazione": "Tre radici, a 120° l'una dall'altra."
+    },
+    {
+      "domanda": "i = cos 90° + i sin 90°. Quindi i⁴ ha argomento…",
+      "opzioni": [
+        "360°, cioè è il numero 1",
+        "90°, come i",
+        "180°, cioè è il numero −1",
+        "4°, perché l'esponente è 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "360°, cioè è il numero 1",
+      "spiegazione": "4 · 90° = 360°."
+    }
+  ]
+}

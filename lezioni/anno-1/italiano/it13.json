@@ -1,0 +1,127 @@
+{
+  "id": "it13",
+  "titolo": "La punteggiatura",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "La stessa frase cambia senso con una virgola: \"Andiamo a mangiare, nonna\" non è \"Andiamo a mangiare nonna\". Imparare a punteggiare è imparare a farsi capire.",
+    "goals": [
+      "Usare punto, virgola, punto e virgola e due punti",
+      "Riconoscere gli errori tipici con la virgola",
+      "Usare virgolette, trattini e puntini"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>punto</b> chiude una frase; il <b>punto e virgola</b> separa due frasi collegate dal senso; i <b>due punti</b> introducono un elenco, una spiegazione o un discorso diretto. La <b>virgola</b> separa gli elementi di un elenco, un vocativo (<b>Luca, vieni qui</b>), un inciso (<b>Roma, la capitale, è bella</b>) e le subordinate in certi casi.",
+      "spiegazioni_alternative": [
+        "Leggi ad alta voce. Se ti viene da respirare, probabilmente serve un segno. Ma attenzione: non sempre dove respiri c'è una virgola, soprattutto tra soggetto e verbo."
+      ],
+      "esempio_svolto": [
+        "Aggiungi la punteggiatura",
+        "Compra pane latte uova e burro → <b>Compra pane, latte, uova e burro.</b>",
+        "Ho tre fratelli Marco Luca e Anna → <b>Ho tre fratelli: Marco, Luca e Anna.</b>"
+      ],
+      "prova": {
+        "domanda": "Dove serve la virgola? \"Luca vieni qui\"",
+        "opzioni": [
+          "Dopo \"Luca\" (vocativo)",
+          "Dopo \"vieni\"",
+          "Dopo \"qui\"",
+          "Non serve"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il vocativo si separa: Luca, vieni qui."
+      },
+      "perche": "La punteggiatura è il ritmo del testo: il punto è una pausa lunga, la virgola una pausa breve."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: mai la virgola tra <b>soggetto e verbo</b> (\"Il cane, abbaia\" è sbagliato) né tra <b>verbo e complemento oggetto</b>. Non si mette di norma prima di \"che\" in una subordinata soggettiva. Attenzione ai due soggetti diversi: \"Marco chiama Luca, che non risponde\".",
+      "spiegazioni_alternative": [
+        "Controlla: se togliendo tutto ciò che sta tra due virgole la frase resta completa, hai messo bene due virgole (inciso). Se manca qualcosa di essenziale, una di quelle virgole è di troppo."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Il mio amico Luca arriva domani",
+          "Il mio amico, Luca arriva domani",
+          "Il mio amico Luca, arriva domani",
+          "Il mio amico, Luca, arriva, domani"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Niente virgola tra soggetto e verbo."
+      },
+      "perche": "La virgola separa elementi che hanno una pausa naturale. Soggetto e verbo stanno insieme come un blocco."
+    },
+    {
+      "testo": "<b>Altri segni</b>: i <b>puntini di sospensione</b> (sempre tre) indicano esitazione; <b>punto interrogativo</b> ed <b>esclamativo</b> chiudono domande e esclamazioni; le <b>virgolette</b> (« » oppure \" \") racchiudono il discorso diretto o una citazione; il <b>trattino lungo</b> (—) apre un dialogo o chiude un inciso.",
+      "esempio_svolto": [
+        "Trasforma in discorso diretto",
+        "Marta disse che sarebbe arrivata subito.",
+        "<b>Marta disse: «Arrivo subito».</b>"
+      ],
+      "prova": {
+        "domanda": "I due punti introducono…",
+        "opzioni": [
+          "un elenco o un discorso diretto",
+          "una domanda",
+          "la fine del testo",
+          "un nome proprio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Uso principale."
+      },
+      "perche": "Nel discorso diretto si apre con i due punti e le virgolette: Marta disse: «Arrivo subito»."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase è punteggiata bene?",
+      "opzioni": [
+        "Ho comprato pane, latte e uova.",
+        "Ho comprato, pane latte e uova.",
+        "Ho comprato pane latte, e uova.",
+        "Ho, comprato pane, latte e uova."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ho comprato pane, latte e uova.",
+      "spiegazione": "Virgole solo nell'elenco."
+    },
+    {
+      "domanda": "\"Mangiamo, nonna\" significa…",
+      "opzioni": [
+        "invito la nonna a mangiare con me",
+        "proponiamo di mangiare la nonna",
+        "dico che la nonna sta mangiando",
+        "non ha un significato preciso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "invito la nonna a mangiare con me",
+      "spiegazione": "La virgola separa il vocativo."
+    },
+    {
+      "domanda": "I puntini di sospensione sono…",
+      "opzioni": [
+        "tre",
+        "due",
+        "quattro",
+        "cinque"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tre",
+      "spiegazione": "Sempre tre."
+    },
+    {
+      "domanda": "Quale frase ha un errore?",
+      "opzioni": [
+        "Il treno, parte alle otto.",
+        "Il treno parte alle otto.",
+        "Luca, il mio amico, parte domani.",
+        "Marta, vieni qui."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il treno, parte alle otto.",
+      "spiegazione": "Virgola tra soggetto e verbo."
+    }
+  ]
+}

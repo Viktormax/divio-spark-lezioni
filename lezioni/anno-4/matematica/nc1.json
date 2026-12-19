@@ -1,0 +1,160 @@
+{
+  "id": "nc1",
+  "titolo": "L'unità immaginaria",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "x² = −1 non ha soluzioni tra i numeri reali, perché nessun quadrato è negativo. Per secoli si è fatto finta che non fosse un problema. Poi si è inventato un numero nuovo che lo risolve, e si è scoperto che serve a tutto: elettronica, onde, fisica quantistica.",
+    "goals": [
+      "Capire cos'è i e perché si introduce",
+      "Scrivere e rappresentare a + bi",
+      "Fare somme, prodotti e potenze di i"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>unità immaginaria</b> i è definita da <b>i² = −1</b>. Un <b>numero complesso</b> si scrive <b>z = a + bi</b>, con a e b reali: a è la <b>parte reale</b>, b la <b>parte immaginaria</b>. Per esempio 3 + 2i ha parte reale 3 e parte immaginaria 2.",
+      "spiegazioni_alternative": [
+        "Un numero complesso è una coppia di numeri reali (a, b) scritta come a + bi. Come un punto del piano: a va in orizzontale, b in verticale."
+      ],
+      "prova": {
+        "domanda": "Qual è la parte immaginaria di 5 − 4i?",
+        "opzioni": [
+          "−4",
+          "4",
+          "5",
+          "−4i"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La parte immaginaria è il coefficiente di i: −4, non −4i."
+      },
+      "perche": "Come i numeri negativi nascono per risolvere x + 3 = 0, i nasce per risolvere x² + 1 = 0. Non è \"finto\": segue regole coerenti e i conti funzionano.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>piano di Gauss</b> il numero a + bi è il punto (a, b): asse orizzontale per i numeri reali, verticale per gli immaginari. I reali stanno tutti sull'asse orizzontale. Trascina z.",
+      "approfondimento": "Questa rappresentazione (Gauss, Argand) ha reso i complessi \"normali\" per i matematici: non erano misteriosi, erano punti del piano con una regola di calcolo.",
+      "spiegazioni_alternative": [
+        "Immagina una mappa: il numero a + bi è l'indirizzo \"a passi a destra, b passi in su\". I numeri reali sono sulla riga orizzontale, quelli puramente immaginari sulla riga verticale."
+      ],
+      "prova": {
+        "domanda": "Dove si trova −2i nel piano?",
+        "opzioni": [
+          "Sull'asse verticale, sotto l'origine",
+          "Sull'asse orizzontale, a sinistra",
+          "Sull'asse verticale, sopra l'origine",
+          "Nell'origine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Parte reale 0, parte immaginaria −2: (0, −2)."
+      },
+      "perche": "È la stessa idea del piano cartesiano: un numero complesso ha due componenti, quindi serve un piano e non una retta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Somma</b>: parti reali con parti reali e immaginarie con immaginarie, (a + bi) + (c + di) = (a + c) + (b + d)i. <b>Prodotto</b>: si sviluppa come un polinomio, ricordando che <b>i² = −1</b>.",
+      "spiegazioni_alternative": [
+        "Tratta i come una lettera x. Ogni volta che compare x², scrivi −1."
+      ],
+      "esempio_svolto": [
+        "(2 + 3i)(1 − i)",
+        "Sviluppo: 2·1 + 2·(−i) + 3i·1 + 3i·(−i) = 2 − 2i + 3i − 3i².",
+        "Con i² = −1, il termine −3i² vale +3.",
+        "Risultato: 2 + 3 + (−2 + 3)i = <b>5 + i</b>."
+      ],
+      "prova": {
+        "domanda": "(1 + i)(1 − i) = ?",
+        "opzioni": [
+          "2",
+          "0",
+          "1",
+          "−2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1 − i² = 1 − (−1) = 2."
+      },
+      "perche": "Non serve una regola nuova: applichi la proprietà distributiva e sostituisci i² con −1."
+    },
+    {
+      "testo": "Le <b>potenze di i</b> si ripetono ogni 4: i⁰ = 1, i¹ = i, i² = −1, i³ = −i, i⁴ = 1, poi ricomincia. Per calcolare iⁿ dividi n per 4 e guarda il resto.",
+      "approfondimento": "Moltiplicare per i equivale a ruotare di 90° in senso antiorario nel piano di Gauss. Per questo le potenze di i fanno il giro in quattro tappe.",
+      "spiegazioni_alternative": [
+        "Moltiplicare per i è come ruotare di un quarto di giro. Dopo quattro quarti di giro sei di nuovo al punto di partenza. Per calcolare iⁿ conta solo il resto della divisione per 4: i⁷ ha resto 3, quindi vale −i."
+      ],
+      "esempio_svolto": [
+        "Calcolare i²⁷",
+        "27 = 4 · 6 + 3: il resto è 3.",
+        "i²⁷ = i³ = <b>−i</b>."
+      ],
+      "prova": {
+        "domanda": "i⁷ = ?",
+        "opzioni": [
+          "−i",
+          "i",
+          "1",
+          "−1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "7 = 4 + 3, quindi i⁷ = i³ = −i."
+      },
+      "perche": "i⁴ = (i²)² = (−1)² = 1: dopo quattro passi si torna al punto di partenza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale i²?",
+      "opzioni": [
+        "−1",
+        "1",
+        "i",
+        "−i"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−1",
+      "spiegazione": "È la definizione di i."
+    },
+    {
+      "domanda": "(3 + 2i) + (1 − 5i) = ?",
+      "opzioni": [
+        "4 − 3i",
+        "4 + 7i",
+        "2 + 7i",
+        "4 − 3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "4 − 3i",
+      "spiegazione": "Reali: 3 + 1 = 4. Immaginari: 2 − 5 = −3."
+    },
+    {
+      "domanda": "(2 + i)(2 − i) = ?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "4 − i² = 4 + 1.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "i¹⁰⁰ = ?",
+      "opzioni": [
+        "1",
+        "−1",
+        "i",
+        "−i"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "100 è multiplo di 4."
+    },
+    {
+      "domanda": "Dove si trova nel piano il numero reale 4?",
+      "opzioni": [
+        "Sull'asse orizzontale",
+        "Sull'asse verticale",
+        "Nell'origine",
+        "Non si può rappresentare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sull'asse orizzontale",
+      "spiegazione": "Parte immaginaria 0: il punto (4, 0)."
+    }
+  ]
+}

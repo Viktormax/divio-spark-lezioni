@@ -1,0 +1,130 @@
+{
+  "id": "lv1",
+  "titolo": "Lavoro e potenza",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Reggere una valigia pesante ti stanca, ma in senso fisico non compi lavoro finché non la sposti. La fisica definisce il lavoro in modo preciso: forza per spostamento, nella direzione dello spostamento.",
+    "goals": [
+      "Definire e calcolare il lavoro di una forza costante",
+      "Gestire segno e angolo",
+      "Calcolare il lavoro del peso",
+      "Calcolare la potenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>lavoro</b> di una forza costante è <b>W = F·s·cosθ</b> (prodotto scalare F · s), con θ l'angolo tra forza e spostamento. Unità: <b>joule (J)</b>, 1 J = 1 N·m. Se θ = 0° il lavoro è massimo (F·s); se θ = 90° è <b>nullo</b>; se θ &gt; 90° è <b>negativo</b>: la forza frena. Conta solo la componente della forza <b>lungo lo spostamento</b>.",
+      "spiegazioni_alternative": [
+        "Lavoro positivo: la forza aiuta il moto. Negativo: la forza lo ostacola (attrito, freni). Nullo: la forza è perpendicolare al moto (normale, tensione di un pendolo).",
+        "Ricorda il prodotto scalare: cosθ misura quanto forza e spostamento sono \"allineati\"."
+      ],
+      "esempio_svolto": [
+        "Trascini una cassa con 50 N a 60° sopra l'orizzontale per 10 m",
+        "W = 50 · 10 · cos60° = <b>250 J</b>",
+        "L'attrito di 20 N compie W = 20 · 10 · cos180° = <b>−200 J</b>."
+      ],
+      "prova": {
+        "domanda": "Il lavoro del peso su un corpo che si muove in orizzontale è…",
+        "opzioni": [
+          "nullo",
+          "positivo",
+          "negativo",
+          "m·g·s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "θ = 90°."
+      },
+      "perche": "Il lavoro misura quanta \"azione utile\" una forza compie sul moto. Reggere una valigia ferma o camminare in orizzontale portandola: nessuna componente della forza lungo lo spostamento, quindi W = 0, anche se ti stanchi (i muscoli consumano energia anche da fermi, ma non per effetto del lavoro sulla valigia)."
+    },
+    {
+      "testo": "<b>Lavoro del peso e forze conservative</b>. Il lavoro del peso dipende solo dal <b>dislivello</b>: <b>W = m·g·h</b> in discesa (positivo), −m·g·h in salita. Non importa il percorso (verticale, piano inclinato, scivolo a zig-zag). Una forza con questa proprietà si chiama <b>conservativa</b>: su un percorso chiuso il lavoro è nullo. L'attrito invece <b>dipende dal percorso</b> (più strada = più lavoro negativo): non è conservativo.",
+      "spiegazioni_alternative": [
+        "Pensa a una montagna: salire per la ripida o per la strada tortuosa richiede lo stesso lavoro contro il peso, ma con la strada tortuosa fai molta più fatica \"a tratti\" (e più attrito)."
+      ],
+      "esempio_svolto": [
+        "Sollevi un libro di 2 kg da terra a uno scaffale a 1,5 m (g = 10)",
+        "Lavoro contro il peso: 2 · 10 · 1,5 = <b>30 J</b>",
+        "Il peso compie −30 J."
+      ],
+      "prova": {
+        "domanda": "Il lavoro del peso dipende da…",
+        "opzioni": [
+          "solo il dislivello",
+          "il percorso",
+          "il tempo",
+          "l'attrito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Forza conservativa."
+      },
+      "perche": "Su un piano inclinato la forza lungo il piano è minore (m g sinθ) ma lo spazio è maggiore (h/sinθ): il prodotto è m·g·h. Il piano risparmia forza, non lavoro. Questa idea (\"la regola d'oro della meccanica\") vale per tutte le macchine semplici."
+    },
+    {
+      "testo": "<b>Potenza</b>: rapidità con cui si compie lavoro, <b>P = W/Δt</b>. Unità: <b>watt (W)</b>, 1 W = 1 J/s. Con una forza costante e velocità v: <b>P = F·v</b> (istantanea). Il cavallo vapore vale circa 735 W; il chilowattora (1 kWh = 3,6 MJ) è un'unità di <b>energia</b>, non di potenza. La stessa salita compie lo stesso lavoro, ma salirla correndo richiede potenza maggiore.",
+      "spiegazioni_alternative": [
+        "Potenza = lavoro per secondo. 100 W significa 100 J ogni secondo.",
+        "P = F·v spiega perché in salita rallenti a parità di potenza del motore: se P è fissa, v deve calare quando F cresce."
+      ],
+      "esempio_svolto": [
+        "Una gru solleva 500 kg di 20 m in 40 s (g = 10)",
+        "W = 500·10·20 = 100 000 J",
+        "P = 100 000/40 = <b>2500 W</b>"
+      ],
+      "prova": {
+        "domanda": "1 kWh è un'unità di…",
+        "opzioni": [
+          "energia",
+          "potenza",
+          "forza",
+          "tempo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1 kW × 1 h."
+      },
+      "perche": "La potenza distingue \"quanto\" da \"quanto in fretta\". Una lampadina da 60 W trasforma 60 J ogni secondo. La bolletta paga energia (kWh), non potenza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "F = 40 N parallela a s = 5 m: W (J)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "F·s.",
+      "spiegazione": "200."
+    },
+    {
+      "domanda": "F = 100 N, s = 4 m, θ = 60°: W (J)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "F s cosθ.",
+      "spiegazione": "400 · ½."
+    },
+    {
+      "domanda": "Un libro di 3 kg sale di 2 m (g = 10): lavoro contro il peso (J)",
+      "risposta_numerica": 60,
+      "tolleranza": 0.5,
+      "suggerimento": "mgh.",
+      "spiegazione": "60."
+    },
+    {
+      "domanda": "Lavoro in 10 s di 500 J: potenza (W)",
+      "risposta_numerica": 50,
+      "tolleranza": 0.5,
+      "suggerimento": "W/t.",
+      "spiegazione": "50."
+    },
+    {
+      "domanda": "La normale su un corpo che scivola in orizzontale compie lavoro…",
+      "opzioni": [
+        "nullo",
+        "positivo",
+        "negativo",
+        "F·s"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nullo",
+      "spiegazione": "Perpendicolare allo spostamento."
+    }
+  ]
+}

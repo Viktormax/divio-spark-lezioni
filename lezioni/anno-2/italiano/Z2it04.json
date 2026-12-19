@@ -1,0 +1,345 @@
+{
+  "id": "Z2it04",
+  "titolo": "Analizzare un periodo lungo, passo dopo passo",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Il romanzo più famoso dell’Ottocento italiano si apre con una frase lunghissima: «Quel ramo del lago di Como, che volge a mezzogiorno…» e va avanti per righe. Davanti a un periodo così molti si bloccano. Con un metodo, invece, si smonta pezzo per pezzo, come un orologio.",
+    "goals": [
+      "Applicare il metodo di analisi a un periodo di otto proposizioni",
+      "Contare i verbi di modo finito e le forme implicite",
+      "Distinguere subordinate di grado diverso",
+      "Riscrivere un periodo lungo in frasi più brevi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il metodo in sei passi per un periodo lungo. 1) Leggi tutto una volta, senza analizzare. 2) Sottolinea i verbi (finiti e non). 3) Metti una barra prima di ogni verbo e connettivo. 4) Trova la principale. 5) Per ogni altra proposizione scrivi da chi dipende (grado) e il tipo. 6) Controlla le coordinate. Se ti perdi, torna al passo 2.",
+      "spiegazioni_alternative": [
+        "Leggi, sottolinea, taglia, trova la principale, dai i nomi, controlla."
+      ],
+      "esempio_svolto": [
+        "Un esempio di prova",
+        "«Il ramo del lago, che volge a mezzogiorno, si restringe.» (frase adattata dall’inizio dei Promessi Sposi)",
+        "Verbi: volge, si restringe. Due proposizioni. Principale: «Il ramo del lago si restringe».",
+        "«che volge a mezzogiorno»: relativa, 1° grado."
+      ],
+      "prova": {
+        "domanda": "Qual è il secondo passo del metodo?",
+        "opzioni": [
+          "Scrivere i nomi delle subordinate",
+          "Contare le virgole",
+          "Sottolineare i verbi",
+          "Cercare la congiunzione più lunga"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dopo una prima lettura, si sottolineano i verbi per contare le proposizioni."
+      },
+      "perche": "Il metodo trasforma una frase spaventosa in una lista di piccole domande, a cui sai già rispondere."
+    },
+    {
+      "testo": "Proviamo con un periodo originale, in stile ottocentesco: <i>Il paese, che sorge sulla riva, si sveglia presto, quando le barche entrano nel porto per scaricare il pesce.</i> Verbi: sorge, si sveglia, entrano, scaricare. Sono quattro proposizioni, una delle quali implicita.",
+      "spiegazioni_alternative": [
+        "Principale: chi fa l’azione centrale. Il resto è contorno: quando, dove, perché."
+      ],
+      "esempio_svolto": [
+        "Dividere la relativa",
+        "«Il paese, che sorge sulla riva, si sveglia presto.»",
+        "La relativa interrompe la principale: si toglie e si ricomincia dopo la seconda virgola.",
+        "Principale: «Il paese si sveglia presto»."
+      ],
+      "prova": {
+        "domanda": "Quante proposizioni ha «Il paese, che sorge sulla riva, si sveglia presto»?",
+        "opzioni": [
+          "Una",
+          "Tre",
+          "Due",
+          "Quattro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Due verbi finiti, «sorge» e «si sveglia»: due proposizioni."
+      },
+      "perche": "Spezzare il periodo mostra che il paese è il soggetto principale, e tutto il resto sono circostanze: dove, quando, a che scopo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come riconosci le proposizioni implicite in un periodo lungo? Cerca i verbi senza persona: <b>gerundi</b> (-ando, -endo), <b>participi</b> («Finita la festa»), <b>infiniti con preposizione</b> (per, di, a, senza). Nel periodo del paese: «tornando» e «per scaricare». Ognuna è una proposizione con un valore (qui temporale e finale).",
+      "spiegazioni_alternative": [
+        "Cerca -ando/-endo, le preposizioni «per, di, a, senza» + infinito, e i participi all’inizio frase."
+      ],
+      "esempio_svolto": [
+        "Contare tutto",
+        "«Studiando ogni sera, riesce a passare le interrogazioni senza agitarsi.»",
+        "Verbi: studiando, riesce, passare, agitarsi. Quattro proposizioni.",
+        "Una sola principale: «riesce»."
+      ],
+      "prova": {
+        "domanda": "Quante proposizioni ha «Arrivato a casa, accese la luce per leggere»?",
+        "opzioni": [
+          "Tre",
+          "Due",
+          "Quattro",
+          "Una"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Arrivato (implicita), accese (principale), per leggere (implicita)."
+      },
+      "perche": "Le implicite sono spesso nascoste. Se non le conti, ti sembra che i verbi siano pochi e sbagli la divisione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un periodo lungo non è sempre un buon periodo. Se il lettore si perde, si può <b>spezzare</b>. Esempio: <i>Il paese, che sorge sulla riva, si sveglia presto. Quando le barche tornano dalla pesca, entrano nel porto. I bambini intanto corrono sul molo.</i> Stesse informazioni, tre frasi: più facile da leggere ad alta voce.",
+      "spiegazioni_alternative": [
+        "Lungo per far vedere, breve per far capire in fretta."
+      ],
+      "esempio_svolto": [
+        "Spezzare bene",
+        "«Mi sono alzato presto perché dovevo prendere il treno che parte alle sei e che non aspetta nessuno.»",
+        "Versione spezzata: «Mi sono alzato presto. Dovevo prendere il treno delle sei. Non aspetta nessuno.»"
+      ],
+      "prova": {
+        "domanda": "Quale scelta è più adatta a un testo con istruzioni?",
+        "opzioni": [
+          "Un unico periodo lunghissimo",
+          "Tre gerundi di fila",
+          "Solo subordinate",
+          "Frasi brevi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Le istruzioni devono essere seguite passo passo: frasi brevi aiutano."
+      },
+      "perche": "Manzoni scrive periodi lunghi per descrivere con calma il paesaggio. Un articolo di giornale usa frasi brevi per essere letto in fretta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per ricordare: l’analisi del periodo non serve per prendere un voto, ma per <b>capire come si ragiona in una frase</b>. Ogni subordinata ha una funzione (tempo, causa, scopo, condizione) e il grado dice da chi dipende. Quando scrivi, puoi controllare i tuoi periodi con lo stesso metodo: se non riesci a trovare la principale, riscrivi.",
+      "spiegazioni_alternative": [
+        "Metodo = verbi, barre, principale, gradi, nomi, controllo."
+      ],
+      "esempio_svolto": [
+        "Rileggere il proprio testo",
+        "«Pur essendo tardi, e poiché pioveva, restai.»",
+        "Principale: restai. Due subordinate di 1° grado: concessiva implicita, causale esplicita. Il periodo si legge bene."
+      ],
+      "prova": {
+        "domanda": "Che cosa fai se non trovi la principale nel tuo periodo?",
+        "opzioni": [
+          "Aggiungi altre subordinate",
+          "Lo riscrivi in frasi più semplici",
+          "Togli tutte le virgole",
+          "Lo lasci così"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Una frase senza principale chiara non funziona: meglio riscrivere."
+      },
+      "perche": "Chi sa analizzare sa anche scrivere meglio: sceglie la forma giusta e vede gli errori."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il primo passo per analizzare un periodo lungo è…",
+      "opzioni": [
+        "Dare i gradi alle subordinate",
+        "Leggerlo tutto una volta",
+        "Contare le parole",
+        "Cambiare i verbi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Leggerlo tutto una volta",
+      "spiegazione": "Prima si capisce il senso, poi si analizza."
+    },
+    {
+      "domanda": "Quante proposizioni ha «Tornando a casa, aprì la porta e accese la luce»?",
+      "opzioni": [
+        "Due",
+        "Quattro",
+        "Una",
+        "Tre"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Tre",
+      "spiegazione": "Tornando, aprì, accese."
+    },
+    {
+      "domanda": "In «Il cane, che dormiva, si svegliò» la relativa è…",
+      "opzioni": [
+        "Di 1° grado",
+        "Di 2° grado",
+        "La principale",
+        "Una coordinata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Di 1° grado",
+      "spiegazione": "Dipende da «cane», quindi dalla principale: 1° grado."
+    },
+    {
+      "domanda": "Quale forma è un participio assoluto?",
+      "opzioni": [
+        "Per finire la festa, restammo.",
+        "Finendo la festa, tornammo.",
+        "Finita la festa, tornammo a casa.",
+        "Che la festa finisse, tornammo."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Finita la festa, tornammo a casa.",
+      "spiegazione": "«Finita la festa» è un participio con valore temporale."
+    },
+    {
+      "domanda": "Perché a volte conviene spezzare un periodo lungo?",
+      "opzioni": [
+        "Per aggiungere altre subordinate",
+        "Per usare più gerundi possibile",
+        "Per renderlo più facile da leggere",
+        "Per togliere la principale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Per renderlo più facile da leggere",
+      "spiegazione": "La chiarezza è l’obiettivo."
+    },
+    {
+      "domanda": "Quanti verbi finiti ci sono in «Credo che tu sappia che è tardi»?",
+      "opzioni": [
+        "Tre",
+        "Due",
+        "Quattro",
+        "Uno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Tre",
+      "spiegazione": "Credo, sappia, è."
+    },
+    {
+      "domanda": "In «Pur piovendo, uscì» la subordinata «Pur piovendo» è…",
+      "opzioni": [
+        "Temporale esplicita",
+        "Causale implicita",
+        "Finale esplicita",
+        "Concessiva implicita"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Concessiva implicita",
+      "spiegazione": "«Pur» + gerundio = «anche se pioveva»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2it-04a",
+      "type": "completa",
+      "lez": "Z2it04",
+      "liv": "base",
+      "titolo": "Contare le proposizioni",
+      "q": "Completa.",
+      "righe": [
+        "Il primo passo del metodo è sottolineare i {{t:verbi|verbo}}.",
+        "«Il paese, che sorge sulla riva, si sveglia presto» ha {{n:2}} proposizioni.",
+        "«che sorge sulla riva» è una {{t:relativa}}.",
+        "Infinito, gerundio e participio formano proposizioni {{s:esplicite|*implicite}}."
+      ],
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-04b",
+      "type": "ordina",
+      "lez": "Z2it04",
+      "liv": "medio",
+      "titolo": "Spezzare un periodo troppo lungo",
+      "q": "Ordina i passi per riscrivere un periodo lungo in frasi più brevi.",
+      "items": [
+        "Rileggo il periodo e conto i verbi",
+        "Cerco la principale",
+        "Individuo le subordinate che si possono staccare",
+        "Riscrivo le parti in frasi brevi con i connettivi giusti",
+        "Rileggo ad alta voce per controllare il ritmo"
+      ],
+      "nota": "Si riscrive solo dopo aver capito come è costruito il periodo.",
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-04c",
+      "type": "completa",
+      "lez": "Z2it04",
+      "liv": "verifica",
+      "titolo": "Un periodo con implicite",
+      "q": "Periodo: «Tornando a casa, aprì la porta e accese la luce.»",
+      "righe": [
+        "Le proposizioni sono {{n:3}}.",
+        "«Tornando a casa» è una temporale {{t:implicita}}.",
+        "«e accese la luce» è coordinata alla {{s:*principale|temporale|relativa}}.",
+        "La coordinata è introdotta da {{t:e}}."
+      ],
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-04ap",
+      "type": "aperta",
+      "lez": "Z2it04",
+      "liv": "medio",
+      "titolo": "Come si analizza un periodo lungo",
+      "q": "Spiega con parole tue come si analizza un periodo lungo e a che cosa serve conoscere il grado delle subordinate.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Da che cosa si comincia?",
+        "Che cosa dice il grado?"
+      ],
+      "modello": "Per analizzare un periodo lungo si comincia sottolineando i verbi, perché ogni verbo è il centro di una proposizione. Poi si divide il periodo con delle barre e si trova la principale. Per ogni subordinata si chiede da chi dipende: il grado dice quanti passi ci sono fra quella proposizione e la principale. Conoscere il grado aiuta a capire che cosa dipende da che cosa. Si controllano anche le forme implicite, come gerundio e participio.",
+      "concetti": [
+        {
+          "k": "ver",
+          "nome": "Si parte dai verbi",
+          "sin": [
+            "verbi",
+            "verbo",
+            "sottolineare"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pri",
+          "nome": "Si trova la principale",
+          "sin": [
+            "principale"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "gra",
+          "nome": "Il grado dice da chi dipende",
+          "sin": [
+            "grado",
+            "dipende",
+            "dipendenza",
+            "reggente"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sub",
+          "nome": "Subordinate e coordinate",
+          "sin": [
+            "subordinate",
+            "subordinata",
+            "coordinate",
+            "coordinata"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "imp",
+          "nome": "Forme implicite",
+          "sin": [
+            "implicit",
+            "gerundio",
+            "participio",
+            "infinito"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ],
+      "mod": "z2itape"
+    }
+  ]
+}

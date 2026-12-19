@@ -1,0 +1,221 @@
+{
+  "id": "y3m3",
+  "titolo": "Il valore assoluto: distanza e funzione",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Tra 3 e 8 c'è una distanza di 5, e tra 8 e 3 pure. Nessuno dice \"meno 5 chilometri\". Il valore assoluto serve proprio a questo: dare la distanza senza preoccuparsi del verso. Dietro un simbolo così semplice ci sono errori tipici molto frequenti.",
+    "goals": [
+      "Definire |a| come distanza dall'origine e come funzione a tratti",
+      "Usare le proprietà del valore assoluto e riconoscere gli errori tipici",
+      "Interpretare |a − b| come distanza tra due punti",
+      "Eliminare i valori assoluti studiando il segno degli argomenti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>valore assoluto</b> di un numero a, scritto |a|, è la sua <b>distanza dallo zero</b> sulla retta numerica. Come definizione a tratti: |a| = a se a ≥ 0, |a| = −a se a &lt; 0. Dunque |5| = 5 e |−5| = −(−5) = 5. Il risultato non è mai negativo e |a| = 0 solo se a = 0. Attenzione al meno: \"−a\" non vuol dire \"numero negativo\": se a è negativo, −a è positivo.",
+      "spiegazioni_alternative": [
+        "Camminare 5 passi in avanti o 5 indietro ti porta a distanza 5 dal punto di partenza: |+5| = |−5| = 5.",
+        "Scrivi mentalmente: \"il segno è già positivo? Lo lascio. È negativo? Lo cambio\"."
+      ],
+      "esempio_svolto": [
+        "Calcola |3 − 8| − |−2|·|4 − 1|.",
+        "|3 − 8| = |−5| = 5.",
+        "|−2| = 2 e |4 − 1| = |3| = 3, il prodotto è 6.",
+        "5 − 6 = <b>−1</b>. (Il risultato complessivo può essere negativo: il valore assoluto si applica solo a ciò che sta dentro le barre.)"
+      ],
+      "prova": {
+        "domanda": "Quanto vale |−7| + |7| − |0|?",
+        "opzioni": [
+          "0",
+          "14",
+          "−14",
+          "7"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "|−7| = 7, |7| = 7, |0| = 0: 7 + 7 − 0 = 14."
+      },
+      "perche": "La definizione a tratti serve a \"togliere\" il valore assoluto: dentro il simbolo c'è un numero, e a seconda del suo segno si lascia com'è o si cambia segno. Il valore assoluto non \"cancella il meno\": cambia il segno solo ai numeri negativi."
+    },
+    {
+      "testo": "<b>Proprietà</b> (per a e b reali): |a·b| = |a|·|b|; |a/b| = |a|/|b| (b ≠ 0); |a|² = a²; <b>√(a²) = |a|</b>; <b>disuguaglianza triangolare</b> |a + b| ≤ |a| + |b|. Valgono l'uguaglianza solo quando a e b hanno lo <b>stesso segno</b> (o uno è zero). <b>Non</b> vale in generale |a + b| = |a| + |b|, né |−a| = −|a|.",
+      "approfondimento": "Il nome \"triangolare\" viene dalla geometria: in un triangolo ogni lato è minore o uguale alla somma degli altri due. Nei numeri la versione con i valori assoluti dice la stessa cosa per la retta, dove il triangolo è degenerato.",
+      "spiegazioni_alternative": [
+        "Controllo veloce: |3 + (−5)| = 2 mentre |3| + |−5| = 8. Quando i segni sono diversi i due numeri si \"compensano\" e il valore assoluto della somma è più piccolo."
+      ],
+      "esempio_svolto": [
+        "Verifica la disuguaglianza triangolare con a = 3 e b = −5, poi semplifica √((−7)²) + |2 − √5|.",
+        "|a + b| = |−2| = 2 e |a| + |b| = 3 + 5 = 8: 2 ≤ 8 ✓ (segni diversi: disuguaglianza stretta).",
+        "√((−7)²) = √49 = 7 = |−7| (non −7).",
+        "√5 ≈ 2,24 &gt; 2, quindi 2 − √5 &lt; 0 e |2 − √5| = √5 − 2.",
+        "Somma: 7 + √5 − 2 = <b>5 + √5</b>."
+      ],
+      "prova": {
+        "domanda": "Quando vale |a + b| = |a| + |b|?",
+        "opzioni": [
+          "Sempre, per ogni a e b",
+          "Solo se a = b",
+          "Se a e b hanno lo stesso segno",
+          "Se a e b hanno segno opposto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Se i segni sono uguali non c'è compensazione tra i due valori e l'uguaglianza vale."
+      },
+      "perche": "La radice quadrata di un numero è per definizione il numero non negativo che elevato al quadrato dà il radicando: √9 è 3, mai −3. Per questo √(a²) = |a| e non \"a\": con a = −4 si ha √16 = 4 = |−4|. La disuguaglianza triangolare dice che andare da un punto a un altro passando per un terzo non accorcia la strada."
+    },
+    {
+      "testo": "<b>|a − b|</b> è la <b>distanza</b> tra i punti a e b sulla retta, e non dipende dall'ordine: |a − b| = |b − a|. Quindi |x − c| è la distanza di x dal punto c. L'insieme |x − c| &lt; r contiene i punti a distanza minore di r da c: l'intervallo (c − r; c + r). L'insieme |x − c| &gt; r contiene i punti più lontani di r: due semirette. Muovi c e r nella simulazione.",
+      "spiegazioni_alternative": [
+        "Pensa a un faro in c che illumina un raggio r: |x − c| &lt; r sono i punti illuminati, |x − c| &gt; r quelli al buio."
+      ],
+      "esempio_svolto": [
+        "Distanza tra −7/2 e 5/4, poi gli interi x con |x − 2| &lt; 4,5.",
+        "|−7/2 − 5/4| = |−14/4 − 5/4| = |−19/4| = <b>19/4 = 4,75</b>.",
+        "|x − 2| &lt; 4,5 → 2 − 4,5 &lt; x &lt; 2 + 4,5 → −2,5 &lt; x &lt; 6,5.",
+        "Interi: −2, −1, 0, 1, 2, 3, 4, 5, 6 → <b>9</b> numeri."
+      ],
+      "prova": {
+        "domanda": "La distanza tra x = −3 e x = 5 sulla retta è…",
+        "opzioni": [
+          "8",
+          "2",
+          "−8",
+          "15"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "|5 − (−3)| = |8| = 8."
+      },
+      "perche": "È l'interpretazione più utile di tutto l'argomento: molte equazioni con valori assoluti si risolvono \"a occhio\" sulla retta, senza calcoli. E in fisica |x − x₀| è la distanza dalla posizione di riferimento, mentre x − x₀ è lo spostamento con il segno.",
+      "interattivo": true
+    },
+    {
+      "testo": "La funzione <b>y = |x|</b> si scrive a tratti: x per x ≥ 0 e −x per x &lt; 0. Il grafico è una \"V\" con il vertice nell'origine: la parte sotto l'asse x di y = x viene <b>ribaltata</b> sopra. In generale il grafico di y = |f(x)| si ottiene da quello di f ribaltando verso l'alto le parti sotto l'asse x. y = |x − a| + b è la stessa V spostata con il vertice in (a; b). La funzione è pari: |−x| = |x|.",
+      "spiegazioni_alternative": [
+        "Per riscrivere a tratti |2x − 4|: l'argomento è positivo per x ≥ 2. Quindi vale 2x − 4 se x ≥ 2 e −(2x − 4) = −2x + 4 se x &lt; 2."
+      ],
+      "esempio_svolto": [
+        "Riscrivi f(x) = |2x − 4| + 1 a tratti e trova il vertice e f(−3).",
+        "2x − 4 ≥ 0 per x ≥ 2: f(x) = 2x − 4 + 1 = 2x − 3 se x ≥ 2.",
+        "Per x &lt; 2: f(x) = −(2x − 4) + 1 = −2x + 5.",
+        "Vertice in x = 2: f(2) = 1, punto (2; 1).",
+        "f(−3) = −2(−3) + 5 = <b>11</b> (controllo: |−6 − 4| + 1 = 10 + 1 = 11 ✓)."
+      ],
+      "prova": {
+        "domanda": "Il grafico di y = |x − 3| ha il vertice in…",
+        "opzioni": [
+          "(0; 3)",
+          "(−3; 0)",
+          "(3; 3)",
+          "(3; 0)"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'argomento si annulla in x = 3, dove y = 0."
+      },
+      "perche": "Ribaltare è il disegno di \"cambiare segno ai valori negativi\". Il vertice di y = |x − a| + b sta dove l'argomento si annulla (x = a) e vale b, perché lì il valore assoluto vale zero.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per <b>eliminare i valori assoluti</b> in un'espressione con più barre si studia il segno di ogni argomento e si divide la retta in intervalli. In ogni intervallo si sa se ciascun argomento è positivo o negativo e si riscrive l'espressione senza barre. Esempio: E(x) = |x − 1| − |x + 2|. I punti critici sono x = 1 e x = −2. Per x &lt; −2: E = −(x − 1) + (x + 2) = 3. Per −2 ≤ x &lt; 1: E = −(x − 1) − (x + 2) = −2x − 1. Per x ≥ 1: E = (x − 1) − (x + 2) = −3.",
+      "esempio_svolto": [
+        "Calcola E(x) = |x − 1| − |x + 2| per x = −5, x = 0 e x = 4.",
+        "Per x = −5 (x &lt; −2): E = 3. Diretto: |−6| − |−3| = 6 − 3 = 3 ✓.",
+        "Per x = 0 (−2 ≤ x &lt; 1): E = −2·0 − 1 = −1. Diretto: |−1| − |2| = 1 − 2 = −1 ✓.",
+        "Per x = 4 (x ≥ 1): E = −3. Diretto: |3| − |6| = 3 − 6 = −3 ✓.",
+        "Controllo nei punti critici: in x = −2 si ha 3 e anche −2(−2) − 1 = 3; in x = 1 si ha −3 e anche −2 − 1 = −3."
+      ],
+      "prova": {
+        "domanda": "Per x &lt; 0, |x| + x vale…",
+        "opzioni": [
+          "2x",
+          "−2x",
+          "0",
+          "x"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Per x < 0 è |x| = −x, quindi −x + x = 0."
+      },
+      "perche": "È un'applicazione sistematica della definizione a tratti: ogni barra aggiunge un punto in cui il comportamento cambia. Con n barre ci sono al massimo n + 1 intervalli. I valori agli estremi coincidono (le due espressioni sono uguali nel punto critico): ottima verifica del calcolo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Calcola |−3|·|4 − 9| − |2 − 7|·|−1|.",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "Risolvi prima le barre: 4 − 9, 2 − 7.",
+      "spiegazione": "|−3| = 3, |4 − 9| = 5, |2 − 7| = 5, |−1| = 1: 3·5 − 5·1 = 10."
+    },
+    {
+      "domanda": "g(x) = |x − 2| + |x + 3|. Calcola g(−4) + g(1).",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "Calcola separatamente g(−4) e g(1).",
+      "spiegazione": "g(−4) = 6 + 1 = 7; g(1) = 1 + 4 = 5; somma 12."
+    },
+    {
+      "domanda": "√((−9)²) vale…",
+      "opzioni": [
+        "−9",
+        "81",
+        "±9",
+        "9"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "9",
+      "spiegazione": "√(a²) = |a| = |−9| = 9: la radice quadrata è sempre non negativa."
+    },
+    {
+      "domanda": "Quanto vale la distanza tra −7/2 e 5/4? (in decimale)",
+      "risposta_numerica": 4.75,
+      "tolleranza": 0.005,
+      "suggerimento": "|−7/2 − 5/4|: porta le frazioni a denominatore 4.",
+      "spiegazione": "|−14/4 − 5/4| = 19/4 = 4,75."
+    },
+    {
+      "domanda": "Per x &lt; 5 l'espressione |x − 5| è uguale a…",
+      "opzioni": [
+        "5 − x",
+        "x − 5",
+        "−x − 5",
+        "x + 5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "5 − x",
+      "spiegazione": "x − 5 è negativo, quindi si cambia segno: −(x − 5) = 5 − x."
+    },
+    {
+      "domanda": "Quanti numeri interi x verificano |x − 2| &lt; 4,5?",
+      "risposta_numerica": 9,
+      "tolleranza": 0.01,
+      "suggerimento": "Scrivi la disuguaglianza come doppia disuguaglianza e conta gli interi.",
+      "spiegazione": "−2,5 < x < 6,5 → x = −2, …, 6: nove numeri."
+    },
+    {
+      "domanda": "Qual è il valore minimo di |x − 3| + |x + 1| al variare di x?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "È la somma delle distanze di x da 3 e da −1: dove conviene mettere x?",
+      "spiegazione": "Per x tra −1 e 3 la somma delle distanze è sempre la distanza tra i due punti, 4. Fuori dall'intervallo è maggiore."
+    },
+    {
+      "domanda": "Quale affermazione è FALSA per ogni coppia di reali a e b?",
+      "opzioni": [
+        "|a·b| = |a|·|b|",
+        "|a + b| = |a| + |b|",
+        "|a − b| = |b − a|",
+        "|a + b| ≤ |a| + |b|"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "|a + b| = |a| + |b|",
+      "spiegazione": "Vale solo se a e b hanno lo stesso segno: |3 + (−5)| = 2 ma |3| + |−5| = 8."
+    },
+    {
+      "domanda": "Per x = −2 calcola |3x − 6| − |x + 2|·5.",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "Sostituisci x e calcola: 3x − 6 per x = −2 e x + 2.",
+      "spiegazione": "3x − 6 = −12 → 12; x + 2 = 0 → 0: 12 − 0 = 12."
+    }
+  ]
+}

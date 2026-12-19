@@ -1,0 +1,129 @@
+{
+  "id": "qn1",
+  "titolo": "Corpo nero, quanti di Planck e fotoni",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Il fil di ferro rovente diventa prima rosso poi bianco. Nessuna teoria classica spiegava i colori: nel 1900 Planck risolse il problema con un'ipotesi che sembrava un trucco matematico e che ha cambiato la fisica.",
+    "goals": [
+      "Descrivere la radiazione di corpo nero",
+      "Usare le leggi di Wien e Stefan-Boltzmann",
+      "Enunciare l'ipotesi di Planck E = hf",
+      "Calcolare l'energia di un fotone"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>corpo nero</b> assorbe tutta la radiazione che riceve e ne emette una con spettro dipendente solo dalla temperatura. <b>Legge di Wien</b>: la lunghezza d'onda del massimo è <b>λ_max·T = 2,898×10⁻³ m·K</b> (più caldo = più blu). <b>Legge di Stefan-Boltzmann</b>: potenza emessa per unità di area <b>j = σ·T⁴</b>, con σ = 5,67×10⁻⁸ W/(m²K⁴). Il Sole (T ≈ 5800 K) ha il massimo a 500 nm (giallo-verde); un corpo umano (310 K) a 9,3 µm (infrarosso).",
+      "spiegazioni_alternative": [
+        "T raddoppia → potenza ×16 (T⁴). Colore verso il blu (λ ∝ 1/T).",
+        "Il filo rovente a ~1000 K è rosso, a ~3000 K (lampadina) bianco-giallo."
+      ],
+      "esempio_svolto": [
+        "Stella a 11 600 K",
+        "λ_max = 2,898×10⁻³/11 600 = <b>250 nm</b> (UV): appare bianco-azzurra.",
+        "Rapporto potenze Sole/stella: (5800/11600)⁴ = 1/16."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando T assoluta, la potenza emessa per m² diventa…",
+        "opzioni": [
+          "16 volte",
+          "4 volte",
+          "2 volte",
+          "8 volte"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "σT⁴."
+      },
+      "perche": "La fisica classica prevedeva una potenza infinita alle alte frequenze (\"catastrofe ultravioletta\"): impossibile. Serviva un'idea nuova."
+    },
+    {
+      "testo": "<b>Ipotesi di Planck (1900)</b>: gli oscillatori della materia possono scambiare energia solo a pacchetti, <b>quanti</b>, di energia <b>E = h·f</b>, con <b>h = 6,626×10⁻³⁴ J·s</b> (costante di Planck). Alle alte frequenze il quanto è grande, e gli oscillatori raramente lo ricevono: la curva scende, e la catastrofe sparisce. L'energia, dunque, non è continua. Einstein nel 1905 va oltre: è la <b>radiazione stessa</b> a essere fatta di quanti: i <b>fotoni</b>, con <b>E = hf = hc/λ</b>.",
+      "spiegazioni_alternative": [
+        "Come i gradini di una scala: puoi stare su uno, non a mezzo gradino.",
+        "Fotone rosso (700 nm): 1,77 eV. Violetto (400 nm): 3,1 eV."
+      ],
+      "esempio_svolto": [
+        "Fotone luce verde λ = 550 nm",
+        "E = 6,626×10⁻³⁴·3×10⁸/550×10⁻⁹ = 3,6×10⁻¹⁹ J = <b>2,25 eV</b>",
+        "Utile: E(eV) ≈ 1240/λ(nm)."
+      ],
+      "prova": {
+        "domanda": "L'energia di un fotone cresce con…",
+        "opzioni": [
+          "la frequenza",
+          "la lunghezza d'onda",
+          "l'intensità",
+          "la distanza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "E = hf."
+      },
+      "perche": "h è piccolissima: per i corpi macroscopici i quanti sono impercettibili (energia sembra continua). Diventano evidenti solo su scala atomica."
+    },
+    {
+      "testo": "<b>Il fotone</b>: particella di luce con massa nulla, velocità c, energia E = hf e quantità di moto <b>p = h/λ = E/c</b>. Una lampada emette un numero enorme di fotoni: un LED da 1 W verde ne emette ~3×10¹⁸ al secondo. I fotoni spiegano: effetto fotoelettrico, effetto Compton (urto fotone-elettrone, con perdita di energia), fotosintesi, sensori CCD, pannelli solari. <b>Raggi UV, X, γ</b>: fotoni così energetici da ionizzare.",
+      "spiegazioni_alternative": [
+        "Più luce ≠ fotoni più energetici. Più luce = più fotoni."
+      ],
+      "esempio_svolto": [
+        "Laser 1 mW a 633 nm",
+        "E = 3,14×10⁻¹⁹ J; N = 10⁻³/3,14×10⁻¹⁹ ≈ <b>3,2×10¹⁵ fotoni/s</b>"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando l'intensità a frequenza fissa si raddoppia…",
+        "opzioni": [
+          "il numero di fotoni",
+          "l'energia di un fotone",
+          "la frequenza",
+          "la velocità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I = Nhf."
+      },
+      "perche": "L'intensità di un fascio è numero di fotoni × energia di ciascuno: I = N·hf. Aumentare l'intensità = più fotoni; cambiare colore = fotoni più energetici."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "λ_max = 580 nm: T (K) con Wien",
+      "risposta_numerica": 5000,
+      "tolleranza": 20,
+      "suggerimento": "2,898e-3/580e-9.",
+      "spiegazione": "5000 K."
+    },
+    {
+      "domanda": "Fotone a 400 nm: energia (eV)",
+      "risposta_numerica": 3.1,
+      "tolleranza": 0.05,
+      "suggerimento": "1240/λ.",
+      "spiegazione": "3,1 eV."
+    },
+    {
+      "domanda": "T da 300 K a 600 K: rapporto delle potenze",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "2⁴.",
+      "spiegazione": "16."
+    },
+    {
+      "domanda": "Quanti fotoni/s da 2 W di luce a E=2,5×10⁻¹⁹ J (×10¹⁸)",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "2/2,5e-19.",
+      "spiegazione": "8×10¹⁸."
+    },
+    {
+      "domanda": "La costante di Planck ha dimensioni di…",
+      "opzioni": [
+        "energia × tempo",
+        "energia divisa per il tempo",
+        "forza × lunghezza",
+        "potenza × tempo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "energia × tempo",
+      "spiegazione": "J·s."
+    }
+  ]
+}

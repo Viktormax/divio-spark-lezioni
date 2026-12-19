@@ -1,0 +1,384 @@
+{
+  "id": "Z4s09",
+  "titolo": "Più uomini, più cibo: demografia e agricoltura",
+  "anno": 4,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Dal 1700 al 1800 gli europei passano da circa 120 a circa 190 milioni, nonostante le guerre. Come è possibile? Una parte della risposta è nei campi: nuove piante, nuove rotazioni, nuove recinzioni.",
+    "goals": [
+      "Descrivere la crescita della popolazione europea nel Settecento",
+      "Spiegare la rivoluzione agricola inglese (rotazione di Norfolk, enclosures)",
+      "Collegare patata, mais e fine delle grandi carestie",
+      "Calcolare percentuali e tassi di crescita da dati storici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Fra il 1700 e il 1800 la popolazione europea cresce da circa <b>120 a circa 190 milioni</b> (stime: gli storici danno cifre un po' diverse). Prima del Settecento la popolazione cresceva e poi crollava per carestie ed epidemie. Ora cresce quasi senza interruzioni. Cerca sulla linea del tempo i fatti che contribuiscono.",
+      "spiegazioni_alternative": [
+        "1700: circa 120 milioni. 1800: circa 190 milioni (stime)."
+      ],
+      "esempio_svolto": [
+        "Calcola l'aumento percentuale",
+        "Differenza: 190 − 120 = 70 milioni.",
+        "70 ÷ 120 ≈ 0,583.",
+        "<b>Circa +58%</b> in cento anni."
+      ],
+      "prova": {
+        "domanda": "La popolazione passa da 120 a 190 milioni. Di quanto è aumentata in percentuale?",
+        "opzioni": [
+          "Circa il 58%",
+          "Circa il 70%",
+          "Circa il 35%",
+          "Circa il 158%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(190 − 120)/120 ≈ 0,58."
+      },
+      "perche": "La crescita non ha una causa sola: meno epidemie, più cibo e meno carestie lavorano insieme.",
+      "interattivo": true
+    },
+    {
+      "testo": "Perché si muore di meno? <b>Epidemie</b>: dopo la peste di Marsiglia (1720-22) la peste non ritorna in Europa occidentale; migliorano i controlli sanitari ai confini. <b>Cibo</b>: più raccolto e raccolti più variati riducono le carestie. <b>Medicina e igiene</b>: pochi progressi, ma l'inoculazione e poi il vaccino contro il vaiolo (Jenner, 1796) salvano molti bambini. Si discute anche del clima e del calo dell'età al matrimonio. <b>Importante</b>: non crescono tanto le nascite quanto cala la mortalità, soprattutto quella dei bambini.",
+      "spiegazioni_alternative": [
+        "Meno peste, meno carestie, vaccino contro il vaiolo, più cibo. Non è una sola causa."
+      ],
+      "esempio_svolto": [
+        "Aumentano le nascite o cala la mortalità?",
+        "Nascite per mille abitanti: quasi stabili.",
+        "Morti per mille: in calo.",
+        "La popolazione cresce perché i morti sono meno dei nati."
+      ],
+      "prova": {
+        "domanda": "Quale fatto NON spiega la crescita della popolazione nel Settecento?",
+        "opzioni": [
+          "Una minore frequenza delle grandi carestie",
+          "Il vaccino contro il vaiolo, dal 1796",
+          "Nuove colture come la patata e il mais",
+          "Il ritorno periodico della peste"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La peste scompare dall'Europa occidentale dopo il 1720."
+      },
+      "perche": "Sapere che gli storici discutono i motivi è parte del mestiere: le cause sono più di una e i dati sono incompleti."
+    },
+    {
+      "testo": "In Inghilterra l'agricoltura cambia. Nel sistema dei <b>campi aperti</b>, le terre di un villaggio sono divise in strisce e gestite insieme: dopo il raccolto il bestiame pascola su tutta la terra e ogni anno un campo resta a riposo (<i>maggese</i>). Con le <b>enclosures</b> (recinzioni) i proprietari raccolgono la terra in poderi chiusi da siepi e la coltivano meglio. La <b>rotazione di Norfolk</b> usa quattro anni: grano, rape, orzo, trifoglio. Le rape e il trifoglio nutrono il bestiame e il trifoglio arricchisce il terreno: non serve più il maggese. Le rese salgono, ma molti contadini senza proprietà perdono i diritti sui campi comuni e vanno a lavorare per altri o in città.",
+      "spiegazioni_alternative": [
+        "Rotazione di Norfolk: grano, rape, orzo, trifoglio. Niente maggese. Enclosures: terre recintate."
+      ],
+      "esempio_svolto": [
+        "Perché la rotazione è più produttiva?",
+        "Anno 1: grano. Anno 2: rape. Anno 3: orzo. Anno 4: trifoglio.",
+        "Rape e trifoglio nutrono animali; il trifoglio fertilizza.",
+        "Ogni anno un campo produce: non si lascia il terreno a riposo."
+      ],
+      "prova": {
+        "domanda": "Che cosa permette la rotazione di Norfolk?",
+        "opzioni": [
+          "Coltivare soltanto grano su tutti i campi",
+          "Coltivare ogni anno senza lasciare i campi a maggese",
+          "Abolire le recinzioni e tornare ai campi aperti",
+          "Eliminare del tutto il bisogno di allevare bestiame"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Rape e trifoglio sostituiscono il riposo."
+      },
+      "perche": "Più cibo con meno lavoro agricolo libera persone per le città e le manifatture. È una premessa della rivoluzione industriale.",
+      "interattivo": true
+    },
+    {
+      "testo": "Arrivate dall'America nel Cinquecento, <b>patata</b> e <b>mais</b> si diffondono nel Settecento. La patata rende molto su poco terreno: secondo le stime una stessa superficie nutre molto più che con il grano. In Irlanda, in Germania, in Francia del Nord diventa un cibo comune. Federico II di Prussia ne impone la coltivazione. In Francia Parmentier la fa accettare dal 1770 circa. Il mais si diffonde nelle pianure del Nord Italia e dei Balcani. Con più cibo le carestie diventano meno frequenti, ma non spariscono: nel 1788 un cattivo raccolto in Francia fa salire il prezzo del pane, alla vigilia della Rivoluzione. Una dieta troppo dipendente da una sola pianta è rischiosa.",
+      "spiegazioni_alternative": [
+        "Patata e mais: più calorie per ettaro. Meno carestie, ma più dipendenza da pochi cibi."
+      ],
+      "esempio_svolto": [
+        "Un tasso di crescita",
+        "120 milioni → 190 milioni in 100 anni.",
+        "Rapporto: 190 ÷ 120 ≈ 1,583. La radice centesima ≈ 1,0046.",
+        "Tasso annuo medio: <b>circa 0,46%</b>."
+      ],
+      "prova": {
+        "domanda": "Perché la patata aiuta a ridurre le carestie?",
+        "opzioni": [
+          "Si conserva per decenni senza marcire",
+          "Dà molto cibo su poco terreno",
+          "Costa poco e la mangiano solo i ricchi",
+          "Non ha bisogno di acqua per crescere"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con la stessa superficie si nutre più gente."
+      },
+      "perche": "Le nuove colture nutrono più persone, ma creano nuovi rischi. La storia agricola ha vantaggi e costi."
+    },
+    {
+      "testo": "Arthur Young (1741-1820) era un agronomo inglese. Nel 1787-89 viaggiò in Francia e scrisse i <i>Viaggi in Francia</i>: osservava campi, prezzi, condizioni dei contadini. È una fonte utile per sapere come un esperto inglese vedeva l'agricoltura francese alla vigilia della Rivoluzione. Leggi il brano e il riquadro di avvertimento.",
+      "spiegazioni_alternative": [
+        "Young: possesso sicuro → miglioramenti. Fonte da usare con prudenza."
+      ],
+      "esempio_svolto": [
+        "Come usare una fonte di un viaggiatore",
+        "Chi è? Un inglese esperto.",
+        "Che cosa vede? Campi, prezzi, condizioni.",
+        "Che cosa non vede? La vita quotidiana, i dati completi."
+      ],
+      "prova": {
+        "domanda": "Perché la testimonianza di Young va usata con prudenza?",
+        "opzioni": [
+          "Perché è una poesia e non un resoconto",
+          "Perché è scritta in latino e poco leggibile",
+          "Era uno straniero con idee precise sull'agricoltura",
+          "Perché non parla affatto di agricoltura"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Ogni viaggiatore ha il suo punto di vista."
+      },
+      "perche": "La fonte è interessata: Young era un sostenitore dell'agricoltura capitalistica. Il suo punto di vista è utile ma non neutrale.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La popolazione europea passa da 120 a 190 milioni. L'aumento è, circa, del...",
+      "risposta_numerica": 58,
+      "tolleranza": 1,
+      "suggerimento": "(190 − 120) ÷ 120 × 100.",
+      "spiegazione": "70/120 ≈ 58%."
+    },
+    {
+      "domanda": "Qual è il tasso medio annuo di crescita (circa, in %)?",
+      "risposta_numerica": 0.46,
+      "tolleranza": 0.05,
+      "suggerimento": "Radice centesima del rapporto 1,583.",
+      "spiegazione": "1,583^(1/100) ≈ 1,0046: circa 0,46% l'anno."
+    },
+    {
+      "domanda": "Che cosa sono le enclosures?",
+      "opzioni": [
+        "Villaggi costruiti per gli operai",
+        "Tasse sul grano pagate ai proprietari",
+        "Recinzioni che riuniscono la terra in poderi",
+        "Macchine agricole mosse da cavalli"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Recinzioni che riuniscono la terra in poderi",
+      "spiegazione": "Cambiarono l'organizzazione delle campagne inglesi."
+    },
+    {
+      "domanda": "La rotazione di Norfolk comprende...",
+      "opzioni": [
+        "Grano, rape, orzo e trifoglio",
+        "Solo grano alternato al maggese",
+        "Mais, patate e fagioli ogni anno",
+        "Riso, vite e olivo in tre campi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Grano, rape, orzo e trifoglio",
+      "spiegazione": "Quattro colture in quattro anni, senza maggese."
+    },
+    {
+      "domanda": "Quale effetto ebbe l'aumento delle enclosures sui contadini poveri?",
+      "opzioni": [
+        "Diventarono tutti proprietari di un podere",
+        "Smisero di lavorare e vissero di rendita",
+        "Emigrarono nelle campagne della Francia",
+        "Molti persero i diritti sui campi comuni"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Molti persero i diritti sui campi comuni",
+      "spiegazione": "Dovettero lavorare per altri o andare in città."
+    },
+    {
+      "domanda": "Perché la patata aiuta contro le carestie?",
+      "opzioni": [
+        "Si conserva per decenni senza marcire",
+        "Dà molto cibo su poco terreno",
+        "Costa poco e la mangiano solo i ricchi",
+        "Non ha bisogno di acqua per crescere"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Dà molto cibo su poco terreno",
+      "spiegazione": "Con la stessa superficie si nutre più gente."
+    },
+    {
+      "domanda": "La vera causa principale della crescita demografica del Settecento è...",
+      "opzioni": [
+        "Una guerra vinta",
+        "Il calo della mortalità",
+        "Le migrazioni dall'America",
+        "L'aumento dell'età al matrimonio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il calo della mortalità",
+      "spiegazione": "Più nati che morti, soprattutto perché i morti calano."
+    },
+    {
+      "domanda": "In che anno avviene l'ultima grande epidemia di peste in Europa occidentale?",
+      "risposta_numerica": 1720,
+      "tolleranza": 2,
+      "suggerimento": "Marsiglia.",
+      "spiegazione": "La peste di Marsiglia è del 1720-22."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst4-z4s09-a",
+      "type": "ordina",
+      "lez": "Z4s09",
+      "liv": "base",
+      "titolo": "Dalla seminatrice al vaccino",
+      "q": "Ordina dal più antico al più recente.",
+      "items": [
+        "Jethro Tull descrive la seminatrice",
+        "Grande inverno in Francia",
+        "Ultima peste a Marsiglia",
+        "Parmentier fa accettare la patata",
+        "Vaccino di Jenner"
+      ],
+      "nota": "1701, 1709, 1720, 1772, 1796."
+    },
+    {
+      "id": "esst4-z4s09-c",
+      "type": "completa",
+      "lez": "Z4s09",
+      "liv": "base",
+      "titolo": "Agricoltura del Settecento",
+      "q": "Completa.",
+      "righe": [
+        "Le terre recintate dai proprietari inglesi si chiamano {{t:enclosures}}.",
+        "La rotazione di {{t:Norfolk}} elimina il maggese.",
+        "Il tubero americano che riduce le carestie è la {{t:patata}}.",
+        "La popolazione europea passa da circa 120 a circa {{n:190}} milioni.",
+        "Le campagne inglesi si dividono in campi aperti e campi {{t:chiusi}}."
+      ]
+    },
+    {
+      "id": "esst4-z4s09-p",
+      "type": "problema",
+      "lez": "Z4s09",
+      "liv": "medio",
+      "titolo": "La crescita della popolazione",
+      "q": "Calcola con i dati storici (stime).",
+      "min": 8,
+      "dati": [
+        "Popolazione europea nel 1700: circa 120 milioni",
+        "Popolazione europea nel 1800: circa 190 milioni",
+        "Inghilterra e Galles: da circa 5 a circa 9 milioni nello stesso periodo"
+      ],
+      "parti": [
+        {
+          "q": "Di quanti milioni cresce l’Europa? (numero)",
+          "sol": {
+            "v": 70
+          },
+          "hint": [
+            "Sottrai."
+          ],
+          "svolto": [
+            "190 − 120 = 70 milioni."
+          ]
+        },
+        {
+          "q": "Qual è l’aumento percentuale? (numero)",
+          "sol": {
+            "v": 58.3,
+            "tol": 0.8
+          },
+          "hint": [
+            "Dividi l’aumento per il valore iniziale."
+          ],
+          "errs": [
+            {
+              "v": 36.8,
+              "msg": "Hai diviso per 190: va diviso per il valore iniziale, 120."
+            }
+          ],
+          "svolto": [
+            "70 ÷ 120 ≈ 0,583 → 58%."
+          ]
+        },
+        {
+          "q": "Inghilterra e Galles passano da 5 a 9 milioni. Qual è l’aumento percentuale? (numero)",
+          "sol": {
+            "v": 80,
+            "tol": 0.5
+          },
+          "hint": [
+            "(9 − 5) ÷ 5."
+          ],
+          "svolto": [
+            "4 ÷ 5 = 0,8 → 80%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esst4-z4s09-ap",
+      "type": "aperta",
+      "lez": "Z4s09",
+      "liv": "medio",
+      "titolo": "Perché la popolazione europea cresce?",
+      "q": "Perché la popolazione europea cresce nel Settecento?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa cambia nell’alimentazione?",
+        "Che cosa succede alle epidemie?"
+      ],
+      "modello": "Nel Settecento la popolazione europea cresce soprattutto perché la mortalità cala. L’agricoltura produce di più, grazie alla rotazione di Norfolk e a nuove colture come la patata e il mais, e le grandi carestie diventano meno frequenti. La peste scompare dall’Europa occidentale dopo il 1720 e il vaccino contro il vaiolo salva molti bambini. Anche il clima conta, ma gli storici discutono.",
+      "concetti": [
+        {
+          "k": "agr",
+          "nome": "Agricoltura più produttiva",
+          "sin": [
+            "agricoltura",
+            "rotazione",
+            "raccolti",
+            "enclosures"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pat",
+          "nome": "Patata e mais",
+          "sin": [
+            "patata",
+            "patate",
+            "mais"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pes",
+          "nome": "Fine della peste",
+          "sin": [
+            "peste",
+            "epidemie"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mor",
+          "nome": "Calo della mortalità",
+          "sin": [
+            "mortalità",
+            "carestie",
+            "vaiolo",
+            "vaccino"
+          ],
+          "peso": 3
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "popolazione cresce+per le guerre"
+          ],
+          "msg": "Le guerre non spiegano la crescita: se mai la frenavano."
+        }
+      ]
+    }
+  ]
+}

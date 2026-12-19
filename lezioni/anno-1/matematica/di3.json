@@ -1,0 +1,135 @@
+{
+  "id": "di3",
+  "titolo": "Disequazioni fratte e prodotto",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Per sapere quando un prodotto o un rapporto è positivo non serve calcolarlo: basta studiare i segni dei fattori e metterli in una tabella. È il metodo che userai per tutte le disequazioni più avanti.",
+    "goals": [
+      "Studiare il segno di un prodotto o di un rapporto",
+      "Costruire la tabella dei segni",
+      "Escludere i valori che annullano il denominatore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>prodotto</b> o un <b>rapporto</b> è positivo se ha un numero <b>pari</b> di fattori negativi. Si studia il segno di ogni fattore sulla retta e si <b>moltiplicano i segni</b> intervallo per intervallo.",
+      "spiegazioni_alternative": [
+        "Un prodotto è positivo se i fattori negativi sono in numero pari. Studia il segno di ogni fattore su una retta (con una tabella) e moltiplica i segni intervallo per intervallo."
+      ],
+      "esempio_svolto": [
+        "(x − 1)(x + 3) &gt; 0",
+        "x − 1 &gt; 0 per x &gt; 1. x + 3 &gt; 0 per x &gt; −3.",
+        "Intervalli: x &lt; −3 (− · − = +), −3 &lt; x &lt; 1 (+ · − = −), x &gt; 1 (+ · + = +).",
+        "Soluzione: <b>x &lt; −3 oppure x &gt; 1</b>."
+      ],
+      "prova": {
+        "domanda": "(x − 2)(x − 5) &lt; 0 per…",
+        "opzioni": [
+          "2 < x < 5",
+          "x < 2 o x > 5",
+          "x > 5",
+          "x < 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Negativo tra le due radici."
+      },
+      "perche": "Meno per meno dà più, più per meno dà meno. Il segno finale dipende solo da quanti fattori sono negativi."
+    },
+    {
+      "testo": "Una disequazione <b>fratta</b> N/D &gt; 0 si studia come il prodotto N · D, ma il <b>denominatore non può essere zero</b>: quel punto è sempre escluso (cerchio vuoto).",
+      "spiegazioni_alternative": [
+        "N/D > 0 si studia come N · D > 0 (stesso segno), ma con un'eccezione: D = 0 non è mai accettabile, il punto resta vuoto anche se la disequazione ha ≥."
+      ],
+      "esempio_svolto": [
+        "(x − 2)/(x + 1) ≥ 0",
+        "N ≥ 0 per x ≥ 2. D &gt; 0 per x &gt; −1.",
+        "Rapporto ≥ 0 se x &lt; −1 oppure x ≥ 2.",
+        "Escludo x = −1 (cerchio vuoto), includo x = 2.",
+        "Soluzione: <b>x &lt; −1 oppure x ≥ 2</b>."
+      ],
+      "prova": {
+        "domanda": "In (x − 2)/(x + 1) ≥ 0 il valore x = −1 è…",
+        "opzioni": [
+          "escluso",
+          "incluso",
+          "doppio",
+          "irrilevante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Annulla il denominatore."
+      },
+      "perche": "Il segno del rapporto è quello del prodotto, ma la frazione non esiste dove D = 0, anche se la disuguaglianza fosse non stretta."
+    },
+    {
+      "testo": "<b>Non</b> moltiplicare mai per un'espressione di cui non conosci il segno: potresti dover invertire il verso. Porta tutto a un membro, riduci a un unico rapporto, poi studia i segni.",
+      "spiegazioni_alternative": [
+        "Moltiplicare per un'espressione con x è rischioso perché il suo segno cambia. Porta tutto a sinistra, riduci a una sola frazione e studia i segni di numeratore e denominatore."
+      ],
+      "esempio_svolto": [
+        "1/(x − 1) &gt; 1",
+        "Porto a sinistra: 1/(x − 1) − 1 &gt; 0, cioè (2 − x)/(x − 1) &gt; 0.",
+        "N &gt; 0 per x &lt; 2. D &gt; 0 per x &gt; 1.",
+        "Rapporto positivo: <b>1 &lt; x &lt; 2</b>.",
+        "Controllo con x = 1,5: 1/0,5 = 2 &gt; 1. Vero."
+      ],
+      "prova": {
+        "domanda": "Per risolvere 1/x &gt; 2 si può moltiplicare per x?",
+        "opzioni": [
+          "No, il segno di x non è noto",
+          "Sì, sempre",
+          "Sì, se x ≠ 0",
+          "Sì, ma si inverte"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si porta tutto a sinistra e si studiano i segni."
+      },
+      "perche": "Per le disequazioni fratte il «moltiplica per il denominatore» è una trappola: il denominatore può essere negativo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "(x + 4)(x − 1) &gt; 0: per x = 0 è vera?",
+      "opzioni": [
+        "No",
+        "Sì",
+        "Solo se x > 1",
+        "Non si può dire"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "(4)(−1) = −4."
+    },
+    {
+      "domanda": "x/(x − 3) &lt; 0: la soluzione è…",
+      "opzioni": [
+        "0 < x < 3",
+        "x < 0 o x > 3",
+        "x > 3",
+        "x < 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 < x < 3",
+      "spiegazione": "Segni opposti tra 0 e 3."
+    },
+    {
+      "domanda": "(x − 1)/(x − 1) ≥ 0: x = 1 è soluzione?",
+      "opzioni": [
+        "No, il denominatore si annulla",
+        "Sì",
+        "Solo se è 0",
+        "Dipende"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, il denominatore si annulla",
+      "spiegazione": "C.E.: x ≠ 1."
+    },
+    {
+      "domanda": "Quanti interi soddisfano (x − 1)(x − 4) &lt; 0?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "1 &lt; x &lt; 4: 2 e 3.",
+      "spiegazione": "2."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "ce3",
+  "titolo": "Flusso e teorema di Gauss",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Calcolare il campo con Coulomb su corpi estesi è faticoso. Gauss trova una scorciatoia elegante usando la simmetria: basta contare quante linee escono da una superficie.",
+    "goals": [
+      "Definire il flusso del campo",
+      "Enunciare il teorema di Gauss",
+      "Usarlo per sfera, filo e piano",
+      "Capire il campo nei conduttori"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Flusso</b> di E attraverso una superficie: <b>Φ = E·S·cosθ</b> (θ angolo tra E e la normale). Misura \"quante linee di campo la attraversano\". Per una superficie chiusa, il flusso uscente totale dipende solo dalla carica dentro: <b>Φ = Q_int/ε₀</b> (<b>teorema di Gauss</b>). La forma e le cariche esterne non contano.",
+      "spiegazioni_alternative": [
+        "Le linee che entrano da un lato escono dall'altro: contano solo quelle che \"nascono\" dentro."
+      ],
+      "esempio_svolto": [
+        "Q = 8,85 nC dentro una superficie chiusa",
+        "Φ = 8,85×10⁻⁹/8,85×10⁻¹² = <b>1000 N·m²/C</b>"
+      ],
+      "prova": {
+        "domanda": "Il flusso uscente da una superficie chiusa dipende da…",
+        "opzioni": [
+          "la carica contenuta",
+          "la forma",
+          "le cariche esterne",
+          "la dimensione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Q_int/ε₀."
+      },
+      "perche": "Per una carica puntiforme il flusso attraverso una sfera di raggio r è E·4πr² = (kQ/r²)·4πr² = 4πkQ = Q/ε₀, indipendente da r: tante linee escono, quante ne entrano da ogni sfera più grande."
+    },
+    {
+      "testo": "<b>Applicazioni</b> (con simmetria):\n• <b>sfera carica/guscio</b>, fuori: E = kQ/r² (come se la carica fosse al centro); dentro un guscio: E = 0;\n• <b>filo infinito</b> con densità λ: E = λ/(2π ε₀ r);\n• <b>piano infinito</b>: E = σ/(2ε₀) (da un lato).\nSi sceglie una superficie gaussiana dove E è costante e ⟂/parallelo.",
+      "spiegazioni_alternative": [
+        "Sfera → superficie sferica. Filo → cilindro. Piano → scatola cilindrica."
+      ],
+      "esempio_svolto": [
+        "Filo: λ = 2 µC/m, r = 0,5 m",
+        "E = 2×10⁻⁶/(2π·8,85×10⁻¹²·0,5) = <b>7,2×10⁴ N/C</b>"
+      ],
+      "prova": {
+        "domanda": "Dentro un guscio sferico carico il campo vale…",
+        "opzioni": [
+          "zero",
+          "kQ/R²",
+          "kQ/r²",
+          "dipende"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nessuna carica interna."
+      },
+      "perche": "Il metodo funziona solo quando la simmetria permette di tirar fuori E dall'integrale del flusso. In altri casi serve Coulomb o il calcolo numerico."
+    },
+    {
+      "testo": "<b>Nei conduttori</b>: in equilibrio elettrostatico il campo interno è nullo (altrimenti le cariche si muoverebbero) e la carica sta sulla superficie. Sulla superficie E è ⟂ ad essa, con <b>E = σ/ε₀</b>. Conseguenza: la <b>gabbia di Faraday</b> (auto, aereo) protegge dai campi esterni. Alle punte σ è maggiore: <b>potere delle punte</b>, principio del parafulmine.",
+      "spiegazioni_alternative": [
+        "Una macchina colpita da un fulmine protegge chi è dentro: la carica scorre sulla superficie esterna."
+      ],
+      "esempio_svolto": [
+        "σ = 2×10⁻⁶ C/m² su un conduttore",
+        "E = 2×10⁻⁶/8,85×10⁻¹² ≈ <b>2,3×10⁵ N/C</b>"
+      ],
+      "prova": {
+        "domanda": "La carica in un conduttore in equilibrio sta…",
+        "opzioni": [
+          "sulla superficie",
+          "al centro",
+          "ovunque",
+          "non c'è"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "E = 0 dentro."
+      },
+      "perche": "Se E ≠ 0 dentro, le cariche libere scorrerebbero fino ad annullarlo: un conduttore si \"autoschermerebbe\". Per Gauss, con E = 0 dentro, non c'è carica netta interna."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Φ = E S cosθ: E=100, S=0,5, θ=60° → Φ",
+      "risposta_numerica": 25,
+      "tolleranza": 0.2,
+      "suggerimento": "100·0,5·0,5.",
+      "spiegazione": "25."
+    },
+    {
+      "domanda": "Una superficie chiusa racchiude una carica di 4,425 nC. Il flusso del campo elettrico attraverso la superficie, in N·m²/C, è circa…",
+      "risposta_numerica": 500,
+      "tolleranza": 5,
+      "suggerimento": "Φ = Q/ε₀, con ε₀ ≈ 8,85·10⁻¹² C²/(N·m²).",
+      "spiegazione": "4,425·10⁻⁹ / 8,85·10⁻¹² ≈ 500 N·m²/C."
+    },
+    {
+      "domanda": "Fuori da una sfera carica il campo è come se la carica fosse…",
+      "opzioni": [
+        "al centro",
+        "sulla superficie",
+        "nulla",
+        "diffusa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "al centro",
+      "spiegazione": "Gauss."
+    },
+    {
+      "domanda": "Dentro un conduttore in equilibrio E vale…",
+      "opzioni": [
+        "0",
+        "σ/ε₀",
+        "kQ/r²",
+        "infinito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "Altrimenti le cariche si muoverebbero."
+    },
+    {
+      "domanda": "Il flusso dipende dalle cariche esterne?",
+      "opzioni": [
+        "No",
+        "Sì",
+        "Solo vicine",
+        "Solo grandi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "Solo Q interna."
+    }
+  ]
+}

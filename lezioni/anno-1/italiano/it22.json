@@ -1,0 +1,128 @@
+{
+  "id": "it22",
+  "titolo": "Pronome e verbo",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Il pronome evita ripetizioni; il verbo è il motore della frase. Quasi ogni errore di scrittura si può correggere controllando questi due.",
+    "goals": [
+      "Riconoscere i pronomi personali e le forme deboli",
+      "Distinguere modi e tempi del verbo",
+      "Riconoscere forma attiva, passiva e riflessiva"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>pronome</b> sostituisce un nome. <b>Personali soggetto</b>: io, tu, lui, lei, noi, voi, loro. <b>Personali complemento</b>: me, te, lo, la, ci, vi, li, le, gli, loro (forme <b>forti</b>: me, te; <b>deboli</b> o atone: mi, ti, lo, la, ci). Altri pronomi: possessivi (il mio), dimostrativi (questo), indefiniti (qualcuno), relativi (che, cui, il quale), interrogativi (chi?).",
+      "spiegazioni_alternative": [
+        "Quando un pronome sta al posto di un nome già nominato, ti chiedi: \"chi è?\". \"Marco ha chiamato Luca. Lo ha incontrato ieri\". Lo = Luca."
+      ],
+      "esempio_svolto": [
+        "\"Ho incontrato Luca e gli ho parlato\"",
+        "gli: pronome personale, 3ª persona singolare maschile, complemento di termine (= a lui)"
+      ],
+      "prova": {
+        "domanda": "Nella frase \"Marta ha comprato il libro e lo ha letto\", \"lo\" sostituisce…",
+        "opzioni": [
+          "il libro",
+          "Marta",
+          "ha letto",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Complemento oggetto."
+      },
+      "perche": "In italiano il pronome soggetto si omette spesso, perché la desinenza del verbo già dice chi è: \"mangio\" è \"io mangio\"."
+    },
+    {
+      "testo": "Il <b>verbo</b> ha <b>persona</b>, <b>numero</b>, <b>modo</b>, <b>tempo</b>, <b>forma</b>. <b>Modi finiti</b>: indicativo, congiuntivo, condizionale, imperativo. <b>Modi indefiniti</b>: infinito, participio, gerundio. I tempi possono essere <b>semplici</b> (parlo) o <b>composti</b> (ho parlato, ausiliare + participio passato).",
+      "spiegazioni_alternative": [
+        "Indicativo = realtà. Congiuntivo = dubbio, desiderio, speranza (\"spero che tu venga\"). Condizionale = possibilità a una condizione (\"verrei se potessi\"). Imperativo = comando (\"vieni!\")."
+      ],
+      "esempio_svolto": [
+        "Analizza \"abbiamo mangiato\"",
+        "verbo mangiare, 1ª coniugazione, transitivo, indicativo passato prossimo, 1ª persona plurale, forma attiva"
+      ],
+      "prova": {
+        "domanda": "\"Spero che tu venga\" — \"venga\" è…",
+        "opzioni": [
+          "congiuntivo presente",
+          "indicativo presente",
+          "condizionale",
+          "imperativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dopo \"spero che\" si usa il congiuntivo."
+      },
+      "perche": "Il modo dice come chi parla vede il fatto: certo (indicativo), possibile (congiuntivo, condizionale), ordine (imperativo)."
+    },
+    {
+      "testo": "<b>Forma</b>: <b>attiva</b> (il soggetto compie l'azione: <b>Marco legge il libro</b>), <b>passiva</b> (il soggetto la subisce: <b>Il libro è letto da Marco</b>, con essere + participio), <b>riflessiva</b> (l'azione torna sul soggetto: <b>Marco si lava</b>). <b>Transitivo</b>: ha oggetto diretto (mangiare una mela). <b>Intransitivo</b>: no (dormire).",
+      "spiegazioni_alternative": [
+        "Per la forma passiva fai la domanda: \"chi compie l'azione?\". Se compare \"da qualcuno\" (complemento d'agente), è passiva."
+      ],
+      "prova": {
+        "domanda": "\"La porta è stata chiusa da Luca\" è…",
+        "opzioni": [
+          "forma passiva",
+          "forma attiva",
+          "forma riflessiva",
+          "un'esclamazione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Essere + participio e da + agente."
+      },
+      "perche": "Si può fare il passivo solo con verbi transitivi: \"dormire\" non ha passivo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Loro\" in \"Ho dato loro un libro\" è…",
+      "opzioni": [
+        "pronome personale complemento di termine",
+        "aggettivo possessivo riferito a libro",
+        "pronome personale soggetto, come io",
+        "avverbio di luogo, come lontano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pronome personale complemento di termine",
+      "spiegazione": "Equivale a \"a loro\"."
+    },
+    {
+      "domanda": "Quale modo esprime un comando?",
+      "opzioni": [
+        "imperativo",
+        "congiuntivo",
+        "condizionale",
+        "participio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "imperativo",
+      "spiegazione": "Vieni!"
+    },
+    {
+      "domanda": "\"Ho mangiato\" è un tempo…",
+      "opzioni": [
+        "composto",
+        "semplice",
+        "futuro",
+        "imperativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "composto",
+      "spiegazione": "Ausiliare + participio."
+    },
+    {
+      "domanda": "Quale frase è passiva?",
+      "opzioni": [
+        "Il ladro fu arrestato dalla polizia",
+        "La polizia arrestò il ladro",
+        "Il ladro si nascose",
+        "Il ladro corre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il ladro fu arrestato dalla polizia",
+      "spiegazione": "Essere + participio + da."
+    }
+  ]
+}

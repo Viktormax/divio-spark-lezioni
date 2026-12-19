@@ -1,0 +1,323 @@
+{
+  "id": "Z2sc18",
+  "titolo": "Impatto umano e gestione degli ecosistemi",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 1992 il Canada chiuse la pesca del merluzzo nei Grandi Banchi di Terranova, dove per secoli ne aveva fornito centinaia di migliaia di tonnellate. I merluzzi non erano scomparsi per caso: erano stati pescati più in fretta di quanto potessero riprodursi. Gestire un ecosistema significa saper fare conti, non solo avere buone intenzioni.",
+    "goals": [
+      "Elencare i servizi ecosistemici",
+      "Spiegare impronta ecologica e sovrasfruttamento",
+      "Calcolare la resa massima sostenibile",
+      "Descrivere strumenti di protezione e ripristino"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli ecosistemi ci danno <b>servizi</b> (classificazione del <i>Millennium Ecosystem Assessment</i>, 2005): <b>di approvvigionamento</b> (cibo, legno, acqua), <b>di regolazione</b> (clima, depurazione, impollinazione, protezione dalle inondazioni), <b>di supporto</b> (formazione del suolo, cicli dei nutrienti, fotosintesi) e <b>culturali</b> (paesaggio, turismo, ricerca). In Sardegna e nel Mediterraneo le praterie di <b>Posidonia oceanica</b> sono un esempio: producono ossigeno, ospitano pesci giovani, trattengono sedimenti e riducono l'erosione delle spiagge, con le foglie morte che si accumulano sulla riva.",
+      "spiegazioni_alternative": [
+        "Quattro tipi: approvvigionamento, regolazione, supporto, culturali.",
+        "Posidonia: ossigeno, nursery, protezione della costa."
+      ],
+      "esempio_svolto": [
+        "Le api impollinano: servizio di regolazione.",
+        "Una spiaggia per il turismo: servizio culturale."
+      ],
+      "prova": {
+        "domanda": "L'impollinazione delle colture da parte degli insetti è un servizio…",
+        "opzioni": [
+          "di approvvigionamento",
+          "culturale",
+          "di supporto del suolo",
+          "di regolazione"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'impollinazione regola un processo naturale da cui dipende la produzione agricola."
+      },
+      "perche": "Quando si perde un servizio, spesso costa più sostituirlo che conservarlo: una zona umida che assorbe le piene vale quanto una diga che bisognerebbe costruire."
+    },
+    {
+      "testo": "Le pressioni principali. <b>Perdita e frammentazione degli habitat</b> (urbanizzazione, agricoltura intensiva). <b>Sovrasfruttamento</b> (pesca, caccia, prelievo di legname). <b>Inquinamento</b> e <b>eutrofizzazione</b> (nitrati e fosfati). <b>Cambiamenti climatici</b>: le specie spostano gli areali o si estinguono. <b>Specie invasive</b>: portate dall'uomo fuori dal loro areale, trovano poche difese e pochi nemici. Nel Mediterraneo: l'alga <i>Caulerpa cylindracea</i>, che copre i fondali; in Italia: il gambero rosso della Louisiana (<i>Procambarus clarkii</i>), che altera i corsi d'acqua; la zanzara tigre; il punteruolo rosso, che distrugge le palme.",
+      "spiegazioni_alternative": [
+        "Cinque pressioni: habitat, sfruttamento, inquinamento, clima, specie invasive.",
+        "Spesso agiscono insieme."
+      ],
+      "esempio_svolto": [
+        "Una palude drenata per un campo: perdita di habitat.",
+        "Un alga che arriva con le ancore delle navi: specie invasiva."
+      ],
+      "prova": {
+        "domanda": "Perché una specie introdotta può diventare invasiva?",
+        "opzioni": [
+          "perché è più grande di tutte le altre",
+          "non ha predatori né parassiti che la controllino",
+          "perché è sempre aggressiva con tutte",
+          "perché cresce sempre più lentamente"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Senza i suoi controllori naturali, la popolazione può crescere molto."
+      },
+      "perche": "Una specie diventa invasiva quando arrivano molti individui, la nuova zona è adatta e mancano predatori e parassiti che la controllino. Non tutte le specie introdotte diventano invasive."
+    },
+    {
+      "testo": "<b>Impronta ecologica</b> (Mathis Wackernagel e William Rees, 1996): quanta superficie di terra e di mare serve per fornire le risorse che una popolazione consuma e assorbire i suoi rifiuti, confrontata con quella che il pianeta rigenera (<b>biocapacità</b>). Si misura in ettari globali. Secondo le stime del Global Footprint Network, l'umanità consuma circa 1,7 volte ciò che la Terra rigenera in un anno. Calcolo del «giorno del sorpasso»: 365 ÷ 1,7 = 215 giorni, cioè il 3 agosto. Dopo quella data si vive «a debito», consumando riserve (falde, foreste, pesci, CO₂ in atmosfera).",
+      "spiegazioni_alternative": [
+        "Impronta ÷ biocapacità = quante «Terre» servono.",
+        "Giorno del sorpasso = 365 ÷ rapporto."
+      ],
+      "esempio_svolto": [
+        "Rapporto 2: 365 ÷ 2 = 182,5 giorni: circa il 2 luglio.",
+        "Rapporto 1: nessun sorpasso."
+      ],
+      "prova": {
+        "domanda": "Se un paese consuma il doppio di ciò che il suo territorio rigenera, il giorno del sorpasso è circa…",
+        "opzioni": [
+          "a fine anno",
+          "a gennaio",
+          "a metà anno",
+          "non esiste"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "365 ÷ 2 ≈ 183 giorni: circa il 2 luglio."
+      },
+      "perche": "L'impronta cambia molto da paese a paese. È una stima: dipende da come si contano alcune voci, come l'energia. Serve soprattutto a fare confronti e a vedere i cambiamenti nel tempo."
+    },
+    {
+      "testo": "<b>Resa sostenibile</b>. In una popolazione logistica con tasso r e capacità portante K, l'aumento annuo è <b>ΔN = r·N·(1 − N/K)</b>. Il massimo si ha a N = K/2: ΔN<sub>max</sub> = <b>r·K/4</b>. È la <b>resa massima sostenibile</b>: quanto si può prelevare ogni anno senza far calare la popolazione. Esempio: r = 0,4 e K = 1000: N = 500, ΔN = 0,4 · 500 · 0,5 = 100 all'anno. Se si pescano 150 pesci all'anno, la popolazione cala ogni anno e può collassare. Merluzzo dei Grandi Banchi: la pesca eccessiva (con una stima della popolazione troppo ottimistica) portò al collasso e alla moratoria del 1992.",
+      "spiegazioni_alternative": [
+        "Resa massima = r·K/4, a N = K/2.",
+        "Prelevare più della crescita: il numero cala."
+      ],
+      "esempio_svolto": [
+        "N = 900: ΔN = 0,4 · 900 · 0,1 = 36.",
+        "N = 500: ΔN = 100, il massimo."
+      ],
+      "prova": {
+        "domanda": "Con r = 0,4 e K = 1000, quanto vale la resa massima sostenibile?",
+        "opzioni": [
+          "100 all'anno",
+          "400 all'anno",
+          "250 all'anno",
+          "40 all'anno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "r·K/4 = 0,4 · 1000 ÷ 4 = 100."
+      },
+      "perche": "Un prelievo vicino alla resa massima lascia poco margine di sicurezza: un anno cattivo può mandare la popolazione sotto la soglia di recupero. Per questo si preferisce restare più bassi."
+    },
+    {
+      "testo": "<b>Gestione e protezione</b>. In Italia la legge quadro n. 394 del 1991 regola i <b>parchi</b> e le <b>riserve</b>. In Europa la rete <b>Natura 2000</b> riunisce aree protette secondo le direttive Habitat (1992) e Uccelli. Le <b>aree marine protette</b> hanno zone con diversi livelli di tutela; in Sardegna ci sono per esempio Tavolara-Punta Coda Cavallo, Capo Carbonara e Sinis-Mal di Ventre. Strumenti: <b>corridoi ecologici</b> (collegano aree frammentate), <b>ripristino ecologico</b> (zone umide, boschi), controllo delle specie invasive, regole di pesca e caccia basate sui dati. Il fenicottero rosa, che oggi nidifica nello stagno di Molentargius a Cagliari, è tornato in un'area protetta di una zona urbana.",
+      "spiegazioni_alternative": [
+        "Parchi, Natura 2000, aree marine protette.",
+        "Corridoi: collegano gli habitat."
+      ],
+      "esempio_svolto": [
+        "Un sottopasso per animali sotto una strada: corridoio ecologico.",
+        "Una zona di pesca vietata: area marina protetta."
+      ],
+      "prova": {
+        "domanda": "A che cosa servono i corridoi ecologici?",
+        "opzioni": [
+          "a ridurre il numero di specie",
+          "a collegare aree naturali frammentate",
+          "a facilitare l'urbanizzazione",
+          "a catturare gli animali"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Permettono il passaggio degli animali tra aree separate da strade o città."
+      },
+      "perche": "Le aree protette funzionano meglio se collegate e se coinvolgono chi vive sul territorio. Una protezione solo sulla carta non basta: servono controlli e risorse."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La depurazione dell'acqua da parte di una zona umida è un servizio…",
+      "opzioni": [
+        "culturale",
+        "di approvvigionamento",
+        "di nessun tipo",
+        "di regolazione"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "di regolazione",
+      "spiegazione": "Una zona umida regola la qualità e la quantità dell'acqua."
+    },
+    {
+      "domanda": "Quale non è una pressione principale sulla biodiversità?",
+      "opzioni": [
+        "l'aumento della varietà di specie",
+        "perdita e frammentazione di habitat",
+        "specie invasive",
+        "cambiamenti climatici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'aumento della varietà di specie",
+      "spiegazione": "L'aumento di varietà non è una pressione: è l'opposto."
+    },
+    {
+      "domanda": "Se l'umanità consuma 1,7 volte ciò che la Terra rigenera, dopo quanti giorni dell'anno si arriva al sorpasso? (giorni, intero)",
+      "risposta_numerica": 215,
+      "tolleranza": 1,
+      "suggerimento": "365 ÷ 1,7.",
+      "spiegazione": "365 ÷ 1,7 ≈ 215 giorni."
+    },
+    {
+      "domanda": "Resa massima sostenibile con r = 0,4 e K = 1000: quanto vale r·K/4?",
+      "risposta_numerica": 100,
+      "tolleranza": 1,
+      "suggerimento": "Calcola.",
+      "spiegazione": "0,4 · 1000 ÷ 4 = 100."
+    },
+    {
+      "domanda": "Con r = 0,4 e K = 1000, quanto vale ΔN = r·N·(1 − N/K) per N = 900?",
+      "risposta_numerica": 36,
+      "tolleranza": 0.5,
+      "suggerimento": "1 − 0,9 = 0,1.",
+      "spiegazione": "0,4 · 900 · 0,1 = 36."
+    },
+    {
+      "domanda": "Se si prelevano ogni anno 150 individui da una popolazione che ne rigenera al massimo 100, che cosa succede?",
+      "opzioni": [
+        "resta stabile nel tempo",
+        "aumenta lentamente",
+        "la popolazione cala ogni anno",
+        "dipende solo dal clima"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "la popolazione cala ogni anno",
+      "spiegazione": "Il prelievo supera il massimo di crescita: il numero scende."
+    },
+    {
+      "domanda": "L'impronta ecologica misura…",
+      "opzioni": [
+        "la dimensione media delle impronte degli animali selvatici",
+        "il numero di specie in un'area",
+        "quanta superficie serve per fornire risorse e assorbire rifiuti",
+        "la quantità di pioggia annua"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "quanta superficie serve per fornire risorse e assorbire rifiuti",
+      "spiegazione": "Si confronta con la biocapacità del territorio."
+    },
+    {
+      "domanda": "Che cos'è un corridoio ecologico?",
+      "opzioni": [
+        "una fascia che collega habitat separati",
+        "una strada pensata per i turisti",
+        "una zona di caccia",
+        "un canale per irrigare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una fascia che collega habitat separati",
+      "spiegazione": "Permette agli animali di spostarsi tra aree naturali separate."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-18a",
+      "type": "problema",
+      "lez": "Z2sc18",
+      "liv": "base",
+      "titolo": "Il giorno del sorpasso",
+      "q": "Un paese consuma 2,5 volte ciò che il suo territorio rigenera in un anno.",
+      "dati": [
+        "rapporto = 2,5",
+        "giorno = 365 ÷ rapporto"
+      ],
+      "parti": [
+        {
+          "q": "Dopo quanti giorni dell'anno finisce la biocapacità disponibile?",
+          "sol": {
+            "v": 146,
+            "tol": 1
+          },
+          "hint": [
+            "365 ÷ 2,5."
+          ],
+          "svolto": [
+            "146 giorni."
+          ]
+        },
+        {
+          "q": "Quante «Terre» servirebbero se tutti vivessero così?",
+          "sol": {
+            "v": 2.5,
+            "tol": 0.05
+          },
+          "hint": [
+            "Il rapporto."
+          ],
+          "svolto": [
+            "2,5."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-18b",
+      "type": "problema",
+      "lez": "Z2sc18",
+      "liv": "medio",
+      "titolo": "Quanto si può pescare",
+      "q": "Una popolazione di pesci ha r = 0,5 all'anno e capacità portante K = 2000. ΔN = r·N·(1 − N/K).",
+      "dati": [
+        "r = 0,5",
+        "K = 2000"
+      ],
+      "parti": [
+        {
+          "q": "A quale numero N la crescita è massima?",
+          "sol": {
+            "v": 1000,
+            "tol": 5
+          },
+          "hint": [
+            "K/2."
+          ],
+          "svolto": [
+            "2000 ÷ 2 = 1000."
+          ]
+        },
+        {
+          "q": "Resa massima sostenibile (r·K/4).",
+          "sol": {
+            "v": 250,
+            "tol": 2
+          },
+          "hint": [
+            "0,5 · 2000 ÷ 4."
+          ],
+          "svolto": [
+            "1000 ÷ 4 = 250 all'anno."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se ogni anno si pescano 300 pesci, la popolazione…",
+          "o": [
+            "cala",
+            "cresce",
+            "resta stabile",
+            "dipende solo dal meteo"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-18c",
+      "type": "completa",
+      "lez": "Z2sc18",
+      "liv": "verifica",
+      "titolo": "Servizi e pressioni",
+      "q": "Completa scegliendo dal menu.",
+      "righe": [
+        "L'impollinazione è un servizio di {{s:approvvigionamento|*regolazione|supporto}}.",
+        "Il paesaggio e il turismo sono servizi {{s:*culturali|di regolazione|di supporto}}.",
+        "Il legno e il cibo sono servizi di {{s:*approvvigionamento|regolazione|supporto}}.",
+        "Una specie portata dall'uomo fuori dal suo areale e che si diffonde troppo è {{s:*invasiva|endemica|autoctona}}.",
+        "Una fascia che collega habitat frammentati è un corridoio {{t:ecologico}}."
+      ]
+    }
+  ]
+}

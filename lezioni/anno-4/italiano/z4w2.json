@@ -1,0 +1,272 @@
+{
+  "id": "z4w2",
+  "titolo": "Analizzare un testo argomentativo (tipologia B)",
+  "anno": 4,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Nella tipologia B della prima prova ti danno un testo che sembra solo l'opinione di un giornalista. In realtà è costruito come una dimostrazione: una tesi, i suoi motivi, le obiezioni. Se trovi lo scheletro, domande e riassunto diventano molto più semplici.",
+    "goals": [
+      "Individuare tesi e argomenti in un testo di circa quindici righe",
+      "Riconoscere i connettivi e la loro funzione",
+      "Rispondere alle domande di comprensione",
+      "Scrivere una sintesi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nella prima prova dell'Esame di Stato, la <b>tipologia B</b> propone un testo argomentativo da analizzare e poi da commentare. Si lavora in due fasi: <b>comprensione e analisi</b> (tesi, argomenti, domande) e <b>produzione</b> (un testo tuo che prende posizione).",
+      "approfondimento": "Prima di sottolineare, leggi tutto una volta senza fermarti: servono titolo, fonte e conclusione per capire dove l'autore vuole arrivare.",
+      "spiegazioni_alternative": [
+        "Cinque passi: 1 leggi tutto; 2 segna la tesi; 3 segna gli argomenti; 4 rispondi alle domande; 5 scrivi la sintesi e poi il tuo testo."
+      ],
+      "esempio_svolto": [
+        "Il piano di lavoro",
+        "1. Leggi il titolo, la fonte e il testo intero.",
+        "2. Sottolinea la tesi (spesso all'inizio o alla fine).",
+        "3. Numera gli argomenti e cerca l'obiezione.",
+        "4. Rispondi alle domande citando il testo.",
+        "5. Scrivi la sintesi e passa alla produzione."
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo per analizzare un testo di tipologia B?",
+        "opzioni": [
+          "Scrivere subito la sintesi finale",
+          "Rispondere alla prima domanda del test",
+          "Copiare la conclusione dell'autore",
+          "Leggere tutto il testo, con titolo e fonte"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Prima si capisce dove va il testo; poi si sottolinea e si risponde."
+      },
+      "perche": "La tipologia A è l'analisi di un testo letterario; la B è un testo argomentativo; la C è una riflessione di attualità. Il lavoro sulla B passa da cinque passaggi: leggere, sottolineare tesi e argomenti, rispondere alle domande, scrivere la sintesi, preparare la propria risposta."
+    },
+    {
+      "testo": "Ecco un testo breve, di quelli da analizzare. Cerca prima la tesi, poi gli argomenti, poi l'obiezione e la sua confutazione, infine la conclusione. Il testo è inventato per esercizio, non è una fonte.",
+      "approfondimento": "Non sempre la tesi è all'inizio: in molti articoli viene dopo un'apertura con un esempio o una domanda. Si riconosce perché le altre frasi servono a sostenerla.",
+      "spiegazioni_alternative": [
+        "Cerca le frasi che si possono contestare: la prima è di solito la tesi. Cerca poi le frasi che rispondono a «perché?»: sono gli argomenti."
+      ],
+      "esempio_svolto": [
+        "Sintesi in una riga",
+        "Il libro di carta non sparirà perché se ne stampano ancora molti e perché su carta si ricorda meglio.",
+        "L'obiezione sullo schermo comodo è respinta: lo schermo distrae.",
+        "Conclusione: i due supporti convivranno."
+      ],
+      "prova": {
+        "domanda": "Nel testo precedente, «lo schermo è più comodo» è:",
+        "opzioni": [
+          "La tesi",
+          "Un argomento a favore",
+          "Un'obiezione",
+          "La conclusione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È il punto di vista opposto, riportato per essere confutato."
+      },
+      "perche": "La tesi è all'inizio, i due argomenti la sostengono, poi arriva l'obiezione, che viene confutata, e la conclusione riprende la tesi in modo più ampio. Un testo di tipologia B ha lo stesso scheletro, con più parole.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>connettivi</b> sono le piccole parole che mostrano come le idee si collegano. «Inoltre» aggiunge un argomento. «Tuttavia» introduce un contrasto. «Poiché» dà una causa. «Dunque» tira una conclusione. Se li sottolinei, vedi la struttura del testo.",
+      "spiegazioni_alternative": [
+        "Gruppi utili: aggiunta (inoltre, anche), contrasto (ma, tuttavia), causa (perché, poiché), conseguenza (dunque, perciò), concessione (sebbene, benché)."
+      ],
+      "esempio_svolto": [
+        "Dai connettivi alla struttura",
+        "«Il telefono distrae. Inoltre interrompe la lezione. Tuttavia serve a cercare. Dunque va usato poco.»",
+        "«Inoltre» aggiunge un secondo argomento.",
+        "«Tuttavia» introduce l'obiezione.",
+        "«Dunque» chiude con la conclusione."
+      ],
+      "prova": {
+        "domanda": "Che funzione ha «tuttavia» in «Il metodo è lento. Tuttavia è sicuro»?",
+        "opzioni": [
+          "Aggiunge un argomento",
+          "Introduce un contrasto",
+          "Spiega la causa",
+          "Trae la conclusione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Opposto a «lento»: «tuttavia» segna una frase che si oppone alla precedente."
+      },
+      "perche": "Nelle domande di analisi ti chiedono spesso la funzione di un connettivo: non basta riconoscerlo, devi dire che cosa fa nel ragionamento («tuttavia» introduce l'obiezione, «dunque» chiude il ragionamento).",
+      "interattivo": true
+    },
+    {
+      "testo": "Le domande di comprensione chiedono tre cose: <b>capire</b> (che cosa dice il testo), <b>analizzare</b> (come lo dice: connettivi, registro, figure) e <b>interpretare</b>. Rispondi con parole tue, cita il testo tra virgolette e non uscire dal testo.",
+      "spiegazioni_alternative": [
+        "Schema di risposta: 1) rispondi in una frase; 2) cita; 3) spiega perché la citazione prova la risposta."
+      ],
+      "esempio_svolto": [
+        "Un esempio di risposta",
+        "Domanda: qual è la tesi del testo sul libro di carta?",
+        "Risposta: la tesi è che il libro di carta non sparirà.",
+        "Prova: «Il libro di carta non sparirà» è la prima frase.",
+        "Collegamento: i due argomenti successivi (copie stampate, memoria) la sostengono."
+      ],
+      "prova": {
+        "domanda": "Quale risposta è la migliore alla domanda «Che funzione ha l'obiezione?»",
+        "opzioni": [
+          "Dice la stessa cosa della tesi, con altre parole",
+          "Riassume tutto il testo in poche righe",
+          "Non ha alcuna funzione nel ragionamento",
+          "Presenta il punto di vista opposto per poi confutarlo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'obiezione serve a mostrare che l'autore ha considerato l'altra posizione."
+      },
+      "perche": "Una buona risposta ha tre parti: la risposta diretta, la prova (una citazione breve) e una chiusura che collega alla tesi. Non servono più di quattro-cinque righe."
+    },
+    {
+      "testo": "Una <b>sintesi</b> riporta tesi e argomenti principali, in poche righe, con parole tue, senza esempi e senza opinioni personali. Si tolgono esempi, aneddoti, ripetizioni. Si tiene lo scheletro: tesi, argomenti, risposta all'obiezione.",
+      "spiegazioni_alternative": [
+        "Una sintesi lunga come un quarto del testo è un buon punto di partenza; segui però il numero di parole richiesto."
+      ],
+      "esempio_svolto": [
+        "Sintesi del testo sul libro di carta",
+        "Bozza: «L'autore sostiene che il libro di carta non sparirà: se ne stampano ancora molti e su carta si ricorda meglio.»",
+        "Aggiungo l'obiezione: «Lo schermo è più comodo, ma distrae.»",
+        "Chiudo con la conclusione: «I due supporti convivranno.»"
+      ],
+      "prova": {
+        "domanda": "Quale elemento NON deve comparire in una sintesi?",
+        "opzioni": [
+          "La tesi dell'autore del testo",
+          "Un'opinione personale su ciò che dice il testo",
+          "Gli argomenti principali del testo",
+          "La conclusione a cui arriva il testo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La sintesi riporta il pensiero dell'autore, non il tuo."
+      },
+      "perche": "La sintesi serve a capire, non a commentare. Un modo semplice: riscrivi lo scheletro con parole tue, collegando con connettivi, e controlla di non aver copiato frasi intere.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cos'è la tipologia B della prima prova?",
+      "opzioni": [
+        "Analisi di un testo letterario in prosa",
+        "Analisi e produzione di un testo argomentativo",
+        "Riflessione critica su un tema di attualità",
+        "Un tema di argomento storico"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Analisi e produzione di un testo argomentativo",
+      "spiegazione": "Tipologia A: testo letterario; B: testo argomentativo; C: attualità."
+    },
+    {
+      "domanda": "Dove si cerca di solito la tesi di un testo argomentativo?",
+      "opzioni": [
+        "Nel titolo del giornale",
+        "Solo nelle citazioni",
+        "Nella data",
+        "All'inizio o alla fine"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "All'inizio o alla fine",
+      "spiegazione": "Spesso è all'inizio; può anche essere dopo un'apertura con un esempio o in conclusione."
+    },
+    {
+      "domanda": "«Poiché» introduce:",
+      "opzioni": [
+        "Una conseguenza",
+        "Una causa",
+        "Un contrasto",
+        "Un esempio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Una causa",
+      "spiegazione": "«Poiché» introduce il motivo di quanto si dice."
+    },
+    {
+      "domanda": "Quale frase appartiene a una sintesi ben fatta?",
+      "opzioni": [
+        "Secondo me ha ragione, perché io leggo molto più di tutti",
+        "Una volta mio nonno aveva molti libri in casa sua",
+        "L'autore sostiene che la carta resta utile e risponde all'obiezione",
+        "Il testo è bellissimo e molto interessante da leggere"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L'autore sostiene che la carta resta utile e risponde all'obiezione",
+      "spiegazione": "Riporta tesi e struttura senza opinioni né aneddoti."
+    },
+    {
+      "domanda": "Un testo ha 400 parole. Una sintesi di circa un quarto quante parole avrà?",
+      "risposta_numerica": 100,
+      "tolleranza": 10,
+      "suggerimento": "400 ÷ 4.",
+      "spiegazione": "400 ÷ 4 = 100 parole circa."
+    },
+    {
+      "domanda": "Che funzione ha «ma» in «Lo schermo è comodo, ma distrae»?",
+      "opzioni": [
+        "Introduce la tesi iniziale",
+        "Chiude il testo con una sintesi",
+        "Introduce la confutazione",
+        "Aggiunge un esempio concreto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Introduce la confutazione",
+      "spiegazione": "Dopo la concessione («è comodo») il «ma» introduce l'argomento contrario."
+    },
+    {
+      "domanda": "Perché si cita il testo tra virgolette nelle risposte?",
+      "opzioni": [
+        "Per allungare la risposta richiesta",
+        "Perché lo chiede la regola grammaticale",
+        "Per provare che la risposta viene dal testo",
+        "Per evitare di dover spiegare"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Per provare che la risposta viene dal testo",
+      "spiegazione": "La citazione è la prova che sostiene la risposta."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esit4-z4w2-a",
+      "type": "ordina",
+      "lez": "z4w2",
+      "liv": "base",
+      "titolo": "Il piano di lavoro",
+      "q": "Ordina i passi per analizzare un testo di tipologia B.",
+      "items": [
+        "Leggi titolo, fonte e testo intero",
+        "Sottolinea la tesi",
+        "Numera gli argomenti e cerca l’obiezione",
+        "Rispondi alle domande citando il testo",
+        "Scrivi la sintesi"
+      ]
+    },
+    {
+      "id": "esit4-z4w2-b",
+      "type": "completa",
+      "lez": "z4w2",
+      "liv": "medio",
+      "titolo": "Connettivi e funzioni",
+      "q": "Scegli la funzione.",
+      "righe": [
+        "«Inoltre»: {{s:*aggiunge un argomento|introduce un contrasto|trae la conclusione}}",
+        "«Tuttavia»: {{s:aggiunge un argomento|*introduce un contrasto|spiega la causa}}",
+        "«Poiché»: {{s:*spiega la causa|trae la conclusione|introduce un contrasto}}",
+        "«Dunque»: {{s:spiega la causa|aggiunge un argomento|*trae la conclusione}}"
+      ]
+    },
+    {
+      "id": "esit4-z4w2-c",
+      "type": "completa",
+      "lez": "z4w2",
+      "liv": "verifica",
+      "titolo": "Completa la sintesi",
+      "q": "Completa la sintesi del testo sul libro di carta.",
+      "righe": [
+        "L’autore sostiene che il libro di {{t:carta}} non sparirà.",
+        "Porta due argomenti: si stampano ancora molte copie e su carta si ricorda {{t:meglio}}.",
+        "All’obiezione dello schermo comodo risponde che chi legge su schermo si {{t:distrae}}.",
+        "Conclude che i due supporti {{t:convivranno|conviveranno}}."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "on1",
+  "titolo": "Onde meccaniche",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un'onda trasporta energia senza trasportare materia: la \"ola\" allo stadio, il suono, il terremoto. Si descrive con poche grandezze: lunghezza d'onda, frequenza, velocità.",
+    "goals": [
+      "Distinguere onde trasversali e longitudinali",
+      "Usare λ, f, T, v",
+      "Scrivere l'equazione d'onda",
+      "Capire da cosa dipende la velocità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'<b>onda meccanica</b> è la propagazione di una perturbazione in un mezzo elastico: le particelle oscillano attorno all'equilibrio, non si spostano con l'onda. <b>Trasversale</b>: oscillazione ⟂ propagazione (corda, onde sull'acqua, luce); <b>longitudinale</b>: oscillazione ∥ propagazione (suono, compressioni di una molla). Grandezze: <b>ampiezza A</b>, <b>lunghezza d'onda λ</b> (distanza tra due creste), <b>periodo T</b>, <b>frequenza f = 1/T</b>. Relazione fondamentale: <b>v = λ·f = λ/T</b>.",
+      "spiegazioni_alternative": [
+        "Come la \"ola\": le persone si alzano e si siedono sul posto, ma l'onda corre lungo lo stadio.",
+        "Se cambi la frequenza con cui scuoti una corda, cambia λ ma non la velocità dell'onda sulla corda."
+      ],
+      "esempio_svolto": [
+        "Onda con f = 5 Hz e λ = 2 m",
+        "v = 2 · 5 = <b>10 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Quando un'onda passa a un altro mezzo, cosa resta costante?",
+        "opzioni": [
+          "la frequenza",
+          "la lunghezza d'onda",
+          "la velocità",
+          "l'ampiezza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dipende dalla sorgente."
+      },
+      "perche": "In un periodo l'onda avanza di una lunghezza d'onda, quindi v = λ/T. La velocità dipende dal <b>mezzo</b> (non dalla sorgente); la frequenza dipende dalla <b>sorgente</b> (non dal mezzo): passando da un mezzo a un altro f resta costante e λ cambia."
+    },
+    {
+      "testo": "<b>Velocità</b>. Su una corda: <b>v = √(T/μ)</b> (T tensione, μ massa per unità di lunghezza): più tesa o più leggera = più veloce. Nei gas: <b>v ≈ √(γRT/M)</b> (in aria a 20 °C: 343 m/s, cresce con la temperatura). Nei liquidi e solidi il suono è più veloce (acqua 1480 m/s, acciaio 5900 m/s): mezzi più rigidi propagano più in fretta. La luce nel vuoto va a c = 3×10⁸ m/s e non ha bisogno di un mezzo.",
+      "spiegazioni_alternative": [
+        "Più tesi le corde della chitarra, più acute le note: v aumenta, quindi a pari λ la frequenza aumenta."
+      ],
+      "esempio_svolto": [
+        "Corda con T = 100 N e μ = 0,01 kg/m",
+        "v = √(100/0,01) = <b>100 m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Se la tensione di una corda quadruplica, la velocità…",
+        "opzioni": [
+          "raddoppia",
+          "quadruplica",
+          "si dimezza",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "v ∝ √T."
+      },
+      "perche": "Una perturbazione si propaga più velocemente se il mezzo \"richiama\" con forza (rigidità) e \"reagisce\" poco (bassa inerzia): velocità ∼ √(rigidità/densità). Vale per tutte le onde meccaniche."
+    },
+    {
+      "testo": "<b>Funzione d'onda</b>. Un'onda armonica che viaggia verso +x: <b>y(x,t) = A·sin(kx − ωt)</b>, con <b>k = 2π/λ</b> (numero d'onda) e <b>ω = 2π/T</b>. Velocità di fase v = ω/k. Fissato x, y oscilla nel tempo (moto armonico); fissato t, y è una sinusoide nello spazio. <b>Intensità</b> (potenza per unità di superficie) ∝ A²: raddoppiando l'ampiezza l'intensità quadruplica. Per onde sferiche I = P/(4πr²): diminuisce con il quadrato della distanza.",
+      "spiegazioni_alternative": [
+        "Fai una foto (t fisso) e vedi λ; fai un video su un punto (x fisso) e vedi T."
+      ],
+      "esempio_svolto": [
+        "Sorgente da 100 W che emette in modo isotropo. Intensità a 10 m",
+        "I = 100/(4π·100) ≈ <b>0,08 W/m²</b>"
+      ],
+      "prova": {
+        "domanda": "Se la distanza dalla sorgente raddoppia, l'intensità…",
+        "opzioni": [
+          "diventa 1/4",
+          "si dimezza",
+          "raddoppia",
+          "resta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1/r²."
+      },
+      "perche": "L'argomento kx − ωt contiene l'idea di propagazione: lo stesso valore di fase si ritrova in x + v·dt al tempo t + dt. Il segno − indica propagazione verso destra."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f = 440 Hz, v = 340 m/s: λ (m)",
+      "risposta_numerica": 0.77,
+      "tolleranza": 0.02,
+      "suggerimento": "v/f.",
+      "spiegazione": "0,77."
+    },
+    {
+      "domanda": "λ = 0,5 m, T = 0,02 s: v (m/s)",
+      "risposta_numerica": 25,
+      "tolleranza": 0.2,
+      "suggerimento": "λ/T.",
+      "spiegazione": "25."
+    },
+    {
+      "domanda": "Il suono è un'onda…",
+      "opzioni": [
+        "longitudinale",
+        "trasversale",
+        "elettromagnetica",
+        "di materia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "longitudinale",
+      "spiegazione": "Compressioni."
+    },
+    {
+      "domanda": "Corda con T = 400 N, μ = 0,01 kg/m: v (m/s)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "√(T/μ).",
+      "spiegazione": "200."
+    },
+    {
+      "domanda": "Se ampiezza ×3, intensità ×",
+      "risposta_numerica": 9,
+      "tolleranza": 0.1,
+      "suggerimento": "A².",
+      "spiegazione": "9."
+    }
+  ]
+}

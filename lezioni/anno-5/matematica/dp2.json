@@ -1,0 +1,113 @@
+{
+  "id": "dp2",
+  "titolo": "La distribuzione binomiale",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Lanci una moneta 10 volte: qual è la probabilità di ottenere esattamente 6 teste? Un esperimento con due esiti ripetuto più volte, in modo indipendente, segue la distribuzione binomiale.",
+    "goals": [
+      "Riconoscere uno schema di prove ripetute",
+      "Usare la formula binomiale",
+      "Calcolare media e varianza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Schema di Bernoulli</b>: n prove indipendenti, ciascuna con due esiti (successo con probabilità p, insuccesso con 1 − p). La probabilità di <b>k successi</b> è <b>P(X = k) = C(n, k)·pᵏ·(1 − p)ⁿ⁻ᵏ</b>, dove C(n, k) è il coefficiente binomiale.",
+      "spiegazioni_alternative": [
+        "Se ripeti n prove indipendenti, ognuna con due esiti (successo/insuccesso), la probabilità di avere k successi è C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ. Il coefficiente conta in quanti ordini possono capitare i successi."
+      ],
+      "esempio_svolto": [
+        "3 lanci di moneta: P(2 teste)",
+        "C(3, 2)·(1/2)²·(1/2)¹ = 3 · 1/8 = <b>3/8</b>."
+      ],
+      "prova": {
+        "domanda": "C(4, 2) =",
+        "opzioni": [
+          "6",
+          "8",
+          "4",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4!/(2!·2!)."
+      },
+      "perche": "pᵏ(1 − p)ⁿ⁻ᵏ è la probabilità di una singola sequenza con k successi; C(n, k) conta in quante sequenze diverse questo può accadere."
+    },
+    {
+      "testo": "<b>Media e varianza della binomiale</b>: <b>E(X) = n·p</b>, <b>Var(X) = n·p·(1 − p)</b>. Se tiri 100 volte una moneta equa, ti aspetti 50 teste, con σ = √(100 · 0,5 · 0,5) = 5.",
+      "spiegazioni_alternative": [
+        "Con n prove e probabilità p ti aspetti n·p successi (100 lanci, p = 0,5: 50 teste). La dispersione è σ = √(n p (1 − p)): per 100 lanci vale √25 = 5. Quindi tra 45 e 55 teste è un risultato normale."
+      ],
+      "esempio_svolto": [
+        "Un tiratore segna con p = 0,7: 20 tiri",
+        "E = 20 · 0,7 = <b>14 canestri</b>.",
+        "σ = √(20 · 0,7 · 0,3) ≈ <b>2,05</b>."
+      ],
+      "prova": {
+        "domanda": "n = 50, p = 0,2: E(X) =",
+        "opzioni": [
+          "10",
+          "40",
+          "0,2",
+          "50"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "n·p."
+      },
+      "perche": "La media è intuitiva (n volte la probabilità). La varianza è massima per p = 1/2: l'incertezza è maggiore quando le due alternative sono equiprobabili."
+    },
+    {
+      "testo": "Esempio completo: un test a risposta multipla ha 5 domande con 4 opzioni. Rispondendo a caso, P(almeno 4 giuste)? p = 1/4. P(4) = C(5,4)·(1/4)⁴·(3/4) = 5 · 3/1024 = 15/1024; P(5) = 1/1024.",
+      "spiegazioni_alternative": [
+        "P(almeno 4 giuste su 5): somma P(4) e P(5). Ogni risposta ha p = 1/4. P(4) = 5·(1/4)⁴·(3/4) = 15/1024; P(5) = (1/4)⁵ = 1/1024. Totale 16/1024 = 1/64 ≈ 1,6%. Rispondere a caso non conviene."
+      ],
+      "esempio_svolto": [
+        "P(almeno 4) = 15/1024 + 1/1024 = 16/1024 = <b>1/64 ≈ 1,6%</b>.",
+        "Rispondere a caso non porta lontano."
+      ],
+      "prova": {
+        "domanda": "P(X = 0) con n = 3 prove e p = 0,5.",
+        "opzioni": [
+          "1/8",
+          "1/2",
+          "3/8",
+          "1/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(1/2)³."
+      },
+      "perche": "\"Almeno\" significa sommare le probabilità di tutti i casi favorevoli."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "P(esattamente 1 testa in 2 lanci).",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "C(2,1)·(1/2)².",
+      "spiegazione": "0,5."
+    },
+    {
+      "domanda": "n = 10, p = 0,3: E(X) =",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "n·p.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "C(5, 2) =",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "5·4/2.",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "n = 100, p = 0,5: σ =",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "√(100·0,25).",
+      "spiegazione": "5."
+    }
+  ]
+}

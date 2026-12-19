@@ -1,0 +1,137 @@
+{
+  "id": "gf2",
+  "titolo": "La tangente e il suo grafico",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La pendenza di una strada si chiama anche \"tangente\" dell'inclinazione. Quando la strada diventa verticale la pendenza esplode: lo stesso succede al grafico della tangente, che ha dei muri che non attraversa mai.",
+    "goals": [
+      "Disegnare e leggere il grafico di tan x",
+      "Spiegare asintoti verticali e periodo π",
+      "Sapere dove tan x non esiste e perché"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>tan x = sin x / cos x</b>. Dove il coseno vale 0 la divisione è impossibile: la tangente <b>non esiste</b> per x = π/2 + kπ. Lì il grafico ha un <b>asintoto verticale</b>: la curva sale (o scende) senza limite avvicinandosi a quella retta. Prova ad avvicinarti a 90°.",
+      "spiegazioni_alternative": [
+        "Come la pendenza: una strada verticale ha pendenza infinita, cioè non ha un numero."
+      ],
+      "prova": {
+        "domanda": "Tra 0 e π, per quale x la tangente non esiste?",
+        "opzioni": [
+          "π/2",
+          "0",
+          "π",
+          "π/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos(π/2) = 0."
+      },
+      "perche": "Se il coseno (cateto adiacente) diventa piccolissimo, il rapporto con il seno diventa enorme. A 90° il segmento della tangente \"va all'infinito\".",
+      "interattivo": true
+    },
+    {
+      "testo": "La tangente si ripete ogni <b>π</b> (non 2π). <b>Dominio</b>: tutti i reali tranne π/2 + kπ. <b>Immagine</b>: <b>tutti i reali</b>. È dispari. In ogni ramo, tra due asintoti, è sempre crescente.",
+      "approfondimento": "Ogni ramo va da −∞ a +∞. I rami sono tutti uguali e distano π l'uno dall'altro. Se la funzione è tan(bx) il periodo diventa π/b.",
+      "spiegazioni_alternative": [
+        "Seno e coseno si ripetono ogni 2π, ma il loro rapporto si ripete già dopo π perché i segni si cancellano."
+      ],
+      "prova": {
+        "domanda": "Quanto vale tan π?",
+        "opzioni": [
+          "0",
+          "1",
+          "Non esiste",
+          "π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin π = 0 e cos π = −1: 0/(−1) = 0."
+      },
+      "perche": "tan(x + π) = sin(x + π)/cos(x + π) = (−sin x)/(−cos x) = tan x. Dopo mezzo giro seno e coseno hanno entrambi cambiato segno: il rapporto è lo stesso.",
+      "interattivo": true
+    },
+    {
+      "testo": "Valori da ricordare: tan 0 = 0, tan(π/6) = √3/3, tan(π/4) = 1, tan(π/3) = √3. Sul grafico la curva incrocia y = 1 in π/4 e poi corre verso l'asintoto. Per gli altri angoli usi il periodo π e il segno.",
+      "spiegazioni_alternative": [
+        "Se l'angolo supera π, togli π: la tangente non cambia. Poi lavori con un angolo piccolo."
+      ],
+      "esempio_svolto": [
+        "Quanto vale tan(3π/4)?",
+        "3π/4 = π − π/4: secondo quadrante, dove seno > 0 e coseno < 0.",
+        "Quindi la tangente è negativa, con lo stesso valore assoluto di tan(π/4) = 1.",
+        "tan(3π/4) = <b>−1</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale tan(5π/4)?",
+        "opzioni": [
+          "1",
+          "−1",
+          "0",
+          "Non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5π/4 = π/4 + π, e il periodo è π: tan(5π/4) = tan(π/4) = 1."
+      },
+      "perche": "È la tabella dei valori notevoli vista sul grafico. Il periodo π ti permette di ridurre qualsiasi angolo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il periodo di y = tan x?",
+      "opzioni": [
+        "π",
+        "2π",
+        "π/2",
+        "4π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π",
+      "spiegazione": "Si ripete ogni π."
+    },
+    {
+      "domanda": "In quale punto tan x non esiste?",
+      "opzioni": [
+        "π/2",
+        "π",
+        "0",
+        "π/4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/2",
+      "spiegazione": "Perché cos(π/2) = 0."
+    },
+    {
+      "domanda": "Quanto vale tan(π/4)?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "A 45° seno e coseno sono uguali.",
+      "spiegazione": "√2/2 diviso √2/2 = 1."
+    },
+    {
+      "domanda": "tan x è uguale a…",
+      "opzioni": [
+        "sin x / cos x",
+        "cos x / sin x",
+        "sin x · cos x",
+        "1 / sin x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sin x / cos x",
+      "spiegazione": "È la definizione."
+    },
+    {
+      "domanda": "Quali valori può assumere tan x?",
+      "opzioni": [
+        "Tutti i reali",
+        "Da −1 a 1",
+        "Solo positivi",
+        "Da 0 a 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Tutti i reali",
+      "spiegazione": "Nei rami cresce da −∞ a +∞."
+    }
+  ]
+}

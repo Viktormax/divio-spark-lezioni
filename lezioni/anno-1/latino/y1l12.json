@@ -1,0 +1,174 @@
+{
+  "id": "y1l12",
+  "titolo": "Imperativo e infinito",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Due forme verbali che non hanno soggetto: l'imperativo (un ordine) e l'infinito (il nome del verbo). Sono brevi, ma le forme irregolari dell'imperativo e le quattro forme dell'infinito richiedono attenzione.",
+    "goals": [
+      "Formare l'imperativo presente (ama, amate) e le forme irregolari dic, duc, fac",
+      "Esprimere il divieto con noli e nolite",
+      "Riconoscere i quattro infiniti: presente e perfetto, attivo e passivo",
+      "Usare l'infinito come soggetto o dopo debeo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>imperativo presente</b> serve per ordinare. La 2ª persona singolare è il <b>tema</b> senza desinenza: <b>ama!, mone!, rege!, audi!, cape!</b>. La 2ª plurale è <b>-te</b>: <b>amate, monete, regite, audite, capite</b> (nella 3ª la -i- è breve di collegamento). Quattro verbi perdono la -e: <b>dic</b> (da dico), <b>duc</b> (da duco), <b>fac</b> (da facio), <b>fer</b> (da fero); i plurali sono regolari (<i>dicite, ducite, facite</i>). Il divieto non si fa con <i>non</i> + imperativo ma con <b>noli</b> (singolare) e <b>nolite</b> (plurale) + infinito: <b>Noli timere!</b> («Non temere!»), <b>Nolite timere!</b> («Non temete!»). Noli e nolite sono gli imperativi di <i>nolo</i> («non voglio»), per questo l'ordine negativo ha la forma «non volere + infinito».",
+      "approfondimento": "Attenzione alle ambiguità. <b>Rege</b> (imperativo di rego) e <b>regere</b> (infinito) sono diversi; <b>veni</b> è imperativo di venio ma anche perfetto (<i>veni</i>, «sono venuto»); l'imperativo futuro (<i>amato</i>, «amerai») e l'imperativo passivo esistono ma sono rari nei testi del primo anno.",
+      "spiegazioni_alternative": [
+        "ama! amate! · mone! monete! · rege! regite! · audi! audite! · cape! capite!",
+        "Divieto: noli / nolite + infinito. Esempio: Noli timere!"
+      ],
+      "esempio_svolto": [
+        "Formare l'ordine «Ascoltate il maestro!»",
+        "Verbo: audio, audire (4ª). Imperativo 2ª plurale: tema audi- + -te → <b>audite</b>.",
+        "Oggetto: magistrum (accusativo singolare).",
+        "Frase: <b>Audite magistrum!</b>"
+      ],
+      "prova": {
+        "domanda": "Qual è l'imperativo singolare di «duco, ducis, duxi, ductum, ducere»?",
+        "opzioni": [
+          "ducite, la forma del plurale",
+          "duce, regolare come rege",
+          "duci, regolare come audi",
+          "duc, senza -e, come dic e fac"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Duco, dico, facio, fero perdono la -e: duc, dic, fac, fer. Duce, duci e ducite sono errori o forme plurali."
+      },
+      "perche": "Il singolare dell'imperativo è il tema puro: non ha desinenza perché non ha bisogno di indicare la persona (parli sempre a «tu»). Le forme brevi dic, duc, fac, fer sono antiche e nate per motivi di pronuncia: i parlanti le hanno conservate perché i verbi sono molto usati.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>infinito</b> è il nome del verbo (non ha persona). <b>Presente attivo</b>: <b>amare, monere, regere, audire, capere</b> (la desinenza -re riconosce la coniugazione). <b>Presente passivo</b>: <b>amari, moneri, regi, audiri, capi</b> («essere amato»). Nella 3ª e nei verbi in -io il passivo perde la -re e la -e-: <i>regi</i>, <i>capi</i>. <b>Perfetto attivo</b>: tema del perfetto + <b>-isse</b>: <b>amavisse, monuisse, rexisse</b> («aver amato»). <b>Perfetto passivo</b>: participio perfetto + <b>esse</b>: <b>amatus esse</b> («essere stato amato»). Usi base dell'infinito. 1) <b>Soggetto</b> o parte nominale del predicato: <b>Errare humanum est</b> (<i>errare</i> è soggetto; <i>humanum</i>, neutro, è parte nominale del predicato). 2) Dopo <b>debeo</b> («devo»): <b>Pueri debent discere.</b> («I ragazzi devono studiare.») 3) Dopo <b>noli/nolite</b> nel divieto. Per la traduzione l'infinito presente italiano rende il latino: «amare». L'infinito perfetto si traduce «aver amato» (attivo) o «essere stato amato» (passivo).",
+      "approfondimento": "Un passivo particolare è la 2ª singolare in -re (<i>amare</i>): da non confondere con l'infinito attivo, e il contesto (soggetto «tu», senso passivo) chiarisce. Il verbo <i>sum</i> ha l'infinito presente <b>esse</b> e il perfetto <b>fuisse</b> (fu- + -isse). Da <i>esse</i> viene l'infinito perfetto passivo: <i>amatus esse</i>.",
+      "spiegazioni_alternative": [
+        "Infinito presente: -are, -ere, -ere, -ire, -ere (att.); -ari, -eri, -i, -iri, -i (pass.).",
+        "Perfetto attivo: tema + -isse. Perfetto passivo: participio + esse."
+      ],
+      "esempio_svolto": [
+        "Tradurre Pueri discere debent",
+        "discere: infinito presente di disco (3ª). debent: presente di debeo, 3ª plurale.",
+        "Soggetto: pueri (nominativo plurale).",
+        "Traduzione: «I ragazzi devono imparare.»"
+      ],
+      "prova": {
+        "domanda": "Che forma è «amavisse»?",
+        "opzioni": [
+          "Infinito perfetto attivo: aver amato",
+          "Infinito presente passivo: essere amato",
+          "Perfetto: essi hanno amato",
+          "Infinito perfetto passivo: essere stato amato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tema del perfetto amav- + -isse = infinito perfetto attivo: «aver amato». Il passivo sarebbe amatus esse."
+      },
+      "perche": "L'infinito latino non ha un tempo assoluto: dice solo se l'azione è <b>contemporanea</b> (presente) o <b>anteriore</b> (perfetto) rispetto al verbo da cui dipende. Questa distinzione ti sarà indispensabile con l'infinitiva, che incontrerai nel secondo anno.",
+      "interattivo": true
+    },
+    {
+      "testo": "Metodo per le frasi con imperativo e infinito: 1) cerca il <b>verbo di modo finito</b> (imperativo o indicativo) con la sua persona; 2) se compare <b>noli/nolite</b>, l'ordine è un divieto e l'infinito che segue è il verbo principale del divieto; 3) se c'è un infinito senza altro, chiediti se è soggetto, parte nominale o dipende da un verbo come <i>debeo</i>. Esempio: <b>Pueri, audite magistrum et nolite dormire!</b> <i>Pueri</i> è vocativo plurale (si chiamano i ragazzi), <i>audite</i> è imperativo 2ª plurale di audio, <i>magistrum</i> è oggetto, <i>nolite dormire</i> è un divieto con l'infinito di dormio. Traduzione: «Ragazzi, ascoltate il maestro e non dormite!» Un secondo esempio: <b>Noli turbare circulos meos</b> (frase che la tradizione attribuisce ad Archimede): «Non turbare i miei cerchi.» <i>turbare</i> è l'infinito di turbo, <i>circulos meos</i> l'oggetto.",
+      "approfondimento": "In prosa classica un divieto si poteva esprimere anche con <i>ne</i> + congiuntivo (<i>ne timeas</i>), che studierai dopo. Per ora ti basta <i>noli/nolite</i> + infinito. Non esiste <i>non ama</i> con valore di divieto.",
+      "spiegazioni_alternative": [
+        "Ordine: imperativo. Divieto: noli/nolite + infinito. Esempio: Noli timere!",
+        "Soggetto infinito: Errare humanum est."
+      ],
+      "esempio_svolto": [
+        "Tradurre Nolite ire",
+        "nolite: imperativo plurale di nolo. ire: infinito di eo (andare).",
+        "Insieme: divieto rivolto a più persone.",
+        "Traduzione: «Non andate!»"
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Noli timere!»?",
+        "opzioni": [
+          "Non temono!",
+          "Non temere!",
+          "Temi!",
+          "Non hai temuto"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "noli + infinito = divieto al singolare: «non temere!». Le altre cambiano modo o tempo."
+      },
+      "perche": "Il divieto latino usa un verbo che significa «non volere». Perciò l'ordine negativo ha due verbi: noli + infinito. Questo non è un'invenzione grammaticale arbitraria: in italiano si dice anche «non voler fare».",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è l'imperativo singolare di «rego»?",
+      "opzioni": [
+        "regere, che è l'infinito",
+        "regi, con la -i",
+        "rege, il tema senza desinenza",
+        "regite, che è plurale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "rege, il tema senza desinenza",
+      "spiegazione": "L'imperativo singolare è il tema: rege. Regere è infinito, regite plurale."
+    },
+    {
+      "domanda": "Come si traduce «Nolite timere»?",
+      "opzioni": [
+        "Non temere",
+        "Voi non temeste",
+        "Non temevate",
+        "Non temete"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Non temete",
+      "spiegazione": "nolite è plurale: «non temete». Il singolare sarebbe noli."
+    },
+    {
+      "domanda": "Qual è l'imperativo singolare di «facio»?",
+      "opzioni": [
+        "fac, senza -e",
+        "faci, come audi",
+        "face, regolare",
+        "facite, plurale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "fac, senza -e",
+      "spiegazione": "Facio, dico, duco e fero perdono la -e: fac, dic, duc, fer."
+    },
+    {
+      "domanda": "Che cos'è «amavisse»?",
+      "opzioni": [
+        "Infinito presente passivo",
+        "Infinito perfetto attivo",
+        "Infinito perfetto passivo",
+        "Perfetto indicativo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Infinito perfetto attivo",
+      "spiegazione": "tema amav- + -isse = infinito perfetto attivo, «aver amato»."
+    },
+    {
+      "domanda": "Quante delle forme ama, amate, amare, amari, amavisse, amatus esse sono infiniti?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Ama e amate sono imperativi.",
+      "spiegazione": "Infiniti: amare, amari, amavisse, amatus esse (4). Ama e amate sono imperativi."
+    },
+    {
+      "domanda": "In «Pueri, audite magistrum et nolite dormire!» quanti verbi sono all'imperativo?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Dormire è infinito.",
+      "spiegazione": "audite e nolite sono imperativi (2); dormire è l'infinito che completa nolite."
+    },
+    {
+      "domanda": "Che funzione ha «errare» in «Errare humanum est»?",
+      "opzioni": [
+        "Parte nominale del predicato",
+        "Complemento oggetto",
+        "Soggetto",
+        "Complemento di mezzo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Soggetto",
+      "spiegazione": "L'infinito errare è il soggetto; humanum è la parte nominale del predicato (neutro, perché l'infinito è neutro)."
+    }
+  ]
+}

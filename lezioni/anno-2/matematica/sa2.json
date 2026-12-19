@@ -1,0 +1,115 @@
+{
+  "id": "sa2",
+  "titolo": "Indici di posizione: media, moda, mediana",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Per riassumere mille numeri in uno si usa un indice. Ma quale? Dipende da cosa vuoi dire: la media considera tutti i valori, la mediana il centro, la moda il più frequente.",
+    "goals": [
+      "Calcolare media aritmetica, moda e mediana",
+      "Capire quando conviene ciascuna",
+      "Vedere l'effetto dei valori anomali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Media aritmetica</b>: somma dei valori diviso il loro numero. <b>Moda</b>: il valore più frequente. <b>Mediana</b>: il valore centrale dei dati ordinati (se sono pari, la media dei due centrali).",
+      "spiegazioni_alternative": [
+        "La media dice il valore \"equilibrato\", la moda il più frequente, la mediana quello al centro. Esempio: 2, 3, 3, 5, 9: media 4,4; moda 3; mediana 3."
+      ],
+      "esempio_svolto": [
+        "Voti: 5, 6, 6, 7, 9",
+        "Media: 33/5 = <b>6,6</b>.",
+        "Moda: <b>6</b>. Mediana: <b>6</b>."
+      ],
+      "prova": {
+        "domanda": "Dati: 2, 4, 4, 10. Mediana?",
+        "opzioni": [
+          "4",
+          "5",
+          "10",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Centrali 4 e 4."
+      },
+      "perche": "Tre modi di dire \"valore tipico\", con significati diversi: la media è il baricentro, la mediana il punto che divide a metà, la moda il più comune.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Valori anomali</b> (outlier): la media si lascia trascinare, la mediana no. Se in un gruppo c'è un valore molto più alto o basso, la mediana descrive meglio il caso tipico.",
+      "spiegazioni_alternative": [
+        "Un valore estremo sposta molto la media ma non la mediana. Esempio: stipendi 1000, 1100, 1200, 1300, 10000: media 2920, mediana 1200. La mediana descrive meglio il caso tipico."
+      ],
+      "esempio_svolto": [
+        "Dati: 1, 2, 3, 4, 100",
+        "Media: 110/5 = <b>22</b> (poco rappresentativa).",
+        "Mediana: <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "Per descrivere un caso tipico con un valore anomalo conviene…",
+        "opzioni": [
+          "la mediana",
+          "la media",
+          "la somma",
+          "il massimo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non si lascia trascinare."
+      },
+      "perche": "Se in un paese 9 persone guadagnano 1000 e una 100000, la media sale a 10900 e non dice nulla sul caso tipico; la mediana resta 1000."
+    },
+    {
+      "testo": "<b>Media ponderata</b>: ogni valore ha un peso. Si calcola la somma dei prodotti valore · peso e si divide per la somma dei pesi.",
+      "spiegazioni_alternative": [
+        "Nella media ponderata ogni valore conta di più o di meno. Moltiplica ogni valore per il suo peso, somma tutto, dividi per la somma dei pesi. Esempio: voto 8 con peso 2 e voto 6 con peso 1: (8·2 + 6·1)/3 = 7,33."
+      ],
+      "esempio_svolto": [
+        "Voto 8 con peso 3, voto 6 con peso 1",
+        "(8 · 3 + 6 · 1)/(3 + 1) = 30/4 = <b>7,5</b>."
+      ],
+      "prova": {
+        "domanda": "Voti 7 (peso 2) e 10 (peso 1): media ponderata?",
+        "opzioni": [
+          "8",
+          "8,5",
+          "9",
+          "7"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(14 + 10)/3."
+      },
+      "perche": "È la media che usi per la media dei voti con i crediti: una materia da 8 ore pesa più di una da 2."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dati: 3, 5, 7, 9. Media?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "24/4.",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "Dati: 2, 3, 3, 4, 8. Moda?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Il più frequente.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Dati: 1, 3, 4, 8, 9. Mediana?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Il valore centrale.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "Voti 6 (peso 1) e 9 (peso 3): media ponderata?",
+      "risposta_numerica": 8.25,
+      "tolleranza": 0.01,
+      "suggerimento": "(6 + 27)/4.",
+      "spiegazione": "8,25."
+    }
+  ]
+}

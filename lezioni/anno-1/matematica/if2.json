@@ -1,0 +1,129 @@
+{
+  "id": "if2",
+  "titolo": "Fogli di calcolo: formule, grafici e simulazioni",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un foglio di calcolo è il modo più rapido per fare esperimenti con i numeri: cambi un dato e tutto si aggiorna. Serve in matematica, in fisica e nella vita.",
+    "goals": [
+      "Usare celle, riferimenti e formule",
+      "Distinguere riferimenti relativi e assoluti",
+      "Costruire una tabella di valori",
+      "Rappresentare i dati in un grafico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il foglio ha <b>celle</b> identificate da colonna e riga (A1, B3). Una formula inizia con <b>=</b>: <b>=A1+B1</b>, <b>=A1*B1</b>, <b>=SOMMA(A1:A10)</b>, <b>=MEDIA(B1:B10)</b>, <b>=RADQ(A1)</b>. Se cambi A1, il risultato si aggiorna. Si \"trascina\" una formula in giù per copiarla alle righe successive: i riferimenti <b>relativi</b> (A1) si spostano, quelli <b>assoluti</b> ($A$1) restano fissi. Esempio: percentuale su un totale in $B$10.",
+      "spiegazioni_alternative": [
+        "Quando trascini in giù, A1 diventa A2, A3... Se vuoi che resti A1 scrivi $A$1.",
+        "Per cambiare tutte le formule basta cambiare quella iniziale e ritrascinare."
+      ],
+      "esempio_svolto": [
+        "Colonna A: tempi 0, 1, 2, ... Colonna B: s = 0,5·9,8·A² → in B2 scrivi =0,5*9,8*A2^2 e trascina.",
+        "A t = 3 s: <b>44,1 m</b>"
+      ],
+      "prova": {
+        "domanda": "Per tenere fissa la cella B10 trascinando una formula si scrive…",
+        "opzioni": [
+          "$B$10",
+          "B10",
+          "B$",
+          "#B10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Riferimento assoluto."
+      },
+      "perche": "Il foglio è un piccolo linguaggio di programmazione: le celle sono variabili, le formule sono funzioni. Separare dati e formule permette di rifare i calcoli cambiando un solo numero."
+    },
+    {
+      "testo": "<b>Tabelle di valori e grafici</b>: per studiare una funzione, costruisci una colonna di x (0; 0,5; 1; …) e una di y = f(x), poi seleziona e inserisci un <b>grafico a dispersione (XY)</b>. Per dati sperimentali puoi aggiungere una <b>linea di tendenza</b> e visualizzare equazione e R². Un grafico a barre è per categorie, a dispersione per due grandezze numeriche. Esempio: ripeti la misura del periodo di un pendolo con lunghezze diverse e controlla T² ∝ L.",
+      "spiegazioni_alternative": [
+        "Per tracciare funzioni: x in prima colonna, formula in seconda, grafico XY con linee."
+      ],
+      "esempio_svolto": [
+        "Dati pendolo L (m): 0,25; 0,5; 1; T (s): 1,0; 1,4; 2,0. T² = 1; 1,96; 4: proporzionale a L con costante ≈ 4."
+      ],
+      "prova": {
+        "domanda": "Per due grandezze numeriche si usa un grafico…",
+        "opzioni": [
+          "a dispersione",
+          "a torta",
+          "a barre di categorie",
+          "nessuno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "XY."
+      },
+      "perche": "Il grafico trasforma una tabella in una forma che l'occhio legge subito. La linea di tendenza stima la legge nascosta nei dati con una procedura statistica (regressione)."
+    },
+    {
+      "testo": "<b>Simulare e verificare</b>. Esempi: tabella di ammortamento semplice; moto uniformemente accelerato (colonne t, v, s); lancio di due dadi (=CASUALE.TRA(1;6)) e conteggio delle somme su 1000 prove, per vedere la legge dei grandi numeri; media e dispersione dei voti. Buone pratiche: etichetta le colonne, scrivi le unità, separa i dati dalle costanti (in celle ben visibili), controlla qualche risultato a mano. Per l'<b>errore</b>: una formula che sembra giusta può riferirsi alla cella sbagliata.",
+      "spiegazioni_alternative": [
+        "Controllo rapido: fai un calcolo a mano di una riga e confrontalo con quello del foglio."
+      ],
+      "esempio_svolto": [
+        "Lancio due dadi 1000 volte: la somma 7 esce circa 1000/6 ≈ <b>167</b> volte, la somma 2 circa 28."
+      ],
+      "prova": {
+        "domanda": "Con più prove la frequenza di un evento tende a…",
+        "opzioni": [
+          "la sua probabilità",
+          "zero",
+          "uno",
+          "un numero casuale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Legge dei grandi numeri."
+      },
+      "perche": "Simulare è sperimentare senza strumenti: confronti la teoria (probabilità 1/6) con i dati prodotti. Più prove, più la frequenza si avvicina alla probabilità."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "=SOMMA(A1:A4) con A1..A4 = 2, 5, 7, 6",
+      "risposta_numerica": 20,
+      "tolleranza": 0.05,
+      "suggerimento": "2+5+7+6.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "=MEDIA(10;20;30;40)",
+      "risposta_numerica": 25,
+      "tolleranza": 0.05,
+      "suggerimento": "100/4.",
+      "spiegazione": "25."
+    },
+    {
+      "domanda": "B2 = 3*A2 trascinata in B3 diventa…",
+      "opzioni": [
+        "3*A3",
+        "3*A2",
+        "3*B3",
+        "A3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3*A3",
+      "spiegazione": "Relativo."
+    },
+    {
+      "domanda": "s = ½·9,8·t², t = 2: s (m)",
+      "risposta_numerica": 19.6,
+      "tolleranza": 0.1,
+      "suggerimento": "4,9·4.",
+      "spiegazione": "19,6."
+    },
+    {
+      "domanda": "Una formula in Excel/Fogli inizia con…",
+      "opzioni": [
+        "=",
+        "#",
+        "$",
+        "@"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "=",
+      "spiegazione": "Il segno uguale."
+    }
+  ]
+}

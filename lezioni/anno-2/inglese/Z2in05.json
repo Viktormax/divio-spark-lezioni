@@ -1,0 +1,338 @@
+{
+  "id": "Z2in05",
+  "titolo": "Must, have to, should",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Cartello in un museo inglese: «You mustn't touch the paintings.» Un altro cartello, all'ingresso: «You don't have to pay on Sundays.» Le due frasi sembrano simili, ma una vieta e l'altra dice «puoi anche non farlo». Confonderle può costare caro.",
+    "goals": [
+      "Esprimere obbligo con must e have to",
+      "Distinguere mustn't da don't have to",
+      "Dare consigli con should e ought to",
+      "Usare had to per l'obbligo nel passato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Must</b> e <b>have to</b> esprimono <b>obbligo</b>. <b>Must</b>: l'obbligo viene da chi parla o da una regola forte (<i>I must call my mother</i>, <i>You must wear a helmet</i>). <b>Have to</b>: l'obbligo viene dall'esterno, da orari e regole (<i>I have to get up at six for school</i>). Con he/she/it: <i>has to</i>. Domanda e negativa di have to vogliono <b>do</b>: <i>Do you have to wear a uniform?</i>",
+      "esempio_svolto": [
+        "Scegli la forma",
+        "Frase: «Anna (work) on Saturday, because her shop opens at nine.»",
+        "Obbligo esterno, orario: has to.",
+        "Frase: Anna has to work on Saturday.",
+        "Domanda: Does Anna have to work on Saturday?"
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Do she have to wear a uniform?",
+          "Does she have to wear a uniform?",
+          "Has she to wear a uniform?",
+          "Does she has to wear a uniform?"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con have to la domanda vuole do/does e poi have to."
+      },
+      "perche": "In pratica must e have to sono quasi intercambiabili nell'affermativa. La differenza vera si vede nella negativa, e nel passato dove must non esiste.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Mustn't</b> e <b>don't have to</b> hanno significati <b>opposti</b>. <b>Mustn't</b> = è <b>vietato</b>: <i>You mustn't smoke here.</i> <b>Don't have to</b> (o <i>needn't</i>) = <b>non è necessario</b>, ma puoi farlo: <i>You don't have to come, but you can.</i> Per fare attenzione: in italiano «non devi» copre entrambi.",
+      "esempio_svolto": [
+        "Scegli il significato",
+        "Frase: «You don't have to pay for the museum on Sundays.»",
+        "Non è necessario: è gratis, ma pagare non è vietato.",
+        "Frase simile: You mustn't touch the paintings (vietato).",
+        "Controllo: se togli il don't, non cambia il verbo: have to = obbligo."
+      ],
+      "prova": {
+        "domanda": "Quale frase significa «è vietato»?",
+        "opzioni": [
+          "You haven't to enter the lab alone.",
+          "You mustn't enter the lab alone.",
+          "You don't have to enter the lab alone.",
+          "You needn't enter the lab alone."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Mustn't indica divieto. Le altre dicono che non è necessario."
+      },
+      "perche": "Una regola mnemonica: <i>mustn't</i> = «assolutamente no». <i>don't have to</i> = «come vuoi». Una fa male se ignorata, l'altra no.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Should</b> e <b>ought to</b> danno un <b>consiglio</b> o dicono che «sarebbe giusto». <i>You should drink more water. She ought to see a doctor.</i> Negativa: <i>shouldn't</i>. Domanda: <i>Should I tell him?</i> È più debole di must: l'altro è libero di scegliere. Altri modi per consigliare: <i>If I were you, I would...</i> e <i>Why don't you...?</i>",
+      "esempio_svolto": [
+        "Scegli la forza",
+        "Situazione: il tuo amico ha mal di testa da tre giorni.",
+        "Consiglio: You should see a doctor.",
+        "Il medico dice: You must stay in bed.",
+        "Un'idea leggera: You could try a hot drink."
+      ],
+      "prova": {
+        "domanda": "Completa: «You look tired. You ___ go to bed earlier.»",
+        "opzioni": [
+          "don't have to",
+          "ought",
+          "should",
+          "mustn't"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È un consiglio: should. Ought vorrebbe to (ought to)."
+      },
+      "perche": "Se un amico dice <i>You should rest</i>, può non seguirti. Se un medico dice <i>You must rest</i>, devi farlo. La scala serve a scegliere quanta pressione mettere.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Nel passato</b> must non esiste: si usa <b>had to</b>. <i>Yesterday I had to wait for an hour.</i> Negativa: <i>didn't have to</i> (non era necessario): <i>We didn't have to wear uniforms at primary school.</i> Domanda: <i>Did you have to...?</i> Per il futuro: <i>will have to</i>. Per «avrei dovuto» (rimpianto) si usa <b>should have + participio</b>: <i>I should have studied.</i>",
+      "esempio_svolto": [
+        "Metti al passato",
+        "Frase presente: «I must finish the report.»",
+        "Must non ha il passato: have to diventa had to.",
+        "Frase: I had to finish the report.",
+        "Negativa: I didn't have to finish the report."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Yesterday we had to leave early.",
+          "Yesterday we must leave early.",
+          "Yesterday we musted leave early.",
+          "Yesterday we had leave early."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Passato di obbligo: had to + infinito."
+      },
+      "perche": "Gli italiani dicono «ho dovuto» e «dovrò» con lo stesso verbo. In inglese must resta fermo al presente e tutto il resto passa a have to.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase indica un divieto?",
+      "opzioni": [
+        "You needn't park here.",
+        "You shouldn't park here, maybe.",
+        "You mustn't park here.",
+        "You don't have to park here."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "You mustn't park here.",
+      "spiegazione": "Mustn't = divieto."
+    },
+    {
+      "domanda": "Completa: «You ___ come with us if you don't want to.»",
+      "opzioni": [
+        "mustn't have to",
+        "can't have to",
+        "must have to",
+        "don't have to"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "don't have to",
+      "spiegazione": "Non è necessario ma puoi: don't have to."
+    },
+    {
+      "domanda": "Completa: «Last week I ___ stay at home because I was ill.»",
+      "opzioni": [
+        "must to",
+        "had to",
+        "must",
+        "have to"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "had to",
+      "spiegazione": "Must non ha il passato: had to."
+    },
+    {
+      "domanda": "Quale frase è un consiglio?",
+      "opzioni": [
+        "You must eat more fruit.",
+        "You have to eat more fruit.",
+        "You are eating more fruit.",
+        "You should eat more fruit."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "You should eat more fruit.",
+      "spiegazione": "Should dà un consiglio; must e have to un obbligo."
+    },
+    {
+      "domanda": "Quale domanda è corretta?",
+      "opzioni": [
+        "Must we to wear a helmet?",
+        "Do we have to wear a helmet?",
+        "Have we to wear a helmet?",
+        "Do we must wear a helmet?"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Do we have to wear a helmet?",
+      "spiegazione": "Con have to la domanda vuole do/does."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "She has to finish today.",
+        "She should finish today.",
+        "She musts finish today.",
+        "She must finish today."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "She musts finish today.",
+      "spiegazione": "Must non prende -s: she must."
+    },
+    {
+      "domanda": "Traduci: «Non dovevi comprare niente.»",
+      "opzioni": [
+        "You hadn't to buy anything.",
+        "You not must buy anything.",
+        "You didn't have to buy anything.",
+        "You mustn't buy anything."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "You didn't have to buy anything.",
+      "spiegazione": "Nel passato: didn't have to (non era necessario)."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in05-a",
+      "type": "completa",
+      "lez": "Z2in05",
+      "liv": "base",
+      "titolo": "Must, mustn't, have to",
+      "q": "Completa con must, mustn't, have to o don't have to.",
+      "lingua": "en",
+      "righe": [
+        "You {{t:mustn't|must not}} run in the corridor. It is dangerous.",
+        "I {{t:have to}} get up at six on weekdays.",
+        "You {{t:don't have to|do not have to}} come, but you can.",
+        "Drivers {{t:must}} stop at a red light."
+      ],
+      "hint": [
+        "Mustn't = vietato. Don't have to = non necessario."
+      ],
+      "svolto": [
+        "Vietato: mustn't.",
+        "Obbligo esterno: have to.",
+        "Non necessario: don't have to.",
+        "Regola forte: must."
+      ]
+    },
+    {
+      "id": "esz2in05-b",
+      "type": "problema",
+      "lez": "Z2in05",
+      "liv": "medio",
+      "titolo": "Obbligo, divieto, consiglio",
+      "q": "Scegli la frase giusta.",
+      "lingua": "en",
+      "min": 5,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale frase dice che è vietato fotografare?",
+          "o": [
+            "You mustn't take photos here.",
+            "You don't have to take photos here.",
+            "You needn't take photos here.",
+            "You haven't to take photos here."
+          ],
+          "a": 0,
+          "svolto": [
+            "Mustn't = divieto."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è un consiglio?",
+          "o": [
+            "You had to go to bed earlier.",
+            "You mustn't go to bed earlier.",
+            "You should go to bed earlier.",
+            "You must go to bed earlier."
+          ],
+          "a": 2,
+          "svolto": [
+            "Should dà un consiglio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Completa: «Yesterday I ___ finish my homework before dinner.»",
+          "o": [
+            "should to",
+            "had to",
+            "must",
+            "have to"
+          ],
+          "a": 1,
+          "svolto": [
+            "Must non ha il passato: had to."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale domanda è corretta?",
+          "o": [
+            "Do we must wear a uniform?",
+            "Must we to wear a uniform?",
+            "Do we have to wear a uniform?",
+            "Have we to wear a uniform?"
+          ],
+          "a": 2,
+          "svolto": [
+            "Have to vuole do/does nella domanda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in05-c",
+      "type": "ordina",
+      "lez": "Z2in05",
+      "liv": "verifica",
+      "titolo": "Il regolamento",
+      "q": "Metti in ordine le frasi di un regolamento di piscina.",
+      "lingua": "en",
+      "items": [
+        "You must shower before you swim.",
+        "You mustn't run near the pool.",
+        "Children under ten have to be with an adult.",
+        "You don't have to bring a towel: we sell them here."
+      ],
+      "nota": "Obbligo, divieto, obbligo esterno, assenza di obbligo."
+    },
+    {
+      "id": "esz2in05-as",
+      "type": "completa",
+      "lez": "Z2in05",
+      "liv": "medio",
+      "titolo": "Ascolto: le regole del campo",
+      "q": "Ascolta il messaggio e completa le frasi con una parola.",
+      "lingua": "en",
+      "ascolta": {
+        "testo": [
+          "Coach: Listen, everyone. You must arrive by nine. You mustn't bring your phones on the pitch.",
+          "Coach: You don't have to bring lunch: we provide it. But you should bring a water bottle."
+        ],
+        "voce": "en-GB",
+        "riascolti": 2,
+        "trad": "L'allenatore dice di arrivare entro le nove, di non portare il telefono in campo, di non portare il pranzo (è offerto) e di portare una bottiglia d'acqua."
+      },
+      "righe": [
+        "You {{t:must}} arrive by nine.",
+        "You {{t:mustn't|must not}} bring your phones on the pitch.",
+        "You {{t:don't have to|do not have to}} bring lunch.",
+        "You {{t:should}} bring a water bottle."
+      ],
+      "hint": [
+        "Riascolta e pensa: obbligo, divieto, non necessario, consiglio."
+      ],
+      "svolto": [
+        "Arrive by nine: must.",
+        "Phones: mustn't.",
+        "Lunch: don't have to.",
+        "Water bottle: should."
+      ]
+    }
+  ]
+}

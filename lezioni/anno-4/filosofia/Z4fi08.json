@@ -1,0 +1,301 @@
+{
+  "id": "Z4fi08",
+  "titolo": "Cartesio: il metodo e il dubbio",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Sei sicuro di non essere in un sogno in questo momento? Nei sogni il letto, le mani, la stanza sembrano reali come ora. Cartesio parte da questa inquietudine per cercare una conoscenza che resista a qualsiasi dubbio.",
+    "goals": [
+      "Descrivere le quattro regole del metodo",
+      "Spiegare il modello matematico e il piano cartesiano",
+      "Distinguere dubbio metodico e iperbolico (sensi, sogno, genio maligno)",
+      "Distinguere dubbio e scetticismo",
+      "Spiegare la morale provvisoria"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "René Descartes (in italiano Cartesio, 1596-1650), francese, studia dai gesuiti e vive soprattutto nei Paesi Bassi. Si accorge che molte cose studiate sono discusse e incerte, tranne la matematica. Decide di ricominciare da capo, per costruire una conoscenza senza dubbi. Lo racconta nel <i>Discorso sul metodo</i> (1637), scritto in francese e non in latino, per essere letto da chiunque.",
+      "prova": {
+        "domanda": "Perché Cartesio vuole ricominciare da capo?",
+        "opzioni": [
+          "Perché molte conoscenze studiate sono incerte e discusse",
+          "Perché i libri costavano troppo per gli studenti",
+          "Perché la Chiesa vietava lo studio della matematica",
+          "Perché non conosceva il latino dei suoi maestri"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cerca certezza dove i saperi ricevuti sono dubbi."
+      },
+      "perche": "Il metodo nasce da un'insoddisfazione: l'incertezza dei saperi ricevuti."
+    },
+    {
+      "testo": "Nel <i>Discorso</i> (parte II) propone quattro regole, ispirate alla matematica. <b>1. Evidenza</b>: accettare per vero solo ciò che appare chiaro e distinto. <b>2. Analisi</b>: dividere ogni problema in parti semplici. <b>3. Sintesi</b>: procedere in ordine dal semplice al complesso. <b>4. Enumerazione</b>: fare elenchi e rassegne complete, per non dimenticare nulla.",
+      "esempio_svolto": [
+        "Applico le regole: perché il mio sito è lento?",
+        "Evidenza: non do per scontata la causa; parto da ciò che misuro.",
+        "Analisi: separo rete, server, immagini, codice.",
+        "Sintesi: verifico un pezzo alla volta, dal più semplice.",
+        "Enumerazione: alla fine ricontrollo che nessuna parte sia rimasta fuori."
+      ],
+      "prova": {
+        "domanda": "Dividere un problema difficile in parti più piccole è...",
+        "opzioni": [
+          "la prima regola, l'evidenza",
+          "la terza regola, la sintesi",
+          "la quarta regola, l'enumerazione",
+          "la seconda regola, l'analisi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Analisi significa scomporre."
+      },
+      "perche": "Sono regole generali: valgono per un problema di matematica come per uno di vita."
+    },
+    {
+      "testo": "Leggi la prima regola, la più importante, nella parafrasi.",
+      "perche": "È la regola dell'evidenza: nessun giudizio senza chiarezza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Perché la matematica? Perché procede per passi evidenti e dà certezze. Nella <i>Geometria</i> (1637) Cartesio unisce algebra e geometria: ogni punto del piano è una coppia di numeri (x; y), ogni curva un'equazione. Il sistema si chiama «cartesiano» dal nome latino dell'autore, Cartesius. Con le coordinate la distanza fra due punti si calcola con il teorema di Pitagora.",
+      "esempio_svolto": [
+        "Distanza fra A(1; 2) e B(4; 6)",
+        "Δx = 4 − 1 = 3.",
+        "Δy = 6 − 2 = 4.",
+        "d² = 3² + 4² = 25.",
+        "d = 5."
+      ],
+      "prova": {
+        "domanda": "Il punto (3; −2) si trova...",
+        "opzioni": [
+          "3 a sinistra dell'origine e 2 sopra",
+          "2 a destra dell'origine e 3 sotto",
+          "2 a sinistra dell'origine e 3 sopra",
+          "3 a destra dell'origine e 2 sotto"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "x = 3 a destra, y = −2 verso il basso."
+      },
+      "perche": "La geometria diventa calcolo: è un modello di metodo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>dubbio metodico</b> mette in dubbio tutto ciò che non è certo, per vedere se resta qualcosa di indubitabile. Nelle <i>Meditazioni</i> (1641) procede in tre passi. <b>Sensi</b>: a volte ingannano (una torre quadrata, da lontano, sembra rotonda). <b>Sogno</b>: non ci sono segni certi per distinguere veglia e sonno. <b>Genio maligno</b>: e se un essere potentissimo mi ingannasse anche sulla matematica? Questo è il dubbio <b>iperbolico</b>, spinto all'estremo.",
+      "prova": {
+        "domanda": "Che differenza c'è fra il dubbio di Cartesio e lo scetticismo?",
+        "opzioni": [
+          "Per Cartesio il dubbio è un mezzo per arrivare a una certezza",
+          "Cartesio non dubita davvero di nulla, è un gioco",
+          "Gli scettici cercano certezze assolute nei sensi",
+          "Non c'è nessuna differenza fra i due"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il dubbio è provvisorio e strumentale."
+      },
+      "perche": "Non è scetticismo. Gli scettici dubitano per restare nel dubbio; Cartesio dubita per trovare un punto fermo. Lo dice nel Discorso: non imita gli scettici, che dubitano solo per dubitare."
+    },
+    {
+      "testo": "Se si dubita di tutto, come si vive? Cartesio adotta una <b>morale provvisoria</b> (Discorso, parte III), con poche massime: obbedire alle leggi e ai costumi del proprio paese; essere fermi e risoluti nelle azioni, anche quando le ragioni sono incerte (come chi, perso in una foresta, cammina sempre dritto); cambiare i propri desideri piuttosto che l'ordine del mondo.",
+      "prova": {
+        "domanda": "A che serve la morale provvisoria?",
+        "opzioni": [
+          "A sostituire per sempre la morale della tradizione",
+          "A negare ogni regola di comportamento",
+          "A poter agire mentre la ricerca della verità non è finita",
+          "A dimostrare l'esistenza di Dio con il dubbio"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Permette di vivere durante il dubbio."
+      },
+      "perche": "È «provvisoria» come le impalcature: serve mentre si ricostruisce la casa."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è la distanza fra (1; 1) e (7; 9)?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "Δx = 6, Δy = 8.",
+      "spiegazione": "√(36 + 64) = 10."
+    },
+    {
+      "domanda": "Quale regola dice di procedere in ordine dal semplice al complesso?",
+      "opzioni": [
+        "La prima, l'evidenza",
+        "La seconda, l'analisi",
+        "La terza, la sintesi",
+        "La quarta, l'enumerazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La terza, la sintesi",
+      "spiegazione": "Ordine dal semplice al complesso: sintesi."
+    },
+    {
+      "domanda": "Chi direbbe: «Non mi fido di una cosa solo perché lo dicono tutti: voglio capirla io»?",
+      "opzioni": [
+        "Cartesio",
+        "Un seguace dell'autorità",
+        "Un cortigiano",
+        "Un copista"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cartesio",
+      "spiegazione": "È la regola dell'evidenza."
+    },
+    {
+      "domanda": "Quale affermazione è sbagliata?",
+      "opzioni": [
+        "Cartesio usa il dubbio come metodo di ricerca",
+        "Cartesio ammira la certezza della matematica",
+        "Cartesio scrisse il Discorso in francese, non in latino",
+        "Cartesio è uno scettico: dubita per restare nel dubbio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Cartesio è uno scettico: dubita per restare nel dubbio",
+      "spiegazione": "Il suo dubbio è un mezzo per arrivare a certezze."
+    },
+    {
+      "domanda": "A che serve l'ipotesi del genio maligno?",
+      "opzioni": [
+        "A spiegare perché sogniamo ogni notte e a lungo",
+        "A mettere in dubbio anche le verità matematiche",
+        "A provare l'esistenza di Dio dall'inizio",
+        "A rifiutare la ragione e la matematica"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "A mettere in dubbio anche le verità matematiche",
+      "spiegazione": "Spinge il dubbio all'estremo."
+    },
+    {
+      "domanda": "Che cosa significa «chiaro e distinto»?",
+      "opzioni": [
+        "Detto ad alta voce davanti a molte persone",
+        "Evidente alla mente e ben separato da altre idee",
+        "Scritto in modo ordinato e senza errori",
+        "Condiviso e accettato da molte persone"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Evidente alla mente e ben separato da altre idee",
+      "spiegazione": "Sono i due caratteri dell'evidenza."
+    },
+    {
+      "domanda": "Nel bosco senza sentieri Cartesio consiglia di camminare sempre dritto. A quale massima corrisponde?",
+      "opzioni": [
+        "Obbedire alle leggi del paese",
+        "Cambiare i desideri",
+        "Dubitare di tutto",
+        "Essere fermi e risoluti nelle azioni"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Essere fermi e risoluti nelle azioni",
+      "spiegazione": "Una volta scelta una direzione, bisogna tenerla."
+    },
+    {
+      "domanda": "Che cosa unisce la Geometria di Cartesio?",
+      "opzioni": [
+        "Algebra e geometria",
+        "Fisica e chimica",
+        "Logica e retorica",
+        "Storia e geografia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Algebra e geometria",
+      "spiegazione": "Punti come coppie di numeri, curve come equazioni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi08-a",
+      "type": "ordina",
+      "lez": "Z4fi08",
+      "mod": "fi4car",
+      "liv": "base",
+      "titolo": "Il cammino del dubbio",
+      "q": "Ordina i passi del dubbio metodico di Cartesio.",
+      "items": [
+        "Cartesio cerca una conoscenza assolutamente certa.",
+        "Rifiuta ciò di cui si può dubitare.",
+        "Nota che i sensi a volte ingannano.",
+        "Nota che nel sogno si crede vero ciò che non lo è.",
+        "Ipotizza un genio maligno che inganni anche sulla matematica."
+      ],
+      "nota": "Dubbio iperbolico: Meditazione I."
+    },
+    {
+      "id": "esfi4-z4fi08-b",
+      "type": "completa",
+      "lez": "Z4fi08",
+      "mod": "fi4car",
+      "liv": "base",
+      "titolo": "Le regole del metodo",
+      "q": "Completa.",
+      "righe": [
+        "La regola dell’{{t:evidenza}} dice di accettare solo ciò che appare chiaro e distinto.",
+        "La regola dell’{{t:analisi}} chiede di dividere ogni problema in parti semplici.",
+        "La regola della {{t:sintesi}} chiede di procedere con ordine, dal semplice al complesso.",
+        "Le regole sono {{n:4}}.",
+        "Il dubbio di Cartesio è {{s:*uno strumento per trovare certezze|una scelta di vita|una forma di disperazione personale}}."
+      ],
+      "nota": "Discorso, parte II."
+    },
+    {
+      "id": "esfi4-z4fi08-c",
+      "type": "problema",
+      "lez": "Z4fi08",
+      "mod": "fi4car",
+      "liv": "medio",
+      "titolo": "La geometria analitica di Cartesio",
+      "q": "Nel piano cartesiano calcola le distanze tra punti.",
+      "parti": [
+        {
+          "q": "Distanza tra A(1;2) e B(4;6).",
+          "sol": {
+            "v": 5,
+            "u": "",
+            "tol": 0
+          },
+          "hint": [
+            "d = √(Δx² + Δy²)."
+          ],
+          "errs": [
+            {
+              "v": 7,
+              "msg": "Hai sommato Δx e Δy: va usato Pitagora."
+            }
+          ],
+          "svolto": [
+            "√(3² + 4²) = √25 = 5."
+          ]
+        },
+        {
+          "q": "Distanza tra O(0;0) e C(6;8).",
+          "sol": {
+            "v": 10,
+            "u": "",
+            "tol": 0
+          },
+          "hint": [
+            "Terna pitagorica 6, 8, 10."
+          ],
+          "svolto": [
+            "√(36 + 64) = 10."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Questo metodo unisce...",
+          "o": [
+            "chimica e fisica",
+            "algebra e geometria",
+            "logica e retorica",
+            "storia e geografia"
+          ],
+          "a": 1,
+          "svolto": [
+            "Le figure si descrivono con equazioni."
+          ]
+        }
+      ]
+    }
+  ]
+}

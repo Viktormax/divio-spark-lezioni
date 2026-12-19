@@ -1,0 +1,126 @@
+{
+  "id": "cm3",
+  "titolo": "Forza sui fili, momento sulle spire, flusso",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Dal motore dell'auto elettrica all'altoparlante: un filo con corrente in un campo magnetico viene spinto. È il principio di ogni motore elettrico.",
+    "goals": [
+      "Calcolare la forza su un filo F = iLB sinθ",
+      "Calcolare momento su una spira",
+      "Spiegare il motore elettrico",
+      "Definire flusso di B e teorema di Gauss per B"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un filo di lunghezza L con corrente i in un campo B subisce <b>F = i·L·B·sinθ</b>: è la somma della forza di Lorentz sui singoli portatori di carica. Direzione: mano destra (pollice = corrente, indice = B). Altoparlante: una bobina percorsa dalla corrente del segnale si muove nel campo di un magnete e fa vibrare la membrana.",
+      "spiegazioni_alternative": [
+        "F massima se il filo è ⟂ a B, nulla se è parallelo."
+      ],
+      "esempio_svolto": [
+        "L = 0,2 m, i = 5 A, B = 0,3 T, ⟂",
+        "F = 5·0,2·0,3 = <b>0,3 N</b>"
+      ],
+      "prova": {
+        "domanda": "La forza su un filo è massima quando è…",
+        "opzioni": [
+          "⟂ a B",
+          "∥ a B",
+          "a 45°",
+          "non dipende"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sinθ = 1."
+      },
+      "perche": "In un filo, N portatori con velocità di deriva v: ognuno sente qvB. Con N·q·v = i·L, la somma è iLB. È la forza di Lorentz vista \"in grande\"."
+    },
+    {
+      "testo": "<b>Spira in campo uniforme</b>: le forze sui lati opposti sono uguali e contrarie: risultante zero ma <b>momento torcente</b> <b>M = N·i·S·B·sinφ</b> (φ = angolo tra normale alla spira e B). Il momento tende ad allineare la spira a B. <b>Motore elettrico a corrente continua</b>: la spira ruota; un commutatore inverte la corrente ogni mezzo giro per mantenere il momento nello stesso verso. <b>Momento magnetico</b> m = N·i·S: M = m×B.",
+      "spiegazioni_alternative": [
+        "Il commutatore \"inganna\" la spira: appena sta per fermarsi in equilibrio, inverte la corrente e il motore continua a girare."
+      ],
+      "esempio_svolto": [
+        "N = 100, i = 2 A, S = 50 cm², B = 0,2 T, φ = 90°",
+        "M = 100·2·0,005·0,2 = <b>0,2 N·m</b>"
+      ],
+      "prova": {
+        "domanda": "Il momento sulla spira è massimo quando il piano della spira è…",
+        "opzioni": [
+          "parallelo a B",
+          "perpendicolare a B",
+          "a 45°",
+          "sempre uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Normale ⟂ B → sinφ = 1."
+      },
+      "perche": "Le due forze F = iaB sui lati lunghi formano una coppia con braccio b·sinφ: M = i·a·b·B·sinφ = iSB sinφ. La stessa idea spiega l'ago della bussola e i galvanometri."
+    },
+    {
+      "testo": "<b>Flusso di B</b>: <b>Φ(B) = B·S·cosθ</b> (weber, 1 Wb = 1 T·m²). <b>Teorema di Gauss per B</b>: il flusso attraverso qualsiasi superficie chiusa è <b>zero</b> (le linee sono chiuse, niente monopoli). <b>Circuitazione</b> (Ampère): ∮B·dl = μ₀·i. Differenza chiave con l'elettrostatica: il campo E è conservativo (circuitazione 0), il campo B <b>no</b> (circuitazione ≠ 0 dove c'è corrente). <b>Selettore di velocità</b>: con E e B incrociati, passano solo le cariche con v = E/B.",
+      "spiegazioni_alternative": [
+        "Tante linee entrano quante ne escono: flusso totale zero."
+      ],
+      "esempio_svolto": [
+        "B = 0,5 T, S = 200 cm², θ = 60° con la normale",
+        "Φ = 0,5·0,02·0,5 = <b>5×10⁻³ Wb</b>",
+        "Selettore: E = 10⁴ V/m, B = 0,1 T → v = 10⁵ m/s."
+      ],
+      "prova": {
+        "domanda": "Il flusso di B attraverso una superficie chiusa è…",
+        "opzioni": [
+          "zero",
+          "μ₀i",
+          "Q/ε₀",
+          "infinito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Niente monopoli."
+      },
+      "perche": "Se esistesse un monopolo magnetico, il flusso uscente da una superficie chiusa non sarebbe nullo. Nessuno l'ha mai osservato: nelle equazioni di Maxwell Gauss per B resta zero."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "i = 10 A, L = 0,5 m, B = 0,2 T ⟂: F (N)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.02,
+      "suggerimento": "iLB.",
+      "spiegazione": "1 N."
+    },
+    {
+      "domanda": "B = 0,2 T, S = 0,05 m², θ = 0°: Φ (mWb)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "BS.",
+      "spiegazione": "10 mWb."
+    },
+    {
+      "domanda": "Selettore: E = 5000 V/m, B = 0,25 T: v (m/s)",
+      "risposta_numerica": 20000,
+      "tolleranza": 100,
+      "suggerimento": "E/B.",
+      "spiegazione": "2×10⁴ m/s."
+    },
+    {
+      "domanda": "Spira N=50, i=1 A, S=0,01 m², B=0,4 T, φ=90°: M (N·m)",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.005,
+      "suggerimento": "NiSB.",
+      "spiegazione": "0,2."
+    },
+    {
+      "domanda": "Nel motore c.c. il commutatore serve a…",
+      "opzioni": [
+        "invertire la corrente ogni mezzo giro",
+        "aumentare l'intensità del campo B",
+        "ridurre la corrente nella spira",
+        "fermare la spira a ogni giro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "invertire la corrente ogni mezzo giro",
+      "spiegazione": "Mantiene il verso del momento."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "lv2",
+  "titolo": "Energia cinetica e potenziale",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "L'energia è la grandezza più importante della fisica: non si crea né si distrugge, si trasforma. Qui incontri le due forme \"meccaniche\": quella del moto e quella della posizione.",
+    "goals": [
+      "Ricavare il teorema dell'energia cinetica",
+      "Definire l'energia potenziale gravitazionale ed elastica",
+      "Calcolare energie in situazioni concrete",
+      "Capire che il livello zero è una scelta"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Energia cinetica</b>: <b>Eₖ = ½·m·v²</b>. <b>Teorema dell'energia cinetica</b>: il lavoro della <b>risultante</b> delle forze è uguale alla variazione di energia cinetica, <b>W = ΔEₖ = ½mv² − ½mv₀²</b>. Dipende dal <b>quadrato</b> della velocità: raddoppiando v, Eₖ quadruplica (e lo spazio di frenata pure!).",
+      "spiegazioni_alternative": [
+        "Lavoro positivo → il corpo accelera (Eₖ cresce). Lavoro negativo → frena (Eₖ cala).",
+        "Un'auto che raddoppia velocità richiede 4 volte la distanza di frenata, a parità di forza frenante."
+      ],
+      "esempio_svolto": [
+        "Auto da 1000 kg a 20 m/s frena fino a fermarsi",
+        "Eₖ iniziale = ½·1000·400 = 200 000 J",
+        "Forza frenante 5000 N: s = 200 000/5000 = <b>40 m</b>"
+      ],
+      "prova": {
+        "domanda": "Se raddoppia la velocità, l'energia cinetica…",
+        "opzioni": [
+          "quadruplica",
+          "raddoppia",
+          "si dimezza",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Eₖ ∝ v²."
+      },
+      "perche": "Dal secondo principio e da v² = v₀² + 2·a·s: moltiplicando per m/2 si ottiene F·s = ½mv² − ½mv₀². Il quadrato in v spiega perché la velocità in autostrada è così pericolosa: da 50 a 100 km/h l'energia da dissipare quadruplica."
+    },
+    {
+      "testo": "<b>Energia potenziale gravitazionale</b> (vicino alla Terra): <b>U = m·g·h</b>, dove h è l'altezza rispetto a un livello zero scelto. È energia \"immagazzinata\" nella posizione; il lavoro del peso è W = −ΔU. <b>Energia potenziale elastica</b> di una molla: <b>U = ½·k·x²</b>. Il livello zero è una convenzione: contano solo le <b>differenze</b> di energia potenziale.",
+      "spiegazioni_alternative": [
+        "Puoi scegliere h = 0 al pavimento o al tavolo: i valori di U cambiano, ma la differenza (cioè il lavoro) resta uguale."
+      ],
+      "esempio_svolto": [
+        "Sasso da 2 kg a 5 m (g = 10)",
+        "U = 2·10·5 = <b>100 J</b> rispetto al suolo.",
+        "Molla k = 200 N/m compressa di 10 cm: U = ½·200·0,01 = <b>1 J</b>."
+      ],
+      "prova": {
+        "domanda": "L'energia potenziale elastica è proporzionale a…",
+        "opzioni": [
+          "x²",
+          "x",
+          "1/x",
+          "√x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "U = ½kx²."
+      },
+      "perche": "Il lavoro delle forze conservative non dipende dal percorso, quindi ha senso associare a ogni punto un numero (l'energia potenziale) il cui cambiamento dà il lavoro. Per l'attrito questo non si può fare: non esiste \"energia potenziale d'attrito\"."
+    },
+    {
+      "testo": "<b>Potenza dissipata e forze non conservative</b>. Se agisce l'attrito, il lavoro totale è <b>W_tot = ΔEₖ</b> con W_tot = W_conservative + W_attrito. L'attrito compie lavoro negativo e l'energia \"persa\" diventa calore (aumenta la temperatura delle superfici). L'energia totale (meccanica + termica) si conserva, quella meccanica no.",
+      "spiegazioni_alternative": [
+        "Frenare con le mani su un tubo: si scaldano. Quell'energia cinetica è diventata energia termica."
+      ],
+      "esempio_svolto": [
+        "Cassa da 10 kg a 6 m/s striscia fino a fermarsi, attrito 20 N",
+        "Eₖ = ½·10·36 = 180 J",
+        "s = 180/20 = <b>9 m</b>"
+      ],
+      "prova": {
+        "domanda": "Un corpo scivola su una superficie ferma. Il lavoro dell'attrito dinamico sul corpo è…",
+        "opzioni": [
+          "negativo: l'attrito frena il corpo",
+          "positivo: l'attrito spinge il corpo",
+          "nullo: l'attrito non compie lavoro",
+          "indipendente dal percorso seguito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si oppone allo spostamento del corpo rispetto alla superficie. (Su un corpo trascinato da una superficie in moto può essere positivo.)"
+      },
+      "perche": "Non è energia che scompare: le molecole delle superfici si agitano di più. È il primo passo verso la termodinamica, dove calore e lavoro verranno unificati."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "m = 2 kg, v = 3 m/s: Eₖ (J)",
+      "risposta_numerica": 9,
+      "tolleranza": 0.1,
+      "suggerimento": "½mv².",
+      "spiegazione": "9."
+    },
+    {
+      "domanda": "Un'auto raddoppia v: energia cinetica ×",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "Quadrato.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "m = 5 kg a 4 m di altezza (g=10): U (J)",
+      "risposta_numerica": 200,
+      "tolleranza": 1,
+      "suggerimento": "mgh.",
+      "spiegazione": "200."
+    },
+    {
+      "domanda": "Molla k = 100 N/m compressa di 0,2 m: U (J)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "½kx².",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Auto 800 kg a 10 m/s frena con forza 4000 N: spazio (m)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.2,
+      "suggerimento": "Eₖ/F.",
+      "spiegazione": "40000/4000."
+    }
+  ]
+}

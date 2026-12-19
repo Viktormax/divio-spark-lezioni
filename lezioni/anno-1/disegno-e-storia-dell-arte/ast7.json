@@ -1,0 +1,146 @@
+{
+  "id": "ast7",
+  "titolo": "Arte come racconto: rilievo, arco di trionfo, colonna",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Per i Romani le immagini servivano a raccontare: imprese militari, riti e successi dell'imperatore, da leggere camminando in piazza. L'arte romana è propaganda.",
+    "goals": [
+      "Riconoscere il rilievo storico romano",
+      "Leggere l'Ara Pacis",
+      "Capire la Colonna Traiana",
+      "Capire che cos'è un arco di trionfo e che cosa sono gli spolia"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Il rilievo storico</b> narra eventi reali, con personaggi e luoghi riconoscibili, a differenza dei rilievi greci mitologici. L'<b>Ara Pacis Augustae</b> (13-9 a.C.) è un altare in marmo dedicato alla pace portata da Augusto. Sui lati lunghi c'è una <b>processione</b> di personaggi della famiglia imperiale e di senatori: persone reali, con volti diversi, bambini che si muovono, panneggi. Sui lati brevi, scene mitiche (Enea, Roma). L'insieme unisce <b>realtà e ideale</b>: la composizione richiama il fregio del Partenone ma i personaggi sono contemporanei.",
+      "spiegazioni_alternative": [
+        "Rilievo storico = racconta fatti veri, con persone reali.",
+        "Ara Pacis = altare della pace di Augusto."
+      ],
+      "esempio_svolto": [
+        "Propaganda",
+        "Mostrare la famiglia dell'imperatore in processione serve a dire: \"il potere è stabile, ci sono eredi\"."
+      ],
+      "prova": {
+        "domanda": "L'Ara Pacis celebra…",
+        "opzioni": [
+          "la pace di Augusto",
+          "la vittoria su Cartagine",
+          "la fondazione di Roma",
+          "un tempio greco"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pax Augusta."
+      },
+      "perche": "Augusto usò l'arte per legittimare il suo potere: la pace dopo le guerre civili è presentata come dono suo. Immagine come politica.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La Colonna Traiana</b> (113 d.C., inaugurata da Traiano; architetto <b>Apollodoro di Damasco</b>) è alta circa 30 m (38 con il basamento) e porta un <b>fregio a spirale</b> lungo circa 200 m che racconta, in oltre 2500 figure, le <b>guerre daciche</b> (101-106). Il racconto è continuo, come un fumetto: marce, costruzione di ponti, assedi, battaglie, il nemico che si arrende. L'imperatore appare più volte, ben riconoscibile. Le figure in basso sono più piccole di quelle in alto, per compensare la prospettiva dal basso.",
+      "spiegazioni_alternative": [
+        "Colonna = fumetto di pietra, da leggere dal basso verso l'alto in spirale.",
+        "Tema: le guerre in Dacia (101-106 d.C.)."
+      ],
+      "esempio_svolto": [
+        "Lettura",
+        "Si parte dal basso: il fiume Danubio, un ponte di barche, l'esercito che attraversa. Poi le fasi della guerra fino alla vittoria."
+      ],
+      "prova": {
+        "domanda": "Che cosa racconta la Colonna Traiana?",
+        "opzioni": [
+          "Le guerre in Dacia",
+          "La fondazione di Roma",
+          "La vita di Augusto",
+          "Il mito di Enea"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "101-106 d.C."
+      },
+      "perche": "È una \"cronaca\" della guerra più completa che ci sia arrivata dall'antichità: e anche un enorme manifesto politico.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>L'arco di trionfo</b> è un monumento a uno o più fornici per celebrare una vittoria o un imperatore. Struttura: basamento, fornici, <b>attico</b> con l'iscrizione dedicatoria, spesso statue in cima. L'<b>Arco di Costantino</b> (315 d.C.) celebra la vittoria su Massenzio a Ponte Milvio (312). Ha tre fornici e molti rilievi, tra cui alcuni <b>riutilizzati da monumenti più antichi</b> (di Traiano, Adriano e Marco Aurelio): si chiamano <b>spolia</b>. Alcuni storici dell'arte vedono nel loro uso anche un segno dei tempi: nel IV secolo si fa più fatica a scolpire a un alto livello e le figure dei rilievi nuovi sono più rigide e frontali. È un passaggio verso lo stile tardoantico.",
+      "spiegazioni_alternative": [
+        "Spolia = pezzi presi da edifici più antichi e riutilizzati.",
+        "Attico = parte superiore con la scritta."
+      ],
+      "esempio_svolto": [
+        "Perché riusare?",
+        "Mettere il volto di Traiano, trasformato in Costantino, e un rilievo di Adriano su un arco nuovo dà una legittimità immediata."
+      ],
+      "prova": {
+        "domanda": "Gli spolia sono…",
+        "opzioni": [
+          "elementi riutilizzati da edifici più antichi",
+          "colonne corinzie",
+          "statue equestri",
+          "iscrizioni di Augusto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pezzi di recupero con valore simbolico."
+      },
+      "perche": "Gli spolia mostrano due cose: il valore politico della continuità con gli imperatori \"buoni\" del passato e il cambiamento di gusto nell'impero tardo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L'Ara Pacis Augustae fu dedicata alla Pax Augusta. Che cosa celebra?",
+      "opzioni": [
+        "la pace stabilita da Augusto",
+        "la vittoria di Traiano sui Daci",
+        "la fondazione di Roma da parte di Romolo",
+        "l'editto di Costantino sul culto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la pace stabilita da Augusto",
+      "spiegazione": "Altare della Pace augustea (9 a.C.), decretato dal Senato in onore di Augusto."
+    },
+    {
+      "domanda": "La Colonna Traiana racconta…",
+      "opzioni": [
+        "le guerre daciche",
+        "le guerre puniche",
+        "la vita di Gesù",
+        "il mito di Romolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "le guerre daciche",
+      "spiegazione": "101-106 d.C."
+    },
+    {
+      "domanda": "L'arco di Costantino fu inaugurato nell'anno…",
+      "risposta_numerica": 315,
+      "tolleranza": 0,
+      "suggerimento": "Tre anni dopo Ponte Milvio.",
+      "spiegazione": "315 d.C."
+    },
+    {
+      "domanda": "Che cosa sono gli spolia?",
+      "opzioni": [
+        "Parti di monumenti antichi riutilizzate",
+        "Statue di bronzo fuse in epoca tarda",
+        "Capitelli ionici di nuova fabbricazione",
+        "Affreschi staccati dalle pareti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Parti di monumenti antichi riutilizzate",
+      "spiegazione": "Reimpieghi."
+    },
+    {
+      "domanda": "Il rilievo storico romano si distingue da quello greco perché…",
+      "opzioni": [
+        "racconta eventi reali con persone vere",
+        "usa soltanto il bronzo come materiale",
+        "non ha figure umane ma solo simboli",
+        "è sempre dipinto a colori vivaci"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "racconta eventi reali con persone vere",
+      "spiegazione": "Cronaca, non mito."
+    }
+  ]
+}

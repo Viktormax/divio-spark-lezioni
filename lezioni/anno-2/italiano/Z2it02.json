@@ -1,0 +1,276 @@
+{
+  "id": "Z2it02",
+  "titolo": "Subordinate implicite ed esplicite",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "«Uscendo, ho visto Marta.» Quattro parole, due azioni. Dov’è finito il «mentre»? Il verbo non ha persona, ma la proposizione c’è. Si chiama subordinata implicita e fa risparmiare parole.",
+    "goals": [
+      "Distinguere forma esplicita e implicita",
+      "Riconoscere infinito, gerundio e participio come verbi di una proposizione",
+      "Trasformare una subordinata da esplicita a implicita",
+      "Evitare l’errore del gerundio con soggetto diverso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una subordinata è <b>esplicita</b> se il verbo è di modo finito (indicativo, congiuntivo, condizionale): <i>Studio perché voglio imparare</i>. È <b>implicita</b> se il verbo è all’infinito, al gerundio o al participio, e non c’è un connettivo come «perché» o «quando»: <i>Studio per imparare</i>. Il significato resta lo stesso: cambia la forma.",
+      "spiegazioni_alternative": [
+        "Esplicita = frase completa con connettivo. Implicita = frase «ridotta», senza persona del verbo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la forma",
+        "«Pensando a te, sorrido.» Pensando = gerundio: implicita.",
+        "«Spero di vincere.» Di vincere = infinito: implicita.",
+        "«Spero che tu vinca.» Che tu vinca = congiuntivo: esplicita."
+      ],
+      "prova": {
+        "domanda": "Quale subordinata è implicita?",
+        "opzioni": [
+          "Esco perché è tardi",
+          "Esco quando finisce",
+          "Esco senza salutare",
+          "Esco affinché tu resti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "«Senza salutare» ha il verbo all’infinito: subordinata modale implicita. Le altre hanno verbi di modo finito."
+      },
+      "perche": "Le implicite rendono il periodo più compatto. Si usano molto nello scritto. Il prezzo è che a volte il rapporto logico si capisce solo dal contesto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le forme implicite sono tre. <b>Infinito</b>, con una preposizione: <i>per</i> (finale), <i>a</i>, <i>di</i>, <i>senza</i> (modale). <b>Gerundio</b>: indica modo, tempo, causa, condizione (<i>Volendo, puoi restare</i>). <b>Participio</b>: spesso temporale o causale (<i>Finita la lezione, uscimmo</i>). Il valore si deduce dal senso.",
+      "spiegazioni_alternative": [
+        "Per + infinito = scopo quasi sempre. Senza + infinito = «mancanza di». Gerundio = il più mutevole."
+      ],
+      "esempio_svolto": [
+        "Dare il valore",
+        "«Avendo finito, uscì.» Perché uscì? Perché aveva finito: causale (o temporale).",
+        "«Uscì senza salutare.» Come? In che modo? Senza salutare: modale."
+      ],
+      "prova": {
+        "domanda": "«Finito il compito, Luca uscì» ha una subordinata…",
+        "opzioni": [
+          "Finale implicita all’infinito",
+          "Causale esplicita",
+          "Temporale implicita al participio",
+          "Concessiva implicita al gerundio"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "«Finito il compito» = dopo che ebbe finito: participio con valore temporale."
+      },
+      "perche": "Lo stesso gerundio può avere valori diversi: «Studiando, impari» (condizione o modo), «Studiando, mi sono addormentata» (tempo). Chiedi il senso, non solo la forma.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per trasformare una subordinata da esplicita a implicita serve una condizione: <b>il soggetto deve essere lo stesso</b> della reggente. <i>Studio perché voglio imparare</i> → <i>Studio per imparare</i> (soggetto: io, tutte e due). Poi si sceglie la forma: perché → per + infinito; poiché ho perso → avendo perso; dopo che ho mangiato → dopo aver mangiato.",
+      "spiegazioni_alternative": [
+        "Controllo rapido: chi compie le due azioni? Se è la stessa persona, puoi ridurre."
+      ],
+      "esempio_svolto": [
+        "Trasformare",
+        "«Poiché ho perso l’autobus, sono tornato a piedi.»",
+        "Soggetto: io, in entrambe. Posso scrivere: «Avendo perso l’autobus, sono tornato a piedi.»",
+        "Controllo: stessa persona, stesso senso. Giusto."
+      ],
+      "prova": {
+        "domanda": "Quale frase può diventare implicita senza cambiare il senso?",
+        "opzioni": [
+          "Studio perché voglio capire.",
+          "Studio perché tu mi aiuti.",
+          "Esco quando piove tu.",
+          "Resto se tu lo chiedi."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il soggetto è lo stesso («io»): «Studio per capire». Nelle altre il soggetto cambia o la frase non regge."
+      },
+      "perche": "Se il soggetto cambia, la trasformazione non funziona: <i>Studio perché tu mi aiuti</i> non può diventare «Studio per aiutarmi tu». Resta esplicita.",
+      "interattivo": true
+    },
+    {
+      "testo": "L’errore più frequente è il <b>gerundio con soggetto diverso</b>: «Facendo i compiti, la mamma mi ha chiamato.» Chi faceva i compiti? Io, ma il soggetto della frase è «la mamma»: la frase fa credere che sia lei. Per correggere si torna all’esplicita: <i>Mentre facevo i compiti, la mamma mi ha chiamato</i>.",
+      "spiegazioni_alternative": [
+        "Regola semplice: chi fa l’azione del gerundio è chi fa l’azione principale."
+      ],
+      "esempio_svolto": [
+        "Correggere",
+        "«Salendo sul treno, la porta si è chiusa.»",
+        "Chi sale? Una persona. Chi si chiude? La porta: soggetti diversi.",
+        "Correzione: «Mentre salivo sul treno, la porta si è chiusa.»"
+      ],
+      "prova": {
+        "domanda": "Quale frase usa bene il gerundio?",
+        "opzioni": [
+          "Aprendo la finestra, è entrato il vento.",
+          "Camminando, il cane mi ha seguito.",
+          "Studiando, il telefono ha squillato.",
+          "Aprendo la finestra, ho sentito il freddo."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "In «Aprendo la finestra, ho sentito il freddo» chi apre e chi sente sono la stessa persona."
+      },
+      "perche": "Il gerundio si lega al soggetto della frase. Quando non coincide, la frase può far sorridere («Passeggiando per il parco, la panchina mi è sembrata comoda») o confondere.",
+      "interattivo": true
+    },
+    {
+      "testo": "Analisi di un periodo con implicite: <i>Dopo aver mangiato, uscii per fare una passeggiata, pur sentendomi stanco.</i> Verbi: aver mangiato, uscii, fare, sentendomi. Principale: <b>uscii</b>. Le altre tre sono implicite di 1° grado: temporale («dopo + infinito passato»), finale («per + infinito»), concessiva («pur + gerundio»).",
+      "spiegazioni_alternative": [
+        "Se non vedi congiunzioni, cerca preposizioni e participi: «dopo», «per», «senza», «pur», «a»."
+      ],
+      "esempio_svolto": [
+        "Contare le proposizioni",
+        "«Vedendo Marta, la salutai per essere gentile.»",
+        "Verbi: vedendo, salutai, essere. Tre proposizioni.",
+        "Principale: salutai. Vedendo = temporale implicita. Per essere = finale implicita."
+      ],
+      "prova": {
+        "domanda": "In «Pur essendo stanco, continuò a studiare» la forma «Pur essendo stanco» è…",
+        "opzioni": [
+          "Causale implicita al participio",
+          "Concessiva implicita al gerundio",
+          "Finale implicita all’infinito",
+          "Temporale esplicita"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "«Pur» + gerundio equivale a «anche se era stanco»: concessiva implicita."
+      },
+      "perche": "Un periodo con molte implicite si legge bene perché ogni forma porta il suo segnale: «dopo», «per», «pur». Sono parole spia.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale subordinata è implicita?",
+      "opzioni": [
+        "Esco dopo che ho cenato.",
+        "Esco dopo aver cenato.",
+        "Esco perché ho cenato.",
+        "Esco se ho cenato."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Esco dopo aver cenato.",
+      "spiegazione": "«Aver cenato» è un infinito: nessun verbo di modo finito."
+    },
+    {
+      "domanda": "«Avendo perso il treno, arrivò tardi» contiene una causale…",
+      "opzioni": [
+        "Esplicita al congiuntivo",
+        "Implicita all’infinito",
+        "Esplicita all’indicativo",
+        "Implicita al gerundio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Implicita al gerundio",
+      "spiegazione": "«Avendo perso» è un gerundio e dà la causa del ritardo."
+    },
+    {
+      "domanda": "Per trasformare una subordinata da esplicita a implicita…",
+      "opzioni": [
+        "Il soggetto deve essere lo stesso",
+        "Serve sempre il congiuntivo",
+        "Bisogna togliere la principale",
+        "Si usa solo il participio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il soggetto deve essere lo stesso",
+      "spiegazione": "Le forme implicite non portano un soggetto proprio, quindi di norma coincide con la reggente."
+    },
+    {
+      "domanda": "Che cosa c’è di sbagliato in «Leggendo il libro, il telefono è squillato»?",
+      "opzioni": [
+        "Manca il verbo principale",
+        "Il verbo è al passato",
+        "I due soggetti non coincidono",
+        "Ci sono troppe virgole"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I due soggetti non coincidono",
+      "spiegazione": "Chi legge è una persona, chi squilla è il telefono."
+    },
+    {
+      "domanda": "«Senza guardare» in «È passato senza guardare» ha valore…",
+      "opzioni": [
+        "Finale",
+        "Temporale",
+        "Modale",
+        "Causale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Modale",
+      "spiegazione": "Dice in che modo è passato: senza guardare."
+    },
+    {
+      "domanda": "Quante proposizioni ci sono in «Uscendo, salutai per cortesia i vicini che vidi»?",
+      "opzioni": [
+        "Tre",
+        "Due",
+        "Quattro",
+        "Una"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Tre",
+      "spiegazione": "Uscendo, salutai, vidi. «Per cortesia» non ha verbo."
+    },
+    {
+      "domanda": "Trasforma in implicita: «Ho studiato affinché io capissi». Che cosa ottieni?",
+      "opzioni": [
+        "Ho studiato capendo io",
+        "Ho studiato di capire",
+        "Ho studiato a capito",
+        "Ho studiato per capire"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ho studiato per capire",
+      "spiegazione": "Stesso soggetto, scopo: per + infinito."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2it-02a",
+      "type": "completa",
+      "lez": "Z2it02",
+      "liv": "base",
+      "titolo": "Esplicita o implicita",
+      "q": "Completa.",
+      "righe": [
+        "Una subordinata con il verbo all’infinito, al gerundio o al participio è {{s:*implicita|esplicita}}.",
+        "In «Studio per capire», «per capire» è una finale {{t:implicita}}.",
+        "In «Avendo finito, uscì» il verbo è un {{t:gerundio}}.",
+        "«Finita la lezione» contiene un {{t:participio}}.",
+        "Per trasformare una subordinata in implicita il soggetto deve essere {{s:*lo stesso|diverso}} della reggente."
+      ],
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-02b",
+      "type": "ordina",
+      "lez": "Z2it02",
+      "liv": "medio",
+      "titolo": "Trasformare in implicita",
+      "q": "Ordina i passaggi per trasformare «Poiché ho perso l’autobus, sono tornato a piedi».",
+      "items": [
+        "Individuo la subordinata: «poiché ho perso l’autobus»",
+        "Controllo che il soggetto sia lo stesso della reggente (io)",
+        "Scelgo la forma implicita: gerundio composto",
+        "Riscrivo: «Avendo perso l’autobus, sono tornato a piedi»"
+      ],
+      "nota": "Se il soggetto fosse diverso, la trasformazione non sarebbe corretta.",
+      "mod": "z2itape"
+    },
+    {
+      "id": "esz2it-02c",
+      "type": "completa",
+      "lez": "Z2it02",
+      "liv": "verifica",
+      "titolo": "Riscrivere e correggere",
+      "q": "Completa le trasformazioni.",
+      "righe": [
+        "«Esco perché voglio prendere aria» diventa «Esco {{t:per prendere aria|per prender aria}}».",
+        "«Dopo che ha mangiato, uscì» diventa «{{t:Dopo aver mangiato}}, uscì».",
+        "«Volendo, puoi restare» ha una subordinata {{s:causale|*condizionale|finale}}.",
+        "«Camminando, mi è caduto il telefono» è scorretta: si corregge con «Mentre {{t:camminavo}}, mi è caduto il telefono»."
+      ],
+      "mod": "z2itape"
+    }
+  ]
+}

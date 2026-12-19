@@ -1,0 +1,466 @@
+{
+  "id": "z3l18",
+  "titolo": "L'ablativo",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Un solo caso fa il lavoro di sei: l'ablativo.",
+    "goals": [
+      "Riconoscere ablativo di mezzo, compagnia, modo, causa, limitazione, origine, prezzo, paragone",
+      "Riconoscere opus est e utor/fruor/potior",
+      "Distinguere i valori dell'ablativo",
+      "Tradurre"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ablativo: mezzo, compagnia, modo, causa.</b> L'ablativo senza preposizione dice il <b>mezzo</b> (<i>gladio pugnat</i>, «combatte con la spada») e la <b>causa</b> (<i>timore tacet</i>, «tace per la paura»; <i>ira commotus</i>, «mosso dall'ira»). La <b>compagnia</b> si dice con <i>cum</i>: <i>cum amicis ambulat</i>. Il <b>modo</b> si dice con <i>cum</i> e un nome (<i>magna cum cura</i>, «con grande cura»), oppure senza cum se c'è un aggettivo (<i>summa diligentia</i>, «con grande diligenza»).",
+      "spiegazioni_alternative": [
+        "Mezzo e causa: ablativo semplice.",
+        "Compagnia: cum + ablativo. Modo: cum + nome o aggettivo."
+      ],
+      "esempio_svolto": [
+        "Quattro valori dell'ablativo",
+        "Gladio: mezzo, senza preposizione.",
+        "Cum amicis: compagnia, con cum.",
+        "Timore: causa, senza preposizione."
+      ],
+      "prova": {
+        "domanda": "«Gladio pugnat»: gladio è un ablativo di:",
+        "opzioni": [
+          "causa",
+          "mezzo",
+          "modo",
+          "compagnia"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Risponde a «con che cosa?»: mezzo."
+      },
+      "perche": "Una domanda aiuta: «con che cosa?» (mezzo), «con chi?» (compagnia), «come?» (modo), «perché?» (causa).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Ablativo: limitazione, origine, prezzo, paragone, qualità.</b> <b>Limitazione</b>: in che cosa avviene qualcosa (<i>pedibus aeger</i>, «malato ai piedi»; <i>nomine</i>, «di nome»). <b>Origine</b>: da chi si nasce (<i>nobili genere natus</i>, «di nobile famiglia»; <i>Iove natus</i>, «figlio di Giove»). <b>Prezzo preciso</b>: <i>viginti denariis emit</i>. <b>Paragone</b>: il secondo termine si mette all'ablativo senza quam: <i>maior patre</i>, «più grande del padre». <b>Qualità</b>: <i>ingenio malo pravoque</i>, «di indole malvagia e perversa»: nella frase di Sallustio (Cat. 5,1) su Catilina, <i>nobili genere natus</i> è un ablativo di origine; <i>magna vi</i> e <i>ingenio malo pravoque</i> sono ablativi di qualità.",
+      "spiegazioni_alternative": [
+        "Limitazione: in che cosa. Origine: natus + ablativo.",
+        "Paragone: ablativo al posto di quam. Qualità: aggettivo + ablativo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere i valori",
+        "Nobili genere natus: origine.",
+        "Maior patre: paragone.",
+        "Ingenio malo pravoque: qualità."
+      ],
+      "prova": {
+        "domanda": "«Maior patre est»: patre è:",
+        "opzioni": [
+          "il termine di paragone",
+          "un ablativo di mezzo",
+          "un complemento d'agente",
+          "un ablativo di origine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dopo un comparativo il secondo termine può stare all'ablativo, senza quam."
+      },
+      "perche": "L'ablativo di qualità ha sempre un aggettivo con il nome. Se manca l'aggettivo, è un altro valore.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Opus est e deponenti con l'ablativo.</b> <b>Opus est</b> («c'è bisogno») regge l'<b>ablativo</b> della cosa necessaria: <i>Duce opus est</i>, «C'è bisogno di una guida»; <i>Mihi opus est libris</i>, «Ho bisogno di libri». Cinque verbi deponenti reggono l'ablativo: <b>utor</b> («uso»), <b>fruor</b> («godo»), <b>fungor</b> («svolgo»), <b>potior</b> («mi impadronisco»), <b>vescor</b> («mi nutro»): <i>Utor libro</i>, «Uso il libro»; <i>Fruitur otio</i>, «Gode del riposo»; <i>Fungitur officio</i>, «Svolge il suo dovere». Sono deponenti: la forma è passiva, il senso è attivo.",
+      "spiegazioni_alternative": [
+        "Utor, fruor, fungor, potior, vescor + ablativo.",
+        "Opus est + ablativo."
+      ],
+      "esempio_svolto": [
+        "Verbi con l'ablativo",
+        "Utor libro: libro in ablativo.",
+        "Opus est duce: «ho bisogno di una guida».",
+        "Il deponente non regge l'accusativo."
+      ],
+      "prova": {
+        "domanda": "«Duce opus est» significa:",
+        "opzioni": [
+          "C'è bisogno di una guida",
+          "L'opera è del capo",
+          "Il capo ha un lavoro",
+          "La guida ha un'opera da fare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Opus est + ablativo: bisogno. Duce è l'ablativo della cosa necessaria."
+      },
+      "perche": "Il verbo che in italiano regge l'accusativo («uso il libro») regge in latino l'ablativo. È una differenza da imparare a memoria.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Come distinguere i valori.</b> Un solo caso fa il lavoro di molti. Per scegliere il valore dell'ablativo usa le domande: <b>con che cosa?</b> mezzo; <b>con chi?</b> compagnia (cum); <b>come?</b> modo; <b>perché?</b> causa; <b>in che cosa?</b> limitazione; <b>da chi?</b> origine; <b>a che prezzo?</b> prezzo; <b>rispetto a chi?</b> paragone. Esempio: <i>Pedibus aeger</i>: «malato ai piedi». Se rispondesse a «con che cosa?» sarebbe mezzo, ma «aeger» chiede in che parte: è limitazione. Il significato del verbo e dell'aggettivo guida la scelta.",
+      "spiegazioni_alternative": [
+        "Ogni valore ha la sua domanda.",
+        "Controlla anche il verbo o l'aggettivo."
+      ],
+      "esempio_svolto": [
+        "Scegliere il valore",
+        "Pedibus aeger: malato in che parte? Limitazione.",
+        "Gladio pugnat: con che cosa? Mezzo.",
+        "Magno emit: a che prezzo? Prezzo."
+      ],
+      "prova": {
+        "domanda": "Quale espressione ha un ablativo di modo?",
+        "opzioni": [
+          "pedibus aeger",
+          "magna cum cura",
+          "cum amicis",
+          "magno pretio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Cum + nome con aggettivo dice come si fa: modo. Cum amicis è compagnia, magno pretio prezzo, pedibus aeger limitazione."
+      },
+      "perche": "Se due valori sembrano possibili, prova a tradurre con la preposizione italiana: «con» suggerisce mezzo, «per» causa, «in» limitazione, «da» origine."
+    },
+    {
+      "testo": "<b>Testo: Cesare, BG I,1.</b> Cesare descrive i popoli della Gallia e conclude: <i>Hi omnes lingua, institutis, legibus inter se differunt.</i> «Tutti questi popoli differiscono fra loro per lingua, istituzioni e leggi». <i>Lingua, institutis, legibus</i> sono tre ablativi di <b>limitazione</b>: rispondono a «in che cosa differiscono?». Sono senza preposizione, elencati in asindeto (senza congiunzioni). Il verbo <i>differunt</i> è un presente di differo, composto di fero (lezione sui verbi anomali).",
+      "spiegazioni_alternative": [
+        "Differo + ablativo di limitazione: «differire per».",
+        "Asindeto: elenco senza et."
+      ],
+      "esempio_svolto": [
+        "Analizzare BG I,1",
+        "Hi omnes: soggetto.",
+        "Lingua, institutis, legibus: tre ablativi di limitazione.",
+        "Inter se differunt: «differiscono fra loro»."
+      ],
+      "prova": {
+        "domanda": "In «Hi omnes lingua, institutis, legibus inter se differunt» gli ablativi indicano:",
+        "opzioni": [
+          "con chi differiscono (compagnia)",
+          "per quale causa differiscono",
+          "in che cosa differiscono (limitazione)",
+          "con quale mezzo differiscono"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Rispondono a «in che cosa?»: ablativi di limitazione."
+      },
+      "perche": "L'asindeto, cioè l'elenco senza congiunzioni, rende il ritmo veloce: è tipico dello stile di Cesare, chiaro ed essenziale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Gladio pugnat»: gladio è un ablativo di:",
+      "opzioni": [
+        "compagnia",
+        "causa",
+        "modo",
+        "mezzo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "mezzo",
+      "spiegazione": "Gladio risponde a «con che cosa?»: mezzo."
+    },
+    {
+      "domanda": "Quale espressione ha un ablativo di modo?",
+      "opzioni": [
+        "magno pretio",
+        "magna cum cura",
+        "cum amicis",
+        "pedibus aeger"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "magna cum cura",
+      "spiegazione": "Cum + nome con aggettivo: modo."
+    },
+    {
+      "domanda": "«Maior patre est»: patre è:",
+      "opzioni": [
+        "un complemento d'agente",
+        "il termine di paragone",
+        "un ablativo di origine",
+        "un ablativo di mezzo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "il termine di paragone",
+      "spiegazione": "Dopo il comparativo l'ablativo sostituisce quam."
+    },
+    {
+      "domanda": "Quale verbo regge l'ablativo?",
+      "opzioni": [
+        "doceo",
+        "video",
+        "utor",
+        "amo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "utor",
+      "spiegazione": "Utor (come fruor, fungor, potior, vescor) regge l'ablativo."
+    },
+    {
+      "domanda": "«Duce opus est» significa:",
+      "opzioni": [
+        "C'è bisogno di una guida",
+        "Il capo ha un lavoro",
+        "L'opera è del capo",
+        "La guida ha un'opera da fare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "C'è bisogno di una guida",
+      "spiegazione": "Opus est + ablativo: bisogno."
+    },
+    {
+      "domanda": "In «Hi omnes lingua, institutis, legibus inter se differunt» gli ablativi indicano:",
+      "opzioni": [
+        "per quale causa differiscono",
+        "con quale mezzo differiscono",
+        "con chi differiscono (compagnia)",
+        "in che cosa differiscono (limitazione)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "in che cosa differiscono (limitazione)",
+      "spiegazione": "Rispondono a «in che cosa?»."
+    },
+    {
+      "domanda": "Quanti ablativi di limitazione ci sono in «Hi omnes lingua, institutis, legibus inter se differunt»?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Lingua, institutis, legibus.",
+      "spiegazione": "Tre: lingua, institutis e legibus."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l18-a",
+      "type": "ordina",
+      "lez": "z3l18",
+      "liv": "base",
+      "titolo": "Scegliere il valore dell'ablativo",
+      "q": "Metti in ordine i passi per scegliere il valore di un ablativo.",
+      "items": [
+        "Trova l'ablativo e guarda se ha una preposizione (cum, ab, ex)",
+        "Guarda il verbo o l'aggettivo da cui dipende",
+        "Fai la domanda: con che cosa? come? perché? in che cosa?",
+        "Scegli il valore: mezzo, modo, causa, limitazione...",
+        "Traduci con la preposizione italiana adatta"
+      ],
+      "nota": "Prima la forma, poi il verbo, poi la domanda."
+    },
+    {
+      "id": "esla3-z3l18-b",
+      "type": "completa",
+      "lez": "z3l18",
+      "liv": "medio",
+      "titolo": "Traduci gli ablativi",
+      "q": "Completa le traduzioni.",
+      "righe": [
+        "<i>Gladio pugnat.</i> «Combatte {{r:con la spada|con spada}}.»",
+        "<i>Timore tacet.</i> «Tace {{r:per la paura|per paura|di paura}}.»",
+        "<i>Maior patre est.</i> «È più grande {{r:del padre|di suo padre|di padre}}.»",
+        "<i>Pedibus aeger est.</i> «È malato {{r:ai piedi|nei piedi}}.»",
+        "<i>Utor libro.</i> «{{r:Uso}} il libro.»"
+      ],
+      "hint": [
+        "Mezzo: «con».",
+        "Causa: «per».",
+        "Il secondo termine di paragone è all'ablativo."
+      ],
+      "svolto": [
+        "Gladio: mezzo.",
+        "Timore: causa.",
+        "Patre: paragone.",
+        "Pedibus: limitazione.",
+        "Utor + ablativo."
+      ]
+    },
+    {
+      "id": "esla3-z3l18-c",
+      "type": "problema",
+      "lez": "z3l18",
+      "liv": "verifica",
+      "titolo": "Più ablativi",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Cum amicis magna diligentia laborat.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Cum amicis» è:",
+          "o": [
+            "ablativo di compagnia",
+            "ablativo di mezzo",
+            "ablativo di causa",
+            "ablativo di modo"
+          ],
+          "a": 0,
+          "svolto": [
+            "Cum + ablativo di persona: compagnia."
+          ],
+          "hint": [
+            "Con chi?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Magna diligentia» è:",
+          "o": [
+            "ablativo di mezzo",
+            "ablativo di modo, senza cum",
+            "ablativo di compagnia",
+            "ablativo di causa"
+          ],
+          "a": 1,
+          "svolto": [
+            "Nome astratto con aggettivo: modo, senza cum."
+          ],
+          "hint": [
+            "Come lavora?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Lavora con la diligenza degli amici",
+            "Lavora gli amici con grande diligenza",
+            "Lavora con gli amici con grande diligenza",
+            "Lavora per gli amici grande diligenza"
+          ],
+          "a": 2,
+          "svolto": [
+            "Compagnia e modo."
+          ],
+          "hint": [
+            "Con chi e come."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l18-ap",
+      "type": "aperta",
+      "lez": "z3l18",
+      "liv": "medio",
+      "titolo": "Un caso e due funzioni",
+      "q": "Scegli un caso (per esempio l'ablativo, il genitivo o il dativo) e spiega due sue funzioni con un esempio latino per ciascuna.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "Scelgo l'ablativo. Una funzione è il mezzo, che risponde alla domanda «con che cosa?»: <i>gladio pugnat</i>, «combatte con la spada». Un'altra funzione è la limitazione, che dice in che cosa qualcosa avviene: <i>pedibus aeger</i>, «malato ai piedi». L'ablativo ha molti altri valori, per esempio causa, modo e paragone. Per scegliere il valore bisogna guardare il verbo e la domanda a cui risponde.",
+      "concetti": [
+        {
+          "k": "caso",
+          "nome": "Si sceglie un caso",
+          "sin": [
+            "ablativo",
+            "genitivo",
+            "dativo",
+            "accusativo",
+            "nominativo"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "fun",
+          "nome": "Due funzioni del caso",
+          "sin": [
+            "mezzo",
+            "compagnia",
+            "causa",
+            "limitazione",
+            "origine",
+            "prezzo",
+            "paragone",
+            "soggettivo",
+            "oggettivo",
+            "partitivo",
+            "qualità",
+            "stima",
+            "vantaggio",
+            "svantaggio",
+            "possesso",
+            "estensione",
+            "predicativo",
+            "tempo continuato"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dom",
+          "nome": "Il valore si riconosce con una domanda",
+          "sin": [
+            "a cui risponde",
+            "si pone la domanda",
+            "domanda del verbo"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "ex",
+          "nome": "Esempi latini con traduzione",
+          "sin": [
+            "gladio",
+            "pedibus",
+            "combatte",
+            "malato",
+            "patris",
+            "mihi",
+            "amor patriae",
+            "est mihi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini grammaticali",
+          "sin": [
+            "ablativo",
+            "genitivo",
+            "dativo",
+            "accusativo",
+            "funzione",
+            "caso",
+            "limitazione",
+            "mezzo"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Quale caso hai scelto?",
+        "Quali due funzioni hai trovato?",
+        "Quali esempi hai usato?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: caso, funzioni, esempi",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: caso e funzione",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempi latini con traduzione",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

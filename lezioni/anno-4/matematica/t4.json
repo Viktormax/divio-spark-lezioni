@@ -1,0 +1,207 @@
+{
+  "id": "t4",
+  "titolo": "Gli angoli notevoli",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Nei compiti tornano sempre gli stessi cinque angoli. Impararli una volta ti fa risparmiare la calcolatrice e un sacco di tempo. E ti mostro come ricostruire i valori quando li dimentichi.",
+    "goals": [
+      "Conoscere seno, coseno e tangente di 0°, 30°, 45°, 60° e 90°",
+      "Ricostruire un valore dimenticato in pochi secondi",
+      "Calcolare valori in altri quadranti con l'angolo di riferimento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli angoli <b>notevoli</b> sono 0°, 30°, 45°, 60°, 90°. Si possono calcolare con la geometria, senza calcolatrice, e ricorrono ovunque. Tocca un angolo e guarda la tabella.",
+      "approfondimento": "Quadrato di lato 1: la diagonale misura √2 per Pitagora. Il triangolo 45-45-90 ha quindi cateti 1 e 1 e ipotenusa √2, e sin 45° = 1/√2 = √2/2. Equilatero di lato 2 tagliato a metà: base 1, altezza √3. Da qui sin 30° = 1/2 e cos 30° = √3/2.",
+      "spiegazioni_alternative": [
+        "Sono pochi, quindi si imparano. Tutti gli altri angoli \"si riportano\" a questi per simmetria, come vedrai nell'ultima scheda."
+      ],
+      "perche": "Vengono da due triangoli: il quadrato tagliato a metà dalla diagonale (45°-45°-90°) e il triangolo equilatero tagliato a metà (30°-60°-90°).",
+      "interattivo": true
+    },
+    {
+      "testo": "Trucco per il seno: <b>sin = √n / 2</b> con n = 0, 1, 2, 3, 4 per 0°, 30°, 45°, 60°, 90°. Il coseno è la stessa lista letta all'incontrario.",
+      "spiegazioni_alternative": [
+        "Scrivi 0, 1, 2, 3, 4 sotto gli angoli. Per il seno: radice del numero fratto 2. Per il coseno: parti da 4 e torna indietro."
+      ],
+      "esempio_svolto": [
+        "Trovare cos 60° con il trucco",
+        "Il seno dà: 0, 1/2, √2/2, √3/2, 1.",
+        "Il coseno è la lista al contrario: 1, √3/2, √2/2, 1/2, 0.",
+        "60° è la quarta voce: <b>cos 60° = 1/2</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale sin 60°?",
+        "opzioni": [
+          "1/2",
+          "√2/2",
+          "√3/2",
+          "1"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "n = 3: √3/2."
+      },
+      "perche": "Perché il coseno è il seno al contrario? Perché cos α = sin(90° − α): in un triangolo rettangolo il coseno di un angolo è il seno dell'altro angolo acuto, e i due angoli sommano 90°.",
+      "interattivo": true
+    },
+    {
+      "testo": "La tangente è seno diviso coseno, quindi si ricava dalla tabella: tan 30° = √3/3, tan 45° = 1, tan 60° = √3. Cresce: da 0 fino a \"infinito\".",
+      "spiegazioni_alternative": [
+        "Se ricordi seno e coseno non devi ricordare la tangente: la ricostruisci in 10 secondi."
+      ],
+      "esempio_svolto": [
+        "Calcolare tan 30°",
+        "sin 30° = 1/2 e cos 30° = √3/2.",
+        "tan 30° = (1/2) ÷ (√3/2) = <b>1/√3</b>.",
+        "Razionalizza: moltiplica sopra e sotto per √3 e ottieni <b>√3/3</b>."
+      ],
+      "perche": "Perché cresce? Più alzi il raggio, più la direzione è ripida: da 30° (pendenza circa 0,58) a 60° (circa 1,73).",
+      "interattivo": true
+    },
+    {
+      "testo": "E gli altri quadranti? Si usa la <b>simmetria</b>. Ogni angolo ha un \"angolo di riferimento\" nel primo quadrante: il valore resta lo stesso e cambia solo il segno. Esempio: sin 150° ha lo stesso valore di sin 30°, cioè 1/2.",
+      "spiegazioni_alternative": [
+        "Fai uno schizzo del cerchio. Trova l'angolo acuto che il raggio forma con l'asse x. Prendi il valore del primo quadrante e metti il segno giusto."
+      ],
+      "esempio_svolto": [
+        "Calcolare cos 120°",
+        "120° è nel secondo quadrante: l'angolo di riferimento è 180° − 120° = <b>60°</b>.",
+        "Valore: cos 60° = 1/2.",
+        "Secondo quadrante, a sinistra → coseno negativo: <b>cos 120° = −1/2</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale sin 210°?",
+        "opzioni": [
+          "1/2",
+          "−1/2",
+          "√3/2",
+          "−√3/2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Riferimento 30°: sin 30° = 1/2. Terzo quadrante, in basso: segno meno."
+      },
+      "perche": "Il cerchio è simmetrico: riflettere P rispetto all'asse y o all'asse x cambia il segno di una sola coordinata, quindi il valore assoluto resta uguale.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanto vale sin 30°?",
+      "opzioni": [
+        "1/2",
+        "√2/2",
+        "√3/2",
+        "1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/2",
+      "spiegazione": "Con il trucco √n/2 e n = 1: √1/2 = 1/2."
+    },
+    {
+      "domanda": "Quanto vale cos 60°?",
+      "opzioni": [
+        "1/2",
+        "√2/2",
+        "√3/2",
+        "1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/2",
+      "spiegazione": "Il coseno è il seno dell'angolo complementare: cos 60° = sin 30° = 1/2."
+    },
+    {
+      "domanda": "Quanto vale sin 45°?",
+      "opzioni": [
+        "1/2",
+        "√2/2",
+        "√3/2",
+        "1"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "√2/2",
+      "spiegazione": "n = 2: √2/2."
+    },
+    {
+      "domanda": "Quanto vale tan 60°?",
+      "opzioni": [
+        "√3/3",
+        "1",
+        "√3",
+        "1/2"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "√3",
+      "spiegazione": "(√3/2) ÷ (1/2) = √3."
+    },
+    {
+      "domanda": "Quanto vale cos 30°?",
+      "opzioni": [
+        "1/2",
+        "√2/2",
+        "√3/2",
+        "√3"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "√3/2",
+      "spiegazione": "cos 30° = sin 60° = √3/2."
+    },
+    {
+      "domanda": "Quale angolo ha seno e coseno uguali?",
+      "opzioni": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "45°",
+      "spiegazione": "A 45° le due coordinate di P coincidono: √2/2."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-t4-a",
+      "type": "completa",
+      "lez": "t4",
+      "liv": "base",
+      "titolo": "Valori degli angoli notevoli",
+      "q": "Completa. Scrivi le radici con sqrt(), per esempio sqrt(3)/2.",
+      "vars": [
+        "x"
+      ],
+      "righe": [
+        "sin 30° = {{e:1/2}}",
+        "cos 45° = {{e:sqrt(2)/2}}",
+        "sin 60° = {{e:sqrt(3)/2}}",
+        "tan 60° = {{e:sqrt(3)}}",
+        "tan 45° = {{n:1}}"
+      ]
+    },
+    {
+      "id": "esm4-t4-b",
+      "type": "espressione",
+      "lez": "t4",
+      "liv": "medio",
+      "titolo": "Espressione con angoli notevoli",
+      "q": "Calcola il valore esatto.",
+      "start": "sin(30°)+cos(60°)-tan(45°)*cos(90°)",
+      "forma": "numero",
+      "hint": [
+        "sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1, cos 90° = 0."
+      ],
+      "svolto": [
+        {
+          "e": "1/2+1/2-1*0",
+          "c": "sostituisco i valori notevoli"
+        },
+        {
+          "e": "1",
+          "c": "calcolo"
+        }
+      ],
+      "min": 1
+    }
+  ]
+}

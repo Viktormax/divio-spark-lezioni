@@ -1,0 +1,275 @@
+{
+  "id": "Z2it05",
+  "titolo": "Leggere un testo argomentativo: tesi, argomenti, conclusione",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Nel gruppo di classe qualcuno scrive: «Le gite scolastiche vanno abolite». Prima di rispondere conviene capire che cosa sta sostenendo e con quali ragioni. Chi legge bene un testo argomentativo non si fa convincere né trascinare: controlla.",
+    "goals": [
+      "Individuare la tesi, anche quando non è scritta",
+      "Distinguere argomenti, esempi e confutazione",
+      "Separare fatti e opinioni",
+      "Ricostruire la struttura di un testo breve"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un testo argomentativo vuole convincere. Ha cinque parti tipiche. La <b>tesi</b> è l’idea che si sostiene. Gli <b>argomenti</b> sono le ragioni a favore. L’<b>esempio</b> o il dato mostra che l’argomento è vero. La <b>confutazione</b> risponde a un’obiezione. La <b>conclusione</b> riprende la tesi. Non sempre ci sono tutte, ma più ce ne sono, più il testo è solido.",
+      "spiegazioni_alternative": [
+        "Tesi = cosa. Argomento = perché. Esempio = come lo vedo. Confutazione = ma allora? Conclusione = quindi."
+      ],
+      "esempio_svolto": [
+        "Trovare la tesi",
+        "«Il parco va tenuto aperto la sera. Infatti i residenti dicono che la zona è più sicura quando c’è gente.»",
+        "Che cosa si sostiene? Che il parco va tenuto aperto la sera: è la tesi.",
+        "Il motivo, «più sicura quando c’è gente», è l’argomento."
+      ],
+      "prova": {
+        "domanda": "Nel testo «Il bus va potenziato. Infatti oggi è quasi sempre pieno», qual è l’argomento?",
+        "opzioni": [
+          "Il bus va potenziato",
+          "Oggi è quasi sempre pieno",
+          "Infatti",
+          "Il bus"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "«Il bus va potenziato» è la tesi. «Oggi è quasi sempre pieno» è il motivo che la sostiene."
+      },
+      "perche": "La tesi risponde a «che cosa sostiene l’autore?». L’argomento risponde a «perché?». L’esempio risponde a «come lo vedo?». Tre domande diverse, tre parti diverse.",
+      "interattivo": true
+    },
+    {
+      "testo": "La tesi non è sempre scritta. A volte è <b>implicita</b>: la ricavi dal titolo, dai verbi, dalla scelta delle parole. «Quando i telefoni sono spenti, le classi tornano a parlare» non dice «vietate il telefono», ma lo lascia capire. Per trovare una tesi implicita chiediti: <i>che cosa vuole che io pensi o faccia, alla fine?</i>",
+      "spiegazioni_alternative": [
+        "Chiediti: dopo aver letto, che cosa dovrei fare o pensare?"
+      ],
+      "esempio_svolto": [
+        "Tesi implicita",
+        "«In questa città si pedala su piste che finiscono nel nulla e davanti ai semafori si passa tra le auto.»",
+        "L’autore non scrive «servono più piste ciclabili», ma questo vuole farci pensare.",
+        "Riformulazione: «La città non protegge chi va in bici.»"
+      ],
+      "prova": {
+        "domanda": "Quale tesi implicita puoi ricavare da «Ogni mattina i bambini attraversano la strada senza semaforo»?",
+        "opzioni": [
+          "I bambini dovrebbero andare in bici",
+          "Serve un semaforo davanti alla scuola",
+          "Le strade della città sono lunghe",
+          "Il mattino è il momento migliore"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il dettaglio scelto (senza semaforo) punta al problema di sicurezza: manca un semaforo."
+      },
+      "perche": "Riformulare la tesi con parole tue è una prova di comprensione: se non sai dirla in una frase, non l’hai capita.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un buon argomento si regge sui <b>fatti</b>, non solo sulle opinioni. Un <b>fatto</b> si può controllare: «La Sardegna è un’isola». Un’<b>opinione</b> dipende dai gusti o dai valori: «La Sardegna è l’isola più bella». Se un argomento è solo un’opinione, non convince chi la pensa diversamente: serve almeno un fatto.",
+      "spiegazioni_alternative": [
+        "Fatto: «puoi dimostrarlo?». Opinione: «dipende da chi parla?»."
+      ],
+      "esempio_svolto": [
+        "Fatto o opinione?",
+        "«Il 60% della classe va a scuola a piedi.» Si può contare: fatto.",
+        "«Andare a piedi è meglio.» Dipende dai valori: opinione.",
+        "Un buon testo li usa insieme: un fatto sostiene l’opinione."
+      ],
+      "prova": {
+        "domanda": "Quale frase è un fatto?",
+        "opzioni": [
+          "La biblioteca è un posto noioso.",
+          "Studiare in biblioteca è il metodo migliore.",
+          "La biblioteca dovrebbe aprire il sabato.",
+          "La biblioteca chiude alle 19."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L’orario si può controllare. Le altre sono giudizi o richieste."
+      },
+      "perche": "Questo non vuol dire che le opinioni siano inutili. Una tesi è sempre un’opinione. Gli argomenti, però, per funzionare devono appoggiarsi su ciò che si può verificare.",
+      "interattivo": true
+    },
+    {
+      "testo": "Ordine tipico. 1) <b>Introduzione</b>: presenta il problema. 2) <b>Tesi</b>. 3) <b>Argomenti</b> con esempi o dati. 4) <b>Antitesi e confutazione</b>: riconosci l’obiezione e rispondi. 5) <b>Conclusione</b>: riprende la tesi con parole nuove. Un testo breve (10-15 righe) può avere solo tesi, due argomenti e conclusione.",
+      "spiegazioni_alternative": [
+        "Problema, tesi, ragioni, obiezione, risposta, chiusura. Sei mosse."
+      ],
+      "esempio_svolto": [
+        "Ricostruire un testo",
+        "«Si discute dei compiti nel weekend (introduzione). Io penso che vadano ridotti (tesi). Il riposo aiuta a imparare (argomento 1). Alcuni dicono che così si dimentica tutto (antitesi), ma il ripasso breve basta (confutazione). Per questo propongo compiti leggeri (conclusione).»"
+      ],
+      "prova": {
+        "domanda": "Che cosa succede nella confutazione?",
+        "opzioni": [
+          "Si riconosce un’obiezione e si risponde",
+          "Si ripete la tesi con parole nuove",
+          "Si presenta il tema e il problema",
+          "Si elencano altri esempi uguali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La confutazione prende in considerazione l’opinione contraria e mostra perché non regge."
+      },
+      "perche": "Conoscere l’ordine aiuta in due modi: quando leggi, sai dove cercare le parti. Quando scrivi, sai che cosa mettere."
+    },
+    {
+      "testo": "Leggiamo un testo intero. <i>«La mensa scolastica dovrebbe offrire più piatti vegetali. Anzitutto perché oggi molti ragazzi non mangiano carne per scelta o per religione, e così hanno poco da scegliere. Inoltre le verdure e i legumi costano meno e possono essere preparate in grandi quantità. Si dice che i ragazzi non le gradiscano, ma nelle scuole che hanno provato i piatti vegetali, gli avanzi sono diminuiti. Per queste ragioni conviene allargare il menù.»</i> Sottolinea la tesi, poi gli argomenti, poi la risposta all’obiezione.",
+      "spiegazioni_alternative": [
+        "Parole spia: «anzitutto», «inoltre», «si dice che», «per queste ragioni»."
+      ],
+      "esempio_svolto": [
+        "Sbrogliare il testo",
+        "Tesi: più piatti vegetali alla mensa.",
+        "Argomento 1: molti ragazzi non mangiano carne.",
+        "Argomento 2: le verdure costano meno.",
+        "Confutazione: si dice che non piacciono, ma gli avanzi sono diminuiti."
+      ],
+      "prova": {
+        "domanda": "Quale frase del testo sulla mensa è la confutazione?",
+        "opzioni": [
+          "Inoltre le verdure e i legumi costano meno e si preparano in grandi quantità",
+          "La mensa dovrebbe offrire più piatti vegetali",
+          "Si dice che non le gradiscano, ma gli avanzi sono diminuiti",
+          "Per queste ragioni conviene allargare il menù"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Riconosce l’obiezione («Si dice che…») e la contrasta con un fatto."
+      },
+      "perche": "Il testo ha una tesi chiara, due argomenti (scelta e costo), una confutazione («Si dice che…») e una conclusione («Per queste ragioni»). È l’ordine che incontrerai in ogni articolo di opinione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La tesi di un testo argomentativo è…",
+      "opzioni": [
+        "Una prova numerica",
+        "La prima frase del testo",
+        "L’idea che l’autore sostiene",
+        "Un esempio concreto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "L’idea che l’autore sostiene",
+      "spiegazione": "Non è sempre la prima frase: è l’idea che l’autore vuole far accettare."
+    },
+    {
+      "domanda": "Quale parola introduce di solito un argomento?",
+      "opzioni": [
+        "Infatti",
+        "Tuttavia",
+        "In conclusione",
+        "Eppure"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Infatti",
+      "spiegazione": "«Infatti» porta una ragione o una prova a sostegno di quanto detto."
+    },
+    {
+      "domanda": "Qual è la funzione dell’esempio?",
+      "opzioni": [
+        "Dire che cosa pensa l’avversario",
+        "Chiudere il testo",
+        "Presentare il problema",
+        "Rendere concreto un argomento"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Rendere concreto un argomento",
+      "spiegazione": "L’esempio rende concreto un argomento."
+    },
+    {
+      "domanda": "Quale frase è un’opinione?",
+      "opzioni": [
+        "Il calcio si gioca in undici.",
+        "Il calcio è lo sport più divertente.",
+        "Una partita dura novanta minuti.",
+        "Il pallone è rotondo."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il calcio è lo sport più divertente.",
+      "spiegazione": "«Più divertente» dipende dai gusti."
+    },
+    {
+      "domanda": "«Qualcuno dice che costa troppo, ma il costo si ripaga in due anni» è…",
+      "opzioni": [
+        "Una tesi",
+        "Una confutazione",
+        "Una conclusione",
+        "Un’introduzione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Una confutazione",
+      "spiegazione": "Riconosce un’obiezione e risponde."
+    },
+    {
+      "domanda": "Come si può ricavare una tesi implicita?",
+      "opzioni": [
+        "Contando le righe del testo",
+        "Cercando solo le date",
+        "Leggendo l’ultima parola",
+        "Riformulando lo scopo dell’autore"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Riformulando lo scopo dell’autore",
+      "spiegazione": "Si guarda a titolo, esempi e toni per capire lo scopo."
+    },
+    {
+      "domanda": "Che cosa fa la conclusione?",
+      "opzioni": [
+        "Riprende la tesi in modo nuovo",
+        "Introduce un argomento nuovo",
+        "Presenta l’antitesi",
+        "Elenca le fonti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Riprende la tesi in modo nuovo",
+      "spiegazione": "Chiude il ragionamento senza aprire altre strade."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2it-05a",
+      "type": "completa",
+      "lez": "Z2it05",
+      "liv": "base",
+      "titolo": "Le parti del testo",
+      "q": "Completa.",
+      "righe": [
+        "La {{t:tesi}} è l’idea che l’autore sostiene.",
+        "Gli {{t:argomenti|argomento}} sono le ragioni a favore della tesi.",
+        "L’{{t:esempio}} rende concreto un argomento.",
+        "La {{t:confutazione}} risponde a un’obiezione.",
+        "Una tesi che non è scritta ma si ricava dal testo è {{s:*implicita|esplicita}}."
+      ],
+      "mod": "z2itaar"
+    },
+    {
+      "id": "esz2it-05b",
+      "type": "ordina",
+      "lez": "Z2it05",
+      "liv": "medio",
+      "titolo": "Ordine di un testo argomentativo",
+      "q": "Ordina le parti di un testo argomentativo.",
+      "items": [
+        "Introduzione: si presenta il problema",
+        "Tesi",
+        "Argomenti con esempi",
+        "Antitesi e confutazione",
+        "Conclusione"
+      ],
+      "nota": "La conclusione riprende la tesi con parole nuove.",
+      "mod": "z2itaar"
+    },
+    {
+      "id": "esz2it-05c",
+      "type": "completa",
+      "lez": "Z2it05",
+      "liv": "verifica",
+      "titolo": "Riconoscere le funzioni",
+      "q": "Di che parte si tratta?",
+      "righe": [
+        "«Il Comune dovrebbe aprire una pista ciclabile.» È {{s:*una tesi|un fatto|un esempio}}.",
+        "«Il 40% degli studenti va a scuola in bici.» È {{s:una tesi|*un dato|una confutazione}}.",
+        "«Alcuni dicono che costa troppo, ma il costo si ripaga.» È {{s:*una confutazione|una tesi|una conclusione}}.",
+        "«Per queste ragioni conviene costruirla.» È {{s:una tesi|un esempio|*una conclusione}}."
+      ],
+      "mod": "z2itaar"
+    }
+  ]
+}

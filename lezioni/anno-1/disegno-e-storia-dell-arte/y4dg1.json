@@ -1,0 +1,167 @@
+{
+  "id": "y4dg1",
+  "titolo": "Tangenti, raccordi e curve policentriche",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Una strada non gira a spigolo vivo: un arco collega i due rettilinei senza scatti. Lo stesso vale per un pezzo meccanico, che con gli angoli vivi si rompe. Il disegno dei collegamenti dolci si chiama raccordo, e si risolve con riga, compasso e un po' di geometria.",
+    "goals": [
+      "Costruire la tangente a una circonferenza in un punto e da un punto esterno",
+      "Raccordare due rette con un arco di raggio dato e calcolare i punti di tangenza",
+      "Raccordare circonferenze fra loro e con rette",
+      "Costruire una spirale policentrica e calcolarne la lunghezza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una retta è <b>tangente</b> a una circonferenza se la tocca in un solo punto, il <b>punto di tangenza</b> T. Proprietà fondamentale: il raggio OT è <b>perpendicolare</b> alla tangente. Se la distanza della retta dal centro è minore del raggio la retta è <b>secante</b> (due punti in comune), se è uguale è tangente, se è maggiore è esterna. <b>Tangente in un punto P della circonferenza</b>: traccia il raggio OP e poi la perpendicolare a OP passante per P. <b>Tangenti da un punto esterno P</b>: 1) congiungi P con il centro O; 2) trova il punto medio M di OP; 3) con centro M e raggio MO traccia una circonferenza: interseca la prima nei punti di tangenza T₁ e T₂; 4) traccia PT₁ e PT₂. Funziona perché ogni angolo inscritto in una semicirconferenza è retto: l'angolo OT₁P è di 90°. Le due tangenti hanno la stessa lunghezza <b>t = √(d² − r²)</b>, dove d = OP (teorema di Pitagora nel triangolo OT₁P). Errore tipico: tracciare la retta «a occhio» quasi tangente; basta uno scarto di un millimetro e la retta taglia la circonferenza in due punti.",
+      "spiegazioni_alternative": [
+        "Tangente ⊥ raggio nel punto di tangenza. Distanza dal centro = r → tangente.",
+        "Lunghezza della tangente: t = √(d² − r²)."
+      ],
+      "esempio_svolto": [
+        "Lunghezza",
+        "Punto P a distanza d = 10 cm dal centro, r = 6 cm. t = √(100 − 36) = √64 = 8 cm. (Terna pitagorica 6-8-10.)"
+      ],
+      "prova": {
+        "domanda": "Una retta passa a 4 cm dal centro di una circonferenza di raggio 5 cm. La retta è",
+        "opzioni": [
+          "tangente",
+          "secante",
+          "esterna",
+          "perpendicolare al raggio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La distanza dal centro (4) è minore del raggio (5): due punti in comune."
+      },
+      "perche": "La costruzione delle tangenti usa solo una proprietà, la perpendicolarità con il raggio, e un teorema, quello dell'angolo nella semicirconferenza. Ogni passo ha una ragione."
+    },
+    {
+      "testo": "Un <b>raccordo</b> collega due linee con un arco che è <b>tangente</b> a entrambe, in modo che non ci sia uno spigolo. <b>Raccordo di due rette incidenti con un arco di raggio R</b>: 1) traccia due rette parallele ai lati, all'interno dell'angolo, a distanza R da ciascuno; la loro intersezione C è il <b>centro</b> (si trova sulla <b>bisettrice</b>, perché è equidistante dai lati); 2) dal centro traccia le perpendicolari ai lati: i piedi sono i <b>punti di tangenza</b> T₁ e T₂; 3) con il compasso in C e raggio R traccia l'arco da T₁ a T₂. Numericamente, se α è l'angolo fra le rette e V il vertice: <b>V T₁ = V T₂ = R / tan(α/2)</b> e <b>V C = R / sen(α/2)</b>. L'arco di raccordo ha ampiezza <b>180° − α</b> e lunghezza R · (π − α) con α in radianti. Casi limite: con α = 90° i punti di tangenza stanno a distanza R dal vertice e V C = R√2; con α piccolo (angolo molto acuto) i punti di tangenza si allontanano molto dal vertice; con α = 180° le rette sono allineate e non serve alcun raccordo. Prova nel simulatore a variare α e R.",
+      "spiegazioni_alternative": [
+        "Centro del raccordo: sulla bisettrice, a distanza R dai due lati.",
+        "V T = R / tan(α/2), V C = R / sen(α/2)."
+      ],
+      "esempio_svolto": [
+        "Un raccordo numerico",
+        "α = 60°, R = 20 mm. V T = 20 / tan 30° = 20 / 0,5774 ≈ 34,64 mm; V C = 20 / sen 30° = 40 mm. L'arco misura 120° (= 180° − 60°)."
+      ],
+      "prova": {
+        "domanda": "Il centro dell'arco di raccordo fra due rette incidenti si trova",
+        "opzioni": [
+          "sul vertice dell'angolo",
+          "sul prolungamento di un lato",
+          "sulla perpendicolare condotta dal vertice",
+          "sulla bisettrice, a distanza R dai lati"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La bisettrice è equidistante dai lati; la distanza R dà il punto preciso."
+      },
+      "perche": "Il centro è sulla bisettrice per un solo motivo: la bisettrice è il luogo dei punti equidistanti dai due lati. Così l'arco tocca entrambi i lati senza tagliarli.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Circonferenze tangenti.</b> Due circonferenze di raggi R ed r sono tangenti: <b>esternamente</b> se la distanza dei centri è <b>R + r</b>, <b>internamente</b> se è <b>R − r</b>; in entrambi i casi il punto di tangenza sta sulla retta che unisce i centri. Per <b>raccordare una retta e una circonferenza</b> con un arco di raggio ρ: il centro del raccordo si trova su una parallela alla retta a distanza ρ e su una circonferenza concentrica a quella data, di raggio R + ρ (raccordo esterno) o R − ρ (interno). L'intersezione dà il centro; i punti di tangenza sono il piede della perpendicolare alla retta e il punto sulla congiungente dei centri. <b>Curve policentriche.</b> Sono curve fatte da archi di circonferenza con centri diversi, raccordati senza spigoli. L'<b>ovale</b> (quattro centri) approssima un'ellisse e si disegna con il solo compasso; l'<b>ovolo</b> ha un asse di simmetria; la <b>spirale a due centri</b> si ottiene con semicirconferenze alternate centrate su due punti A e B distanti d: i raggi sono d, 2d, 3d, ... La lunghezza dopo n semicirconferenze è π·d·(1 + 2 + ... + n) = π·d·n(n + 1)/2. Le volute del <b>capitello ionico</b> sono spirali policentriche. Prova a disegnarne una con d = 5 mm.",
+      "spiegazioni_alternative": [
+        "Tangenti esterne: distanza centri = R + r. Interne: R − r.",
+        "Spirale: raggi d, 2d, 3d...; lunghezza πd·n(n + 1)/2."
+      ],
+      "esempio_svolto": [
+        "Spirale",
+        "d = 5 mm; quattro semicirconferenze con raggi 5, 10, 15, 20 mm. Lunghezza = π(5 + 10 + 15 + 20) = 50π ≈ 157,08 mm."
+      ],
+      "prova": {
+        "domanda": "Due circonferenze tangenti hanno il punto di tangenza",
+        "opzioni": [
+          "sulla retta che congiunge i due centri",
+          "sempre a metà fra i due centri",
+          "su una retta perpendicolare a quella dei centri",
+          "a distanza R dal centro più piccolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È una proprietà della tangenza: centri e punto di tangenza sono allineati."
+      },
+      "perche": "Le curve policentriche esistono perché il compasso traccia solo circonferenze: con archi di raggio diverso, raccordati bene, si ottiene una curva che sembra libera ma è costruita."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Due rette formano un angolo di 60°. Raccordale con un arco di raggio 20 mm. A quale distanza dal vertice sono i punti di tangenza, in mm?",
+      "risposta_numerica": 34.64,
+      "tolleranza": 0.05,
+      "suggerimento": "V T = R / tan(α/2).",
+      "spiegazione": "V T = 20 / tan 30° = 20 · √3 ≈ 34,64 mm."
+    },
+    {
+      "domanda": "Due rette perpendicolari sono raccordate con un arco di raggio 15 mm. Quanto dista dal vertice il centro dell'arco, in mm?",
+      "risposta_numerica": 21.21,
+      "tolleranza": 0.05,
+      "suggerimento": "V C = R / sen(α/2), con α = 90°.",
+      "spiegazione": "V C = 15 / sen 45° = 15 · √2 ≈ 21,21 mm."
+    },
+    {
+      "domanda": "Un raccordo di raggio 25 mm collega due rette perpendicolari. Quanto è lungo l'arco, in mm? (L'arco misura 180° − α)",
+      "risposta_numerica": 39.27,
+      "tolleranza": 0.05,
+      "suggerimento": "L'arco misura 90°, cioè un quarto di circonferenza.",
+      "spiegazione": "Lunghezza = 2π · 25 / 4 = 39,27 mm."
+    },
+    {
+      "domanda": "Da un punto P a 13 cm dal centro di una circonferenza di raggio 5 cm si traccia una tangente. Quanto è lunga, in cm?",
+      "risposta_numerica": 12,
+      "tolleranza": 0,
+      "suggerimento": "Teorema di Pitagora: t² = d² − r².",
+      "spiegazione": "t = √(169 − 25) = √144 = 12 cm."
+    },
+    {
+      "domanda": "Una circonferenza di raggio 10 mm è tangente internamente a una di raggio 30 mm. Quanto distano i centri, in mm?",
+      "risposta_numerica": 20,
+      "tolleranza": 0,
+      "suggerimento": "Per la tangenza interna sottrai i raggi.",
+      "spiegazione": "30 − 10 = 20 mm."
+    },
+    {
+      "domanda": "Una spirale a due centri con centri distanti 5 mm è formata da 4 semicirconferenze di raggi 5, 10, 15 e 20 mm. Quanto è lunga, in mm?",
+      "risposta_numerica": 157.08,
+      "tolleranza": 0.1,
+      "suggerimento": "Ogni semicirconferenza di raggio ρ misura π·ρ.",
+      "spiegazione": "π · (5 + 10 + 15 + 20) = 50π ≈ 157,08 mm."
+    },
+    {
+      "domanda": "Per tracciare le tangenti da un punto esterno P alla circonferenza di centro O si usa la circonferenza di diametro OP perché",
+      "opzioni": [
+        "il diametro OP è uguale al raggio r",
+        "il punto P coincide con il centro O",
+        "l'angolo in una semicirconferenza è retto",
+        "la tangente è parallela al diametro"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "l'angolo in una semicirconferenza è retto",
+      "spiegazione": "Se T sta su quella circonferenza, l'angolo OTP è retto: PT è perpendicolare al raggio OT, quindi tangente."
+    },
+    {
+      "domanda": "Perché in una costruzione di raccordo il centro si trova con due parallele ai lati a distanza R?",
+      "opzioni": [
+        "Le parallele sono sempre perpendicolari fra loro",
+        "Perché R è la lunghezza del lato",
+        "Perché si ottiene la bisettrice esterna",
+        "Quel punto dista R da entrambi i lati"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Quel punto dista R da entrambi i lati",
+      "spiegazione": "La tangenza equivale a «distanza dalla retta uguale al raggio»: il centro soddisfa questa condizione per entrambe le rette."
+    },
+    {
+      "domanda": "In un raccordo fra due rette che formano un angolo molto acuto, rispetto a uno ottuso i punti di tangenza sono",
+      "opzioni": [
+        "più vicini al vertice",
+        "più lontani dal vertice",
+        "alla stessa distanza dal vertice",
+        "coincidenti con il vertice"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "più lontani dal vertice",
+      "spiegazione": "Poiché V T = R / tan(α/2), se α diminuisce tan(α/2) diminuisce e V T aumenta."
+    }
+  ]
+}

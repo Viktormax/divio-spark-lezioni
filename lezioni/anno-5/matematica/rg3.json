@@ -1,0 +1,135 @@
+{
+  "id": "rg3",
+  "titolo": "La retta di regressione",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se due dati stanno più o meno su una retta, si può usare quella retta per fare previsioni: che voto prenderò studiando 6 ore? Con quale prezzo vendo di più? La retta di regressione trova la miglior retta possibile.",
+    "goals": [
+      "Spiegare il metodo dei minimi quadrati",
+      "Calcolare la retta di regressione y = a + bx",
+      "Fare previsioni, distinguendo interpolazione ed estrapolazione",
+      "Valutare l'affidabilità con r²"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>retta di regressione</b> di y su x è la retta <b>ŷ = a + b·x</b> che meglio approssima la nuvola di punti. \"Meglio\" significa: rende minima la somma dei <b>quadrati dei residui</b>, dove il <b>residuo</b> è la distanza verticale tra il dato yᵢ e il valore previsto ŷᵢ (<b>metodo dei minimi quadrati</b>). Le formule: <b>b = Sxy / Sxx</b> (pendenza) e <b>a = ȳ − b·x̄</b> (intercetta). La retta passa sempre per il punto (x̄, ȳ). Nel simulatore attiva \"Residui: visibili\" per vedere i segmenti rossi che la retta cerca di rendere il più corti possibile.",
+      "spiegazioni_alternative": [
+        "Residuo = dato reale − valore previsto. La retta di regressione rende minima la somma dei residui al quadrato.",
+        "b è la pendenza: di quanto cresce ŷ quando x aumenta di 1."
+      ],
+      "esempio_svolto": [
+        "Calcolare la retta",
+        "Dati dell'esempio: b = 6/10 = <b>0,6</b>; a = 4 − 0,6·3 = <b>2,2</b>. La retta è ŷ = 2,2 + 0,6x.",
+        "Previsione per x = 6: 2,2 + 3,6 = <b>5,8</b>."
+      ],
+      "prova": {
+        "domanda": "La retta di regressione passa sempre per…",
+        "opzioni": [
+          "il punto (x̄, ȳ)",
+          "l'origine",
+          "il primo punto dei dati",
+          "il punto più alto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dalla formula a = ȳ − b·x̄: se x = x̄, ŷ = ȳ."
+      },
+      "perche": "Si usano i quadrati perché i residui positivi e negativi non si cancellino e perché gli errori grandi pesano molto: la retta \"si spaventa\" di più di un punto lontano. Per questo gli outlier la spostano parecchio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Fare previsioni</b>. Se x sta <b>dentro</b> l'intervallo dei dati si parla di <b>interpolazione</b>: la previsione è ragionevolmente affidabile. Se x sta <b>fuori</b>, è una <b>estrapolazione</b> e il rischio cresce molto: la relazione potrebbe non continuare in quel modo. Esempio: se l'altezza dei bambini cresce 6 cm l'anno tra i 5 e i 10 anni, estrapolando a 40 anni si prevede un uomo alto più di 3 metri. La retta serve anche solo se la relazione è davvero <b>lineare</b>: prima di usarla si guarda il diagramma. Nel simulatore sposta il valore da prevedere oltre 15: il punto diventa rosso.",
+      "spiegazioni_alternative": [
+        "Dentro i dati = interpolazione, ok. Fuori dai dati = estrapolazione, prudenza.",
+        "Il caso dell'altezza a 40 anni: assurdo, perché la crescita non è lineare per sempre."
+      ],
+      "esempio_svolto": [
+        "Interpolare",
+        "Dati con x tra 1 e 5, retta ŷ = 2,2 + 0,6x. Previsione in x = 4,5: 2,2 + 2,7 = <b>4,9</b> (affidabile). In x = 30: 20,2 (da non fidarsi)."
+      ],
+      "prova": {
+        "domanda": "Prevedere un valore di x fuori dall'intervallo dei dati si chiama…",
+        "opzioni": [
+          "estrapolazione",
+          "interpolazione",
+          "correlazione",
+          "dispersione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si esce dai dati osservati."
+      },
+      "perche": "La retta è un modello che funziona nell'intervallo in cui è stato costruito. Fuori da lì non c'è più nessun dato che lo sostenga: la previsione è un'ipotesi, non un risultato."
+    },
+    {
+      "testo": "<b>Quanto è buona la retta?</b> Dipende da r e da r². Con r² = 0,6 la retta spiega il 60% della variabilità di y: utile, ma i singoli valori previsti possono sbagliare parecchio. Con r² = 0,95 le previsioni sono molto più precise. Si guardano anche i <b>residui</b>: se sono casuali, attorno allo zero, il modello lineare va bene; se formano una curva, la relazione non è lineare. La <b>regressione di y su x</b> non è la stessa cosa della <b>regressione di x su y</b>: le due rette coincidono solo se |r| = 1. Si sceglie y come la variabile che vogliamo prevedere. Nella vita reale si usano modelli a più variabili (regressione multipla), ma l'idea è la stessa.",
+      "spiegazioni_alternative": [
+        "r² vicino a 1 = previsioni precise. Vicino a 0 = la retta serve a poco.",
+        "Residui casuali = modello lineare adeguato. Residui con una forma = serve un altro modello."
+      ],
+      "esempio_svolto": [
+        "Fidarsi o no?",
+        "Retta con r² = 0,04: x spiega il 4% di y. Anche se la pendenza è positiva, la previsione sul singolo caso è quasi inutile."
+      ],
+      "prova": {
+        "domanda": "Un r² = 0,95 indica che la retta…",
+        "opzioni": [
+          "spiega bene i dati",
+          "è sbagliata",
+          "non passa per la media",
+          "ha pendenza negativa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il 95% della variabilità di y è spiegata da x."
+      },
+      "perche": "Una retta si può sempre calcolare, anche su dati che non c'entrano nulla. Ciò che conta è domandarsi se ha senso e quanto ci si può fidare."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Con Sxy = 6 e Sxx = 10, qual è la pendenza b?",
+      "risposta_numerica": 0.6,
+      "tolleranza": 0.005,
+      "suggerimento": "b = Sxy / Sxx.",
+      "spiegazione": "6/10 = 0,6."
+    },
+    {
+      "domanda": "Con x̄ = 3, ȳ = 4 e b = 0,6, quanto vale l'intercetta a?",
+      "risposta_numerica": 2.2,
+      "tolleranza": 0.005,
+      "suggerimento": "a = ȳ − b·x̄.",
+      "spiegazione": "4 − 1,8 = 2,2."
+    },
+    {
+      "domanda": "Con ŷ = 2,2 + 0,6x, quanto prevede la retta per x = 6?",
+      "risposta_numerica": 5.8,
+      "tolleranza": 0.005,
+      "suggerimento": "2,2 + 0,6·6.",
+      "spiegazione": "2,2 + 3,6 = 5,8."
+    },
+    {
+      "domanda": "Che cosa rende minima la retta dei minimi quadrati?",
+      "opzioni": [
+        "La somma dei quadrati dei residui",
+        "La somma delle distanze orizzontali",
+        "Il numero di punti sulla retta",
+        "La media dei dati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La somma dei quadrati dei residui",
+      "spiegazione": "È il criterio dei minimi quadrati."
+    },
+    {
+      "domanda": "Prevedere un valore fuori dall'intervallo dei dati è…",
+      "opzioni": [
+        "un'estrapolazione, poco affidabile",
+        "un'interpolazione sicura",
+        "un residuo",
+        "una correlazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un'estrapolazione, poco affidabile",
+      "spiegazione": "Non ci sono dati che sostengano la relazione lì."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ts2",
+  "titolo": "Il sistema solare e le leggi di Keplero",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Otto pianeti, un'enorme fascia di sassi, comete con la coda. E tutto obbedisce a tre regole scoperte da Keplero a inizio Seicento, osservando Marte.",
+    "goals": [
+      "Descrivere i corpi del sistema solare",
+      "Distinguere pianeti rocciosi e giganti",
+      "Enunciare le tre leggi di Keplero",
+      "Applicare la terza legge"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>sistema solare</b> è formato dal Sole, dagli otto pianeti e da tutti i corpi che orbitano attorno a esso. I <b>pianeti terrestri</b> (rocciosi, piccoli, densi, vicini al Sole): Mercurio, Venere, Terra, Marte. I <b>giganti gassosi</b>: Giove e Saturno (idrogeno ed elio). I <b>giganti ghiacciati</b>: Urano e Nettuno. Tra Marte e Giove c'è la <b>fascia degli asteroidi</b>; oltre Nettuno la <b>fascia di Kuiper</b>, con i <b>pianeti nani</b> come Plutone (riclassificato nel 2006). Le <b>comete</b> sono corpi di ghiaccio e polvere con orbite molto allungate: vicino al Sole sviluppano una coda, sempre rivolta in direzione opposta al Sole.",
+      "spiegazioni_alternative": [
+        "Distanze (UA): Mercurio 0,39 · Venere 0,72 · Terra 1 · Marte 1,52 · Giove 5,2 · Saturno 9,5 · Urano 19,2 · Nettuno 30.",
+        "La coda di una cometa non indica la direzione in cui va, ma quella opposta al Sole."
+      ],
+      "esempio_svolto": [
+        "Ordine dei pianeti",
+        "Dal Sole: Mercurio, Venere, Terra, Marte, Giove, Saturno, Urano, Nettuno.",
+        "Primi quattro: rocciosi. Ultimi quattro: giganti."
+      ],
+      "prova": {
+        "domanda": "Quale è un pianeta gigante gassoso?",
+        "opzioni": [
+          "Giove",
+          "Marte",
+          "Venere",
+          "Mercurio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Giove e Saturno sono giganti gassosi."
+      },
+      "perche": "La divisione tra rocciosi vicini e giganti lontani è una traccia di come si è formato il sistema: vicino al Sole faceva troppo caldo perché ghiacci e gas si aggregassero."
+    },
+    {
+      "testo": "Johannes Keplero formulò tre leggi sul moto dei pianeti. <b>Prima legge</b>: le orbite sono <b>ellissi</b> con il Sole in uno dei due fuochi. <b>Seconda legge</b>: il segmento che unisce un pianeta al Sole spazza <b>aree uguali in tempi uguali</b>; quindi il pianeta va più veloce quando è vicino al Sole (<b>perielio</b>) e più lento quando è lontano (<b>afelio</b>). <b>Terza legge</b>: il quadrato del periodo di rivoluzione è proporzionale al cubo del semiasse maggiore dell'orbita: T² ∝ a³. Con T in anni e a in UA vale esattamente <b>T² = a³</b>.",
+      "spiegazioni_alternative": [
+        "Più un pianeta è lontano, più lungo è il suo anno, e più lento si muove.",
+        "La Terra è al perielio ai primi di gennaio e all'afelio ai primi di luglio."
+      ],
+      "esempio_svolto": [
+        "Anno di Marte",
+        "a = 1,52 UA → T = a^(3/2) = 1,52 · √1,52 ≈ 1,52 · 1,233 ≈ <b>1,87 anni</b>.",
+        "Anno di Giove (a = 5,2 UA): T ≈ 5,2 · 2,28 ≈ <b>11,9 anni</b>."
+      ],
+      "prova": {
+        "domanda": "Secondo Keplero, un pianeta è più veloce quando…",
+        "opzioni": [
+          "è più vicino al Sole",
+          "è più lontano dal Sole",
+          "passa all'afelio",
+          "ha la coda"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Al perielio, per la legge delle aree."
+      },
+      "perche": "Le leggi di Keplero descrivono il moto; la spiegazione del perché viene da Newton con la gravitazione universale: è la forza di gravità che mantiene i pianeti in orbita."
+    },
+    {
+      "testo": "Perché i pianeti restano in orbita? Newton spiegò che la stessa forza che fa cadere una mela, la <b>gravità</b>, tiene la Luna attorno alla Terra e i pianeti attorno al Sole. Un pianeta non cade sul Sole perché ha una <b>velocità</b> laterale: cade continuamente, ma \"sbaglia\" bersaglio, e così gira. Se la velocità fosse nulla, precipiterebbe; se fosse troppo alta, sfuggirebbe nello spazio. La forza di gravità cresce con le masse e diminuisce col <b>quadrato</b> della distanza: raddoppiando la distanza, la forza diventa <b>un quarto</b>.",
+      "spiegazioni_alternative": [
+        "Distanza ×2 → forza ÷4. Distanza ×3 → forza ÷9.",
+        "Gli astronauti sulla ISS non galleggiano perché manca la gravità (c'è, ed è circa il 90% di quella a terra), ma perché sono in caduta libera."
+      ],
+      "esempio_svolto": [
+        "Forza e distanza",
+        "Distanza triplicata → la forza gravitazionale diventa 1/3² = <b>1/9</b>."
+      ],
+      "prova": {
+        "domanda": "Se la distanza fra due corpi raddoppia, la forza di gravità…",
+        "opzioni": [
+          "diventa un quarto",
+          "diventa la metà",
+          "raddoppia",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dipende dall'inverso del quadrato della distanza."
+      },
+      "perche": "Un'orbita è un equilibrio tra \"cadere verso\" e \"andare di lato\". È lo stesso principio dei satelliti artificiali: non sono senza gravità, sono in caduta libera continua."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale corpo si trova tra Marte e Giove?",
+      "opzioni": [
+        "La fascia degli asteroidi",
+        "La fascia di Kuiper",
+        "Nettuno",
+        "Mercurio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "La fascia degli asteroidi",
+      "spiegazione": "La fascia principale degli asteroidi."
+    },
+    {
+      "domanda": "La prima legge di Keplero dice che le orbite sono…",
+      "opzioni": [
+        "ellissi con il Sole in un fuoco",
+        "circonferenze perfette",
+        "rette",
+        "spirali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ellissi con il Sole in un fuoco",
+      "spiegazione": "Ellissi, con il Sole in uno dei due fuochi."
+    },
+    {
+      "domanda": "Il perielio è il punto dell'orbita…",
+      "opzioni": [
+        "più vicino al Sole",
+        "più lontano dal Sole",
+        "dove la velocità è nulla",
+        "dove la Terra è ferma"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "più vicino al Sole",
+      "spiegazione": "Lì il pianeta è più veloce."
+    },
+    {
+      "domanda": "La terza legge, con T in anni e a in UA, si scrive…",
+      "opzioni": [
+        "T² = a³",
+        "T = a",
+        "T³ = a²",
+        "T² = a"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "T² = a³",
+      "spiegazione": "Il periodo al quadrato è uguale al semiasse al cubo."
+    },
+    {
+      "domanda": "Un asteroide ha semiasse maggiore a = 4 UA. Quanti anni dura la sua rivoluzione?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "T² = a³ = 64.",
+      "spiegazione": "T = √64 = 8 anni."
+    }
+  ]
+}

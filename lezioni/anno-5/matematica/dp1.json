@@ -1,0 +1,114 @@
+{
+  "id": "dp1",
+  "titolo": "Variabili aleatorie e valore atteso",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se lanci un dado, il risultato è casuale. Ma puoi comunque dire quanto \"vale in media\" e quanto è dispersa la sua variabilità. Le variabili aleatorie danno un nome e una matematica a tutto questo.",
+    "goals": [
+      "Definire una variabile aleatoria discreta",
+      "Calcolare il valore atteso",
+      "Calcolare varianza e deviazione standard"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>variabile aleatoria</b> discreta X associa un numero a ogni esito di un esperimento. La sua <b>distribuzione di probabilità</b> elenca i valori xᵢ con le probabilità pᵢ (somma = 1). Esempio: X = risultato del dado, ognuno con p = 1/6.",
+      "spiegazioni_alternative": [
+        "Una variabile aleatoria associa un numero a ogni esito possibile. La distribuzione è la tabella: ogni valore con la sua probabilità. Tutte le probabilità sommano a 1."
+      ],
+      "prova": {
+        "domanda": "La somma delle probabilità di una distribuzione è…",
+        "opzioni": [
+          "1",
+          "0",
+          "100",
+          "il numero di esiti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un esito accade sempre."
+      },
+      "perche": "Trasforma esiti qualitativi in numeri su cui si può calcolare: medie, dispersioni, confronti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Valore atteso</b> (media): <b>E(X) = Σ xᵢ·pᵢ</b>. È la media dei valori pesata con le probabilità: il valore \"tipico\" su tante ripetizioni.",
+      "spiegazioni_alternative": [
+        "Il valore atteso è la media dei valori possibili, pesata con le probabilità. Per un dado: (1 + 2 + 3 + 4 + 5 + 6)/6 = 3,5. Non è detto che sia un valore possibile: è la media sul lungo periodo."
+      ],
+      "esempio_svolto": [
+        "Dado: E(X) = (1+2+3+4+5+6)/6 = <b>3,5</b>.",
+        "Lotteria: 1 biglietto su 100 vince 50 €, costa 1 €. E(guadagno) = 0,01·49 + 0,99·(−1) = <b>−0,50 €</b>: il gioco è sfavorevole."
+      ],
+      "prova": {
+        "domanda": "X vale 0 con p = 0,6 e 10 con p = 0,4. E(X) =",
+        "opzioni": [
+          "4",
+          "5",
+          "6",
+          "10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0·0,6 + 10·0,4."
+      },
+      "perche": "Se giochi molte volte, il guadagno medio per partita tende al valore atteso (legge dei grandi numeri)."
+    },
+    {
+      "testo": "<b>Varianza</b>: Var(X) = E[(X − μ)²] = E(X²) − μ². <b>Deviazione standard</b>: σ = √Var. Misura quanto i valori si disperdono attorno alla media.",
+      "spiegazioni_alternative": [
+        "La varianza misura quanto i valori si allontanano dalla media (in media, al quadrato). La deviazione standard è la sua radice e ha la stessa unità dei dati. Con σ piccola i risultati stanno vicini alla media."
+      ],
+      "esempio_svolto": [
+        "Dado: E(X²) = (1+4+9+16+25+36)/6 = 91/6 ≈ 15,17.",
+        "Var = 15,17 − 3,5² = 15,17 − 12,25 ≈ <b>2,92</b>; σ ≈ 1,71."
+      ],
+      "prova": {
+        "domanda": "X vale sempre 7. La varianza è…",
+        "opzioni": [
+          "0",
+          "7",
+          "49",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nessuna dispersione."
+      },
+      "perche": "Due giochi con lo stesso valore atteso possono essere molto diversi: uno stabile (σ piccola) e uno rischioso (σ grande)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Moneta: X = 1 se testa, 0 se croce. E(X) =",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.01,
+      "suggerimento": "0·0,5 + 1·0,5.",
+      "spiegazione": "0,5."
+    },
+    {
+      "domanda": "X = 2 (p = 0,5), 4 (p = 0,5). E(X) =",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Media.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "X = 0 o 10, ciascuno con p = 0,5. Varianza?",
+      "risposta_numerica": 25,
+      "tolleranza": 0.01,
+      "suggerimento": "μ = 5, scarti 5.",
+      "spiegazione": "25."
+    },
+    {
+      "domanda": "Un gioco con E(guadagno) &gt; 0 è…",
+      "opzioni": [
+        "favorevole al giocatore",
+        "sfavorevole al giocatore",
+        "equo, cioè senza vantaggi",
+        "impossibile da realizzare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "favorevole al giocatore",
+      "spiegazione": "In media si guadagna."
+    }
+  ]
+}

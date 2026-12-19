@@ -1,0 +1,164 @@
+{
+  "id": "ld2",
+  "titolo": "Seconda declinazione maschile",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Dominus, amicus, lupus: i maschili della 2ª declinazione ti accompagnano in tutto il latino. Hanno una piccola stranezza: il vocativo in -e.",
+    "goals": [
+      "Declinare i nomi in -us",
+      "Declinare i nomi in -er e -ir",
+      "Riconoscere il vocativo in -e",
+      "Tradurre frasi semplici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>2ª declinazione</b> ha genitivo singolare in <b>-i</b>. Maschili in <b>-us</b>: <b>dominus, domini</b>. Sing.: -us, -i, -o, -um, <b>-e</b>, -o; plur.: -i, -orum, -is, -os, -i, -is. Dominus, domini, domino, dominum, domine, domino; domini, dominorum, dominis, dominos, domini, dominis. Altri: servus, amicus, lupus, equus, filius, populus, deus (irregolare).",
+      "spiegazioni_alternative": [
+        "Il vocativo in -e esiste solo per i nomi in -us. Per gli altri è uguale al nominativo. I nomi in -ius (filius, Vergilius) fanno il vocativo in -i: fili, Vergili."
+      ],
+      "esempio_svolto": [
+        "<b>Servus dominum laudat.</b> Il servo loda il padrone.",
+        "<b>Domini servos amant.</b> I padroni amano i servi.",
+        "<b>Amice, ubi es?</b> Amico, dove sei? (vocativo)."
+      ],
+      "prova": {
+        "domanda": "Il vocativo di \"amicus\" è…",
+        "opzioni": [
+          "amice",
+          "amicus",
+          "amici",
+          "amico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-us → -e."
+      },
+      "perche": "Il vocativo in -e (domine!) è un residuo di una forma antica: \"Brute\" nella frase di Cesare \"Tu quoque, Brute, fili mi\" non è un errore: è vocativo di Brutus."
+    },
+    {
+      "testo": "<b>I nomi in -er e -ir</b>. Alcuni maschili escono in -er o -ir al nominativo e al vocativo (senza -us). <b>puer, pueri</b> (ragazzo): il tema resta <b>puer-</b>: puer, pueri, puero, puerum, puer, puero. <b>ager, agri</b> (campo): la -e- cade nel tema: ager, agri, agro, agrum, ager, agro; plur. agri, agrorum... <b>vir, viri</b> (uomo) come puer. Altri: <b>liber, libri</b> (libro), <b>magister, magistri</b>, <b>faber</b>. Si capisce dal <b>genitivo</b> del lemma se la -e- cade o resta.",
+      "spiegazioni_alternative": [
+        "Sempre dal genitivo: -i + tema che conserva o perde e. Impara <b>puer, pueri</b> e <b>ager, agri</b> come modelli."
+      ],
+      "esempio_svolto": [
+        "<b>Pueri agros colunt</b>: i ragazzi coltivano i campi.",
+        "<b>Magister libros pueris dat</b>: il maestro dà i libri ai ragazzi.",
+        "<b>Vir bonus</b>: un uomo buono."
+      ],
+      "prova": {
+        "domanda": "Genitivo singolare di \"ager\":",
+        "opzioni": [
+          "agri",
+          "ageri",
+          "agerus",
+          "agrae"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La e cade."
+      },
+      "perche": "Le forme \"puerus\" e \"agerus\" non sono mai esistite: i nomi in -er mostrano il tema nudo al nominativo. Il genitivo ti dice se la -e- si conserva (pueri) o cade (agri)."
+    },
+    {
+      "testo": "<b>Prepararsi a tradurre</b>. Passi: (1) il verbo; (2) il soggetto in nom.; (3) l'oggetto in acc.; (4) i complementi (gen., dat., abl.). Vocabolario utile (2ª decl. maschile): <b>dominus, servus, amicus, inimicus, lupus, equus, filius, populus, ventus, nuntius, deus, annus, numerus, animus, locus (pl. loca n.)</b>. Frasi: <b>Lupi agnos spectant</b> (i lupi guardano gli agnelli, agnus, agni); <b>Deus mundum regit</b> (il dio regge il mondo); <b>Filius patri epistolam dat</b> (il figlio dà una lettera al padre).",
+      "spiegazioni_alternative": [
+        "Pensa alle terminazioni come a etichette: -us = soggetto, -um = oggetto, -i = di ..., -o = a ..., -os = oggetti plurali, -orum = di (più persone)."
+      ],
+      "esempio_svolto": [
+        "<b>Servi dominorum equos curant.</b> servi (nom. pl.) soggetto; dominorum (gen. pl.) \"dei padroni\"; equos (acc. pl.); curant (3ª pl.): i servi dei padroni curano i cavalli."
+      ],
+      "prova": {
+        "domanda": "Il genitivo plurale di \"servus\" è…",
+        "opzioni": [
+          "servorum",
+          "servi",
+          "servis",
+          "servos"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-orum."
+      },
+      "perche": "Con la prima e seconda declinazione puoi già tradurre una grande quantità di frasi: le desinenze -us, -um, -i, -o, -os, -is si ripetono ovunque."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Accusativo plurale di \"dominus\":",
+      "opzioni": [
+        "dominos",
+        "dominum",
+        "domini",
+        "dominis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dominos",
+      "spiegazione": "-os."
+    },
+    {
+      "domanda": "Dativo singolare di \"servus\":",
+      "opzioni": [
+        "servo",
+        "servi",
+        "servum",
+        "servus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "servo",
+      "spiegazione": "-o."
+    },
+    {
+      "domanda": "Genitivo singolare di \"puer\":",
+      "opzioni": [
+        "pueri",
+        "puerus",
+        "pueris",
+        "puerae"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "pueri",
+      "spiegazione": "-i."
+    },
+    {
+      "domanda": "Vocativo di \"Marcus\":",
+      "opzioni": [
+        "Marce",
+        "Marcus",
+        "Marci",
+        "Marco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Marce",
+      "spiegazione": "-us → -e."
+    },
+    {
+      "domanda": "\"Lupus agnum spectat\": soggetto?",
+      "opzioni": [
+        "lupus",
+        "agnum",
+        "spectat",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "lupus",
+      "spiegazione": "Nominativo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esl1-tr-b",
+      "type": "completa",
+      "lez": "ld2",
+      "liv": "medio",
+      "titolo": "Traduci e analizza (2)",
+      "q": "Analizza e traduci le frasi.",
+      "righe": [
+        "<b>Dominus servum vocat.</b> Chi compie l’azione è {{t:dominus}}.",
+        "Traduci: {{r:Il padrone chiama lo schiavo|Il padrone chiama il servo|Il signore chiama lo schiavo|Il signore chiama il servo|Il padrone chiama un servo|Il padrone chiama uno schiavo}}",
+        "<b>Nautae ad insulam navigant.</b>",
+        "Traduci: {{r:I marinai navigano verso l’isola|I marinai navigano verso un’isola|I naviganti navigano verso l’isola|I marinai navigano all’isola|I marinai si dirigono verso l’isola}}",
+        "<b>Filia matris rosas portat.</b>",
+        "Traduci: {{r:La figlia della madre porta le rose|La figlia della mamma porta le rose|La figlia di una madre porta le rose|La figlia della madre porta delle rose}}"
+      ]
+    }
+  ]
+}

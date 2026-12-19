@@ -1,0 +1,331 @@
+{
+  "id": "Z2in04",
+  "titolo": "Can, could, be able to",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Il tuo amico inglese ti chiede: «Could you help me with my homework?» Poi aggiunge: «I couldn't do it alone.» Stessa parola, due lavori: una richiesta gentile e una capacità del passato. I verbi modali sono pochi, ma cambiano tutto il tono di una frase.",
+    "goals": [
+      "Riconoscere le regole comuni dei modali (niente -s, niente do, infinito senza to)",
+      "Usare can, could e be able to per la capacità",
+      "Chiedere e dare permessi",
+      "Fare richieste in modo cortese"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>modali</b> (<i>can, could, may, might, must, should, will, would</i>) hanno regole speciali. 1) Non prendono la <b>-s</b> alla terza persona: <i>she can</i>, non <i>she cans</i>. 2) Dopo il modale c'è l'<b>infinito senza to</b>: <i>I can swim</i>. 3) Negativa e domanda <b>senza do</b>: <i>I can't swim. Can you swim?</i> 4) Non hanno il futuro né il participio: servono altre forme (<i>be able to</i>).",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «She cans to swim fast.»",
+        "Due errori: cans (non c'è -s) e to (non serve).",
+        "Frase corretta: She can swim fast.",
+        "Negativa: She can't swim fast. Domanda: Can she swim fast?"
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "He cans play the piano very well.",
+          "He can to play the piano very well.",
+          "He can plays the piano very well.",
+          "He can play the piano very well."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Modale + infinito senza to, senza -s sul verbo."
+      },
+      "perche": "Un modale è un ausiliare con un significato proprio (capacità, obbligo, permesso). Le tre regole si riducono a una: il verbo che segue resta sempre alla forma base, perché a portare tutta l'informazione è il modale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Capacità</b>. Presente: <i>can / can't</i>. Passato: <i>could / couldn't</i> per una capacità in generale (<i>When I was five, I could read</i>). Per un fatto riuscito <b>una volta sola</b> si usa <b>was/were able to</b>: <i>I was able to finish the exam</i> (ci sono riuscito). Per futuro e present perfect, dove can non esiste: <b>will be able to</b>, <b>have been able to</b>.",
+      "esempio_svolto": [
+        "Scegli la forma",
+        "Frase: «Yesterday, after three tries, I (open) the box.»",
+        "Un fatto preciso e riuscito: was able to.",
+        "Frase: Yesterday, after three tries, I was able to open the box.",
+        "In negativa: I couldn't open the box (va bene anche così)."
+      ],
+      "prova": {
+        "domanda": "Completa: «Next year I ___ drive.»",
+        "opzioni": [
+          "will be able",
+          "will be able to",
+          "will can to",
+          "am going can"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Can non ha il futuro: si usa will be able to."
+      },
+      "perche": "Could di capacità è come l'imperfetto: «sapevo nuotare». Was able to è come il passato prossimo: «sono riuscito a nuotare fino alla riva».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Permesso</b>. Chiedere: <i>Can I...? Could I...? May I...?</i> Dal meno al più formale. Dare: <i>You can / You may</i>. Rifiutare: <i>You can't / You may not</i>. Con insegnanti e persone che non conosci si usa <b>Could I...?</b> o <b>May I...?</b> <i>May I leave the room?</i> Con gli amici basta <i>Can I...?</i>",
+      "esempio_svolto": [
+        "Scegli il tono",
+        "Situazione: chiedi alla professoressa di uscire.",
+        "Persona rispettata: May I o Could I.",
+        "Frase: May I go to the toilet, please?",
+        "A un amico: Can I borrow your pen?"
+      ],
+      "prova": {
+        "domanda": "Quale frase è più adatta per chiedere un permesso a un professore?",
+        "opzioni": [
+          "Open the window now!",
+          "I open the window now.",
+          "May I open the window?",
+          "Can I open the window?"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "May I... è la forma più formale e cortese."
+      },
+      "perche": "Could qui non indica il passato: è un «can» più educato. <i>Could I borrow your pen?</i> riferito a ora. Più sei lontano dalla persona, più usi forme lunghe e gentili.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Richieste e offerte</b>. Per chiedere un favore: <i>Can you...? Could you...? Would you mind + -ing?</i> <i>Could you help me, please?</i> <i>Would you mind opening the door?</i> Per offrire aiuto: <i>Can I help you? Shall I carry that?</i> Aggiungi sempre <b>please</b> e un tono gentile: l'inglese è molto sensibile alla cortesia.",
+      "esempio_svolto": [
+        "Classifica la frase",
+        "Frase: «Could you lend me a euro?»",
+        "You compie l'azione: è un favore.",
+        "Frase simile: Could I borrow a euro? (permesso).",
+        "Risposta gentile: Sure. / Of course. / Sorry, I can't."
+      ],
+      "prova": {
+        "domanda": "Quale frase è un'offerta d'aiuto?",
+        "opzioni": [
+          "Shall I carry your bag?",
+          "Could you carry my bag?",
+          "May I carry my bag?",
+          "Would you mind carrying it?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Shall I...? è la forma tipica per offrire aiuto."
+      },
+      "perche": "La differenza è chi compie l'azione. Con <i>Can you...?</i> è l'altro. Con <i>Can I...?</i> sono io. Cambia il soggetto, cambia lo scopo della frase.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un errore tipico dopo i modali: aggiungere <b>to</b> o <b>-ing</b>. Si dice <i>I can swim</i>, non <i>I can to swim</i> né <i>I can swimming</i>. Con <b>be able to</b> invece il <b>to</b> c'è, perché <i>able</i> è un aggettivo: <i>I am able to swim</i>. Un altro errore: «Posso» tradotto sempre con <i>can</i>, anche per cose riuscite una volta sola nel passato.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «Yesterday I can't to come to school.»",
+        "Passato: could, e dopo il modale niente to.",
+        "Frase corretta: Yesterday I couldn't come to school.",
+        "Alternativa: I wasn't able to come to school."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "My sister could to ride a bike when she was four.",
+          "My sister could rides a bike when she was four.",
+          "My sister could ride a bike when she was four.",
+          "My sister can rode a bike when she was four."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Could + infinito senza to, senza -s."
+      },
+      "perche": "Prima di scrivere decidi: è presente o passato? capacità generale o fatto preciso? Con quale persona parlo? Tre domande, tre scelte."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "She can to speak three languages.",
+        "She can speak three languages.",
+        "She cans speak three languages.",
+        "She can speaks three languages."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "She can speak three languages.",
+      "spiegazione": "Il modale non prende -s e non vuole to."
+    },
+    {
+      "domanda": "Completa: «I ___ find my keys this morning, but now I have them.» (non ci sono riuscito)",
+      "opzioni": [
+        "not could",
+        "couldn't",
+        "can't",
+        "won't"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "couldn't",
+      "spiegazione": "Passato e negativa: couldn't."
+    },
+    {
+      "domanda": "Quale frase è la più formale?",
+      "opzioni": [
+        "I come in?",
+        "May I come in?",
+        "Can I come in?",
+        "Could I come in?"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "May I come in?",
+      "spiegazione": "May I... è il grado più formale tra i tre."
+    },
+    {
+      "domanda": "Completa: «After the lessons, I ___ speak English fluently.» (futuro)",
+      "opzioni": [
+        "am going to can",
+        "shall can to",
+        "will be able to",
+        "will be can to"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "will be able to",
+      "spiegazione": "Can non ha il futuro: will be able to."
+    },
+    {
+      "domanda": "Quale frase è una richiesta cortese?",
+      "opzioni": [
+        "Do you open the window?",
+        "Could you open the window, please?",
+        "Open the window, you.",
+        "You could open the window now."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Could you open the window, please?",
+      "spiegazione": "Could you...? con please è la forma educata."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Would you mind to close the door?",
+        "Would you mind close the door?",
+        "Would you mind you close the door?",
+        "Would you mind closing the door?"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Would you mind closing the door?",
+      "spiegazione": "Would you mind è seguito dal verbo in -ing."
+    },
+    {
+      "domanda": "Traduci: «Ieri sono riuscito a prendere l'ultimo treno.»",
+      "opzioni": [
+        "Yesterday I was able to catch the last train.",
+        "Yesterday I can catch the last train.",
+        "Yesterday I could caught the last train.",
+        "Yesterday I am able catch the last train."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Yesterday I was able to catch the last train.",
+      "spiegazione": "Fatto preciso e riuscito nel passato: was able to."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in04-a",
+      "type": "completa",
+      "lez": "Z2in04",
+      "liv": "base",
+      "titolo": "Can, could, be able to",
+      "q": "Completa con can, can't, could o couldn't.",
+      "lingua": "en",
+      "righe": [
+        "Anna {{t:can}} swim very fast now.",
+        "When I was five, I {{t:could}} already read.",
+        "I {{t:can't|cannot|can not}} come tonight: I have a test.",
+        "Last night I {{t:couldn't|could not}} sleep because of the noise."
+      ],
+      "hint": [
+        "Presente: can. Passato: could."
+      ],
+      "svolto": [
+        "Presente: can.",
+        "Passato, capacità generale: could.",
+        "Presente, negativo: can't.",
+        "Passato, negativo: couldn't."
+      ]
+    },
+    {
+      "id": "esz2in04-b",
+      "type": "problema",
+      "lez": "Z2in04",
+      "liv": "medio",
+      "titolo": "Permessi e richieste",
+      "q": "Scegli la risposta più adatta.",
+      "lingua": "en",
+      "min": 5,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Chiedi un permesso a un professore. Quale frase usi?",
+          "o": [
+            "May I leave the room?",
+            "Can I leave the room?",
+            "Leave the room now.",
+            "I leave the room."
+          ],
+          "a": 0,
+          "svolto": [
+            "May I è la forma più formale."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Chiedi un favore a un amico. Quale frase è corretta?",
+          "o": [
+            "Can you to lend me a pen?",
+            "Could you lend me a pen?",
+            "Could I lend you a pen?",
+            "Could you lending me a pen?"
+          ],
+          "a": 1,
+          "svolto": [
+            "Could you...? chiede all'altro di fare qualcosa."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Completa: «Yesterday, after many tries, I ___ open the door.»",
+          "o": [
+            "was able to",
+            "am able to",
+            "will be able to",
+            "can to"
+          ],
+          "a": 0,
+          "svolto": [
+            "Fatto riuscito una volta sola: was able to."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «She ___ speak three languages.» (sa parlare, presente)",
+          "sol": [
+            "can"
+          ],
+          "svolto": [
+            "Capacità al presente: can."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in04-c",
+      "type": "completa",
+      "lez": "Z2in04",
+      "liv": "verifica",
+      "titolo": "Correggi gli errori",
+      "q": "Scrivi la frase corretta (una parola o due) al posto degli spazi.",
+      "lingua": "en",
+      "righe": [
+        "She cans play the piano. → She {{t:can}} play the piano.",
+        "I can to swim. → I can {{t:swim}}.",
+        "Next year I can drive. → Next year I {{t:will be able to}} drive.",
+        "Would you mind to open the door? → Would you mind {{t:opening}} the door?"
+      ],
+      "hint": [
+        "Il modale non ha -s e non vuole to."
+      ],
+      "svolto": [
+        "Can non ha -s.",
+        "Dopo can si usa l'infinito senza to.",
+        "Per il futuro: will be able to.",
+        "Would you mind vuole -ing."
+      ]
+    }
+  ]
+}

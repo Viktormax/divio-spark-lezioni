@@ -1,0 +1,140 @@
+{
+  "id": "ip3",
+  "titolo": "L'iperbole",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "L'ellisse ha la somma delle distanze costante. Cambia un segno, usa la differenza, e ottieni una curva con due rami infiniti: l'iperbole.",
+    "goals": [
+      "Conoscere la definizione dell'iperbole",
+      "Scrivere x²/a² − y²/b² = 1",
+      "Calcolare fuochi ed eccentricità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>iperbole</b> è l'insieme dei punti P in cui la <b>differenza delle distanze (in valore assoluto) dai fuochi è costante</b>: |PF₁ − PF₂| = 2a. Ha <b>due rami</b>. Sposta P sul ramo destro e guarda la differenza.",
+      "spiegazioni_alternative": [
+        "L'iperbole è come l'ellisse, ma con la differenza delle distanze invece della somma. Prendi due fuochi: i punti per cui la distanza più lontana meno quella più vicina è sempre 2a formano due rami che si allontanano."
+      ],
+      "prova": {
+        "domanda": "Per un'iperbole PF₁ = 10 e PF₂ = 4. Quanto vale 2a?",
+        "opzioni": [
+          "6",
+          "14",
+          "40",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "|10 − 4| = 6."
+      },
+      "perche": "Cambiando \"somma\" in \"differenza\" la curva non si chiude più: i punti si allontanano all'infinito.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con il centro nell'origine e i fuochi sull'asse x l'equazione è <b>x²/a² − y²/b² = 1</b>. I vertici sono (±a; 0). I fuochi sono (±c; 0) con <b>c² = a² + b²</b> (qui con un + , a differenza dell'ellisse) e l'eccentricità <b>e = c/a &gt; 1</b>.",
+      "spiegazioni_alternative": [
+        "L'equazione canonica ha un meno tra i due termini: x²/a² − y²/b² = 1. Per i fuochi si somma (c² = a² + b²), mentre per l'ellisse si sottraeva. L'eccentricità è sempre maggiore di 1."
+      ],
+      "esempio_svolto": [
+        "x²/9 − y²/16 = 1",
+        "a = 3, b = 4, c² = 9 + 16 = 25, c = 5.",
+        "Fuochi: <b>(±5; 0)</b>. e = 5/3 ≈ 1,67.",
+        "Controllo con il vertice (3; 0): distanze 2 e 8, differenza 6 = 2a."
+      ],
+      "prova": {
+        "domanda": "x²/16 − y²/9 = 1: quanto vale c?",
+        "opzioni": [
+          "5",
+          "7",
+          "√7",
+          "25"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "16 + 9 = 25."
+      },
+      "perche": "Il segno meno decide la forma: x² cresce molto più di y², quindi la curva si apre a destra e a sinistra.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Come riconoscerla</b>: nell'equazione canonica i due termini hanno <b>segno opposto</b>. Se il termine positivo è x² i rami si aprono a destra e a sinistra; se il positivo è y² (cioè <b>y²/b² − x²/a² = 1</b>) si aprono in alto e in basso, con fuochi sull'asse y.",
+      "spiegazioni_alternative": [
+        "Guarda il segno: il termine positivo ti dice in che direzione si aprono i rami. Positivo x² → rami a destra e sinistra; positivo y² → rami in alto e in basso. Se il segno è uguale a quello dell'ellisse (+), non è un'iperbole."
+      ],
+      "esempio_svolto": [
+        "x²/4 − y²/9 = 1: rami a destra e a sinistra, vertici (±2; 0).",
+        "y²/9 − x²/4 = 1: rami in alto e in basso, vertici (0; ±3).",
+        "In entrambi i casi c² = 4 + 9 = 13."
+      ],
+      "prova": {
+        "domanda": "y²/9 − x²/4 = 1 ha i vertici in…",
+        "opzioni": [
+          "(0; ±3)",
+          "(±2; 0)",
+          "(±3; 0)",
+          "(0; ±2)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il termine positivo è y², con b² = 9."
+      },
+      "perche": "La curva si apre nella direzione della variabile con il segno positivo: lì i valori possono diventare grandi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "x²/9 − y²/16 = 1: fuochi in…",
+      "opzioni": [
+        "(±5; 0)",
+        "(±7; 0)",
+        "(0; ±5)",
+        "(±4; 0)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(±5; 0)",
+      "spiegazione": "c² = 9 + 16 = 25."
+    },
+    {
+      "domanda": "x²/9 − y²/16 = 1: eccentricità?",
+      "opzioni": [
+        "5/3",
+        "3/5",
+        "4/3",
+        "5/4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "5/3",
+      "spiegazione": "e = c/a = 5/3."
+    },
+    {
+      "domanda": "Per un'iperbole l'eccentricità è…",
+      "opzioni": [
+        "maggiore di 1",
+        "minore di 1",
+        "uguale a 1",
+        "zero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "maggiore di 1",
+      "spiegazione": "c > a."
+    },
+    {
+      "domanda": "x²/4 − y² = 1: quanto vale c²?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "4 + 1.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "x²/25 − y²/9 = 1: vertici?",
+      "opzioni": [
+        "(±5; 0)",
+        "(0; ±3)",
+        "(±3; 0)",
+        "(0; ±5)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(±5; 0)",
+      "spiegazione": "a = 5."
+    }
+  ]
+}

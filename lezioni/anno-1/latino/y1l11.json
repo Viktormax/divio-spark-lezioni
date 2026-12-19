@@ -1,0 +1,147 @@
+{
+  "id": "y1l11",
+  "titolo": "Il passivo dei tempi del perfetto",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il passivo del presente è un'unica parola. Il passivo del perfetto ne richiede due: un participio che concorda e una forma di sum. È la stessa struttura dell'italiano «è stato lodato».",
+    "goals": [
+      "Formare il perfetto passivo: participio perfetto + sum",
+      "Ricavare il participio perfetto dalla quarta voce dell'enunciato",
+      "Concordare il participio con il soggetto",
+      "Tradurre piuccheperfetto e futuro anteriore passivi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>perfetto passivo</b> si forma con il <b>participio perfetto</b> e il <b>presente di sum</b>: <b>amatus sum, amatus es, amatus est, amati sumus, amati estis, amati sunt</b> («sono stato amato, fui amato...»). Il participio perfetto si ricava dalla <b>quarta voce</b> dell'enunciato (supino): <b>amatum</b> → <b>amatus, -a, -um</b>; <b>monitum</b> → <b>monitus</b>; <b>rectum</b> → <b>rectus</b>; <b>auditum</b> → <b>auditus</b>; <b>captum</b> → <b>captus</b>. È un aggettivo di 1ª classe: <b>concorda</b> con il soggetto in genere, numero e caso (nominativo). <i>Puer laudatus est</i> (maschile singolare), <i>puella laudata est</i> (femminile), <i>pueri laudati sunt</i> (maschile plurale), <i>puellae laudatae sunt</i> (femminile plurale), <i>bellum gestum est</i> (neutro). Il <b>piuccheperfetto passivo</b> usa <b>eram</b>: <i>amatus eram</i> («ero stato amato»); il <b>futuro anteriore passivo</b> usa <b>ero</b>: <i>amatus ero</i> («sarò stato amato»).",
+      "approfondimento": "Nel perfetto passivo l'«est» fa parte del verbo e non va confuso con <i>sum</i> seguito da una parte nominale del predicato. Confronta <i>Puer laudatus est</i> («Il ragazzo è stato lodato», passivo) e <i>Puer laetus est</i> («Il ragazzo è lieto», parte nominale del predicato). La forma è identica: <i>laudatus</i> deriva da un verbo, <i>laetus</i> è un aggettivo. Controlla l'enunciato: se la parola è la quarta voce di un verbo, è un participio.",
+      "spiegazioni_alternative": [
+        "Perfetto passivo = participio perfetto + sum al presente. Piuccheperfetto: + eram. Futuro anteriore: + ero.",
+        "Il participio concorda con il soggetto: laudatus, laudata, laudatum, laudati, laudatae, laudata."
+      ],
+      "esempio_svolto": [
+        "Formare «le lettere furono scritte»",
+        "Verbo: scribo, scribis, scripsi, scriptum, scribere. Participio: scriptus, -a, -um.",
+        "Soggetto: epistulae (nominativo plurale femminile) → <b>scriptae</b>.",
+        "Con sum alla 3ª plurale: <b>epistulae scriptae sunt</b>."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Puellae laudatae sunt»?",
+        "opzioni": [
+          "Le ragazze sono lodevoli",
+          "Le ragazze lodarono",
+          "Le ragazze furono lodate",
+          "La ragazza fu lodata"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "laudatae (nominativo plurale femminile) + sunt = perfetto passivo plurale: «furono lodate». Le altre cambiano voce o numero."
+      },
+      "perche": "Il verbo è <b>composto</b> come in italiano («è stato lodato»): la parte che porta il significato è il participio, la parte che porta persona e tempo è <i>sum</i>. Le due parole possono essere separate da altre parole e l'ordine non è fisso (<i>laudatus est</i> o <i>est laudatus</i>).",
+      "interattivo": true
+    },
+    {
+      "testo": "Analizziamo una frase completa. <b>Epistulae a servo scriptae sunt.</b> Verbo: <i>scriptae sunt</i> = perfetto passivo di scribo, 3ª plurale. Soggetto: <i>epistulae</i> (nominativo plurale femminile, come <i>scriptae</i>). Agente: <i>a servo</i> (a + ablativo). Traduzione: «Le lettere furono scritte dal servo.» Altro esempio: <b>Hostes a Caesare victi sunt.</b> <i>hostes</i> (nom. pl. m.), <i>victi</i> (participio di vinco, <i>victus</i>, nominativo plurale maschile), <i>a Caesare</i> (agente): «I nemici furono vinti da Cesare». Confronta con l'attivo <b>Caesar hostes vicit</b>: l'oggetto <i>hostes</i> è diventato soggetto, il soggetto <i>Caesar</i> è diventato agente. Come tradurre l'italiano? Il perfetto passivo si traduce con «è stato, fu» + participio: «fu vinto» (passato remoto) o «è stato vinto» (passato prossimo). Il piuccheperfetto «era stato»; il futuro anteriore «sarà stato». Da non fare: scegliere il participio al femminile se il soggetto è maschile: <i>pueri laudatae sunt</i> è sbagliato.",
+      "approfondimento": "Una trappola con i verbi in -io: <i>capio</i> ha il participio <i>captus</i>, non <i>capitus</i>; <i>facio</i> ha <i>factus</i>, e il passivo normale di facio al presente è <i>fio</i> («divento, vengo fatto»), un verbo che incontrerai in seguito. Quando il participio non segue la regola, la quarta voce dell'enunciato ti dice la forma giusta.",
+      "spiegazioni_alternative": [
+        "Soggetto maschile plurale → laudati sunt. Femminile plurale → laudatae sunt. Neutro plurale → laudata sunt.",
+        "Perfetto passivo = «è stato / fu». Piuccheperfetto = «era stato». Futuro anteriore = «sarà stato»."
+      ],
+      "esempio_svolto": [
+        "Tradurre Bellum gestum erat",
+        "gestum: participio di gero (gessi, gestum), neutro singolare: concorda con bellum.",
+        "erat: imperfetto di sum, quindi piuccheperfetto passivo.",
+        "Traduzione: «La guerra era stata condotta.»"
+      ],
+      "prova": {
+        "domanda": "Completa: «Epistula ___ est.»",
+        "opzioni": [
+          "scriptae, femminile plurale",
+          "scriptus, maschile singolare",
+          "scriptum, neutro singolare",
+          "scripta, concorda con epistula"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Epistula è femminile singolare nominativo: il participio è scripta. Gli altri generi o numeri non concordano."
+      },
+      "perche": "Il participio concorda perché è un aggettivo: segue le stesse regole di <i>bonus</i>. Se sbagli la concordanza, cambi soggetto: <i>epistula scripta est</i> (una lettera) e <i>epistulae scriptae sunt</i> (più lettere) sono due frasi diverse.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si traduce «Puer laudatus est»?",
+      "opzioni": [
+        "Il ragazzo è stato lodato",
+        "Il ragazzo ha lodato",
+        "Il ragazzo è lodevole",
+        "Il ragazzo lodava"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il ragazzo è stato lodato",
+      "spiegazione": "laudatus est = perfetto passivo di laudo. «Ha lodato» sarebbe laudavit."
+    },
+    {
+      "domanda": "Completa: «Epistula ___ est.» (scribo, scribis, scripsi, scriptum)",
+      "opzioni": [
+        "scriptus, participio maschile singolare",
+        "scripta, participio femminile singolare",
+        "scriptum, participio neutro singolare",
+        "scriptae, participio femminile plurale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "scripta, participio femminile singolare",
+      "spiegazione": "epistula è femminile singolare: il participio concorda in genere, numero e caso e diventa scripta."
+    },
+    {
+      "domanda": "Come si traduce «Bellum gestum erat»? (gero, gessi, gestum)",
+      "opzioni": [
+        "La guerra sarà condotta",
+        "La guerra era condotta",
+        "La guerra era stata condotta",
+        "La guerra è stata condotta"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La guerra era stata condotta",
+      "spiegazione": "gestum erat = piuccheperfetto passivo: «era stata condotta». Erat da solo non basta: il participio con erat forma il piuccheperfetto, non l'imperfetto."
+    },
+    {
+      "domanda": "Trasforma al passivo: «Caesar hostes vicit». (vinco, vici, victum)",
+      "opzioni": [
+        "Hostes Caesare vicerunt",
+        "Hostes a Caesare victus est",
+        "Hostes a Caesar victi sunt",
+        "Hostes a Caesare victi sunt"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Hostes a Caesare victi sunt",
+      "spiegazione": "hostes → soggetto plurale, il participio victi concorda (nom. pl. m.), Caesar → a Caesare (agente). Le altre sbagliano concordanza, caso o voce."
+    },
+    {
+      "domanda": "Delle forme amatus sum, amavi, amata erat, amabatur, amati erunt, amaverunt, amatum erit, quante sono passive?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Ricorda: perfetto, piuccheperfetto, futuro anteriore passivi hanno il participio. Amabatur è imperfetto passivo.",
+      "spiegazione": "Passive: amatus sum, amata erat, amabatur, amati erunt, amatum erit (5). Attive: amavi, amaverunt."
+    },
+    {
+      "domanda": "Quante forme diverse ha il participio «amatus, -a, -um» al nominativo (singolare e plurale, tre generi)? (amatus, amata, amatum, amati, amatae)",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Il nominativo plurale neutro è amata, uguale al femminile singolare: contalo una volta sola.",
+      "spiegazione": "Sei posti (3 generi × 2 numeri) ma amata compare due volte (f. sing. e n. plur.): 5 forme diverse."
+    },
+    {
+      "domanda": "In quale frase «est» fa parte di un perfetto passivo?",
+      "opzioni": [
+        "Puer laudatus est",
+        "Puer laetus est",
+        "Puer in horto est",
+        "Puer miles est"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Puer laudatus est",
+      "spiegazione": "laudatus è il participio perfetto di laudo: laudatus est = «è stato lodato». Negli altri casi est regge una parte nominale del predicato (laetus, miles) o indica lo stato in luogo."
+    }
+  ]
+}

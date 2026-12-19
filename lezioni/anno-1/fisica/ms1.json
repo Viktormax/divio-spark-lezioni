@@ -1,0 +1,218 @@
+{
+  "id": "ms1",
+  "titolo": "Grandezze fisiche e unità di misura",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "La fisica non descrive il mondo a parole ma con numeri che si possono verificare. Per questo serve mettersi d'accordo su cosa si misura e con quale unità: senza di essa un numero non vuol dire niente.",
+    "goals": [
+      "Spiegare che cosa significa misurare",
+      "Distinguere grandezze fondamentali e derivate",
+      "Usare il Sistema Internazionale e i prefissi",
+      "Controllare un calcolo con l'analisi dimensionale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>grandezza fisica</b> è una proprietà di un oggetto o di un fenomeno che si può <b>misurare</b>: lunghezza, massa, tempo, temperatura. <b>Misurare</b> vuol dire confrontare la grandezza con una grandezza dello stesso tipo scelta come <b>unità</b> e contare quante volte ci sta. \"Il tavolo è lungo 2 m\" significa: la lunghezza del tavolo contiene 2 volte quella di un metro campione. Il bello è la parte che si dimentica: il numero (2) <b>da solo non basta</b>, serve l'unità (m).",
+      "spiegazioni_alternative": [
+        "Misurare = fare un confronto con un campione. Se il confronto lo fa un righello, un cronometro o una bilancia, cambia solo lo strumento: l'idea è sempre \"quante volte ci sta?\".",
+        "Chiediti: posso dare un numero a questa proprietà, con un'unità, e un altro può ripeterla? Se sì, è una grandezza fisica."
+      ],
+      "esempio_svolto": [
+        "Quale tra queste è una grandezza fisica?",
+        "\"La stanza è accogliente\" → no (opinione).",
+        "\"La stanza misura 4,2 m × 3,1 m\" → <b>sì</b>: si può misurare e ripetere."
+      ],
+      "prova": {
+        "domanda": "Quale è una grandezza fisica?",
+        "opzioni": [
+          "La durata di una partita",
+          "La simpatia di un compagno",
+          "La bellezza di un panorama",
+          "Il gusto di un gelato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La durata si misura in secondi e si può ripetere."
+      },
+      "perche": "\"Bello\", \"pesante\", \"caldo\" non sono grandezze: due persone possono non essere d'accordo. \"Massa 2 kg\", \"temperatura 300 K\" sì: chiunque, ripetendo la misura, ottiene lo stesso risultato (entro l'errore). Questa <b>ripetibilità</b> è ciò che rende la fisica una scienza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>Sistema Internazionale (SI)</b> le grandezze <b>fondamentali</b> sono sette; per la meccanica ne servono tre: <b>lunghezza (metro, m)</b>, <b>massa (chilogrammo, kg)</b>, <b>tempo (secondo, s)</b>. Le altre, dette <b>derivate</b>, si ottengono combinando quelle: la velocità è m/s, l'area m², il volume m³, la forza kg·m/s² (che si chiama newton, N). Per i fenomeni termici e atomici si aggiungono temperatura (K), quantità di sostanza (mol), corrente (A), intensità luminosa (cd).",
+      "spiegazioni_alternative": [
+        "Come i mattoncini Lego: tre tipi di mattoncino (m, kg, s) e con quelli costruisci tutto il resto.",
+        "Per riconoscere una grandezza derivata, guarda l'unità: se contiene una frazione o una potenza (m/s, kg/m³, m²) è derivata."
+      ],
+      "esempio_svolto": [
+        "Che unità ha la densità d = m/V?",
+        "Massa in kg, volume in m³ → densità in <b>kg/m³</b>.",
+        "L'acqua ha circa 1000 kg/m³ (1 g/cm³)."
+      ],
+      "prova": {
+        "domanda": "Quale NON è una grandezza fondamentale del SI?",
+        "opzioni": [
+          "velocità",
+          "lunghezza",
+          "massa",
+          "tempo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La velocità è derivata: lunghezza/tempo."
+      },
+      "perche": "Non servono unità \"inventate\" per ogni cosa: poche fondamentali bastano a costruire tutto. Un numero piccolo di campioni da conservare e confrontare tra laboratori è molto più sicuro. Oggi le unità sono definite tramite costanti della natura (il secondo con una frequenza atomica, il metro con la velocità della luce): sono uguali ovunque."
+    },
+    {
+      "testo": "I <b>prefissi</b> servono a non scrivere troppi zeri: <b>k</b> (kilo) = 10³, <b>M</b> (mega) = 10⁶, <b>G</b> (giga) = 10⁹; <b>c</b> (centi) = 10⁻², <b>m</b> (milli) = 10⁻³, <b>µ</b> (micro) = 10⁻⁶, <b>n</b> (nano) = 10⁻⁹. Per convertire, sostituisci il prefisso con la sua potenza di 10: 3,5 km = 3,5 × 10³ m = 3500 m; 250 ms = 250 × 10⁻³ s = 0,25 s. Per i <b>quadrati</b> e i <b>cubi</b> attenzione: 1 m² = (100 cm)² = <b>10 000 cm²</b>, non 100.",
+      "spiegazioni_alternative": [
+        "Metodo del \"cambio di moneta\": scrivi la grandezza e moltiplica per il fattore di conversione scritto come frazione uguale a 1: 5 km × (1000 m / 1 km) = 5000 m. Le unità si semplificano e controlli da solo.",
+        "Per le aree: quante volte il lato nuovo sta nel lato vecchio? Elevalo al quadrato."
+      ],
+      "esempio_svolto": [
+        "Converti 72 km/h in m/s",
+        "72 km/h × (1000 m / 1 km) × (1 h / 3600 s) = <b>20 m/s</b>",
+        "Per questo 3,6 = 3600/1000."
+      ],
+      "prova": {
+        "domanda": "Quanti cm² ci sono in 2 m²?",
+        "opzioni": [
+          "20 000",
+          "200",
+          "2000",
+          "20"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 × 10⁴ = 20 000."
+      },
+      "perche": "L'errore più comune nei compiti è convertire le aree e i volumi come se fossero lunghezze. Un quadrato di 1 m di lato ha 100 cm per lato, quindi 100 × 100 = 10⁴ cm². Per i volumi 1 m³ = 10⁶ cm³ = 1000 litri."
+    },
+    {
+      "testo": "<b>Analisi dimensionale</b>: ogni formula fisica deve avere le stesse unità a sinistra e a destra del segno uguale. È il modo più rapido per accorgersi di un errore. Esempio: la distanza percorsa è x = v·t: m/s × s = m ✓. Se qualcuno scrivesse x = v/t avresti (m/s)/s = m/s², che non è una lunghezza: formula sbagliata.",
+      "spiegazioni_alternative": [
+        "Pensala come un controllo del conto della spesa: se alla fine vuoi euro e hai ottenuto euro al quadrato, hai sbagliato qualcosa.",
+        "Scrivi le unità accanto ai numeri in ogni passaggio e semplificale come frazioni: alla fine devi trovare l'unità che ti aspetti."
+      ],
+      "esempio_svolto": [
+        "L'energia cinetica è ½ m v². Che unità ha?",
+        "kg · (m/s)² = kg·m²/s² = <b>N·m = J (joule)</b>",
+        "Coincide con l'unità del lavoro (N·m): buon segno."
+      ],
+      "prova": {
+        "domanda": "La formula x = ½ a t² dà un risultato in…",
+        "opzioni": [
+          "metri",
+          "m/s",
+          "m/s²",
+          "secondi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(m/s²) × s² = m."
+      },
+      "perche": "Non dimostra che una formula sia giusta (non si vede il numero), ma può dimostrare che è <b>sbagliata</b>, e spesso aiuta a ricordare la forma corretta: se ti serve una velocità partendo da spazio e tempo, l'unico modo di combinarli dimensionalmente è spazio/tempo."
+    },
+    {
+      "testo": "<b>Ordini di grandezza</b>: si arrotonda un numero alla potenza di 10 più vicina per farsi un'idea. Un atomo: 10⁻¹⁰ m. Un capello: 10⁻⁴ m. Una persona: 10⁰ m. Un grattacielo: 10² m. La Terra: 10⁷ m. La distanza Terra-Sole: 10¹¹ m. Le misure vanno dal minuscolo all'immenso, per questo si usa la notazione scientifica (prossima lezione).",
+      "spiegazioni_alternative": [
+        "Non serve il valore esatto: \"più o meno quante cifre?\" è già un'informazione utile."
+      ],
+      "prova": {
+        "domanda": "Quale è l'ordine di grandezza dell'altezza di una persona in metri?",
+        "opzioni": [
+          "10⁰",
+          "10²",
+          "10⁻²",
+          "10⁴"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Circa 1,7 m ≈ 10⁰."
+      },
+      "perche": "Stimare un ordine di grandezza è anche un test di buon senso: se calcolando il peso di un'auto ottieni 10 kg o 10⁷ kg, c'è un errore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Misurare significa…",
+      "opzioni": [
+        "confrontare con un'unità di misura",
+        "stimare il valore a occhio",
+        "dare un voto a una grandezza",
+        "pesare un oggetto con la bilancia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "confrontare con un'unità di misura",
+      "spiegazione": "Definizione operativa."
+    },
+    {
+      "domanda": "3,5 km in metri:",
+      "risposta_numerica": 3500,
+      "tolleranza": 0.5,
+      "suggerimento": "1 km = 1000 m.",
+      "spiegazione": "3,5 × 1000."
+    },
+    {
+      "domanda": "Quanti m² sono 50 000 cm²?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.05,
+      "suggerimento": "1 m² = 10⁴ cm².",
+      "spiegazione": "50 000 / 10 000 = 5."
+    },
+    {
+      "domanda": "L'unità di una forza (kg·m/s²) si chiama…",
+      "opzioni": [
+        "newton",
+        "joule",
+        "pascal",
+        "watt"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "newton",
+      "spiegazione": "1 N = 1 kg·m/s²."
+    },
+    {
+      "domanda": "Quale formula è dimensionalmente sbagliata per una distanza?",
+      "opzioni": [
+        "x = v / t",
+        "x = v · t",
+        "x = ½ a t²",
+        "x = v² / a"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = v / t",
+      "spiegazione": "(m/s)/s = m/s², non è una lunghezza."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-ms1-a",
+      "type": "completa",
+      "lez": "ms1",
+      "liv": "base",
+      "titolo": "Conversioni di unità",
+      "q": "Completa le conversioni. Scrivi i numeri con la virgola decimale.",
+      "righe": [
+        "3,5 km = {{n:3500}} m",
+        "250 g = {{n:0,25}} kg",
+        "2 h = {{n:7200}} s",
+        "36 km/h = {{n:10}} m/s",
+        "1,2 L = {{n:1200}} cm³",
+        "54 km/h = {{n:15}} m/s"
+      ]
+    },
+    {
+      "id": "esf1-ord-a",
+      "type": "ordina",
+      "lez": "ms1",
+      "liv": "base",
+      "titolo": "Il metodo per risolvere un problema",
+      "q": "Ordina i passaggi per affrontare un problema di fisica.",
+      "items": [
+        "Leggo il testo e scrivo i dati con le loro unità",
+        "Converto tutte le grandezze nelle unità del Sistema Internazionale",
+        "Scelgo la formula che lega i dati all’incognita",
+        "Ricavo l’incognita con le formule inverse",
+        "Sostituisco i numeri con le unità e calcolo",
+        "Controllo unità di misura e ordine di grandezza del risultato"
+      ]
+    }
+  ]
+}

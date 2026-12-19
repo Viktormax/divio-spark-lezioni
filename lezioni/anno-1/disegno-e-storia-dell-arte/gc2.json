@@ -1,0 +1,135 @@
+{
+  "id": "gc2",
+  "titolo": "Esagono, triangolo equilatero e quadrato",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Il raggio di un cerchio entra esattamente 6 volte nella sua circonferenza (come corda). È il trucco che permette di costruire l'esagono con il solo compasso, senza misurare nulla.",
+    "goals": [
+      "Costruire l'esagono regolare inscritto",
+      "Ricavare il triangolo equilatero",
+      "Costruire il quadrato inscritto",
+      "Conoscere le relazioni tra lato e raggio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Poligoni regolari inscritti.</b> Un poligono è <b>regolare</b> se ha tutti i lati e tutti gli angoli uguali; è <b>inscritto</b> in una circonferenza se i suoi vertici stanno su di essa. Tutti i vertici sono equidistanti dal centro O: la distanza è il <b>raggio R</b>. Un poligono regolare di n lati si divide in n triangoli isosceli con vertice in O, e l'angolo al centro vale <b>360°/n</b>: triangolo 120°, quadrato 90°, pentagono 72°, esagono 60°, ottagono 45°, decagono 36°. Costruire un poligono inscritto significa dividere la circonferenza in n archi uguali.",
+      "spiegazioni_alternative": [
+        "Angolo al centro = 360° ÷ numero dei lati.",
+        "Regolare = lati uguali + angoli uguali."
+      ],
+      "esempio_svolto": [
+        "Angoli al centro",
+        "Esagono: 360/6 = 60°. Ottagono: 360/8 = 45°. Decagono: 360/10 = 36°."
+      ],
+      "prova": {
+        "domanda": "L'angolo al centro di un pentagono regolare è…",
+        "opzioni": [
+          "72°",
+          "60°",
+          "108°",
+          "45°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "360/5 = 72."
+      },
+      "perche": "Tutto il disegno geometrico dei poligoni regolari si riduce a un'unica domanda: come divido la circonferenza in n parti uguali usando solo riga e compasso?"
+    },
+    {
+      "testo": "<b>L'esagono regolare.</b> Il triangolo che ha vertice in O e base uguale al lato è <b>equilatero</b>, perché l'angolo al centro è 60° e gli altri due lati sono raggi: quindi <b>il lato dell'esagono è uguale al raggio</b>. Costruzione: traccia la circonferenza di raggio R; segna un punto A; senza cambiare apertura punta in A e segna B sulla circonferenza; poi punta in B e segna C, e così via fino a tornare ad A dopo sei segni; unisci i punti in ordine. Il <b>triangolo equilatero inscritto</b> si ottiene unendo un vertice dell'esagono sì e uno no: il suo lato è R·√3 ≈ 1,73·R. Prova le figure \"Esagono regolare\" e \"Triangolo equilatero\" nel simulatore.",
+      "spiegazioni_alternative": [
+        "Non cambiare mai l'apertura: è uguale al raggio.",
+        "Triangolo equilatero = salto un vertice dell'esagono ogni volta."
+      ],
+      "esempio_svolto": [
+        "Lato dell'esagono",
+        "Cerchio di raggio 5 cm: lato dell'esagono 5 cm. Lato del triangolo inscritto: 5·1,73 ≈ <b>8,66 cm</b>."
+      ],
+      "prova": {
+        "domanda": "In un esagono regolare inscritto, il lato è uguale…",
+        "opzioni": [
+          "al raggio",
+          "al diametro",
+          "a metà del raggio",
+          "al doppio del raggio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I triangoli con vertice in O sono equilateri."
+      },
+      "perche": "Questa è la costruzione più semplice e quella che dà più soddisfazione: l'apertura del compasso è sempre la stessa, quindi non puoi sbagliare le misure.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il quadrato inscritto.</b> Il quadrato ha angolo al centro 90°: basta tracciare due <b>diametri perpendicolari</b>. Costruzione: traccia la circonferenza e un diametro AC; costruisci l'<b>asse</b> di AC, che passa per O e taglia la circonferenza in B e D; unisci A, B, C, D. Ogni lato è l'ipotenusa di un triangolo rettangolo con i due cateti uguali a R: <b>lato = R·√2 ≈ 1,41·R</b> (per Pitagora: √(R² + R²)). Le diagonali del quadrato sono i diametri e valgono 2R. Il simulatore (figura \"Quadrato\") mostra ogni passo. Con la stessa costruzione si ottiene il <b>quadrato circoscritto</b> tracciando le tangenti nei quattro punti.",
+      "spiegazioni_alternative": [
+        "Due diametri perpendicolari: i 4 punti che toccano il cerchio sono i vertici.",
+        "Lato = raggio per √2 (circa 1,41)."
+      ],
+      "esempio_svolto": [
+        "Lato del quadrato",
+        "R = 10 cm: lato = 10·1,414 ≈ <b>14,14 cm</b>; diagonale = 20 cm."
+      ],
+      "prova": {
+        "domanda": "Un quadrato inscritto in un cerchio di raggio 10 cm ha diagonale…",
+        "opzioni": [
+          "20 cm",
+          "10 cm",
+          "14,14 cm",
+          "28,28 cm"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La diagonale è un diametro: 2R."
+      },
+      "perche": "Il quadrato mostra il legame fra costruzione e Pitagora: la lunghezza di un lato si calcola con un teorema, ma si ottiene con due perpendicolari e un compasso.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il lato di un esagono regolare inscritto in un cerchio di raggio 5 cm misura (cm)…",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Uguale al raggio.",
+      "spiegazione": "I triangoli al centro sono equilateri."
+    },
+    {
+      "domanda": "Il lato di un quadrato inscritto in un cerchio di raggio 10 cm misura circa (cm)…",
+      "risposta_numerica": 14.14,
+      "tolleranza": 0.05,
+      "suggerimento": "R·√2.",
+      "spiegazione": "10·1,414 = 14,14."
+    },
+    {
+      "domanda": "L'angolo al centro di un esagono regolare è…",
+      "risposta_numerica": 60,
+      "tolleranza": 0,
+      "suggerimento": "360/6.",
+      "spiegazione": "360/6 = 60°."
+    },
+    {
+      "domanda": "Per ottenere il triangolo equilatero dall'esagono si uniscono…",
+      "opzioni": [
+        "i vertici alternati",
+        "tutti i vertici",
+        "vertici consecutivi",
+        "i punti medi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i vertici alternati",
+      "spiegazione": "Un vertice sì e uno no."
+    },
+    {
+      "domanda": "Nella costruzione dell'esagono il compasso, dopo la circonferenza…",
+      "opzioni": [
+        "non cambia mai apertura",
+        "si apre di più a ogni passo",
+        "si chiude di metà",
+        "si apre alla metà del raggio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non cambia mai apertura",
+      "spiegazione": "Si riporta sempre il raggio."
+    }
+  ]
+}

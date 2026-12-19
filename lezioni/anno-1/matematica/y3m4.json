@@ -1,0 +1,232 @@
+{
+  "id": "y3m4",
+  "titolo": "Equazioni e disequazioni con valori assoluti",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una piastrella deve essere larga 30 cm con una tolleranza di 2 mm. Un sensore ammette un errore del 3%. Tutto questo si scrive con una sola disuguaglianza: |misura − valore| ≤ tolleranza. Imparare a risolverla serve in fisica e nei controlli di qualità.",
+    "goals": [
+      "Risolvere |A| = k, |A| &lt; k, |A| &gt; k riconducendosi a equazioni e disequazioni lineari",
+      "Risolvere |A| = B discutendo le condizioni di accettabilità",
+      "Trattare equazioni e disequazioni con due valori assoluti per intervalli",
+      "Scrivere una tolleranza con il valore assoluto e interpretarla"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Equazione <b>|A(x)| = k</b>. Se k &gt; 0 ci sono <b>due casi</b>: A(x) = k oppure A(x) = −k (le due uscite alla stessa distanza k dallo zero). Se k = 0 resta solo A(x) = 0. Se k &lt; 0 non c'è nessuna soluzione: una distanza non è mai negativa. Esempio: |2x − 3| = 7 → 2x − 3 = 7 oppure 2x − 3 = −7 → x = 5 oppure x = −2.",
+      "spiegazioni_alternative": [
+        "Sulla retta: |x − c| = r significa \"x dista r da c\": ci sono al più due punti, uno a destra e uno a sinistra, c − r e c + r."
+      ],
+      "esempio_svolto": [
+        "Risolvi |2x − 3| = 7 e |x + 4| = −2.",
+        "|2x − 3| = 7: 2x − 3 = 7 → x = 5; 2x − 3 = −7 → x = −2. <b>x = 5 e x = −2</b>.",
+        "Controllo: |10 − 3| = 7 ✓; |−4 − 3| = |−7| = 7 ✓.",
+        "|x + 4| = −2: un valore assoluto non può essere negativo. <b>Impossibile</b>."
+      ],
+      "prova": {
+        "domanda": "Le soluzioni di |x − 3| = 5 sono…",
+        "opzioni": [
+          "x = 8 soltanto",
+          "x = 8 e x = −2",
+          "x = 2 e x = −8",
+          "x = 5 e x = −5"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "x − 3 = 5 → x = 8; x − 3 = −5 → x = −2."
+      },
+      "perche": "Il valore assoluto \"dimentica\" il segno: due numeri opposti hanno lo stesso valore assoluto. Perciò l'equazione ha di solito due soluzioni, una per ciascun segno possibile dell'argomento. Per k &lt; 0 non serve nessun calcolo: la risposta è \"impossibile\" già dalla lettura.",
+      "interattivo": true
+    },
+    {
+      "testo": "Equazione <b>|A(x)| = B(x)</b> (a destra c'è un'espressione con x). Si deve avere B(x) ≥ 0, perché un valore assoluto non è negativo. Poi: A = B oppure A = −B. Le soluzioni trovate si <b>accettano solo se verificano B ≥ 0</b>. Esempio: |x − 1| = 2x + 3. Condizione: 2x + 3 ≥ 0, cioè x ≥ −3/2. Caso A = B: x − 1 = 2x + 3 → x = −4, che non verifica la condizione: scartata. Caso A = −B: −x + 1 = 2x + 3 → x = −2/3, che la verifica: accettata.",
+      "spiegazioni_alternative": [
+        "Verifica a posteriori: sostituisci x = −4 in |x − 1| = 2x + 3: a sinistra 5, a destra −5. Non torna. Con x = −2/3: a sinistra 5/3, a destra 5/3. Torna."
+      ],
+      "esempio_svolto": [
+        "Risolvi |x − 1| = 2x + 3.",
+        "Condizione: 2x + 3 ≥ 0 → x ≥ −1,5.",
+        "x − 1 = 2x + 3 → x = −4: non verifica x ≥ −1,5, <b>scartata</b>.",
+        "−(x − 1) = 2x + 3 → 1 − x = 2x + 3 → −2 = 3x → x = −2/3 ≈ −0,67: verifica la condizione, <b>accettata</b>.",
+        "Verifica: |−2/3 − 1| = 5/3 e 2·(−2/3) + 3 = 5/3 ✓."
+      ],
+      "prova": {
+        "domanda": "In |x + 2| = 3 − x, quale condizione va imposta?",
+        "opzioni": [
+          "x + 2 ≥ 0",
+          "3 − x ≥ 0",
+          "x ≥ 3",
+          "x + 2 = 3 − x"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il membro di destra è un valore assoluto, quindi deve essere ≥ 0: x ≤ 3."
+      },
+      "perche": "Una soluzione \"estranea\" nasce perché elevare o spezzare in casi aggiunge soluzioni che non c'erano. La condizione B ≥ 0 è il filtro. Dimenticarla è l'errore più frequente e dà una soluzione sbagliata che sembra corretta fino a quando non si sostituisce."
+    },
+    {
+      "testo": "Disequazione <b>|A| &lt; k</b> (con k &gt; 0): equivale alla doppia disuguaglianza <b>−k &lt; A &lt; k</b>. La soluzione è un intervallo, \"tra −k e k\". Se k ≤ 0 non c'è soluzione. Esempio: |3x − 2| &lt; 7 → −7 &lt; 3x − 2 &lt; 7 → −5 &lt; 3x &lt; 9 → −5/3 &lt; x &lt; 3. Con ≤ gli estremi sono inclusi. Gli interi che soddisfano la disequazione sono −1, 0, 1, 2: quattro.",
+      "spiegazioni_alternative": [
+        "Con r e c: |x − c| &lt; r vuol dire c − r &lt; x &lt; c + r. Qui |3x − 2| = 3|x − 2/3|, quindi |x − 2/3| &lt; 7/3, cioè x tra 2/3 − 7/3 = −5/3 e 2/3 + 7/3 = 3."
+      ],
+      "esempio_svolto": [
+        "Risolvi |3x − 2| &lt; 7 e conta gli interi soluzione.",
+        "−7 &lt; 3x − 2 &lt; 7.",
+        "Aggiungo 2: −5 &lt; 3x &lt; 9. Divido per 3: <b>−5/3 &lt; x &lt; 3</b> (cioè −1,67 &lt; x &lt; 3).",
+        "Interi: −1, 0, 1, 2 → <b>4</b>. Il 3 è escluso (disuguaglianza stretta)."
+      ],
+      "prova": {
+        "domanda": "La soluzione di |x| ≤ 4 è…",
+        "opzioni": [
+          "−4 ≤ x ≤ 4",
+          "x ≤ 4",
+          "x ≤ −4 oppure x ≥ 4",
+          "x ≥ −4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Distanza dallo zero al più 4: l'intervallo [−4; 4]."
+      },
+      "perche": "La distanza di A dallo zero è minore di k quando A sta nella fascia centrata nello zero di semi-ampiezza k. Dividere tutti e tre i membri per un numero positivo mantiene il verso; se si dividesse per un negativo, andrebbero invertiti i versi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Disequazione <b>|A| &gt; k</b> (k &gt; 0): equivale a <b>A &lt; −k oppure A &gt; k</b>, cioè due semirette (la parte \"esterna\"). Se k &lt; 0 è <b>sempre vera</b> (un valore assoluto è sempre ≥ 0 &gt; k). Esempio: |2x + 1| ≥ 5 → 2x + 1 ≤ −5 oppure 2x + 1 ≥ 5 → x ≤ −3 oppure x ≥ 2. L'errore tipico è scrivere \"−5 ≥ 2x + 1 ≥ 5\", che è impossibile: l'\"oppure\" non si compatta in una doppia disuguaglianza.",
+      "esempio_svolto": [
+        "Risolvi |2x + 1| ≥ 5 e dimmi quanti interi tra −10 e 10 (estremi inclusi) NON sono soluzioni.",
+        "2x + 1 ≤ −5 → x ≤ −3. 2x + 1 ≥ 5 → x ≥ 2. Soluzione: <b>x ≤ −3 oppure x ≥ 2</b>.",
+        "Non soluzioni: −3 &lt; x &lt; 2, cioè gli interi −2, −1, 0, 1.",
+        "Sono <b>4</b>. Controllo: x = 0 → |1| = 1, non ≥ 5 ✓."
+      ],
+      "prova": {
+        "domanda": "|x − 5| &gt; 2 è soddisfatta da…",
+        "opzioni": [
+          "x = 4",
+          "x = 6",
+          "x = 5",
+          "x = 8"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "|8 − 5| = 3 > 2. Le altre distanze da 5 sono 1, 1 e 0."
+      },
+      "perche": "\"Oppure\" significa unione delle soluzioni dei due casi; \"e\" significherebbe intersezione. Nelle disequazioni con &lt; l'intervallo è unico (e = intersezione); con &gt; l'insieme è formato da due pezzi separati (oppure = unione).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Due valori assoluti</b>: si divide la retta nei punti in cui si annullano gli argomenti e si risolve in ogni intervallo (senza barre), accettando solo le soluzioni che appartengono all'intervallo. Esempio: |x − 1| + |x + 2| = 5. Per x &lt; −2: −(x − 1) − (x + 2) = −2x − 1 = 5 → x = −3 ✓. Per −2 ≤ x &lt; 1: −(x − 1) + (x + 2) = 3 = 5 → impossibile. Per x ≥ 1: (x − 1) + (x + 2) = 2x + 1 = 5 → x = 2 ✓. Le soluzioni sono x = −3 e x = 2. Per la disequazione |x − 1| + |x + 2| &lt; 5 la soluzione è −3 &lt; x &lt; 2.",
+      "esempio_svolto": [
+        "Risolvi |x − 1| + |x + 2| &lt; 5.",
+        "Punti critici: −2 e 1 → tre intervalli.",
+        "x &lt; −2: −2x − 1 &lt; 5 → x &gt; −3. Quindi −3 &lt; x &lt; −2.",
+        "−2 ≤ x &lt; 1: 3 &lt; 5 sempre vera → tutto l'intervallo [−2; 1).",
+        "x ≥ 1: 2x + 1 &lt; 5 → x &lt; 2 → [1; 2). Unione: <b>−3 &lt; x &lt; 2</b>."
+      ],
+      "prova": {
+        "domanda": "Per quali k l'equazione |x − 1| + |x + 2| = k ha soluzioni?",
+        "opzioni": [
+          "Per k ≥ 0",
+          "Per k ≥ 1",
+          "Per k ≥ 3",
+          "Per k = 3 soltanto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La somma delle distanze da −2 e da 1 non è mai minore della distanza tra i due punti, cioè 3."
+      },
+      "perche": "Nell'intervallo centrale la somma vale sempre 3 (la distanza tra −2 e 1): se k è maggiore di 3 ci sono due soluzioni, una per lato; se k = 3 tutte le x tra −2 e 1; se k &lt; 3 nessuna. Sulla retta: \"somma delle distanze da due punti\" ha un minimo e cresce muovendosi verso l'esterno."
+    },
+    {
+      "testo": "<b>Tolleranza e precisione</b>. \"Un pezzo deve essere lungo 12,0 mm con tolleranza ±0,3 mm\" si scrive |L − 12,0| ≤ 0,3, cioè 11,7 ≤ L ≤ 12,3. Una tolleranza <b>relativa</b> del 2% su 50 g si scrive |m − 50|/50 ≤ 0,02, cioè |m − 50| ≤ 1 e 49 ≤ m ≤ 51. In fisica è il modo di scrivere il risultato di una misura: x = (valore ± incertezza) vuol dire |x_vero − valore| ≤ incertezza.",
+      "esempio_svolto": [
+        "Una resistenza nominale da 220 Ω ha tolleranza del 5%. Per quali valori R è accettabile? E 205 Ω lo è?",
+        "Tolleranza assoluta: 0,05 · 220 = 11 Ω.",
+        "|R − 220| ≤ 11 → 209 ≤ R ≤ 231.",
+        "Per 205 Ω: |205 − 220| = 15 &gt; 11 → <b>non accettabile</b>."
+      ],
+      "prova": {
+        "domanda": "Un pezzo di 12,0 mm con tolleranza ±0,3 mm è accettabile se la misura è…",
+        "opzioni": [
+          "12,2 mm",
+          "11,6 mm",
+          "12,4 mm",
+          "12,5 mm"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Deve valere |L − 12,0| ≤ 0,3: solo 12,2 è nell'intervallo [11,7; 12,3]."
+      },
+      "perche": "Il valore assoluto dà una disuguaglianza <b>simmetrica</b> attorno al valore nominale: lo scarto può essere sia in eccesso che in difetto. La tolleranza relativa va prima convertita in assoluta moltiplicandola per il valore nominale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Somma delle soluzioni di |2x − 3| = 7.",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Risolvi i due casi 2x − 3 = 7 e 2x − 3 = −7.",
+      "spiegazione": "x = 5 e x = −2: somma 3."
+    },
+    {
+      "domanda": "Risolvi |x − 1| = 2x + 3: qual è la soluzione? (decimale con due cifre)",
+      "risposta_numerica": -0.67,
+      "tolleranza": 0.01,
+      "suggerimento": "Imponi 2x + 3 ≥ 0 e poi scarta le soluzioni che non lo verificano.",
+      "spiegazione": "Soluzione accettata: x = −2/3 ≈ −0,67; x = −4 viene scartata."
+    },
+    {
+      "domanda": "Quanti interi verificano |3x − 2| &lt; 7?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Scrivi −7 < 3x − 2 < 7 e dividi per 3.",
+      "spiegazione": "−5/3 < x < 3: gli interi sono −1, 0, 1, 2."
+    },
+    {
+      "domanda": "|2x + 1| ≥ 5. Quanti interi tra −10 e 10 (estremi inclusi) NON sono soluzioni?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Trova prima x ≤ −3 oppure x ≥ 2.",
+      "spiegazione": "Non sono soluzioni −2, −1, 0, 1."
+    },
+    {
+      "domanda": "Prodotto delle soluzioni di |x − 1| + |x + 2| = 5.",
+      "risposta_numerica": -6,
+      "tolleranza": 0.01,
+      "suggerimento": "Risolvi per intervalli: x < −2, −2 ≤ x < 1, x ≥ 1.",
+      "spiegazione": "Soluzioni −3 e 2: prodotto −6."
+    },
+    {
+      "domanda": "L'insieme delle soluzioni di |x − 1| + |x + 2| &lt; 5 è un intervallo. Quanto è lungo?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "Trova gli estremi risolvendo l'equazione corrispondente.",
+      "spiegazione": "Da −3 a 2: lunghezza 5."
+    },
+    {
+      "domanda": "La disequazione |x + 4| &lt; −2 ha…",
+      "opzioni": [
+        "una sola soluzione",
+        "x < −6 oppure x > 6",
+        "nessuna soluzione",
+        "ogni x reale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "nessuna soluzione",
+      "spiegazione": "Un valore assoluto è sempre ≥ 0, quindi non può essere minore di −2."
+    },
+    {
+      "domanda": "La disequazione |x − 7| ≥ −1 ha come soluzioni…",
+      "opzioni": [
+        "ogni x reale",
+        "nessun x reale",
+        "x ≥ 8 soltanto",
+        "solo x = 7"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ogni x reale",
+      "spiegazione": "Il membro di sinistra è sempre ≥ 0, che è maggiore di −1: sempre vera."
+    },
+    {
+      "domanda": "Pezzi con lunghezza nominale 12,0 mm e tolleranza ±0,3 mm. Quanti dei pezzi misurati 11,6; 11,8; 12,1; 12,4; 12,2 sono accettabili?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Devono stare in [11,7; 12,3].",
+      "spiegazione": "Accettabili: 11,8; 12,1; 12,2."
+    }
+  ]
+}

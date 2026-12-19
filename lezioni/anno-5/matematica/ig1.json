@@ -1,0 +1,136 @@
+{
+  "id": "ig1",
+  "titolo": "Primitive e integrale indefinito",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Derivare e integrare sono operazioni opposte: la derivata dice come cambia una funzione, l'integrale la ricostruisce da come cambia. Come la divisione è l'inverso della moltiplicazione.",
+    "goals": [
+      "Definire la primitiva",
+      "Conoscere gli integrali immediati",
+      "Usare linearità e sostituzione semplice"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>primitiva</b> di f è una funzione F con <b>F′ = f</b>. Se F è primitiva, anche F + c lo è (c qualsiasi costante). L'insieme di tutte le primitive si chiama <b>integrale indefinito</b>: <b>∫ f(x) dx = F(x) + c</b>.",
+      "spiegazioni_alternative": [
+        "Integrare è l'operazione inversa della derivata: cerchi una funzione F la cui derivata è f. Se ne trovi una, tutte le altre differiscono per una costante, perché la derivata di una costante è zero. Per questo si scrive + c."
+      ],
+      "esempio_svolto": [
+        "∫ 2x dx",
+        "Cerco F con F′ = 2x: F = x².",
+        "<b>∫ 2x dx = x² + c</b>."
+      ],
+      "prova": {
+        "domanda": "Una primitiva di cos x è…",
+        "opzioni": [
+          "sin x",
+          "−sin x",
+          "cos x",
+          "tan x"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(sin x)′ = cos x."
+      },
+      "perche": "La derivata di una costante è zero: per questo l'integrale è definito solo \"a meno di una costante\"."
+    },
+    {
+      "testo": "<b>Integrali immediati</b>: ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1); ∫ 1/x dx = ln|x| + c; ∫ eˣ dx = eˣ + c; ∫ sin x dx = −cos x + c; ∫ cos x dx = sin x + c. Vale la linearità: ∫ (a·f + b·g) = a∫f + b∫g.",
+      "spiegazioni_alternative": [
+        "Per gli integrali immediati usa la tabella delle derivate al contrario. xⁿ: l'esponente sale di 1 e dividi per il nuovo esponente. 1/x → ln|x|. eˣ → eˣ. sin → −cos. cos → sin. Controlla sempre derivando il risultato."
+      ],
+      "esempio_svolto": [
+        "∫ (3x² + 4x − 5) dx",
+        "= x³ + 2x² − 5x + c.",
+        "Controllo: derivata = 3x² + 4x − 5. Torna."
+      ],
+      "prova": {
+        "domanda": "∫ x³ dx =",
+        "opzioni": [
+          "x⁴/4 + c",
+          "3x² + c",
+          "x⁴ + c",
+          "x²/2 + c"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "xⁿ⁺¹/(n + 1)."
+      },
+      "perche": "Sono le derivate fondamentali lette al contrario. Per controllare un integrale basta derivare il risultato."
+    },
+    {
+      "testo": "<b>Sostituzione semplice</b>: se compare una funzione e la sua derivata, ∫ f(g(x))·g′(x) dx = F(g(x)) + c. Si riconosce quando \"dentro\" c'è g(x) e \"fuori\" compare g′(x).",
+      "spiegazioni_alternative": [
+        "Se nell'integrale vedi una funzione e, moltiplicata, la derivata della sua parte interna, puoi sostituire. Esempio: ∫ 2x·cos(x²) dx: la parte interna è x², la sua derivata è 2x. Quindi il risultato è sin(x²) + c."
+      ],
+      "esempio_svolto": [
+        "∫ 2x · cos(x²) dx",
+        "g(x) = x², g′(x) = 2x.",
+        "<b>= sin(x²) + c</b>.",
+        "∫ e^(3x) dx = (1/3)·e^(3x) + c."
+      ],
+      "prova": {
+        "domanda": "∫ 2x · e^(x²) dx =",
+        "opzioni": [
+          "e^(x²) + c",
+          "x² e^(x²) + c",
+          "e^x + c",
+          "2e^(x²) + c"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "g = x², g′ = 2x."
+      },
+      "perche": "È la regola della funzione composta letta al contrario."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "∫ 6x² dx =",
+      "opzioni": [
+        "2x³ + c",
+        "12x + c",
+        "6x³ + c",
+        "3x³ + c"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2x³ + c",
+      "spiegazione": "6 · x³/3."
+    },
+    {
+      "domanda": "∫ 1/x dx =",
+      "opzioni": [
+        "ln|x| + c",
+        "−1/x² + c",
+        "x + c",
+        "1/x² + c"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ln|x| + c",
+      "spiegazione": "Integrale immediato."
+    },
+    {
+      "domanda": "∫ sin x dx =",
+      "opzioni": [
+        "−cos x + c",
+        "cos x + c",
+        "sin x + c",
+        "−sin x + c"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−cos x + c",
+      "spiegazione": "(−cos x)′ = sin x."
+    },
+    {
+      "domanda": "Se F′(x) = f(x), quante primitive ha f?",
+      "opzioni": [
+        "infinite",
+        "una",
+        "due",
+        "nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "infinite",
+      "spiegazione": "F + c per ogni c."
+    }
+  ]
+}

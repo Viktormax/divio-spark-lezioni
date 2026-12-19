@@ -1,0 +1,133 @@
+{
+  "id": "dy2",
+  "titolo": "Terzo principio e applicazioni",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Per camminare spingi indietro il suolo e il suolo spinge te in avanti. I razzi fanno lo stesso con i gas. Ogni forza nasce in coppia.",
+    "goals": [
+      "Enunciare il terzo principio",
+      "Non confondere le due forze della coppia",
+      "Risolvere corpi collegati da una fune",
+      "Analizzare la macchina di Atwood"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Terzo principio (azione e reazione)</b>: se A esercita una forza su B, B esercita su A una forza <b>uguale in modulo e direzione, opposta in verso</b>: <b>F_AB = −F_BA</b>. Le due forze sono sempre della <b>stessa natura</b> e agiscono su <b>corpi diversi</b>: per questo <b>non si annullano</b> tra loro (si annullerebbero solo se applicate allo stesso corpo).",
+      "spiegazioni_alternative": [
+        "Quando fai l'elenco delle forze di un corpo, includi solo quelle che agiscono SU di lui. La sua reazione agisce sull'altro corpo.",
+        "Libro sul tavolo: peso (Terra sul libro) e normale (tavolo sul libro) sono uguali ma NON sono azione-reazione (agiscono sullo stesso corpo). La reazione al peso è l'attrazione del libro sulla Terra."
+      ],
+      "esempio_svolto": [
+        "Salti da una barchetta ferma verso la riva",
+        "Spingi la barca indietro, la barca spinge te avanti con la stessa forza. La barca, più leggera, acquista velocità indietro."
+      ],
+      "prova": {
+        "domanda": "Azione e reazione agiscono…",
+        "opzioni": [
+          "su corpi diversi",
+          "sullo stesso corpo",
+          "sempre in equilibrio",
+          "solo nel vuoto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per questo non si annullano."
+      },
+      "perche": "L'errore classico: \"se il cavallo tira il carro con F e il carro tira il cavallo con −F, come fanno a muoversi?\". La risposta: le due forze agiscono su corpi diversi. Il cavallo si muove perché il suolo lo spinge in avanti più di quanto il carro lo tiri indietro."
+    },
+    {
+      "testo": "<b>Corpi collegati da una fune</b>. Due blocchi m₁ e m₂ tirati da F su un piano liscio, uniti da un filo inestensibile e di massa trascurabile: hanno la <b>stessa accelerazione a = F/(m₁ + m₂)</b>. La tensione del filo è la forza che accelera il blocco che sta dietro: <b>T = m₂·a</b> (se m₂ è quello trainato). Il filo trasmette la forza con lo stesso modulo.",
+      "spiegazioni_alternative": [
+        "Due passi: 1) tutto il sistema → a. 2) un solo blocco → T."
+      ],
+      "esempio_svolto": [
+        "F = 30 N tira m₁ = 2 kg che traina m₂ = 4 kg",
+        "a = 30/6 = <b>5 m/s²</b>",
+        "T = m₂·a = 4 · 5 = <b>20 N</b>"
+      ],
+      "prova": {
+        "domanda": "Il filo tra due blocchi è inestensibile. I blocchi hanno…",
+        "opzioni": [
+          "stessa accelerazione",
+          "accelerazioni opposte",
+          "stessa massa",
+          "stessa forza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stessa velocità in ogni istante."
+      },
+      "perche": "Se il filo è inestensibile le due masse hanno sempre la stessa velocità, quindi la stessa accelerazione. Si trattano come un unico corpo di massa m₁ + m₂ per trovare a, poi si isola un blocco per trovare T."
+    },
+    {
+      "testo": "<b>Macchina di Atwood</b>: due masse m₁ &gt; m₂ appese a un filo che passa su una carrucola fissa liscia. Il sistema accelera: la massa maggiore scende, l'altra sale. Per ciascuna massa: m₁g − T = m₁a e T − m₂g = m₂a. Sommando: <b>a = g·(m₁ − m₂)/(m₁ + m₂)</b>; la tensione: <b>T = 2m₁m₂g/(m₁ + m₂)</b>. Se m₁ = m₂, a = 0.",
+      "spiegazioni_alternative": [
+        "Controllo dei casi limite: m₂ = 0 → a = g ✓; m₁ = m₂ → a = 0 ✓."
+      ],
+      "esempio_svolto": [
+        "m₁ = 3 kg, m₂ = 1 kg (g = 10)",
+        "a = 10 · 2/4 = <b>5 m/s²</b>",
+        "T = 2·3·1·10/4 = <b>15 N</b>"
+      ],
+      "prova": {
+        "domanda": "Atwood con m₁ = m₂: l'accelerazione è…",
+        "opzioni": [
+          "0",
+          "g",
+          "g/2",
+          "2g"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Numeratore nullo."
+      },
+      "perche": "L'accelerazione è una frazione di g: rallentando la caduta Atwood poté misurare g con strumenti dell'epoca. Se m₂ → 0, a → g (caduta libera). Se m₁ = m₂, nessuna accelerazione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "F = 24 N tira m₁ = 2 kg e m₂ = 4 kg collegati: a (m/s²)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "F/(m₁+m₂).",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "Nello stesso sistema (m₂ = 4 kg trainato): T (N)",
+      "risposta_numerica": 16,
+      "tolleranza": 0.2,
+      "suggerimento": "m₂·a.",
+      "spiegazione": "16."
+    },
+    {
+      "domanda": "Atwood m₁ = 5, m₂ = 3, g = 10: a (m/s²)",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.05,
+      "suggerimento": "g(m₁−m₂)/(m₁+m₂).",
+      "spiegazione": "10·2/8."
+    },
+    {
+      "domanda": "Terra attrae la Luna con F. La Luna attrae la Terra con…",
+      "opzioni": [
+        "la stessa F",
+        "una F maggiore",
+        "una F minore",
+        "nessuna forza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la stessa F",
+      "spiegazione": "Terzo principio."
+    },
+    {
+      "domanda": "Un oggetto fermo su un tavolo: peso e normale sono…",
+      "opzioni": [
+        "forze sullo stesso corpo che si bilanciano",
+        "azione e reazione fra tavolo e oggetto",
+        "forze uguali applicate alla Terra",
+        "sempre diverse e non bilanciate"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "forze sullo stesso corpo che si bilanciano",
+      "spiegazione": "Non sono coppia azione-reazione."
+    }
+  ]
+}

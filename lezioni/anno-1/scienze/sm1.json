@@ -1,0 +1,136 @@
+{
+  "id": "sm1",
+  "titolo": "La Terra in movimento: rotazione, rivoluzione e stagioni",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Perché esistono il giorno e la notte? Perché a luglio fa caldo e a gennaio freddo? Non perché la Terra sia più vicina al Sole: la causa è un'inclinazione.",
+    "goals": [
+      "Distinguere rotazione e rivoluzione",
+      "Spiegare giorno e notte",
+      "Spiegare le stagioni con l'inclinazione dell'asse",
+      "Capire i fusi orari"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La Terra compie due moti principali. <b>Rotazione</b>: gira su sé stessa attorno all'asse in circa <b>24 ore</b> (23 h 56 min rispetto alle stelle) da ovest verso est. Effetti: alternanza di giorno e notte, apparente moto del Sole da est a ovest, deviazione dei venti e delle correnti (forza di Coriolis). <b>Rivoluzione</b>: percorre un'orbita quasi circolare (ellittica) attorno al Sole in circa <b>365,25 giorni</b>, a 30 km/s. L'anno bisestile ogni 4 anni compensa il quarto di giorno.",
+      "spiegazioni_alternative": [
+        "Rotazione = giorno. Rivoluzione = anno.",
+        "365,25 giorni: dopo 4 anni si accumula un giorno in più (29 febbraio)."
+      ],
+      "esempio_svolto": [
+        "Velocità di rotazione all'equatore",
+        "v = 2π·6371 km / 24 h = 40 030/24 ≈ <b>1668 km/h</b>"
+      ],
+      "prova": {
+        "domanda": "La rivoluzione terrestre dura circa…",
+        "opzioni": [
+          "365 giorni",
+          "24 ore",
+          "30 giorni",
+          "12 ore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un anno."
+      },
+      "perche": "Il Sole sembra muoversi, ma è la Terra che gira: i punti sull'equatore si spostano di circa 1670 km/h, ma noi non lo sentiamo perché ci muoviamo con lei (come in aereo a velocità costante)."
+    },
+    {
+      "testo": "<b>Le stagioni</b>: sono dovute all'<b>inclinazione dell'asse terrestre</b> (circa 23,4° rispetto alla perpendicolare al piano dell'orbita, cioè circa 66,6° rispetto al piano stesso), che durante la rivoluzione mantiene approssimativamente lo stesso orientamento nello spazio. Nell'emisfero in cui l'asse è inclinato verso il Sole i raggi arrivano più ripidi e le giornate sono più lunghe: <b>estate</b>. In quello opposto: <b>inverno</b>. <b>Solstizi</b> (intorno al 21 giugno e al 21 dicembre): massimo e minimo di ore di luce; <b>equinozi</b> (intorno al 21 marzo e al 23 settembre): giorno e notte uguali. La Terra è più vicina al Sole a gennaio (perielio), non a luglio!",
+      "spiegazioni_alternative": [
+        "Se l'asse fosse dritto, non ci sarebbero stagioni. Se la causa fosse la distanza, l'estate sarebbe uguale in entrambi gli emisferi: invece è opposta.",
+        "Quando in Italia è estate, in Australia è inverno."
+      ],
+      "esempio_svolto": [
+        "Ore di luce: a Cagliari il 21 giugno circa 15 h, il 21 dicembre circa 9 h.",
+        "Il Sole a mezzogiorno è più alto in estate: il suo angolo sull'orizzonte cambia di circa 47° tra i due solstizi (2 × 23,4°)."
+      ],
+      "prova": {
+        "domanda": "Le stagioni sono dovute…",
+        "opzioni": [
+          "all'inclinazione dell'asse",
+          "alla distanza dal Sole",
+          "alla Luna",
+          "alle macchie solari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Circa 23,4°."
+      },
+      "perche": "Con raggi più perpendicolari la stessa energia si distribuisce su un'area minore: scalda di più. Con raggi radenti (inverno) si spalma su un'area più grande e si disperde nell'atmosfera."
+    },
+    {
+      "testo": "<b>Coordinate e fusi orari</b>. <b>Latitudine</b> (distanza angolare dall'equatore, 0°-90° N/S) e <b>longitudine</b> (rispetto al meridiano di Greenwich, 0°-180° E/O). La Terra ruota di 360° in 24 h, cioè <b>15° ogni ora</b>: il pianeta è diviso in <b>24 fusi orari</b> di 15° (circa). L'Italia sta nel fuso dell'Europa centrale (CET = UTC+1, in estate CEST = UTC+2). Spostandosi verso est l'ora avanza, verso ovest arretra. La <b>linea del cambio di data</b> è a 180°.",
+      "spiegazioni_alternative": [
+        "Per spostarti di un fuso verso est aggiungi 1 ora; verso ovest togli 1 ora."
+      ],
+      "esempio_svolto": [
+        "A Roma sono le 12:00 (CET). A New York (UTC−5) sono le <b>06:00</b>; a Tokyo (UTC+9) le <b>20:00</b>."
+      ],
+      "prova": {
+        "domanda": "Quanti gradi di longitudine corrispondono a 1 ora?",
+        "opzioni": [
+          "15°",
+          "10°",
+          "24°",
+          "30°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "360/24."
+      },
+      "perche": "Il Sole è allo zenit a mezzogiorno locale, che cambia con la longitudine: se ogni città usasse la propria ora ci sarebbe confusione per le ferrovie. I fusi sono un compromesso."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Se a Roma sono le 18:00 (UTC+1), a Londra (UTC+0) sono le (ore)",
+      "risposta_numerica": 17,
+      "tolleranza": 0.1,
+      "suggerimento": "Un fuso a ovest.",
+      "spiegazione": "17."
+    },
+    {
+      "domanda": "Velocità di rotazione a 60° N ≈ metà di quella all'equatore (km/h)",
+      "risposta_numerica": 834,
+      "tolleranza": 5,
+      "suggerimento": "1668·cos60°.",
+      "spiegazione": "834."
+    },
+    {
+      "domanda": "Perché in dicembre in Australia fa caldo?",
+      "opzioni": [
+        "l'emisfero sud è inclinato verso il Sole",
+        "sono più vicini al Sole in dicembre",
+        "la Terra ruota più veloce al sud",
+        "la Luna li scalda con la sua luce"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'emisfero sud è inclinato verso il Sole",
+      "spiegazione": "Inclinazione."
+    },
+    {
+      "domanda": "Il solstizio d'estate boreale cade intorno al…",
+      "opzioni": [
+        "21 giugno",
+        "21 marzo",
+        "21 dicembre",
+        "23 settembre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "21 giugno",
+      "spiegazione": "Giorno più lungo."
+    },
+    {
+      "domanda": "Il valore di 360°/24 h è…",
+      "opzioni": [
+        "15°/h",
+        "24°/h",
+        "30°/h",
+        "1°/h"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "15°/h",
+      "spiegazione": "15 gradi all'ora."
+    }
+  ]
+}

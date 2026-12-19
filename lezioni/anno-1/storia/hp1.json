@@ -1,0 +1,227 @@
+{
+  "id": "hp1",
+  "titolo": "Fare lo storico: tempo, fonti e indagine",
+  "anno": 1,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Nessuno di noi c'era 5000 anni fa. Eppure sappiamo come funzionava una città sumera. Come? Con prove, ragionamento e un mestiere che somiglia più a quello del detective che a quello del narratore.",
+    "goals": [
+      "Distinguere preistoria e storia",
+      "Collocare gli eventi con a.C. e d.C. e con i secoli",
+      "Classificare e criticare le fonti",
+      "Ragionare su indizi per scegliere l'ipotesi migliore"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>storia</b> studia il passato dell'umanità. Per convenzione si chiama <b>preistoria</b> il tempo prima della <b>scrittura</b> (inventata intorno al <b>3300 a.C.</b> in Mesopotamia) e <b>storia</b> quello dopo. La preistoria si divide in <b>Paleolitico</b> (età della pietra antica, da oltre 2 milioni di anni fa fino a circa 10 000 a.C.), <b>Neolitico</b> (età della pietra nuova) e poi l'<b>età dei metalli</b>. Per collocare i fatti nel tempo si contano gli anni da una data zero convenzionale, la nascita di Cristo: <b>a.C.</b> (avanti Cristo) si conta all'indietro, <b>d.C.</b> in avanti; dopo l'1 a.C. viene l'1 d.C., non esiste l'anno zero. Il <b>secolo</b> dura 100 anni: l'anno 1492 è nel XV secolo (1401-1500). Prova il simulatore: la presenza umana compressa in un giorno.",
+      "spiegazioni_alternative": [
+        "Preistoria = senza scrittura. Storia = con la scrittura.",
+        "a.C. conta alla rovescia: il 50 a.C. viene prima del 20 a.C.",
+        "Per il secolo: 1492 → togli 1 al numero dei centinaia (14) e aggiungi 1 → XV secolo. Con 1401-1500 non sbagli."
+      ],
+      "esempio_svolto": [
+        "Il giorno compresso",
+        "300 000 anni di Homo sapiens ÷ 24 ore = 12 500 anni all'ora.",
+        "La scrittura (5200 anni fa) = 5200 / 12 500 ≈ 0,42 ore ≈ 25 minuti prima di mezzanotte: <b>le 23:35</b>."
+      ],
+      "prova": {
+        "domanda": "Per convenzione, la storia (rispetto alla preistoria) comincia con…",
+        "opzioni": [
+          "l'invenzione della scrittura",
+          "la scoperta del fuoco",
+          "la nascita di Roma",
+          "l'invenzione della ruota"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dove ci sono testi scritti, si parla di storia."
+      },
+      "perche": "Le nostre date sono una convenzione: altre culture contavano gli anni da altri inizi (la fondazione di una città, il regno di un sovrano). Dare un ordine comune ai fatti è il primo strumento dello storico.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le <b>fonti</b> sono le tracce da cui lo storico ricostruisce il passato. <b>Materiali</b>: resti di edifici, utensili, ossa, monete. <b>Scritte</b>: iscrizioni, lettere, leggi, cronache. <b>Iconografiche</b>: pitture, rilievi, mosaici. <b>Orali</b>: racconti tramandati a voce. Le fonti prodotte al tempo dei fatti si dicono <b>primarie</b>; i libri degli storici che le studiano sono <b>secondarie</b>. Nessuna fonte è neutrale. Davanti a ognuna ci si chiede: <b>chi</b> l'ha prodotta? <b>Quando</b>, rispetto ai fatti? <b>Perché</b> e per chi? Un'iscrizione in cui un re celebra la propria vittoria è una fonte preziosa, ma di parte. Nel V secolo a.C. il greco <b>Erodoto</b> intitolò la sua opera <i>Historíai</i>, \"ricerche\": raccoglieva testimonianze e le confrontava. <b>Tucidide</b> andò oltre: controllò le versioni e cercò cause umane, non divine, dei fatti. La <b>storiografia</b> è il modo in cui gli storici scrivono la storia, e cambia con le domande di ogni epoca.",
+      "spiegazioni_alternative": [
+        "Primaria = di quel tempo. Secondaria = scritta dopo, studiando le primarie.",
+        "Tre domande a ogni fonte: chi? quando? perché?"
+      ],
+      "esempio_svolto": [
+        "Fonte di parte",
+        "Un faraone fa scolpire: \"Ho distrutto tutti i nemici\". Utile per capire come voleva apparire; non prova che non sia sopravvissuto nessuno."
+      ],
+      "prova": {
+        "domanda": "Un'iscrizione in cui un re celebra una propria vittoria è una fonte…",
+        "opzioni": [
+          "scritta, preziosa ma probabilmente di parte",
+          "orale e sempre attendibile",
+          "materiale e inutile",
+          "secondaria"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dice molto, ma da lui e a suo favore."
+      },
+      "perche": "Gli storici di epoche diverse possono leggere le stesse fonti e arrivare a conclusioni diverse, perché si pongono domande diverse. Per questo una storia \"definitiva\" non esiste: esiste una ricerca che continua."
+    },
+    {
+      "testo": "Lo storico <b>ragiona per indizi</b>: confronta le fonti e sceglie l'<b>ipotesi</b> che spiega più dati e ne contraddice meno. Nessun indizio è una prova da solo. Qui sotto un caso <b>inventato</b>: un villaggio abbandonato 7000 anni fa, quattro indizi, tre ipotesi. Seleziona un'ipotesi e vedi quali indizi la sostengono (✔), la contraddicono (✖) o non c'entrano (–). Se arrivano nuovi indizi, un'ipotesi può cambiare posto in classifica: è il normale lavoro della ricerca.",
+      "spiegazioni_alternative": [
+        "✔ = indizio che la sostiene. ✖ = la contraddice. – = non la riguarda.",
+        "Vince l'ipotesi con più ✔ e meno ✖, ma resta aperta ai nuovi indizi."
+      ],
+      "esempio_svolto": [
+        "Contare gli indizi",
+        "Incendio: ✔ cenere, ✔ granai pieni → 2 a favore, 0 contro.",
+        "Carestia: ✔ anni secchi, ✖ granai pieni → 1 a favore, 1 contro."
+      ],
+      "prova": {
+        "domanda": "Un'ipotesi è contraddetta da un indizio importante. Che cosa si fa?",
+        "opzioni": [
+          "Si mette in dubbio o si cambia l'ipotesi",
+          "Si ignora l'indizio",
+          "Si cambia l'indizio",
+          "Si sceglie lo stesso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I dati non si piegano alle ipotesi."
+      },
+      "perche": "Spesso non si può essere certi. Si può però dire quale spiegazione è meglio sostenuta e quali dati la metterebbero in difficoltà. È lo stesso ragionamento del metodo scientifico, applicato al passato.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per convenzione, la storia inizia con…",
+      "opzioni": [
+        "la scrittura",
+        "il fuoco",
+        "la nascita di Roma",
+        "l'agricoltura"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la scrittura",
+      "spiegazione": "Circa 3300 a.C."
+    },
+    {
+      "domanda": "Chi è nato nel 50 a.C. è nato…",
+      "opzioni": [
+        "prima di chi è nato nel 20 a.C.",
+        "dopo chi è nato nel 20 a.C.",
+        "nello stesso anno",
+        "non si può dire"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prima di chi è nato nel 20 a.C.",
+      "spiegazione": "Gli anni a.C. si contano all'indietro."
+    },
+    {
+      "domanda": "Un libro di storia scritto oggi sull'antica Grecia è una fonte…",
+      "opzioni": [
+        "secondaria",
+        "primaria",
+        "orale",
+        "materiale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "secondaria",
+      "spiegazione": "Non è di quel tempo: studia le fonti primarie."
+    },
+    {
+      "domanda": "Che cosa significa il greco \"historíē\", da cui \"storia\"?",
+      "opzioni": [
+        "ricerca, indagine",
+        "racconto di battaglie",
+        "memoria dei re",
+        "favola"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ricerca, indagine",
+      "spiegazione": "Indagare e confrontare è il cuore del mestiere."
+    },
+    {
+      "domanda": "La scrittura nasce circa 5200 anni fa. Quanti secoli sono?",
+      "risposta_numerica": 52,
+      "tolleranza": 0,
+      "suggerimento": "1 secolo = 100 anni.",
+      "spiegazione": "5200 / 100 = 52."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst1-hp1-ap",
+      "type": "aperta",
+      "lez": "hp1",
+      "liv": "base",
+      "titolo": "Fonti primarie e secondarie",
+      "q": "Spiega la differenza tra fonte primaria e fonte secondaria e fai un esempio per ciascuna.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Quando è stata prodotta la fonte rispetto ai fatti?",
+        "Chi la produce?"
+      ],
+      "modello": "Una fonte primaria è prodotta al tempo dei fatti da chi li ha vissuti, per esempio una lettera, un documento ufficiale o un oggetto dell’epoca. Una fonte secondaria è costruita dopo, da chi studia le fonti primarie e le interpreta, come un manuale di storia. Lo storico confronta più fonti, perché ognuna può essere parziale.",
+      "concetti": [
+        {
+          "k": "pri",
+          "nome": "Fonte primaria: dell’epoca, vicina ai fatti",
+          "sin": [
+            "dell’epoca",
+            "al tempo dei fatti",
+            "contemporane",
+            "prodotta+durante",
+            "chi li ha vissuti"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sec",
+          "nome": "Fonte secondaria: costruita dopo, interpreta le primarie",
+          "sin": [
+            "costruita dopo",
+            "dopo+interpreta",
+            "ricostruzione",
+            "elabora+fonti",
+            "studia le fonti",
+            "manuale"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "esp",
+          "nome": "Esempi corretti",
+          "sin": [
+            "lettera",
+            "documento",
+            "manuale",
+            "diario",
+            "oggetto",
+            "libro di storia"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "con",
+          "nome": "Confronto tra più fonti",
+          "sin": [
+            "confronta",
+            "più fonti",
+            "parzial",
+            "diverse fonti"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "fonte primaria+più importante",
+            "primaria+più vera"
+          ],
+          "msg": "Primaria non vuol dire più vera: anche una fonte vicina ai fatti può essere parziale."
+        }
+      ]
+    }
+  ]
+}

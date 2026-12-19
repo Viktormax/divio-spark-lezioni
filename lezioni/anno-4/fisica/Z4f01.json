@@ -1,0 +1,570 @@
+{
+  "id": "Z4f01",
+  "titolo": "Cinematica rotazionale: θ, ω e α",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Premi l’interruttore del ventilatore: le pale non scattano subito alla velocità di regime, ci arrivano in qualche secondo. In quei secondi la velocità di rotazione cresce. Per descriverlo serve una grandezza nuova, l’accelerazione angolare.",
+    "goals": [
+      "Usare θ, ω, α e i legami con s, v, a_t",
+      "Risolvere il moto circolare uniformemente accelerato",
+      "Comporre accelerazione centripeta e tangenziale",
+      "Risolvere problemi di pulegge e rapporti di trasmissione",
+      "Compilare la tabella delle analogie traslazione-rotazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un corpo rigido ruota attorno a un asse fisso. Ogni punto descrive una circonferenza, ma tutti spazzano lo <b>stesso angolo</b> nello stesso tempo. Perciò si descrive il moto con tre grandezze del corpo intero: l'<b>angolo θ</b> (in radianti), la <b>velocità angolare ω = Δθ/Δt</b> (rad/s) e l'<b>accelerazione angolare α = Δω/Δt</b> (rad/s²). Un giro vale 2π rad. Per un punto a distanza r dall'asse: <b>s = θ·r</b>, <b>v = ω·r</b>, <b>a_t = α·r</b>.",
+      "spiegazioni_alternative": [
+        "360° = 1 giro = 2π rad ≈ 6,28 rad.",
+        "ω in rad/s = (giri/min)·2π/60 ≈ (giri/min)/9,55."
+      ],
+      "esempio_svolto": [
+        "Conversione di un disco rigido",
+        "7200 giri/min = 120 giri/s.",
+        "ω = 120 · 2π = <b>754 rad/s</b>.",
+        "Punto a r = 4,0 cm: v = 754 · 0,040 = 30 m/s."
+      ],
+      "prova": {
+        "domanda": "Una ruota gira a 120 giri/min. La sua velocità angolare è…",
+        "opzioni": [
+          "754 rad/s",
+          "2,0 rad/s",
+          "12,6 rad/s",
+          "120 rad/s"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "120 · 2π / 60 = 12,6 rad/s. Il valore 754 si ottiene dimenticando di dividere per 60."
+      },
+      "perche": "Il radiante è il rapporto tra arco e raggio, quindi non ha dimensioni: s = θ·r funziona solo se θ è in radianti. Per passare dai giri al minuto ai rad/s si moltiplica per 2π e si divide per 60."
+    },
+    {
+      "testo": "Se α è costante il moto è <b>circolare uniformemente accelerato</b>, gemello del moto rettilineo: <b>ω = ω₀ + αt</b>, <b>θ = ω₀t + ½αt²</b>, <b>ω² = ω₀² + 2αθ</b>. Premi Avvia nella simulazione: con ω₀ = 0 e α = 1,5 rad/s² il disco accelera e il grafico di ω(t) è una retta di pendenza α.",
+      "spiegazioni_alternative": [
+        "Con ω₀ = 0: θ = ½αt². Con α = 0 si ritorna al moto circolare uniforme θ = ωt."
+      ],
+      "esempio_svolto": [
+        "Ventilatore da soffitto",
+        "Parte da fermo con α = 1,5 rad/s². Dopo t = 6,0 s:",
+        "ω = 1,5 · 6,0 = <b>9,0 rad/s</b> (86 giri/min).",
+        "θ = ½ · 1,5 · 36 = <b>27 rad</b> = 4,3 giri."
+      ],
+      "prova": {
+        "domanda": "Un disco parte da fermo con α = 2,0 rad/s². Dopo 3,0 s ha percorso…",
+        "opzioni": [
+          "9,0 rad",
+          "6,0 rad",
+          "18 rad",
+          "4,5 rad"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "θ = ½ · 2,0 · 3,0² = 9,0 rad. Il valore 18 dimentica il fattore ½."
+      },
+      "perche": "Le formule sono quelle del moto rettilineo con x → θ, v → ω, a → α. L'area sotto il grafico di ω(t) è l'angolo percorso.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un punto del disco ha <b>due</b> accelerazioni. Quella <b>tangenziale</b> <b>a_t = α·r</b> cambia il modulo della velocità. Quella <b>centripeta</b> <b>a_c = ω²·r</b> cambia la direzione ed è diretta verso l'asse. Sono perpendicolari: <b>a = √(a_t² + a_c²)</b>. Con ω che cresce, a_c cresce come ω² mentre a_t resta costante.",
+      "approfondimento": "L'angolo φ tra l'accelerazione totale e il raggio soddisfa tan φ = a_t/a_c = α/ω². A velocità angolari alte φ è piccolo: l'accelerazione è quasi tutta centripeta.",
+      "esempio_svolto": [
+        "ω = 2,0 rad/s, α = 3,0 rad/s², r = 0,40 m",
+        "a_t = 3,0 · 0,40 = <b>1,2 m/s²</b>.",
+        "a_c = 2,0² · 0,40 = <b>1,6 m/s²</b>.",
+        "a = √(1,2² + 1,6²) = <b>2,0 m/s²</b>, a 37° dal raggio."
+      ],
+      "prova": {
+        "domanda": "Nel moto circolare uniforme di un punto, l'accelerazione tangenziale vale…",
+        "opzioni": [
+          "α·r",
+          "ω²·r",
+          "v²/r",
+          "zero"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "ω è costante, quindi α = 0 e a_t = α·r = 0. Resta solo a_c = ω²r."
+      },
+      "perche": "Nel moto circolare uniforme c'è solo a_c. Appena α ≠ 0 compare anche a_t, e il vettore totale si inclina in avanti rispetto al raggio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Pulegge e ingranaggi</b>. Se una cinghia collega due pulegge, i punti sui bordi hanno la stessa velocità lineare: <b>ω₁·r₁ = ω₂·r₂</b>. La puleggia più grande gira più lentamente. Per due ingranaggi vale <b>ω₁/ω₂ = N₂/N₁</b> (N = numero di denti). Due ruote sullo stesso asse hanno la stessa ω.",
+      "spiegazioni_alternative": [
+        "Ruota piccola veloce, ruota grande lenta: ω è inversamente proporzionale al raggio."
+      ],
+      "esempio_svolto": [
+        "Cinghia: r₁ = 5,0 cm a 1200 giri/min, r₂ = 15 cm",
+        "ω₂ = 1200 · 5,0/15 = <b>400 giri/min</b>.",
+        "Velocità della cinghia: ω₁r₁ = 125,7 · 0,050 = <b>6,3 m/s</b>.",
+        "Bicicletta: corona 48 denti, pignone 16 denti, 60 giri/min di pedalata. La ruota posteriore fa 60 · 48/16 = <b>180 giri/min</b>; con r = 0,33 m, v = 3 · 2π · 0,33 = 6,2 m/s = 22 km/h."
+      ],
+      "prova": {
+        "domanda": "Una puleggia di raggio 4 cm gira a 900 giri/min e muove con una cinghia una puleggia di raggio 12 cm. La seconda gira a…",
+        "opzioni": [
+          "2700 giri/min",
+          "300 giri/min",
+          "900 giri/min",
+          "100 giri/min"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ω₂ = ω₁ r₁/r₂ = 900 · 4/12 = 300 giri/min."
+      },
+      "perche": "Cinghia che non slitta vuol dire stesso spazio percorso dai due bordi nello stesso tempo, quindi stessa v. Il rapporto tra i raggi è il rapporto di trasmissione."
+    },
+    {
+      "testo": "<b>Tabella delle analogie</b>. Posizione x ↔ angolo θ · velocità v ↔ ω · accelerazione a ↔ α.<br>v = v₀ + at ↔ ω = ω₀ + αt<br>x = x₀ + v₀t + ½at² ↔ θ = θ₀ + ω₀t + ½αt²<br>v² = v₀² + 2aΔx ↔ ω² = ω₀² + 2αΔθ<br>Il legame con un punto a distanza r: s = rθ, v = rω, a_t = rα. Massa e forza avranno gemelle rotazionali (momento d'inerzia e momento) nelle prossime lezioni.",
+      "spiegazioni_alternative": [
+        "Controlla sempre le unità: α in rad/s², ω in rad/s."
+      ],
+      "esempio_svolto": [
+        "Un volano passa da 10 a 30 rad/s con α = 4,0 rad/s²",
+        "ω² = ω₀² + 2αθ: 900 = 100 + 8θ.",
+        "θ = <b>100 rad</b> (16 giri circa)."
+      ],
+      "prova": {
+        "domanda": "La formula rotazionale gemella di v² = v₀² + 2aΔx è…",
+        "opzioni": [
+          "ω = ω₀ + 2αθ",
+          "ω² = ω₀² + 2αΔθ",
+          "ω² = ω₀² + αΔθ",
+          "θ = ω² + 2α"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Si sostituisce a → α, v → ω, Δx → Δθ."
+      },
+      "perche": "Ogni problema di rotazione si può risolvere con gli stessi passaggi del moto rettilineo: scrivi i dati con θ, ω, α e usa la formula gemella."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un disco rigido gira a 7200 giri/min. Quanto vale ω in rad/s?",
+      "risposta_numerica": 754,
+      "tolleranza": 1,
+      "suggerimento": "ω = giri/min · 2π/60.",
+      "spiegazione": "7200 · 2π/60 = 754 rad/s."
+    },
+    {
+      "domanda": "Un ventilatore parte da fermo con α = 1,5 rad/s². Dopo 6,0 s ha percorso quanti radianti?",
+      "risposta_numerica": 27,
+      "tolleranza": 0.1,
+      "suggerimento": "θ = ½αt².",
+      "spiegazione": "½ · 1,5 · 36 = 27 rad."
+    },
+    {
+      "domanda": "Due punti di un disco che ruota distano 10 cm e 30 cm dall'asse. Quale affermazione è vera?",
+      "opzioni": [
+        "stessa v, la ω del secondo è tripla",
+        "stessa ω e stessa v",
+        "stessa ω, la velocità del secondo è tripla",
+        "stessa v, la ω del secondo è un terzo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "stessa ω, la velocità del secondo è tripla",
+      "spiegazione": "Il disco è rigido: ω è comune. v = ωr è proporzionale a r."
+    },
+    {
+      "domanda": "ω = 2,0 rad/s, α = 3,0 rad/s², r = 0,40 m. Quanto vale il modulo dell'accelerazione totale (m/s²)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.02,
+      "suggerimento": "Componi a_t = αr e a_c = ω²r.",
+      "spiegazione": "a_t = 1,2; a_c = 1,6; a = √(1,44+2,56) = 2,0."
+    },
+    {
+      "domanda": "Puleggia motore r = 5,0 cm a 1200 giri/min, puleggia condotta r = 15 cm. Quanti giri/min fa la condotta?",
+      "risposta_numerica": 400,
+      "tolleranza": 1,
+      "suggerimento": "ω₁r₁ = ω₂r₂.",
+      "spiegazione": "1200 · 5/15 = 400."
+    },
+    {
+      "domanda": "Uno studente scrive: «il punto sul bordo ha a_c = α·r perché il disco accelera». Qual è l'errore?",
+      "opzioni": [
+        "a_c = ω²r, mentre α·r è a_t",
+        "a_c = v·r, quindi dipende da r",
+        "a_c è nulla se α è diversa da 0",
+        "α·r vale solo se θ è in gradi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a_c = ω²r, mentre α·r è a_t",
+      "spiegazione": "α·r dà a_t. L'accelerazione centripeta dipende da ω², non da α."
+    },
+    {
+      "domanda": "Un volano passa da 10 a 30 rad/s con α = 4,0 rad/s². Quanti radianti percorre?",
+      "risposta_numerica": 100,
+      "tolleranza": 0.5,
+      "suggerimento": "ω² = ω₀² + 2αθ.",
+      "spiegazione": "(900 − 100)/8 = 100 rad."
+    },
+    {
+      "domanda": "Una ruota di bicicletta (r = 0,33 m) gira a 3,0 giri/s. Qual è la velocità della bici in km/h?",
+      "risposta_numerica": 22.4,
+      "tolleranza": 0.2,
+      "suggerimento": "v = ωr con ω in rad/s, poi moltiplica per 3,6.",
+      "spiegazione": "ω = 18,85 rad/s; v = 6,22 m/s = 22,4 km/h."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4f1-f01-a",
+      "type": "completa",
+      "lez": "Z4f01",
+      "liv": "base",
+      "titolo": "Tabella delle analogie",
+      "q": "Completa le analogie tra traslazione e rotazione.",
+      "righe": [
+        "Allo spostamento x corrisponde {{s:*l’angolo θ|la velocità angolare ω|il momento d’inerzia I}}.",
+        "All’accelerazione a corrisponde {{s:l’angolo θ|la velocità angolare ω|*l’accelerazione angolare α}}.",
+        "Un giro completo vale {{n:6,28~0,01}} rad.",
+        "600 giri/min corrispondono a {{n:62,8~0,1}} rad/s.",
+        "Se ω passa da 0 a 12 rad/s in 4,0 s, α = {{n:3~0,01}} rad/s².",
+        "Per un punto a distanza r dall’asse la velocità è v = {{e:w*r}} ## scrivi w per ω",
+        "Con α costante: ω = ω₀ + {{s:*α·t|α·t²|α/t}}."
+      ],
+      "hint": [
+        "Ogni grandezza lineare ha una gemella angolare.",
+        "Un giro = 2π rad; 600 giri/min = 10 giri/s."
+      ],
+      "min": 4
+    },
+    {
+      "id": "esz4f1-f01-b",
+      "type": "aperta",
+      "lez": "Z4f01",
+      "liv": "medio",
+      "titolo": "Due punti dello stesso disco",
+      "q": "Due punti A e B stanno su un disco che ruota: A dista 5 cm dall’asse, B dista 15 cm. Confronta le loro velocità angolari e le loro velocità lineari e spiega perché.",
+      "parole": [
+        30,
+        100
+      ],
+      "traccia": [
+        "Il disco è rigido: che cosa hanno in comune i suoi punti?",
+        "Quale formula lega v a ω?"
+      ],
+      "modello": "Il disco è un corpo rigido, quindi A e B percorrono lo stesso angolo nello stesso tempo: hanno la stessa velocità angolare ω. La velocità lineare è v = ω·r, proporzionale alla distanza dall’asse. B è tre volte più lontano di A, quindi la sua velocità lineare è tre volte maggiore, anche se la velocità angolare è uguale.",
+      "concetti": [
+        {
+          "k": "rig",
+          "nome": "Corpo rigido",
+          "sin": [
+            "rigido",
+            "rigida"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "om",
+          "nome": "Stessa velocità angolare",
+          "sin": [
+            "stessa velocità angolare",
+            "uguale velocità angolare",
+            "stessa ω",
+            "velocità angolare uguale",
+            "stesso angolo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "vr",
+          "nome": "v = ω·r",
+          "sin": [
+            "v = ω·r",
+            "ω·r",
+            "ωr",
+            "proporzionale",
+            "ω per r"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "tre",
+          "nome": "B tre volte più veloce",
+          "sin": [
+            "tre volte",
+            "triplo",
+            "3 volte"
+          ],
+          "peso": 2
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f01-o",
+      "type": "ordina",
+      "lez": "Z4f01",
+      "liv": "medio",
+      "titolo": "Ricavare θ = ω₀t + ½αt²",
+      "q": "Ordina i passaggi per ricavare l’angolo percorso con α costante.",
+      "items": [
+        "La velocità angolare media è ω_media = (ω₀ + ω)/2",
+        "Con α costante ω = ω₀ + αt",
+        "Allora ω_media = ω₀ + ½αt",
+        "L’angolo percorso è θ = ω_media · t",
+        "Quindi θ = ω₀t + ½αt²"
+      ],
+      "nota": "La velocità media di un moto con α costante è la media aritmetica degli estremi."
+    },
+    {
+      "id": "esz4f1-f01-c",
+      "type": "problema",
+      "lez": "Z4f01",
+      "liv": "verifica",
+      "titolo": "Ventilatore da soffitto",
+      "q": "Un ventilatore parte da fermo e raggiunge 90 giri/min in 6,0 s con accelerazione angolare costante. Le estremità delle pale distano 0,60 m dall’asse.",
+      "dati": [
+        "ω finale = 90 giri/min",
+        "t = 6,0 s",
+        "r = 0,60 m"
+      ],
+      "min": 10,
+      "parti": [
+        {
+          "q": "Esprimi la velocità angolare finale in rad/s.",
+          "sol": {
+            "v": 9.425,
+            "u": "rad/s",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "1 giro = 2π rad e 1 min = 60 s."
+          ],
+          "errs": [
+            {
+              "v": 90,
+              "msg": "Hai lasciato i giri al minuto: converti in rad/s."
+            },
+            {
+              "v": 565.5,
+              "msg": "Hai moltiplicato per 2π ma non diviso per 60."
+            }
+          ],
+          "svolto": [
+            "ω = 90 · 2π / 60 = 9,42 rad/s."
+          ]
+        },
+        {
+          "q": "Calcola l’accelerazione angolare.",
+          "sol": {
+            "v": 1.571,
+            "u": "rad/s^2",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "α = Δω/Δt con ω₀ = 0."
+          ],
+          "svolto": [
+            "α = 9,42/6,0 = 1,57 rad/s²."
+          ]
+        },
+        {
+          "q": "Quanti giri compie nei 6,0 s? (numero)",
+          "sol": {
+            "v": 4.5,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "θ = ½αt²; poi dividi per 2π."
+          ],
+          "errs": [
+            {
+              "v": 28.3,
+              "msg": "Questo è l’angolo in radianti: dividi per 2π per avere i giri."
+            }
+          ],
+          "svolto": [
+            "θ = ½ · 1,57 · 36 = 28,3 rad = 4,5 giri."
+          ]
+        },
+        {
+          "q": "Calcola l’accelerazione tangenziale di un punto all’estremità di una pala.",
+          "sol": {
+            "v": 0.942,
+            "u": "m/s^2",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "a_t = α·r."
+          ],
+          "svolto": [
+            "a_t = 1,57 · 0,60 = 0,94 m/s²."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi ω in funzione del tempo (a per α, t per il tempo; il ventilatore parte da fermo).",
+          "sol": {
+            "f": "a*t"
+          },
+          "hint": [
+            "ω = ω₀ + αt con ω₀ = 0."
+          ],
+          "svolto": [
+            "ω = α·t."
+          ]
+        },
+        {
+          "q": "Calcola l’accelerazione centripeta all’estremità della pala a t = 6,0 s.",
+          "sol": {
+            "v": 53.3,
+            "u": "m/s^2",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "a_c = ω²·r."
+          ],
+          "errs": [
+            {
+              "v": 5.65,
+              "msg": "Questa è la velocità v = ωr, non l’accelerazione: serve ω²·r."
+            }
+          ],
+          "svolto": [
+            "a_c = 9,42² · 0,60 = 53,3 m/s²."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-m-rot-1",
+      "type": "problema",
+      "lez": "Z4f01",
+      "liv": "verifica",
+      "titolo": "Motore, cinghia e volano",
+      "q": "Un motore gira a 1200 giri/min. Una puleggia di raggio 5,0 cm, solidale al motore, muove con una cinghia che non slitta una puleggia di raggio 15 cm collegata a un volano. Poi il volano frena con accelerazione angolare costante e si ferma in 8,0 s.",
+      "dati": [
+        "r₁ = 5,0 cm",
+        "r₂ = 15 cm",
+        "n₁ = 1200 giri/min",
+        "t di frenata = 8,0 s"
+      ],
+      "min": 14,
+      "parti": [
+        {
+          "q": "Calcola ω₁ in rad/s.",
+          "sol": {
+            "v": 125.66,
+            "u": "rad/s",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "ω = n · 2π / 60."
+          ],
+          "errs": [
+            {
+              "v": 1200,
+              "msg": "Hai lasciato i giri al minuto: converti in rad/s."
+            }
+          ],
+          "svolto": [
+            "ω₁ = 1200 · 2π/60 = 126 rad/s."
+          ]
+        },
+        {
+          "q": "Calcola la velocità della cinghia.",
+          "sol": {
+            "v": 6.283,
+            "u": "m/s",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "v = ω₁·r₁, con r₁ in metri."
+          ],
+          "errs": [
+            {
+              "v": 628.3,
+              "msg": "Non hai convertito 5,0 cm in metri."
+            }
+          ],
+          "svolto": [
+            "v = 125,7 · 0,050 = 6,28 m/s."
+          ]
+        },
+        {
+          "q": "Calcola ω₂ della seconda puleggia in rad/s.",
+          "sol": {
+            "v": 41.89,
+            "u": "rad/s",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Stessa velocità della cinghia: ω₁r₁ = ω₂r₂."
+          ],
+          "svolto": [
+            "ω₂ = 125,7 · 5,0/15 = 41,9 rad/s."
+          ]
+        },
+        {
+          "q": "Quanti giri al minuto fa il volano?",
+          "sol": {
+            "v": 400,
+            "u": "rpm",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Il rapporto dei raggi è 1/3."
+          ],
+          "svolto": [
+            "1200 · 5,0/15 = 400 giri/min."
+          ]
+        },
+        {
+          "q": "Calcola l’accelerazione angolare del volano in frenata (con segno).",
+          "sol": {
+            "v": -5.236,
+            "u": "rad/s^2",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "α = (0 − ω₂)/t: è negativa perché ω diminuisce."
+          ],
+          "errs": [
+            {
+              "v": 5.236,
+              "msg": "Il segno è sbagliato: in frenata ω diminuisce e α è negativa."
+            }
+          ],
+          "svolto": [
+            "α = −41,9/8,0 = −5,24 rad/s²."
+          ]
+        },
+        {
+          "q": "Quanti giri compie il volano prima di fermarsi? (numero)",
+          "sol": {
+            "v": 26.67,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "θ = ω_media·t = (ω₂/2)·t; poi dividi per 2π."
+          ],
+          "errs": [
+            {
+              "v": 167.6,
+              "msg": "Questo è l’angolo in radianti: dividi per 2π."
+            }
+          ],
+          "svolto": [
+            "θ = 41,9 · 8,0/2 = 167,6 rad = 26,7 giri."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi ω₂ in funzione di ω₁ (w), r₁ (r) e r₂ (s).",
+          "sol": {
+            "f": "w*r/s"
+          },
+          "hint": [
+            "ω₁r₁ = ω₂r₂."
+          ],
+          "svolto": [
+            "ω₂ = ω₁·r₁/r₂."
+          ]
+        }
+      ]
+    }
+  ]
+}

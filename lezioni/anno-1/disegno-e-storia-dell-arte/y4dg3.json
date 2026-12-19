@@ -1,0 +1,172 @@
+{
+  "id": "y4dg3",
+  "titolo": "Teoria delle ombre",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Le meridiane misurano l'ora con un'ombra. Un architetto disegna le ombre di un edificio per sapere se in inverno farà buio sul giardino vicino. Prima di disegnarle bisogna sapere da dove arriva la luce e come si muovono i raggi.",
+    "goals": [
+      "Distinguere ombra propria e ombra portata e le due sorgenti di luce",
+      "Calcolare la lunghezza di un'ombra dall'altezza del Sole",
+      "Usare il raggio convenzionale delle proiezioni ortogonali",
+      "Calcolare l'ombra di una lampada con la similitudine dei triangoli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>ombra propria</b> è la parte della superficie di un oggetto che non è raggiunta dalla luce (il lato del cubo opposto alla sorgente). L'<b>ombra portata</b> è la figura scura che l'oggetto proietta su un'altra superficie (il pavimento, una parete, un altro oggetto). Il <b>contorno d'ombra propria</b> separa la parte illuminata da quella in ombra. Servono due elementi: la <b>sorgente</b> e il <b>raggio luminoso</b>. Il <b>Sole</b> è così lontano che i suoi raggi si considerano <b>paralleli</b> (proiezione parallela): l'ombra di un segmento parallelo al piano su cui cade è un segmento <b>parallelo e uguale</b>. Una <b>lampada</b> vicina (sorgente puntiforme) emette raggi che <b>divergono</b> da un punto (proiezione centrale, come la prospettiva): l'ombra è più grande dell'oggetto, e cresce quando ci si avvicina alla lampada. Per trovare l'ombra portata di un punto P si traccia il raggio che passa per P e si cerca dove incontra la superficie. Per una figura basta farlo per i vertici e unire i punti: l'ombra di un segmento è il segmento che unisce le ombre dei suoi estremi. Caso limite: un punto che sta già sul piano di ombra coincide con la propria ombra. Nella realtà il Sole non è un punto e ai bordi si forma la <b>penombra</b>: il disegno la trascura.",
+      "spiegazioni_alternative": [
+        "Sole: raggi paralleli. Lampada: raggi che divergono da un punto.",
+        "Ombra di un segmento = segmento fra le ombre degli estremi."
+      ],
+      "esempio_svolto": [
+        "Ombra propria o portata?",
+        "Il lato di una scatola rivolto lontano dal Sole è in ombra propria. La macchia scura sul pavimento davanti alla scatola è ombra portata."
+      ],
+      "prova": {
+        "domanda": "La macchia scura che una scatola proietta sul pavimento è",
+        "opzioni": [
+          "ombra propria",
+          "penombra propria",
+          "contorno d'ombra",
+          "ombra portata"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È proiettata su un'altra superficie; l'ombra propria resta sull'oggetto stesso."
+      },
+      "perche": "La geometria delle ombre è la stessa delle proiezioni: i raggi del Sole sono i raggi proiettanti di una proiezione parallela, quelli della lampada di una proiezione centrale."
+    },
+    {
+      "testo": "<b>Il Sole e l'altezza dell'ombra.</b> L'<b>altezza del Sole</b> ε è l'angolo fra i raggi e l'orizzonte. Un'asta verticale alta H su un piano orizzontale produce un'ombra lunga <b>l = H / tan ε</b>. Se ε = 45° l'ombra è uguale all'altezza; se ε è piccolo (alba, tramonto, inverno) l'ombra è molto lunga; con il Sole allo zenit (ε = 90°) l'ombra è nulla. Collega questa formula alla lezione sull'altezza del Sole a mezzogiorno: ε = 90° − |φ − δ|, con φ latitudine e δ declinazione solare (+23,4° al solstizio d'estate, −23,4° a quello d'inverno). A Cagliari (φ ≈ 39,2° N) a mezzogiorno del solstizio d'estate ε ≈ 74,2° e l'ombra di un edificio di 10 m è 10 / tan 74,2° ≈ 2,8 m; al solstizio d'inverno ε ≈ 27,4° e l'ombra è 10 / tan 27,4° ≈ 19,3 m, quasi sette volte più lunga. Per questo si progetta la distanza fra edifici guardando l'ombra invernale, non quella estiva. L'ombra si può usare anche al contrario: se misuri l'ombra l e l'angolo ε, l'altezza è H = l · tan ε. È il metodo con cui si misura l'altezza di un albero. Nella meridiana l'<b>ombra più corta</b> del giorno indica il mezzogiorno solare e punta verso nord (alle nostre latitudini).",
+      "spiegazioni_alternative": [
+        "l = H / tan ε. Inverso: H = l · tan ε.",
+        "ε piccolo = ombra lunga. Inverno = ombra lunga."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Palo alto 2 m, Sole a 30°: l = 2 / tan 30° = 2 / 0,5774 = 3,46 m. Con ε = 45° sarebbe 2 m; con ε = 60°, 1,15 m."
+      ],
+      "prova": {
+        "domanda": "A parità di altezza dell'edificio, l'ombra è più lunga",
+        "opzioni": [
+          "in estate, perché fa più caldo",
+          "in inverno, quando il Sole è più basso",
+          "a mezzogiorno di ogni stagione",
+          "quando il Sole è allo zenit"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La lunghezza è H / tan ε: ε più piccolo, ombra più lunga."
+      },
+      "perche": "Dalla lunghezza dell'ombra e da un angolo si ricava l'altezza, senza salire. Gli antichi misuravano così le piramidi: la geometria permette di misurare ciò che non si può raggiungere.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il raggio convenzionale.</b> Nei disegni in proiezioni ortogonali non si disegna l'ombra di un Sole reale: si usa un <b>raggio convenzionale</b> che ha la direzione della <b>diagonale di un cubo</b> (dall'angolo superiore anteriore-sinistro al posteriore-destro inferiore). Le sue proiezioni su pianta e prospetto formano angoli di <b>45°</b> con la linea di terra, e il raggio è inclinato di circa <b>35°16′</b> sul piano orizzontale (tan ε = 1/√2). Conseguenza: lo spigolo verticale alto h dà sul piano orizzontale un'ombra che in <b>pianta</b> è un segmento a 45° di lunghezza <b>h√2</b> (si sposta di h in ciascuna direzione), e nel <b>prospetto</b> appare lunga h. Questo coincide con la formula del Sole: l = h / tan 35°16′ = h√2. Regola pratica: l'ombra di un parallelepipedo si trova trasportando i vertici della faccia superiore di h nelle due direzioni e unendo i punti con le linee della sagoma. <b>Sorgente puntiforme.</b> Una lampada a altezza H su un palo alto h, a distanza orizzontale d, proietta un'ombra di lunghezza s oltre il palo. I triangoli (lampada–piede della lampada–punta dell'ombra) e (palo–punta del palo–punta dell'ombra) sono simili: <b>s / (s + d) = h / H</b>, da cui <b>s = h·d / (H − h)</b>. Con H = 6 m, h = 2 m e d = 3 m: s = 2·3 / 4 = 1,5 m. Se h ≥ H il palo supera la lampada e l'ombra non si forma sul pavimento.",
+      "spiegazioni_alternative": [
+        "Convenzione: raggio a 45° in pianta e prospetto, h√2 in pianta per un'altezza h.",
+        "Lampada: s = h·d / (H − h)."
+      ],
+      "esempio_svolto": [
+        "Ombra di una lampada",
+        "Lampione H = 6 m, palo h = 2 m, distanza d = 3 m. s = (2 · 3) / (6 − 2) = 1,5 m. Dal piede del lampione la punta dell'ombra è a 3 + 1,5 = 4,5 m."
+      ],
+      "prova": {
+        "domanda": "Con il raggio convenzionale, un'altezza verticale di 4 cm produce in pianta un'ombra inclinata di",
+        "opzioni": [
+          "30°, lunga 4 cm",
+          "45°, lunga 4√2 cm",
+          "60°, lunga 8 cm",
+          "90°, lunga 4 cm"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Lo spostamento è 4 cm in ciascuna delle due direzioni: la lunghezza è 4√2 ≈ 5,66 cm."
+      },
+      "perche": "La somiglianza dei triangoli permette di calcolare l'ombra senza disegnarla. La stessa idea sarà usata nella prospettiva: il punto di fuga è il punto di proiezione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un palo verticale alto 2 m, con il Sole a 30° sull'orizzonte, proietta un'ombra lunga quanti metri?",
+      "risposta_numerica": 3.46,
+      "tolleranza": 0.02,
+      "suggerimento": "l = H / tan ε.",
+      "spiegazione": "2 / tan 30° = 2 / 0,5774 ≈ 3,46 m."
+    },
+    {
+      "domanda": "L'ombra di un albero sul terreno orizzontale è lunga 12 m quando il Sole è alto 40°. Quanto è alto l'albero, in metri?",
+      "risposta_numerica": 10.07,
+      "tolleranza": 0.05,
+      "suggerimento": "H = l · tan ε.",
+      "spiegazione": "12 · tan 40° = 12 · 0,8391 ≈ 10,07 m."
+    },
+    {
+      "domanda": "A Cagliari (latitudine 39,2° N) al solstizio d'inverno la declinazione solare è −23,4°. Con ε = 90° − |φ − δ|, quanto è lunga a mezzogiorno l'ombra di un edificio alto 10 m, in metri?",
+      "risposta_numerica": 19.3,
+      "tolleranza": 0.3,
+      "suggerimento": "Prima ε, poi l = H / tan ε.",
+      "spiegazione": "ε = 90° − (39,2 + 23,4) = 27,4°; l = 10 / tan 27,4° ≈ 19,3 m."
+    },
+    {
+      "domanda": "Un lampione è alto 6 m; un palo di 2 m è a 3 m dalla base del lampione. Quanto è lunga l'ombra del palo oltre il palo, in metri?",
+      "risposta_numerica": 1.5,
+      "tolleranza": 0.02,
+      "suggerimento": "s = h·d / (H − h).",
+      "spiegazione": "s = (2 · 3) / (6 − 2) = 1,5 m."
+    },
+    {
+      "domanda": "Con il raggio convenzionale, lo spigolo verticale di un prisma alto 4 cm proietta sul piano orizzontale un'ombra in pianta lunga quanti cm?",
+      "risposta_numerica": 5.66,
+      "tolleranza": 0.02,
+      "suggerimento": "Lo spostamento è h in ciascuna delle due direzioni.",
+      "spiegazione": "Lunghezza = 4√2 ≈ 5,66 cm."
+    },
+    {
+      "domanda": "Con il Sole molto lontano si può considerare che i raggi siano",
+      "opzioni": [
+        "convergenti verso il Sole",
+        "perpendicolari a ogni superficie",
+        "tutti orizzontali",
+        "paralleli fra loro"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "paralleli fra loro",
+      "spiegazione": "La distanza è enorme rispetto agli oggetti: i raggi arrivano con la stessa inclinazione ovunque."
+    },
+    {
+      "domanda": "Se avvicini un oggetto a una lampada puntiforme, la sua ombra sulla parete",
+      "opzioni": [
+        "diventa più grande",
+        "diventa più piccola",
+        "non cambia",
+        "scompare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diventa più grande",
+      "spiegazione": "I raggi divergono: più l'oggetto è vicino alla sorgente, più l'ombra si ingrandisce."
+    },
+    {
+      "domanda": "L'ombra di un segmento parallelo al piano su cui cade, con luce solare, è",
+      "opzioni": [
+        "un segmento più corto",
+        "un punto",
+        "un segmento parallelo e uguale",
+        "un segmento perpendicolare"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un segmento parallelo e uguale",
+      "spiegazione": "Nella proiezione parallela un segmento parallelo al piano di proiezione si conserva in vera grandezza."
+    },
+    {
+      "domanda": "L'ombra più corta del giorno, in una meridiana, indica",
+      "opzioni": [
+        "l'alba",
+        "le ore 18",
+        "il solstizio d'inverno",
+        "il mezzogiorno solare"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il mezzogiorno solare",
+      "spiegazione": "A mezzogiorno il Sole è più alto e l'ombra è minima."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ch11",
+  "titolo": "Grandezze e unità di misura",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "La chimica è una scienza quantitativa: ogni misura ha un numero e un'unità. Senza unità, \"20\" non vuol dire niente.",
+    "goals": [
+      "Distinguere grandezze fondamentali e derivate",
+      "Usare le unità del Sistema Internazionale",
+      "Convertire con i prefissi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>grandezza</b> è una proprietà che si può misurare. Nel <b>Sistema Internazionale (SI)</b> le grandezze fondamentali per la chimica sono: lunghezza (<b>metro, m</b>), massa (<b>chilogrammo, kg</b>), tempo (<b>secondo, s</b>), temperatura (<b>kelvin, K</b>), quantità di sostanza (<b>mole, mol</b>). Le <b>derivate</b> si ottengono combinando le fondamentali: volume (m³), densità (kg/m³), velocità (m/s).",
+      "spiegazioni_alternative": [
+        "Fondamentali = i \"mattoni\". Derivate = costruzioni fatte con i mattoni: il volume è una lunghezza per se stessa tre volte.",
+        "In laboratorio si usano spesso il grammo (g), il litro (L) e il millilitro (mL): sono multipli o sottomultipli comodi delle unità SI."
+      ],
+      "esempio_svolto": [
+        "Il volume come grandezza derivata",
+        "Un cubo ha lato 2 cm.",
+        "Volume = 2 cm × 2 cm × 2 cm = <b>8 cm³</b>",
+        "1 cm³ = 1 mL, quindi sono <b>8 mL</b>."
+      ],
+      "prova": {
+        "domanda": "La densità è una grandezza…",
+        "opzioni": [
+          "derivata",
+          "fondamentale",
+          "non misurabile",
+          "solo qualitativa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si ottiene da massa e volume."
+      },
+      "perche": "Un'unità comune permette a chi lavora in laboratori diversi di confrontare i risultati."
+    },
+    {
+      "testo": "I <b>prefissi</b> indicano multipli e sottomultipli: <b>kilo (k) = 10³</b>, <b>etto (h) = 10²</b>, <b>deci (d) = 10⁻¹</b>, <b>centi (c) = 10⁻²</b>, <b>milli (m) = 10⁻³</b>, <b>micro (µ) = 10⁻⁶</b>, <b>nano (n) = 10⁻⁹</b>. Per convertire si moltiplica o divide per la potenza di 10 corrispondente: 1 kg = 1000 g; 1 L = 1000 mL; 1 m = 100 cm.",
+      "spiegazioni_alternative": [
+        "Da unità grande a unità piccola il numero cresce (serve più \"piccoli\" per riempire). 2 kg → 2000 g. Da piccola a grande il numero cala: 500 mL → 0,5 L."
+      ],
+      "esempio_svolto": [
+        "Converti 350 mg in g",
+        "1 mg = 10⁻³ g",
+        "350 × 10⁻³ g = <b>0,35 g</b>"
+      ],
+      "prova": {
+        "domanda": "Quanti millilitri sono 0,5 L?",
+        "opzioni": [
+          "500",
+          "50",
+          "5",
+          "5000"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,5 × 1000 = 500 mL."
+      },
+      "perche": "Quasi tutti gli errori di conversione vengono da una potenza di 10 sbagliata: conviene scrivere il passaggio."
+    },
+    {
+      "testo": "<b>Notazione scientifica</b>: un numero si scrive come <b>a × 10ⁿ</b> con <b>1 ≤ a &lt; 10</b>. 45 000 = 4,5 × 10⁴; 0,00032 = 3,2 × 10⁻⁴. È comoda per numeri enormi (le particelle in una goccia d'acqua) o minuscoli (la massa di un atomo). L'<b>ordine di grandezza</b> è la potenza di 10 più vicina.",
+      "spiegazioni_alternative": [
+        "Sposta la virgola finché hai una sola cifra prima: ogni posto a sinistra aumenta di 1 l'esponente, ogni posto a destra lo diminuisce di 1."
+      ],
+      "prova": {
+        "domanda": "0,0045 in notazione scientifica è…",
+        "opzioni": [
+          "4,5 × 10⁻³",
+          "4,5 × 10³",
+          "45 × 10⁻⁴",
+          "0,45 × 10⁻²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La virgola si sposta di 3 posti a destra."
+      },
+      "perche": "In chimica si lavora con numeri molto grandi (6,02 × 10²³) e molto piccoli (10⁻¹⁰ m): la notazione scientifica li rende leggibili."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è un'unità di massa nel SI?",
+      "opzioni": [
+        "chilogrammo",
+        "litro, unità di volume",
+        "kelvin, unità di temperatura",
+        "metro, unità di lunghezza"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "chilogrammo",
+      "spiegazione": "Il kg è l'unità fondamentale."
+    },
+    {
+      "domanda": "3,2 kg in grammi:",
+      "opzioni": [
+        "3200 g",
+        "320 g",
+        "32 g",
+        "0,0032 g"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3200 g",
+      "spiegazione": "3,2 × 1000."
+    },
+    {
+      "domanda": "Quanti millilitri sono 0,75 L?",
+      "risposta_numerica": 750,
+      "tolleranza": 0.5,
+      "suggerimento": "1 L = 1000 mL",
+      "spiegazione": "0,75 × 1000 = 750."
+    },
+    {
+      "domanda": "Il prefisso \"micro\" vale…",
+      "opzioni": [
+        "10⁻⁶",
+        "10⁻³",
+        "10⁶",
+        "10⁻⁹"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "10⁻⁶",
+      "spiegazione": "µ = 10⁻⁶."
+    }
+  ]
+}

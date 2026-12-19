@@ -1,0 +1,388 @@
+{
+  "id": "z3l31",
+  "titolo": "Il De bello Gallico",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Gallia est omnis divisa in partes tres»: sette parole latine, una carta geografica intera. Ogni studente di latino comincia da qui. Perché Cesare apre con una descrizione e non con una battaglia?",
+    "goals": [
+      "Descrivere la struttura dei sette libri",
+      "Leggere e analizzare BG I,1",
+      "Descrivere i popoli: Galli, Germani, Britanni",
+      "Spiegare il ruolo degli excursus etnografici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>De bello Gallico</b> ha <b>sette libri</b>, uno per ogni anno di guerra: <b>I (58)</b> gli Elvezi e il re germanico Ariovisto; <b>II (57)</b> i Belgi; <b>III (56)</b> i Veneti e gli Aquitani; <b>IV (55)</b> il passaggio del Reno e il primo sbarco in <b>Britannia</b>; <b>V (54)</b> la seconda spedizione in Britannia e la rivolta degli Eburoni; <b>VI (53)</b> nuova spedizione oltre il Reno e le descrizioni di Galli e Germani; <b>VII (52)</b> la rivolta di <b>Vercingetorige</b> e l'assedio di <b>Alesia</b>. Il libro VIII (51-50) è di Irzio. La struttura segue gli anni: l'opera sembra una serie di rapporti annuali.",
+      "spiegazioni_alternative": [
+        "BG I-VII = 58-52 a.C., un libro per anno.",
+        "I: Elvezi · IV: Reno e Britannia · VII: Alesia."
+      ],
+      "esempio_svolto": [
+        "Collegare libro e anno",
+        "Libro I = 58: Elvezi. Libro IV = 55: Reno e Britannia.",
+        "Libro VII = 52: Vercingetorige e Alesia.",
+        "Il libro VIII (51-50) è di Irzio."
+      ],
+      "prova": {
+        "domanda": "In quale libro compare la rivolta di Vercingetorige?",
+        "opzioni": [
+          "Nel VI, anno 53 a.C.",
+          "Nel VII, anno 52 a.C.",
+          "Nel IV, anno 55 a.C.",
+          "Nel I, anno 58 a.C."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "La grande rivolta gallica e l'assedio di Alesia sono nel libro VII, del 52 a.C."
+      },
+      "perche": "Ogni libro è un anno: per ricordare l'ordine basta pensare a una campagna per estate.",
+      "interattivo": true
+    },
+    {
+      "testo": "Leggi la prima frase con il metodo dei passi: prima il <b>verbo</b>, poi il soggetto, poi i complementi. «<i>Gallia est omnis divisa in partes tres</i>». Il verbo è <b>est divisa</b>: perfetto passivo, terza persona singolare. Il soggetto è <b>Gallia</b>, con l'aggettivo <b>omnis</b> concordato. <b>In partes tres</b> è «in tre parti»: <i>in</i> + accusativo indica il risultato di una divisione. Traduzione: «La Gallia, nel suo insieme, è divisa in tre parti». Cesare dà un numero e un nome a ogni parte nella frase successiva: Belgi, Aquitani e quelli che nella loro lingua si chiamano Celti, nella nostra Galli.",
+      "spiegazioni_alternative": [
+        "Est divisa: perfetto passivo. Soggetto: Gallia. In + accusativo: «in tre parti».",
+        "La frase si legge con il metodo: verbo, soggetto, complementi."
+      ],
+      "esempio_svolto": [
+        "Analizzare est divisa",
+        "Est = presente di sum. Divisa = participio perfetto passivo di divido, f. sg.",
+        "Insieme formano un perfetto passivo: «è stata divisa / è divisa».",
+        "Divisa concorda con Gallia (nominativo femminile singolare)."
+      ],
+      "prova": {
+        "domanda": "In «in partes tres», che caso è «partes»?",
+        "opzioni": [
+          "Ablativo plurale, stato in luogo",
+          "Accusativo plurale, dopo in",
+          "Nominativo plurale, soggetto",
+          "Genitivo singolare di specificazione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "In con l'accusativo indica il risultato di un'azione (divisa in tre parti): partes è accusativo plurale."
+      },
+      "perche": "La prima riga fissa un ordine geografico semplice: tre parti, tre popoli. Cesare offre al lettore una mappa mentale prima di raccontare.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il capitolo I,1 dice: i tre popoli <b>differiscono per lingua, istituzioni, leggi</b> (<i>lingua, institutis, legibus</i>). I <b>Belgi</b> sono nel nord, fra la Marna, la Senna e il Reno; sono i più forti, dice Cesare, perché sono i più lontani dalla civiltà della Provincia romana e dai commercianti che portano vino e lusso. Gli <b>Aquitani</b> vivono nel sud-ovest, fra la Garonna e i Pirenei. I <b>Celti</b> (i Galli veri e propri) occupano il centro. A sud-est c'è la <b>Provincia</b> romana (la Narbonense), già sotto il controllo di Roma. Oltre il Reno vivono i <b>Germani</b>. Sono le parti della prima mappa di Cesare, costruita per un lettore romano.",
+      "spiegazioni_alternative": [
+        "Belgi (nord), Celti (centro), Aquitani (sud-ovest): differiscono per lingua, istituzioni, leggi.",
+        "La Provincia romana è il lato sud-est, già controllato da Roma."
+      ],
+      "esempio_svolto": [
+        "Leggere una distinzione di Cesare",
+        "Belgi: nord, i più forti perché lontani dai commercianti.",
+        "Aquitani: sud-ovest. Celti: centro.",
+        "Il fiume Garonna separa Celti e Aquitani."
+      ],
+      "prova": {
+        "domanda": "Perché secondo Cesare i Belgi sono i più forti?",
+        "opzioni": [
+          "Sono lontani dai commerci e dal lusso della Provincia",
+          "Sono alleati dei Germani fin dalla loro nascita",
+          "Hanno un re più giovane e più ricco degli altri",
+          "Vivono vicino all'Oceano e alle isole del nord"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cesare lega il coraggio al fatto che i Belgi sono lontani dalla civiltà e dal lusso della Provincia."
+      },
+      "perche": "Cesare collega la forza militare di un popolo alla sua distanza dalla civiltà romana: un'idea che torna nel suo racconto e giustifica la conquista."
+    },
+    {
+      "testo": "Cesare inserisce nei libri brevi <b>excursus etnografici</b>. Nel VI libro descrive <b>Galli e Germani</b>: i Galli hanno due classi dominanti, i <b>druidi</b> (sacerdoti, giudici, maestri) e i cavalieri. I druidi insegnano a memoria, <b>non scrivono</b> i loro testi e credono che le anime non muoiano ma passino da un corpo all'altro: per questo i guerrieri non temono la morte (VI,13-14). I Germani sono presentati come cacciatori e guerrieri, senza proprietà privata stabile della terra (VI,21-22). Il quadro serve a Cesare: rende riconoscibile il nemico, giustifica le sue scelte e interessa il pubblico romano. Oggi la ricerca archeologica corregge più di un dettaglio.",
+      "spiegazioni_alternative": [
+        "Libro VI: excursus su Galli e Germani; druidi, anime che passano da un corpo all'altro.",
+        "Visione romana: filtro da usare con prudenza."
+      ],
+      "esempio_svolto": [
+        "Riconoscere un excursus",
+        "Il racconto si ferma e Cesare descrive i druidi.",
+        "Le informazioni non sono azione militare, ma contesto.",
+        "Servono a far capire il nemico al lettore romano."
+      ],
+      "prova": {
+        "domanda": "Perché i druidi non mettono per iscritto il loro sapere?",
+        "opzioni": [
+          "Cesare ha distrutto tutti i loro libri antichi",
+          "La scrittura è riservata soltanto ai Germani",
+          "Insegnano a memoria e non scrivono i testi sacri",
+          "Usano solo l'alfabeto greco, ma è vietato"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Cesare (VI,14) dice che l'insegnamento druidico è orale; per le questioni pubbliche e private i Galli usavano lettere greche."
+      },
+      "perche": "Le descrizioni sono lette da romani che non vedranno mai la Gallia: Cesare racconta il mondo agli stessi che lo hanno mandato lì."
+    },
+    {
+      "testo": "Un esempio di stile narrativo: l'episodio dell'<b>aquilifero</b> (BG IV,25). Sulla spiaggia di Britannia i soldati esitano a scendere dalle navi. L'<b>aquilifero</b>, il portatore dell'aquila della legione, grida: «<i>Desilite, commilitones, nisi vultis aquilam hostibus prodere</i>», cioè «Saltate giù, compagni, se non volete consegnare l'aquila ai nemici». Poi salta per primo, e gli altri lo seguono. Nota la costruzione: imperativo, vocativo, ipotetica. Cesare racconta un gesto individuale con poche parole e senza enfasi: il coraggio di un soldato semplice diventa un esempio per il lettore romano.",
+      "spiegazioni_alternative": [
+        "BG IV,25: l'aquilifero salta in acqua per primo.",
+        "Desilite = imperativo; commilitones = vocativo; nisi vultis = ipotetica."
+      ],
+      "esempio_svolto": [
+        "Analizzare la battuta dell'aquilifero",
+        "Desilite: imperativo plurale. Commilitones: vocativo.",
+        "Nisi vultis: protasi di un periodo ipotetico (reale).",
+        "Prodere aquilam hostibus: «consegnare l'aquila ai nemici»."
+      ],
+      "prova": {
+        "domanda": "In «Desilite, commilitones», che forma è «commilitones»?",
+        "opzioni": [
+          "Genitivo singolare di specificazione",
+          "Vocativo plurale",
+          "Accusativo plurale, oggetto di desilite",
+          "Nominativo plurale, soggetto di desilite"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il vocativo del 3° gruppo in -o, -onis ha la stessa forma del nominativo: qui è un'apostrofe ai compagni."
+      },
+      "perche": "La scena è breve, ma contiene tutta la tecnica di Cesare: azione, discorso diretto, risultato immediato.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti libri di Cesare compongono il De bello Gallico?",
+      "opzioni": [
+        "Dieci",
+        "Cinque",
+        "Otto",
+        "Sette"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Sette",
+      "spiegazione": "Sono sette libri, uno per anno dal 58 al 52. L'ottavo è di Irzio."
+    },
+    {
+      "domanda": "Quale popolo è descritto come più forte nel capitolo I,1?",
+      "opzioni": [
+        "I Celti",
+        "Gli Aquitani",
+        "I Belgi",
+        "I Germani"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I Belgi",
+      "spiegazione": "Cesare dice che i Belgi sono i più forti perché più lontani dalla civiltà della Provincia."
+    },
+    {
+      "domanda": "Che cosa fa Cesare nel libro VII?",
+      "opzioni": [
+        "Descrive la prima spedizione in Britannia",
+        "Racconta la rivolta di Vercingetorige e Alesia",
+        "Descrive il passaggio del Rubicone",
+        "Racconta la vittoria sugli Elvezi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Racconta la rivolta di Vercingetorige e Alesia",
+      "spiegazione": "Il libro VII (52 a.C.) è dedicato alla grande rivolta gallica e ad Alesia."
+    },
+    {
+      "domanda": "In «divisa» di «Gallia est omnis divisa» concorda con…",
+      "opzioni": [
+        "partes, accusativo plurale",
+        "omnis, genitivo singolare",
+        "Gallia, nominativo femminile",
+        "tres, accusativo plurale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Gallia, nominativo femminile",
+      "spiegazione": "Divisa è participio perfetto femminile singolare, quindi concorda con Gallia. Omnis qui è aggettivo, non verbo."
+    },
+    {
+      "domanda": "Quale ruolo ha l'excursus sui druidi (VI,13-14)?",
+      "opzioni": [
+        "Spiega il nemico al lettore romano",
+        "Elenca i soldati morti ad Alesia",
+        "Interrompe il racconto senza scopo",
+        "Descrive una battaglia navale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Spiega il nemico al lettore romano",
+      "spiegazione": "Gli excursus fanno conoscere ai Romani i popoli che affrontano e giustificano le scelte di Cesare."
+    },
+    {
+      "domanda": "Che cosa grida l'aquilifero in BG IV,25 ai soldati?",
+      "opzioni": [
+        "Di tornare verso le navi",
+        "Di fuggire dai Britanni",
+        "Di aspettare gli ordini del legato",
+        "Di saltare giù per non perdere l'aquila"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Di saltare giù per non perdere l'aquila",
+      "spiegazione": "«Desilite... nisi vultis aquilam hostibus prodere»: saltate, se non volete consegnare l'aquila ai nemici."
+    },
+    {
+      "domanda": "In che anno (a.C.) cade Alesia, nel libro VII?",
+      "risposta_numerica": 52,
+      "tolleranza": 0,
+      "suggerimento": "Il libro VII è l'ultimo scritto da Cesare.",
+      "spiegazione": "Alesia è del 52 a.C."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l31-a",
+      "type": "completa",
+      "lez": "z3l31",
+      "liv": "base",
+      "titolo": "Traduci BG I,1",
+      "q": "Completa con la traduzione: «Gallia est omnis divisa in partes tres».",
+      "righe": [
+        "Gallia = {{r:la Gallia}}",
+        "est divisa = {{r:è divisa|è stata divisa}}",
+        "in partes tres = {{r:in tre parti}}"
+      ],
+      "hint": [
+        "Il verbo è un perfetto passivo.",
+        "Partes tres è accusativo plurale: «tre parti»."
+      ]
+    },
+    {
+      "id": "esla3-z3l31-b",
+      "type": "completa",
+      "lez": "z3l31",
+      "liv": "medio",
+      "titolo": "I popoli della Gallia",
+      "q": "Completa.",
+      "righe": [
+        "I Belgi abitano nel {{s:*nord|sud|centro}} della Gallia.",
+        "Gli Aquitani vivono fra la Garonna e i {{t:Pirenei}}.",
+        "I Celti sono i Galli del {{s:nord|*centro|sud-ovest}}.",
+        "Il nome romano del territorio già conquistato è {{t:Provincia}}."
+      ]
+    },
+    {
+      "id": "esla3-z3l31-p",
+      "type": "problema",
+      "lez": "z3l31",
+      "liv": "medio",
+      "titolo": "Analizza BG I,1",
+      "q": "Rispondi alle tre domande.",
+      "dati": [
+        "Gallia est omnis divisa in partes tres."
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Est divisa» è:",
+          "o": [
+            "un presente attivo",
+            "un perfetto passivo",
+            "un congiuntivo perfetto",
+            "un imperfetto passivo"
+          ],
+          "a": 1,
+          "svolto": [
+            "Est + participio perfetto = perfetto passivo."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Omnis» concorda con:",
+          "o": [
+            "divisa",
+            "Gallia",
+            "tres",
+            "partes"
+          ],
+          "a": 1,
+          "svolto": [
+            "Omnis è aggettivo di Gallia."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«In partes tres» è un complemento di:",
+          "o": [
+            "stato in luogo fisso",
+            "moto da luogo lontano",
+            "trasformazione in tre parti",
+            "specificazione di un nome"
+          ],
+          "a": 2,
+          "svolto": [
+            "In + accusativo, con un verbo di divisione, indica il risultato."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l31-q",
+      "type": "problema",
+      "lez": "z3l31",
+      "liv": "verifica",
+      "titolo": "Analizza BG IV,25",
+      "q": "Analizza la frase dell'aquilifero.",
+      "dati": [
+        "Desilite, commilitones, nisi vultis aquilam hostibus prodere."
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Desilite» è:",
+          "o": [
+            "un imperativo, 2ª persona plurale",
+            "un indicativo presente, 2ª plurale",
+            "un participio perfetto",
+            "un infinito presente"
+          ],
+          "a": 0,
+          "svolto": [
+            "Desilite = «saltate giù»: imperativo plurale di desilio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Commilitones» è:",
+          "o": [
+            "un nominativo singolare",
+            "un accusativo plurale",
+            "un vocativo plurale",
+            "un genitivo plurale"
+          ],
+          "a": 2,
+          "svolto": [
+            "Commilitones è un'apostrofe ai compagni."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Nisi vultis» introduce:",
+          "o": [
+            "una protasi ipotetica",
+            "una causale",
+            "una proposizione consecutiva",
+            "una proposizione finale"
+          ],
+          "a": 0,
+          "svolto": [
+            "Nisi + indicativo = protasi di un periodo ipotetico."
+          ]
+        }
+      ],
+      "min": 7
+    },
+    {
+      "id": "esla3-z3l31-o",
+      "type": "ordina",
+      "lez": "z3l31",
+      "liv": "base",
+      "titolo": "I libri del Gallico",
+      "q": "Ordina gli eventi dal libro I al libro VII.",
+      "items": [
+        "58 a.C.: Cesare batte gli Elvezi",
+        "57 a.C.: campagna contro i Belgi",
+        "56 a.C.: guerra navale contro i Veneti",
+        "55 a.C.: Reno e primo sbarco in Britannia",
+        "54 a.C.: seconda spedizione in Britannia",
+        "52 a.C.: Alesia e Vercingetorige"
+      ],
+      "nota": "Un libro per anno, dal 58 al 52."
+    }
+  ]
+}

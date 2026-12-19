@@ -1,0 +1,174 @@
+{
+  "id": "y1l1",
+  "titolo": "Il perfetto indicativo attivo",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Finora i tuoi verbi descrivevano ciò che accade (presente), accadeva (imperfetto) o accadrà (futuro). Per dire che qualcosa è accaduto e concluso serve un tempo con un tema tutto suo: il perfetto.",
+    "goals": [
+      "Riconoscere la funzione del perfetto e le sue sei desinenze",
+      "Distinguere amavit da amat, amabat e amabit",
+      "Tradurre il perfetto con passato prossimo o passato remoto",
+      "Leggere fui come perfetto di sum"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>perfetto</b> indica un'azione <b>conclusa</b>. Non si forma dal tema del presente: ha un <b>tema del perfetto</b> proprio, che si legge nella terza voce dell'enunciato (<b>amo, amas, amavi</b>, amatum, amare: tema <b>amav-</b>). A questo tema si aggiungono sempre le stesse sei desinenze: <b>-i, -isti, -it, -imus, -istis, -erunt</b>. Quindi <b>amavi, amavisti, amavit, amavimus, amavistis, amaverunt</b>. Attenzione: queste desinenze sono <b>diverse</b> da quelle del presente (-o, -s, -t, -mus, -tis, -nt) e valgono per <b>tutte</b> le coniugazioni. Pronuncia: in questo corso usiamo quella <b>classica</b>, quindi <i>amavit</i> si legge <i>amàuit</i>, con la v come una u.",
+      "approfondimento": "Una forma ha due varianti. La terza persona plurale -erunt si trova anche come <b>-ere</b> (amavere), più frequente in poesia; il significato non cambia. Inoltre le forme con v sono spesso <b>contratte</b> (amasti per amavisti, audierunt per audiverunt): se incontri un perfetto «strano», prova a rimettere la v.",
+      "spiegazioni_alternative": [
+        "Perfetto = tema del perfetto (3ª voce dell'enunciato meno -i) + -i, -isti, -it, -imus, -istis, -erunt.",
+        "Le desinenze del perfetto sono uguali per tutte e quattro le coniugazioni: cambia solo il tema."
+      ],
+      "esempio_svolto": [
+        "Costruire amavistis",
+        "Enunciato: amo, amas, amavi, amatum, amare. Terza voce: amavi, tema <b>amav-</b>.",
+        "Persona richiesta: voi, quindi desinenza <b>-istis</b>.",
+        "Risultato: <b>amavistis</b>, «voi avete amato» (o «amaste»)."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un perfetto indicativo attivo?",
+        "opzioni": [
+          "laudavimus, perché ha tema laudav- e desinenza -imus",
+          "laudamus, perché ha il tema del presente e -mus",
+          "laudabimus, perché ha il segno del futuro -bi- e -mus",
+          "laudabamus, perché ha il segno -ba- dell'imperfetto e -mus"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo laudavimus ha tema del perfetto (laudav-) e la desinenza propria -imus. Le altre sono presente, futuro e imperfetto."
+      },
+      "perche": "Perché il perfetto ha desinenze proprie? Per la stessa ragione per cui in italiano «amai» non somiglia ad «amo»: è una forma nata separata. Il vantaggio è pratico: una volta riconosciuta la desinenza (-isti, -imus, -istis, -erunt), sai già il tempo senza guardare il tema.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come si riconosce un perfetto in un testo? Cerca la <b>desinenza</b> e poi guarda cosa c'è prima. <b>-isti, -imus, -istis</b> sono tipiche del perfetto: nessun altro tempo che conosci le usa dopo il tema. Per la 1ª e 3ª persona resta più facile confondersi, perché <b>-i</b> e <b>-it</b> ricordano altre forme. Confronta: <b>amat</b> (presente), <b>amabat</b> (imperfetto), <b>amabit</b> (futuro), <b>amavit</b> (perfetto). Le tre ultime differiscono per ciò che sta <b>tra il tema e la desinenza</b>: -ba- (imperfetto), -bi- (futuro), -v- più tema del perfetto (perfetto). Un caso trappola: la 3ª plurale <b>-erunt</b> non va confusa con il futuro della 3ª coniugazione, che termina in <b>-ent</b>: <i>legerunt</i> (essi lessero) ma <i>legent</i> (essi leggeranno).",
+      "approfondimento": "Un'altra coppia pericolosa è <b>-it</b> contro <b>-et</b>. Nella 2ª coniugazione <i>monet</i> (presente: egli ammonisce) e <i>monuit</i> (perfetto: egli ammonì) differiscono per una sola lettera ma anche per il tema (mon- contro monu-). Controlla sempre l'enunciato prima di decidere.",
+      "spiegazioni_alternative": [
+        "Presente: amat. Imperfetto: amabat. Futuro: amabit. Perfetto: amavit. Il tempo si legge nel pezzo prima della desinenza.",
+        "-isti, -imus, -istis, -erunt = perfetto quasi certo."
+      ],
+      "esempio_svolto": [
+        "Riconoscere monuerunt e monent",
+        "<b>monuerunt</b>: tema monu- (perfetto di moneo) + -erunt = perfetto, «essi hanno ammonito».",
+        "<b>monent</b>: tema mone- + -nt = presente, 3ª plurale («essi ammoniscono»). Il futuro sarebbe monebunt.",
+        "Un modo per non sbagliare: scrivere tema, segno del tempo e desinenza, in colonna."
+      ],
+      "prova": {
+        "domanda": "Che cos'è «rexerunt»? (enunciato: rego, regis, rexi, rectum, regere)",
+        "opzioni": [
+          "Futuro, 3ª persona plurale: essi governeranno",
+          "Perfetto, 3ª persona plurale: essi hanno governato",
+          "Perfetto, 2ª persona plurale: voi avete governato",
+          "Presente, 3ª persona plurale: essi governano"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il tema del perfetto è rex- (terza voce rexi). La desinenza -erunt indica la 3ª plurale. Il futuro sarebbe regent, il presente regunt."
+      },
+      "perche": "Il metodo è sempre lo stesso: separare tema, segno del tempo e desinenza. Nel perfetto manca il segno del tempo (non c'è -ba- né -bi-): il tempo è scritto già nel tema e nella desinenza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come si traduce il perfetto? L'italiano ha <b>due</b> tempi per esprimerlo: il <b>passato prossimo</b> («ho lodato») e il <b>passato remoto</b> («lodai»). In latino la forma è una sola e la scelta dipende dal <b>contesto</b>. Se il fatto è lontano e racconta una storia (<i>Caesar Gallos superavit</i>), il remoto è più naturale: «Cesare vinse i Galli». Se il fatto ha effetti sul presente, è meglio il prossimo: «Cesare ha vinto i Galli (e ora governa la Gallia)». Metodo: 1) trova il verbo e il suo tempo; 2) il <b>soggetto</b> è al nominativo; 3) l'<b>oggetto</b> è all'accusativo; 4) traduci. Il verbo <b>sum</b> ha un perfetto <b>fui</b> (enunciato sum, es, fui, —, esse): <i>fuit</i> = «fu» o «è stato», <i>fuerunt</i> = «furono» o «sono stati». Non confonderlo con <b>ero</b> (futuro: «sarò»).",
+      "approfondimento": "Il perfetto latino ha due usi: <b>storico</b> (racconta un evento: «Cesare vinse») e <b>resultativo</b> (descrive uno stato presente come conseguenza: <i>vixit</i> «ha vissuto», cioè «è morto»). La seconda sfumatura spiega espressioni come <i>Troia fuit</i>, «Troia è stata», cioè «Troia non esiste più».",
+      "spiegazioni_alternative": [
+        "Perfetto = passato prossimo o remoto, secondo il contesto. Mai presente o imperfetto.",
+        "fui = io fui / sono stato. ero = io sarò."
+      ],
+      "esempio_svolto": [
+        "Tradurre Servi dominum laudaverunt",
+        "Verbo: laudaverunt, perfetto di laudo, 3ª plurale: «hanno lodato».",
+        "Soggetto (nominativo plurale): servi, «i servi». Oggetto (accusativo singolare): dominum, «il padrone».",
+        "Traduzione: <b>I servi hanno lodato il padrone.</b> Attenzione a servi: nominativo plurale, non genitivo singolare «del servo»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Servi dominum laudaverunt»?",
+        "opzioni": [
+          "I servi lodano il padrone",
+          "Il padrone ha lodato i servi",
+          "I servi hanno lodato il padrone",
+          "Il servo ha lodato i padroni"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "servi è nominativo plurale (soggetto), dominum è accusativo singolare (oggetto), laudaverunt è un perfetto di 3ª plurale. Le altre traduzioni invertono i casi, cambiano il tempo o il numero."
+      },
+      "perche": "Latino e italiano raccontano il passato con regole diverse: il latino non distingue tra remoto e prossimo. La traduzione non è «giusta» o «sbagliata» in astratto: devi scegliere quella che rende meglio il contesto, ma senza cambiare il tempo (il perfetto non diventa mai un presente o un imperfetto).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale delle forme seguenti è un perfetto indicativo attivo?",
+      "opzioni": [
+        "amabit, la forma con -bi- della 1ª coniugazione",
+        "amat, la forma con tema ama- e desinenza -t",
+        "amabat, la forma con il segno -ba-",
+        "amavit, la forma con tema amav- e desinenza -it"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "amavit, la forma con tema amav- e desinenza -it",
+      "spiegazione": "Solo amavit ha il tema del perfetto (amav-) e la desinenza -it. Le altre sono futuro, presente e imperfetto."
+    },
+    {
+      "domanda": "Traduci «laudavistis».",
+      "opzioni": [
+        "Voi avete lodato, con il perfetto",
+        "Essi hanno lodato, con la 3ª plurale",
+        "Voi loderete, con il futuro",
+        "Voi lodavate, con l'imperfetto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Voi avete lodato, con il perfetto",
+      "spiegazione": "-istis è la desinenza di 2ª plurale del perfetto: laudav- + -istis, «voi avete lodato» o «voi lodaste»."
+    },
+    {
+      "domanda": "«Monuit» è la forma di moneo, monere. Che cos'è?",
+      "opzioni": [
+        "Presente, 3ª persona singolare: egli ammonisce",
+        "Perfetto, 3ª persona singolare: egli ha ammonito",
+        "Futuro, 3ª persona singolare: egli ammonirà",
+        "Perfetto, 3ª persona plurale: essi hanno ammonito"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perfetto, 3ª persona singolare: egli ha ammonito",
+      "spiegazione": "Il tema del perfetto di moneo è monu- (monui). La desinenza -it indica la 3ª singolare. La 3ª plurale sarebbe monuerunt."
+    },
+    {
+      "domanda": "Traduci «Romani hostes superaverunt» tenendo conto dei casi.",
+      "opzioni": [
+        "Il nemico ha vinto i Romani, con il verbo al singolare",
+        "I nemici hanno vinto i Romani, con soggetto al plurale",
+        "I Romani hanno vinto i nemici, con soggetto al nominativo",
+        "I Romani vincono i nemici, con il tempo presente"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I Romani hanno vinto i nemici, con soggetto al nominativo",
+      "spiegazione": "Romani è nominativo plurale (soggetto). hostes in questa frase è accusativo plurale (oggetto): -es vale per entrambi i casi nella 3ª declinazione, quindi decide il senso e l'ordine del verbo. Il verbo è perfetto."
+    },
+    {
+      "domanda": "Quante delle forme seguenti sono perfetti attivi: amavit, amabit, monuimus, regimus, audivistis, laudabat, fuerunt?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Controlla tema e desinenza di ciascuna: amavit, monuimus, audivistis, fuerunt hanno desinenze del perfetto.",
+      "spiegazione": "Perfetti: amavit, monuimus, audivistis, fuerunt (4). amabit è futuro, regimus è presente di rego, laudabat è imperfetto."
+    },
+    {
+      "domanda": "Quante delle sei desinenze del perfetto (-i, -isti, -it, -imus, -istis, -erunt) iniziano con la lettera i?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Conta tutte le desinenze tranne una.",
+      "spiegazione": "Cinque iniziano con i. Solo -erunt inizia con e."
+    },
+    {
+      "domanda": "Perché «fuit» non è un futuro di sum?",
+      "opzioni": [
+        "Perché il futuro di sum è fuit solo in poesia",
+        "Perché fuit è il presente, come est, ma più raro",
+        "Perché sum non ha futuro e usa il perfetto",
+        "Perché fuit è il perfetto: il futuro di sum è erit"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché fuit è il perfetto: il futuro di sum è erit",
+      "spiegazione": "L'enunciato di sum è sum, es, fui, —, esse: fui è il perfetto (fuit: fu, è stato). Il futuro ha il tema er- (ero, eris, erit)."
+    }
+  ]
+}

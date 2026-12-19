@@ -1,0 +1,369 @@
+{
+  "id": "Z4m04",
+  "titolo": "Arcoseno, arcocoseno e arcotangente",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Digiti sin⁻¹(0,5) sulla calcolatrice e compare 30°. Ma anche 150° ha seno 0,5, e così 390°, 510° e infiniti altri. La macchina ne sceglie uno solo. Con quale regola? È la regola che rende possibile l'inversa del seno.",
+    "goals": [
+      "Spiegare perché serve restringere il dominio",
+      "Definire arcsin, arccos e arctan con dominio e immagine",
+      "Leggere i grafici come riflessioni rispetto a y = x",
+      "Calcolare valori notevoli, per esempio arcsin 1/2 = π/6",
+      "Usare le inverse per trovare angoli in un triangolo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'inversa risponde alla domanda «da quale x arriva questo y?». Deve esserci <b>una sola</b> x per ogni y. Il seno non lo permette: sin x = 1/2 ha infinite soluzioni. Per questo si <b>restringe il dominio</b> a [−π/2; π/2], dove il seno è sempre crescente e assume ogni valore tra −1 e 1 una sola volta. Muovi a: nel giro le soluzioni sono due, e una sola sta a destra dell'asse y.",
+      "esempio_svolto": [
+        "Perché la calcolatrice dà 30° per sin⁻¹(0,5)?",
+        "Le soluzioni di sin x = 1/2 sono 30° + 360°k e 150° + 360°k.",
+        "Il seno ristretto a [−90°; 90°] contiene una sola di queste: 30°.",
+        "La calcolatrice restituisce sempre l'angolo di questo intervallo: <b>30°</b>."
+      ],
+      "prova": {
+        "domanda": "Quante soluzioni reali ha sin x = 1/2, in tutto ℝ?",
+        "opzioni": [
+          "Due",
+          "Una",
+          "Infinite",
+          "Quattro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Ogni giro aggiunge due soluzioni: 30° + 360°k e 150° + 360°k."
+      },
+      "perche": "Restringere non cambia il seno: si decide di guardarlo nel tratto dove è invertibile. Andrebbe bene anche [π/2; 3π/2], ma per convenzione si usa [−π/2; π/2], che contiene lo 0.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<b>arcoseno</b> di x è l'angolo y dell'intervallo [−π/2; π/2] il cui seno vale x: <b>y = arcsin x</b> significa sin y = x con −π/2 ≤ y ≤ π/2. Dominio [−1; 1], immagine [−π/2; π/2]. È crescente e dispari: arcsin(−x) = −arcsin x.",
+      "esempio_svolto": [
+        "Calcolare arcsin(−√3/2) e arcsin(√2/2)",
+        "Cerco l'angolo in [−π/2; π/2] con seno −√3/2. Poiché sin(π/3) = √3/2 e il seno è dispari, serve −π/3.",
+        "arcsin(−√3/2) = <b>−π/3</b>.",
+        "sin(π/4) = √2/2 e π/4 sta nell'intervallo: arcsin(√2/2) = <b>π/4</b>.",
+        "arcsin 2 non esiste: il seno non vale mai 2."
+      ],
+      "prova": {
+        "domanda": "Quanto vale arcsin(−1)?",
+        "opzioni": [
+          "3π/2",
+          "π/2",
+          "−π/2",
+          "−π"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "sin(−π/2) = −1 e −π/2 sta in [−π/2; π/2]. 3π/2 ha lo stesso seno ma è fuori dall'intervallo."
+      },
+      "perche": "Per ogni x in [−1; 1] c'è un solo angolo dell'intervallo con quel seno. Fuori da [−1; 1] non ce ne sono."
+    },
+    {
+      "testo": "Il coseno ristretto a [0; π] è decrescente e assume ogni valore tra −1 e 1 una volta. L'<b>arcocoseno</b> è l'angolo y in [0; π] con cos y = x. Dominio [−1; 1], immagine <b>[0; π]</b>: mai angoli negativi. Vale <b>arccos(−x) = π − arccos x</b>.",
+      "esempio_svolto": [
+        "Calcolare arccos(−1/2) e arccos(−√2/2)",
+        "arccos(1/2) = π/3, perché cos(π/3) = 1/2.",
+        "arccos(−1/2) = π − π/3 = <b>2π/3</b>. Non −π/3: è fuori da [0; π].",
+        "arccos(−√2/2) = π − π/4 = <b>3π/4</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale arccos(−√2/2)?",
+        "opzioni": [
+          "−π/4",
+          "3π/4",
+          "−3π/4",
+          "π/4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "arccos(−√2/2) = π − π/4 = 3π/4, che sta in [0; π]."
+      },
+      "perche": "Il coseno negativo si trova nel secondo quadrante: l'arcocoseno di un numero negativo è un angolo ottuso, tra π/2 e π."
+    },
+    {
+      "testo": "La tangente ristretta a (−π/2; π/2) è crescente e assume ogni valore reale. L'<b>arcotangente</b> è l'angolo y in (−π/2; π/2) con tan y = x. Dominio <b>tutto ℝ</b>, immagine (−π/2; π/2) con gli estremi esclusi. Il grafico ha due asintoti orizzontali, y = −π/2 e y = π/2, ed è dispari. Nel cerchio tan x = a ha due punti opposti: l'arcotangente prende quello a destra dell'asse y.",
+      "esempio_svolto": [
+        "Calcolare arctan(−√3) e arctan 100",
+        "tan(π/3) = √3, quindi arctan(−√3) = <b>−π/3</b>.",
+        "arctan 100 ≈ 1,5608, molto vicino a π/2 ≈ 1,5708 ma più piccolo.",
+        "Più x è grande, più arctan x si avvicina a π/2 senza raggiungerlo."
+      ],
+      "prova": {
+        "domanda": "Quale di questi numeri NON può essere arctan x per nessun x?",
+        "opzioni": [
+          "1,5",
+          "−1",
+          "π/2",
+          "0"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'immagine è (−π/2; π/2) con gli estremi esclusi. 1,5 è minore di π/2 ≈ 1,571: è ammesso."
+      },
+      "perche": "La tangente cresce senza limite quando l'angolo si avvicina a π/2: per questo l'arcotangente sale piano piano verso π/2.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il grafico di una funzione inversa è il <b>simmetrico rispetto alla retta y = x</b>: ogni punto (a; b) diventa (b; a). Il punto (π/6; 1/2) del seno diventa (1/2; π/6) sull'arcoseno. Le inverse servono per trovare angoli: se conosci due lati di un triangolo rettangolo, l'angolo è arcsin, arccos o arctan del rapporto. Controlla che la calcolatrice sia in gradi o in radianti, come ti serve.",
+      "esempio_svolto": [
+        "Una scala di 4 m è appoggiata a un muro e arriva a 3,5 m di altezza. Che angolo forma con il suolo?",
+        "L'altezza è il cateto opposto: sin α = 3,5/4 = 0,875.",
+        "α = arcsin 0,875 ≈ 1,065 rad ≈ <b>61,0°</b>.",
+        "Una rampa sale di 12 cm ogni metro: tan α = 0,12, quindi α = arctan 0,12 ≈ <b>6,8°</b>."
+      ],
+      "prova": {
+        "domanda": "Una strada sale di 10 m ogni 100 m in orizzontale. Quanto vale l'angolo con l'orizzontale?",
+        "opzioni": [
+          "circa 10°",
+          "circa 5,7°",
+          "circa 0,1°",
+          "circa 84,3°"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "tan α = 10/100 = 0,1, quindi α = arctan 0,1 ≈ 5,7°. Una pendenza del 10% non è un angolo di 10°."
+      },
+      "perche": "Seno, coseno e tangente vanno dall'angolo al rapporto. Le inverse fanno il viaggio contrario, dal rapporto all'angolo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il dominio di arcsin x?",
+      "opzioni": [
+        "ℝ",
+        "[0; π]",
+        "[−π/2; π/2]",
+        "[−1; 1]"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "[−1; 1]",
+      "spiegazione": "Il seno assume solo valori tra −1 e 1, quindi si può invertire solo lì. [−π/2; π/2] è l'immagine."
+    },
+    {
+      "domanda": "arccos(−1/2) vale…",
+      "opzioni": [
+        "2π/3",
+        "π/3",
+        "4π/3",
+        "−π/3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2π/3",
+      "spiegazione": "L'immagine è [0; π]. arccos(−1/2) = π − π/3 = 2π/3. cos(−π/3) vale +1/2 e 4π/3 è fuori intervallo."
+    },
+    {
+      "domanda": "Calcola arcsin 0,8 in gradi, con un decimale.",
+      "risposta_numerica": 53.1,
+      "tolleranza": 0.1,
+      "suggerimento": "Calcolatrice in modalità gradi.",
+      "spiegazione": "sin 53,13° = 0,8: l'angolo del triangolo 3-4-5 opposto al cateto 4."
+    },
+    {
+      "domanda": "Il punto (π/6; 1/2) sta sul grafico del seno. Quale punto sta sul grafico dell'arcoseno?",
+      "opzioni": [
+        "(π/6; −1/2)",
+        "(1/2; −π/6)",
+        "(1/2; π/6)",
+        "(−π/6; 1/2)"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "(1/2; π/6)",
+      "spiegazione": "La riflessione rispetto a y = x scambia le coordinate."
+    },
+    {
+      "domanda": "Giulia scrive arccos(1/2) = −π/3 perché cos(−π/3) = 1/2. Perché è sbagliato?",
+      "opzioni": [
+        "Il coseno di −π/3 vale −1/2, non 1/2, quindi non va bene",
+        "Giusto è π/3: arccos dà angoli in [0; π]",
+        "Giusto è 2π/3: il coseno di 2π/3 è proprio 1/2",
+        "È giusto: ogni angolo con quel coseno va bene"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Giusto è π/3: arccos dà angoli in [0; π]",
+      "spiegazione": "cos(−π/3) = 1/2 è vero, ma l'arcocoseno sceglie sempre nell'intervallo [0; π]: π/3."
+    },
+    {
+      "domanda": "Un tetto sale di 1,5 m per ogni metro in orizzontale. Quanti gradi forma con l'orizzontale? Un decimale.",
+      "risposta_numerica": 56.3,
+      "tolleranza": 0.1,
+      "suggerimento": "tan α = 1,5.",
+      "spiegazione": "α = arctan 1,5 ≈ 56,3°."
+    },
+    {
+      "domanda": "Quale funzione ha come asintoti orizzontali y = π/2 e y = −π/2?",
+      "opzioni": [
+        "arcsin x",
+        "arccos x",
+        "tan x",
+        "arctan x"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "arctan x",
+      "spiegazione": "Solo l'arcotangente è definita su tutto ℝ e si avvicina a ±π/2."
+    },
+    {
+      "domanda": "Quale uguaglianza è vera?",
+      "opzioni": [
+        "arcsin(−x) = −arcsin x",
+        "arctan(−x) = arctan x",
+        "arccos(−x) = −arccos x",
+        "arcsin(−x) = arcsin x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "arcsin(−x) = −arcsin x",
+      "spiegazione": "L'arcoseno è dispari. Per l'arcocoseno vale arccos(−x) = π − arccos x."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m1-04-b",
+      "type": "espressione",
+      "lez": "Z4m04",
+      "liv": "base",
+      "titolo": "Somma di due archi",
+      "q": "Calcola il valore esatto, in funzione di π.",
+      "start": "arcsin(sqrt(3)/2)+arctan(1)",
+      "forma": [
+        "ris"
+      ],
+      "ris": "7pi/12",
+      "min": 2,
+      "hint": [
+        "arcsin(√3/2) è l’angolo in [−π/2; π/2] con seno √3/2.",
+        "arctan 1 è l’angolo in (−π/2; π/2) con tangente 1."
+      ],
+      "svolto": [
+        {
+          "e": "pi/3+pi/4",
+          "c": "valori notevoli"
+        },
+        {
+          "e": "7pi/12",
+          "c": "denominatore comune 12"
+        }
+      ],
+      "errs": [
+        {
+          "e": "pi/6+pi/4",
+          "msg": "arcsin(√3/2) è l’angolo il cui seno vale √3/2, cioè π/3: π/6 ha seno 1/2."
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-04-m",
+      "type": "completa",
+      "lez": "Z4m04",
+      "liv": "medio",
+      "titolo": "Valori delle funzioni inverse",
+      "q": "Completa. Gli angoli sono in radianti, in funzione di π.",
+      "righe": [
+        "arcsin(−√2/2) = {{e:-pi/4}}",
+        "arccos(−1/2) = {{e:2pi/3}}",
+        "arccos(√3/2) = {{e:pi/6}}",
+        "arctan(−1) = {{e:-pi/4}}",
+        "L’immagine di arccos è {{s:*[0; π]|[−π/2; π/2]|(−π/2; π/2)}}.",
+        "Il dominio di arctan è {{s:[−1; 1]|*tutto ℝ|[0; π]}}."
+      ],
+      "min": 5
+    },
+    {
+      "id": "esz4m1-04-v",
+      "type": "problema",
+      "lez": "Z4m04",
+      "liv": "verifica",
+      "titolo": "Scala e rampa",
+      "min": 9,
+      "q": "Una scala lunga 5 m è appoggiata a un muro verticale. Il piede dista 1,8 m dal muro.",
+      "dati": [
+        "lunghezza L = 5 m",
+        "distanza dal muro = 1,8 m"
+      ],
+      "parti": [
+        {
+          "q": "A che altezza tocca il muro?",
+          "sol": {
+            "v": 4.665,
+            "u": "m",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Pitagora: h² = 5² − 1,8²."
+          ],
+          "errs": [
+            {
+              "v": 3.2,
+              "msg": "Hai fatto 5 − 1,8: serve il teorema di Pitagora."
+            }
+          ],
+          "svolto": [
+            "h = √(25 − 3,24) = √21,76 ≈ 4,665 m."
+          ]
+        },
+        {
+          "q": "Quanto misura l’angolo con il suolo? Scrivilo in gradi.",
+          "sol": {
+            "v": 68.9,
+            "u": "°",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "cos α = 1,8/5 = 0,36."
+          ],
+          "errs": [
+            {
+              "v": 21.1,
+              "msg": "21,1° è l’angolo con il muro, non con il suolo."
+            }
+          ],
+          "svolto": [
+            "α = arccos 0,36 ≈ 68,9°."
+          ]
+        },
+        {
+          "q": "Quanto misura l’angolo con il muro? Scrivilo in gradi.",
+          "sol": {
+            "v": 21.1,
+            "u": "°",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "È il complementare del precedente, oppure arcsin 0,36."
+          ],
+          "svolto": [
+            "β = arcsin 0,36 ≈ 21,1° (e 68,9° + 21,1° = 90°)."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Di una rampa conosci solo la pendenza, cioè altezza/lunghezza in orizzontale. Quale funzione inversa dà l’angolo?",
+          "o": [
+            "arcsin",
+            "arccos",
+            "arctan"
+          ],
+          "a": 2,
+          "hint": [
+            "La pendenza è un rapporto tra cateti."
+          ],
+          "svolto": [
+            "Altezza e base sono i due cateti: tan α = altezza/base, quindi α = arctan."
+          ]
+        },
+        {
+          "q": "Una rampa ha pendenza del 12%. Quanti gradi forma con l’orizzontale?",
+          "sol": {
+            "v": 6.84,
+            "u": "°",
+            "tolRel": 0.005
+          },
+          "errs": [
+            {
+              "v": 12,
+              "msg": "Una pendenza del 12% non è un angolo di 12°: tan α = 0,12."
+            }
+          ],
+          "svolto": [
+            "α = arctan 0,12 ≈ 6,84°."
+          ]
+        }
+      ]
+    }
+  ]
+}

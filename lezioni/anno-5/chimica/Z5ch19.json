@@ -1,0 +1,448 @@
+{
+  "id": "Z5ch19",
+  "titolo": "Respirazione cellulare: Krebs e fosforilazione ossidativa",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il cianuro è un veleno fulminante perché blocca l'ultimo passaggio della respirazione: le cellule hanno ossigeno intorno e non riescono più a usarlo. Per capire che cosa si spegne bisogna seguire gli elettroni del glucosio fino all'ossigeno.",
+    "goals": [
+      "Descrivere la decarbossilazione ossidativa del piruvato e il ciclo di Krebs, con i bilanci",
+      "Spiegare la catena respiratoria e la chemiosmosi",
+      "Calcolare la resa totale in ATP e l'efficienza",
+      "Collegare inibitori e disaccoppianti alla respirazione, e usare il quoziente respiratorio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nei mitocondri, il piruvato (3 C) è trasformato in <b>acetil-CoA</b> (2 C): <b>piruvato + CoA + NAD⁺ → acetil-CoA + CO₂ + NADH</b>. Un carbonio esce come CO₂, un NADH è prodotto. Il processo è irreversibile: gli animali non possono trasformare l'acetil-CoA in glucosio.<br>Per una molecola di glucosio (2 piruvato) si hanno quindi <b>2 acetil-CoA, 2 CO₂, 2 NADH</b>.",
+      "esempio_svolto": [
+        "Quanti atomi di carbonio ha il glucosio e dove sono finiti dopo questa tappa?",
+        "Glucosio: 6 C.",
+        "2 piruvato (3 C): 6 C. 2 CO₂ escono: 2 C.",
+        "2 acetil-CoA hanno 2 · 2 = 4 C.",
+        "Controllo: 2 + 4 = 6 C. Gli altri 4 C usciranno nel ciclo di Krebs."
+      ],
+      "prova": {
+        "domanda": "Quale piccola molecola esce nella conversione di piruvato in acetil-CoA?",
+        "opzioni": [
+          "O₂",
+          "H₂O",
+          "CO₂",
+          "NH₃"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È una decarbossilazione ossidativa."
+      },
+      "perche": "La conservazione degli atomi di carbonio si può seguire dall'inizio alla fine: 6 C del glucosio → 6 CO₂."
+    },
+    {
+      "testo": "<b>Ciclo di Krebs</b> (o dell'acido citrico; Krebs, 1937). Nella matrice mitocondriale l'acetil-CoA (2 C) si lega all'ossalacetato (4 C) e dà <b>citrato</b> (6 C). Due decarbossilazioni producono <b>2 CO₂</b> e il ciclo ritorna a ossalacetato.<br>Per <b>un giro</b>: <b>3 NADH, 1 FADH₂, 1 ATP (o GTP), 2 CO₂</b>.<br>Per una molecola di glucosio i giri sono <b>2</b>: 6 NADH, 2 FADH₂, 2 ATP, 4 CO₂.",
+      "esempio_svolto": [
+        "Conta i trasportatori ridotti prodotti dalla degradazione di un glucosio dopo la glicolisi.",
+        "Decarbossilazione del piruvato: 2 NADH.",
+        "Ciclo di Krebs (2 giri): 6 NADH + 2 FADH₂.",
+        "Totale: <b>8 NADH + 2 FADH₂</b> (più i 2 NADH della glicolisi).",
+        "CO₂ totali dal glucosio: 2 + 4 = 6."
+      ],
+      "prova": {
+        "domanda": "Quanti NADH si formano in un giro del ciclo di Krebs?",
+        "opzioni": [
+          "3",
+          "1",
+          "2",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Per giro: 3 NADH, 1 FADH₂, 1 ATP."
+      },
+      "perche": "Il ciclo produce pochissimo ATP direttamente: il suo compito è caricare i trasportatori di elettroni."
+    },
+    {
+      "testo": "<b>Catena respiratoria</b> (membrana mitocondriale interna). NADH e FADH₂ cedono gli elettroni ai complessi proteici <b>I-IV</b> fino all'<b>ossigeno</b>: O₂ + 4e⁻ + 4H⁺ → 2 H₂O. L'energia dei passaggi serve a pompare <b>protoni</b> dalla matrice allo spazio intermembrana: nasce un <b>gradiente protonico</b>. I protoni rientrano attraverso l'<b>ATP sintasi</b> e sintetizzano l'ATP. È la teoria <b>chemiosmotica</b> (Mitchell, 1961; Nobel 1978). Resa: circa <b>2,5 ATP per NADH</b> e <b>1,5 ATP per FADH₂</b> (valori attuali; molti testi più vecchi danno 3 e 2).",
+      "spiegazioni_alternative": [
+        "Come una diga: l'acqua (protoni) è accumulata e poi rilasciata attraverso una turbina (ATP sintasi) che produce lavoro."
+      ],
+      "esempio_svolto": [
+        "Qual è l'efficienza dell'ossidazione di un NADH? (220 kJ/mol disponibili; ATP 30,5 kJ/mol)",
+        "1 NADH → 2,5 ATP.",
+        "Energia conservata: 2,5 · 30,5 = 76,3 kJ.",
+        "Efficienza: 76,3 / 220 = 0,347.",
+        "Circa <b>35%</b>: il resto è calore."
+      ],
+      "prova": {
+        "domanda": "Qual è l'accettore finale di elettroni nella respirazione aerobia?",
+        "opzioni": [
+          "NAD⁺",
+          "CO₂",
+          "FAD",
+          "Ossigeno"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nella catena respiratoria gli elettroni arrivano all'O₂, che diventa acqua."
+      },
+      "perche": "L'ATP sintasi funziona come una turbina: il flusso di protoni fa ruotare una parte della proteina che assembla l'ATP."
+    },
+    {
+      "testo": "<b>Bilancio per una molecola di glucosio</b> (2,5 ATP per NADH, 1,5 per FADH₂).<br>Glicolisi: 2 ATP + 2 NADH → 2 + 5 = 7.<br>Piruvato → acetil-CoA: 2 NADH → 5.<br>Krebs: 6 NADH → 15; 2 FADH₂ → 3; 2 ATP → 2.<br>Totale: 7 + 5 + 15 + 3 + 2 = <b>32 ATP</b> (stima massima; spesso 30-32 per il costo di trasporto dei NADH citoplasmatici). I testi più vecchi riportano 36-38.<br>Energia: 32 · 30,5 = 976 kJ su circa 2800 kJ/mol: circa il <b>35%</b>.",
+      "esempio_svolto": [
+        "Calcola il totale dell'ATP e l'efficienza.",
+        "ATP: 2 + 5 + 5 + 15 + 3 + 2 = <b>32</b>.",
+        "Energia conservata: 32 · 30,5 = 976 kJ.",
+        "Rendimento: 976 / 2800 = 0,349.",
+        "Circa <b>35%</b>: meglio di un motore a benzina (20-30%)."
+      ],
+      "prova": {
+        "domanda": "Quanti ATP si ottengono da 2 NADH mitocondriali (2,5 ATP ciascuno)?",
+        "opzioni": [
+          "3",
+          "5",
+          "6",
+          "4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "2 · 2,5 = 5 ATP."
+      },
+      "perche": "Il numero esatto è una stima, perché dipende da quanti protoni servono per ogni ATP e dal costo del trasporto. Il valore è «circa 30-32»."
+    },
+    {
+      "testo": "<b>Veleni, disaccoppianti e grassi.</b> Il <b>cianuro</b> e il <b>monossido di carbonio</b> bloccano il complesso IV: la catena si ferma e l'ATP crolla. I <b>disaccoppianti</b> (come il 2,4-dinitrofenolo, usato in passato come dimagrante e ritirato per tossicità) rendono la membrana permeabile ai protoni: si consuma ossigeno ma si produce calore e poco ATP. La proteina <b>UCP1</b> nel tessuto adiposo bruno fa lo stesso in modo regolato per scaldare.<br><b>Quoziente respiratorio</b> RQ = CO₂ prodotta / O₂ consumato: 1,0 per il glucosio, circa 0,7 per i grassi.",
+      "esempio_svolto": [
+        "Calcola il RQ per l'ossidazione dell'acido palmitico C₁₆H₃₂O₂ + 23 O₂ → 16 CO₂ + 16 H₂O.",
+        "CO₂ prodotte: 16 mol. O₂ consumate: 23 mol.",
+        "RQ = 16 / 23 = <b>0,70</b>.",
+        "Per il glucosio: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O: RQ = 6/6 = 1.",
+        "Dal RQ misurato (analisi dei gas respirati) si capisce quale combustibile brucia l'organismo."
+      ],
+      "prova": {
+        "domanda": "Qual è il RQ del glucosio (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O)?",
+        "opzioni": [
+          "0,7",
+          "1,0",
+          "0,8",
+          "1,5"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "6 CO₂ / 6 O₂ = 1."
+      },
+      "perche": "I grassi hanno meno ossigeno nella molecola: serve più O₂ per ossidarli, per questo l'RQ è inferiore a 1."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti ATP totali si ottengono dall'ossidazione di un glucosio, con 2,5 ATP/NADH e 1,5 ATP/FADH₂?",
+      "risposta_numerica": 32,
+      "tolleranza": 0.1,
+      "suggerimento": "2 + 5 + 5 + 15 + 3 + 2.",
+      "spiegazione": "Il totale è 32."
+    },
+    {
+      "domanda": "Quanti NADH si formano da un glucosio nel solo ciclo di Krebs?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "3 per giro, 2 giri.",
+      "spiegazione": "2 · 3 = 6 NADH."
+    },
+    {
+      "domanda": "Quante molecole di CO₂ si liberano in totale dall'ossidazione completa di un glucosio?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "Un C del glucosio per ogni CO₂.",
+      "spiegazione": "6 C → 6 CO₂."
+    },
+    {
+      "domanda": "Quale RQ ha il palmitato (16 CO₂ per 23 O₂)? Due decimali.",
+      "risposta_numerica": 0.7,
+      "tolleranza": 0.02,
+      "suggerimento": "16/23.",
+      "spiegazione": "16/23 = 0,70."
+    },
+    {
+      "domanda": "Quale efficienza ha la respirazione se 32 ATP conservano 976 kJ su 2800 kJ?",
+      "risposta_numerica": 35,
+      "tolleranza": 1,
+      "suggerimento": "976/2800 in percentuale.",
+      "spiegazione": "976/2800 = 0,349, cioè 35%."
+    },
+    {
+      "domanda": "In quale parte del mitocondrio avviene il ciclo di Krebs?",
+      "opzioni": [
+        "Spazio intermembrana",
+        "Membrana esterna",
+        "Citoplasma",
+        "Matrice"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Matrice",
+      "spiegazione": "Gli enzimi del ciclo sono nella matrice."
+    },
+    {
+      "domanda": "Che cosa causa il cianuro?",
+      "opzioni": [
+        "Blocca il complesso IV",
+        "Inibisce la glicolisi nel citoplasma",
+        "Distrugge il DNA mitocondriale",
+        "Aumenta la sintesi di ATP"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Blocca il complesso IV",
+      "spiegazione": "L'ossigeno non può più essere ridotto ad acqua."
+    },
+    {
+      "domanda": "Quale parte della catena respiratoria genera il gradiente protonico?",
+      "opzioni": [
+        "L'ATP sintasi che rilascia ATP",
+        "La glicolisi nel citoplasma",
+        "Il flusso di elettroni nella catena",
+        "La fermentazione lattica"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il flusso di elettroni nella catena",
+      "spiegazione": "L'energia del flusso degli elettroni è usata per pompare protoni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-19-b",
+      "type": "problema",
+      "lez": "Z5ch19",
+      "liv": "base",
+      "titolo": "Il bilancio dell'ossidazione del glucosio",
+      "min": 6,
+      "q": "Conta le moli di ATP per mole di glucosio, con 2,5 ATP per NADH e 1,5 ATP per FADH₂.",
+      "parti": [
+        {
+          "q": "Glicolisi: 2 ATP e 2 NADH. Quanti ATP in tutto?",
+          "sol": {
+            "v": 7,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "svolto": [
+            "2 + 2 · 2,5 = 7."
+          ]
+        },
+        {
+          "q": "Piruvato → acetil-CoA: 2 NADH. Quanti ATP?",
+          "sol": {
+            "v": 5,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "svolto": [
+            "2 · 2,5 = 5."
+          ]
+        },
+        {
+          "q": "Ciclo di Krebs: 6 NADH, 2 FADH₂, 2 GTP (ATP). Quanti ATP?",
+          "sol": {
+            "v": 20,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "hint": [
+            "15 + 3 + 2."
+          ],
+          "svolto": [
+            "6 · 2,5 + 2 · 1,5 + 2 = 20."
+          ]
+        },
+        {
+          "q": "Quanti ATP in totale?",
+          "sol": {
+            "v": 32,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "svolto": [
+            "7 + 5 + 20 = 32."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-19-m",
+      "type": "problema",
+      "lez": "Z5ch19",
+      "liv": "medio",
+      "titolo": "Efficienza e quoziente respiratorio",
+      "min": 8,
+      "q": "Usa ATP = 30,5 kJ/mol e 2800 kJ/mol per la combustione del glucosio.",
+      "parti": [
+        {
+          "q": "Quanti kJ sono conservati in 32 ATP?",
+          "sol": {
+            "v": 976,
+            "u": "kJ",
+            "tolRel": 0.01
+          },
+          "svolto": [
+            "32 · 30,5 = 976 kJ."
+          ]
+        },
+        {
+          "q": "Qual è l'efficienza in percentuale? (un decimale)",
+          "sol": {
+            "v": 34.9,
+            "tol": 0.2
+          },
+          "svolto": [
+            "976 / 2800 = 0,349."
+          ]
+        },
+        {
+          "q": "Il glucosio C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Quanto vale il quoziente respiratorio CO₂/O₂?",
+          "sol": {
+            "v": 1,
+            "tol": 0.01
+          },
+          "svolto": [
+            "6 / 6 = 1."
+          ]
+        },
+        {
+          "q": "L'acido palmitico C₁₆H₃₂O₂ + 23 O₂ → 16 CO₂ + 16 H₂O. Quanto vale il quoziente respiratorio? (due decimali)",
+          "sol": {
+            "v": 0.7,
+            "tol": 0.01
+          },
+          "hint": [
+            "16 / 23."
+          ],
+          "svolto": [
+            "16 / 23 = 0,696: i grassi consumano più ossigeno per CO₂ prodotta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-19-v",
+      "type": "problema",
+      "lez": "Z5ch19",
+      "liv": "verifica",
+      "titolo": "Un gradiente che fa ATP",
+      "min": 8,
+      "q": "Nel mitocondrio si formano 32 ATP per glucosio. Un'ora di corsa consuma circa 2500 kJ.",
+      "parti": [
+        {
+          "q": "Con il 35% di efficienza, quanti kJ finiscono in ATP?",
+          "sol": {
+            "v": 875,
+            "u": "kJ",
+            "tolRel": 0.02
+          },
+          "svolto": [
+            "0,35 · 2500 = 875 kJ."
+          ]
+        },
+        {
+          "q": "Quante moli di ATP sono?",
+          "sol": {
+            "v": 28.7,
+            "u": "mol",
+            "tolRel": 0.03
+          },
+          "svolto": [
+            "875 / 30,5 = 28,7 mol."
+          ]
+        },
+        {
+          "q": "Quante moli di glucosio servirebbero per quell'ATP, a 32 ATP per mole?",
+          "sol": {
+            "v": 0.9,
+            "u": "mol",
+            "tol": 0.05
+          },
+          "svolto": [
+            "28,7 / 32 = 0,90 mol."
+          ]
+        },
+        {
+          "q": "Che cos'è il «cianuro» per la catena respiratoria?",
+          "kind": "scelta",
+          "o": [
+            "Un enzima del ciclo di Krebs",
+            "Un inibitore del complesso IV",
+            "Un trasportatore di protoni",
+            "Un coenzima del ciclo"
+          ],
+          "a": 1,
+          "hint": [
+            "Ricorda in quale punto della catena l'ossigeno è accettore finale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-19-c",
+      "type": "completa",
+      "lez": "Z5ch19",
+      "liv": "base",
+      "titolo": "Dove avviene cosa",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Il ciclo di Krebs avviene nella {{s:*matrice mitocondriale|membrana esterna|cresta del cloroplasto}}.",
+        "La catena respiratoria si trova nella membrana mitocondriale {{s:esterna|*interna}}.",
+        "L'accettore finale degli elettroni è l'{{t:ossigeno}}.",
+        "L'enzima che fa ATP sfruttando il gradiente di protoni è l'ATP {{t:sintasi}}."
+      ]
+    },
+    {
+      "id": "esz5ch-19-ap",
+      "type": "aperta",
+      "lez": "Z5ch19",
+      "liv": "medio",
+      "titolo": "La chemiosmosi",
+      "q": "Spiega come l'energia degli elettroni del NADH diventa ATP nel mitocondrio.",
+      "parole": [
+        50,
+        130
+      ],
+      "traccia": [
+        "Che cosa fa la catena respiratoria con i protoni?",
+        "Come lavora l'ATP sintasi?"
+      ],
+      "modello": "Il NADH cede i suoi elettroni ai complessi della catena respiratoria, nella membrana mitocondriale interna. Mentre gli elettroni passano da un complesso all'altro, a potenziale sempre più alto, l'energia liberata serve a pompare protoni dalla matrice allo spazio intermembrana. Si crea un gradiente di protoni. I protoni tornano nella matrice attraverso l'ATP sintasi, che usa questo flusso per unire ADP e fosfato in ATP. L'accettore finale degli elettroni è l'ossigeno, che diventa acqua.",
+      "concetti": [
+        {
+          "k": "cat",
+          "nome": "Catena respiratoria, passaggio di elettroni",
+          "sin": [
+            "catena",
+            "elettroni"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "pro",
+          "nome": "Gradiente di protoni",
+          "sin": [
+            "gradiente",
+            "pompa",
+            "protoni"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sin",
+          "nome": "ATP sintasi produce ATP",
+          "sin": [
+            "sintasi",
+            "adp"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "oss",
+          "nome": "Ossigeno accettore finale",
+          "sin": [
+            "ossigeno",
+            "acqua"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

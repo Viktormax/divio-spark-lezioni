@@ -1,0 +1,174 @@
+{
+  "id": "y1l7",
+  "titolo": "I pronomi personali e riflessivi",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "In latino il soggetto «io» o «tu» è già nel verbo: amo, amas. Ma quando il pronome compare c'è sempre un motivo. E il «se» riflessivo risponde a una domanda che in italiano si pone poco: se stesso di chi?",
+    "goals": [
+      "Declinare ego, tu e il riflessivo di 3ª persona",
+      "Capire quando il pronome soggetto è espresso",
+      "Usare mecum, tecum, nobiscum, vobiscum",
+      "Distinguere il riflessivo se dall'anaforico eum"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I <b>pronomi personali</b> di 1ª e 2ª persona sono <b>ego</b> («io»), <b>tu</b>, <b>nos</b> («noi»), <b>vos</b> («voi»). Singolare: <b>ego, mei, mihi, me, me</b>; <b>tu, tui, tibi, te, te</b>. Plurale: <b>nos, nostri (nostrum), nobis, nos, nobis</b>; <b>vos, vestri (vestrum), vobis, vos, vobis</b>. Non esistono forme diverse per genere. Poiché il verbo indica già la persona, il pronome soggetto si usa soltanto per <b>enfasi o contrasto</b>: <i>Ego laudo, tu vituperas</i> («Io lodo, tu biasimi»). Il <b>riflessivo</b> di 3ª persona non ha nominativo e ha la stessa forma al singolare e al plurale: <b>sui, sibi, se, se</b>. Il verbo di 3ª persona non ha un pronome personale proprio: si usa il dimostrativo <i>is, ea, id</i> (lezione successiva). Con la preposizione <b>cum</b> i pronomi formano una sola parola: <b>mecum, tecum, nobiscum, vobiscum, secum</b>.",
+      "approfondimento": "I genitivi dei pronomi hanno due usi diversi. <b>Mei, tui, nostri, vestri</b> sono <b>oggettivi</b>: <i>memoria nostri</i> («il ricordo di noi»). <b>Nostrum, vestrum</b> sono <b>partitivi</b>: <i>multi nostrum</i> («molti di noi»). Scambiarli è un errore frequente. Il possessivo («mio, tuo») non si ottiene dal genitivo: si usa un aggettivo (<i>meus, tuus, noster, vester</i>), come già visto.",
+      "spiegazioni_alternative": [
+        "ego, mei, mihi, me, me · tu, tui, tibi, te, te · riflessivo: sui, sibi, se, se.",
+        "Pronome soggetto espresso = enfasi o contrasto."
+      ],
+      "esempio_svolto": [
+        "Tradurre Tibi librum dedi",
+        "tibi: dativo di tu, complemento di termine, «a te».",
+        "librum: accusativo, oggetto. dedi: perfetto di do, 1ª singolare, «ho dato».",
+        "Traduzione: «Ti ho dato un libro.» Il soggetto «io» è nel verbo, non serve ego."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Mihi librum dedit»?",
+        "opzioni": [
+          "Mi darà un libro",
+          "Gli ho dato un libro",
+          "Mi ha dato un libro",
+          "Ha dato il mio libro"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "mihi è dativo di ego (a me), librum è oggetto, dedit è perfetto 3ª singolare. Le altre cambiano persona, tempo o funzione."
+      },
+      "perche": "Perché ego e tu sono espressi solo a volte? Perché in latino la persona è già nella desinenza: amo = «io amo». Se il testo scrive <i>ego</i>, vuol dire che l'autore sottolinea («proprio io», «io, e non tu»). Per tradurre, rendi l'enfasi con «io, invece», «proprio io», o semplicemente lascia il soggetto sottinteso.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>riflessivo</b> si riferisce al <b>soggetto della proposizione</b>: <b>Puella se amat</b> («La ragazza ama se stessa»). Se invece scrivi <b>Puella eam amat</b> («La ragazza ama un'altra [lei]»), il pronome indica una persona <b>diversa</b>. Per questo il latino distingue il riflessivo da un pronome normale, dove l'italiano usa «lo, la, gli» senza altro. Per la 1ª e 2ª persona il riflessivo coincide con il personale: <b>Me laudo</b> («Mi lodo»), <b>Te vides</b> («Ti vedi»), <b>Nos defendimus</b> («Ci difendiamo»). Per la 3ª persona si usa <b>se</b> (o <b>sese</b>). Esempio: <b>Milites se in castra receperunt.</b> <i>se</i> è accusativo riflessivo (si riferisce a <i>milites</i>), <i>in castra</i> è accusativo plurale con <i>in</i> (moto a luogo), <i>receperunt</i> è perfetto di recipio (recepi). <i>Se recipere</i> = «ritirarsi». Se il pronome non fosse stato riflessivo, <i>eos</i> avrebbe significato «li» (cioè altri).",
+      "approfondimento": "Nelle frasi dipendenti il riflessivo può riferirsi al soggetto della frase principale, non della subordinata (riflessivo indiretto). Lo studierai con le subordinate; per ora vale la regola semplice.",
+      "spiegazioni_alternative": [
+        "se, sibi, sui = riferiti al soggetto. eum, ei, eius = un'altra persona.",
+        "1ª e 2ª persona: me, te, nos, vos fanno anche da riflessivi."
+      ],
+      "esempio_svolto": [
+        "Distinguere Caesar se laudat e Caesar eum laudat",
+        "<i>se laudat</i>: il riflessivo si riferisce a Cesare: «Cesare loda se stesso».",
+        "<i>eum laudat</i>: eum è un'altra persona: «Cesare loda lui (un altro)».",
+        "Stesso verbo, stesso soggetto: cambia il pronome e cambia chi è lodato."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Puella se amat»?",
+        "opzioni": [
+          "Una ragazza lo ama",
+          "La ragazza ama un'altra",
+          "La ragazza è amata da sé",
+          "La ragazza ama se stessa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "se è il riflessivo e si riferisce al soggetto della frase: la ragazza ama se stessa. Se fosse un'altra persona sarebbe eam."
+      },
+      "perche": "Il riflessivo dà una informazione che l'italiano spesso lascia implicita: <b>di chi</b> si parla. In latino la distinzione è grammaticale: se vedi <i>se</i> o <i>sibi</i>, cerchi il soggetto della stessa frase. Se vedi <i>eum</i>, <i>ei</i>, cerchi un'altra persona.",
+      "interattivo": true
+    },
+    {
+      "testo": "Alcune <b>trappole</b> frequenti. 1) <b>Me</b> e <b>te</b> sono sia accusativo sia ablativo: <i>Me vides</i> («Tu mi vedi»), <i>Mecum venit</i> («Viene con me»); si decide con il verbo o la preposizione. 2) <b>Nos</b> e <b>vos</b> hanno la stessa forma per nominativo e accusativo plurale: <i>Nos vos laudamus</i> («Noi lodiamo voi»), in cui il verbo indica che il soggetto è <i>nos</i>. 3) <b>Mei</b> e <b>nostri</b> non sono possessivi: «il mio libro» è <i>meus liber</i>, non <i>liber mei</i>. 4) Il <b>riflessivo possessivo</b> è <b>suus, -a, -um</b>: <i>Puer suum librum legit</i> («Il ragazzo legge il proprio libro»); se il libro è di un altro si usa il genitivo <b>eius</b>: <i>Puer eius librum legit</i> («Il ragazzo legge il libro di lui»). Questa distinzione, già vista per suus ed eius, nasce dalla stessa regola del riflessivo. 5) <b>Cum</b> si pone <b>dopo</b> il pronome e si unisce: <i>nobiscum</i>, non <i>cum nobis</i>.",
+      "approfondimento": "Perché <i>nostri</i> e <i>nostrum</i> sono diversi? <i>Nostrum</i> è una forma contratta del genitivo plurale (nostrorum, nostrarum, come <i>deum</i> per <i>deorum</i>) ed è usata con valore partitivo; <i>nostri</i> è una forma fissa, in origine il genitivo singolare neutro di <i>noster</i>, usata come genitivo oggettivo. Per scegliere, guarda da che cosa dipende il genitivo: da un nome di ricordo, amore o timore (oggettivo) o da un quantitativo come «molti», «uno» (partitivo).",
+      "spiegazioni_alternative": [
+        "suus = proprio (riflessivo); eius = di lui/lei (altra persona).",
+        "me, te = accusativo o ablativo. mecum, tecum = «con me», «con te»."
+      ],
+      "esempio_svolto": [
+        "Distinguere due frasi quasi uguali",
+        "<i>Puer suum librum legit</i>: il libro è del ragazzo stesso.",
+        "<i>Puer eius librum legit</i>: il libro è di un'altra persona, già nominata.",
+        "Il possessivo di 3ª persona codifica la stessa informazione del riflessivo."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Tecum veniam»?",
+        "opzioni": [
+          "Verrò con te",
+          "Verrò da te",
+          "Verrai con me",
+          "Vengo per te"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tecum = te + cum, «con te». veniam è futuro (1ª singolare di venio: veniam)."
+      },
+      "perche": "Le trappole nascono dal fatto che il latino ha pochi pronomi e molte funzioni per ciascuno. La soluzione non è memorizzare ogni caso, ma controllare sempre <b>chi è il soggetto</b>, <b>qual è il verbo</b> e <b>se c'è una preposizione</b>.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il dativo singolare di «tu»?",
+      "opzioni": [
+        "tui, che è il genitivo",
+        "tibi, che significa «a te»",
+        "te, che è accusativo e ablativo",
+        "vobis, che è plurale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "tibi, che significa «a te»",
+      "spiegazione": "Il dativo di tu è tibi, «a te». Tui è il genitivo, te l'accusativo e l'ablativo, vobis il dativo di vos."
+    },
+    {
+      "domanda": "Perché in «Ego te laudo, tu me vituperas» compaiono ego e tu?",
+      "opzioni": [
+        "Perché senza i pronomi il verbo non indicherebbe la persona",
+        "Perché i pronomi sono obbligatori con il presente",
+        "Perché sottolineano il contrasto tra le due persone",
+        "Perché i verbi sono impersonali e il soggetto va espresso"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Perché sottolineano il contrasto tra le due persone",
+      "spiegazione": "Le persone sono già nel verbo; i pronomi servono per il contrasto: «io lodo te, tu invece biasimi me»."
+    },
+    {
+      "domanda": "Traduci «Servus se in horto celavit» (celo: nascondere).",
+      "opzioni": [
+        "Il servo lo nascose nel giardino, un'altra persona",
+        "Il servo si nasconderà nel giardino",
+        "Il servo si nasconde nel giardino",
+        "Il servo si nascose nel giardino"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il servo si nascose nel giardino",
+      "spiegazione": "se è riflessivo (riferito a servus) e celavit è perfetto: «si nascose». «Lo nascose» tratta se come pronome di un'altra persona; «si nasconderà» usa il futuro; «si nasconde» il presente."
+    },
+    {
+      "domanda": "Qual è la forma corretta per «con noi»?",
+      "opzioni": [
+        "nobiscum",
+        "cum nos",
+        "nosque",
+        "nostrum"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nobiscum",
+      "spiegazione": "Con cum e i pronomi personali si ottiene nobiscum (nobis + cum). Cum nos sarebbe un accusativo, dopo cum serve l'ablativo."
+    },
+    {
+      "domanda": "Delle forme ego, mei, mihi, me, nos, nobis, tui, te, quante appartengono al pronome ego (1ª persona singolare)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Nos e nobis sono plurali; tui e te sono di tu.",
+      "spiegazione": "ego, mei, mihi, me: 4. nos e nobis sono di nos (plurale), tui e te di tu."
+    },
+    {
+      "domanda": "Il singolare di ego ha le forme ego, mei, mihi, me, me; il riflessivo ha sui, sibi, se, se. Quante forme diverse ci sono in tutto (togliendo le ripetizioni all'interno di ciascun pronome)?",
+      "risposta_numerica": 7,
+      "tolleranza": 0,
+      "suggerimento": "Conta prima le forme diverse di ego, poi quelle del riflessivo, poi somma.",
+      "spiegazione": "ego: ego, mei, mihi, me (4 forme diverse). Riflessivo: sui, sibi, se (3). Totale 4 + 3 = 7."
+    },
+    {
+      "domanda": "In quale frase il pronome «eum» indica sicuramente una persona diversa dal soggetto?",
+      "opzioni": [
+        "Caesar se laudat",
+        "Caesar eum laudat",
+        "Caesar suum amicum laudat",
+        "Caesar secum venit"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Caesar eum laudat",
+      "spiegazione": "Il riflessivo (se, suus, secum) torna sul soggetto. Eum è un pronome non riflessivo e indica un'altra persona."
+    }
+  ]
+}

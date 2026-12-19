@@ -1,0 +1,117 @@
+{
+  "id": "ch42",
+  "titolo": "Proust: proporzioni definite",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "L'acqua del Po e quella del mare, a Cagliari o a Tokyo, ha sempre la stessa composizione. Non è un caso: è una legge.",
+    "goals": [
+      "Enunciare la legge di Proust",
+      "Calcolare le masse in un composto",
+      "Distinguere composto e miscuglio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Legge di Proust</b> (proporzioni definite e costanti): in un composto gli elementi sono presenti in <b>rapporto di massa costante</b>, indipendente dall'origine del campione e dal modo in cui è stato preparato. Nell'acqua il rapporto di massa idrogeno : ossigeno è sempre <b>1 : 8</b>.",
+      "spiegazioni_alternative": [
+        "Come una ricetta fissa: per fare un panino servono sempre 1 fetta di pane e 1 di formaggio. Se cambi le proporzioni non è più quel panino."
+      ],
+      "esempio_svolto": [
+        "18 g di acqua",
+        "H : O = 1 : 8 → 9 parti in tutto",
+        "H = 18 / 9 = <b>2 g</b>, O = 2 × 8 = <b>16 g</b>"
+      ],
+      "prova": {
+        "domanda": "In 27 g di acqua (rapporto 1:8) quanto idrogeno c'è?",
+        "opzioni": [
+          "3 g",
+          "24 g",
+          "9 g",
+          "1 g"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "27 / 9 = 3."
+      },
+      "perche": "È ciò che distingue un composto da un miscuglio, dove le proporzioni cambiano a piacere."
+    },
+    {
+      "testo": "<b>Uso della legge</b>: se un campione di un composto ha rapporto noto, si calcola quanto di un elemento serve per reagire con una certa massa dell'altro. Per l'acqua: 4 g di idrogeno richiedono 32 g di ossigeno. Se ne metti di più, l'eccesso <b>non reagisce</b> e resta come reagente in eccesso.",
+      "spiegazioni_alternative": [
+        "Come per un set di piatti e bicchieri 1:1: se hai 5 piatti e 3 bicchieri, fai solo 3 coppie. Avanzano 2 piatti."
+      ],
+      "esempio_svolto": [
+        "6 g di H e 40 g di O (rapporto 1:8)",
+        "Servono 8 × 6 = 48 g di O per 6 g di H, ma ce ne sono solo 40: l'ossigeno è il <b>reagente limitante</b>.",
+        "H che reagisce = 40 / 8 = 5 g. Acqua prodotta = 5 + 40 = <b>45 g</b>. Restano 1 g di H."
+      ],
+      "prova": {
+        "domanda": "Se i reagenti non sono nella proporzione giusta…",
+        "opzioni": [
+          "il reagente in eccesso resta inutilizzato",
+          "la reazione non avviene",
+          "si forma un composto diverso",
+          "si perde massa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Reagente limitante."
+      },
+      "perche": "Capire questo permette di prevedere quanto prodotto si ottiene e cosa avanza."
+    },
+    {
+      "testo": "Il rapporto di massa nei composti dipende dagli <b>atomi</b>, non dalla quantità: lo stesso composto ha sempre la stessa formula. Due composti con gli stessi elementi ma rapporti diversi (come CO e CO₂) sono <b>sostanze diverse</b>: ne parla la legge di Dalton, nella prossima lezione.",
+      "prova": {
+        "domanda": "Un composto ha composizione…",
+        "opzioni": [
+          "costante",
+          "variabile a piacere",
+          "dipende dal luogo",
+          "dipende dal volume"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Legge di Proust."
+      },
+      "perche": "Da qui si capisce perché un composto va indicato con una formula precisa."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Idrogeno contenuto in 36 g di acqua (rapporto H:O = 1:8), in grammi:",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "Parti totali = 9.",
+      "spiegazione": "36 / 9 = 4."
+    },
+    {
+      "domanda": "Ossigeno in 36 g di acqua, in grammi:",
+      "risposta_numerica": 32,
+      "tolleranza": 0.1,
+      "suggerimento": "8 parti su 9.",
+      "spiegazione": "36 − 4 = 32."
+    },
+    {
+      "domanda": "La legge di Proust distingue…",
+      "opzioni": [
+        "un composto da un miscuglio",
+        "un gas da un liquido",
+        "un atomo da una molecola",
+        "un metallo da un non metallo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un composto da un miscuglio",
+      "spiegazione": "Proporzioni fisse."
+    },
+    {
+      "domanda": "Il reagente che finisce per primo si chiama…",
+      "opzioni": [
+        "limitante",
+        "in eccesso",
+        "catalizzatore",
+        "solvente"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "limitante",
+      "spiegazione": "Limita la quantità di prodotto."
+    }
+  ]
+}

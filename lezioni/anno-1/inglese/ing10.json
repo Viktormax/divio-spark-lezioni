@@ -1,0 +1,127 @@
+{
+  "id": "ing10",
+  "titolo": "Offerte, promesse, possibilità e prime frasi con if",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Will serve anche per promettere e offrire. Might serve per dire «forse». E con if puoi dire che cosa succede se...",
+    "goals": [
+      "Fare offerte e promesse con will e shall",
+      "Esprimere possibilità con might e may",
+      "Usare probably, definitely, perhaps",
+      "Formare la prima frase condizionale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Offerte, promesse, decisioni</b> con <b>will</b>: <i>I'll carry your bag</i>, <i>I'll help you</i>, <i>I promise I'll call you</i>. Per proporre: <b>Shall I...?</b> (<i>Shall I open the window?</i>) e <b>Shall we...?</b> (<i>Shall we go?</i>). <b>Possibilità</b>: <b>might</b> e <b>may</b> + verbo base: <i>It might rain</i> (forse piove), <i>I may go to the party</i> (forse vado). Non hanno la -s alla terza persona: <i>She might come</i>. <b>Avverbi</b> prima del verbo principale: <b>definitely</b> (sicuramente), <b>probably</b> (probabilmente), <b>perhaps / maybe</b> all'inizio: <i>I'll definitely call you</i>, <i>He'll probably be late</i>, <i>Maybe we'll go</i>. Posizione: <b>dopo will</b>, ma <b>prima di won't</b>: <i>I definitely won't go</i>.",
+      "spiegazioni_alternative": [
+        "Shall I...? = vuoi che io...? Might/may = forse.",
+        "Probably/definitely dopo will, prima di won't."
+      ],
+      "esempio_svolto": [
+        "Metti in ordine",
+        "«go / probably / I'll / to the party» → I'll probably go to the party."
+      ],
+      "prova": {
+        "domanda": "Quale frase esprime una possibilità?",
+        "opzioni": [
+          "It might snow.",
+          "It snows.",
+          "It snowed.",
+          "It's snowing."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Might = forse."
+      },
+      "perche": "Questi piccoli avverbi rendono il tuo inglese molto più naturale: nessuno dice solo «I will» o «I won't», e il tono cambia tutto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Prima frase condizionale (first conditional).</b> Serve a dire che cosa accadrà <b>se</b> si verifica una condizione probabile. Struttura: <b>If + present simple, will + verbo base</b>. <i>If it rains, we'll stay at home.</i> <i>If you study, you'll pass the test.</i> L'ordine si può invertire senza cambiare il senso: <i>We'll stay at home if it rains</i> (senza virgola). Errore tipico: dopo <b>if</b> non si usa will: <i>If it will rain...</i> è sbagliato. Si può usare anche <b>unless</b> (= if not): <i>I'll go unless it rains</i>. Con <b>when</b> si parla di un fatto certo: <i>When I get home, I'll call you</i>.",
+      "spiegazioni_alternative": [
+        "If + present simple, will + base.",
+        "Unless = if not."
+      ],
+      "esempio_svolto": [
+        "Completa",
+        "If we ___ (win), we ___ (celebrate). → If we win, we'll celebrate."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "If I see her, I'll tell her.",
+          "If I will see her, I tell her.",
+          "If I see her, I told her.",
+          "If I'll see her, I'll tell her."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "If + present, will + base."
+      },
+      "perche": "In italiano diciamo «se piove, resteremo» con il futuro; in inglese dopo if si resta al presente: è un errore classico di chi traduce parola per parola.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«___ I open the window?» (vuoi che io...?)",
+      "opzioni": [
+        "Shall",
+        "Will",
+        "Do",
+        "Am"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Shall",
+      "spiegazione": "Shall I...?"
+    },
+    {
+      "domanda": "Quale significa «forse domani piove»?",
+      "opzioni": [
+        "It might rain tomorrow.",
+        "It rained tomorrow.",
+        "It rains yesterday.",
+        "It will not rain."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "It might rain tomorrow.",
+      "spiegazione": "Might."
+    },
+    {
+      "domanda": "If you ___ hard, you'll pass the test.",
+      "opzioni": [
+        "study",
+        "will study",
+        "studied",
+        "studying"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "study",
+      "spiegazione": "Dopo if: present simple."
+    },
+    {
+      "domanda": "Posizione dell'avverbio: «I ___ won't go.»",
+      "opzioni": [
+        "definitely",
+        "go definitely",
+        "definite",
+        "definitely not"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "definitely",
+      "spiegazione": "Prima di won't."
+    },
+    {
+      "domanda": "Unless significa…",
+      "opzioni": [
+        "a meno che (if not)",
+        "quando (when)",
+        "sempre (always)",
+        "dopo che (after)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a meno che (if not)",
+      "spiegazione": "I'll go unless it rains."
+    }
+  ]
+}

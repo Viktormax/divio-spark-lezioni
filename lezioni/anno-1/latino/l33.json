@@ -1,0 +1,149 @@
+{
+  "id": "l33",
+  "titolo": "Temi in -i, nomi in -ium e riassunto",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Hostis, civis, mare, animal: alcuni nomi della 3ª hanno una -i- in più. Ti serve un criterio per riconoscerli e un quadro d'insieme di tutte le declinazioni studiate.",
+    "goals": [
+      "Riconoscere i nomi con tema in -i",
+      "Conoscere le differenze: -ium, -ia, -i",
+      "Riconoscere la declinazione dal genitivo",
+      "Fare il quadro delle tre declinazioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Temi in -i</b>. Hanno <b>genitivo plurale in -ium</b> e, per i neutri, nominativo plurale in <b>-ia</b>. Sono: (1) i nomi <b>parisillabi</b> in -is, -es: <b>hostis, hostis</b> (nemico; gen. plur. hostium), <b>civis, civis</b> (cittadino; civium), <b>ignis, ignis</b>; (2) i nomi <b>monosillabi con tema in due consonanti</b>: <b>urbs, urbis</b> (urbium), <b>mons, montis</b> (montium), <b>nox, noctis</b> (noctium), <b>ars, artis</b>, <b>pars, partis</b>; (3) i neutri in <b>-e, -al, -ar</b>: <b>mare, maris</b>, <b>animal, animalis</b>, <b>exemplar, exemplaris</b>: abl. sing. in <b>-i</b> (mari, animali), nom./acc. plur. <b>-ia</b> (maria, animalia), gen. plur. <b>-ium</b> (marium, animalium).",
+      "spiegazioni_alternative": [
+        "Test per il genere m./f.: parisillabo? (hostis: sì, hostium). Monosillabo con due consonanti nel tema? (urbs: sì, urbium).",
+        "Eccezioni parisillabe con -um: <b>pater, mater, frater, canis, iuvenis, senex</b> (patrum, canum, iuvenum): non hanno -ium."
+      ],
+      "esempio_svolto": [
+        "<b>Hostes urbem oppugnant.</b> I nemici assediano la città.",
+        "<b>Civium virtus magna est.</b> Il valore dei cittadini è grande.",
+        "<b>Animalia in maribus vivunt.</b> Gli animali vivono nei mari."
+      ],
+      "prova": {
+        "domanda": "Genitivo plurale di \"civis\":",
+        "opzioni": [
+          "civium",
+          "civum",
+          "civibus",
+          "cives"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tema in -i."
+      },
+      "perche": "Nell'antico latino questi nomi avevano un tema in -i- che si è conservato in alcune forme: gen. plur. -ium, acc. plur. -is (invece di -es, che prevale con il tempo), abl. sing. -i per i neutri."
+    },
+    {
+      "testo": "<b>Individuare la declinazione dal genitivo</b>. <b>-ae</b>: 1ª (rosa, rosae); <b>-i</b>: 2ª (dominus, domini); <b>-is</b>: 3ª (rex, regis); <b>-us</b>: 4ª (che vedrai in 2°; manus, manus); <b>-ei</b>: 5ª (res, rei). Nel lemma il genitivo è sempre dato. Quando traduci una forma isolata, ragiona così: (1) la desinenza è compatibile con più declinazioni? (es. -is: dativo/ablativo plurale di 1ª e 2ª, genitivo singolare di 3ª); (2) controlla il lemma; (3) controlla il contesto.",
+      "spiegazioni_alternative": [
+        "Allenamento: cercare di classificare 5-10 nomi al giorno dal solo genitivo."
+      ],
+      "esempio_svolto": [
+        "<b>Urbis</b> → urbs, urbis (3ª); <b>puellis</b> → puella (1ª) dat./abl. plur.; <b>servis</b> → servus (2ª); <b>regis</b> → rex (3ª) gen. sing."
+      ],
+      "prova": {
+        "domanda": "Un nome con genitivo \"-is\" è di…",
+        "opzioni": [
+          "3ª declinazione",
+          "1ª",
+          "2ª",
+          "4ª"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "rex, regis."
+      },
+      "perche": "La stessa desinenza compare in declinazioni diverse: -is può essere gen. sing. (3ª), dat./abl. plur. (1ª e 2ª). Solo il lemma e il contesto sciolgono il dubbio."
+    },
+    {
+      "testo": "<b>Quadro riassuntivo e frasi</b>. 1ª decl. rosa (f.), poeta (m.), nom. -a, gen. -ae; 2ª decl. dominus (m.), puer (m.), templum (n.): gen. -i; 3ª decl. rex (m., f.), nomen (n.), hostis (i-stem), mare (i-stem n.): gen. -is. Esercizio: <b>Hostes cum rege ad urbem veniunt, civium virtutem timent.</b> hostes (nom. plur.) cum rege (compagnia) ad urbem (moto a luogo); civium (gen. plur.) virtutem (acc.) timent: I nemici vengono verso la città con il re, temono il valore dei cittadini. <b>Mare aquam pulchram habet.</b> Il mare ha acqua bella (habet).",
+      "spiegazioni_alternative": [
+        "Quando trovi un nome nuovo, scrivi lemma, genere, declinazione, caso e funzione: è l'analisi grammaticale completa."
+      ],
+      "esempio_svolto": [
+        "<b>Rex civibus pacem dat.</b> Il re dà la pace ai cittadini."
+      ],
+      "prova": {
+        "domanda": "\"Maria\" (plurale di mare) è…",
+        "opzioni": [
+          "nom. o acc. plurale neutro",
+          "femminile singolare",
+          "genitivo singolare",
+          "ablativo plurale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Neutro -ia."
+      },
+      "perche": "Con tre declinazioni, tre coniugazioni, tre tempi e i complementi principali puoi leggere un numero molto ampio di frasi autentiche: il primo anno è un percorso di base completo."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Genitivo plurale di \"urbs\":",
+      "opzioni": [
+        "urbium",
+        "urbum",
+        "urbis",
+        "urbibus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "urbium",
+      "spiegazione": "Due consonanti."
+    },
+    {
+      "domanda": "Ablativo singolare di \"mare\":",
+      "opzioni": [
+        "mari",
+        "mare",
+        "mari-e",
+        "mari-bus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "mari",
+      "spiegazione": "Neutro i-stem."
+    },
+    {
+      "domanda": "Genitivo plurale di \"pater\":",
+      "opzioni": [
+        "patrum",
+        "patrium",
+        "patris",
+        "patribus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "patrum",
+      "spiegazione": "Eccezione."
+    },
+    {
+      "domanda": "Nom. plur. di \"animal\":",
+      "opzioni": [
+        "animalia",
+        "animales",
+        "animalis",
+        "animalibus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "animalia",
+      "spiegazione": "-ia."
+    },
+    {
+      "domanda": "Il lemma \"hostis, -is\" è di…",
+      "opzioni": [
+        "3ª, con tema in -i",
+        "2ª, come dominus",
+        "1ª, come rosa",
+        "4ª, come manus"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3ª, con tema in -i",
+      "spiegazione": "Genitivo -is."
+    }
+  ]
+}

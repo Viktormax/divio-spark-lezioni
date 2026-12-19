@@ -1,0 +1,130 @@
+{
+  "id": "cm2",
+  "titolo": "Sorgenti del campo: fili, spire e solenoidi",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Nel 1820 Ørsted vide un ago di bussola deviarsi vicino a un filo con corrente: elettricità e magnetismo sono la stessa cosa. Da qui nascono elettromagneti e motori.",
+    "goals": [
+      "Calcolare B di un filo rettilineo",
+      "Calcolare B al centro di una spira",
+      "Calcolare B di un solenoide",
+      "Enunciare la legge di Ampère e Biot-Savart"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Esperimento di Ørsted</b>: una corrente crea un campo magnetico. Il filo rettilineo indefinito produce linee circolari attorno a sé (verso: regola della mano destra, pollice nel verso di i, dita avvolte nel verso di B). <b>Legge di Biot-Savart (per il filo)</b>: <b>B = μ₀·i/(2π·r)</b>, con <b>μ₀ = 4π×10⁻⁷ T·m/A</b> (permeabilità del vuoto). B diminuisce come 1/r.",
+      "spiegazioni_alternative": [
+        "Pollice nel verso della corrente: le altre dita girano come B.",
+        "Corrente raddoppiata = campo raddoppiato, distanza raddoppiata = campo dimezzato."
+      ],
+      "esempio_svolto": [
+        "Filo con i = 10 A, r = 5 cm",
+        "B = 4π×10⁻⁷·10/(2π·0,05) = <b>4×10⁻⁵ T</b> (circa il campo terrestre)"
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la distanza dal filo, B…",
+        "opzioni": [
+          "si dimezza",
+          "si quadruplica",
+          "resta",
+          "raddoppia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "B ∝ 1/r."
+      },
+      "perche": "Il campo è circolare perché non c'è alcuna direzione privilegiata attorno al filo, a parte quella della corrente. Il fattore 2πr è la lunghezza della circonferenza: la <b>circuitazione</b> di B vale μ₀i."
+    },
+    {
+      "testo": "<b>Forza tra fili paralleli</b>: due correnti parallele si <b>attraggono</b> (antiparallele si respingono) con forza per unità di lunghezza <b>F/L = μ₀·i₁·i₂/(2π·d)</b>. Questo ha definito l'<b>ampere</b>: 1 A è la corrente che in due fili paralleli a 1 m produce 2×10⁻⁷ N/m (definizione storica). <b>Spira circolare</b> di raggio R: al centro <b>B = μ₀·i/(2R)</b>.",
+      "spiegazioni_alternative": [
+        "Correnti concordi = attrazione (al contrario delle cariche!).",
+        "Spira: il campo al centro è lo stesso di un piccolo magnete con asse ⟂ al piano."
+      ],
+      "esempio_svolto": [
+        "Due fili con 5 A, d = 2 cm",
+        "F/L = 4π×10⁻⁷·25/(2π·0,02) = <b>2,5×10⁻⁴ N/m</b>",
+        "Spira R = 5 cm, i = 2 A: B = 4π×10⁻⁷·2/(0,1) = 2,5×10⁻⁵ T."
+      ],
+      "prova": {
+        "domanda": "Due correnti parallele e concordi si…",
+        "opzioni": [
+          "attraggono",
+          "respingono",
+          "ignorano",
+          "annullano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Concordi = attrazione."
+      },
+      "perche": "Il primo filo crea un campo B₁ nel punto dove c'è il secondo; la corrente del secondo, in quel campo, subisce F = i₂LB₁. È il terzo principio: la forza è reciproca."
+    },
+    {
+      "testo": "<b>Solenoide</b>: bobina lunga di N spire su lunghezza L. All'interno il campo è <b>uniforme</b>: <b>B = μ₀·n·i</b>, con <b>n = N/L</b> (spire per metro); fuori è quasi nullo. Con un nucleo di ferro B cresce di migliaia di volte (<b>μ_r</b>, permeabilità relativa): è l'<b>elettromagnete</b>. <b>Legge di Ampère</b>: ∮B·dl = μ₀·i_concatenata, utile per calcolare i campi con simmetria (come Gauss per E).",
+      "spiegazioni_alternative": [
+        "Solenoide = \"magnete controllabile\": si accende e spegne con la corrente.",
+        "Materiali: diamagnetici (B si riduce di poco), paramagnetici (aumenta poco), ferromagnetici (aumenta molto, con isteresi)."
+      ],
+      "esempio_svolto": [
+        "N = 500 spire su 25 cm, i = 2 A",
+        "n = 2000 spire/m; B = 4π×10⁻⁷·2000·2 = <b>5,0×10⁻³ T</b>",
+        "Con ferro (μ_r ≈ 1000): ≈ 5 T teorici (in pratica la saturazione limita a circa 1-2 T)."
+      ],
+      "prova": {
+        "domanda": "Il campo dentro un solenoide ideale è…",
+        "opzioni": [
+          "uniforme",
+          "nullo",
+          "radiale",
+          "variabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "B = μ₀ni."
+      },
+      "perche": "Ogni spira produce un campo concorde all'interno e opposto all'esterno: dentro si sommano, fuori si cancellano quasi del tutto. Il ferro si magnetizza (i domini si allineano) e amplifica il campo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Filo i = 20 A, r = 10 cm: B (µT)",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "μ₀i/(2πr).",
+      "spiegazione": "40 µT."
+    },
+    {
+      "domanda": "Spira R = 10 cm, i = 5 A: B centro (µT)",
+      "risposta_numerica": 31.4,
+      "tolleranza": 0.3,
+      "suggerimento": "μ₀i/2R.",
+      "spiegazione": "31,4 µT."
+    },
+    {
+      "domanda": "Solenoide n = 1000/m, i = 3 A: B (mT)",
+      "risposta_numerica": 3.77,
+      "tolleranza": 0.05,
+      "suggerimento": "μ₀ni.",
+      "spiegazione": "3,77 mT."
+    },
+    {
+      "domanda": "Due fili 10 A e 10 A, d = 1 m: F/L (µN/m)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.5,
+      "suggerimento": "μ₀i²/2πd.",
+      "spiegazione": "20 µN/m."
+    },
+    {
+      "domanda": "Correnti antiparallele in fili vicini…",
+      "opzioni": [
+        "si respingono",
+        "si attraggono",
+        "non interagiscono",
+        "si annullano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si respingono",
+      "spiegazione": "Opposte = repulsione."
+    }
+  ]
+}

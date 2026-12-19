@@ -1,0 +1,333 @@
+{
+  "id": "Z2in16",
+  "titolo": "Some, any, no e i loro composti",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Frigorifero aperto, ore otto di sera. «Is there anything to eat?» «There's nothing, but there are some eggs.» «Then let's make something.» Tre quantificatori e tre composti in tre battute: some, any, no, e le parole che ne nascono (something, anything, nothing).",
+    "goals": [
+      "Usare some e any con numerabili e non numerabili",
+      "Scegliere some nelle offerte e richieste",
+      "Formare e usare something, anyone, nobody, nowhere...",
+      "Evitare la doppia negazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Some</b> e <b>any</b> = «un po' di, alcuni». <b>Some</b> si usa nelle frasi <b>affermative</b>: <i>I have some friends. There is some milk.</i> <b>Any</b> si usa nelle <b>negative</b> e nelle <b>domande</b>: <i>I don't have any friends. Is there any milk?</i> Vanno con numerabili plurali (<i>some books</i>) e non numerabili (<i>some water</i>). Con un numerabile singolare si usa <i>a/an</i>.",
+      "esempio_svolto": [
+        "Scegli some o any",
+        "Frase: «There aren't ___ chairs in the room.»",
+        "Negativa: any.",
+        "Frase: There aren't any chairs in the room.",
+        "Affermativa: There are some chairs in the room."
+      ],
+      "prova": {
+        "domanda": "Completa: «Have you got ___ brothers or sisters?»",
+        "opzioni": [
+          "some",
+          "a",
+          "an",
+          "any"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Domanda: any."
+      },
+      "perche": "La regola dice «affermativa → some, negativa e domanda → any». Funziona per la maggior parte dei casi. Le eccezioni sono nella prossima carta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Le eccezioni</b>. Nelle <b>offerte</b> e nelle <b>richieste</b> si usa <b>some</b> anche in una domanda, perché ci si aspetta di sentire «sì»: <i>Would you like some tea? Can I have some water?</i> <b>Any</b> in una frase <b>affermativa</b> significa «qualsiasi, non importa quale»: <i>You can choose any book.</i> <b>Any</b> dopo <b>if</b>: <i>If you need any help, call me.</i>",
+      "esempio_svolto": [
+        "Scegli",
+        "Situazione: offri una fetta di torta.",
+        "Offerta: some.",
+        "Frase: Would you like some cake?",
+        "Se chiedi in generale: Is there any cake left?"
+      ],
+      "prova": {
+        "domanda": "Quale frase è un'offerta corretta?",
+        "opzioni": [
+          "Would you like any juice?",
+          "Would you like a juices?",
+          "Would you like an juice?",
+          "Would you like some juice?"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nelle offerte si usa some."
+      },
+      "perche": "Chi offre qualcosa pensa che l'altro accetterà. Per questo usa some, che è «positivo». Una domanda aperta («ce n'è?») è neutra e vuole any.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>No</b> e <b>none</b>. <b>No</b> + nome = «nessuno/niente» ed è seguito da un nome: <i>I have no money = I don't have any money.</i> Dopo <i>no</i> il verbo resta affermativo. <b>None</b> si usa da solo (o con <i>of</i>): <i>How many tickets have you got? None.</i> <i>None of my friends know.</i> In inglese si ha <b>una sola negazione</b> per frase: non si dice <i>I don't have no money</i>.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «I don't see nothing.»",
+        "Due negazioni: don't e nothing.",
+        "Soluzione A: I don't see anything.",
+        "Soluzione B: I see nothing."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "There aren't no milk in the fridge.",
+          "There is no milk in the fridge.",
+          "There isn't no milk in the fridge.",
+          "There is not none milk in the fridge."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Una sola negazione: no + nome."
+      },
+      "perche": "In italiano la doppia negazione è obbligatoria («non vedo niente»). In inglese non si può. Questo è uno degli errori più frequenti degli studenti italiani.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I composti</b>. Si formano con <b>some / any / no / every</b> + <b>-thing, -one, -body, -where</b>. <i>something, anything, nothing, everything</i> (cose). <i>someone, anyone, no one, everyone</i> (persone; anche <i>-body</i>). <i>somewhere, anywhere, nowhere, everywhere</i> (luoghi). Le regole di some/any valgono anche qui: <i>I saw someone. I didn't see anyone. I saw no one.</i> Il verbo è <b>singolare</b>: <i>Everyone is here.</i>",
+      "esempio_svolto": [
+        "Costruisci la parola",
+        "Frase: «I can't find my keys ___.»",
+        "Negativa, luogo: anywhere.",
+        "Frase: I can't find my keys anywhere.",
+        "Affermativa: I'm sure they are somewhere in the house."
+      ],
+      "prova": {
+        "domanda": "Completa: «Is there ___ here who speaks English?»",
+        "opzioni": [
+          "no one",
+          "everything",
+          "anyone",
+          "someone"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Domanda su una persona: anyone."
+      },
+      "perche": "Una volta capito somewhere, anywhere e nowhere, hai capito tutta la famiglia. Cambia solo l'ultimo pezzo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errori da evitare</b>. 1) <b>Some in negativa</b>: <i>I don't have some money</i> è sbagliato, serve <i>any</i>. 2) <b>Verbo plurale con everyone</b>: <i>Everyone are happy</i> è sbagliato, serve <i>is</i>. 3) <b>Aggettivo prima del composto</b>: si dice <i>something interesting</i>, non <i>interesting something</i>. 4) <b>Doppia negazione</b>. Per ricordare: gli aggettivi vengono <b>dopo</b> -thing, -one, -where.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «Everybody are late and there isn't nothing to do.»",
+        "Tre errori: are, isn't, nothing.",
+        "Frase corretta: Everybody is late and there isn't anything to do.",
+        "Oppure: ...and there is nothing to do."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "I want some cold thing to drink to.",
+          "I want somethings cold to drink.",
+          "I want something cold to drink.",
+          "I want cold something to drink."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'aggettivo segue il composto: something cold."
+      },
+      "perche": "Prima di scrivere, conta le negazioni e controlla il tipo di frase: affermativa, negativa o domanda."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Completa: «I haven't got ___ time today.»",
+      "opzioni": [
+        "any",
+        "some",
+        "a",
+        "no"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "any",
+      "spiegazione": "Negativa: any."
+    },
+    {
+      "domanda": "Completa: «Would you like ___ more rice?»",
+      "opzioni": [
+        "a",
+        "none",
+        "some",
+        "any"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "some",
+      "spiegazione": "Offerta: some."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "I have nothing to say.",
+        "I don't have nothing to say.",
+        "I haven't nothing to say.",
+        "I not have nothing to say."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I have nothing to say.",
+      "spiegazione": "Una sola negazione."
+    },
+    {
+      "domanda": "Completa: «There is ___ in the garden. It's empty.»",
+      "opzioni": [
+        "nobody",
+        "anybody",
+        "somebody",
+        "everybody"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nobody",
+      "spiegazione": "La frase dice che è vuoto: nobody (no one)."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Every one are happy today.",
+        "Everyones is happy today.",
+        "Everyone is happy today.",
+        "Everyone are happy today."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Everyone is happy today.",
+      "spiegazione": "Everyone vuole il verbo al singolare."
+    },
+    {
+      "domanda": "Completa: «I'm looking for ___ interesting to read.»",
+      "opzioni": [
+        "something",
+        "anything",
+        "nothing",
+        "any thing"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "something",
+      "spiegazione": "Affermativa, cerchi qualcosa: something."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "She knows no one here.",
+        "She knows someone here.",
+        "She doesn't know no one here.",
+        "She doesn't know anyone here."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "She doesn't know no one here.",
+      "spiegazione": "Doppia negazione: doesn't + no one."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in16-a",
+      "type": "completa",
+      "lez": "Z2in16",
+      "liv": "base",
+      "titolo": "Some, any, no",
+      "q": "Completa con some, any o no.",
+      "lingua": "en",
+      "righe": [
+        "I have {{t:some}} friends in London.",
+        "There isn't {{t:any}} milk in the fridge.",
+        "Would you like {{t:some}} tea?",
+        "There is {{t:no}} time to waste."
+      ],
+      "hint": [
+        "Affermativa: some. Negativa e domanda: any. No = not any."
+      ],
+      "svolto": [
+        "Affermativa: some.",
+        "Negativa: any.",
+        "Offerta: some.",
+        "No + nome."
+      ]
+    },
+    {
+      "id": "esz2in16-b",
+      "type": "completa",
+      "lez": "Z2in16",
+      "liv": "medio",
+      "titolo": "Composti",
+      "q": "Completa con something, anything, nothing, someone, anyone, nobody, somewhere o anywhere.",
+      "lingua": "en",
+      "righe": [
+        "I can't find my keys {{t:anywhere}} .",
+        "Is there {{t:anyone|anybody}} here who speaks English?",
+        "I'm hungry. Is there {{t:anything}} to eat?",
+        "She is looking for {{t:something|someone}} interesting to read.",
+        "{{t:Nobody|No one}} knows the answer: it is a secret."
+      ],
+      "hint": [
+        "Negativa e domanda: any-. Frase negativa con verbo affermativo: no-."
+      ],
+      "svolto": [
+        "Negativa: anywhere.",
+        "Domanda su persone: anyone.",
+        "Domanda su cose: anything.",
+        "Affermativa: something.",
+        "Nobody + verbo affermativo."
+      ]
+    },
+    {
+      "id": "esz2in16-c",
+      "type": "problema",
+      "lez": "Z2in16",
+      "liv": "verifica",
+      "titolo": "Una sola negazione",
+      "q": "Scegli la frase corretta.",
+      "lingua": "en",
+      "min": 6,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "I don't see anything.",
+            "I don't see nothing.",
+            "I not see anything nothing.",
+            "I doesn't see anything."
+          ],
+          "a": 0,
+          "svolto": [
+            "Una sola negazione: don't + anything."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "Every one are happy.",
+            "Everyone is happy.",
+            "Everyone are happy.",
+            "Everyones is happy."
+          ],
+          "a": 1,
+          "svolto": [
+            "Everyone vuole il verbo singolare."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "I want somethings cold to drink.",
+            "I want some cold thing drink.",
+            "I want something cold to drink.",
+            "I want cold something to drink."
+          ],
+          "a": 2,
+          "svolto": [
+            "L'aggettivo segue il composto."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «He has ___ friends here.» (nessuno)",
+          "sol": [
+            "no"
+          ],
+          "svolto": [
+            "No + nome, verbo affermativo."
+          ]
+        }
+      ]
+    }
+  ]
+}

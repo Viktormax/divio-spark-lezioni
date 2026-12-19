@@ -1,0 +1,126 @@
+{
+  "id": "gf1",
+  "titolo": "Il grafico di seno e coseno",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Segui l'altezza del punto che gira sul cerchio nel tempo e ottieni un'onda. È la forma del suono, della luce, della corrente di casa e di un'altalena. Qui disegni il seno e capisci perché ha proprio quella forma.",
+    "goals": [
+      "Leggere il grafico di sin x e cos x (la sinusoide)",
+      "Conoscere dominio, immagine e periodo 2π",
+      "Vedere che coseno e seno sono la stessa onda spostata"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Ogni angolo x ha un seno. Metti gli angoli (in radianti) sull'asse orizzontale e <b>sin x</b> su quello verticale: ottieni la <b>sinusoide</b>. Premi Avvia: l'altezza del punto sul cerchio viene \"srotolata\" nel grafico.",
+      "spiegazioni_alternative": [
+        "Immagina il faro di un porto che gira: visto di lato, il fascio sale e scende. Quel su e giù, nel tempo, è una sinusoide."
+      ],
+      "prova": {
+        "domanda": "Quanto vale sin x quando x = π/2?",
+        "opzioni": [
+          "1",
+          "0",
+          "−1",
+          "1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "A 90° il punto è in cima al cerchio: altezza 1."
+      },
+      "perche": "Il seno è l'altezza di P. Quando P sale il seno cresce fino a 1 (a 90°), poi scende, passa per 0 a 180°, arriva a −1 a 270° e torna a 0 dopo un giro. Il grafico è la storia di quell'altezza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Sul grafico leggi le proprietà. <b>Dominio</b>: tutti i numeri reali (puoi girare quanto vuoi). <b>Immagine</b>: i valori da −1 a 1. <b>Periodo</b>: 2π, dopo un giro il grafico si ripete uguale. Il seno è <b>dispari</b>: sin(−x) = −sin x.",
+      "approfondimento": "Dispari vuol dire che il grafico è simmetrico rispetto all'origine: ruotato di 180° intorno all'origine ricade su se stesso. Il coseno invece è <b>pari</b>: cos(−x) = cos x, simmetrico rispetto all'asse y.",
+      "spiegazioni_alternative": [
+        "Periodo = \"ogni quanto si ripete\". Per il seno una gobba su e una gobba giù fanno 2π, poi si ricomincia."
+      ],
+      "prova": {
+        "domanda": "Se sin x = 0,3, quanto vale sin(x + 2π)?",
+        "opzioni": [
+          "0,3",
+          "−0,3",
+          "0",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Aggiungere un periodo intero riporta allo stesso punto."
+      },
+      "perche": "Il punto sul cerchio non esce mai dal cerchio di raggio 1, quindi l'altezza sta tra −1 e 1. Dopo 2π è tornato dove era: per questo sin(x + 2π) = sin x.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>coseno</b> è l'ascissa di P. Il suo grafico (linea piena) è la stessa onda del seno (tratteggiata), ma <b>spostata a sinistra di π/2</b>: cos x = sin(x + π/2). Parte da 1 per x = 0, mentre il seno parte da 0.",
+      "spiegazioni_alternative": [
+        "Seno e coseno sono la stessa onda in anticipo o in ritardo di un quarto di giro. Spostandoti di 90° passi dall'una all'altra."
+      ],
+      "prova": {
+        "domanda": "Tra 0 e 2π (estremi inclusi) dove cos x vale 1?",
+        "opzioni": [
+          "x = 0 e x = 2π",
+          "x = π/2",
+          "x = π",
+          "x = 3π/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ascissa vale 1 solo quando il punto è sull'asse x a destra: all'inizio e dopo un giro."
+      },
+      "perche": "Il punto parte da (1, 0): ascissa 1, altezza 0. Il coseno \"arriva prima\" del seno di un quarto di giro.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il periodo di y = sin x?",
+      "opzioni": [
+        "2π",
+        "π",
+        "π/2",
+        "4π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2π",
+      "spiegazione": "Un giro completo: 2π."
+    },
+    {
+      "domanda": "Quali valori può assumere cos x?",
+      "opzioni": [
+        "Da −1 a 1",
+        "Da 0 a 1",
+        "Tutti i reali",
+        "Da −2 a 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Da −1 a 1",
+      "spiegazione": "L'ascissa del punto sul cerchio unitario sta tra −1 e 1."
+    },
+    {
+      "domanda": "Quanto vale cos(2π)?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "Dopo un periodo il grafico si ripete: è come cos 0.",
+      "spiegazione": "cos(2π) = cos 0 = 1."
+    },
+    {
+      "domanda": "Quale funzione è pari (simmetrica rispetto all'asse y)?",
+      "opzioni": [
+        "cos x",
+        "sin x",
+        "Entrambe",
+        "Nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "cos x",
+      "spiegazione": "cos(−x) = cos x."
+    },
+    {
+      "domanda": "Quanto vale sin(−π/2)?",
+      "risposta_numerica": -1,
+      "tolleranza": 0.01,
+      "suggerimento": "Il seno è dispari: sin(−x) = −sin x.",
+      "spiegazione": "sin(π/2) = 1, quindi sin(−π/2) = −1."
+    }
+  ]
+}

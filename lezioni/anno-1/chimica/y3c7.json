@@ -1,0 +1,197 @@
+{
+  "id": "y3c7",
+  "titolo": "Equazione di stato dei gas ideali e legge di Avogadro",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Le leggi di Boyle, Charles e Gay-Lussac presuppongono che la quantità di gas non cambi. L'equazione di stato PV = nRT le comprende tutte e permette di calcolare moli, masse e densità di un gas. È il ponte tra la mole e i volumi.",
+    "goals": [
+      "Enunciare la legge di Avogadro e il volume molare",
+      "Usare PV = nRT con le unità corrette",
+      "Calcolare massa molare e densità di un gas",
+      "Risolvere problemi sui volumi di gas prodotti in una reazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Avogadro</b>: volumi uguali di gas diversi, alla stessa T e P, contengono lo stesso numero di molecole. Conseguenza: i volumi dei gas che reagiscono stanno tra loro come numeri interi piccoli (2 L di H₂ + 1 L di O₂ → 2 L di vapore acqueo) e 1 mol di qualunque gas occupa lo stesso volume: a 0 °C e 1 atm (condizioni standard storiche, \"STP\") <b>22,41 L/mol</b>; a 25 °C e 1 atm 24,47 L/mol. (Lo standard IUPAC attuale è 1 bar: a 0 °C il volume molare è 22,71 L/mol.) Il testo specifica sempre le condizioni usate.",
+      "spiegazioni_alternative": [
+        "Per usare il volume molare servono due condizioni: gas e T, P precise."
+      ],
+      "esempio_svolto": [
+        "Quante moli in 11,2 L di O₂ a 0 °C e 1 atm? Quanti g?",
+        "n = 11,2/22,41 = <b>0,500 mol</b>.",
+        "M(O₂) = 32,0 g/mol; m = 0,500 · 32,0 = <b>16,0 g</b>."
+      ],
+      "prova": {
+        "domanda": "A parità di T e P, 1 L di H₂ e 1 L di CO₂ contengono…",
+        "opzioni": [
+          "lo stesso numero di molecole",
+          "lo stesso numero di atomi",
+          "la stessa massa",
+          "lo stesso numero di protoni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Legge di Avogadro: numero di molecole uguale (gli atomi di H₂ e CO₂ sono 2 e 3 per molecola)."
+      },
+      "perche": "Il volume molare non dipende dal tipo di gas ma dalle condizioni: l'ossigeno, l'azoto e l'idrogeno occupano lo stesso volume a pari T e P. È un risultato sorprendente, spiegato dal fatto che le molecole gassose sono molto distanti tra loro."
+    },
+    {
+      "testo": "<b>Equazione di stato</b>: <b>PV = nRT</b>, con R = 0,08206 L·atm/(mol·K) (= 8,314 J/(mol·K)). Unità: P in atm, V in L, T in K. Esempio: n di un gas in 5,0 L a 2,0 atm e 300 K: n = PV/RT = 2,0 · 5,0/(0,08206 · 300) = <b>0,406 mol</b>. Riconosci le tre leggi: n e T costanti → PV costante; n e P costanti → V ∝ T; n e V costanti → P ∝ T. E Avogadro: P e T costanti → V ∝ n.",
+      "approfondimento": "In unità SI R = 8,314 J/(mol·K), P in Pa, V in m³. R = 0,08206 L·atm/(mol·K) è lo stesso numero con altre unità: 8,314/101 325 · 1000.",
+      "esempio_svolto": [
+        "Moli di un gas in 5,0 L a 2,0 atm e 300 K; poi il volume molare a 25 °C e 1 atm.",
+        "n = 10,0/(0,08206 · 300) = <b>0,406 mol</b>.",
+        "V per 1 mol a 298,15 K e 1 atm: 0,08206 · 298,15/1,00 = <b>24,47 L</b>."
+      ],
+      "prova": {
+        "domanda": "Nell'equazione PV = nRT, la temperatura va espressa in…",
+        "opzioni": [
+          "kelvin",
+          "°C",
+          "°F",
+          "qualsiasi unità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "R è definita con T assoluta."
+      },
+      "perche": "L'equazione vale per il gas ideale, cioè con particelle puntiformi senza interazioni. Per i gas reali va bene a pressioni basse e temperature lontane da quelle di liquefazione."
+    },
+    {
+      "testo": "<b>Massa e densità di un gas</b>. Con n = m/M: <b>PV = (m/M)·RT</b>, da cui <b>M = mRT/(PV)</b> e la densità <b>d = m/V = PM/(RT)</b>. L'azoto N₂ (M = 28,0) a 25 °C e 1 atm: d = 28,0/24,47 = <b>1,14 g/L</b>. Un gas con d = 1,964 g/L a 0 °C e 1 atm ha M = 1,964 · 22,41 = <b>44,0 g/mol</b>: è CO₂. Il gas più denso dell'aria (M medio 29) si accumula in basso (CO₂, propano), uno meno denso sale (elio, M = 4,0).",
+      "esempio_svolto": [
+        "Un gas ha densità 1,964 g/L a 0 °C e 1 atm. Massa molare e identificazione (CO₂ 44,0; N₂O 44,0; C₃H₈ 44,1).",
+        "M = d · V_m = 1,964 · 22,41 = <b>44,0 g/mol</b>.",
+        "Con la massa molare si limitano le ipotesi, ma bisogna distinguere con altre proprietà (CO₂ e propano hanno la stessa M)."
+      ],
+      "prova": {
+        "domanda": "A parità di T e P, il gas più denso è quello con…",
+        "opzioni": [
+          "massa molare maggiore",
+          "volume molare maggiore",
+          "temperatura minore",
+          "più moli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "d = PM/(RT): d cresce con M."
+      },
+      "perche": "La densità di un gas dipende fortemente da T e P, non solo dalla sostanza: per questo si riportano sempre le condizioni. Il rapporto tra le masse molari dà il rapporto tra le densità a pari condizioni."
+    },
+    {
+      "testo": "<b>Volumi di gas nelle reazioni</b>. Esempio: CaCO₃ → CaO + CO₂. 10,0 g di CaCO₃ (M = 100,1) → n = 0,0999 mol di CaCO₃ → 0,0999 mol di CO₂ (rapporto 1 : 1). Volume a 0 °C e 1 atm: 0,0999 · 22,41 = <b>2,24 L</b>. A 25 °C e 1 atm: 0,0999 · 24,47 = <b>2,44 L</b>. Metodo: massa → moli (m/M) → moli del gas (rapporti della reazione bilanciata) → volume (PV = nRT).",
+      "esempio_svolto": [
+        "10,0 g di CaCO₃ si decompongono (CaCO₃ → CaO + CO₂). Volume di CO₂ a 0 °C, 1 atm e a 25 °C, 1 atm.",
+        "n = 10,0/100,1 = 0,0999 mol; rapporto 1 : 1.",
+        "0 °C: 0,0999 · 22,41 = <b>2,24 L</b>.",
+        "25 °C: 0,0999 · 24,47 = <b>2,44 L</b>."
+      ],
+      "prova": {
+        "domanda": "In una reazione tra gas a T e P costanti, il rapporto tra i volumi è uguale a quello tra…",
+        "opzioni": [
+          "le masse",
+          "le masse atomiche",
+          "i punti di ebollizione",
+          "le moli (coefficienti)"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Avogadro: volume ∝ moli."
+      },
+      "perche": "Per i gas il rapporto tra i volumi coincide con il rapporto tra le moli, se le condizioni sono uguali: 2 L di H₂ producono 2 L di vapore con 1 L di O₂ senza passare dalla mole. In tutti gli altri casi serve la mole."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) usare °C; (2) R con unità diverse da P e V (se P in kPa e V in L serve R = 8,314); (3) volume molare 22,4 L a condizioni non standard; (4) calcolare la massa molare con densità a condizioni diverse; (5) confondere \"n\" (moli) con \"N\" (molecole); (6) dimenticare che in una miscela la pressione totale è la somma delle parziali. Controllo: 1 mol a 0 °C e 1 atm ≈ 22,4 L; a 25 °C ≈ 24,5 L; se ottieni 224 L o 0,22 L, la conversione è sbagliata.",
+      "esempio_svolto": [
+        "Masse di 10,0 L di O₂ a 25 °C e 1,0 atm.",
+        "n = PV/RT = 10,0/(0,08206 · 298,15) = <b>0,409 mol</b>.",
+        "m = 0,409 · 32,0 = <b>13,1 g</b>."
+      ],
+      "prova": {
+        "domanda": "Quale volume occupano 2,0 mol di gas a 0 °C e 1 atm?",
+        "opzioni": [
+          "22,4 L",
+          "11,2 L",
+          "44,8 L",
+          "89,6 L"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2,0 · 22,4 = 44,8."
+      },
+      "perche": "Un controllo semplice sull'ordine di grandezza usa il volume molare: 0,5 mol dovrebbe stare intorno a 11-12 L a 0 °C, un pallone."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Moli di gas in 5,0 L a 2,0 atm e 300 K (R = 0,08206):",
+      "risposta_numerica": 0.406,
+      "tolleranza": 0.003,
+      "suggerimento": "n = PV/RT.",
+      "spiegazione": "10,0/24,62 = 0,406."
+    },
+    {
+      "domanda": "Volume (L) occupato da 1,0 mol di gas a 25 °C e 1 atm:",
+      "risposta_numerica": 24.47,
+      "tolleranza": 0.05,
+      "suggerimento": "V = nRT/P.",
+      "spiegazione": "0,08206 · 298,15 = 24,47."
+    },
+    {
+      "domanda": "Massa (g) di 10,0 L di O₂ a 25 °C e 1,0 atm (M = 32,0 g/mol):",
+      "risposta_numerica": 13.1,
+      "tolleranza": 0.1,
+      "suggerimento": "Prima le moli.",
+      "spiegazione": "0,409 · 32,0 = 13,1."
+    },
+    {
+      "domanda": "Densità (g/L) di N₂ (M = 28,0) a 25 °C e 1 atm:",
+      "risposta_numerica": 1.14,
+      "tolleranza": 0.01,
+      "suggerimento": "d = PM/(RT).",
+      "spiegazione": "28,0/24,47 = 1,144."
+    },
+    {
+      "domanda": "Un gas ha densità 1,964 g/L a 0 °C e 1 atm. Massa molare (g/mol):",
+      "risposta_numerica": 44,
+      "tolleranza": 0.2,
+      "suggerimento": "M = d · V_m con V_m = 22,41 L/mol.",
+      "spiegazione": "1,964 · 22,41 = 44,0."
+    },
+    {
+      "domanda": "Volume (L) di CO₂ a 0 °C e 1 atm da 10,0 g di CaCO₃ (CaCO₃ → CaO + CO₂, M = 100,1):",
+      "risposta_numerica": 2.24,
+      "tolleranza": 0.02,
+      "suggerimento": "Moli di CaCO₃ = moli di CO₂.",
+      "spiegazione": "0,0999 · 22,41 = 2,24."
+    },
+    {
+      "domanda": "Quanti L di H₂ (0 °C, 1 atm) si formano da 2,43 g di Mg con HCl in eccesso (Mg + 2HCl → MgCl₂ + H₂, Mg 24,3)?",
+      "risposta_numerica": 2.24,
+      "tolleranza": 0.02,
+      "suggerimento": "1 mol di Mg → 1 mol di H₂.",
+      "spiegazione": "0,100 mol · 22,41 = 2,24 L."
+    },
+    {
+      "domanda": "A pari T e P, 2 L di H₂ reagiscono con 1 L di O₂ per dare vapore acqueo. Il volume di acqua (a stessi T e P) è…",
+      "opzioni": [
+        "1 L",
+        "3 L",
+        "2 L",
+        "4 L"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2 L",
+      "spiegazione": "2 H₂ + O₂ → 2 H₂O: rapporti volumetrici 2 : 1 : 2."
+    },
+    {
+      "domanda": "Il volume molare di un gas a 0 °C e 1 atm è circa…",
+      "opzioni": [
+        "1 L/mol",
+        "24,5 L/mol",
+        "2,24 L/mol",
+        "22,4 L/mol"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "22,4 L/mol",
+      "spiegazione": "È il valore a 0 °C e 1 atm; 24,5 L/mol vale a 25 °C."
+    }
+  ]
+}

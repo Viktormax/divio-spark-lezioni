@@ -1,0 +1,384 @@
+{
+  "id": "Z5fb15",
+  "titolo": "Wittgenstein del Tractatus e Circolo di Vienna",
+  "anno": 5,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Novembre 1918: un prigioniero austriaco è chiuso in un campo di prigionia italiano, a Cassino. Nello zaino ha un manoscritto che, pensa, risolve nella sostanza tutti i problemi della filosofia. Si chiama Ludwig Wittgenstein e il libro è il Tractatus. Che cosa poteva esserci scritto in poche pagine di tanto radicale?",
+    "goals": [
+      "Collocare Wittgenstein nel suo tempo e il Tractatus nelle date",
+      "Spiegare la teoria raffigurativa del linguaggio",
+      "Spiegare che cosa si può dire e che cosa si può solo mostrare",
+      "Descrivere il Circolo di Vienna e il principio di verificazione",
+      "Indicare i problemi del verificazionismo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ludwig Wittgenstein</b> (1889-1951) nasce a Vienna in una delle famiglie più ricche d'Europa. Studia ingegneria, poi si appassiona alla logica e va a Cambridge da Bertrand Russell (1911). Durante la Prima guerra mondiale combatte come volontario nell'esercito austro-ungarico e completa il <i>Tractatus logico-philosophicus</i>, pubblicato in tedesco nel 1921 e in edizione bilingue nel 1922. Poi, convinto di aver finito, lascia la filosofia: fa il maestro elementare in paesi dell'Austria (1920-1926).",
+      "spiegazioni_alternative": [
+        "Tractatus = libro di Wittgenstein sul rapporto fra linguaggio, mondo e logica. Edizioni: 1921 (tedesco), 1922 (inglese)."
+      ],
+      "esempio_svolto": [
+        "Perché questo titolo",
+        "«Tractatus» è un trattato; «logico-philosophicus» indica la sua logica.",
+        "Il titolo latino richiama Spinoza (Z4) e il suo «Tractatus».",
+        "Il libro cerca la forma logica del linguaggio."
+      ],
+      "prova": {
+        "domanda": "In quale anno esce la prima edizione del Tractatus?",
+        "opzioni": [
+          "Nel 1953",
+          "Nel 1921",
+          "Nel 1889",
+          "Nel 1951"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'edizione tedesca esce nel 1921; quella inglese nel 1922."
+      },
+      "perche": "Il Tractatus è un libro breve, scritto in proposizioni numerate. Non si legge come un manuale: è un tentativo di mostrare, con la logica, che cosa si può dire in modo sensato.",
+      "interattivo": true
+    },
+    {
+      "testo": "La prima proposizione dice: «Il mondo è tutto ciò che accade», cioè l'insieme dei <b>fatti</b>, non delle cose. Una proposizione è una <b>raffigurazione</b> (<i>Bild</i>) di un fatto possibile: ha la stessa struttura logica di ciò che rappresenta, come una mappa ha la stessa struttura del territorio. Se il fatto è come dice, la proposizione è vera, altrimenti è falsa. Si dice che l'idea venne a Wittgenstein da una notizia di giornale su un processo in cui si usava un modellino per ricostruire un incidente.",
+      "spiegazioni_alternative": [
+        "Mondo = insieme dei fatti. Proposizione = immagine di un fatto possibile. Vera se il fatto c'è."
+      ],
+      "esempio_svolto": [
+        "Una mappa, una frase",
+        "La mappa mostra che una casa è accanto a un fiume.",
+        "Se nel territorio è così, la mappa è vera.",
+        "Per Wittgenstein vale lo stesso per «il gatto è sul tappeto»."
+      ],
+      "prova": {
+        "domanda": "Per il Tractatus, quando una proposizione è vera?",
+        "opzioni": [
+          "Quando è accettata dalla maggioranza",
+          "Quando è ripetuta da un'autorità",
+          "Quando è scritta in forma elegante",
+          "Quando il fatto che raffigura esiste"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La verità è corrispondenza fra immagine e fatto."
+      },
+      "perche": "Una proposizione è vera o falsa in base al confronto con i fatti. È un'idea semplice e potente: spiega perché possiamo capire frasi mai sentite, purché conosciamo la loro struttura.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il Tractatus traccia un confine: possiamo <b>dire</b> con senso solo ciò che si può raffigurare, cioè le proposizioni delle <b>scienze naturali</b>. Etica, estetica, senso della vita, «il mistico» non si possono dire: si <b>mostrano</b>. La settima proposizione, l'ultima, recita: «<b>Su ciò di cui non si può parlare, si deve tacere</b>». Wittgenstein dice anche che le sue stesse proposizioni sono come una <b>scala</b> da buttare via dopo che si è saliti. Il limite del linguaggio è il limite del mondo come lo conosciamo.",
+      "spiegazioni_alternative": [
+        "Dire = scienze naturali. Mostrare = logica, etica, estetica, mistico.",
+        "Settima proposizione: tacere su ciò che non si può dire."
+      ],
+      "esempio_svolto": [
+        "Dire o mostrare?",
+        "«L'acqua bolle a 100 °C»: si può dire (e controllare).",
+        "«Questa musica è bella»: si può mostrare, non dimostrare.",
+        "«Come devo vivere?»: per il Tractatus non ha una risposta che sia una proposizione della scienza."
+      ],
+      "prova": {
+        "domanda": "Che cosa si può soltanto «mostrare» secondo il Tractatus?",
+        "opzioni": [
+          "Le leggi della fisica sperimentale",
+          "I fatti del mondo naturale osservati",
+          "Etica, estetica e il senso della vita",
+          "I risultati dei calcoli matematici"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Per Wittgenstein sono fuori dal linguaggio dei fatti."
+      },
+      "perche": "Non è un invito al silenzio perché l'etica non conta: Wittgenstein dice, in una lettera, che la parte più importante del libro è quella che non vi è scritta. È il suo modo di rispettare ciò che non si può dimostrare."
+    },
+    {
+      "testo": "Negli anni Venti a Vienna si forma il <b>Circolo di Vienna</b>, guidato da <b>Moritz Schlick</b>, con Neurath, Carnap, Hahn, Feigl e altri. Si ispirano al Tractatus (letto a modo loro) e al positivismo di Comte e Mach. Il loro manifesto, <i>La concezione scientifica del mondo</i> (1929), propone una filosofia come analisi logica del linguaggio. Il loro <b>principio di verificazione</b> dice: una proposizione ha significato solo se si può verificare con l'esperienza (o è tautologia). Per questo la <b>metafisica</b> è senza senso. Questa posizione si chiama <b>neopositivismo</b> o positivismo logico.",
+      "approfondimento": "Carnap, nel 1932, usò come esempio di frase senza senso una formula di Heidegger («il nulla nullifica»). Il confronto fra analitici e continentali nasce anche da qui.",
+      "spiegazioni_alternative": [
+        "Principio di verificazione = il significato di una frase è il modo di verificarla.",
+        "Metafisica = frasi senza significato verificabile (per il Circolo)."
+      ],
+      "esempio_svolto": [
+        "Verificabile o no?",
+        "«Sulla Luna non c'è atmosfera»: verificabile con misure.",
+        "«Il nulla nullifica»: non si vede come verificarla.",
+        "Per il Circolo la seconda frase non ha significato."
+      ],
+      "prova": {
+        "domanda": "Che cosa afferma il principio di verificazione?",
+        "opzioni": [
+          "Una frase è vera solo se tutti la ripetono",
+          "Una frase ha senso se è espressa in forma poetica",
+          "Una frase ha senso solo se si può verificare",
+          "Una frase è vera se è scritta da uno scienziato"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il significato di una proposizione dipende dalla possibilità di verifica."
+      },
+      "perche": "Il neopositivismo è un positivismo con più logica: invece di dire «la metafisica è un'epoca passata», dice «le sue frasi non hanno significato verificabile». Una sentenza radicale.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il principio di verificazione ha un problema: non è a sua volta verificabile. E le <b>leggi universali</b> della scienza («tutti i metalli si dilatano col calore») non si possono verificare, perché richiederebbero infiniti casi. Il Circolo prova a correggerlo con «confermabilità» e «probabilità». Poi la storia lo disperde: nel 1936 Schlick è assassinato nell'università da un ex studente; nel 1938, con l'annessione dell'Austria, molti membri emigrano (Carnap, Neurath e altri). Intanto un giovane viennese propone un'altra strada: <b>Karl Popper</b>.",
+      "spiegazioni_alternative": [
+        "Problemi: il principio non è verificabile; le leggi universali non si verificano con un numero finito di casi.",
+        "Dopo il 1936-38 il Circolo si disperde; Popper propone la falsificabilità."
+      ],
+      "esempio_svolto": [
+        "Il problema delle leggi universali",
+        "Legge: «tutti i corvi sono neri».",
+        "Anche mille corvi neri non verificano «tutti».",
+        "Basta un solo corvo bianco per mostrare che è falsa."
+      ],
+      "prova": {
+        "domanda": "Perché il verificazionismo ha un problema con le leggi scientifiche universali?",
+        "opzioni": [
+          "Perché non si può verificare un numero infinito di casi",
+          "Perché le leggi scientifiche sono sempre false",
+          "Perché nessuno scienziato usa la verifica",
+          "Perché le leggi non parlano di fatti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Una legge universale ha infiniti casi: nessuna verifica è completa."
+      },
+      "perche": "Una teoria che pretende di essere razionale deve potersi applicare a sé stessa. È un criterio che vale anche per il verificazionismo, e anche per tutte le teorie del modulo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cos'è, per il Tractatus, il mondo?",
+      "opzioni": [
+        "L'insieme di tutte le cose",
+        "L'insieme delle idee",
+        "L'insieme delle parole",
+        "L'insieme dei fatti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "L'insieme dei fatti",
+      "spiegazione": "È la prima proposizione."
+    },
+    {
+      "domanda": "Che cosa significa che la proposizione è una «raffigurazione»?",
+      "opzioni": [
+        "È un disegno a colori dei fatti",
+        "Ha la stessa struttura logica del fatto che rappresenta",
+        "È una lista di parole senza ordine",
+        "È una pura convenzione senza legame col mondo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Ha la stessa struttura logica del fatto che rappresenta",
+      "spiegazione": "Come una mappa rispetto a un territorio."
+    },
+    {
+      "domanda": "Quale frase si può «dire» con senso per il Tractatus?",
+      "opzioni": [
+        "La vita umana ha un senso molto profondo",
+        "Quel quadro è bello in modo assoluto",
+        "La giustizia è un valore assoluto e universale",
+        "Il ghiaccio fonde a zero gradi a pressione normale"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il ghiaccio fonde a zero gradi a pressione normale",
+      "spiegazione": "È una proposizione delle scienze naturali."
+    },
+    {
+      "domanda": "Che cosa sostiene il principio di verificazione?",
+      "opzioni": [
+        "Ogni frase è vera se è bella e ben scritta",
+        "Il significato di una frase è il modo di verificarla",
+        "Solo le frasi religiose hanno un vero significato",
+        "Il significato dipende dai desideri di chi parla"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Il significato di una frase è il modo di verificarla",
+      "spiegazione": "È il principio del Circolo di Vienna."
+    },
+    {
+      "domanda": "Quale caso mostra un limite del verificazionismo?",
+      "opzioni": [
+        "Una legge universale non si verifica in tutti i casi",
+        "La frase «oggi piove» non si può mai verificare",
+        "La logica non si usa mai nella matematica pura",
+        "La metafisica è sempre vera, per definizione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Una legge universale non si verifica in tutti i casi",
+      "spiegazione": "Le leggi universali superano ogni numero finito di casi."
+    },
+    {
+      "domanda": "Che cosa succede al Circolo di Vienna negli anni Trenta?",
+      "opzioni": [
+        "Si trasferisce intero a Cambridge nel 1930",
+        "Diventa un partito politico di opposizione",
+        "Si disperde: Schlick è ucciso e molti emigrano",
+        "Si scioglie per mancanza di nuove idee"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Si disperde: Schlick è ucciso e molti emigrano",
+      "spiegazione": "La storia politica interrompe l'attività del gruppo."
+    },
+    {
+      "domanda": "Dal Tractatus (1921) alla morte di Wittgenstein (1951) passano…",
+      "risposta_numerica": 30,
+      "tolleranza": 0,
+      "suggerimento": "1951 meno 1921.",
+      "spiegazione": "1951 - 1921 = 30 anni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5fb-15-a",
+      "type": "ordina",
+      "lez": "Z5fb15",
+      "liv": "medio",
+      "titolo": "L’argomento del Tractatus",
+      "q": "Ordina i passaggi del Tractatus.",
+      "items": [
+        "Il mondo è l’insieme dei fatti",
+        "La proposizione raffigura un fatto possibile",
+        "È vera se il fatto raffigurato esiste",
+        "Ciò che non si può dire si mostra: etica, estetica, mistico",
+        "Su ciò di cui non si può parlare, si deve tacere"
+      ],
+      "hint": [
+        "Parti dal mondo, finisci con il silenzio."
+      ],
+      "svolto": [
+        "Mondo di fatti, raffigurazione, verità, dire e mostrare, silenzio."
+      ]
+    },
+    {
+      "id": "esz5fb-15-b",
+      "type": "completa",
+      "lez": "Z5fb15",
+      "liv": "base",
+      "titolo": "Wittgenstein e il Circolo",
+      "q": "Completa le frasi.",
+      "righe": [
+        "Il Tractatus esce in tedesco nel {{n:1921}}.",
+        "Il Circolo di Vienna è guidato da Moritz {{t:Schlick}}.",
+        "Il principio di {{t:verificazione}} lega il significato di una frase al modo di verificarla.",
+        "Per il Circolo la {{t:metafisica}} è priva di significato.",
+        "Il manifesto del Circolo è del {{n:1929}}."
+      ],
+      "hint": [
+        "Il fondatore è Moritz Schlick."
+      ],
+      "svolto": [
+        "1921; Schlick; verificazione; metafisica; 1929."
+      ]
+    },
+    {
+      "id": "esz5fb-15-ap",
+      "type": "aperta",
+      "lez": "Z5fb15",
+      "liv": "medio",
+      "titolo": "Analisi del testo: dire e mostrare",
+      "q": "<b>Analisi del testo</b> (parafrasi del <i>Tractatus</i>, 1921). «Possiamo dire con senso solo ciò che si può raffigurare, cioè le proposizioni delle scienze naturali. Etica ed estetica non si possono dire: si mostrano. Su ciò di cui non si può parlare, si deve tacere.» Spiega il passo.",
+      "parole": [
+        60,
+        140
+      ],
+      "traccia": [
+        "Che cosa si può dire?",
+        "Che cosa si può solo mostrare?",
+        "Che cosa significa tacere?"
+      ],
+      "modello": "Per Wittgenstein si può dire con senso solo ciò che si può raffigurare con proposizioni vere o false: i fatti, di cui parlano le scienze naturali. Etica, estetica e senso della vita non sono fatti e non si possono dire: si mostrano nei comportamenti e nelle opere. Tacere non vuol dire che non contino, ma che il linguaggio non può esprimerli con proposizioni. Il Tractatus traccia così un confine, che ricorda i limiti della ragione di Kant.",
+      "concetti": [
+        {
+          "k": "dir",
+          "nome": "Si dice ciò che si può raffigurare (fatti, scienze)",
+          "sin": [
+            "fatti",
+            "raffigur",
+            "scienze naturali"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mos",
+          "nome": "Etica e estetica si mostrano",
+          "sin": [
+            "mostrano",
+            "si mostra",
+            "etica",
+            "estetica"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "tac",
+          "nome": "Tacere",
+          "sin": [
+            "tacere",
+            "silenzio"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "kan",
+          "nome": "Confine / limiti (anche Kant)",
+          "sin": [
+            "confine",
+            "limite",
+            "limiti",
+            "Kant"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "pro",
+          "nome": "Proposizione",
+          "sin": [
+            "proposizion"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: spieghi che cosa si può dire e che cosa si mostra",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "I concetti attesi sono presenti."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi il senso del tacere",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego le ragioni con chiarezza"
+          ],
+          "desc": "Valuta tu: la catena delle ragioni è completa?"
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Fatti, proposizioni, mostrare."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

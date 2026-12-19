@@ -1,0 +1,144 @@
+{
+  "id": "cc4",
+  "titolo": "Tartaglia e binomio di Newton",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "I coefficienti binomiali formano un triangolo con una regola semplicissima: ogni numero è la somma dei due sopra. E lo stesso triangolo ti dà gli sviluppi di (a + b)ⁿ senza fare conti.",
+    "goals": [
+      "Costruire e leggere il triangolo di Tartaglia",
+      "Sviluppare (a + b)ⁿ",
+      "Collegare C(n, k) ai coefficienti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>triangolo di Tartaglia</b> (o di Pascal): la riga n contiene C(n, 0), C(n, 1), …, C(n, n). Ogni numero è la somma dei due sopra di esso: <b>C(n, k) = C(n − 1, k − 1) + C(n − 1, k)</b>. Cambia riga.",
+      "spiegazioni_alternative": [
+        "Ogni numero del triangolo è la somma dei due che stanno sopra. È la stessa regola delle combinazioni: per scegliere k elementi su n, o l'ultimo c'è (C(n−1, k−1)) oppure non c'è (C(n−1, k)). Le prime righe: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1."
+      ],
+      "prova": {
+        "domanda": "La riga dopo 1 3 3 1 è…",
+        "opzioni": [
+          "1 4 6 4 1",
+          "1 3 6 3 1",
+          "1 4 4 4 1",
+          "1 3 3 3 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1, 1+3, 3+3, 3+1, 1."
+      },
+      "perche": "Per scegliere k elementi da n, fissa un elemento: o è nel gruppo (resta da scegliere k − 1 tra n − 1) oppure no (k tra n − 1). I due casi si sommano.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Binomio di Newton</b>: (a + b)ⁿ = Σ C(n, k) aⁿ⁻ᵏ bᵏ. I coefficienti sono la riga n del triangolo; l'esponente di a scende da n a 0 e quello di b sale da 0 a n.",
+      "spiegazioni_alternative": [
+        "Quanti modi ci sono di pescare \"b\" da k parentesi su n? C(n, k): ecco il coefficiente."
+      ],
+      "esempio_svolto": [
+        "Sviluppare (a + b)⁴",
+        "Riga 4 del triangolo: 1, 4, 6, 4, 1.",
+        "<b>a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴</b>."
+      ],
+      "prova": {
+        "domanda": "Il coefficiente di a²b² in (a + b)⁴ è…",
+        "opzioni": [
+          "6",
+          "4",
+          "2",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "C(4, 2) = 6."
+      },
+      "perche": "Sviluppando (a + b)(a + b)…(a + b) scegli, da ogni parentesi, a oppure b. Il termine con k volte b nasce in C(n, k) modi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con segni e numeri: (x − 2)³. Applica la formula con a = x e b = −2: <b>x³ + 3x²(−2) + 3x(−2)² + (−2)³ = x³ − 6x² + 12x − 8</b>. Se b è negativo i segni si alternano.",
+      "approfondimento": "Per n grandi non conviene il triangolo: usi direttamente C(n, k). Per esempio il termine di x⁹ in (1 + x)¹⁰ ha coefficiente C(10, 9) = 10.",
+      "spiegazioni_alternative": [
+        "Usa la riga del triangolo per l'esponente 3 (1, 3, 3, 1) e sostituisci a = x, b = −2. Il segno meno resta dentro il numero: (−2)² = 4 è positivo, (−2)³ = −8 è negativo. I segni dei termini alternano più, meno, più, meno."
+      ],
+      "esempio_svolto": [
+        "(x + 1)⁵",
+        "Riga 5: 1, 5, 10, 10, 5, 1.",
+        "<b>x⁵ + 5x⁴ + 10x³ + 10x² + 5x + 1</b>."
+      ],
+      "prova": {
+        "domanda": "(x − 1)² = ?",
+        "opzioni": [
+          "x² − 2x + 1",
+          "x² + 1",
+          "x² − 1",
+          "x² + 2x + 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Riga 2: 1, 2, 1, con b = −1."
+      },
+      "perche": "Basta sostituire e fare attenzione ai segni: (−2)ᵏ è negativo per k dispari."
+    },
+    {
+      "testo": "La somma dei coefficienti della riga n è <b>2ⁿ</b> (basta porre a = b = 1). Il numero di sottoinsiemi di un insieme con n elementi è 2ⁿ: li contano i C(n, k) per k da 0 a n.",
+      "spiegazioni_alternative": [
+        "Se metti a = b = 1 in (a + b)ⁿ ottieni 2ⁿ, che è la somma dei coefficienti. Ma 2ⁿ conta anche i sottoinsiemi: per ogni elemento decidi \"dentro o fuori\", due scelte per n elementi."
+      ],
+      "prova": {
+        "domanda": "Quanti sottoinsiemi ha un insieme di 5 elementi?",
+        "opzioni": [
+          "32",
+          "25",
+          "10",
+          "120"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2⁵ = 32."
+      },
+      "perche": "Con a = b = 1: (1 + 1)ⁿ = 2ⁿ = somma dei C(n, k). È anche il numero di modi di dire sì o no a n elementi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nella riga 6 del triangolo, il numero con k = 2 è…",
+      "risposta_numerica": 15,
+      "tolleranza": 0.01,
+      "suggerimento": "C(6, 2).",
+      "spiegazione": "15."
+    },
+    {
+      "domanda": "Coefficiente di a³b² in (a + b)⁵",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "C(5, 2).",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "(a + b)³ = ?",
+      "opzioni": [
+        "a³ + 3a²b + 3ab² + b³",
+        "a³ + b³",
+        "a³ + 2a²b + 2ab² + b³",
+        "a³ + 3ab + b³"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a³ + 3a²b + 3ab² + b³",
+      "spiegazione": "Riga 3: 1, 3, 3, 1."
+    },
+    {
+      "domanda": "Somma dei coefficienti di (a + b)⁶",
+      "risposta_numerica": 64,
+      "tolleranza": 0.01,
+      "suggerimento": "2⁶.",
+      "spiegazione": "64."
+    },
+    {
+      "domanda": "Coefficiente di x² in (x + 2)³",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "C(3, 1) · 2.",
+      "spiegazione": "3 · 2 = 6."
+    }
+  ]
+}

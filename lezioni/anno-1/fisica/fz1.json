@@ -1,0 +1,220 @@
+{
+  "id": "fz1",
+  "titolo": "Le forze: peso, elastica, attrito",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una forza è ciò che cambia il moto di un corpo o lo deforma. Peso, molle e attrito sono le tre forze che incontri in ogni problema di meccanica: capirle bene vuol dire poterle riconoscere e calcolare.",
+    "goals": [
+      "Distinguere massa e peso",
+      "Applicare la legge di Hooke",
+      "Distinguere attrito statico e dinamico",
+      "Calcolare le forze con i loro versi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>forza</b> si misura in <b>newton (N)</b>; è un vettore. Il <b>peso</b> è la forza con cui la Terra attira un corpo: <b>P = m·g</b>, con g ≈ 9,8 N/kg (≈ 9,8 m/s²). La <b>massa</b> (kg) misura la quantità di materia e l'inerzia: è la stessa ovunque. Il peso invece dipende dal pianeta: un astronauta di 70 kg pesa 686 N sulla Terra e circa 113 N sulla Luna, dove g ≈ 1,6 N/kg.",
+      "spiegazioni_alternative": [
+        "Massa = \"quanta roba\" c'è (non cambia). Peso = \"quanto la Terra tira\" quella roba (cambia con g).",
+        "Il peso è sempre verticale verso il basso: P = m·g è un vettore con quel verso."
+      ],
+      "esempio_svolto": [
+        "Peso di una persona di 60 kg sulla Terra e su Marte (g = 3,7)",
+        "Terra: P = 60 · 9,8 = <b>588 N</b>",
+        "Marte: P = 60 · 3,7 = <b>222 N</b>",
+        "La massa resta 60 kg."
+      ],
+      "prova": {
+        "domanda": "Sulla Luna la massa di un corpo…",
+        "opzioni": [
+          "resta uguale",
+          "diminuisce",
+          "aumenta",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cambia il peso, non la massa."
+      },
+      "perche": "Massa e peso si confondono perché le bilance di casa \"pesano\" in kg. In realtà misurano la forza e la dividono per g: sulla Luna la stessa bilancia segnerebbe meno, ma la <b>massa</b> non è cambiata."
+    },
+    {
+      "testo": "La <b>forza elastica</b> di una molla è proporzionale all'allungamento: <b>F = k·Δx</b> (<b>legge di Hooke</b>), dove k è la <b>costante elastica</b> (N/m). La forza di richiamo è <b>opposta</b> alla deformazione: F = −k·Δx. Appendi una massa m: all'equilibrio k·Δx = m·g, quindi Δx = m·g/k. Cambia massa e costante nella simulazione e leggi l'allungamento.",
+      "spiegazioni_alternative": [
+        "k grande = molla dura (serve tanta forza per allungarla). k piccolo = molla morbida.",
+        "Il grafico F–Δx è una retta per l'origine e k è la sua pendenza."
+      ],
+      "esempio_svolto": [
+        "Molla con k = 200 N/m, massa appesa 2 kg",
+        "Δx = m·g/k = 2 · 9,8 / 200 = <b>0,098 m ≈ 9,8 cm</b>"
+      ],
+      "prova": {
+        "domanda": "Se raddoppio la forza su una molla, l'allungamento…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "quadruplica",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "F = kΔx: proporzionalità diretta."
+      },
+      "perche": "Per piccole deformazioni quasi tutti i materiali si comportano così: se raddoppi la forza raddoppia l'allungamento (proporzionalità diretta!). Oltre un certo limite la molla si deforma in modo permanente e la legge non vale più.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Attrito</b>. Tra due superfici a contatto compare una forza parallela alla superficie che si oppone allo scivolamento. L'<b>attrito statico</b> agisce quando il corpo è fermo: si adatta alla forza applicata fino a un massimo, <b>Fs,max = μs·N</b>. Se la forza supera questo limite il corpo parte e agisce l'<b>attrito dinamico</b>: <b>Fd = μd·N</b>, di solito più piccolo (μd &lt; μs). N è la forza <b>normale</b> (la reazione del piano), non il peso in generale. Aumenta la forza nella simulazione e osserva la soglia di distacco.",
+      "spiegazioni_alternative": [
+        "Statico: \"si adatta\" a quello che spingi, fino a un tetto massimo. Dinamico: costante, una volta che il corpo scivola.",
+        "Se la scatola è ferma e spingi con 10 N, l'attrito statico è 10 N (non Fs,max!)."
+      ],
+      "esempio_svolto": [
+        "Cassa di 20 kg su pavimento orizzontale, μs = 0,5, μd = 0,3",
+        "N = m·g = 196 N",
+        "Fs,max = 0,5 · 196 = <b>98 N</b>",
+        "Fd = 0,3 · 196 = <b>58,8 N</b>"
+      ],
+      "prova": {
+        "domanda": "La cassa è ferma e la spingi con 30 N, ma Fs,max = 98 N. L'attrito vale…",
+        "opzioni": [
+          "30 N",
+          "98 N",
+          "0 N",
+          "58,8 N"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'attrito statico bilancia la forza applicata finché non supera il massimo."
+      },
+      "perche": "Per questo spingere una scatola pesante è difficile all'inizio e più facile quando si muove. L'attrito non dipende (in prima approssimazione) dall'area di contatto, ma da quanto le superfici sono premute (N) e dal tipo di materiali (μ).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Normale e reazioni</b>. Quando un corpo poggia su un piano, il piano esercita una forza perpendicolare alla superficie: la <b>reazione vincolare normale N</b>. Su un piano orizzontale, con corpo fermo, N = m·g (bilancia il peso); ma se qualcuno tira il corpo verso l'alto con una forza F, N diventa m·g − F. Quando fai un problema di forze: 1) disegna il corpo, 2) disegna <b>tutte</b> le forze che agiscono su <b>di lui</b>, 3) scegli gli assi, 4) scomponi.",
+      "spiegazioni_alternative": [
+        "Disegna il \"diagramma delle forze\" prima di scrivere formule: è il 70% del problema."
+      ],
+      "esempio_svolto": [
+        "Scatola da 10 kg su un tavolo, la tiri verso l'alto con 30 N",
+        "N = m·g − F = 98 − 30 = <b>68 N</b>"
+      ],
+      "prova": {
+        "domanda": "Un corpo fermo su un tavolo orizzontale, nessun'altra forza verticale. N =",
+        "opzioni": [
+          "m·g",
+          "0",
+          "m",
+          "g"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Equilibrio verticale."
+      },
+      "perche": "La normale non è \"il peso\", ma ha spesso lo stesso valore: dipende da quanto il corpo preme sul piano. Quando sei in ascensore che accelera verso l'alto ti senti più pesante: la normale è maggiore del peso."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Peso (N) di una massa di 5 kg con g = 10 N/kg:",
+      "risposta_numerica": 50,
+      "tolleranza": 0.5,
+      "suggerimento": "P = m·g.",
+      "spiegazione": "50 N."
+    },
+    {
+      "domanda": "Molla k = 100 N/m, forza 20 N: allungamento in cm",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "Δx = F/k in metri, poi ×100.",
+      "spiegazione": "0,2 m = 20 cm."
+    },
+    {
+      "domanda": "Attrito statico massimo: μs = 0,4, N = 50 N. Fs,max (N):",
+      "risposta_numerica": 20,
+      "tolleranza": 0.2,
+      "suggerimento": "μ·N.",
+      "spiegazione": "20 N."
+    },
+    {
+      "domanda": "Rispetto all'attrito statico massimo, quello dinamico è di solito…",
+      "opzioni": [
+        "minore",
+        "maggiore",
+        "uguale",
+        "nullo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minore",
+      "spiegazione": "μd &lt; μs."
+    },
+    {
+      "domanda": "La massa di un corpo portato sulla Luna…",
+      "opzioni": [
+        "non cambia",
+        "diventa 1/6",
+        "raddoppia",
+        "si annulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non cambia",
+      "spiegazione": "Il peso cambia, la massa no."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-fz1-a",
+      "type": "problema",
+      "lez": "fz1",
+      "liv": "base",
+      "titolo": "Massa e peso",
+      "q": "Un astronauta ha una massa di 60 kg. Sulla Terra g = 9,8 N/kg, sulla Luna g = 1,6 N/kg.",
+      "dati": [
+        "m = 60 kg",
+        "g Terra = 9,8 N/kg",
+        "g Luna = 1,6 N/kg"
+      ],
+      "parti": [
+        {
+          "q": "Quanto pesa sulla Terra?",
+          "sol": {
+            "v": 588,
+            "u": "N"
+          },
+          "hint": [
+            "P = m · g."
+          ],
+          "svolto": [
+            "P = 60 · 9,8 = 588 N."
+          ]
+        },
+        {
+          "q": "Quanto pesa sulla Luna?",
+          "sol": {
+            "v": 96,
+            "u": "N"
+          },
+          "svolto": [
+            "P = 60 · 1,6 = 96 N."
+          ]
+        },
+        {
+          "q": "Quanto vale la sua massa sulla Luna?",
+          "sol": {
+            "v": 60,
+            "u": "kg"
+          },
+          "hint": [
+            "La massa dipende dalla quantità di materia, non dal luogo."
+          ],
+          "errs": [
+            {
+              "v": 9.8,
+              "msg": "La massa non cambia con il luogo: cambia solo il peso."
+            }
+          ],
+          "svolto": [
+            "La massa resta 60 kg."
+          ]
+        }
+      ]
+    }
+  ]
+}

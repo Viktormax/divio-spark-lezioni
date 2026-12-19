@@ -1,0 +1,122 @@
+{
+  "id": "e1",
+  "titolo": "La formula risolutiva",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se lanci una palla in aria, quando tocca terra? Il tempo è la soluzione di un'equazione di secondo grado. Con una sola formula risolvi tutte le equazioni di questo tipo.",
+    "goals": [
+      "Riconoscere un'equazione di secondo grado",
+      "Usare la formula risolutiva",
+      "Leggere il discriminante Δ"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'equazione di secondo grado è <b>ax² + bx + c = 0</b>, con a ≠ 0. Le soluzioni si chiamano <b>radici</b>. Sul grafico di y = ax² + bx + c sono i punti dove la parabola taglia l'asse x (cerchietti viola). Muovi a, b, c.",
+      "spiegazioni_alternative": [
+        "Come chiedere: in quali istanti la palla è esattamente a quota zero? Le due risposte sono i due momenti in cui il grafico taglia l'asse."
+      ],
+      "perche": "Risolvere l'equazione vuol dire chiedere: per quali x vale y = 0? Sul grafico: dove la curva tocca l'asse x. Algebra e grafico sono due viste della stessa domanda.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>formula risolutiva</b>: <b>x = (−b ± √Δ) / (2a)</b>, con <b>Δ = b² − 4ac</b>. Il segno ± dà le due radici.",
+      "approfondimento": "Partendo da ax² + bx + c = 0, dividi per a, porta c a destra e aggiungi (b/2a)² a entrambi i lati: ottieni (x + b/2a)² = (b² − 4ac)/4a². Facendo la radice e isolando x esce la formula.",
+      "spiegazioni_alternative": [
+        "Quattro mosse: individua a, b, c. Calcola Δ. Fai la radice. Calcola i due valori con + e con −."
+      ],
+      "esempio_svolto": [
+        "Risolvere x² − 5x + 6 = 0",
+        "Coefficienti: a = 1, b = −5, c = 6.",
+        "Δ = (−5)² − 4·1·6 = 25 − 24 = <b>1</b>.",
+        "x = (5 ± √1)/2 = (5 ± 1)/2.",
+        "<b>x = 3</b> oppure <b>x = 2</b>."
+      ],
+      "prova": {
+        "domanda": "x² − 5x + 6 = 0 ha come soluzioni…",
+        "opzioni": [
+          "2 e 3",
+          "−2 e −3",
+          "1 e 6",
+          "−1 e 6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δ = 1 e x = (5 ± 1)/2."
+      },
+      "perche": "La formula nasce dal \"completamento del quadrato\": scrivi ax² + bx + c come un quadrato più una costante e risolvi con le radici. Vale per tutte le equazioni di secondo grado.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>discriminante Δ</b> decide quante soluzioni ci sono. <b>Δ > 0</b>: due radici distinte. <b>Δ = 0</b>: una radice doppia (la parabola tocca l'asse). <b>Δ < 0</b>: nessuna radice reale (la parabola non tocca l'asse).",
+      "spiegazioni_alternative": [
+        "Δ è il \"responso\": se positivo, la parabola attraversa l'asse in due punti; se zero, lo sfiora; se negativo, passa sopra o sotto senza toccarlo."
+      ],
+      "prova": {
+        "domanda": "x² + 4 = 0 ha…",
+        "opzioni": [
+          "nessuna soluzione reale",
+          "due soluzioni",
+          "una soluzione",
+          "infinite soluzioni"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δ = 0 − 16 = −16 < 0."
+      },
+      "perche": "Δ è il numero sotto radice: se è negativo non esiste radice reale (modulo Radicali). Se è zero, ±√0 dà lo stesso valore due volte.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per x² − 5x + 6 = 0 il discriminante vale…",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "25 − 24.",
+      "spiegazione": "Δ = 1."
+    },
+    {
+      "domanda": "Le soluzioni di x² − 5x + 6 = 0 sono…",
+      "opzioni": [
+        "2 e 3",
+        "−2 e −3",
+        "1 e 6",
+        "5 e 6"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 e 3",
+      "spiegazione": "(5 ± 1)/2."
+    },
+    {
+      "domanda": "Se Δ < 0, l'equazione ha…",
+      "opzioni": [
+        "nessuna soluzione reale",
+        "due soluzioni",
+        "una soluzione",
+        "infinite soluzioni"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nessuna soluzione reale",
+      "spiegazione": "Non c'è radice di un negativo nei reali."
+    },
+    {
+      "domanda": "x² − 6x + 9 = 0 ha Δ…",
+      "opzioni": [
+        "= 0",
+        "> 0",
+        "< 0",
+        "= 9"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "= 0",
+      "spiegazione": "36 − 36 = 0: una radice doppia, x = 3."
+    },
+    {
+      "domanda": "2x² − 8 = 0. Quanto vale x positiva?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "2x² = 8.",
+      "spiegazione": "x² = 4, x = ±2."
+    }
+  ]
+}

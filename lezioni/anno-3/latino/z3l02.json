@@ -1,0 +1,336 @@
+{
+  "id": "z3l02",
+  "titolo": "Congiuntivo perfetto e piuccheperfetto, attivo e passivo",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Amaverit: futuro anteriore o congiuntivo perfetto? Il contesto decide.",
+    "goals": [
+      "Formare perfetto (-erim) e piuccheperfetto (-issem)",
+      "Formare il passivo con sim ed essem",
+      "Distinguere amaverit congiuntivo da amaverit futuro anteriore",
+      "Tradurre i tempi dal contesto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>congiuntivo perfetto attivo</b> si forma dal <b>tema del perfetto</b> (la terza voce dell'enunciato: <i>amavi</i> → amav-) più <b>-erim, -eris, -erit, -erimus, -eritis, -erint</b>. Quindi <i>amaverim, amaveris, amaverit...</i>; per <i>rego</i> (rexi) <i>rexerim</i>; per <i>sum</i> (fui) <i>fuerim</i>. Il segno è <b>-eri-</b>.",
+      "spiegazioni_alternative": [
+        "Perfetto congiuntivo = tema del perfetto + -erim, -eris, -erit...",
+        "Segno: -eri-."
+      ],
+      "esempio_svolto": [
+        "Formare il perfetto congiuntivo",
+        "Enunciato: rego, regis, rexi: tema rex-.",
+        "Aggiungi -erim: rexerim.",
+        "Plurale: rexerimus, rexeritis, rexerint."
+      ],
+      "prova": {
+        "domanda": "Qual è il congiuntivo perfetto di «audivi» alla 3ª singolare?",
+        "opzioni": [
+          "audiret",
+          "audiverit",
+          "audiverat",
+          "audiverint"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Tema audiv- + -erit. Audiret è l'imperfetto, audiverat il piuccheperfetto indicativo, audiverint la 3ª plurale."
+      },
+      "perche": "Il tema del perfetto cambia da verbo a verbo (amavi, rexi, audivi, cepi). Si impara dall'enunciato, non si ricava dal presente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>congiuntivo piuccheperfetto attivo</b> si forma dall'<b>infinito perfetto</b> più le desinenze personali: <i>amavisse → amavissem, amavisses, amavisset, amavissemus, amavissetis, amavissent</i>. Il segno è <b>-isse-</b>. <i>Monuisse → monuissem</i>; <i>fuisse → fuissem</i>. È parallelo all'imperfetto: l'imperfetto parte dall'infinito presente, il piuccheperfetto dall'infinito perfetto.",
+      "spiegazioni_alternative": [
+        "Piuccheperfetto congiuntivo = infinito perfetto + -m, -s, -t, -mus, -tis, -nt.",
+        "Segno: -isse-."
+      ],
+      "esempio_svolto": [
+        "Dall'infinito perfetto al piuccheperfetto",
+        "Infinito perfetto di moneo: monuisse.",
+        "Aggiungi -m: monuissem.",
+        "Persone: monuisses, monuisset, monuissemus..."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un piuccheperfetto congiuntivo?",
+        "opzioni": [
+          "monuerat",
+          "monuerit",
+          "moneret",
+          "monuisset"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Monuisset è monuisse + -t. Monuerit è perfetto congiuntivo, monuerat piuccheperfetto indicativo, moneret imperfetto congiuntivo."
+      },
+      "perche": "Un trucco: se vedi -isse- in mezzo, non può essere né un perfetto indicativo né un imperfetto. È un piuccheperfetto congiuntivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>passivo</b> dei tempi semplici usa desinenze passive: presente <i>amer, ameris, ametur...</i>; imperfetto <i>amarer, amareris, amaretur...</i>. I tempi del perfetto sono invece <b>composti</b>: <b>participio perfetto + congiuntivo di sum</b>. Perfetto: <i>amatus sim, amatus sis, amatus sit, amati simus, amati sitis, amati sint</i>. Piuccheperfetto: <i>amatus essem, amatus esses, amatus esset...</i>. Il participio concorda con il soggetto in genere e numero: <i>puellae amatae sint</i>.",
+      "spiegazioni_alternative": [
+        "Perfetto passivo: participio + sim, sis, sit.",
+        "Piuccheperfetto passivo: participio + essem, esses, esset."
+      ],
+      "esempio_svolto": [
+        "Concordare il participio",
+        "Soggetto: milites, maschile plurale.",
+        "Participio: amati.",
+        "Perfetto: amati sint; piuccheperfetto: amati essent."
+      ],
+      "prova": {
+        "domanda": "Qual è il piuccheperfetto congiuntivo passivo di «amo», 3ª plurale femminile?",
+        "opzioni": [
+          "amatae essent",
+          "amati essent",
+          "amatae sint",
+          "amatae erant"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il participio concorda al femminile plurale (amatae) e si aggiunge essent. Sint darebbe il perfetto, erant l'indicativo, amati sarebbe maschile."
+      },
+      "perche": "In italiano il passivo dei tempi composti funziona come qui: «sia stato amato», «fosse stato amato». Il latino ha solo il participio e sum.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Amaverit</b> può essere un <b>futuro anteriore indicativo</b> («avrà amato») o un <b>congiuntivo perfetto</b> («abbia amato»). Alla 1ª singolare le forme sono diverse (<i>amavero</i> e <i>amaverim</i>). Alla 1ª e 2ª plurale cambia la quantità della i (<i>amaverīmus</i> congiuntivo, <i>amaverimus</i> futuro), che nel testo non si vede. Il contesto decide: in una temporale o in un'ipotetica con la reggente al futuro è un futuro anteriore; dopo <i>ut</i>, <i>ne</i> o in un'interrogativa indiretta è un congiuntivo. <i>Si hoc feceris, gaudebo</i>: «Se avrai fatto questo, ne sarò lieto». <i>Quaero quis hoc fecerit</i>: «Chiedo chi abbia fatto questo».",
+      "spiegazioni_alternative": [
+        "Amaverit: futuro anteriore o congiuntivo perfetto.",
+        "Decide la frase: si + futuro, oppure ut, ne, quis + presente."
+      ],
+      "esempio_svolto": [
+        "Futuro anteriore o congiuntivo?",
+        "Si venerit, gaudebo: se la reggente è futura, «se sarà venuto».",
+        "Quaero quis venerit: c'è un pronome interrogativo: «chi sia venuto».",
+        "Stessa forma, due valori diversi."
+      ],
+      "prova": {
+        "domanda": "In «Quaero quis venerit» il verbo venerit è:",
+        "opzioni": [
+          "un perfetto indicativo",
+          "un piuccheperfetto congiuntivo",
+          "un congiuntivo perfetto",
+          "un futuro anteriore"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dopo quaero e quis il verbo è al congiuntivo; il perfetto indica un fatto anteriore al presente quaero. Un futuro anteriore non regge un'interrogativa."
+      },
+      "perche": "Il test è semplice: guarda che cosa c'è prima. Una congiunzione di subordinazione con valore di scopo, di domanda o di volontà chiede il congiuntivo; si e cum + reggente al futuro chiedono il futuro anteriore."
+    },
+    {
+      "testo": "<b>Quadro dei quattro tempi.</b> Il segno aiuta a riconoscerli: <b>-e- / -a-</b> (presente), <b>-re-</b> (imperfetto), <b>-eri-</b> (perfetto), <b>-isse-</b> (piuccheperfetto). Nel passivo il perfetto e il piuccheperfetto hanno il participio. Il tempo del congiuntivo non dice da solo «ora» o «prima»: dipende dal verbo reggente (la <i>consecutio temporum</i>, più avanti). Per ora impara a riconoscerli e a formarli.",
+      "spiegazioni_alternative": [
+        "Presente -e-/-a-; imperfetto -re-; perfetto -eri-; piuccheperfetto -isse-.",
+        "Passivo: participio + sim (perfetto), essem (piuccheperfetto)."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il tempo dal segno",
+        "-rem, -res, -ret: imperfetto.",
+        "-erim, -eris, -erit: perfetto.",
+        "-issem, -isses, -isset: piuccheperfetto."
+      ],
+      "prova": {
+        "domanda": "Che tempo è «fuisset»?",
+        "opzioni": [
+          "Piuccheperfetto congiuntivo di sum",
+          "Perfetto congiuntivo di sum",
+          "Piuccheperfetto indicativo di sum",
+          "Imperfetto congiuntivo di sum"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Fu-isset: tema del perfetto + -isset. Il perfetto sarebbe fuerit, l'imperfetto esset, il piuccheperfetto indicativo fuerat."
+      },
+      "perche": "Una regola di memoria: presente e imperfetto sono semplici, perfetto e piuccheperfetto «guardano indietro» perché partono dal tema del perfetto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale suffisso caratterizza il piuccheperfetto congiuntivo attivo?",
+      "opzioni": [
+        "-issem, -isses, -isset",
+        "-eram, -eras, -erat",
+        "-rem, -res, -ret",
+        "-erim, -eris, -erit"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "-issem, -isses, -isset",
+      "spiegazione": "Il piuccheperfetto congiuntivo deriva dall'infinito perfetto (-isse) più la desinenza. Le altre serie sono perfetto congiuntivo, imperfetto congiuntivo e piuccheperfetto indicativo."
+    },
+    {
+      "domanda": "Come si forma il perfetto congiuntivo passivo di «rego»?",
+      "opzioni": [
+        "Infinito rexisse + -m",
+        "Participio perfetto + sim, sis, sit",
+        "Participio perfetto + eram, eras",
+        "Tema rex- + -erim"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Participio perfetto + sim, sis, sit",
+      "spiegazione": "Il passivo dei tempi del perfetto è composto: participio più il congiuntivo di sum. Le altre soluzioni sono forme attive o dell'indicativo."
+    },
+    {
+      "domanda": "«Amatus esset» è:",
+      "opzioni": [
+        "un piuccheperfetto indicativo passivo",
+        "un imperfetto congiuntivo passivo",
+        "un perfetto congiuntivo passivo",
+        "un piuccheperfetto congiuntivo passivo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un piuccheperfetto congiuntivo passivo",
+      "spiegazione": "Participio + esset (imperfetto congiuntivo di sum) dà il piuccheperfetto congiuntivo passivo. Il perfetto avrebbe sit."
+    },
+    {
+      "domanda": "In quale frase «fecerit» è un futuro anteriore?",
+      "opzioni": [
+        "Nescio cur hoc fecerit.",
+        "Quaeritur num hoc fecerit.",
+        "Si hoc fecerit, veniet.",
+        "Rogo quis hoc fecerit."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Si hoc fecerit, veniet.",
+      "spiegazione": "Si + reggente al futuro dà il futuro anteriore («se avrà fatto»). Nelle altre c'è un'interrogativa indiretta con il congiuntivo."
+    },
+    {
+      "domanda": "Qual è il perfetto congiuntivo di «sum» alla 1ª singolare?",
+      "opzioni": [
+        "fuissem",
+        "essem",
+        "fuerim",
+        "fueram"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "fuerim",
+      "spiegazione": "Fuerim è il perfetto congiuntivo. Fuissem è il piuccheperfetto congiuntivo, fueram il piuccheperfetto indicativo, essem l'imperfetto congiuntivo."
+    },
+    {
+      "domanda": "Quale forma è corretta per «le città siano state distrutte» (perfetto congiuntivo)?",
+      "opzioni": [
+        "urbes deletae sunt",
+        "urbes deleti sint",
+        "urbes deletum sit",
+        "urbes deletae sint"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "urbes deletae sint",
+      "spiegazione": "Urbes è femminile plurale: participio deletae. Con sint si ha il perfetto congiuntivo; sunt sarebbe un indicativo."
+    },
+    {
+      "domanda": "Nell'elenco monuissem, monerem, monuisset, moneret, monuerit, moneam: quante sono piuccheperfetti congiuntivi?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Cerca il segno -isse-.",
+      "spiegazione": "Sono piuccheperfetti congiuntivi monuissem e monuisset. Monerem e moneret sono imperfetti, monuerit è perfetto, moneam è presente."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l02-a",
+      "type": "completa",
+      "lez": "z3l02",
+      "liv": "base",
+      "titolo": "Perfetto e piuccheperfetto",
+      "q": "Scrivi la forma del congiuntivo richiesta.",
+      "righe": [
+        "Perfetto congiuntivo di amo, 3ª singolare: {{t:amaverit}}",
+        "Piuccheperfetto congiuntivo di moneo, 3ª singolare: {{t:monuisset}}",
+        "Perfetto congiuntivo di rego (rexi), 1ª singolare: {{t:rexerim}}",
+        "Piuccheperfetto congiuntivo di audio, 3ª plurale: {{t:audivissent}}",
+        "Perfetto congiuntivo di sum, 2ª singolare: {{t:fueris}}"
+      ],
+      "hint": [
+        "Perfetto: tema del perfetto + -erim, -eris, -erit.",
+        "Piuccheperfetto: infinito perfetto + -m, -s, -t."
+      ],
+      "svolto": [
+        "amav- + erit = amaverit.",
+        "monuisse + t = monuisset.",
+        "rex- + erim = rexerim.",
+        "audivisse + nt = audivissent.",
+        "fu- + eris = fueris."
+      ]
+    },
+    {
+      "id": "esla3-z3l02-b",
+      "type": "problema",
+      "lez": "z3l02",
+      "liv": "medio",
+      "titolo": "Un congiuntivo perfetto",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Quaero quis venerit.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Venerit» è:",
+          "o": [
+            "futuro anteriore indicativo di venio",
+            "perfetto indicativo di venio",
+            "piuccheperfetto congiuntivo di venio",
+            "congiuntivo perfetto di venio, 3ª singolare"
+          ],
+          "a": 3,
+          "svolto": [
+            "Dopo quaero e quis il verbo è al congiuntivo; il perfetto indica un fatto anteriore."
+          ],
+          "hint": [
+            "Un futuro anteriore non si trova in un'interrogativa."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La frase contiene:",
+          "o": [
+            "un'interrogativa indiretta",
+            "una finale",
+            "una temporale",
+            "una consecutiva con ut"
+          ],
+          "a": 0,
+          "svolto": [
+            "Quis è un pronome interrogativo e quaero un verbo di domanda."
+          ],
+          "hint": [
+            "Che cosa si chiede?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Chiedo che venga qualcuno",
+            "Chiedo chi verrà",
+            "Chiedo chi sia venuto",
+            "Chiedo chi viene"
+          ],
+          "a": 2,
+          "svolto": [
+            "Il perfetto congiuntivo esprime anteriorità rispetto a quaero."
+          ],
+          "hint": [
+            "Il fatto è già avvenuto."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l02-c",
+      "type": "ordina",
+      "lez": "z3l02",
+      "liv": "verifica",
+      "titolo": "Formare un passivo",
+      "q": "Metti in ordine i passi per formare «milites amati essent».",
+      "items": [
+        "Trova il participio perfetto di amo: amatus",
+        "Scegli il tempo da formare: piuccheperfetto congiuntivo",
+        "Prendi l'imperfetto congiuntivo di sum alla persona giusta: essent",
+        "Concorda il participio con il soggetto: milites, maschile plurale, amati",
+        "Unisci: amati essent"
+      ],
+      "nota": "Il piuccheperfetto passivo ha sempre un participio concordato e essem, esses, esset."
+    }
+  ]
+}

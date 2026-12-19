@@ -1,0 +1,156 @@
+{
+  "id": "ve2",
+  "titolo": "Componenti di un vettore",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un vettore obliquo, come una forza che tira una slitta in diagonale, si può sostituire con due vettori semplici: uno orizzontale e uno verticale. È il trucco che rende risolvibili quasi tutti i problemi di meccanica.",
+    "goals": [
+      "Scomporre un vettore nelle sue componenti",
+      "Usare seno e coseno per calcolarle",
+      "Ricomporre un vettore dalle componenti",
+      "Sommare vettori componente per componente"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se si fissano due assi perpendicolari (x e y), ogni vettore F si può scrivere come somma di due vettori: uno lungo x (<b>Fₓ</b>) e uno lungo y (<b>Fᵧ</b>). Sono le <b>componenti</b>. Si ottengono \"proiettando\" F sugli assi, con le linee tratteggiate perpendicolari. Il vettore e le due componenti formano un <b>triangolo rettangolo</b> in cui F è l'ipotenusa.",
+      "spiegazioni_alternative": [
+        "Pensa all'ombra: se illumini la freccia da sopra, la sua ombra sul pavimento è Fₓ; se la illumini di lato, l'ombra sulla parete è Fᵧ.",
+        "Muovi l'angolo nella simulazione e guarda come Fₓ e Fᵧ cambiano mentre il vettore ruota."
+      ],
+      "esempio_svolto": [
+        "Una forza di 10 N a 35° sopra l'orizzontale",
+        "Fₓ = 10 · cos 35° ≈ <b>8,2 N</b>",
+        "Fᵧ = 10 · sin 35° ≈ <b>5,7 N</b>"
+      ],
+      "prova": {
+        "domanda": "In un triangolo rettangolo, la componente di F lungo x è…",
+        "opzioni": [
+          "F · cosθ",
+          "F · sinθ",
+          "F · tanθ",
+          "F / cosθ"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con θ misurato dall'asse x."
+      },
+      "perche": "Le componenti trasformano un problema geometrico (con angoli) in due problemi semplici (numeri con segno lungo un asse). Il moto orizzontale e quello verticale sono spesso indipendenti: come in un lancio, dove sull'asse x non c'è forza e su y c'è la gravità.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Formule</b>. Se θ è l'angolo tra il vettore e l'asse x: <b>Fₓ = F·cosθ</b>, <b>Fᵧ = F·sinθ</b>. Se invece l'angolo è misurato dall'asse y le due funzioni si scambiano. Ricorda: il coseno è il \"lato adiacente all'angolo / ipotenusa\", il seno il \"lato opposto / ipotenusa\". Valori da conoscere: 30°, 45°, 60° (sin 30° = 1/2, cos 30° = √3/2, sin 45° = cos 45° = √2/2).",
+      "spiegazioni_alternative": [
+        "Controllo sempre: Fₓ e Fᵧ non possono superare F; e Fₓ² + Fᵧ² deve dare F².",
+        "Mnemonica: l'angolo è tra il vettore e l'asse che dai il nome: con quell'asse usi il coseno."
+      ],
+      "esempio_svolto": [
+        "Forza 20 N a 60° dall'asse x",
+        "Fₓ = 20 · cos 60° = 20 · ½ = <b>10 N</b>",
+        "Fᵧ = 20 · sin 60° = 20 · √3/2 = <b>10√3 ≈ 17,3 N</b>",
+        "Controllo: 10² + (10√3)² = 100 + 300 = 400 = 20² ✓"
+      ],
+      "prova": {
+        "domanda": "Forza di 20 N a 30° dall'asse x. Fᵧ vale…",
+        "opzioni": [
+          "10 N",
+          "17,3 N",
+          "20 N",
+          "5 N"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "20 · sin 30° = 20 · ½."
+      },
+      "perche": "Le formule seguono dalla definizione di seno e coseno. Controllo del buon senso: con θ = 0 il vettore è tutto sull'asse x (Fₓ = F, Fᵧ = 0); con θ = 90° è tutto su y."
+    },
+    {
+      "testo": "<b>Ricomporre</b> un vettore dalle componenti: il <b>modulo</b> con Pitagora, <b>F = √(Fₓ² + Fᵧ²)</b>; l'<b>angolo</b> con la tangente, <b>tanθ = Fᵧ/Fₓ</b>, quindi θ = arctan(Fᵧ/Fₓ). Attenzione ai segni: la calcolatrice dà arctan solo tra −90° e 90°. Se Fₓ è negativa il vettore punta a sinistra (secondo o terzo quadrante) e all'angolo ottenuto vanno aggiunti 180°: θ = arctan(Fᵧ/Fₓ) + 180°. Esempio: Fₓ = −3 e Fᵧ = 4 danno arctan(−4/3) ≈ −53°, quindi θ ≈ 127°. Con Fₓ = −3 e Fᵧ = −4 si ha arctan(4/3) ≈ 53°, quindi θ ≈ 233° (cioè −127°).",
+      "spiegazioni_alternative": [
+        "Disegna sempre uno schizzo del vettore: dal disegno capisci in quale quadrante finisce, e correggi l'angolo se necessario."
+      ],
+      "esempio_svolto": [
+        "Fₓ = 6 N, Fᵧ = 8 N",
+        "F = √(36 + 64) = <b>10 N</b>",
+        "θ = arctan(8/6) = arctan(1,33) ≈ <b>53°</b>"
+      ],
+      "prova": {
+        "domanda": "Componenti 3 e 4: il modulo è…",
+        "opzioni": [
+          "5",
+          "7",
+          "12",
+          "25"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(9 + 16)."
+      },
+      "perche": "Passare da componenti a modulo e angolo e viceversa è la stessa cosa che passare da coordinate cartesiane a polari. Serve ogni volta che sommi vettori."
+    },
+    {
+      "testo": "<b>Somma per componenti</b>: il metodo più sicuro. Per sommare più vettori: 1) scomponi ognuno in Fₓ e Fᵧ (con i segni); 2) somma tutte le Fₓ e tutte le Fᵧ separatamente: Rₓ = ΣFₓ, Rᵧ = ΣFᵧ; 3) ricomponi: R = √(Rₓ² + Rᵧ²). Funziona con quanti vettori vuoi, mentre il parallelogramma solo con due.",
+      "spiegazioni_alternative": [
+        "Come fare la spesa su due scontrini: sommi quanto spendi per i prodotti freschi (asse x) e per le bevande (asse y); poi li ricomponi nel totale."
+      ],
+      "esempio_svolto": [
+        "A = 3 N lungo +x; B = 4 N lungo +y; C = 3 N lungo −x",
+        "Rₓ = 3 + 0 − 3 = 0",
+        "Rᵧ = 0 + 4 + 0 = 4",
+        "R = <b>4 N lungo +y</b>"
+      ],
+      "prova": {
+        "domanda": "Rₓ = −3 N, Rᵧ = 4 N. Il modulo di R è…",
+        "opzioni": [
+          "5 N",
+          "1 N",
+          "7 N",
+          "25 N"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(9+16)."
+      },
+      "perche": "Sommare vettori diventa semplice aritmetica: la somma di vettori ha come componenti la somma delle componenti. È la base di ogni calcolo di forze, di velocità e di campi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Fₓ di una forza di 50 N a 60° dall'asse x (N):",
+      "risposta_numerica": 25,
+      "tolleranza": 0.1,
+      "suggerimento": "F·cosθ.",
+      "spiegazione": "50 · ½ = 25."
+    },
+    {
+      "domanda": "Fᵧ di una forza di 100 N a 30° dall'asse x (N):",
+      "risposta_numerica": 50,
+      "tolleranza": 0.1,
+      "suggerimento": "F·sinθ.",
+      "spiegazione": "100 · ½."
+    },
+    {
+      "domanda": "Componenti 5 e 12: modulo del vettore:",
+      "risposta_numerica": 13,
+      "tolleranza": 0.1,
+      "suggerimento": "Pitagora.",
+      "spiegazione": "√(25+144) = 13."
+    },
+    {
+      "domanda": "Se θ = 0°, la componente verticale è…",
+      "opzioni": [
+        "nulla",
+        "uguale a F",
+        "metà di F",
+        "negativa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nulla",
+      "spiegazione": "sin 0° = 0."
+    },
+    {
+      "domanda": "A = (3, 2) e B = (1, −5): componente y della somma:",
+      "risposta_numerica": -3,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma le y.",
+      "spiegazione": "2 + (−5) = −3."
+    }
+  ]
+}

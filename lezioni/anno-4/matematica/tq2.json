@@ -1,0 +1,140 @@
+{
+  "id": "tq2",
+  "titolo": "Il teorema del coseno",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Hai due lati di un triangolo e l'angolo tra loro, ma non gli angoli opposti: il teorema dei seni qui non parte. Il teorema del coseno è il teorema di Pitagora corretto per i triangoli che non hanno l'angolo retto.",
+    "goals": [
+      "Scrivere il teorema del coseno",
+      "Calcolare il terzo lato da due lati e dall'angolo compreso",
+      "Trovare gli angoli quando conosci i tre lati"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>a² = b² + c² − 2bc · cos A</b>. Il lato a sta di fronte all'angolo A. Con A = 90° il coseno è 0 e rimane <b>a² = b² + c²</b>: il teorema di Pitagora. Muovi l'angolo A.",
+      "spiegazioni_alternative": [
+        "Pitagora è il caso speciale: l'angolo retto ha coseno zero e la correzione sparisce."
+      ],
+      "prova": {
+        "domanda": "Un triangolo ha b = 3, c = 4 e A = 90°. Quanto vale a?",
+        "opzioni": [
+          "5",
+          "7",
+          "√7",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a² = 9 + 16 − 0 = 25, quindi a = 5."
+      },
+      "perche": "Il termine −2bc cos A è la correzione. Se A è acuto il coseno è positivo e il lato a risulta più corto del caso retto; se A è ottuso il coseno è negativo e a risulta più lungo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Due lati e l'angolo tra loro</b> (LAL): il teorema del coseno dà subito il terzo lato. Poi gli altri angoli si ottengono con il teorema dei seni.",
+      "spiegazioni_alternative": [
+        "Con due lati e l'angolo tra loro (LAL) il teorema del coseno dà il terzo lato: a² = b² + c² − 2bc cos A. Se A è 90° il coseno è zero e ritrovi Pitagora. Poi calcoli gli altri angoli con il teorema dei seni."
+      ],
+      "esempio_svolto": [
+        "b = 7, c = 5, A = 60°",
+        "a² = 49 + 25 − 2 · 7 · 5 · cos 60° = 74 − 70 · (1/2) = 74 − 35 = 39.",
+        "39 = 3 · 13 non contiene quadrati perfetti: la radice non si semplifica.",
+        "<b>a = √39</b> (circa 6,24).",
+        "Secondo caso: b = 6, c = 4√2, A = 45°.",
+        "a² = 36 + (4√2)² − 2 · 6 · 4√2 · (√2/2) = 36 + 32 − 48 = 20.",
+        "20 = 4 · 5, quindi <b>a = √20 = 2√5</b> (circa 4,47).",
+        "Controllo: è tra |7 − 5| e 7 + 5, come deve essere per un triangolo."
+      ],
+      "prova": {
+        "domanda": "b = 5, c = 5, A = 60°. Quanto vale a?",
+        "opzioni": [
+          "5",
+          "10",
+          "√50",
+          "25"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a² = 25 + 25 − 50 · (1/2) = 25, quindi a = 5: il triangolo è equilatero."
+      },
+      "perche": "Conosci b, c e A: nella formula c'è un solo numero sconosciuto, a². Basta calcolare e fare la radice."
+    },
+    {
+      "testo": "<b>Tre lati</b> (LLL): ricavi gli angoli dalla formula girata: <b>cos A = (b² + c² − a²) / (2bc)</b>. Il segno del coseno dice che angolo è: positivo acuto, zero retto, <b>negativo ottuso</b>. Muovi i tre lati.",
+      "spiegazioni_alternative": [
+        "Con i tre lati cerca un angolo alla volta: cos A = (b² + c² − a²)/(2bc). Se il numeratore è positivo l'angolo è acuto, se è zero è retto, se è negativo è ottuso. Per il terzo angolo usa i 180°."
+      ],
+      "esempio_svolto": [
+        "Lati a = 7, b = 5, c = 8: trova A",
+        "cos A = (25 + 64 − 49) / (2 · 5 · 8) = 40 / 80 = 1/2.",
+        "<b>A = 60°</b>."
+      ],
+      "prova": {
+        "domanda": "Un triangolo ha lati 2, 3 e 4. L'angolo opposto al lato 4 è…",
+        "opzioni": [
+          "ottuso",
+          "acuto",
+          "retto",
+          "non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos = (4 + 9 − 16) / 12 = −3/12 = −1/4: negativo, angolo ottuso."
+      },
+      "perche": "Il coseno è l'unico dato che distingue l'angolo ottuso: il seno è positivo sia per 30° sia per 150°, il coseno no. Per questo, con tre lati, si parte dal coseno.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "b = 6, c = 8, A = 90°. Quanto vale a?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.01,
+      "suggerimento": "È Pitagora.",
+      "spiegazione": "a² = 36 + 64 = 100."
+    },
+    {
+      "domanda": "Un triangolo ha lati 5, 6 e 7. Quanto vale il coseno dell'angolo opposto a 7?",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.01,
+      "suggerimento": "(25 + 36 − 49) / (2 · 5 · 6).",
+      "spiegazione": "12 / 60 = 1/5 = 0,2."
+    },
+    {
+      "domanda": "Se cos A è negativo, l'angolo A è…",
+      "opzioni": [
+        "ottuso",
+        "acuto",
+        "retto",
+        "nullo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ottuso",
+      "spiegazione": "Il coseno è negativo tra 90° e 180°."
+    },
+    {
+      "domanda": "b = 2, c = 3, A = 120°. Quanto vale a?",
+      "opzioni": [
+        "√19",
+        "√7",
+        "√13",
+        "5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "√19",
+      "suggerimento": "cos 120° = −1/2.",
+      "spiegazione": "a² = 4 + 9 − 2 · 2 · 3 · (−1/2) = 13 + 6 = 19. Il 19 è primo: a = √19 (circa 4,36)."
+    },
+    {
+      "domanda": "Hai i tre lati. Quale teorema usi per primo?",
+      "opzioni": [
+        "Il teorema del coseno",
+        "Il teorema dei seni",
+        "Pitagora",
+        "Nessuno: i dati non bastano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il teorema del coseno",
+      "spiegazione": "Con i seni non hai né un angolo né il suo lato opposto da cui partire."
+    }
+  ]
+}

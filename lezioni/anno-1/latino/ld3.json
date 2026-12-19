@@ -1,0 +1,159 @@
+{
+  "id": "ld3",
+  "titolo": "Seconda declinazione neutra e frasi complete",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "I nomi neutri hanno una regola che ti semplifica la vita: nominativo, accusativo e vocativo sono sempre uguali. Il plurale finisce sempre in -a.",
+    "goals": [
+      "Declinare i neutri in -um",
+      "Ricordare la regola dei neutri",
+      "Distinguere neutri plurali da femminili singolari",
+      "Tradurre frasi complete"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I neutri della 2ª declinazione escono in <b>-um</b>: <b>templum, templi</b> (tempio). Sing.: -um, -i, -o, -um, -um, -o; plur.: <b>-a</b>, -orum, -is, <b>-a</b>, <b>-a</b>, -is. Templum, templi, templo, templum, templum, templo; templa, templorum, templis, templa, templa, templis. <b>Regola dei neutri (di tutte le declinazioni)</b>: nominativo = accusativo = vocativo, e al plurale queste tre forme escono in <b>-a</b>.",
+      "spiegazioni_alternative": [
+        "Attenzione: <b>-a</b> può essere un neutro plurale (templa) o un femminile singolare di 1ª decl. (rosa). Guarda il verbo e l'aggettivo."
+      ],
+      "esempio_svolto": [
+        "<b>Bellum</b> (guerra), <b>donum</b> (dono), <b>verbum</b> (parola), <b>oppidum</b> (città), <b>caelum</b> (cielo), <b>forum</b>, <b>vinum</b>, <b>aurum</b>, <b>auxilium</b> (aiuto), <b>ferrum</b> (ferro).",
+        "<b>Romani bella gerunt</b> (i Romani conducono guerre)."
+      ],
+      "prova": {
+        "domanda": "Nominativo plurale di \"donum\":",
+        "opzioni": [
+          "dona",
+          "doni",
+          "donos",
+          "donorum"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Neutro plurale in -a."
+      },
+      "perche": "Nei neutri il nominativo e l'accusativo coincidono perché le cose neutre raramente fanno da agente: la lingua ha smesso di distinguere i due casi. Sarà il contesto (verbo, ordine) a dirti se la forma è soggetto o oggetto."
+    },
+    {
+      "testo": "<b>Neutri: nom. e acc. identici</b>. In <b>\"Templum Romae pulchrum est\"</b> (il tempio di Roma è bello) templum è soggetto; in <b>\"Romani templum aedificant\"</b> (i Romani costruiscono un tempio) è oggetto. Si distinguono dal <b>verbo</b>: se la frase ha già un soggetto in nominativo, templum è oggetto. Un neutro plurale vuole il verbo al <b>singolare</b> in alcuni testi poetici, ma in prosa è normale che sia plurale: <i>Bella gesta sunt</i>.",
+      "spiegazioni_alternative": [
+        "Quando la frase ha un soggetto maschile/femminile (ben distinto), il neutro è oggetto."
+      ],
+      "esempio_svolto": [
+        "<b>Dona puellae servus portat</b>: il servo porta i doni alla ragazza (dona = acc. plur.)."
+      ],
+      "prova": {
+        "domanda": "In \"Servus donum dat\", donum è…",
+        "opzioni": [
+          "oggetto (accusativo)",
+          "soggetto",
+          "dativo",
+          "vocativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "servus è già il soggetto."
+      },
+      "perche": "Non c'è ambiguità vera: se una frase ha due forme uguali (nom/acc neutro) e nessun altro nominativo, la funzione si ricava dal significato."
+    },
+    {
+      "testo": "<b>Frasi con 1ª e 2ª declinazione</b>. Prova a tradurre: (1) <b>Agricola agros colit.</b> → Il contadino coltiva i campi. (2) <b>Nautae ad insulam navigant.</b> → I marinai navigano verso l'isola. (3) <b>Magister pueris verba docet.</b> → Il maestro insegna le parole ai ragazzi. (4) <b>Poetae dona deorum laudant.</b> → I poeti lodano i doni degli dèi. In (4) deorum è gen. plur. di deus (irregolare: dei/di, deorum, dis/diis). Il metodo in 5 passi funziona sempre.",
+      "spiegazioni_alternative": [
+        "Controlla sempre la concordanza persona-numero tra verbo e soggetto: se il verbo è plurale, il soggetto deve essere plurale."
+      ],
+      "esempio_svolto": [
+        "<b>Servus in horto laborat</b> (hortus, horti, giardino): il servo lavora nel giardino.",
+        "<b>Filius agricolae in agro est.</b> Il figlio del contadino è nel campo."
+      ],
+      "prova": {
+        "domanda": "Traduci: \"Pueri magistrum audiunt.\"",
+        "opzioni": [
+          "I ragazzi ascoltano il maestro",
+          "Il maestro ascolta i ragazzi",
+          "Il ragazzo ascolta i maestri",
+          "I maestri sono ragazzi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "pueri nom. plur., magistrum acc."
+      },
+      "perche": "Il metodo (verbo, soggetto, oggetto, altri complementi, rilettura) riduce gli errori. Con l'esercizio diventa automatico."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Accusativo plurale di \"bellum\":",
+      "opzioni": [
+        "bella",
+        "bellum",
+        "belli",
+        "bellos"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "bella",
+      "spiegazione": "Neutro plurale."
+    },
+    {
+      "domanda": "Genitivo plurale di \"templum\":",
+      "opzioni": [
+        "templorum",
+        "templa",
+        "templi",
+        "templis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "templorum",
+      "spiegazione": "-orum."
+    },
+    {
+      "domanda": "In \"Verba magistri audio\", \"verba\" è…",
+      "opzioni": [
+        "accusativo plurale",
+        "nominativo singolare",
+        "genitivo",
+        "vocativo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "accusativo plurale",
+      "spiegazione": "Neutro, oggetto di audio."
+    },
+    {
+      "domanda": "La regola dei neutri dice che nominativo, accusativo e vocativo sono…",
+      "opzioni": [
+        "uguali",
+        "diversi",
+        "solo al plurale uguali",
+        "inesistenti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uguali",
+      "spiegazione": "Sempre uguali."
+    },
+    {
+      "domanda": "Traduci: \"Romani oppida capiunt.\"",
+      "opzioni": [
+        "I Romani conquistano le città",
+        "La città prende i Romani",
+        "Il Romano prende la città",
+        "I Romani vivono in città"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I Romani conquistano le città",
+      "spiegazione": "oppida acc. plur."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esl1-ld3-a",
+      "type": "completa",
+      "lez": "ld3",
+      "liv": "base",
+      "titolo": "Completa la tabella",
+      "q": "Completa.",
+      "righe": [
+        "Nominativo singolare di «bella»: {{t:bellum|bellum}}",
+        "Genitivo plurale di templum: {{t:templorum}}",
+        "Il neutro ha nominativo e accusativo {{s:diversi|*uguali}}"
+      ]
+    }
+  ]
+}

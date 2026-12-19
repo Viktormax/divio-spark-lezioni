@@ -1,0 +1,358 @@
+{
+  "id": "z3l10",
+  "titolo": "Interrogative dirette e indirette",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Una domanda detta e una domanda riferita: cambia il modo del verbo.",
+    "goals": [
+      "Riconoscere -ne, nonne, num e le interrogative con pronome",
+      "Riconoscere l'interrogativa indiretta (congiuntivo)",
+      "Applicare la consecutio",
+      "Tradurre"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una domanda <b>diretta</b> ha il verbo all'<b>indicativo</b>. Le parole che la aprono dicono che risposta ci si aspetta. <b>-ne</b> (attaccato alla prima parola) è neutro: <i>Venitne?</i> «Viene?». <b>Nonne</b> si aspetta un sì: <i>Nonne venit?</i> «Non viene forse?». <b>Num</b> si aspetta un no: <i>Num venit?</i> «Viene forse? (credo di no)». Con i pronomi e gli avverbi interrogativi (<i>quis, quid, cur, quando, ubi, quo</i>) non c'è altro segnale. Cicerone apre la prima Catilinaria con una domanda: <i>Quo usque tandem abutere, Catilina, patientia nostra?</i>",
+      "spiegazioni_alternative": [
+        "-ne: neutro; nonne: sì; num: no.",
+        "Diretta: indicativo."
+      ],
+      "esempio_svolto": [
+        "Che risposta si aspetta?",
+        "Venitne? Domanda neutra.",
+        "Nonne venit? Si aspetta «sì».",
+        "Num venit? Si aspetta «no»."
+      ],
+      "prova": {
+        "domanda": "Che risposta si aspetta chi dice «Num venit?»",
+        "opzioni": [
+          "Un sì",
+          "Una spiegazione",
+          "Un no",
+          "Una scelta fra due cose"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Num introduce una domanda a cui ci si aspetta una risposta negativa."
+      },
+      "perche": "Anche le domande disgiuntive hanno l'indicativo: <i>utrum ... an ...</i> («se ... o ...»): <i>Utrum venit an abiit?</i> «È venuto o se n'è andato?»."
+    },
+    {
+      "testo": "Un'<b>interrogativa indiretta</b> è una domanda riferita da un verbo di <b>domanda, parola, conoscenza o dubbio</b> (<i>rogo, quaero, scio, nescio, dubito, video, narro</i>). Il verbo va al <b>congiuntivo</b>. Si apre con gli stessi pronomi e avverbi della diretta (<i>quis, quid, cur, quando, ubi, quo</i>), con <i>num</i> e <i>-ne</i> («se») e con <i>utrum ... an</i> («se ... o»). <i>Rogo quid facias</i>: «Chiedo che cosa fai». In italiano il verbo di solito resta all'indicativo: il congiuntivo latino non si traduce alla lettera.",
+      "spiegazioni_alternative": [
+        "Indiretta = verbo di domanda + pronome interrogativo + congiuntivo.",
+        "Traduzione: indicativo italiano."
+      ],
+      "esempio_svolto": [
+        "Riconoscere l'indiretta",
+        "Rogo: verbo che apre una domanda.",
+        "Quid: pronome interrogativo.",
+        "Facias: congiuntivo presente."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene un'interrogativa indiretta?",
+        "opzioni": [
+          "Cur venis?",
+          "Quis hoc heri fecit?",
+          "Num hoc fecit?",
+          "Nescio quis venerit."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nescio regge quis venerit con il congiuntivo: è indiretta. Le altre sono domande dirette."
+      },
+      "perche": "Come riconoscerla: c'è un verbo che apre una domanda, c'è una parola interrogativa, il verbo che segue è al congiuntivo. Se manca il congiuntivo è una diretta o un'altra costruzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>tempo</b> del congiuntivo nelle indirette segue la <b>consecutio temporum</b>: tre rapporti (contemporaneità, anteriorità, posteriorità) e due serie, principale e storica. Dopo un tempo <b>principale</b>: <i>quid faciat</i> (contemporaneo), <i>quid fecerit</i> (anteriore), <i>quid facturus sit</i> (posteriore). Dopo un tempo <b>storico</b>: <i>quid faceret, quid fecisset, quid facturus esset</i>. Esempi: <i>Quaero quid agas</i> («chiedo che cosa fai»); <i>Quaesivi quid ageres</i> («chiesi che cosa facevi»). La regola è completata nella lezione sulla consecutio.",
+      "spiegazioni_alternative": [
+        "Principale: presente, perfetto, -urus sim.",
+        "Storica: imperfetto, piuccheperfetto, -urus essem."
+      ],
+      "esempio_svolto": [
+        "Scegliere il tempo",
+        "Reggente quaero (presente): serie principale.",
+        "Fatto anteriore: quid egeris (perfetto).",
+        "Con quaesivi: quid egisses (piuccheperfetto)."
+      ],
+      "prova": {
+        "domanda": "Qual è il tempo del congiuntivo in «Quaesivi quid fecisset»?",
+        "opzioni": [
+          "Piuccheperfetto, anteriore dopo un tempo storico",
+          "Perfetto, anteriore dopo un tempo principale",
+          "Imperfetto, contemporaneo",
+          "Presente, contemporaneo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Quaesivi è un perfetto storico e fecisset è piuccheperfetto: anteriorità nella serie storica."
+      },
+      "perche": "Un trucco per leggere in fretta: guarda il tempo della reggente, poi il tempo del congiuntivo. Se la reggente è storica, il congiuntivo è imperfetto o piuccheperfetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Cicerone in azione.</b> Alla fine del primo paragrafo della Prima Catilinaria (I,1) Cicerone costruisce un periodo con quattro interrogative indirette: <i>Quid proxima, quid superiore nocte egeris, ubi fueris, quos convocaveris, quid consilii ceperis, quem nostrum ignorare arbitraris?</i> La domanda principale è <i>quem nostrum ignorare arbitraris?</i> («chi di noi pensi che ignori...?»). Da <i>ignorare</i> dipendono le interrogative indirette <i>quid egeris, ubi fueris, quos convocaveris, quid consilii ceperis</i>: tutte al congiuntivo perfetto, che indica un fatto anteriore rispetto al presente <i>arbitraris</i>. Si può tradurre: «Che cosa hai fatto la scorsa notte e quella prima, dove sei stato, chi hai convocato, quale decisione hai preso: chi di noi pensi che lo ignori?»",
+      "spiegazioni_alternative": [
+        "Quattro indirette di fila, tutte congiuntivo perfetto.",
+        "Reggente al presente: serie principale, anteriorità."
+      ],
+      "esempio_svolto": [
+        "Leggere la fila di indirette",
+        "Egeris, fueris, convocaveris, ceperis: congiuntivi perfetti.",
+        "Reggente: arbitraris, presente.",
+        "Rapporto: anteriorità."
+      ],
+      "prova": {
+        "domanda": "Perché «ubi fueris» è al congiuntivo perfetto?",
+        "opzioni": [
+          "È un cum narrativo",
+          "È una finale negativa",
+          "È un futuro anteriore",
+          "È un'indiretta anteriore"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il verbo reggente è al presente e il fatto è già avvenuto: congiuntivo perfetto."
+      },
+      "perche": "La lista di indirette è un effetto retorico: una domanda dopo l'altra, per far capire a Catilina che tutto è noto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale particella introduce una domanda che attende risposta negativa?",
+      "opzioni": [
+        "utrum",
+        "-ne",
+        "num",
+        "nonne"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "num",
+      "spiegazione": "Num si aspetta un no; nonne un sì; -ne è neutro."
+    },
+    {
+      "domanda": "Che modo ha il verbo di un'interrogativa indiretta?",
+      "opzioni": [
+        "Indicativo",
+        "Congiuntivo",
+        "Imperativo",
+        "Infinito"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Congiuntivo",
+      "spiegazione": "Le interrogative indirette hanno il verbo al congiuntivo."
+    },
+    {
+      "domanda": "Come si traduce «Rogo cur venias»?",
+      "opzioni": [
+        "Chiedo per venire",
+        "Chiedo perché vieni",
+        "Chiedo perché venisti",
+        "Chiedo che tu venga"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Chiedo perché vieni",
+      "spiegazione": "È un'interrogativa indiretta: in italiano resta di norma l'indicativo presente."
+    },
+    {
+      "domanda": "Quale frase contiene un'interrogativa indiretta?",
+      "opzioni": [
+        "Quis hoc heri fecit?",
+        "Nescio quis venerit.",
+        "Nonne venit?",
+        "Cur venis?"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Nescio quis venerit.",
+      "spiegazione": "Nescio regge quis venerit al congiuntivo."
+    },
+    {
+      "domanda": "Che cosa si aspetta chi chiede «Nonne amicum vidisti?»",
+      "opzioni": [
+        "Un dubbio",
+        "Un sì",
+        "Un no",
+        "Una scelta"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un sì",
+      "spiegazione": "Nonne introduce una domanda con risposta attesa affermativa: «Non hai forse visto l'amico?»"
+    },
+    {
+      "domanda": "Nell'esempio di Cicerone «ubi fueris» il congiuntivo perfetto indica:",
+      "opzioni": [
+        "anteriorità",
+        "desiderio",
+        "contemporaneità",
+        "posteriorità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "anteriorità",
+      "spiegazione": "Il fatto è precedente al presente arbitraris: perfetto congiuntivo, anteriorità."
+    },
+    {
+      "domanda": "Quanti verbi al congiuntivo ci sono in «Rogo quis sit et quid velit»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Sit e velit.",
+      "spiegazione": "Sit e velit sono congiuntivi presenti: due interrogative indirette."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l10-a",
+      "type": "completa",
+      "lez": "z3l10",
+      "liv": "base",
+      "titolo": "Dirette e indirette",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Rogo cur venias.</i> «Chiedo {{r:perché}} {{r:vieni}}.»",
+        "<i>Nescio quis venerit.</i> «Non so {{r:chi}} sia {{r:venuto|arrivato}}.»",
+        "<i>Num venit?</i> Si aspetta una risposta {{s:affermativa|*negativa|dubitativa}}.",
+        "<i>Nonne venit?</i> Si aspetta una risposta {{s:*affermativa|negativa|dubitativa}}.",
+        "Il verbo di un'interrogativa indiretta è al {{s:indicativo|*congiuntivo|infinito}}."
+      ],
+      "hint": [
+        "Nonne: sì. Num: no.",
+        "L'interrogativa indiretta ha il congiuntivo."
+      ],
+      "svolto": [
+        "Rogo cur venias: «chiedo perché vieni».",
+        "Nescio quis venerit: «non so chi sia venuto».",
+        "Num: risposta negativa.",
+        "Nonne: risposta affermativa.",
+        "Indiretta: congiuntivo."
+      ]
+    },
+    {
+      "id": "esla3-z3l10-b",
+      "type": "problema",
+      "lez": "z3l10",
+      "liv": "medio",
+      "titolo": "Indiretta dopo un tempo storico",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Quaesivit quid faceret.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Faceret» è:",
+          "o": [
+            "imperfetto congiuntivo di facio, 3ª singolare",
+            "presente congiuntivo di facio, 3ª singolare",
+            "perfetto congiuntivo di facio, 3ª singolare",
+            "imperfetto indicativo di facio, 3ª singolare"
+          ],
+          "a": 0,
+          "svolto": [
+            "Facere + t dà faceret."
+          ],
+          "hint": [
+            "Il segno è -re-."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il rapporto temporale è:",
+          "o": [
+            "contemporaneità, dopo un tempo storico",
+            "posteriorità, dopo un tempo storico",
+            "anteriorità, dopo un tempo principale",
+            "contemporaneità, dopo un tempo principale"
+          ],
+          "a": 0,
+          "svolto": [
+            "Quaesivit è storico; l'imperfetto indica un fatto contemporaneo."
+          ],
+          "hint": [
+            "Che tempo è quaesivit?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Chiede che cosa faccia",
+            "Chiese che cosa avesse fatto",
+            "Chiese che cosa facesse",
+            "Chiese che cosa avrebbe fatto"
+          ],
+          "a": 2,
+          "svolto": [
+            "Contemporaneità nel passato: imperfetto italiano."
+          ],
+          "hint": [
+            "Il fatto è contemporaneo alla domanda."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l10-c",
+      "type": "problema",
+      "lez": "z3l10",
+      "liv": "verifica",
+      "titolo": "Un'indiretta con anteriorità",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Nescio ubi fueris.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Fueris» è:",
+          "o": [
+            "futuro anteriore di sum, 2ª singolare",
+            "perfetto indicativo di sum, 2ª singolare",
+            "perfetto congiuntivo di sum, 2ª singolare",
+            "piuccheperfetto congiuntivo di sum, 2ª singolare"
+          ],
+          "a": 2,
+          "svolto": [
+            "Dopo ubi interrogativo il perfetto è al congiuntivo."
+          ],
+          "hint": [
+            "La reggente è nescio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "La proposizione «ubi fueris» è:",
+          "o": [
+            "una finale",
+            "una relativa propria",
+            "un'indiretta anteriore",
+            "una temporale con ubi"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ubi introduce la domanda: «dove?»."
+          ],
+          "hint": [
+            "Che cosa chiede nescio?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Non so dove andrai",
+            "Non so dove sarai stato",
+            "Non so dove sei stato",
+            "Non so dove sei"
+          ],
+          "a": 2,
+          "svolto": [
+            "Perfetto congiuntivo = anteriorità: «sei stato»."
+          ],
+          "hint": [
+            "Il fatto è passato."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

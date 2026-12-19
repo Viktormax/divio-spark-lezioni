@@ -1,0 +1,112 @@
+{
+  "id": "ch43",
+  "titolo": "Dalton: proporzioni multiple",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il carbonio e l'ossigeno possono formare sostanze diverse: un gas velenoso (CO) e uno che respiriamo ogni volta che espiriamo (CO₂). Cosa le lega?",
+    "goals": [
+      "Enunciare la legge delle proporzioni multiple",
+      "Calcolare i rapporti",
+      "Collegare le tre leggi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Legge delle proporzioni multiple</b> (Dalton): quando due elementi formano più composti, le masse di uno che si combinano con una massa fissa dell'altro stanno tra loro in <b>rapporti di numeri interi piccoli</b>. Esempio: 12 g di carbonio si combinano con 16 g di ossigeno (CO, monossido) oppure con 32 g (CO₂, biossido). Il rapporto 16 : 32 = <b>1 : 2</b>.",
+      "spiegazioni_alternative": [
+        "Fissa la massa di un elemento (12 g di C). Guarda quanto ossigeno serve nei due casi e fai il rapporto semplificato."
+      ],
+      "prova": {
+        "domanda": "Il rapporto tra 16 g e 32 g di ossigeno è…",
+        "opzioni": [
+          "1 : 2",
+          "2 : 3",
+          "1 : 3",
+          "3 : 4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "16/32 = 1/2."
+      },
+      "perche": "Un rapporto in interi piccoli suggerisce che gli elementi si uniscono per \"pezzi\" indivisibili: gli atomi."
+    },
+    {
+      "testo": "<b>Altro esempio</b>: azoto e ossigeno. Nel monossido di azoto (NO) 14 g di azoto si combinano con 16 g di ossigeno; nel biossido di azoto (NO₂) 14 g di azoto si combinano con 32 g di ossigeno. Rapporto 16 : 32 = <b>1 : 2</b>.",
+      "spiegazioni_alternative": [
+        "Metti in tabella i grammi di O per 14 g di N: NO → 16, NO₂ → 32. Dividi per 16: 1 e 2."
+      ],
+      "prova": {
+        "domanda": "14 g di N si combinano con 16 g di O (NO) o con 32 g (NO₂). Il rapporto è…",
+        "opzioni": [
+          "1 : 2",
+          "2 : 1",
+          "1 : 1",
+          "3 : 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "16 : 32."
+      },
+      "perche": "Lo stesso schema si trova in tante coppie di elementi: la legge è generale."
+    },
+    {
+      "testo": "<b>Le tre leggi insieme</b>: <b>Lavoisier</b> (la massa si conserva), <b>Proust</b> (un composto ha composizione fissa), <b>Dalton</b> (se due elementi danno più composti, i rapporti sono interi piccoli). Per spiegarle tutte serviva un'ipotesi: la materia è fatta di <b>atomi</b>. È la teoria atomica di Dalton, prossimo modulo.",
+      "prova": {
+        "domanda": "Cosa spiega le tre leggi ponderali?",
+        "opzioni": [
+          "l'esistenza degli atomi",
+          "la temperatura",
+          "la pressione",
+          "la densità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La teoria di Dalton."
+      },
+      "perche": "Le leggi sono osservazioni; la teoria atomica è la spiegazione che le tiene insieme."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Chi enunciò la legge delle proporzioni multiple?",
+      "opzioni": [
+        "Dalton",
+        "Proust",
+        "Lavoisier",
+        "Avogadro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Dalton",
+      "spiegazione": "John Dalton."
+    },
+    {
+      "domanda": "Il rapporto 12 : 24 semplificato è…",
+      "opzioni": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 3",
+        "3 : 4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1 : 2",
+      "spiegazione": "12/24 = 1/2."
+    },
+    {
+      "domanda": "In CO₂ rispetto a CO, a parità di carbonio, quante volte più ossigeno c'è?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Quante volte in più?",
+      "spiegazione": "32 / 16 = 2."
+    },
+    {
+      "domanda": "Le proporzioni multiple suggeriscono che gli atomi…",
+      "opzioni": [
+        "si combinano in numeri interi",
+        "si dividono",
+        "non esistono",
+        "hanno massa variabile"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "si combinano in numeri interi",
+      "spiegazione": "Interi piccoli."
+    }
+  ]
+}

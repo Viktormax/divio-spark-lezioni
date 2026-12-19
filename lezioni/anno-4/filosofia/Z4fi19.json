@@ -1,0 +1,433 @@
+{
+  "id": "Z4fi19",
+  "titolo": "Spinoza: Dio, ovvero la Natura",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Nel 1656 la comunità ebraica di Amsterdam scomunica un ventitreenne, Baruch Spinoza. Aveva sostenuto idee scomode: Dio non è un re separato dal mondo, e la Bibbia va letta come un testo storico. Che cosa pensava, di preciso, e perché scrisse la sua opera come un libro di geometria?",
+    "goals": [
+      "Spiegare l'ordine geometrico dell'Etica",
+      "Definire sostanza, attributi e modi",
+      "Spiegare «Deus sive Natura» (immanenza)",
+      "Spiegare determinismo e critica del finalismo",
+      "Ricordare la scomunica del 1656"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Baruch Spinoza</b> nasce ad Amsterdam nel 1632 in una famiglia ebraica di origine portoghese. Il <b>27 luglio 1656</b> la comunità lo scomunica (<i>herem</i>) per le sue idee. Spinoza non cambia strada: vive molando lenti per strumenti ottici e scrive. Rifiuta anche una cattedra a Heidelberg per non limitare la libertà di pensiero. Muore nel 1677; la sua opera maggiore, l'<i>Etica</i>, esce subito dopo la sua morte.",
+      "spiegazioni_alternative": [
+        "1632 nasce. 1656 scomunica. 1670 Trattato teologico-politico. 1677 muore, esce l'Etica."
+      ],
+      "esempio_svolto": [
+        "Quanti anni aveva?",
+        "Nasce nel 1632 e viene scomunicato nel 1656.",
+        "1656 - 1632 = 24: ha 23 o 24 anni, secondo il giorno del compleanno.",
+        "Muore nel 1677, a 44 anni."
+      ],
+      "prova": {
+        "domanda": "Che cosa succede a Spinoza nel 1656?",
+        "opzioni": [
+          "La comunità ebraica di Amsterdam lo scomunica",
+          "Il tribunale dell'Inquisizione lo condanna al rogo",
+          "Viene nominato professore a Heidelberg",
+          "Pubblica la sua opera maggiore, l'Etica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Spinoza fu espulso dalla comunità ebraica; l'Etica uscì solo nel 1677, dopo la sua morte."
+      },
+      "perche": "La scomunica non fu un incidente: le idee di Spinoza mettevano in discussione l'immagine tradizionale di Dio. La sua filosofia nasce da questo conflitto con l'autorità religiosa.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'<i>Etica</i> è scritta <b>«secondo l'ordine geometrico»</b>, come gli <i>Elementi</i> di Euclide: definizioni, assiomi, proposizioni e dimostrazioni. Spinoza vuole che ogni affermazione discenda da quelle precedenti, senza appelli all'autorità. Leggi le definizioni da cui parte (parte I, parafrasate): sono il fondamento di tutto il sistema.",
+      "spiegazioni_alternative": [
+        "Ordine geometrico = definizioni, assiomi, proposizioni, dimostrazioni. Ogni passo si appoggia ai precedenti."
+      ],
+      "esempio_svolto": [
+        "Come funziona una dimostrazione",
+        "Parti da una definizione: sostanza = ciò che esiste in sé.",
+        "Aggiungi un assioma: ciò che è, o è in sé o è in altro.",
+        "Ne ricavi una proposizione, senza usare altro che i passi precedenti."
+      ],
+      "prova": {
+        "domanda": "Perché Spinoza scrive l'Etica con il metodo geometrico?",
+        "opzioni": [
+          "Perché non conosce un altro modo di scrivere un libro",
+          "Perché vuole nascondere le sue idee ai lettori comuni",
+          "Perché l'Etica è un trattato di geometria pura e semplice",
+          "Per dimostrare ogni tesi partendo da definizioni chiare"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il modello è Euclide: rigore e dimostrazione al posto dell'autorità."
+      },
+      "perche": "Il metodo geometrico serve a mostrare che la filosofia può essere rigorosa come la matematica. Ma è anche una scelta di stile: nessun racconto, solo concetti legati da dimostrazioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per Spinoza esiste <b>una sola sostanza</b>, che chiama Dio. Ha infiniti <b>attributi</b>; noi ne conosciamo due: il <b>pensiero</b> e l'<b>estensione</b>. Le cose singole (una persona, un sasso, un'idea) sono <b>modi</b>: maniere di essere della sostanza. L'argomento è breve: se Dio è infinito e ha tutti gli attributi, non resta nulla fuori di lui che possa essere un'altra sostanza. Così cade il <b>dualismo</b> di Cartesio.",
+      "approfondimento": "Un'immagine usata spesso: il mare è la sostanza, le onde sono i modi. È utile ma imperfetta: le onde sono parti del mare, mentre per Spinoza i modi non sono «pezzi» della sostanza.",
+      "spiegazioni_alternative": [
+        "Sostanza = Dio/Natura (una). Attributi = pensiero, estensione. Modi = le cose singole.",
+        "Cartesio: due sostanze. Spinoza: una sostanza con due attributi noti."
+      ],
+      "esempio_svolto": [
+        "Una persona in tre livelli",
+        "Sostanza: tutta la realtà, unica.",
+        "Attributi: la persona è un corpo (estensione) e una mente (pensiero).",
+        "Modo: quella persona è una maniera particolare di essere della sostanza."
+      ],
+      "prova": {
+        "domanda": "Quante sostanze esistono per Spinoza?",
+        "opzioni": [
+          "Due: la mente e il corpo, come per Cartesio",
+          "Una sola, che coincide con Dio o Natura",
+          "Infinite, e non hanno parti dentro di sé",
+          "Nessuna: esistono solo i modi, cioè le cose"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "È il monismo: una sostanza, infiniti attributi, innumerevoli modi."
+      },
+      "perche": "Per Cartesio mente e corpo sono due sostanze. Per Spinoza sono due attributi della stessa sostanza: due modi di esprimere la stessa realtà. È una soluzione al problema di come interagiscono."
+    },
+    {
+      "testo": "La formula <b>«Deus sive Natura»</b> (Dio, ovvero la Natura) è nella parte IV dell'<i>Etica</i>. Significa che Dio non sta fuori dal mondo e non lo crea con un atto di volontà: è la causa <b>immanente</b> di tutte le cose, cioè agisce restando dentro di esse. Questo Dio non ha volontà né scopi come una persona. Perciò per Spinoza i miracoli, intesi come eccezioni alle leggi naturali, non esistono: le leggi della natura sono la potenza stessa di Dio.",
+      "approfondimento": "Spinoza è spesso detto «panteista» (tutto è Dio). Molti studiosi preferiscono altre etichette, perché per lui Dio è più della somma delle cose singole. La definizione corretta resta oggetto di discussione.",
+      "spiegazioni_alternative": [
+        "Immanente = dentro il mondo. Trascendente = fuori dal mondo.",
+        "Dio o Natura = la realtà come ordine necessario, non una persona."
+      ],
+      "esempio_svolto": [
+        "Due immagini di Dio",
+        "Trascendente: un artigiano che costruisce l'orologio e poi lo lascia andare.",
+        "Immanente: l'ordine stesso dell'orologio, in ogni sua parte e per sempre.",
+        "Spinoza sceglie la seconda immagine."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa che Dio è «causa immanente»?",
+        "opzioni": [
+          "Agisce restando dentro le cose, non fuori dal mondo",
+          "Crea il mondo e poi se ne ritira per sempre",
+          "Interviene ogni volta che qualcuno prega",
+          "Non ha alcun rapporto con le cose del mondo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'immanenza è la tesi centrale: Dio e l'ordine della natura coincidono."
+      },
+      "perche": "«Immanente» si oppone a «trascendente»: un Dio trascendente sta oltre il mondo, uno immanente coincide con il suo ordine. Per questo Spinoza fu accusato di ateismo, ma è una lettura discussa.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per Spinoza nella natura <b>tutto accade per necessità</b>: nulla è casuale, perché ogni cosa ha una causa. È il <b>determinismo</b>. Ne segue la critica del <b>finalismo</b>: gli uomini credono che la natura agisca per un fine perché essi stessi agiscono per fini. Ma Dio non ha scopi, come non ne ha il triangolo quando i suoi angoli sommano a due retti. Dire che il terremoto «ha uno scopo» è proiettare su Dio i nostri desideri.",
+      "spiegazioni_alternative": [
+        "Determinismo = ogni evento ha una causa che lo rende necessario.",
+        "Finalismo = credere che le cose accadano per uno scopo. Spinoza lo critica."
+      ],
+      "esempio_svolto": [
+        "Causa o scopo?",
+        "«Piove per far crescere il grano»: è un'idea finalista.",
+        "«Piove perché il vapore si condensa»: è una spiegazione per cause.",
+        "Spinoza chiede di spiegare sempre il secondo modo."
+      ],
+      "prova": {
+        "domanda": "Che cosa critica Spinoza con il finalismo?",
+        "opzioni": [
+          "L'idea che le cose abbiano una causa che le spiega",
+          "L'idea che il mondo si possa studiare con la geometria",
+          "L'idea che la natura agisca per scopi pensati come i nostri",
+          "L'idea che l'uomo sia dotato di corpo e di mente"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Per Spinoza è un pregiudizio: proiettiamo sulla natura i nostri fini."
+      },
+      "perche": "Spinoza non nega che le persone abbiano progetti: nega che la natura nel suo insieme ne abbia. La spiegazione scientifica cerca cause, non scopi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In che anno Spinoza fu scomunicato dalla comunità ebraica di Amsterdam?",
+      "risposta_numerica": 1656,
+      "tolleranza": 0,
+      "suggerimento": "È la metà del Seicento.",
+      "spiegazione": "Il 27 luglio 1656, a 23 anni."
+    },
+    {
+      "domanda": "Quale delle seguenti coppie descrive meglio la differenza fra Cartesio e Spinoza?",
+      "opzioni": [
+        "Cartesio ammette una sostanza, Spinoza tre",
+        "Cartesio nega Dio, Spinoza lo afferma",
+        "Cartesio ammette due sostanze, Spinoza una sola",
+        "Cartesio usa la geometria, Spinoza non la usa"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Cartesio ammette due sostanze, Spinoza una sola",
+      "spiegazione": "Il dualismo di Cartesio contro il monismo di Spinoza."
+    },
+    {
+      "domanda": "Che cos'è un «modo» per Spinoza?",
+      "opzioni": [
+        "Una maniera particolare di essere della sostanza",
+        "Un attributo infinito della sostanza stessa",
+        "Il nome che si dà a Dio nella tradizione",
+        "Il metodo con cui si dimostra una tesi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Una maniera particolare di essere della sostanza",
+      "spiegazione": "Le cose singole sono modi: esistono in altro, cioè nella sostanza."
+    },
+    {
+      "domanda": "Chi direbbe: «Dio non sta fuori dal mondo: coincide con l'ordine della natura»?",
+      "opzioni": [
+        "Cartesio",
+        "Hobbes",
+        "Locke",
+        "Spinoza"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Spinoza",
+      "spiegazione": "È l'immanenza di «Deus sive Natura»."
+    },
+    {
+      "domanda": "Quale frase su Spinoza è sbagliata?",
+      "opzioni": [
+        "Dice che tutto accade per necessità",
+        "Dice che la natura agisce sempre per uno scopo, come noi",
+        "Scrive l'Etica con ordine geometrico",
+        "Pensa che mente e corpo siano attributi della stessa sostanza"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Dice che la natura agisce sempre per uno scopo, come noi",
+      "spiegazione": "Spinoza critica il finalismo: non attribuisce alla natura scopi simili ai nostri."
+    },
+    {
+      "domanda": "Una persona dice: «Il terremoto è un castigo: ha uno scopo preciso». Come risponderebbe Spinoza?",
+      "opzioni": [
+        "Ha ragione, perché Dio governa il mondo con scopi",
+        "Ha torto, perché il terremoto non ha nessuna causa",
+        "Non si può dire nulla di un terremoto",
+        "Proietta su Dio un fine umano: il terremoto ha cause naturali"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Proietta su Dio un fine umano: il terremoto ha cause naturali",
+      "spiegazione": "Il finalismo è un pregiudizio: la spiegazione corretta cerca le cause."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi19-a",
+      "type": "completa",
+      "lez": "Z4fi19",
+      "liv": "base",
+      "titolo": "Sostanza, attributo, modo",
+      "q": "Completa le definizioni di Spinoza.",
+      "righe": [
+        "La {{t:sostanza}} è ciò che esiste in sé e si concepisce per sé.",
+        "L’{{t:attributo}} è ciò che l’intelletto percepisce come l’essenza della sostanza.",
+        "Il {{t:modo}} è una affezione della sostanza: esiste in altro.",
+        "Per Spinoza le sostanze sono {{s:*una sola|due|infinite}}.",
+        "Pensiero ed estensione sono {{s:*attributi|modi|sostanze separate}} di Dio."
+      ],
+      "hint": [
+        "I modi sono le cose particolari."
+      ],
+      "svolto": [
+        "Sostanza = Dio o Natura; attributi = pensiero ed estensione; modi = le singole cose."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi19-b",
+      "type": "ordina",
+      "lez": "Z4fi19",
+      "liv": "medio",
+      "titolo": "Dalla sostanza a Deus sive Natura",
+      "q": "Ordina i passaggi del ragionamento di Spinoza.",
+      "items": [
+        "Si definisce la sostanza come ciò che esiste in sé",
+        "Una sostanza non può essere prodotta da altro",
+        "Non possono esistere due sostanze con lo stesso attributo",
+        "Dunque esiste una sola sostanza, infinita",
+        "Questa sostanza è Dio, ovvero la Natura"
+      ],
+      "hint": [
+        "Il punto di arrivo è l’identità Dio-Natura."
+      ],
+      "svolto": [
+        "Dalla definizione si arriva all’unicità; l’unica sostanza è Dio, cioè la Natura (Deus sive Natura)."
+      ]
+    },
+    {
+      "id": "esfi4-z4fi19-c",
+      "type": "problema",
+      "lez": "Z4fi19",
+      "liv": "medio",
+      "titolo": "Quante sostanze?",
+      "q": "Scegli la risposta corretta sul numero di sostanze.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Per Spinoza le sostanze sono:",
+          "o": [
+            "due, pensiero ed estensione",
+            "una sola, Dio ovvero la Natura",
+            "infinite, una per ogni corpo"
+          ],
+          "a": 1,
+          "hint": [
+            "Pensiero ed estensione sono attributi."
+          ],
+          "svolto": [
+            "Una sola: gli attributi non sono sostanze separate."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Per Leibniz le sostanze sono:",
+          "o": [
+            "infinite monadi",
+            "una sola sostanza",
+            "tre sostanze"
+          ],
+          "a": 0,
+          "hint": [
+            "Le monadi sono sostanze semplici."
+          ],
+          "svolto": [
+            "Infinite monadi, ciascuna con un proprio punto di vista."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Per Cartesio le sostanze create sono:",
+          "o": [
+            "una sola, Dio",
+            "due, pensante ed estesa",
+            "infinite, una per corpo"
+          ],
+          "a": 1,
+          "hint": [
+            "res cogitans e res extensa."
+          ],
+          "svolto": [
+            "Due sostanze create (pensante ed estesa), oltre a Dio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi19-ap",
+      "type": "aperta",
+      "lez": "Z4fi19",
+      "liv": "medio",
+      "titolo": "Dio o la Natura",
+      "q": "Che cosa significa «Dio ovvero la Natura» in Spinoza?",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Quante sostanze esistono?",
+        "Dio è separato dal mondo?",
+        "Che cosa accade nella natura?"
+      ],
+      "modello": "Con Deus sive Natura Spinoza dice che esiste una sola sostanza infinita, che si può chiamare Dio o Natura. Dio non è un creatore separato dal mondo: è immanente, cioè le cose sono modi dei suoi attributi, pensiero ed estensione. Tutto accade per necessità, secondo le leggi della natura, senza scopi o miracoli. Per questo la natura si studia con la ragione e non c’è un Dio che sceglie liberamente come un sovrano.",
+      "concetti": [
+        {
+          "k": "sos",
+          "nome": "Una sola sostanza",
+          "sin": [
+            "una sola sostanza",
+            "unica sostanza",
+            "sostanza unica",
+            "una sostanza"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "imm",
+          "nome": "Dio immanente, non separato",
+          "sin": [
+            "immanen",
+            "non è separato",
+            "non separato",
+            "dentro il mondo"
+          ],
+          "les": true,
+          "peso": 3
+        },
+        {
+          "k": "nec",
+          "nome": "Tutto accade per necessità",
+          "sin": [
+            "necessità",
+            "necessari",
+            "leggi della natura",
+            "determinat"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mod",
+          "nome": "Le cose sono modi",
+          "sin": [
+            "modi",
+            "modo"
+          ],
+          "les": true,
+          "peso": 2
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Spinoza+due sostanze"
+          ],
+          "msg": "Per Spinoza la sostanza è una sola: pensiero ed estensione sono attributi."
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene Spinoza",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Una sola sostanza, Dio immanente."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego sostanza, modi e necessità"
+          ],
+          "desc": "Valuta tu."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Immanenza, modi."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

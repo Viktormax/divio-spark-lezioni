@@ -1,0 +1,121 @@
+{
+  "id": "pr2",
+  "titolo": "Somma e prodotto di probabilità",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se due eventi non possono accadere insieme si sommano le probabilità; se accadono uno dopo l'altro senza influenzarsi si moltiplicano. Sono le due regole che servono quasi sempre.",
+    "goals": [
+      "Applicare la somma per eventi incompatibili",
+      "Applicare il prodotto per eventi indipendenti",
+      "Distinguere \"o\" da \"e\""
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Eventi incompatibili</b> (non possono accadere insieme): P(A o B) = P(A) + P(B). Se non sono incompatibili: P(A o B) = P(A) + P(B) − P(A e B).",
+      "spiegazioni_alternative": [
+        "Per \"A o B\": se non possono accadere insieme, somma le probabilità. Se possono accadere insieme, la zona comune verrebbe contata due volte, quindi la sottrai. Esempio: carta di cuori o figura: 13/52 + 12/52 − 3/52."
+      ],
+      "esempio_svolto": [
+        "Dado: P(1 o 6)",
+        "Incompatibili: 1/6 + 1/6 = <b>1/3</b>.",
+        "P(pari o multiplo di 3) = 3/6 + 2/6 − 1/6 = 4/6 = <b>2/3</b>."
+      ],
+      "prova": {
+        "domanda": "Dado: P(2 o 3)?",
+        "opzioni": [
+          "1/3",
+          "1/6",
+          "1/2",
+          "2/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Incompatibili: 1/6 + 1/6."
+      },
+      "perche": "La parte comune viene contata due volte: va tolta una volta. È la stessa regola per gli insiemi, |A ∪ B| = |A| + |B| − |A ∩ B|.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Eventi indipendenti</b> (uno non cambia la probabilità dell'altro): P(A e B) = P(A) · P(B).",
+      "spiegazioni_alternative": [
+        "Per \"A e B\": se A non cambia la probabilità di B (indipendenti), moltiplichi. Esempio: due lanci di moneta, due teste: 1/2 · 1/2 = 1/4."
+      ],
+      "esempio_svolto": [
+        "Due lanci di moneta: P(testa e testa)",
+        "1/2 · 1/2 = <b>1/4</b>.",
+        "Tre lanci: 1/8."
+      ],
+      "prova": {
+        "domanda": "Due lanci di dado: P(6 e 6)?",
+        "opzioni": [
+          "1/36",
+          "1/12",
+          "1/6",
+          "2/6"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1/6 · 1/6."
+      },
+      "perche": "Se A accade nella frazione P(A) dei casi, e in quei casi B accade nella frazione P(B), allora entrambi accadono nella frazione P(A) · P(B)."
+    },
+    {
+      "testo": "<b>Quasi sempre</b> si usa il contrario: \"almeno uno\" = 1 − \"nessuno\". Così si evita di sommare tanti casi.",
+      "spiegazioni_alternative": [
+        "\"Almeno uno\" è scomodo da contare direttamente. Conviene calcolare \"nessuno\" e fare 1 meno quello. Esempio: almeno un 6 in 3 lanci = 1 − (5/6)³."
+      ],
+      "esempio_svolto": [
+        "Lancio 3 volte una moneta: P(almeno una testa)",
+        "P(nessuna testa) = (1/2)³ = 1/8.",
+        "P(almeno una) = 1 − 1/8 = <b>7/8</b>."
+      ],
+      "prova": {
+        "domanda": "P(almeno un 6 in 2 lanci di dado)?",
+        "opzioni": [
+          "11/36",
+          "1/3",
+          "1/6",
+          "25/36"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1 − (5/6)² = 11/36."
+      },
+      "perche": "Nessuno è un solo caso; almeno uno sono tutti gli altri."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "P(testa, testa, testa)?",
+      "risposta_numerica": 0.125,
+      "tolleranza": 0.001,
+      "suggerimento": "(1/2)³.",
+      "spiegazione": "1/8 = 0,125."
+    },
+    {
+      "domanda": "Dado: P(pari o 5)?",
+      "opzioni": [
+        "4/6",
+        "3/6",
+        "1/6",
+        "5/6"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "4/6",
+      "spiegazione": "2, 4, 6 e 5."
+    },
+    {
+      "domanda": "P(almeno una testa in 2 lanci)?",
+      "risposta_numerica": 0.75,
+      "tolleranza": 0.01,
+      "suggerimento": "1 − 1/4.",
+      "spiegazione": "0,75."
+    },
+    {
+      "domanda": "P(A) = 0,4, P(B) = 0,5, indipendenti: P(A e B)?",
+      "risposta_numerica": 0.2,
+      "tolleranza": 0.01,
+      "suggerimento": "0,4 · 0,5.",
+      "spiegazione": "0,2."
+    }
+  ]
+}

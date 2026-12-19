@@ -1,0 +1,157 @@
+{
+  "id": "gf3",
+  "titolo": "Ampiezza, periodo e fase",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il suono di una nota, la corrente di casa, una molla che oscilla: sono tutte sinusoidi con numeri diversi. I numeri sono pochi: quanto è alta l'onda, quanto è lunga, di quanto è spostata. Una formula sola li descrive tutti.",
+    "goals": [
+      "Leggere A, b, c, d in y = A sin(bx + c) + d",
+      "Calcolare ampiezza e periodo",
+      "Sapere cosa fa ciascun parametro al grafico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>y = A sin x</b>: A cambia l'<b>ampiezza</b>. L'onda sale fino a |A| e scende fino a −|A|. Se A è negativo il grafico si capovolge. Muovi A.",
+      "spiegazioni_alternative": [
+        "Come il volume di una musica: A grande è un'onda alta e un suono forte."
+      ],
+      "prova": {
+        "domanda": "Qual è l'ampiezza di y = 3 sin x?",
+        "opzioni": [
+          "3",
+          "1/3",
+          "6",
+          "2π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'ampiezza è |A| = 3."
+      },
+      "perche": "Moltiplicare per A allunga in verticale tutti i valori del seno: un seno che arrivava a 1 ora arriva ad A.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>y = sin(bx)</b>: b cambia il <b>periodo</b>, che diventa <b>T = 2π/b</b>. Se b = 2 l'onda si ripete due volte più in fretta (T = π); se b = 1/2 è due volte più lenta (T = 4π). Muovi b.",
+      "approfondimento": "In fisica b si chiama pulsazione e si scrive ω: y = sin(ωt). Il periodo è T = 2π/ω e la frequenza f = 1/T = ω/2π conta le oscillazioni al secondo. Per la tangente il periodo è π/b.",
+      "spiegazioni_alternative": [
+        "Il numero b dice quante onde entrano in un giro di 2π. Con b = 2 ne entrano due, quindi ogni onda è lunga la metà (T = π). Con b = 1/2 ne entra mezza, quindi l'onda è lunga il doppio (T = 4π). Più b è grande, più l'onda è \"stretta\"."
+      ],
+      "esempio_svolto": [
+        "Periodo di y = sin(3x)",
+        "Si usa T = 2π/b con b = 3.",
+        "T = <b>2π/3</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è il periodo di y = sin(2x)?",
+        "opzioni": [
+          "π",
+          "2π",
+          "4π",
+          "π/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2π/2 = π."
+      },
+      "perche": "bx arriva a 2π quando x = 2π/b. Con b grande il punto \"gira più veloce\", quindi il periodo si accorcia.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>y = sin(x + c)</b>: c sposta il grafico in orizzontale, verso <b>sinistra</b> se c > 0, verso destra se c < 0. In y = sin(bx + c) lo spostamento è −c/b. Invece <b>d</b>, in y = sin x + d, sposta in verticale: l'onda oscilla attorno alla retta y = d.",
+      "spiegazioni_alternative": [
+        "Il + dentro la parentesi sembra spostare a destra, ma sposta a sinistra. Ricordalo con il coseno: cos x = sin(x + π/2) è il seno spostato a sinistra di π/2."
+      ],
+      "prova": {
+        "domanda": "Il grafico di y = sin(x − π) rispetto a quello di y = sin x è spostato…",
+        "opzioni": [
+          "di π a destra",
+          "di π a sinistra",
+          "di π in alto",
+          "di π in basso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "c = −π è negativo: spostamento verso destra."
+      },
+      "perche": "Per avere lo stesso valore, x deve \"arrivare prima\": se sommi c dentro la parentesi, il picco si trova c più a sinistra.",
+      "interattivo": true
+    },
+    {
+      "testo": "Metti tutto insieme: <b>y = A sin(bx + c) + d</b>. Ampiezza |A|, periodo 2π/b, spostamento orizzontale −c/b, asse dell'onda y = d. Gioca con tutti e quattro i comandi.",
+      "spiegazioni_alternative": [
+        "Parti dal seno base e applica una trasformazione alla volta: prima A (altezza), poi b (velocità), poi c (spostamento), infine d (su o giù)."
+      ],
+      "esempio_svolto": [
+        "Descrivere y = 2 sin(2x) + 1",
+        "Ampiezza: |A| = 2.",
+        "Periodo: 2π/2 = π.",
+        "Nessuno spostamento orizzontale (c = 0).",
+        "Asse y = 1: i valori vanno da 1 − 2 = −1 a 1 + 2 = <b>3</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è il valore massimo di y = 2 sin x + 1?",
+        "opzioni": [
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il seno vale al massimo 1: 2 · 1 + 1 = 3."
+      },
+      "perche": "Ogni parametro agisce da solo e in un modo prevedibile: per questo puoi leggere il grafico di qualunque onda da questi quattro numeri.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il periodo di y = sin(4x)?",
+      "opzioni": [
+        "π/2",
+        "2π",
+        "4π",
+        "8π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/2",
+      "spiegazione": "2π/4 = π/2."
+    },
+    {
+      "domanda": "Valore massimo di y = 3 sin x − 1",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "Il seno al massimo vale 1: 3 · 1 − 1.",
+      "spiegazione": "Il massimo è 2."
+    },
+    {
+      "domanda": "Qual è l'ampiezza di y = −2 cos x?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "L'ampiezza è il valore assoluto di A.",
+      "spiegazione": "|−2| = 2."
+    },
+    {
+      "domanda": "Rispetto a y = sin x, il grafico di y = sin(x + π/3) è spostato…",
+      "opzioni": [
+        "di π/3 a sinistra",
+        "di π/3 a destra",
+        "di π/3 in alto",
+        "di 3π a sinistra"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "di π/3 a sinistra",
+      "spiegazione": "c = +π/3: spostamento a sinistra."
+    },
+    {
+      "domanda": "Qual è il periodo di y = tan(2x)?",
+      "opzioni": [
+        "π/2",
+        "π",
+        "2π",
+        "4π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/2",
+      "spiegazione": "Per la tangente T = π/b = π/2."
+    }
+  ]
+}

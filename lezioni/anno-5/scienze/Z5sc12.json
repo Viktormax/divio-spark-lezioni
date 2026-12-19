@@ -1,0 +1,335 @@
+{
+  "id": "Z5sc12",
+  "titolo": "Glicolisi, fermentazioni e ciclo di Krebs",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 1780 Lavoisier e Laplace misurano il calore emesso da una cavia in un calorimetro a ghiaccio e lo confrontano con quello di una combustione che produce la stessa quantità di anidride carbonica: i valori sono simili. Respirare è bruciare, ma lentamente e in tante piccole tappe. Seguiamo il percorso del glucosio.",
+    "goals": [
+      "Collocare le tappe dell'ossidazione del glucosio e dire dove avvengono",
+      "Calcolare il bilancio della glicolisi e delle fermentazioni",
+      "Fare bilanci di massa della fermentazione alcolica",
+      "Contare coenzimi e CO₂ nel ciclo di Krebs"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Visione d'insieme.</b> L'ossidazione completa del glucosio, <b>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O</b>, ha ΔG°' = <b>−2870 kJ/mol</b>. La cellula la spezza in tappe, per non sprecare in calore tutta l'energia: <b>glicolisi</b> (citoplasma) → <b>decarbossilazione del piruvato</b> e <b>ciclo di Krebs</b> (matrice mitocondriale) → <b>catena respiratoria e fosforilazione ossidativa</b> (membrana interna). Il filo conduttore sono gli elettroni: nell'ossidazione il glucosio perde idrogeni (elettroni); i coenzimi <b>NAD⁺</b> e <b>FAD</b> li raccolgono e diventano <b>NADH</b> e <b>FADH₂</b>. NAD⁺ + 2e⁻ + H⁺ → NADH. L'ossigeno interviene solo alla fine, come accettore finale. Lavoisier (1780-1783) mostrò con il calorimetro che la respirazione è paragonabile a una combustione lenta.",
+      "spiegazioni_alternative": [
+        "Glicolisi (citoplasma) → Krebs (matrice) → catena respiratoria (membrana interna).",
+        "NAD⁺ → NADH: raccoglie due elettroni e un H⁺."
+      ],
+      "esempio_svolto": [
+        "Equazione complessiva: 1 glucosio + 6 O₂ → 6 CO₂ + 6 H₂O.",
+        "ΔG°' totale: −2870 kJ/mol."
+      ],
+      "prova": {
+        "domanda": "Dove avviene la glicolisi?",
+        "opzioni": [
+          "nella matrice dei mitocondri",
+          "nella membrana interna dei mitocondri",
+          "nel citoplasma",
+          "nel nucleo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Non richiede mitocondri: è universale anche nei procarioti."
+      },
+      "perche": "Ossidazione = perdita di elettroni (o di idrogeno); riduzione = acquisto. In biochimica si ragiona molto in termini di «idrogeni che passano da una molecola all'altra»."
+    },
+    {
+      "testo": "<b>Glicolisi</b> (10 reazioni, citoplasma). <b>Fase di investimento</b>: il glucosio è fosforilato due volte (esochinasi e fosfofruttochinasi): si <b>consumano 2 ATP</b> e si arriva a fruttosio-1,6-bisfosfato (C₆), che si spezza in due molecole C₃. <b>Fase di resa</b>: ogni C₃ è ossidata (si forma <b>NADH</b>) e produce <b>2 ATP</b> per fosforilazione a livello del substrato (il fosfato passa direttamente da un intermedio all'ADP). Bilancio per una molecola di glucosio: <b>glucosio → 2 piruvato + 2 ATP netti (4 prodotti − 2 consumati) + 2 NADH</b> (+ 2 H₂O). Il piruvato ha ancora molta energia. La glicolisi è antichissima e non richiede ossigeno: i globuli rossi, privi di mitocondri, ricavano l'energia solo da essa.",
+      "spiegazioni_alternative": [
+        "Investimento: −2 ATP. Resa: +4 ATP, +2 NADH. Netto: +2 ATP.",
+        "Glucosio (C₆) → 2 piruvato (C₃)."
+      ],
+      "esempio_svolto": [
+        "4 − 2 = 2 ATP netti.",
+        "Atomi di carbonio: 6 → 2 × 3 = 6."
+      ],
+      "prova": {
+        "domanda": "Qual è il bilancio netto della glicolisi per una molecola di glucosio?",
+        "opzioni": [
+          "2 piruvato, 2 ATP, 2 NADH",
+          "1 piruvato, 4 ATP, 1 NADH",
+          "6 CO₂, 2 ATP, 6 NADH",
+          "2 piruvato, 36 ATP, 2 FADH₂"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 ATP prodotti − 2 investiti = 2 netti."
+      },
+      "perche": "Una via che non usa ossigeno è compatibile con l'atmosfera primitiva priva di O₂: per questo si trova in quasi tutti i viventi."
+    },
+    {
+      "testo": "<b>Fermentazioni.</b> Senza ossigeno il NADH non può cedere gli elettroni alla catena respiratoria: la cellula deve rigenerare NAD⁺, altrimenti la glicolisi si ferma. Lo fa trasferendo gli elettroni al piruvato. <b>Fermentazione lattica</b> (muscoli sotto sforzo, <i>Lactobacillus</i> in yogurt): piruvato + NADH → lattato + NAD⁺. <b>Fermentazione alcolica</b> (lieviti): piruvato → acetaldeide + CO₂; acetaldeide + NADH → etanolo + NAD⁺. Resa: solo i <b>2 ATP</b> della glicolisi, circa 2/30 ≈ 7% di quanto si ottiene con la respirazione. <b>Bilancio di massa alcolico</b>: C₆H₁₂O₆ (180,16 g) → 2 C₂H₅OH (92,14 g) + 2 CO₂ (88,02 g): il <b>51,1%</b> in massa diventa etanolo. Per 1% vol di alcol servono 7,89 g/L di etanolo (densità 0,789 g/mL), cioè 15,4 g/L di zucchero in teoria, circa <b>16,8 g/L</b> in pratica. Un mosto con 220 g/L di zuccheri dà circa 220/16,8 ≈ <b>13,1% vol</b>. In più si liberano circa 107 g di CO₂ per litro (circa <b>60 litri</b> di gas a 25 °C): per questo le cantine in fermentazione sono pericolose se non ventilate.",
+      "spiegazioni_alternative": [
+        "Lattica: piruvato → lattato. Alcolica: piruvato → etanolo + CO₂. Resa: 2 ATP.",
+        "Etanolo: 51,1% in massa dello zucchero. 16,8 g/L di zucchero per 1% vol."
+      ],
+      "esempio_svolto": [
+        "2·46,07/180,16 = 0,511.",
+        "240 g/L di zucchero: 240/16,8 = 14,3% vol."
+      ],
+      "prova": {
+        "domanda": "A che cosa serve la fermentazione per la cellula?",
+        "opzioni": [
+          "a produrre molto più ATP rispetto alla respirazione cellulare",
+          "a eliminare l'ossigeno dalla cellula quando è in eccesso",
+          "a ricavare azoto dai composti organici per sintetizzare proteine",
+          "a rigenerare NAD⁺ in assenza di ossigeno, così la glicolisi continua"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Senza NAD⁺ la glicolisi si arresta."
+      },
+      "perche": "La fermentazione alcolica è alla base di vino (in Sardegna, vernaccia e cannonau), birra e pane. Nel pane l'alcol evapora in cottura e la CO₂ fa gonfiare l'impasto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Ciclo di Krebs</b> (Hans Krebs, 1937; Nobel 1953), nella matrice del mitocondrio. Prima: il piruvato (C₃) entra nel mitocondrio e la <b>piruvato deidrogenasi</b> lo trasforma in <b>acetil-CoA</b> (C₂): si libera 1 CO₂ e si forma 1 NADH. Poi l'acetil-CoA (C₂) si unisce all'<b>ossalacetato</b> (C₄) formando <b>citrato</b> (C₆). Il citrato perde due CO₂ (C₆ → C₄) in tappe ossidative, e si rigenera l'ossalacetato. <b>Per ogni giro</b>: <b>3 NADH, 1 FADH₂, 1 ATP (o GTP), 2 CO₂</b>. Per ogni glucosio il ciclo gira <b>due volte</b>.<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Tappa</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">ATP</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">NADH</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">FADH₂</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">CO₂</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Glicolisi</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">0</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">0</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Piruvato → acetil-CoA (×2)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">0</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">0</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Krebs (×2)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">6</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">4</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>Totale</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>4</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>10</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>2</b></td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\"><b>6</b></td></tr></table></div> I 6 atomi di carbonio del glucosio escono tutti come CO₂.",
+      "spiegazioni_alternative": [
+        "Per glucosio: 4 ATP, 10 NADH, 2 FADH₂, 6 CO₂ (prima della catena respiratoria).",
+        "Un giro di Krebs: 3 NADH, 1 FADH₂, 1 ATP, 2 CO₂."
+      ],
+      "esempio_svolto": [
+        "NADH totali: 2 + 2 + 6 = 10. CO₂: 2 + 4 = 6.",
+        "FADH₂ totali: 0 + 0 + 2 = 2."
+      ],
+      "prova": {
+        "domanda": "Quanti NADH si formano in totale, per una molecola di glucosio, fra glicolisi, piruvato deidrogenasi e ciclo di Krebs?",
+        "opzioni": [
+          "4",
+          "10",
+          "6",
+          "12"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "2 + 2 + 6 = 10."
+      },
+      "perche": "Il ciclo è <b>anfibolico</b>: oltre a degradare, fornisce intermedi per costruire (citrato → acidi grassi; α-chetoglutarato → glutammato; ossalacetato → glucosio). Non è solo un forno."
+    },
+    {
+      "testo": "<b>Lettura: la respirazione come combustione.</b> Nel 1780 Lavoisier e Laplace misurano, con un calorimetro a ghiaccio, il calore ceduto da una cavia nell'arco di dieci ore, e lo confrontano con il calore sviluppato dalla combustione di carbone che produce la stessa quantità di anidride carbonica. Il confronto fra i due valori è vicino (in <b>parafrasi</b> di Lavoisier: la respirazione è una combustione, certamente molto lenta). Oggi sappiamo che il calcolo è corretto nel suo principio: 2870 kJ per mole di glucosio sono gli stessi che si otterrebbero bruciando il glucosio, ma la cellula ne cattura circa un terzo (nelle condizioni standard) sotto forma di ATP, e il resto si disperde in calore. <b>Aggancio per il colloquio</b>: la storia di Lavoisier (ghigliottinato nel 1794) lega la chimica alla storia della Rivoluzione francese; il tema <b>vitalismo contro meccanicismo</b> lega la biochimica alla filosofia (Kant, Bergson).",
+      "spiegazioni_alternative": [
+        "Lavoisier: respirazione ≈ combustione lenta.",
+        "Glucosio: 2870 kJ/mol sia bruciando sia respirando; cambia come viene usata."
+      ],
+      "esempio_svolto": [
+        "Rendimento standard ≈ 30 · 30,5 / 2870 = 32%.",
+        "Calore restante: circa 68%, mantiene i 37 °C del corpo."
+      ],
+      "prova": {
+        "domanda": "Che cosa mostrarono Lavoisier e Laplace con il calorimetro?",
+        "opzioni": [
+          "che il calore emesso da un animale è confrontabile con quello di una combustione",
+          "che il calore animale viene da un fluido misterioso interno",
+          "che la respirazione non produce né anidride carbonica né acqua",
+          "che il glucosio non contiene energia utilizzabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Respirazione e combustione sono processi simili."
+      },
+      "perche": "La stessa energia, due strade: il fuoco la libera in una volta sola e quasi tutta come calore; la cellula la libera a tappe, e ne usa una parte come lavoro. È un caso concreto del secondo principio della termodinamica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale coenzima si riduce a NADH nella glicolisi?",
+      "opzioni": [
+        "il FAD",
+        "il CoA",
+        "il NAD⁺",
+        "l'ATP"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "il NAD⁺",
+      "spiegazione": "NAD⁺ + 2 e⁻ + H⁺ → NADH."
+    },
+    {
+      "domanda": "Quanti ATP netti si producono nella glicolisi per un glucosio?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "4 prodotti − 2 consumati.",
+      "spiegazione": "Netto: 2 ATP."
+    },
+    {
+      "domanda": "Perché in assenza di ossigeno una cellula fermenta il piruvato?",
+      "opzioni": [
+        "per ottenere molto più ATP della respirazione aerobica",
+        "per rigenerare NAD⁺ e permettere alla glicolisi di continuare",
+        "per produrre ossigeno da consumare nella catena respiratoria",
+        "per ridurre la quantità di glucosio che entra nella cellula"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "per rigenerare NAD⁺ e permettere alla glicolisi di continuare",
+      "spiegazione": "Senza NAD⁺ la glicolisi si fermerebbe."
+    },
+    {
+      "domanda": "Un mosto ha 200 g/L di zuccheri. Con 16,8 g/L per ogni 1% vol, quale è il grado alcolico probabile? Un decimale.",
+      "risposta_numerica": 11.9,
+      "tolleranza": 0.2,
+      "suggerimento": "200/16,8.",
+      "spiegazione": "200/16,8 = 11,9% vol."
+    },
+    {
+      "domanda": "Quanti grammi di CO₂ si liberano fermentando 180,16 g di glucosio in etanolo? Arrotonda all'intero.",
+      "risposta_numerica": 88,
+      "tolleranza": 1,
+      "suggerimento": "2 CO₂ per glucosio: 2 · 44,01.",
+      "spiegazione": "2 · 44,01 = 88,0 g."
+    },
+    {
+      "domanda": "Quale quantità è prodotta da un singolo giro del ciclo di Krebs?",
+      "opzioni": [
+        "2 NADH, 3 FADH₂, 2 ATP e 1 CO₂",
+        "1 NADH, 1 FADH₂, 3 ATP e 6 CO₂",
+        "4 NADH, 0 FADH₂, 0 ATP e 2 CO₂",
+        "3 NADH, 1 FADH₂, 1 ATP e 2 CO₂"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "3 NADH, 1 FADH₂, 1 ATP e 2 CO₂",
+      "spiegazione": "Valori per giro; per glucosio si moltiplica per due."
+    },
+    {
+      "domanda": "Per una molecola di glucosio, quante CO₂ si liberano in totale fra piruvato deidrogenasi e ciclo di Krebs?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "2 + 4.",
+      "spiegazione": "Tutti i 6 C escono come CO₂."
+    },
+    {
+      "domanda": "Che cosa significa che il ciclo di Krebs è «anfibolico»?",
+      "opzioni": [
+        "può funzionare soltanto in presenza di ossigeno e di luce",
+        "avviene sia nel citoplasma sia nella matrice del mitocondrio",
+        "produce molte più molecole di ATP della catena respiratoria",
+        "oltre a degradare molecole, fornisce intermedi per costruirne di nuove"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "oltre a degradare molecole, fornisce intermedi per costruirne di nuove",
+      "spiegazione": "Degradazione e biosintesi condividono gli stessi intermedi."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-12a",
+      "type": "problema",
+      "lez": "Z5sc12",
+      "liv": "base",
+      "titolo": "La fermentazione alcolica",
+      "q": "C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. Masse molari: glucosio 180,16 g/mol; etanolo 46,07 g/mol; CO₂ 44,01 g/mol.",
+      "dati": [
+        "M(glucosio) = 180,16",
+        "M(etanolo) = 46,07"
+      ],
+      "parti": [
+        {
+          "q": "Percentuale in massa di etanolo ottenuta dal glucosio (%).",
+          "sol": {
+            "v": 51.1,
+            "tol": 0.1
+          },
+          "hint": [
+            "2 · 46,07 ÷ 180,16."
+          ],
+          "svolto": [
+            "92,14 ÷ 180,16 = 0,5114: 51,1%."
+          ]
+        },
+        {
+          "q": "Grammi di etanolo da 200 g di glucosio.",
+          "sol": {
+            "v": 102.3,
+            "tol": 0.3
+          },
+          "hint": [
+            "0,5114 · 200."
+          ],
+          "svolto": [
+            "0,5114 · 200 = 102,3 g."
+          ]
+        },
+        {
+          "q": "Un mosto con 240 g/L di zucchero: quanti % vol di alcol? (resa pratica: 16,8 g/L di zucchero per 1% vol)",
+          "sol": {
+            "v": 14.3,
+            "tol": 0.1
+          },
+          "hint": [
+            "240 ÷ 16,8."
+          ],
+          "svolto": [
+            "240 ÷ 16,8 = 14,3% vol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-12b",
+      "type": "ordina",
+      "lez": "Z5sc12",
+      "liv": "medio",
+      "titolo": "Dal glucosio all'acqua",
+      "q": "Ordina le tappe dell'ossidazione completa del glucosio.",
+      "items": [
+        "Glicolisi nel citoplasma: il glucosio diventa due molecole di piruvato",
+        "Il piruvato entra nel mitocondrio e diventa acetil-CoA, con produzione di CO₂ e NADH",
+        "Il ciclo di Krebs nella matrice produce NADH, FADH₂ e CO₂",
+        "La catena respiratoria usa NADH e FADH₂ e riduce O₂ ad acqua, con sintesi di ATP"
+      ],
+      "nota": "Senza ossigeno la via si ferma dopo la glicolisi e si ricorre alla fermentazione."
+    },
+    {
+      "id": "esz5sc-12c",
+      "type": "problema",
+      "lez": "Z5sc12",
+      "liv": "verifica",
+      "titolo": "Bilancio dei coenzimi",
+      "q": "Per ogni molecola di glucosio: glicolisi 2 NADH; decarbossilazione di 2 piruvati 2 NADH; ciclo di Krebs (2 giri) 6 NADH, 2 FADH₂ e 4 CO₂; decarbossilazione dei piruvati 2 CO₂.",
+      "dati": [
+        "ΔG°′ ossidazione completa: −2870 kJ/mol",
+        "ATP: 30,5 kJ/mol",
+        "30 ATP prodotte (stima)"
+      ],
+      "parti": [
+        {
+          "q": "NADH totali per molecola di glucosio.",
+          "sol": {
+            "v": 10,
+            "tol": 0
+          },
+          "hint": [
+            "2 + 2 + 6."
+          ],
+          "svolto": [
+            "10 NADH."
+          ]
+        },
+        {
+          "q": "CO₂ totali per molecola di glucosio.",
+          "sol": {
+            "v": 6,
+            "tol": 0
+          },
+          "hint": [
+            "2 + 4."
+          ],
+          "svolto": [
+            "6 CO₂: tutti i carboni del glucosio."
+          ]
+        },
+        {
+          "q": "Rendimento energetico se si formano 30 ATP, in %: 30 · 30,5 ÷ 2870.",
+          "sol": {
+            "v": 31.9,
+            "tol": 0.3
+          },
+          "hint": [
+            "915 ÷ 2870."
+          ],
+          "svolto": [
+            "915 ÷ 2870 = 0,319: 31,9%."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "id": "Z4m03",
+  "titolo": "Dimostrare identità goniometriche",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "tan x + 1/tan x e 1/(sin x cos x) sembrano espressioni diverse. Con x = 30° danno lo stesso numero, 2,309. Con 45° danno 2, con 80° danno 5,848. Dimostrare che coincidono per ogni angolo è un lavoro d'ordine: pochi attrezzi, sempre gli stessi.",
+    "goals": [
+      "Partire dal membro più complicato",
+      "Ridurre tutto a seno e coseno",
+      "Usare relazione fondamentale, addizione e duplicazione",
+      "Controllare un'identità con valori di prova",
+      "Riconoscere un'identità falsa con un controesempio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un'identità è un'uguaglianza vera per <b>ogni</b> x per cui entrambi i membri esistono. Non è un'equazione: non cerchi x. La dimostri <b>trasformando un membro</b> con passaggi sempre validi, fino a ottenere l'altro. Parti dal membro più complicato, che ha più da semplificare, e scrivi prima le condizioni di esistenza.",
+      "esempio_svolto": [
+        "Dimostrare che (1 − cos x)(1 + cos x)/sin x = sin x, con sin x ≠ 0",
+        "Parto dal primo membro, il più complicato.",
+        "Il numeratore è una differenza di quadrati: (1 − cos x)(1 + cos x) = 1 − cos²x.",
+        "Per la relazione fondamentale 1 − cos²x = sin²x.",
+        "Resta sin²x/sin x = <b>sin x</b>, il secondo membro."
+      ],
+      "prova": {
+        "domanda": "Per dimostrare sin x cos x (tan x + cot x) = 1, quale membro conviene trasformare?",
+        "opzioni": [
+          "Il secondo membro: ha più passaggi da fare",
+          "Entrambi insieme, spostando i termini a sinistra",
+          "Nessuno: basta provare con x = 45°",
+          "Il primo membro: il secondo è già semplice"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il secondo membro è 1 e non c'è nulla da semplificare. Il primo ha tan e cot da riscrivere."
+      },
+      "perche": "Ogni passaggio deve valere per tutti gli x ammessi. Se ti blocchi, riparti dallo stesso membro: i due lati non si mescolano."
+    },
+    {
+      "testo": "La mossa più sicura: <b>riscrivi tutto con seno e coseno</b>. tan x = sin x/cos x, cot x = cos x/sin x, e 1/cos x, 1/sin x restano frazioni. Poi porta a denominatore comune e cerca sin²x + cos²x = 1.",
+      "esempio_svolto": [
+        "Dimostrare che tan x + cot x = 1/(sin x cos x), per x diverso da kπ/2",
+        "Riscrivo: sin x/cos x + cos x/sin x.",
+        "Denominatore comune sin x cos x: (sin²x + cos²x)/(sin x cos x).",
+        "Con sin²x + cos²x = 1 ottengo <b>1/(sin x cos x)</b>."
+      ],
+      "prova": {
+        "domanda": "tan²x · cos²x vale…",
+        "opzioni": [
+          "cos²x",
+          "sin²x",
+          "1",
+          "tan x"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "(sin²x/cos²x) · cos²x = sin²x."
+      },
+      "perche": "Tangente, cotangente, secante e cosecante sono rapporti di seno e coseno. Ridotte a quelli, restano pochi passaggi."
+    },
+    {
+      "testo": "Quando compaiono angoli diversi (2x, x + y) servono addizione e duplicazione: sin 2x = 2 sin x cos x e cos 2x = 2cos²x − 1 = 1 − 2sin²x = cos²x − sin²x. Scegli la forma di cos 2x che fa comparire il fattore che ti serve per semplificare.",
+      "approfondimento": "Anche con due variabili: sin(x + y) sin(x − y) = sin²x − sin²y. La dimostrazione guidata è tra gli esercizi.",
+      "esempio_svolto": [
+        "Dimostrare che sin 2x/(1 + cos 2x) = tan x, per cos x ≠ 0",
+        "Numeratore: sin 2x = 2 sin x cos x.",
+        "Denominatore: scelgo cos 2x = 2cos²x − 1, così 1 + cos 2x = 2cos²x.",
+        "Resta 2 sin x cos x/(2cos²x) = sin x/cos x = <b>tan x</b>."
+      ],
+      "prova": {
+        "domanda": "1 − cos 2x si scrive come…",
+        "opzioni": [
+          "2 cos²x",
+          "sin²x",
+          "2 sin²x",
+          "2 sin x cos x"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Con cos 2x = 1 − 2sin²x ottieni 1 − cos 2x = 2sin²x."
+      },
+      "perche": "L'1 in 1 + cos 2x invita a usare cos 2x = 2cos²x − 1: l'1 si cancella e resta un solo termine."
+    },
+    {
+      "testo": "Prima di dimostrare, <b>controlla</b>. Sostituisci due o tre valori (30°, 45°, 60°) e confronta i due membri. Se un valore dà numeri diversi hai un <b>controesempio</b>: l'uguaglianza è falsa. Se i numeri coincidono non hai dimostrato niente: un valore uguale non prova che valga per tutti. Anche un grafico aiuta: due curve diverse non sono la stessa funzione.",
+      "esempio_svolto": [
+        "È un'identità sin 2x = 2 sin x?",
+        "Provo x = 0: 0 = 0. Coincide, ma non basta.",
+        "Provo x = 30°: sin 60° ≈ 0,866, mentre 2 sin 30° = 1.",
+        "I numeri sono diversi: <b>non è un'identità</b>. x = 30° è il controesempio."
+      ],
+      "prova": {
+        "domanda": "Per x = 0 due espressioni valgono entrambe 0. Che cosa concludi?",
+        "opzioni": [
+          "Che sono uguali per ogni valore di x",
+          "Niente di certo: un valore uguale non basta",
+          "Che sono uguali solo quando x vale zero",
+          "Che una delle due è stata scritta male"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Un valore uguale non dimostra nulla: due espressioni diverse possono coincidere in un punto."
+      },
+      "perche": "Un solo valore diverso smentisce, mille valori uguali non dimostrano. Per dimostrare servono passaggi validi per ogni x."
+    },
+    {
+      "testo": "Schema in cinque passi: 1) condizioni di esistenza; 2) controllo con un valore; 3) parti dal membro più complicato; 4) riduci a seno e coseno; 5) usa relazione fondamentale, addizione e duplicazione. Le condizioni contano: l'identità vale solo dove i membri esistono.",
+      "spiegazioni_alternative": [
+        "Altro esempio: 1/(1 + sin x) + 1/(1 − sin x) = [(1 − sin x) + (1 + sin x)]/(1 − sin²x) = 2/cos²x. Condizione: sin x ≠ ±1."
+      ],
+      "esempio_svolto": [
+        "Dimostrare che (1 − cos 2x)/sin 2x = tan x",
+        "Condizioni: sin 2x ≠ 0, cioè x diverso da kπ/2.",
+        "Numeratore: 1 − cos 2x = 2sin²x. Denominatore: sin 2x = 2 sin x cos x.",
+        "Semplifico 2 sin x: 2sin²x/(2 sin x cos x) = sin x/cos x = <b>tan x</b>.",
+        "In x = π il primo membro non esiste (0/0) mentre tan π = 0: x = π è escluso dall'identità."
+      ],
+      "prova": {
+        "domanda": "Per quale x l'identità (1 − cos 2x)/sin 2x = tan x non ha senso?",
+        "opzioni": [
+          "x = π/4",
+          "x = π",
+          "x = π/3",
+          "x = 3π/4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Per x = π si ha sin 2π = 0: il primo membro è 0/0."
+      },
+      "perche": "Un'identità con una frazione ha un dominio più piccolo di quello che sembra: scrivilo all'inizio, non alla fine."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per x = 30°, quanto vale (1 − cos 2x)/sin 2x? Tre decimali.",
+      "risposta_numerica": 0.577,
+      "tolleranza": 0.003,
+      "suggerimento": "L'espressione è uguale a tan x.",
+      "spiegazione": "(1 − 1/2)/(√3/2) = 1/√3 ≈ 0,577 = tan 30°."
+    },
+    {
+      "domanda": "Quale espressione è uguale a tan x + cot x?",
+      "opzioni": [
+        "sin x cos x",
+        "1/(sin x + cos x)",
+        "1/(sin x cos x)",
+        "2"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "1/(sin x cos x)",
+      "spiegazione": "(sin²x + cos²x)/(sin x cos x) = 1/(sin x cos x)."
+    },
+    {
+      "domanda": "Per provare sin(x + y) = sin x + sin y, Luca prova x = y = 0: 0 = 0. «È un'identità». Che cosa non va?",
+      "opzioni": [
+        "Bisognava provare solo valori negativi",
+        "Un valore uguale non prova nulla: x = y = 90° la smentisce",
+        "Con x = y = 0 il seno non è definito",
+        "La verifica va bene: due espressioni uguali in un punto sono identiche"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un valore uguale non prova nulla: x = y = 90° la smentisce",
+      "spiegazione": "x = y = 90°: sin 180° = 0 ma sin 90° + sin 90° = 2. Un controesempio basta."
+    },
+    {
+      "domanda": "Quale NON è un'identità?",
+      "opzioni": [
+        "sin 2x = 2 sin x",
+        "cos 2x = 1 − 2sin²x per l'angolo doppio",
+        "tan x cos x = sin x",
+        "(sin x + cos x)² = 1 + sin 2x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sin 2x = 2 sin x",
+      "spiegazione": "Con x = 30°: sin 60° ≈ 0,87 ma 2 sin 30° = 1. Le altre tre sono vere."
+    },
+    {
+      "domanda": "cos x/(1 + sin x) + (1 + sin x)/cos x è uguale a…",
+      "opzioni": [
+        "2",
+        "1/cos x",
+        "2/cos x",
+        "2/(1 + sin x)"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2/cos x",
+      "spiegazione": "Denominatore comune: (cos²x + 1 + 2 sin x + sin²x)/(cos x (1 + sin x)) = (2 + 2 sin x)/(cos x (1 + sin x)) = 2/cos x."
+    },
+    {
+      "domanda": "Per quali x il rapporto sin 2x/(1 + cos 2x) non esiste?",
+      "opzioni": [
+        "x = π/2 + kπ",
+        "x = kπ",
+        "x = π/4 + kπ",
+        "x = kπ/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = π/2 + kπ",
+      "spiegazione": "1 + cos 2x = 2cos²x si annulla quando cos x = 0, cioè x = π/2 + kπ."
+    },
+    {
+      "domanda": "Dopo lo sviluppo di sin(x + y) sin(x − y) resta sin²x cos²y − cos²x sin²y. Quale sostituzione lascia solo seni, come nel secondo membro?",
+      "opzioni": [
+        "cos 2x = 1 − 2sin²x per l'angolo doppio",
+        "sin²x = 1 − cos²x e sin²y = 1 − cos²y",
+        "cos²x = 1 − sin²x e cos²y = 1 − sin²y",
+        "tan x = sin x/cos x"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "cos²x = 1 − sin²x e cos²y = 1 − sin²y",
+      "spiegazione": "Sostituendo i coseni al quadrato restano solo seni, e i termini sin²x sin²y si annullano."
+    },
+    {
+      "domanda": "Qual è la prima cosa da scrivere prima di dimostrare (1 − cos 2x)/sin 2x = tan x?",
+      "opzioni": [
+        "Il risultato finale, cioè tan x, da raggiungere",
+        "Un controllo con x = 0, dove tutto vale 0",
+        "La formula di bisezione per cos 2x, subito",
+        "Le condizioni di esistenza: sin 2x ≠ 0"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Le condizioni di esistenza: sin 2x ≠ 0",
+      "spiegazione": "Il dominio si scrive per primo: dice dove l'identità ha senso."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m1-03-b",
+      "type": "espressione",
+      "lez": "Z4m03",
+      "liv": "base",
+      "titolo": "Semplifica con la relazione fondamentale",
+      "q": "Semplifica fino alla forma più semplice possibile.",
+      "start": "sin(x)^2*(1+cot(x)^2)",
+      "forma": [
+        "ris"
+      ],
+      "ris": "1",
+      "dom": "ignore",
+      "min": 2,
+      "hint": [
+        "Svolgi il prodotto.",
+        "cot x = cos x/sin x.",
+        "sin²x + cos²x = 1."
+      ],
+      "svolto": [
+        {
+          "e": "sin(x)^2+sin(x)^2*cot(x)^2",
+          "c": "svolgo il prodotto"
+        },
+        {
+          "e": "sin(x)^2+cos(x)^2",
+          "c": "sin²x · cot²x = cos²x"
+        },
+        {
+          "e": "1",
+          "c": "relazione fondamentale"
+        }
+      ],
+      "errs": [
+        {
+          "e": "sin(x)^2+1",
+          "msg": "sin²x · cot²x non vale 1: cot²x = cos²x/sin²x, quindi il prodotto è cos²x."
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-03-m",
+      "type": "aperta",
+      "lez": "Z4m03",
+      "liv": "medio",
+      "titolo": "Un solo valore di prova non basta",
+      "q": "Un compagno dice: «Ho provato x = 0 in sin 2x = 2 sin x: i due membri valgono 0, quindi è un’identità». Spiega perché non è corretto e che cosa si deve fare.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Che cosa dimostra un valore uguale?",
+        "Che cosa dimostra un valore diverso?"
+      ],
+      "modello": "Verificare l’uguaglianza per un solo valore non dimostra un’identità: due espressioni diverse possono coincidere in un punto. Per x = 0 i due membri valgono 0, ma per x = 30° si ha sin 60° ≈ 0,87 mentre 2 sin 30° = 1. Questo valore è un controesempio e ne basta uno per dire che l’uguaglianza è falsa. Per dimostrare che un’identità è vera bisogna trasformare un membro fino all’altro con passaggi validi per ogni x.",
+      "concetti": [
+        {
+          "k": "uno",
+          "nome": "Un solo valore non basta",
+          "sin": [
+            "un solo valore",
+            "un valore solo",
+            "un solo caso",
+            "non dimostra",
+            "non basta",
+            "una sola prova"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ctr",
+          "nome": "Controesempio",
+          "sin": [
+            "controesempio",
+            "contro esempio",
+            "smentisce",
+            "è falsa"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "tra",
+          "nome": "Trasformare un membro con passaggi validi",
+          "sin": [
+            "trasform",
+            "passaggi",
+            "dimostrazione",
+            "dimostrare"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "val",
+          "nome": "Un valore che smentisce (per esempio 30°)",
+          "sin": [
+            "30°",
+            "π/6",
+            "sin 60",
+            "√3/2"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-03-v",
+      "type": "ordina",
+      "lez": "Z4m03",
+      "liv": "verifica",
+      "titolo": "Dimostrazione guidata con due angoli",
+      "q": "Ordina i passaggi per dimostrare che sin(x + y) · sin(x − y) = sin²x − sin²y.",
+      "items": [
+        "sin(x + y) sin(x − y) = (sin x cos y + cos x sin y)(sin x cos y − cos x sin y)",
+        "= sin²x cos²y − cos²x sin²y, perché è una differenza di quadrati",
+        "= sin²x (1 − sin²y) − (1 − sin²x) sin²y, perché cos² = 1 − sin²",
+        "= sin²x − sin²x sin²y − sin²y + sin²x sin²y",
+        "= sin²x − sin²y, perché i termini con sin²x sin²y si annullano"
+      ],
+      "nota": "Si sviluppano addizione e sottrazione, si riconosce la differenza di quadrati e si lasciano solo seni con la relazione fondamentale.",
+      "min": 6
+    },
+    {
+      "id": "esz4m1-fg-x1",
+      "type": "problema",
+      "lez": "Z4m03",
+      "liv": "verifica",
+      "titolo": "Esame del modulo: valori esatti di 15° e 75°",
+      "min": 12,
+      "q": "Con la bisezione calcola i valori esatti di 15° e 75°. Scrivi le formule con sqrt.",
+      "parti": [
+        {
+          "kind": "formula",
+          "q": "sin 15°",
+          "sol": {
+            "f": "(sqrt(6)-sqrt(2))/4"
+          },
+          "hint": [
+            "sin²15° = (1 − cos 30°)/2 = (2 − √3)/4."
+          ],
+          "svolto": [
+            "√(2 − √3)/2 = (√6 − √2)/4."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "tan 15°",
+          "sol": {
+            "f": "2-sqrt(3)"
+          },
+          "hint": [
+            "tan(α/2) = sin α/(1 + cos α) con α = 30°."
+          ],
+          "svolto": [
+            "(1/2)/(1 + √3/2) = 1/(2 + √3) = 2 − √3."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "tan 75°",
+          "sol": {
+            "f": "2+sqrt(3)"
+          },
+          "hint": [
+            "Usa α = 150° oppure ricorda che 75° e 15° sono complementari."
+          ],
+          "svolto": [
+            "tan 75° = 1/tan 15° = 1/(2 − √3) = 2 + √3."
+          ]
+        },
+        {
+          "q": "Con t = tan 15° calcola 2t/(1 + t²): deve dare sin 30°.",
+          "sol": {
+            "v": 0.5,
+            "tol": 0.002
+          },
+          "hint": [
+            "t ≈ 0,2679."
+          ],
+          "svolto": [
+            "2(0,2679)/(1 + 0,0718) = 0,5358/1,0718 = 0,5."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Perché tan 75° · tan 15° = 1?",
+          "o": [
+            "Perché sono complementari: tan 75° = cot 15°",
+            "Perché la somma delle due tangenti vale 1",
+            "Perché 75° è il quintuplo di 15° e basta"
+          ],
+          "a": 0,
+          "svolto": [
+            "tan(90° − x) = cot x = 1/tan x."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m1-fg-x2",
+      "type": "problema",
+      "lez": "Z4m03",
+      "liv": "verifica",
+      "titolo": "Esame del modulo: bisezione e identità",
+      "min": 12,
+      "q": "Un angolo α ha sin α = 4/5 e sta tra 90° e 180°.",
+      "dati": [
+        "sin α = 4/5",
+        "90° < α < 180°"
+      ],
+      "parti": [
+        {
+          "q": "Calcola cos α.",
+          "sol": {
+            "v": -0.6,
+            "tol": 0.001
+          },
+          "errs": [
+            {
+              "v": 0.6,
+              "msg": "Nel secondo quadrante il coseno è negativo."
+            }
+          ],
+          "hint": [
+            "cos²α = 1 − 16/25."
+          ],
+          "svolto": [
+            "cos α = −3/5."
+          ]
+        },
+        {
+          "q": "Calcola sin(α/2). Tre decimali.",
+          "sol": {
+            "v": 0.894,
+            "tolRel": 0.003
+          },
+          "hint": [
+            "α/2 sta tra 45° e 90°.",
+            "sin²(α/2) = (1 − cos α)/2."
+          ],
+          "svolto": [
+            "(1 + 3/5)/2 = 4/5, sin(α/2) = 2/√5 ≈ 0,894."
+          ]
+        },
+        {
+          "q": "Calcola cos(α/2). Tre decimali.",
+          "sol": {
+            "v": 0.447,
+            "tolRel": 0.003
+          },
+          "hint": [
+            "cos²(α/2) = (1 + cos α)/2."
+          ],
+          "svolto": [
+            "(1 − 3/5)/2 = 1/5, cos(α/2) = 1/√5 ≈ 0,447."
+          ]
+        },
+        {
+          "q": "Calcola tan(α/2).",
+          "sol": {
+            "v": 2,
+            "tol": 0.01
+          },
+          "hint": [
+            "sin α/(1 + cos α)."
+          ],
+          "svolto": [
+            "(4/5)/(1 − 3/5) = (4/5)/(2/5) = 2."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Esprimi sin α in funzione di t = tan(α/2).",
+          "sol": {
+            "f": "2*t/(1+t^2)"
+          },
+          "svolto": [
+            "sin α = 2t/(1 + t²). Con t = 2: 4/5 ✓."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Semplifica sin 2x/(1 + cos 2x) in funzione di x.",
+          "sol": {
+            "f": "tan(x)"
+          },
+          "hint": [
+            "1 + cos 2x = 2cos²x."
+          ],
+          "svolto": [
+            "2 sin x cos x/(2cos²x) = tan x."
+          ]
+        }
+      ]
+    }
+  ]
+}

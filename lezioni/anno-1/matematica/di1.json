@@ -1,0 +1,172 @@
+{
+  "id": "di1",
+  "titolo": "Disequazioni di primo grado",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "\"Quanti messaggi posso mandare con 5 euro di credito?\" Non cerchi un numero preciso ma tutti quelli che vanno bene: è una disequazione. Si risolve come l'equazione, con una regola in più sul verso.",
+    "goals": [
+      "Risolvere ax + b &gt; 0 e simili",
+      "Cambiare il verso quando si moltiplica per un negativo",
+      "Leggere la soluzione sulla retta dei numeri"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>disequazione</b> usa &gt;, &lt;, ≥, ≤. Valgono gli stessi principi, con una <b>differenza</b>: se moltiplichi o dividi per un numero <b>negativo</b>, il <b>verso si inverte</b>. Sulla retta, un cerchio vuoto esclude il numero, uno pieno lo include. Muovi a e b e cambia il segno.",
+      "spiegazioni_alternative": [
+        "Una disequazione è come un'equazione, ma con una \"diseguaglianza\" al posto dell'uguale. L'unica differenza: se moltiplichi o dividi per un numero negativo il verso si inverte. Esempio: −2x > 6 diventa x < −3."
+      ],
+      "esempio_svolto": [
+        "−2x + 6 &gt; 0",
+        "Sposto il termine noto: −2x &gt; −6.",
+        "Divido per −2, <b>inverto il verso</b>: x &lt; 3.",
+        "Controllo con x = 0: 6 &gt; 0, vero."
+      ],
+      "prova": {
+        "domanda": "−3x &gt; 9: la soluzione è…",
+        "opzioni": [
+          "x < −3",
+          "x > −3",
+          "x > 3",
+          "x < 3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Divido per −3 e inverto."
+      },
+      "perche": "Moltiplicare per −1 specchia la retta: ciò che era a destra finisce a sinistra, e il verso si inverte. 3 &gt; 2 ma −3 &lt; −2.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come scrivere la soluzione: <b>x &gt; 2</b> è l'intervallo (2; +∞), <b>x ≤ 5</b> è (−∞; 5]. La parentesi tonda esclude, la quadra include. Per «tra 1 e 4, 1 escluso e 4 incluso» si scrive (1; 4].",
+      "spiegazioni_alternative": [
+        "Un intervallo si scrive con le parentesi: tonda se l'estremo è escluso, quadra se è incluso. x > 2 è (2; +∞); x ≤ 5 è (−∞; 5]. Per ±∞ la parentesi è sempre tonda."
+      ],
+      "prova": {
+        "domanda": "x ≥ 3 si scrive…",
+        "opzioni": [
+          "[3; +∞)",
+          "(3; +∞)",
+          "(−∞; 3]",
+          "(−∞; 3)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3 incluso, poi verso destra."
+      },
+      "perche": "Gli intervalli sono un modo breve di descrivere semirette e segmenti sulla retta dei numeri."
+    },
+    {
+      "testo": "Alcune disequazioni sono <b>impossibili</b> (nessuna soluzione) o <b>sempre vere</b> (ogni x): succede se l'incognita scompare. 0x &gt; 5 è impossibile, 0x &gt; −5 è sempre vera.",
+      "spiegazioni_alternative": [
+        "Se l'incognita sparisce, guarda cosa resta. 0 > 5 è falso: nessuna soluzione. 0 > −5 è vero: ogni x è soluzione. Succede quando la disequazione si riduce a un confronto tra numeri."
+      ],
+      "prova": {
+        "domanda": "2x + 1 &gt; 2x: per quali x vale?",
+        "opzioni": [
+          "Per ogni x",
+          "Per nessun x",
+          "Solo x > 0",
+          "Solo x = 1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si riduce a 1 &gt; 0, sempre vera."
+      },
+      "perche": "Dopo aver cancellato le x resta un confronto tra numeri, o sempre falso o sempre vero."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2x − 6 &gt; 0: la soluzione è…",
+      "opzioni": [
+        "x > 3",
+        "x < 3",
+        "x > −3",
+        "x < −3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x > 3",
+      "spiegazione": "2x &gt; 6."
+    },
+    {
+      "domanda": "−x ≥ 2: la soluzione è…",
+      "opzioni": [
+        "x ≤ −2",
+        "x ≥ −2",
+        "x ≥ 2",
+        "x ≤ 2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x ≤ −2",
+      "spiegazione": "Moltiplico per −1 e inverto."
+    },
+    {
+      "domanda": "La soluzione (−∞; 4) include il 4?",
+      "opzioni": [
+        "No",
+        "Sì",
+        "Solo se x è intero",
+        "Dipende"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No",
+      "spiegazione": "La parentesi tonda esclude."
+    },
+    {
+      "domanda": "3(x − 1) &lt; x + 5: il più grande intero che la verifica è…",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "3x − 3 &lt; x + 5, 2x &lt; 8.",
+      "spiegazione": "x &lt; 4, quindi 3."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm1-di1-a",
+      "type": "equazione",
+      "sub": "diseq",
+      "lez": "di1",
+      "liv": "medio",
+      "titolo": "Disequazione di secondo grado",
+      "q": "Risolvi la disequazione.",
+      "dis": "x^2-4>0",
+      "ans": "x<-2 o x>2",
+      "svolto": [
+        "Le radici di x²−4 sono −2 e 2. La parabola è positiva fuori dalle radici: <b>x &lt; −2 oppure x &gt; 2</b>."
+      ]
+    },
+    {
+      "id": "esm1-di1-b",
+      "type": "equazione",
+      "sub": "diseq",
+      "lez": "di1",
+      "liv": "base",
+      "titolo": "Disequazione di primo grado",
+      "q": "Risolvi la disequazione. Scrivi la soluzione, per esempio «x<2» o «x>=−1».",
+      "dis": "3x-2<=x+6",
+      "ans": "x<=4",
+      "hint": [
+        "Porta le x a sinistra: attenzione, se dividi per un numero negativo il verso cambia."
+      ],
+      "svolto": [
+        "2x ≤ 8, quindi <b>x ≤ 4</b>."
+      ]
+    },
+    {
+      "id": "esm1-di1-c",
+      "type": "equazione",
+      "sub": "diseq",
+      "lez": "di1",
+      "liv": "medio",
+      "titolo": "Divisione per un numero negativo",
+      "q": "Risolvi la disequazione.",
+      "dis": "-2x+3>7",
+      "ans": "x<-2",
+      "hint": [
+        "Dividendo per −2 il verso della disuguaglianza si inverte."
+      ],
+      "svolto": [
+        "−2x > 4, dividendo per −2 il verso si inverte: <b>x &lt; −2</b>."
+      ]
+    }
+  ]
+}

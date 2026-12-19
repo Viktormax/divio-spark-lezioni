@@ -1,0 +1,98 @@
+{
+  "id": "in2",
+  "titolo": "Operazioni tra insiemi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Chi studia sia inglese sia francese? Chi studia inglese ma non francese? Sono domande sugli insiemi. Il diagramma di Venn le rende visibili, e le operazioni di unione, intersezione e differenza le rendono precise.",
+    "goals": [
+      "Calcolare unione, intersezione, differenza e complementare",
+      "Leggere un diagramma di Venn",
+      "Contare con la formula |A ∪ B| = |A| + |B| − |A ∩ B|"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>A ∪ B</b> (unione): elementi che stanno in A <b>o</b> in B. <b>A ∩ B</b> (intersezione): in A <b>e</b> in B. <b>A − B</b>: in A ma non in B. Il <b>complementare</b> di A: tutto ciò che sta nell'universo U e non in A. Premi i pulsanti per colorare ogni regione.",
+      "spiegazioni_alternative": [
+        "Immagina due cerchi sovrapposti: unione = tutto ciò che sta in almeno uno; intersezione = la zona comune; differenza = ciò che sta in A ma non nella zona comune; complementare = tutto ciò che sta fuori da A."
+      ],
+      "prova": {
+        "domanda": "Nel diagramma (A = pari, B = multipli di 3, universo 1…12), A ∩ B è…",
+        "opzioni": [
+          "{6; 12}",
+          "{2; 3; 4; 6; 8; 9; 10; 12}",
+          "{2; 4; 8; 10}",
+          "{3; 9}"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pari e multipli di 3 insieme: multipli di 6."
+      },
+      "perche": "Ogni operazione corrisponde a una zona del diagramma. L'intersezione è la lente al centro, l'unione è tutta l'area dei due cerchi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per contare: <b>|A ∪ B| = |A| + |B| − |A ∩ B|</b>. Gli elementi in comune sarebbero contati due volte, quindi si sottraggono una volta.",
+      "spiegazioni_alternative": [
+        "Se contassi |A| + |B| conteresti due volte gli elementi comuni. Per correggere sottrai una volta l'intersezione. Esempio: 20 studenti fanno calcio, 15 pallavolo, 8 entrambi: 20 + 15 − 8 = 27 sportivi."
+      ],
+      "esempio_svolto": [
+        "In una classe di 28: 15 studiano inglese, 12 francese, 5 entrambe. Quanti studiano almeno una lingua?",
+        "15 + 12 − 5 = <b>22</b>.",
+        "Quelli che non ne studiano nessuna: 28 − 22 = <b>6</b>."
+      ],
+      "prova": {
+        "domanda": "|A| = 10, |B| = 8, |A ∩ B| = 3. Quanto vale |A ∪ B|?",
+        "opzioni": [
+          "15",
+          "18",
+          "21",
+          "11"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "10 + 8 − 3."
+      },
+      "perche": "Sommando |A| e |B| l'intersezione compare in entrambi: la tolgo una volta per averla contata una volta sola."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "A = {1; 2; 3; 4}, B = {3; 4; 5}. A ∩ B = ?",
+      "opzioni": [
+        "{3; 4}",
+        "{1; 2}",
+        "{1; 2; 3; 4; 5}",
+        "{5}"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "{3; 4}",
+      "spiegazione": "Elementi comuni."
+    },
+    {
+      "domanda": "Con gli stessi insiemi, A − B = ?",
+      "opzioni": [
+        "{1; 2}",
+        "{5}",
+        "{3; 4}",
+        "{1; 2; 5}"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "{1; 2}",
+      "spiegazione": "In A ma non in B."
+    },
+    {
+      "domanda": "|A| = 20, |B| = 14, |A ∩ B| = 6. Quanto vale |A ∪ B|?",
+      "risposta_numerica": 28,
+      "tolleranza": 0.01,
+      "suggerimento": "20 + 14 − 6.",
+      "spiegazione": "28."
+    },
+    {
+      "domanda": "In una scuola di 100 studenti, 60 fanno sport, 45 musica, 20 entrambi. Quanti non fanno nessuna delle due?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.01,
+      "suggerimento": "100 − (60 + 45 − 20).",
+      "spiegazione": "100 − 85 = 15."
+    }
+  ]
+}

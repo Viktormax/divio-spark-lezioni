@@ -1,0 +1,149 @@
+{
+  "id": "tb3",
+  "titolo": "Have got: avere e possesso",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "I've got a brother, a cat and a bike. Con have got si parla di ciò che si possiede e di ciò che si ha in famiglia.",
+    "goals": [
+      "Coniugare have got al presente",
+      "Distinguere have got e to be",
+      "Fare negativa e domanda",
+      "Descrivere famiglia e oggetti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Have got</b> significa <b>avere</b>: possesso, famiglia, caratteristiche fisiche. Presente: <b>I have got</b>, <b>you have got</b>, <b>he/she/it has got</b>, <b>we have got</b>, <b>you have got</b>, <b>they have got</b>. Forme contratte: <b>I've got</b>, <b>you've got</b>, <b>he's got</b>, <b>she's got</b>, <b>it's got</b>, <b>we've got</b>, <b>they've got</b>. Attenzione: <b>he's</b> può significare \"he is\" o \"he has\": dipende da ciò che segue (he's tall = è alto; he's got a dog = ha un cane). Con have got si dice: I've got a sister. She's got blue eyes. We've got a dog. Provalo nel simulatore (verbo \"have got\").",
+      "spiegazioni_alternative": [
+        "I, you, we, they → have got. He, she, it → has got.",
+        "\"'s\" = is (se segue un aggettivo) oppure has (se segue \"got\")."
+      ],
+      "esempio_svolto": [
+        "La mia famiglia",
+        "I've got two brothers. My mum has got long hair. We've got a big house."
+      ],
+      "prova": {
+        "domanda": "Completa: \"My sister ___ blue eyes.\"",
+        "opzioni": [
+          "has got",
+          "have got",
+          "is",
+          "are got"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sister = she → has got."
+      },
+      "perche": "Have got è molto frequente nell'inglese britannico, quello più usato a scuola. Per descrivere chi sei e che cosa hai, è indispensabile.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Negativa e domanda.</b> Negativa: <b>have not got</b> / <b>has not got</b> → <b>haven't got</b> / <b>hasn't got</b>: I haven't got a car. She hasn't got a brother. Domanda: si inverte il verbo e il soggetto: <b>Have you got</b> a pen? <b>Has he got</b> a bike? Risposte brevi: <b>Yes, I have.</b> / <b>No, I haven't.</b> — <b>Yes, she has.</b> / <b>No, she hasn't.</b> Con le domande con parola interrogativa: <b>What have you got</b> in your bag? <b>How many</b> brothers <b>have you got</b>? Nelle risposte brevi non si ripete \"got\". Per un oggetto non numerabile si usa <b>any</b> nelle negative: I haven't got any money.",
+      "spiegazioni_alternative": [
+        "Domanda: Have/Has + soggetto + got?",
+        "Risposta breve: Yes, I have. Senza \"got\"."
+      ],
+      "esempio_svolto": [
+        "Dialogo",
+        "— Have you got a brother? — Yes, I have. — Has he got a bike? — No, he hasn't."
+      ],
+      "prova": {
+        "domanda": "Risposta breve negativa a \"Has she got a car?\":",
+        "opzioni": [
+          "No, she hasn't.",
+          "No, she hasn't got.",
+          "No, she isn't.",
+          "No, she doesn't."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "No + soggetto + hasn't, senza got."
+      },
+      "perche": "Gli stessi schemi (inversione, risposte brevi) valgono per to be e per gli ausiliari che vedrai dopo: imparare bene ora serve per tutto l'anno."
+    },
+    {
+      "testo": "<b>Have got o to be?</b> Con <b>have got</b> si esprimono: possesso (I've got a phone), famiglia (She's got two cousins), caratteristiche fisiche (He's got brown eyes). Con <b>to be</b>: età (I'm 15), stato e sensazioni (I'm tired), nazionalità e professione (He's a nurse), descrizione di una persona con un aggettivo (She's tall). Confronta: <b>I'm</b> tall (to be + aggettivo) ma <b>I've got</b> long legs (have got + sostantivo). Strategia: se dopo il verbo c'è un <b>sostantivo posseduto</b> usa have got; se c'è un <b>aggettivo, età o professione</b> usa to be. In inglese americano si usa più spesso <b>have</b> da solo (I have a dog), con la negativa don't have: lo vedrai con il present simple.",
+      "spiegazioni_alternative": [
+        "Aggettivo, età, professione → to be.",
+        "Qualcosa che possiedi o hai (sostantivo) → have got."
+      ],
+      "esempio_svolto": [
+        "Scegli",
+        "She ___ 14. → is. She ___ two brothers. → has got. He ___ a doctor. → is. He ___ a stethoscope. → has got."
+      ],
+      "prova": {
+        "domanda": "Completa: \"I ___ a new bike and I ___ very happy.\"",
+        "opzioni": [
+          "'ve got … 'm",
+          "'m … 've got",
+          "'ve got … 've got",
+          "'m … 'm"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Bike = possesso (have got); happy = aggettivo (to be)."
+      },
+      "perche": "La confusione tra \"avere\" e \"essere\" è la più frequente nel primo anno: la regola del sostantivo/aggettivo risolve quasi tutti i casi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "He ___ a dog.",
+      "opzioni": [
+        "has got",
+        "have got",
+        "is got",
+        "are got"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "has got",
+      "spiegazione": "He → has got."
+    },
+    {
+      "domanda": "___ you got a pen?",
+      "opzioni": [
+        "Have",
+        "Has",
+        "Are",
+        "Do"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Have",
+      "spiegazione": "You → have."
+    },
+    {
+      "domanda": "Risposta breve negativa a \"Have they got a car?\":",
+      "opzioni": [
+        "No, they haven't.",
+        "No, they aren't.",
+        "No, they don't got.",
+        "No, they hasn't."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, they haven't.",
+      "spiegazione": "No, they haven't."
+    },
+    {
+      "domanda": "\"She's tall.\" significa…",
+      "opzioni": [
+        "She is tall.",
+        "She has tall.",
+        "She has got tall.",
+        "She was tall."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "She is tall.",
+      "spiegazione": "'s + aggettivo = is."
+    },
+    {
+      "domanda": "Scegli la frase corretta:",
+      "opzioni": [
+        "I'm 16 and I've got a sister.",
+        "I have 16 and I'm a sister.",
+        "I'm got 16 and I've sister.",
+        "I have 16 and I've got a sister."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I'm 16 and I've got a sister.",
+      "spiegazione": "Età con to be, possesso con have got."
+    }
+  ]
+}

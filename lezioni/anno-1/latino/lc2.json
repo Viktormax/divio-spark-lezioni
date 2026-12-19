@@ -1,0 +1,146 @@
+{
+  "id": "lc2",
+  "titolo": "Mezzo, compagnia, modo, causa, agente, tempo",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il caso ablativo è il più versatile: con o senza preposizione, esprime moltissimi complementi. Si distinguono bene dalla domanda e dal significato.",
+    "goals": [
+      "Riconoscere mezzo, compagnia, modo",
+      "Distinguere causa e agente",
+      "Distinguere tempo determinato e continuato",
+      "Scegliere la preposizione giusta"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Mezzo</b> (con che cosa?): <b>ablativo semplice</b>: <i>gladio pugnat</i> (combatte con la spada). <b>Compagnia</b> (con chi?): <b>cum + ablativo</b>: <i>cum amicis</i>. <b>Modo</b> (come?): <b>cum + abl.</b> o abl. con aggettivo: <i>cum cura / magna cura</i> (con cura / con grande cura). <b>Causa</b> (perché?): ablativo semplice (<i>timore</i>, per paura) o <b>ob / propter + accusativo</b> (<i>propter bellum</i>). <b>Agente</b> (da chi?, con verbo passivo): <b>a / ab + ablativo</b>.",
+      "spiegazioni_alternative": [
+        "Strumento (senza preposizione) vs persona che accompagna (cum): \"con la spada\" vs \"con gli amici\".",
+        "Con persone che agiscono: agente (a/ab, passivo) vs mezzo (abl. semplice, se è una cosa)."
+      ],
+      "esempio_svolto": [
+        "<b>Cum amicis in forum ambulo.</b> Cammino con gli amici verso il foro.",
+        "<b>Gladiis pugnant.</b> Combattono con le spade.",
+        "<b>Magna cura laborat.</b> Lavora con grande cura."
+      ],
+      "prova": {
+        "domanda": "\"Cum puellis\" è…",
+        "opzioni": [
+          "compagnia",
+          "mezzo",
+          "agente",
+          "causa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cum + abl. di persona."
+      },
+      "perche": "L'ablativo è nato dalla fusione di tre casi: strumentale (mezzo), sociativo (compagnia) e ablativo puro (separazione). Per questo ha tanti significati."
+    },
+    {
+      "testo": "<b>Tempo</b>. <b>Tempo determinato</b> (quando?): <b>ablativo semplice</b>: <i>nocte</i> (di notte), <i>hieme</i> (d'inverno), <i>hora tertia</i> (alla terza ora). <b>Tempo continuato</b> (per quanto tempo?): <b>accusativo</b> (con o senza per): <i>multos annos</i> (per molti anni), <i>tres dies</i> (per tre giorni). Attenzione: <b>in + abl.</b> con tempo è raro; si preferisce l'ablativo semplice. <b>Anno</b> = <i>anno</i>, e <i>post tres dies</i> = dopo tre giorni.",
+      "spiegazioni_alternative": [
+        "Per quanto? → acc.; quando? → abl."
+      ],
+      "esempio_svolto": [
+        "<b>Nocte stellae lucent.</b> Di notte le stelle brillano.",
+        "<b>Tres annos in Italia manebamus.</b> Restavamo in Italia per tre anni."
+      ],
+      "prova": {
+        "domanda": "\"Tres dies\" (per tre giorni) è…",
+        "opzioni": [
+          "accusativo di durata",
+          "ablativo di tempo",
+          "genitivo",
+          "nominativo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tempo continuato."
+      },
+      "perche": "La distinzione tra momento (ablativo) e durata (accusativo) è netta: l'accusativo esprime l'estensione, l'ablativo il punto nel tempo."
+    },
+    {
+      "testo": "<b>Applicazioni miste</b>. <b>Marcus cum patre ad villam equo venit.</b> Marco viene alla villa col padre a cavallo (equo: mezzo). <b>Magna cura libros legimus.</b> Leggiamo i libri con grande attenzione. <b>Ob victoriam omnes gaudebant.</b> Tutti si rallegravano per la vittoria. <b>Nocte hostes oppidum oppugnabant.</b> Di notte i nemici assalivano la città. Una buona strategia: sottolinea il verbo, poi cerca i nomi in ablativo e chiediti quale domanda (\"con chi?\", \"come?\", \"quando?\") ha più senso.",
+      "spiegazioni_alternative": [
+        "Prima individua le preposizioni (cum, a/ab, ex, in...), poi le forme senza preposizione."
+      ],
+      "esempio_svolto": [
+        "<b>Agricolae cum servis agros arant.</b> I contadini arano i campi con i servi."
+      ],
+      "prova": {
+        "domanda": "\"Equo\" in \"equo venit\" è…",
+        "opzioni": [
+          "mezzo",
+          "compagnia",
+          "agente",
+          "causa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Abl. semplice di cosa."
+      },
+      "perche": "In una frase con più ablativi, solo il significato ti dice quale complemento sia: il compito del traduttore è proprio scegliere."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "\"Con la spada\" (mezzo):",
+      "opzioni": [
+        "gladio",
+        "cum gladio",
+        "a gladio",
+        "in gladio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "gladio",
+      "spiegazione": "Abl. semplice."
+    },
+    {
+      "domanda": "\"Con gli amici\":",
+      "opzioni": [
+        "cum amicis",
+        "amicis",
+        "ab amicis",
+        "amicos"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "cum amicis",
+      "spiegazione": "Compagnia."
+    },
+    {
+      "domanda": "\"Per tre anni\":",
+      "opzioni": [
+        "tres annos",
+        "tribus annis",
+        "tres annis",
+        "in tres annos"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tres annos",
+      "spiegazione": "Acc. di durata."
+    },
+    {
+      "domanda": "\"Di notte\":",
+      "opzioni": [
+        "nocte",
+        "noctem",
+        "per noctem",
+        "ad noctem"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nocte",
+      "spiegazione": "Abl."
+    },
+    {
+      "domanda": "Agente con verbo passivo:",
+      "opzioni": [
+        "a / ab + ablativo",
+        "cum + ablativo",
+        "in + accusativo",
+        "genitivo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a / ab + ablativo",
+      "spiegazione": "Es. a magistro."
+    }
+  ]
+}

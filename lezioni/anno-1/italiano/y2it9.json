@@ -1,0 +1,169 @@
+{
+  "id": "y2it9",
+  "titolo": "I generi della narrativa moderna",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Un delitto in una stanza chiusa, un mondo con i draghi, una colonia su Marte: ogni genere promette al lettore un certo tipo di storia. Riconoscerlo è utile per leggere e per scrivere.",
+    "goals": [
+      "Riconoscere i generi: giallo, fantasy, fantascienza, horror, avventura, romanzo di formazione",
+      "Distinguere fantasy e fantascienza",
+      "Analizzare l'incipit di un testo per individuare il genere",
+      "Usare la struttura del genere per costruire un racconto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>giallo</b> (il nome viene dalla collana di <i>Libri Gialli</i> Mondadori, dal 1929) ruota intorno a un <b>mistero</b>, di solito un delitto. Struttura: delitto, indagine, <b>indizi</b> veri e <b>falsi indizi</b>, scoperta del colpevole, spiegazione finale. Qui la <b>fabula</b> e l'<b>intreccio</b> si separano: il lettore conosce il crimine all'inizio ma scopre il «come» e il «chi» alla fine. Il detective moderno nasce con Edgar Allan Poe (1841) e diventa popolare con <b>Sherlock Holmes</b> di Arthur Conan Doyle (1887).",
+      "approfondimento": "Casi limite. Non ogni storia con un delitto è un giallo: se manca il mistero (si sa fin dall'inizio chi è il colpevole e perché) può essere un <b>noir</b> o un racconto di cronaca. Un errore frequente nei testi di studenti è la soluzione «dal nulla»: se il colpevole compare solo nell'ultima riga e non c'erano indizi, il giallo non è onesto.",
+      "spiegazioni_alternative": [
+        "Giallo = mistero + indagine + indizi + soluzione. Intreccio ≠ fabula: il lettore scopre più tardi ciò che è accaduto prima.",
+        "Un buon indizio è visibile fin dall'inizio ma il suo significato si capisce solo alla fine."
+      ],
+      "esempio_svolto": [
+        "Trova gli indizi",
+        "Incipit: «La porta dello studio era chiusa dall'interno e la finestra non si apriva da anni. Eppure il signor Berti giaceva sul pavimento, con l'orologio fermo alle tre.»",
+        "Il genere: giallo (delitto, stanza chiusa, mistero).",
+        "Indizi possibili: porta chiusa dall'interno, finestra bloccata, orologio fermo alle tre.",
+        "Domande per l'indagine: chi aveva una chiave? Che cosa significa l'orologio? Una delle ipotesi è un falso indizio."
+      ],
+      "prova": {
+        "domanda": "In un giallo, che cosa è un «falso indizio»?",
+        "opzioni": [
+          "Un errore commesso dall'autore nel testo",
+          "La soluzione finale del caso",
+          "Un personaggio del tutto inventato dal lettore",
+          "Un elemento che porta fuori strada il lettore"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I falsi indizi creano suspense e depistano: sono una scelta voluta dell'autore."
+      },
+      "perche": "Il giallo è un gioco leale tra autore e lettore: gli indizi per risolvere il caso devono essere presenti nel testo. Per questo è un ottimo esercizio di lettura attenta e di ragionamento.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Fantasy</b>, <b>fantascienza</b> e <b>horror</b> sono generi del fantastico, ma con regole diverse. Nel <b>fantasy</b> la magia è accettata come parte del mondo e non va spiegata (<i>Lo Hobbit</i>, Tolkien, 1937). Nella <b>fantascienza</b> l'elemento straordinario nasce da un'ipotesi scientifica o tecnologica (<i>«e se…?»</i>): viaggi nello spazio, macchine pensanti, società future (<i>Fondazione</i> di Asimov, <i>Fahrenheit 451</i> di Bradbury). L'<b>horror</b> punta sulla paura: il mostro, la presenza inquietante, il pericolo che cresce (<i>Dracula</i> di Bram Stoker, 1897).",
+      "approfondimento": "Casi limite. Alcune opere stanno tra due generi: <i>Frankenstein</i> (Mary Shelley, 1818) è considerato un romanzo gotico e anche tra i primi esempi di fantascienza, perché la creatura nasce da un esperimento scientifico. Il fantascientifico non è sempre ambientato nel futuro: può essere un presente alternativo. Il fantasy può essere ambientato nel mondo reale (<i>fantasy urbano</i>). Errore tipico: chiamare «fantasy» ogni storia con elementi irreali.",
+      "spiegazioni_alternative": [
+        "Fantasy = «non si spiega, è magia». Fantascienza = «si spiega, è scienza (anche inventata)». Horror = «fa paura».",
+        "Il genere si capisce spesso dalla domanda: «e se…?» scientifica o magica?"
+      ],
+      "esempio_svolto": [
+        "Classifica i tre incipit",
+        "A) «Nel 2412 la pioggia si comprava in abbonamento, come l'aria pulita. Ilia, tecnica della Cupola, scoprì che il contatore segnava un consumo impossibile.» → società futura, tecnologia: fantascienza.",
+        "B) «Il bosco parlava soltanto a chi aveva un nome antico. Mara sapeva di averne uno, ma lo ricordava solo toccando la corteccia dei faggi.» → magia accettata senza spiegazioni: fantasy.",
+        "C) «Ogni notte, alle tre, qualcuno rispondeva dall'altra parte del muro. Giulia aveva smesso di chiedersi chi fosse: ora temeva di capire che cosa volesse.» → paura crescente, presenza inquietante: horror."
+      ],
+      "prova": {
+        "domanda": "«Il pianeta Kepler-22 ospitava una base: gli scienziati avevano costruito un'antenna per captare segnali alieni.» Che genere è più probabile?",
+        "opzioni": [
+          "Fantascienza",
+          "Fantasy epico",
+          "Romanzo giallo",
+          "Favola morale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'elemento straordinario (base su un altro pianeta, segnali alieni) si fonda su tecnologia e ipotesi scientifica."
+      },
+      "perche": "La differenza non sta nei mostri o nei viaggi, ma nel tipo di spiegazione che il testo dà (o non dà). Questa distinzione permette di capire il «patto» tra autore e lettore: che cosa devi accettare per poter leggere.",
+      "interattivo": true
+    },
+    {
+      "testo": "Altri generi frequenti. Il <b>romanzo d'avventura</b> si regge sul viaggio e sulle prove, con ritmo rapido (<i>Il giro del mondo in 80 giorni</i>, Verne, 1872). Il <b>romanzo di formazione</b> racconta la crescita del protagonista e le esperienze che lo cambiano: nei libri per ragazzi <i>Le avventure di Pinocchio</i> (Collodi, 1881-1883) e <i>Cuore</i> (De Amicis, 1886). Il <b>racconto realistico</b> parla di situazioni possibili della vita quotidiana, con ambienti e problemi riconoscibili. Per riconoscere il genere guarda cinque indizi: <b>protagonista</b>, <b>ambientazione</b>, <b>conflitto</b>, <b>tipo di spiegazione</b> dei fatti, <b>effetto sul lettore</b>.",
+      "approfondimento": "Casi limite: un testo può mescolare generi (un giallo fantasy, un'avventura di formazione). In quel caso si individua il genere dominante, cioè quello che governa la struttura. Attenzione al <b>cliché</b>: personaggi e finali troppo prevedibili. Per uscire dal cliché cambia un elemento del genere (il detective è un ragazzo, il mostro ha paura di te) senza tradirne le regole fondamentali.",
+      "spiegazioni_alternative": [
+        "Cinque domande: Chi? Dove? Quale conflitto? Come si spiegano i fatti? Che effetto vuole produrre?",
+        "Se la storia cambia il protagonista nel profondo, di solito è formazione; se cambia il luogo, è avventura."
+      ],
+      "esempio_svolto": [
+        "Scrittura guidata: costruisci un incipit di genere",
+        "Consegna: scrivi un incipit di 3-4 righe di un racconto giallo ambientato in una scuola.",
+        "Passo 1: scegli il mistero (per esempio: sparisce il registro di classe).",
+        "Passo 2: inserisci un indizio visibile ma non spiegato (un'impronta di gesso sul davanzale).",
+        "Passo 3: scegli il punto di vista (narratore esterno o un allievo).",
+        "Passo 4: ricontrolla: c'è un mistero? C'è un indizio che il lettore può usare?"
+      ],
+      "prova": {
+        "domanda": "In un romanzo di formazione, l'elemento più importante è…",
+        "opzioni": [
+          "il cambiamento del protagonista nel tempo",
+          "la presenza di un delitto da risolvere",
+          "la magia che governa tutto il mondo",
+          "il viaggio in un futuro lontano"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il romanzo di formazione racconta come il protagonista cresce e cambia."
+      },
+      "perche": "Un genere è un insieme di aspettative. Chi scrive un racconto d'avventura sa che il lettore vuole azione e pericolo; chi scrive un racconto realistico sa che il lettore vuole riconoscere il proprio mondo. Rispettarle, o romperle apposta, è una scelta d'autore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«La luce del faro si spense proprio mentre la nave entrava in porto. Il guardiano, trovato legato nella torre, giurò di non aver visto nessuno.» Quale genere promette questo incipit?",
+      "opzioni": [
+        "Romanzo di formazione, per la crescita",
+        "Giallo, per il mistero e i possibili indizi",
+        "Fantascienza, per l'ipotesi scientifica",
+        "Favola, per la morale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Giallo, per il mistero e i possibili indizi",
+      "spiegazione": "C'è un fatto da spiegare (chi ha spento la luce e legato il guardiano): mistero e indagine sono tipici del giallo."
+    },
+    {
+      "domanda": "In un testo si legge: «Dopo il guasto, la colonia lunare dovette riscrivere il codice che regolava l'ossigeno.» Perché è fantascienza e non fantasy?",
+      "opzioni": [
+        "Perché la storia è scritta al passato",
+        "Perché l'elemento straordinario poggia sulla scienza",
+        "Perché si parla della Luna e dello spazio",
+        "Perché c'è un guasto a un macchinario"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché l'elemento straordinario poggia sulla scienza",
+      "spiegazione": "Il testo spiega il fatto con tecnologia (codice, ossigeno, colonia): è l'ipotesi scientifica a rendere il genere fantascientifico."
+    },
+    {
+      "domanda": "Nel giallo la fabula e l'intreccio non coincidono perché…",
+      "opzioni": [
+        "il detective non racconta mai niente",
+        "l'autore usa soltanto dialoghi e battute",
+        "il racconto ritarda la spiegazione di fatti già avvenuti",
+        "la storia comincia sempre dalla fine del mondo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "il racconto ritarda la spiegazione di fatti già avvenuti",
+      "spiegazione": "Il lettore scopre in ritardo ciò che è successo prima: così nasce la suspense."
+    },
+    {
+      "domanda": "Quale elemento NON è tipico del romanzo di avventura?",
+      "opzioni": [
+        "Un viaggio pieno di pericoli e di prove",
+        "Un ritmo rapido, fatto di molte azioni",
+        "Una serie di prove da superare per vincere",
+        "Una lunga analisi psicologica"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Una lunga analisi psicologica",
+      "spiegazione": "L'avventura è azione e movimento; l'analisi psicologica prevale in altri generi."
+    },
+    {
+      "domanda": "Ordina cronologicamente la fabula di un giallo: A) il detective scopre il colpevole, B) il colpevole compie il delitto, C) il colpevole progetta il piano, D) il detective trova un indizio. Quale sequenza è corretta?",
+      "opzioni": [
+        "A, B, C, D",
+        "B, C, A, D",
+        "D, C, B, A",
+        "C, B, D, A"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "C, B, D, A",
+      "spiegazione": "Nella fabula si segue l'ordine reale: progetto, delitto, ritrovamento dell'indizio, scoperta."
+    },
+    {
+      "domanda": "L'intreccio di un giallo presenta in quest'ordine: 1° la scoperta del cadavere, 2° l'indagine, 3° la soluzione, 4° il racconto del delitto in un flashback, 5° il progetto del delitto. In quale posizione compare, nell'intreccio, l'evento che nella fabula viene per primo (il progetto del delitto)?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Cerca nella lista che cosa viene per primo nella fabula e conta la sua posizione nel racconto.",
+      "spiegazione": "Nella fabula il progetto precede il delitto; nell'intreccio compare per ultimo, in quinta posizione: così il lettore lo scopre alla fine."
+    }
+  ]
+}

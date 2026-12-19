@@ -1,0 +1,422 @@
+{
+  "id": "Z5sc09",
+  "titolo": "OGM in agricoltura: benefici, rischi, regole",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Nel 1998 il virus della macchia anulare stava distruggendo la papaya alle Hawaii. Una varietà resistente, ottenuta con un gene del virus stesso, salvò la coltura. Nello stesso periodo, in Europa, gli OGM diventavano uno dei temi più discussi. Qui si separano i fatti dalle opinioni: che cosa è un OGM, che cosa dicono i dati, quali rischi sono documentati e quali regole esistono.",
+    "goals": [
+      "Definire OGM e distinguerlo da miglioramento genetico classico, mutagenesi, cisgenesi e NGT",
+      "Descrivere esempi (mais Bt, riso dorato, papaya) con il gene e la funzione",
+      "Citare dati e limiti di meta-analisi e rapporti",
+      "Descrivere rischi documentati e il quadro normativo in UE e in Italia"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Che cos'è un OGM.</b> La direttiva europea 2001/18/CE lo definisce (parafrasi) come un organismo, diverso da un essere umano, il cui materiale genetico è stato modificato in modo diverso da quanto avviene in natura con l'incrocio e la ricombinazione naturale. Il miglioramento delle piante però è antico: <b>selezione e incroci</b> (da 10 000 anni) cambiano il genoma in modo casuale e lento. La <b>mutagenesi</b> con radiazioni o sostanze chimiche (dagli anni '30) produce mutazioni casuali: più di 3000 varietà ottenute così sono state registrate in tutto il mondo (database FAO/IAEA, valore arrotondato) e, nell'UE, queste varietà non sono soggette alle regole sugli OGM. La <b>transgenesi</b> inserisce un gene di un'altra specie. La <b>cisgenesi</b> un gene della stessa specie o di una specie sessualmente compatibile. L'<b>editing</b> (CRISPR) modifica sequenze esistenti in un punto scelto: le piante così ottenute sono dette <b>NGT</b> (nuove tecniche genomiche).",
+      "spiegazioni_alternative": [
+        "Incroci (casuale, lento) → mutagenesi (casuale) → transgenesi (gene esterno) → editing (punto scelto).",
+        "Cisgenesi: gene della stessa specie o sessualmente compatibile."
+      ],
+      "esempio_svolto": [
+        "Più di 3000 varietà da mutagenesi registrate nel mondo (valore arrotondato).",
+        "Mais Bt: gene di un batterio nel mais."
+      ],
+      "prova": {
+        "domanda": "Che cosa distingue la transgenesi dalla cisgenesi?",
+        "opzioni": [
+          "la transgenesi non coinvolge alcun gene mentre la cisgenesi inserisce sempre un gene",
+          "la transgenesi usa le radiazioni mentre la cisgenesi usa soltanto gli enzimi di restrizione",
+          "transgenesi: gene di una specie diversa; cisgenesi: gene della stessa specie o compatibile",
+          "sono la stessa identica tecnica indicata con due nomi diversi in testi diversi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Cambia l'origine del gene inserito."
+      },
+      "perche": "La domanda utile non è «naturale o artificiale?». È: quale carattere ha la pianta, quali effetti ha su salute e ambiente, chi controlla il seme e come si verifica.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Tre esempi concreti.</b> <b>Mais Bt</b>: il batterio <i>Bacillus thuringiensis</i> produce proteine Cry, tossiche per alcuni insetti (lepidotteri come la piralide del mais) perché nell'intestino alcalino dell'insetto si attivano e si legano a recettori specifici; l'uomo ha un intestino acido e non ha quei recettori. Il gene Cry inserito nel mais protegge la pianta (primi raccolti commerciali negli USA nel 1996). In UE l'unico OGM coltivato è il mais MON810 (Bt), soprattutto in Spagna e Portogallo. <b>Riso dorato</b>: due geni (da mais e da un batterio) permettono la sintesi di β-carotene, precursore della vitamina A, nel chicco, per contrastare la carenza di vitamina A in popolazioni che mangiano molto riso. <b>Papaya</b>: una varietà con un gene del virus della macchia anulare (resistenza derivata dal patogeno) è in uso alle Hawaii dal 1998.",
+      "spiegazioni_alternative": [
+        "Bt: proteina Cry, uccide certi insetti. Riso dorato: β-carotene. Papaya: resistenza al virus.",
+        "UE: solo il mais MON810 è coltivato."
+      ],
+      "esempio_svolto": [
+        "Il pomodoro Flavr Savr (1994) fu il primo alimento GM commercializzato, ritirato per motivi commerciali.",
+        "Soia con gene di noce brasiliana: abbandonata perché provocava reazioni allergiche in soggetti sensibili."
+      ],
+      "prova": {
+        "domanda": "Perché la proteina Cry del mais Bt è tossica per certi insetti e non per l'uomo?",
+        "opzioni": [
+          "perché richiede un intestino alcalino e recettori specifici che l'uomo non ha",
+          "perché l'uomo la distrugge subito con l'acido gastrico e l'insetto no",
+          "perché è presente solo nelle radici del mais e non nei chicchi",
+          "perché è un veleno debole che agisce solo a basse temperature"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'attivazione e il legame dipendono da pH e recettori specifici."
+      },
+      "perche": "I tre casi mostrano obiettivi diversi: meno danni da insetti (e meno insetticida), un alimento con più nutrienti, la difesa da una malattia. Ogni caso va valutato per i suoi dati, senza generalizzare «gli OGM» in un solo blocco."
+    },
+    {
+      "testo": "<b>Che cosa dicono i dati.</b> Una meta-analisi di 147 studi (Klümper e Qaim, 2014, <i>PLoS ONE</i>) stima che l'adozione di colture GM abbia ridotto l'uso di pesticidi chimici del <b>37%</b>, aumentato le rese del <b>22%</b> e i profitti degli agricoltori del <b>68%</b>, con vantaggi maggiori nei Paesi in via di sviluppo. Limiti: sono medie su studi molto diversi per coltura, luogo e anno; l'insetticida si riduce con il Bt, ma si usano più erbicidi con le colture tolleranti. Il rapporto delle National Academies (USA, 2016), su più di 900 studi, non ha trovato prove che gli alimenti da colture GM siano meno sicuri di quelli convenzionali, e ha notato effetti variabili sulle rese e problemi di resistenze. Nel 2019 le colture GM occupavano circa 190 milioni di ettari nel mondo (ISAAA, dato dell'industria): circa il 12-13% dei terreni coltivati a seminativo (circa 1,5·10⁹ ettari). Pesano soprattutto soia, mais, cotone e colza, in USA, Brasile, Argentina, India, Canada.",
+      "spiegazioni_alternative": [
+        "Pesticidi −37%, rese +22%, profitti +68% (media di 147 studi).",
+        "190 milioni di ettari su circa 1500 milioni: 12-13%."
+      ],
+      "esempio_svolto": [
+        "190/1500 = 0,127: 12,7%.",
+        "Un campo che usava 10 trattamenti: −37% = circa 6."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa che i risultati di una meta-analisi sono «medie»?",
+        "opzioni": [
+          "che tutti i campi del mondo hanno avuto esattamente quegli stessi risultati medi",
+          "che i singoli studi sono stati scartati perché ritenuti inutili dagli autori",
+          "che le medie hanno sempre più valore di ogni singolo esperimento controllato",
+          "che in singoli casi (coltura, luogo, anno) i risultati possono essere molto diversi"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Una media nasconde la variabilità fra casi."
+      },
+      "perche": "Una media non decide ogni caso: l'effetto cambia con coltura, parassiti, clima, prezzi. Un dato di una sola fonte, o di una fonte con interessi, va confrontato con altre."
+    },
+    {
+      "testo": "<b>Rischi documentati e dibattuti.</b> (1) <b>Resistenze</b>: con l'uso continuo di glifosato sono comparse molte specie di erbe infestanti resistenti; alcuni insetti (es. la piralide, <i>Helicoverpa zea</i>) hanno sviluppato resistenza a Bt. È selezione naturale (lezione Z5sc15): si contrasta con rotazioni e «rifugi» di piante non Bt. (2) <b>Flusso genico</b>: il polline può portare geni a piante affini (colza e parenti selvatici), per cui servono distanze e controlli. (3) <b>Specie non bersaglio</b>: un esperimento di laboratorio (1999) suggerì danni al lepidottero monarca; studi di campo successivi (2001) valutarono il rischio come trascurabile per il mais Bt. (4) <b>Salute</b>: ogni nuova proteina è valutata per tossicità e allergenicità caso per caso (esempio della noce brasiliana). (5) <b>Economia</b>: brevetti e sementi proprietarie, pochi grandi produttori di sementi, dipendenza degli agricoltori. Quest'ultimo è un problema di mercato e non di sicurezza alimentare, ma spesso si confonde con essa.",
+      "spiegazioni_alternative": [
+        "Resistenze: selezione naturale. Flusso genico: polline. Salute: valutazione caso per caso. Economia: brevetti.",
+        "Rifugi di piante non Bt: ritardano le resistenze."
+      ],
+      "esempio_svolto": [
+        "Dopo molte stagioni di soli trattamenti con glifosato compaiono erbe infestanti resistenti.",
+        "Il rischio economico non è un rischio sanitario."
+      ],
+      "prova": {
+        "domanda": "Perché in un campo Bt si lasciano «rifugi» di piante non Bt?",
+        "opzioni": [
+          "per fornire cibo ai predatori degli insetti",
+          "per ritardare la selezione di insetti resistenti",
+          "per far arrivare il polline alle piante transgeniche",
+          "perché le piante Bt crescono meglio con un vicino non Bt"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Gli insetti sensibili nei rifugi si incrociano con quelli resistenti e diluiscono l'allele di resistenza."
+      },
+      "perche": "Distinguere il tipo di rischio aiuta a discutere: ambientale (resistenze, flusso genico), sanitario (tossicità, allergie), socio-economico (mercato, brevetti). Ogni tipo richiede prove e soluzioni diverse."
+    },
+    {
+      "testo": "<b>Regole in UE e in Italia.</b> Nell'UE ogni OGM destinato alla coltivazione o all'alimentazione richiede un'<b>autorizzazione</b> basata sulla valutazione dell'EFSA (direttiva 2001/18/CE, regolamento 1829/2003). I prodotti sono <b>tracciati</b> ed <b>etichettati</b> se contengono OGM oltre lo <b>0,9%</b> (presenza accidentale); l'etichetta non è obbligatoria per carne, latte e uova di animali nutriti con mangimi GM. La direttiva (UE) 2015/412 consente agli Stati di <b>vietare la coltivazione</b> sul proprio territorio: l'Italia la vieta, ma importa soia e mais GM per i mangimi. <b>NGT</b>: le piante ottenute con editing mirato sono oggetto di un nuovo regolamento europeo (adottato nel giugno 2026, in vigore dal luglio 2026, con applicazione dal 17 luglio 2028 secondo la Commissione): in linea generale distingue le piante con modifiche simili a quelle ottenibili in modo convenzionale, soggette a regole più leggere, e le altre, soggette a valutazione e etichetta (dettagli da verificare sul testo). <b>Principio di precauzione</b>: previsto nel diritto europeo (reg. 178/2002, art. 7) quando c'è incertezza scientifica ma un possibile rischio.",
+      "spiegazioni_alternative": [
+        "Autorizzazione EFSA, tracciabilità, etichetta oltre 0,9%. Stati possono vietare la coltivazione (2015/412).",
+        "NGT: nuovo regolamento, applicazione dal 17 luglio 2028."
+      ],
+      "esempio_svolto": [
+        "Un lotto di mais con 0,5% di mais GM accidentale: nessuna etichetta obbligatoria.",
+        "Un lotto con 2%: etichetta «contiene OGM»."
+      ],
+      "prova": {
+        "domanda": "In UE un alimento ha l'etichetta obbligatoria «contiene OGM» se la presenza di OGM supera…",
+        "opzioni": [
+          "lo 0,9%",
+          "il 9%",
+          "lo 0%, sempre",
+          "il 50%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Soglia dello 0,9% per la presenza accidentale e tecnicamente inevitabile."
+      },
+      "perche": "Il quadro normativo è un fatto politico e giuridico che cambia nel tempo. Per questo vanno citati la fonte e l'anno. Nel colloquio si può confrontare: precauzione (UE) e equivalenza sostanziale (USA)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale tecnica introduce un gene di un'altra specie in un organismo?",
+      "opzioni": [
+        "la cisgenesi",
+        "la mutagenesi con radiazioni",
+        "la transgenesi",
+        "l'incrocio tradizionale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "la transgenesi",
+      "spiegazione": "Transgenesi: gene di un'altra specie."
+    },
+    {
+      "domanda": "Perché la proteina Cry è considerata specifica per certi insetti?",
+      "opzioni": [
+        "si attiva soltanto in presenza di luce ultravioletta nelle foglie",
+        "si attiva in un intestino alcalino e lega recettori che l'uomo non ha",
+        "distrugge solo animali molto piccoli per un effetto di dimensione",
+        "è prodotta solo in sostanze che non vengono mangiate dall'uomo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "si attiva in un intestino alcalino e lega recettori che l'uomo non ha",
+      "spiegazione": "Meccanismo specifico di attivazione e di legame."
+    },
+    {
+      "domanda": "Un'azienda usa 10 trattamenti insetticidi a stagione. Con una riduzione del 37%, quanti trattamenti? Un decimale.",
+      "risposta_numerica": 6.3,
+      "tolleranza": 0.1,
+      "suggerimento": "10 · (1 − 0,37).",
+      "spiegazione": "10 · 0,63 = 6,3."
+    },
+    {
+      "domanda": "190 milioni di ettari di colture GM su 1500 milioni di ettari di seminativi. Percentuale? Un decimale.",
+      "risposta_numerica": 12.7,
+      "tolleranza": 0.2,
+      "suggerimento": "(190/1500) · 100.",
+      "spiegazione": "190/1500 = 0,1267: 12,7%."
+    },
+    {
+      "domanda": "Quale tipo di rischio riguarda i brevetti sulle sementi?",
+      "opzioni": [
+        "un rischio per la salute legato alla tossicità della proteina inserita",
+        "un rischio ambientale legato al flusso di polline verso piante affini",
+        "un rischio di allergie dovuto a nuove proteine nell'alimento",
+        "un rischio economico e di mercato, distinto dalla sicurezza alimentare"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un rischio economico e di mercato, distinto dalla sicurezza alimentare",
+      "spiegazione": "Brevetti e concentrazione del mercato sono questioni economiche."
+    },
+    {
+      "domanda": "Che cosa è un «rifugio» in un campo di mais Bt?",
+      "opzioni": [
+        "un'area dove l'agricoltore conserva i semi per l'anno successivo",
+        "un'area protetta per le api, con fiori selvatici attorno al campo",
+        "un'area recintata dove si prova a coltivare mais senza irrigazione",
+        "un'area di piante non Bt che ritarda lo sviluppo della resistenza negli insetti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un'area di piante non Bt che ritarda lo sviluppo della resistenza negli insetti",
+      "spiegazione": "I rifugi mantengono insetti sensibili che diluiscono i geni di resistenza."
+    },
+    {
+      "domanda": "In UE, quale affermazione è corretta sulla coltivazione di OGM?",
+      "opzioni": [
+        "è obbligatoria in tutti gli Stati per i prodotti autorizzati dall'EFSA",
+        "ogni Stato può vietarla sul proprio territorio, come fa l'Italia",
+        "è vietata per tutto il territorio dell'UE senza eccezioni di sorta",
+        "non è regolata da alcuna norma europea dal 2001 a oggi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ogni Stato può vietarla sul proprio territorio, come fa l'Italia",
+      "spiegazione": "Direttiva 2015/412: possibilità di opt-out nazionale."
+    },
+    {
+      "domanda": "Che cosa significa che le colture NGT non coincidono con la transgenesi?",
+      "opzioni": [
+        "che l'editing non cambia mai il genoma della pianta in alcun modo",
+        "che la normativa tratta le NGT come identiche alle piante transgeniche",
+        "l'editing può modificare sequenze esistenti senza inserire geni di altre specie",
+        "che le NGT si ottengono solo con radiazioni e sostanze chimiche"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "l'editing può modificare sequenze esistenti senza inserire geni di altre specie",
+      "spiegazione": "CRISPR può introdurre o correggere piccole differenze, senza DNA estraneo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-09a",
+      "type": "problema",
+      "lez": "Z5sc09",
+      "liv": "base",
+      "titolo": "Dati dalle meta-analisi",
+      "q": "Meta-analisi (Klümper e Qaim, 2014; dati da verificare): le colture GM hanno ridotto l'uso di pesticidi del 37%, aumentato le rese del 22% e il profitto degli agricoltori del 68%.",
+      "dati": [
+        "pesticidi −37%",
+        "rese +22%",
+        "profitto +68%"
+      ],
+      "parti": [
+        {
+          "q": "Un campo con 10 trattamenti: quanti ne restano con −37%?",
+          "sol": {
+            "v": 6.3,
+            "tol": 0.1
+          },
+          "hint": [
+            "10 · 0,63."
+          ],
+          "svolto": [
+            "10 · 0,63 = 6,3."
+          ]
+        },
+        {
+          "q": "Una resa di 5 t/ha sale del 22%. Nuova resa (t/ha).",
+          "sol": {
+            "v": 6.1,
+            "tol": 0.02
+          },
+          "hint": [
+            "5 · 1,22."
+          ],
+          "svolto": [
+            "5 · 1,22 = 6,1 t/ha."
+          ]
+        },
+        {
+          "q": "Un profitto di 1000 euro/ha sale del 68%. Nuovo profitto (euro).",
+          "sol": {
+            "v": 1680,
+            "tol": 1
+          },
+          "hint": [
+            "1000 · 1,68."
+          ],
+          "svolto": [
+            "1000 · 1,68 = 1680 euro."
+          ]
+        },
+        {
+          "q": "Superficie mondiale GM di 190 Mha su circa 1500 Mha di terreni coltivati: percentuale.",
+          "sol": {
+            "v": 12.7,
+            "tol": 0.1
+          },
+          "hint": [
+            "190 ÷ 1500 · 100."
+          ],
+          "svolto": [
+            "190 ÷ 1500 = 0,127: 12,7%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-09b",
+      "type": "completa",
+      "lez": "Z5sc09",
+      "liv": "medio",
+      "titolo": "OGM: fatti e regole",
+      "q": "Completa.",
+      "righe": [
+        "Il mais Bt contiene un gene del batterio {{s:*Bacillus thuringiensis|Escherichia coli|Saccharomyces cerevisiae}}, che produce una proteina insetticida.",
+        "In UE la presenza accidentale di OGM autorizzati fino a {{n:0,9}} % non richiede etichetta.",
+        "Il rischio di comparsa di erbe resistenti al glifosato è un rischio {{s:*agronomico/ambientale|di intossicazione immediata|solo estetico}}.",
+        "L'allergenicità si valuta prima dell'autorizzazione: la soia con gene di noce brasiliana fu {{s:*abbandonata|messa in commercio}}."
+      ]
+    },
+    {
+      "id": "esz5sc-09c",
+      "type": "problema",
+      "lez": "Z5sc09",
+      "liv": "verifica",
+      "titolo": "Etichettatura e contaminazioni",
+      "q": "In UE un alimento va etichettato se contiene OGM autorizzati oltre lo 0,9% per ingrediente, in modo non accidentale. Esempio ipotetico di lotti di mais.",
+      "dati": [
+        "lotto A: 1000 kg con 0,5% di mais GM",
+        "lotto B: 20 000 kg con 2% di mais GM"
+      ],
+      "parti": [
+        {
+          "q": "Quanti kg di mais GM nel lotto A?",
+          "sol": {
+            "v": 5,
+            "tol": 0.05
+          },
+          "hint": [
+            "0,5% di 1000."
+          ],
+          "svolto": [
+            "1000 · 0,005 = 5 kg."
+          ]
+        },
+        {
+          "q": "Quanti kg di mais GM nel lotto B?",
+          "sol": {
+            "v": 400,
+            "tol": 1
+          },
+          "hint": [
+            "2% di 20 000."
+          ],
+          "svolto": [
+            "20 000 · 0,02 = 400 kg."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale lotto richiede l'etichetta «contiene OGM»?",
+          "o": [
+            "il lotto B (2% oltre la soglia 0,9%)",
+            "il lotto A",
+            "entrambi",
+            "nessuno dei due"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-09ap",
+      "type": "aperta",
+      "lez": "Z5sc09",
+      "liv": "medio",
+      "titolo": "OGM: che cosa dicono i dati",
+      "q": "Presenta in modo equilibrato benefici e rischi delle colture OGM, distinguendo i rischi sanitari da quelli agronomici ed economici.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "Che cosa mostrano le meta-analisi sui pesticidi e sulle rese?",
+        "Quali sono i rischi agronomici e quelli per l'accesso?"
+      ],
+      "modello": "Le meta-analisi indicano che le colture OGM hanno ridotto l'uso di insetticidi e in media aumentato le rese e il reddito degli agricoltori, con differenze fra paesi e fra caratteri introdotti. I principali rischi documentati sono agronomici: la comparsa di insetti ed erbe infestanti resistenti e l'uso intensivo di un solo erbicida. Per la salute, i prodotti autorizzati sono valutati caso per caso e le principali istituzioni scientifiche non hanno trovato rischi specifici per il consumo, anche se vanno controllati allergenicità e tossicità. Restano questioni economiche, come i brevetti e la dipendenza degli agricoltori dalle imprese sementiere.",
+      "concetti": [
+        {
+          "k": "pes",
+          "nome": "Meno pesticidi",
+          "sin": [
+            "pesticid",
+            "insetticid"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "res",
+          "nome": "Rese e reddito",
+          "sin": [
+            "rese",
+            "reddito",
+            "resa"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "rea",
+          "nome": "Resistenze",
+          "sin": [
+            "resisten"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sal",
+          "nome": "Valutazione sanitaria caso per caso",
+          "sin": [
+            "salute",
+            "allergen",
+            "caso per caso",
+            "tossic"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "eco",
+          "nome": "Rischi economici",
+          "sin": [
+            "brevett",
+            "dipendenza",
+            "economic"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ls3",
+  "titolo": "Presente: 3ª, 4ª coniugazione e verbi in -io",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Qui il latino diventa più insidioso: l'infinito in -ere può essere di 2ª (lungo) o di 3ª (breve), e per distinguerli serve il dizionario.",
+    "goals": [
+      "Coniugare rego e audio",
+      "Riconoscere i verbi in -io (capio)",
+      "Distinguere -ēre e -ĕre",
+      "Tradurre frasi al presente"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>3ª coniugazione</b> (-ĕre, e breve): <b>rego</b>, regis, regit, regimus, regitis, <b>regunt</b>. Il tema è <b>rege-</b> ma la e diventa i, o u: regi-, regu-. <b>4ª coniugazione</b> (-ire): <b>audio</b>, audis, audit, audimus, auditis, <b>audiunt</b>. Verbi in <b>-io</b> (3ª mista): <b>capio</b>, capis, capit, capimus, capitis, <b>capiunt</b> (si coniuga come audio in 3ª plur. ma come rego altrove). Altri: facio, iacio, fugio, cupio, rapio.",
+      "spiegazioni_alternative": [
+        "1ª plur.: regimus (3ª) / audimus (4ª) / capimus (mista): uguali. 3ª plur.: regunt / audiunt / capiunt."
+      ],
+      "esempio_svolto": [
+        "<b>Rex populum regit.</b> Il re governa il popolo.",
+        "<b>Pueri magistrum audiunt.</b> I ragazzi ascoltano il maestro.",
+        "<b>Hostes oppidum capiunt.</b> I nemici prendono la città."
+      ],
+      "prova": {
+        "domanda": "\"Audiunt\" è…",
+        "opzioni": [
+          "3ª plurale di audio",
+          "3ª singolare di rego",
+          "1ª plurale di capio",
+          "infinito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-iunt."
+      },
+      "perche": "La 3ª ha \"i\" breve di collegamento (reg-i-s), la 4ª ha \"i\" lunga di tema (aud-ī-s): all'orecchio cambia la durata, ma su carta devi guardare l'infinito: regere vs audire."
+    },
+    {
+      "testo": "<b>Distinguere le coniugazioni dall'infinito</b>. <b>-āre</b>: 1ª. <b>-ēre</b> (e lunga): 2ª, accento sulla e: <b>mon-É-re</b>. <b>-ĕre</b> (e breve): 3ª, accento sulla radice: <b>RÉ-ge-re</b>. <b>-īre</b>: 4ª. Il dizionario segna la quantità, oppure dà le quattro forme: <b>moneo, mones, monui, monitum, monēre</b> / <b>rego, regis, rexi, rectum, regĕre</b>. Se vedi \"-ere\" senza segni, guarda la prima persona: <b>-eo</b> → 2ª; <b>-o</b> → 3ª.",
+      "spiegazioni_alternative": [
+        "Mnemonica: 1ª -are, 2ª -ēre (con eo), 3ª -ĕre (solo o), 4ª -ire (con io)."
+      ],
+      "esempio_svolto": [
+        "<b>teneo</b> → tenēre (2ª), <b>tego</b> → tegĕre (3ª): stessa terminazione, coniugazioni diverse.",
+        "<b>facio</b> → facĕre (mista)."
+      ],
+      "prova": {
+        "domanda": "\"Video, videre\" è di…",
+        "opzioni": [
+          "2ª coniugazione",
+          "3ª",
+          "1ª",
+          "4ª"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-eo, -ēre."
+      },
+      "perche": "Poiché il latino scritto non segna la quantità, la prima persona (moneo / rego) è l'indizio più affidabile: la 2ª coniugazione ha la e davanti a -o."
+    },
+    {
+      "testo": "<b>Quadro riassuntivo</b> (3ª pers. sing. e plur.): amat/amant, monet/monent, regit/regunt, audit/audiunt, capit/capiunt. <b>Tradurre un testo</b>: individua prima il verbo e la sua persona, poi il soggetto. Esempio: <b>Pastores oves in agris custodiunt.</b> custodiunt = 3ª plur. (custodio, 4ª); soggetto pastores (nom. pl.); oves (acc. pl.; ovis, ovis, 3ª); in agris = nei campi: I pastori custodiscono le pecore nei campi. <b>Mater filium vocat</b>, <b>Dux milites ducit</b> (duco, ducere: condurre).",
+      "spiegazioni_alternative": [
+        "Controlla sempre persona e numero: se non coincidono con il soggetto hai sbagliato il riconoscimento."
+      ],
+      "esempio_svolto": [
+        "<b>Milites urbem petunt</b> (peto, petere: cercare/dirigersi): i soldati si dirigono verso la città."
+      ],
+      "prova": {
+        "domanda": "\"Ducunt\" è…",
+        "opzioni": [
+          "3ª plurale",
+          "3ª singolare",
+          "2ª plurale",
+          "1ª plurale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "-unt."
+      },
+      "perche": "Le desinenze personali sono uguali per tutte le coniugazioni: ti serve imparare solo la vocale prima. Il resto è lessico e abitudine."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2ª singolare di \"rego\":",
+      "opzioni": [
+        "regis",
+        "reges",
+        "regas",
+        "regit"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "regis",
+      "spiegazione": "3ª coniugazione."
+    },
+    {
+      "domanda": "1ª plurale di \"audio\":",
+      "opzioni": [
+        "audimus",
+        "audemus",
+        "audamus",
+        "audiunt"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "audimus",
+      "spiegazione": "-imus."
+    },
+    {
+      "domanda": "\"Capiunt\" è…",
+      "opzioni": [
+        "3ª plurale di capio",
+        "3ª plurale di capo",
+        "2ª singolare",
+        "infinito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3ª plurale di capio",
+      "spiegazione": "capio, -ere."
+    },
+    {
+      "domanda": "L'infinito di \"audio\" è…",
+      "opzioni": [
+        "audire",
+        "audere",
+        "audare",
+        "audiere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "audire",
+      "spiegazione": "4ª coniugazione."
+    },
+    {
+      "domanda": "Traduci \"Rex milites ducit\".",
+      "opzioni": [
+        "Il re guida i soldati",
+        "I soldati guidano il re",
+        "I re guidano il soldato",
+        "Il soldato è re"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il re guida i soldati",
+      "spiegazione": "rex nom., milites acc."
+    }
+  ]
+}

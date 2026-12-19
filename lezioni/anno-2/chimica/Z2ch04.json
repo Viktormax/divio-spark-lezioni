@@ -1,0 +1,428 @@
+{
+  "id": "Z2ch04",
+  "titolo": "La tavola periodica: periodi, gruppi, famiglie",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nel 1869 Mendeleev scrive i nomi degli elementi su cartoncini e li dispone come un solitario. Lascia dei buchi e annuncia che ci saranno elementi ancora sconosciuti, con proprietà previste. Pochi anni dopo li trovano. Come ha fatto a indovinare?",
+    "goals": [
+      "Spiegare l'idea di Mendeleev e perché oggi si ordina per Z",
+      "Collegare periodo e gruppo alla configurazione elettronica",
+      "Riconoscere le famiglie principali di elementi",
+      "Distinguere metalli, non metalli e semimetalli e prevedere il comportamento di un elemento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Mendeleev ordinò gli elementi per massa atomica crescente e li mise in colonne con proprietà simili. Quando una proprietà non tornava lasciava un <b>posto vuoto</b>. Previde così «eka-alluminio», trovato nel 1875 e chiamato <b>gallio</b>. Seguirono lo scandio (1879) e il germanio (1886). Nel 1913 Moseley mostrò che l'ordine giusto è per <b>numero atomico Z</b>. Oggi la tavola è ordinata per Z crescente.",
+      "spiegazioni_alternative": [
+        "È come ordinare i compagni per data di nascita, non per peso: il peso può far saltare l'ordine, la data no."
+      ],
+      "esempio_svolto": [
+        "Perché oggi si ordina per Z e non per massa atomica?",
+        "Argon (39,9 u) e potassio (39,1 u): per massa verrebbe prima il potassio.",
+        "Per proprietà l'argon, gas nobile, va prima del potassio, un metallo.",
+        "Con Z: Ar = 18, K = 19. L'ordine per Z è giusto in tutti i casi."
+      ],
+      "prova": {
+        "domanda": "Che cosa fece Mendeleev con i posti vuoti nella sua tabella?",
+        "opzioni": [
+          "Li eliminò perché non tornavano",
+          "Li riempì con elementi già noti",
+          "Previde elementi ancora sconosciuti",
+          "Li lasciò vuoti senza un motivo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Dai vicini ricavò le proprietà degli elementi mancanti. Il gallio le confermò."
+      },
+      "perche": "Le proprietà dipendono dagli elettroni, e il loro numero è Z. La massa dipende anche dai neutroni, che non fanno la chimica."
+    },
+    {
+      "testo": "La tavola ha <b>7 periodi</b> (righe) e <b>18 gruppi</b> (colonne). Il <b>periodo</b> è il numero del livello più esterno occupato. Il <b>gruppo</b> dice quanti elettroni di valenza ci sono: nei gruppi 1 e 2 sono 1 e 2, nei gruppi 13-18 sono gruppo − 10 (gruppo 17 → 7). Esempio: lo zolfo, [Ne] 3s² 3p⁴, sta nel periodo 3 e nel gruppo 16 (6 elettroni di valenza).",
+      "esempio_svolto": [
+        "Dove si trova il cloro (Z = 17) nella tavola?",
+        "Configurazione: 1s² 2s² 2p⁶ 3s² 3p⁵.",
+        "Livello più esterno: 3, quindi <b>periodo 3</b>.",
+        "Elettroni di valenza: 2 + 5 = 7, quindi gruppo 7 + 10 = <b>17</b>."
+      ],
+      "prova": {
+        "domanda": "Un elemento ha configurazione [Ar] 4s². Periodo e gruppo?",
+        "opzioni": [
+          "Periodo 2, gruppo 4",
+          "Periodo 4, gruppo 2",
+          "Periodo 4, gruppo 12",
+          "Periodo 3, gruppo 2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Livello più esterno 4 → periodo 4. Due elettroni di valenza → gruppo 2. È il calcio."
+      },
+      "perche": "La tavola è la configurazione elettronica scritta in forma di mappa. Stessa colonna, stessi elettroni di valenza."
+    },
+    {
+      "testo": "Gli elementi dello stesso gruppo sono una <b>famiglia</b>. <b>Metalli alcalini</b> (gruppo 1, escluso H): Li, Na, K, molto reattivi, reagiscono con l'acqua. <b>Alcalino-terrosi</b> (gruppo 2): Mg, Ca, Ba. <b>Alogeni</b> (gruppo 17): F, Cl, Br, I, molto reattivi. <b>Gas nobili</b> (gruppo 18): He, Ne, Ar, quasi inerti. Gruppi 3-12: <b>metalli di transizione</b> (Fe, Cu, Zn, Ag, Au...).",
+      "esempio_svolto": [
+        "Il litio e il potassio reagiscono entrambi con l'acqua. Perché si comportano in modo simile?",
+        "Li: [He] 2s¹. K: [Ar] 4s¹.",
+        "Tutti e due hanno <b>1 elettrone di valenza</b>.",
+        "Stesso gruppo, stesso numero di elettroni esterni, comportamento simile."
+      ],
+      "prova": {
+        "domanda": "Quale elemento è un alogeno?",
+        "opzioni": [
+          "Argon",
+          "Calcio",
+          "Sodio",
+          "Bromo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il bromo è nel gruppo 17. Argon: gas nobile. Calcio: alcalino-terroso. Sodio: alcalino."
+      },
+      "perche": "Sono gli elettroni esterni a reagire. Chi ne ha lo stesso numero reagisce in modo simile, anche se i livelli sono diversi."
+    },
+    {
+      "testo": "Gli elementi si dividono in <b>metalli</b>, <b>non metalli</b> e <b>semimetalli</b>. Una linea a gradini separa a destra i non metalli (H, C, N, O, P, S, F, Cl, Br, I, gas nobili) dai metalli a sinistra, la grande maggioranza. I metalli sono lucenti, malleabili, buoni conduttori di calore ed elettricità. I non metalli sono spesso gas o solidi fragili, cattivi conduttori. I <b>semimetalli</b> (B, Si, Ge, As, Sb, Te) sono intermedi: il silicio è un semiconduttore.",
+      "esempio_svolto": [
+        "Classificare: ferro, zolfo, silicio.",
+        "Ferro: lucente, conduce, si lavora in lamine. È un <b>metallo</b>.",
+        "Zolfo: solido giallo e fragile, non conduce. È un <b>non metallo</b>.",
+        "Silicio: a gradino della tavola, semiconduttore. È un <b>semimetallo</b>."
+      ],
+      "prova": {
+        "domanda": "Un solido grigio, lucente, fragile, che conduce poco la corrente, è probabilmente…",
+        "opzioni": [
+          "Un metallo alcalino",
+          "Un alogeno",
+          "Un semimetallo",
+          "Un gas nobile"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Aspetto metallico ma fragile e conduzione scarsa: tipico di Si, Ge o Sb."
+      },
+      "perche": "La posizione nella tavola permette di prevedere se un elemento perde elettroni (metalli) o li prende (non metalli)."
+    },
+    {
+      "testo": "Come usare la tavola per prevedere. Dato il simbolo ricavi: Z (numero in alto), periodo (riga), gruppo (colonna), elettroni di valenza, metallo o no. Esempio: Mg, Z = 12, periodo 3, gruppo 2, 2 elettroni di valenza, metallo. Per un elemento sconosciuto, guarda i vicini: gli elementi sopra e sotto nella stessa colonna ti dicono come reagirà. Una nota: l'<b>idrogeno</b> è un caso a sé. Ha un elettrone ma non è un metallo alcalino.",
+      "esempio_svolto": [
+        "Prevedi che cosa farà il rubidio (Rb, gruppo 1, periodo 5) con l'acqua.",
+        "Stesso gruppo di Li, Na, K: 1 elettrone di valenza.",
+        "Il comportamento si intensifica scendendo nel gruppo.",
+        "Il rubidio reagirà in modo <b>ancora più violento</b> del potassio, formando Rb⁺ e idrogeno."
+      ],
+      "prova": {
+        "domanda": "Quale elemento ha proprietà più simili a quelle del cloro?",
+        "opzioni": [
+          "Bromo",
+          "Argon",
+          "Zolfo",
+          "Sodio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Stesso gruppo 17 (alogeni), 7 elettroni di valenza. Lo zolfo è nello stesso periodo ma con proprietà diverse."
+      },
+      "perche": "La tavola ordina i fatti: invece di imparare 118 elementi, impari i gruppi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L'elemento di Z = 11 si trova nel…",
+      "opzioni": [
+        "periodo 1, gruppo 3",
+        "periodo 3, gruppo 11",
+        "periodo 2, gruppo 1",
+        "periodo 3, gruppo 1"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "periodo 3, gruppo 1",
+      "spiegazione": "Na: 1s² 2s² 2p⁶ 3s¹. Livello 3, un elettrone di valenza."
+    },
+    {
+      "domanda": "Quanti elettroni di valenza hanno gli elementi del gruppo 16?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "Gruppo − 10.",
+      "spiegazione": "16 − 10 = 6. Esempio: O e S."
+    },
+    {
+      "domanda": "Quale famiglia comprende He, Ne e Ar?",
+      "opzioni": [
+        "Alogeni",
+        "Gas nobili",
+        "Alcalini",
+        "Metalli di transizione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Gas nobili",
+      "spiegazione": "Gruppo 18, livello esterno pieno e reattività quasi nulla."
+    },
+    {
+      "domanda": "Perché il potassio viene dopo l'argon nella tavola anche se ha massa atomica minore?",
+      "opzioni": [
+        "Perché il potassio è un metallo",
+        "Perché l'ordine è per numero atomico",
+        "Perché il potassio ha più neutroni",
+        "Perché il potassio è più grande"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché l'ordine è per numero atomico",
+      "spiegazione": "Ar ha Z = 18 e K ha Z = 19."
+    },
+    {
+      "domanda": "In quale periodo si trova un atomo con configurazione 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "Guarda il livello più alto.",
+      "spiegazione": "Il livello più esterno è il 4. È il potassio, periodo 4."
+    },
+    {
+      "domanda": "Il silicio è un semimetallo. Che cosa significa?",
+      "opzioni": [
+        "È un metallo che si è fuso a metà",
+        "È un gas nobile allo stato solido",
+        "Ha metà degli elettroni di un metallo",
+        "Ha proprietà intermedie tra i due gruppi"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Ha proprietà intermedie tra i due gruppi",
+      "spiegazione": "Aspetto metallico ma fragile, e conduce solo in parte: è un semiconduttore."
+    },
+    {
+      "domanda": "Quali elementi sono i più simili tra loro?",
+      "opzioni": [
+        "Cl, Br, I",
+        "C, N, O",
+        "Na, Mg, Al",
+        "Ne, Na, Mg"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cl, Br, I",
+      "spiegazione": "Stesso gruppo 17. Gli altri insiemi sono nello stesso periodo, con proprietà diverse."
+    },
+    {
+      "domanda": "Il calcio ha Z = 20. Quanti elettroni di valenza ha?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Gruppo 2.",
+      "spiegazione": "[Ar] 4s²: due elettroni di valenza."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-04-b",
+      "type": "completa",
+      "lez": "Z2ch04",
+      "liv": "base",
+      "titolo": "Periodo e gruppo",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Cl (Z = 17): periodo {{n:3}}, gruppo {{n:17}}, elettroni di valenza {{n:7}}.",
+        "Ca (Z = 20): periodo {{n:4}}, gruppo {{n:2}}.",
+        "Il potassio è un metallo {{s:*alcalino|alogeno|nobile}}.",
+        "Il bromo è un {{s:alcalino|*alogeno|gas nobile}}."
+      ]
+    },
+    {
+      "id": "esz2ch-04-m",
+      "type": "problema",
+      "lez": "Z2ch04",
+      "liv": "medio",
+      "titolo": "Un elemento dalla configurazione",
+      "min": 6,
+      "q": "Un elemento ha configurazione [Ne] 3s² 3p².",
+      "dati": [
+        "[Ne] 3s² 3p²"
+      ],
+      "parti": [
+        {
+          "q": "Qual è il suo numero atomico?",
+          "sol": {
+            "v": 14
+          },
+          "hint": [
+            "[Ne] sono 10 elettroni."
+          ],
+          "errs": [
+            {
+              "v": 4,
+              "msg": "Mancano i 10 elettroni di [Ne]: 10 + 2 + 2 = 14."
+            }
+          ]
+        },
+        {
+          "q": "In quale periodo si trova?",
+          "sol": {
+            "v": 3
+          },
+          "hint": [
+            "Livello più esterno."
+          ]
+        },
+        {
+          "q": "In quale gruppo si trova?",
+          "sol": {
+            "v": 14
+          },
+          "hint": [
+            "4 elettroni di valenza: 10 + 4."
+          ],
+          "errs": [
+            {
+              "v": 4,
+              "msg": "Per i gruppi 13-18 il gruppo è 10 più gli elettroni di valenza."
+            }
+          ]
+        },
+        {
+          "q": "Che tipo di elemento è?",
+          "kind": "scelta",
+          "o": [
+            "Un metallo alcalino",
+            "Un alogeno",
+            "Un semimetallo",
+            "Un gas nobile"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-04-o",
+      "type": "ordina",
+      "lez": "Z2ch04",
+      "liv": "base",
+      "titolo": "Dalla Z al gruppo",
+      "q": "Ordina i passaggi per trovare periodo e gruppo.",
+      "items": [
+        "Scrivi la configurazione elettronica con Z elettroni",
+        "Il livello più esterno dà il periodo",
+        "Conta gli elettroni di quel livello: sono gli elettroni di valenza",
+        "Per i gruppi 13-18 somma 10 agli elettroni di valenza e ottieni il gruppo"
+      ],
+      "nota": "Per i gruppi 1 e 2 il gruppo coincide con gli elettroni di valenza.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-04-v",
+      "type": "problema",
+      "lez": "Z2ch04",
+      "liv": "verifica",
+      "titolo": "Prevedere dalla tavola",
+      "min": 7,
+      "q": "Il francio (Fr) è l'ultimo elemento del gruppo 1, periodo 7. Nessuno lo ha studiato a fondo, ma la tavola permette di prevedere.",
+      "dati": [
+        "Gruppo 1, periodo 7"
+      ],
+      "parti": [
+        {
+          "q": "Quanti elettroni di valenza ha?",
+          "sol": {
+            "v": 1
+          },
+          "hint": [
+            "Gruppo 1."
+          ]
+        },
+        {
+          "q": "Che famiglia è?",
+          "kind": "testo",
+          "sol": [
+            "metalli alcalini",
+            "alcalini",
+            "alcalino",
+            "metallo alcalino"
+          ],
+          "hint": [
+            "Come Li, Na, K."
+          ]
+        },
+        {
+          "q": "Rispetto al cesio, reagirà con l'acqua…",
+          "kind": "scelta",
+          "o": [
+            "più violentemente",
+            "meno violentemente",
+            "come il litio",
+            "per niente"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Che ione forma?",
+          "kind": "testo",
+          "sol": [
+            "Fr⁺",
+            "Fr+",
+            "Fr^+"
+          ],
+          "hint": [
+            "Perde un elettrone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-04-ap",
+      "type": "aperta",
+      "lez": "Z2ch04",
+      "liv": "medio",
+      "titolo": "I posti vuoti di Mendeleev",
+      "q": "Spiega perché Mendeleev lasciò dei posti vuoti nella tavola e come questa scelta confermò il suo metodo.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Con quale criterio ordinava gli elementi?",
+        "Che cosa fece per gli elementi mancanti?"
+      ],
+      "modello": "Mendeleev ordinò gli elementi in base alla massa atomica e li dispose in colonne con proprietà simili. Quando le proprietà non tornavano lasciava un posto vuoto, convinto che ci fosse un elemento ancora sconosciuto. Dai vicini previde le proprietà degli elementi mancanti. Il gallio e il germanio, scoperti dopo, avevano le proprietà previste: questo confermò il metodo.",
+      "concetti": [
+        {
+          "k": "mas",
+          "nome": "Ordinati per massa atomica",
+          "sin": [
+            "massa atomica",
+            "massa",
+            "peso atomico"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "col",
+          "nome": "Proprietà simili in colonna",
+          "sin": [
+            "proprietà simili",
+            "simili",
+            "colonne",
+            "colonna"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "vuo",
+          "nome": "Posti vuoti per elementi sconosciuti",
+          "sin": [
+            "posto vuoto",
+            "posti vuoti",
+            "vuot",
+            "sconosciut",
+            "mancant"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pre",
+          "nome": "Previde le proprietà (gallio, germanio)",
+          "sin": [
+            "previde",
+            "prevision",
+            "prevedere",
+            "gallio",
+            "germanio"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "Z2la01",
+  "titolo": "I perfetti più frequenti: leggere l'enunciato",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Dedit», «fecit», «vidit»: sembrano presenti, ma raccontano il passato. Con i verbi più usati il perfetto non si indovina dal presente. Si trova in un posto solo: la terza voce dell'enunciato.",
+    "goals": [
+      "Riconoscere i sei modi di formare il perfetto",
+      "Conoscere i perfetti dei verbi più frequenti",
+      "Distinguere forme uguali al presente e al perfetto (venit, fugit)",
+      "Tradurre frasi con perfetti irregolari"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel primo anno hai visto il perfetto in <b>-avi</b> e in <b>-ui</b>. Ma i verbi latini formano il perfetto in <b>sei modi</b>. 1) <b>-v-</b>: amo, amavi; audio, audivi. 2) <b>-u-</b>: moneo, monui. 3) <b>-s-</b> (sigmatico): scribo, scripsi. 4) <b>raddoppiamento</b> della sillaba iniziale: do, dedi. 5) <b>allungamento</b> della vocale del tema: venio, veni (la e diventa lunga). 6) perfetto <b>uguale al tema</b> del presente: defendo, defendi. Il tipo non si può prevedere: si impara dall'enunciato.",
+      "spiegazioni_alternative": [
+        "Perfetto = terza voce dell'enunciato. Il tipo (-v-, -u-, -s-, raddoppiamento, allungamento, uguale) si legge lì.",
+        "Perfetti in -v- e in -u- sono i più regolari; gli altri vanno memorizzati."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il tipo di perfetto di dedi",
+        "Enunciato: do, das, dedi, datum, dare.",
+        "La terza voce dedi ripete la d iniziale: d-e-d.",
+        "Tipo: <b>raddoppiamento</b>."
+      ],
+      "prova": {
+        "domanda": "Quale tipo di perfetto è «scripsi» (da scribo)?",
+        "opzioni": [
+          "Sigmatico: il tema scrib- + s dà scrips-",
+          "Con allungamento: cambia solo la vocale",
+          "In -u-: il tema prende una u",
+          "Con raddoppiamento: la prima sillaba è ripetuta"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "scripsi ha la -s- tra tema e desinenza: è un perfetto sigmatico (b + s = ps)."
+      },
+      "perche": "Il sistema del perfetto è nato in momenti diversi della storia del latino. Per questo i tipi sono molti. Una buona abitudine: quando impari un verbo nuovo, impara le prime tre voci insieme (do, das, dedi).",
+      "interattivo": true
+    },
+    {
+      "testo": "Alcuni verbi ricorrono in quasi ogni frase. Meglio saperne il perfetto a memoria. <b>sum</b>: fui. <b>possum</b>: potui. <b>eo</b> (andare): ii. <b>fero</b> (portare): <b>tuli</b>. <b>facio</b>: feci. <b>capio</b>: cepi. <b>do</b>: dedi. <b>video</b>: vidi. <b>dico</b>: dixi. <b>duco</b>: duxi. <b>mitto</b>: misi. <b>pono</b>: posui. Il verbo <b>fero</b> è il più strano: il perfetto <b>tuli</b> non somiglia affatto al presente. Un trucco: impara una frase per ogni verbo, per esempio «Caesar milites duxit» (duco, duxi).",
+      "spiegazioni_alternative": [
+        "fero → tuli, capio → cepi, facio → feci, do → dedi, video → vidi, mitto → misi.",
+        "Il perfetto di sum è fui; non confonderlo con il futuro ero."
+      ],
+      "esempio_svolto": [
+        "Tradurre «tulit» e «cepit»",
+        "<b>tulit</b>: perfetto di fero, 3ª singolare: «portò».",
+        "<b>cepit</b>: perfetto di capio, 3ª singolare: «prese».",
+        "Con soggetto singolare: «portò», «prese»."
+      ],
+      "prova": {
+        "domanda": "«Servi aquam tulerunt» significa:",
+        "opzioni": [
+          "I servi portarono l'acqua",
+          "I servi porteranno l'acqua",
+          "I servi portano l'acqua",
+          "I servi hanno bevuto l'acqua"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "tulerunt è il perfetto di fero, 3ª plurale (tuli + -erunt): «portarono»."
+      },
+      "perche": "Sono verbi in cui il presente e il perfetto hanno temi diversi (suppletivismo, come «vado» e «andai» in italiano; anche in italiano «sono» e «fui» non si somigliano).",
+      "interattivo": true
+    },
+    {
+      "testo": "Alcune forme sono <b>uguali</b> al presente e al perfetto. È il caso di <b>venit</b> (venio: viene; veni: venne), <b>fugit</b> (fugio: fugge; fugi: fuggì), <b>legit</b>, <b>vertit</b>, <b>vincit</b>. Come si decide? Con il <b>contesto</b>: guarda gli altri verbi della frase. Se gli altri sono al perfetto, anche questo lo è. «Hannibal Alpes superavit et in Italiam <b>venit</b>»: superavit è perfetto, quindi anche venit: «Annibale superò le Alpi e venne in Italia». Se la frase è da sola, tutte e due le letture sono possibili: «Puer fugit» = «il ragazzo fugge» o «il ragazzo fuggì».",
+      "spiegazioni_alternative": [
+        "venit, fugit, legit, vincit: stesse lettere, due tempi possibili.",
+        "Regola pratica: allinea il tempo al verbo vicino."
+      ],
+      "esempio_svolto": [
+        "Decidere se «vicit» è presente o perfetto",
+        "Frase: «Caesar Gallos vicit et Romam rediit».",
+        "rediit è un perfetto (redeo, redii, redit).",
+        "Quindi vicit è perfetto: «Cesare vinse i Galli e tornò a Roma»."
+      ],
+      "prova": {
+        "domanda": "«Pueri ad urbem venerunt et patrem viderunt». Che tempo sono i due verbi?",
+        "opzioni": [
+          "Perfetto, 3ª plurale: «vennero» e «videro»",
+          "Presente: «vengono» e «vedono»",
+          "Futuro: «verranno» e «vedranno»",
+          "Imperfetto: «venivano» e «vedevano»"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il tema ven- più -erunt e vid- più -erunt: desinenza del perfetto (-erunt)."
+      },
+      "perche": "Nelle versioni il contesto ti salva quasi sempre: i testi di narrazione usano il perfetto per i fatti e l'imperfetto per lo sfondo. Se una frase è isolata, scegli il presente e segnala il dubbio."
+    },
+    {
+      "testo": "Mettiamo insieme i pezzi con una frase: «<b>Caesar milites in Galliam duxit</b>». Metodo: 1) il verbo; 2) il soggetto; 3) l'oggetto; 4) il complemento. Il verbo <b>duxit</b> viene da duco, duxi: perfetto sigmatico (duc- + s = dux-). Il soggetto <b>Caesar</b> è al nominativo. L'oggetto <b>milites</b> è un accusativo plurale (3ª declinazione). <b>In Galliam</b> è moto a luogo (in + accusativo). Traduzione: «Cesare condusse i soldati in Gallia». Usa il cursore per fare il percorso passo per passo.",
+      "spiegazioni_alternative": [
+        "Enunciato → tema del perfetto → desinenza → persona.",
+        "Soggetto in -a nominativo, oggetto in -em accusativo (3ª decl.)."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Puella patrem vidit»",
+        "Verbo: vidit, perfetto di video, 3ª singolare.",
+        "Soggetto: puella (nominativo). Oggetto: patrem (accusativo).",
+        "Traduzione: «La ragazza vide il padre»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Marcus librum mihi dedit»?",
+        "opzioni": [
+          "Io diedi il libro a Marco",
+          "Marco dà il libro a me",
+          "Marco mi darà il libro",
+          "Marco mi diede il libro"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "dedit è perfetto di do (dedi). «mihi» è dativo: «a me». Quindi: Marco mi diede il libro."
+      },
+      "perche": "Quando traduci, il tempo italiano deve rispettare la funzione del perfetto: racconto di un fatto concluso (passato remoto) o fatto con effetti sul presente (passato prossimo). Qui è un racconto storico: remoto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale tipo di perfetto è «dedi» (da do)?",
+      "opzioni": [
+        "Sigmatico: con -s- dopo il tema",
+        "Con raddoppiamento: d-e-d",
+        "Con allungamento della vocale",
+        "In -v-: da da- più -vi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Con raddoppiamento: d-e-d",
+      "spiegazione": "dedi ripete la consonante iniziale: è un perfetto con raddoppiamento."
+    },
+    {
+      "domanda": "Quale perfetto corrisponde a «fero»?",
+      "opzioni": [
+        "tuli",
+        "ferui",
+        "feri",
+        "fersi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tuli",
+      "spiegazione": "fero, fers, tuli, latum, ferre: il perfetto non somiglia al presente."
+    },
+    {
+      "domanda": "«Puer fugit» da solo può essere tradotto in due modi. Quali?",
+      "opzioni": [
+        "«Il ragazzo fugge» e «il ragazzo fuggì»",
+        "«Il ragazzo fuggì» e «fuggiva»",
+        "«Il ragazzo fuggiva» e «fuggirà»",
+        "«Il ragazzo fugge» e «fuggirà»"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "«Il ragazzo fugge» e «il ragazzo fuggì»",
+      "spiegazione": "fugit è 3ª singolare sia del presente (fugio) sia del perfetto (fugi). Da solo è ambiguo: decide il contesto."
+    },
+    {
+      "domanda": "«Milites urbem ceperunt et hostes fugerunt». Traduzione corretta:",
+      "opzioni": [
+        "I soldati prendono la città e i nemici fuggono",
+        "I soldati presero la città e i nemici fuggirono",
+        "I soldati presero la città e i nemici fuggivano",
+        "I soldati prenderanno la città e i nemici fuggiranno"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "I soldati presero la città e i nemici fuggirono",
+      "spiegazione": "ceperunt (capio, cepi) e fugerunt (fugio, fugi) sono perfetti di 3ª plurale: passato remoto."
+    },
+    {
+      "domanda": "Quale forma NON è un perfetto?",
+      "opzioni": [
+        "dixistis",
+        "dicimus",
+        "dixerunt",
+        "dixit"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "dicimus",
+      "spiegazione": "dicimus è presente (1ª plurale di dico). Le altre sono forme del perfetto (dixi) con desinenze -istis, -erunt, -it."
+    },
+    {
+      "domanda": "Quanti di questi perfetti hanno il raddoppiamento: dedi, steti, scripsi, cucurri, feci, momordi?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Conta i perfetti che ripetono la sillaba iniziale.",
+      "spiegazione": "Raddoppiamento: dedi, steti, cucurri, momordi (4). scripsi è sigmatico, feci ha allungamento."
+    },
+    {
+      "domanda": "«Dux nuntium ad regem misit» contiene il perfetto di mitto. Qual è?",
+      "opzioni": [
+        "mittet: egli manderà",
+        "mittit: egli manda",
+        "misit: egli mandò",
+        "mittebat: egli mandava"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "misit: egli mandò",
+      "spiegazione": "misit è il perfetto sigmatico di mitto (mitt- + s = mis-), 3ª singolare."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-01-a",
+      "type": "completa",
+      "lez": "Z2la01",
+      "liv": "base",
+      "titolo": "Perfetti irregolari",
+      "q": "Completa con la forma del perfetto richiesta.",
+      "righe": [
+        "<b>do, das, dedi</b>: 3ª singolare del perfetto: {{t:dedit}}",
+        "<b>fero, fers, tuli</b>: 1ª singolare del perfetto: {{t:tuli}}",
+        "<b>dico, dicis, dixi</b>: 3ª plurale del perfetto: {{t:dixerunt}}",
+        "<b>scribo, scribis, scripsi</b>: 2ª singolare del perfetto: {{t:scripsisti}}",
+        "Il perfetto «scripsi» è di tipo {{s:in -v-|*sigmatico|con raddoppiamento}}."
+      ],
+      "hint": [
+        "Togli la desinenza -i della terza voce e aggiungi quella della persona richiesta."
+      ]
+    },
+    {
+      "id": "esz2la-01-b",
+      "type": "completa",
+      "lez": "Z2la01",
+      "liv": "medio",
+      "titolo": "Traduci con il perfetto",
+      "q": "Analizza e traduci. Le varianti accettate usano articoli diversi o passato prossimo o remoto.",
+      "righe": [
+        "<b>Caesar milites in Galliam duxit.</b> Il verbo «duxit» viene da {{t:duco}}.",
+        "Traduci: {{r:Cesare condusse i soldati in Gallia|Cesare ha condotto i soldati in Gallia|Cesare condusse i soldati nella Gallia}}",
+        "<b>Puella patrem vidit.</b>",
+        "Traduci: {{r:La ragazza vide il padre|La ragazza ha visto il padre|La fanciulla vide il padre}}",
+        "<b>Servi aquam tulerunt.</b>",
+        "Traduci: {{r:I servi portarono l'acqua|I servi hanno portato l'acqua|Gli schiavi portarono l'acqua|Gli schiavi hanno portato l'acqua}}"
+      ],
+      "hint": [
+        "Cerca il verbo, poi soggetto e oggetto."
+      ]
+    },
+    {
+      "id": "esz2la-01-c",
+      "type": "completa",
+      "lez": "Z2la01",
+      "liv": "verifica",
+      "titolo": "Presente o perfetto?",
+      "q": "Decidi il tempo di «venit» e «fugit» in ogni frase.",
+      "righe": [
+        "<b>Hannibal Alpes superavit et in Italiam venit.</b> «venit» è {{s:presente|*perfetto|futuro}}.",
+        "<b>Pueri in horto ludunt et pater venit.</b> «venit» è {{s:*presente|perfetto|futuro}}.",
+        "<b>Hostes viderunt et fugerunt; Caesar fugit.</b> Il tempo di «fugit» è {{s:presente|*perfetto|imperfetto}}.",
+        "Traduci la prima frase della riga 1: {{r:Annibale superò le Alpi e venne in Italia|Annibale ha superato le Alpi ed è venuto in Italia|Annibale superò le Alpi e giunse in Italia}}"
+      ]
+    }
+  ]
+}

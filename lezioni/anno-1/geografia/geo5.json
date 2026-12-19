@@ -1,0 +1,108 @@
+{
+  "id": "geo5",
+  "titolo": "Popolazione: numeri e movimenti",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Siamo oltre 8 miliardi. Perché in alcuni Paesi la popolazione cresce e in altri cala? E perché si migra?",
+    "goals": [
+      "Leggere indicatori demografici",
+      "Capire la transizione demografica",
+      "Distinguere tipi di migrazioni",
+      "Interpretare una piramide delle età"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Demografia</b> studia la popolazione. <b>Densità</b> = abitanti / km². <b>Natalità</b> = nati ogni 1000 abitanti; <b>mortalità</b> = morti ogni 1000. <b>Saldo naturale</b> = natalità - mortalità. <b>Saldo migratorio</b> = immigrati - emigrati. <b>Tasso di fertilità</b>: figli per donna; per mantenere stabile la popolazione servono circa 2,1. L'Italia è sotto 1,3. <b>Speranza di vita</b>: in Italia circa 83 anni. La <b>transizione demografica</b> (schema in quattro fasi; alcuni libri ne contano tre o cinque): 1) alta natalità e mortalità, crescita lenta; 2) cala la mortalità (igiene, medicina), crescita rapida; 3) cala anche la natalità, la crescita rallenta; 4) bassa natalità e mortalità, popolazione stabile o in calo e che invecchia. Oggi l'Africa subsahariana è nella fase 2, l'Europa nella 4.",
+      "spiegazioni_alternative": [
+        "Saldo naturale = nati - morti. Saldo migratorio = arrivi - partenze.",
+        "Fertilità di sostituzione: circa 2,1 figli per donna."
+      ],
+      "esempio_svolto": [
+        "Calcolo",
+        "Natalità 8‰, mortalità 11‰: saldo naturale -3‰ (popolazione in calo, senza migrazioni)."
+      ],
+      "prova": {
+        "domanda": "Il saldo naturale è…",
+        "opzioni": [
+          "natalità meno mortalità",
+          "immigrati meno emigrati",
+          "nati più morti",
+          "densità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Esclude le migrazioni."
+      },
+      "perche": "Una popolazione che invecchia pone problemi concreti: pensioni, sanità, lavoro. Una che cresce molto: scuola, lavoro, risorse."
+    },
+    {
+      "testo": "<b>Migrazioni.</b> <b>Cause</b>: fattori di <i>spinta</i> (guerre, povertà, disastri) e di <i>attrazione</i> (lavoro, sicurezza, studio). <b>Tipi</b>: economiche, politiche (rifugiati, che fuggono da persecuzioni; sono tutelati dalla Convenzione di Ginevra del 1951), ambientali, interne (dal Sud al Nord Italia nel secondo dopoguerra) e internazionali. Una <b>piramide delle età</b> mostra la popolazione per fasce di età e sesso: base larga = molti giovani (Niger); forma a botte o a trottola = popolazione che invecchia (Italia, Giappone). Le migrazioni possono compensare in parte il calo demografico ma non eliminarlo da sole.",
+      "spiegazioni_alternative": [
+        "Spinta = fuori. Attrazione = dentro.",
+        "Piramide a base larga = Paese giovane."
+      ],
+      "esempio_svolto": [
+        "Leggi",
+        "Piramide con la base stretta e il centro largo: poche nascite oggi, molti adulti, molti anziani: Paese che invecchia."
+      ],
+      "prova": {
+        "domanda": "Un rifugiato è…",
+        "opzioni": [
+          "chi fugge da persecuzioni o guerra",
+          "chi cerca un lavoro",
+          "un turista",
+          "uno studente"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Definizione della Convenzione di Ginevra."
+      },
+      "perche": "Per discutere di migrazioni serve partire dai dati: quanti, da dove, per quali motivi, con quali effetti su lavoro e demografia."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Densità si misura in…",
+      "opzioni": [
+        "abitanti per km²",
+        "nati per 1000",
+        "anni",
+        "persone per famiglia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "abitanti per km²",
+      "spiegazione": "Popolazione/superficie."
+    },
+    {
+      "domanda": "Per mantenere stabile la popolazione servono circa quanti figli per donna?",
+      "risposta_numerica": 2.1,
+      "tolleranza": 0.1,
+      "suggerimento": "Poco più di due.",
+      "spiegazione": "2,1."
+    },
+    {
+      "domanda": "Fase 4 (nello schema a quattro fasi) della transizione demografica:",
+      "opzioni": [
+        "bassa natalità e bassa mortalità",
+        "alta natalità, alta mortalità",
+        "alta natalità, bassa mortalità",
+        "mortalità in aumento"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "bassa natalità e bassa mortalità",
+      "spiegazione": "Popolazione stabile e anziana."
+    },
+    {
+      "domanda": "Fattore di attrazione per un migrante:",
+      "opzioni": [
+        "offerta di lavoro",
+        "guerra",
+        "siccità",
+        "persecuzione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "offerta di lavoro",
+      "spiegazione": "Gli altri sono di spinta."
+    }
+  ]
+}

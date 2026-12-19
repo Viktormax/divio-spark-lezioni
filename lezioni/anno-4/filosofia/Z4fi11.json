@@ -1,0 +1,347 @@
+{
+  "id": "Z4fi11",
+  "titolo": "Pascal: geometria, finezza e scommessa",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Pascal usa la matematica dei giochi d'azzardo, che aveva appena contribuito a inventare, per ragionare su una scelta di vita: credere o no in Dio. È un argomento sorprendente, e discusso ancora oggi.",
+    "goals": [
+      "Distinguere spirito di geometria e spirito di finezza",
+      "Spiegare «canna pensante» e miseria e grandezza dell'uomo",
+      "Ricostruire la scommessa come argomento di decisione",
+      "Spiegare «il cuore ha le sue ragioni»",
+      "Collegare a calcolo delle probabilità (1654)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Blaise Pascal</b> (1623-1662) è un genio precoce: a 16 anni scrive un trattato sulle coniche, a 19 costruisce una macchina calcolatrice, la «Pascalina». Nel 1654 scambia lettere con Pierre de Fermat su un problema di giochi: come dividere la posta di una partita interrotta? Da quel carteggio nasce il calcolo delle probabilità.",
+      "esempio_svolto": [
+        "La partita interrotta",
+        "Due giocatori puntano 64 monete: vince chi arriva per primo a 3 punti. Il gioco si ferma con A a 2 punti e B a 1.",
+        "A deve vincere 1 punto, B ne deve vincere 2 di fila.",
+        "Probabilità di B: 1/2 · 1/2 = 1/4. Probabilità di A: 3/4.",
+        "Divisione giusta: A prende 48 monete, B 16."
+      ],
+      "prova": {
+        "domanda": "Come si dividono le 64 monete?",
+        "opzioni": [
+          "32 a testa, dividendo la posta a metà",
+          "64 a chi è in vantaggio, senza dividere",
+          "40 a uno e 24 all'altro",
+          "48 a chi è in vantaggio e 16 all'altro"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "A vince con probabilità 3/4: 3/4 di 64 = 48."
+      },
+      "perche": "La divisione si fa in proporzione alle probabilità di vincere, non ai punti già fatti.",
+      "interattivo": true
+    },
+    {
+      "testo": "Pascal distingue due modi di pensare. <b>Spirito di geometria</b>: parte da pochi principi chiari e deduce con rigore. <b>Spirito di finezza</b>: coglie al volo molti elementi piccoli e intrecciati, senza poterli elencare (capire una persona, un'atmosfera). Servono entrambi: chi ha solo il primo diventa rigido, chi ha solo il secondo impreciso.",
+      "esempio_svolto": [
+        "Due situazioni",
+        "Verificare che 17 × 3 = 51: geometria.",
+        "Capire dal tono di un amico che qualcosa non va: finezza.",
+        "Decidere se fidarsi di qualcuno: serve finezza, e poi si controllano i fatti."
+      ],
+      "prova": {
+        "domanda": "Capire a colpo d'occhio che un amico è triste, senza poter spiegare gli indizi, è...",
+        "opzioni": [
+          "spirito di geometria",
+          "spirito di finezza",
+          "dubbio iperbolico",
+          "induzione baconiana"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Molti indizi colti insieme: finezza."
+      },
+      "perche": "Il numero dei frammenti dei Pensieri varia con le edizioni: qui si cita la numerazione Brunschvicg."
+    },
+    {
+      "testo": "Leggi la parafrasi del passo sulla «canna pensante».",
+      "perche": "È la «miseria e grandezza» dell'uomo: piccolo nello spazio, grande nel pensiero.",
+      "interattivo": true
+    },
+    {
+      "testo": "Dio esiste o no? Per Pascal la ragione non può decidere, ma bisogna scegliere: «siamo già imbarcati». Allora ragiona come in un gioco. Se scommetto che Dio esiste e vinco, guadagno una vita eterna e infinitamente felice; se perdo, perdo poco. Se scommetto che non esiste, guadagno poco anche vincendo e rischio tutto. Conviene scommettere che esiste.",
+      "esempio_svolto": [
+        "Il valore atteso",
+        "Valore atteso = probabilità × guadagno, sommati sui casi.",
+        "Moneta: 10 € con testa, −4 € con croce: 0,5·10 + 0,5·(−4) = 3 €.",
+        "Pascal: anche con una probabilità piccola, un guadagno infinito rende infinito il valore atteso."
+      ],
+      "prova": {
+        "domanda": "Qual è il valore atteso di una moneta che dà 10 € con testa e fa perdere 4 € con croce?",
+        "opzioni": [
+          "3 €",
+          "6 €",
+          "7 €",
+          "10 €"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,5·10 − 0,5·4 = 3."
+      },
+      "perche": "Pascal non dimostra che Dio esista: dice che, non potendo decidere con la ragione, conviene puntare su quella possibilità."
+    },
+    {
+      "testo": "La scommessa ha critici. <b>1.</b> Chi sceglie per convenienza crede davvero? Pascal risponde: comincia con le pratiche, la fede può seguire. <b>2.</b> Quale Dio? Le religioni sono molte, e ciascuna promette premi diversi. <b>3.</b> Con un guadagno infinito le probabilità diventano irrilevanti. Pascal aggiunge che la fede è questione di «cuore»: «il cuore ha le sue ragioni che la ragione non conosce».",
+      "prova": {
+        "domanda": "Quale obiezione alla scommessa è corretta?",
+        "opzioni": [
+          "Pascal non conosceva la matematica del suo tempo",
+          "La scommessa prova che Dio esiste davvero",
+          "Esistono molte religioni, non una sola fra cui scegliere",
+          "Le probabilità non esistono in nessun caso"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È l'obiezione dei «molti dèi»."
+      },
+      "perche": "Per Pascal «cuore» non è sentimento: è l'intuizione immediata dei primi principi e di Dio. La ragione ha limiti e deve riconoscerli."
+    },
+    {
+      "testo": "Mappa concettuale della lezione: i concetti chiave e le relazioni che li collegano. Prova a costruirla con le tue parole.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "In una partita a 3 punti con posta 80, A ha 2 punti e B ne ha 1. Quanto spetta ad A?",
+      "risposta_numerica": 60,
+      "tolleranza": 0.01,
+      "suggerimento": "P(A) = 3/4.",
+      "spiegazione": "3/4 di 80 = 60."
+    },
+    {
+      "domanda": "Una moneta dà 6 € con testa e fa perdere 2 € con croce. Valore atteso in euro?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "0,5·6 − 0,5·2.",
+      "spiegazione": "3 − 1 = 2 €."
+    },
+    {
+      "domanda": "Chi direbbe: «Cogliere le sfumature di una situazione non si riduce a un procedimento»?",
+      "opzioni": [
+        "Un seguace del solo spirito di geometria",
+        "Newton",
+        "Pascal, parlando di spirito di finezza",
+        "Bacone"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Pascal, parlando di spirito di finezza",
+      "spiegazione": "È lo spirito di finezza."
+    },
+    {
+      "domanda": "Quale affermazione su Pascal è sbagliata?",
+      "opzioni": [
+        "Pensava che la ragione bastasse a dimostrare l'esistenza di Dio",
+        "Contribuì alla nascita del calcolo delle probabilità",
+        "Distinse geometria e finezza",
+        "Scrisse i Pensieri"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Pensava che la ragione bastasse a dimostrare l'esistenza di Dio",
+      "spiegazione": "Per lui la ragione non può decidere."
+    },
+    {
+      "domanda": "Che cosa significa «canna pensante»?",
+      "opzioni": [
+        "Un essere forte e potente come la natura",
+        "Un filosofo inventore di strumenti",
+        "Un essere privo della capacità di pensare",
+        "Un essere fragile ma grande per il pensiero"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Un essere fragile ma grande per il pensiero",
+      "spiegazione": "Miseria e grandezza insieme."
+    },
+    {
+      "domanda": "Che cosa intende Pascal per «cuore»?",
+      "opzioni": [
+        "Il sentimento romantico verso un'altra persona",
+        "L'intuizione immediata dei primi principi",
+        "L'organo del corpo che pompa il sangue",
+        "Il desiderio di successo e di gloria"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "L'intuizione immediata dei primi principi",
+      "spiegazione": "È una forma di conoscenza immediata."
+    },
+    {
+      "domanda": "Qual è la differenza fra Cartesio e Pascal?",
+      "opzioni": [
+        "Pascal rifiuta la matematica e fonda tutto sulla fede cieca",
+        "Cartesio fonda tutto sulla ragione geometrica, Pascal ne mostra i limiti",
+        "Cartesio rifiuta la ragione e si affida soltanto al cuore",
+        "Non c'è nessuna differenza fra i due"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Cartesio fonda tutto sulla ragione geometrica, Pascal ne mostra i limiti",
+      "spiegazione": "Pascal insiste sui limiti della ragione."
+    },
+    {
+      "domanda": "Quale è un'obiezione corretta alla scommessa?",
+      "opzioni": [
+        "Le monete non esistevano ai tempi di Pascal",
+        "La probabilità è sempre zero per Dio",
+        "Pascal usa solo la poesia e mai l'argomento",
+        "Non è chiaro su quale delle molte religioni scommettere"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Non è chiaro su quale delle molte religioni scommettere",
+      "spiegazione": "Il problema dei «molti dèi»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi11-a",
+      "type": "completa",
+      "lez": "Z4fi11",
+      "mod": "fi4car",
+      "liv": "base",
+      "titolo": "Pascal e la partita interrotta",
+      "q": "Completa. Posta di 64 monete, vince chi arriva a 3 punti. A ha 2 punti, B ne ha 1.",
+      "righe": [
+        "La probabilità che vinca A è {{s:1/2|*3/4|1/4}}.",
+        "A prende {{n:48}} monete e B ne prende {{n:16}}.",
+        "Pascal costruì a 19 anni una macchina calcolatrice detta {{t:Pascalina|pascaline}}.",
+        "Nel «Pensieri» l’uomo è una {{t:canna pensante|canna}}."
+      ],
+      "nota": "3/4 · 64 = 48."
+    },
+    {
+      "id": "esfi4-z4fi11-ap",
+      "type": "aperta",
+      "lez": "Z4fi11",
+      "mod": "fi4car",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "La scommessa di Pascal",
+      "q": "Spiega l’argomento della scommessa di Pascal e indica un suo limite.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa si può guadagnare o perdere?",
+        "Che cosa non dimostra la scommessa?"
+      ],
+      "modello": "Pascal sostiene che la ragione non può dimostrare l’esistenza di Dio, ma che siamo comunque costretti a scommettere. Se Dio esiste e credo, guadagno un bene infinito; se non esiste, perdo poco. Il valore atteso della scelta di credere è quindi molto superiore a quello di non credere. Questa però è una convenienza, non una prova: non stabilisce che Dio esiste. Inoltre si può obiettare che credere non dipende da un calcolo, e che esistono molte divinità possibili.",
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene l’autore",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Assente",
+            "Parziale",
+            "Chiara"
+          ],
+          "desc": "Le idee principali ci sono, anche con parole tue."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Assente",
+            "Elenca soltanto",
+            "Collega le ragioni"
+          ],
+          "desc": "Valuta tu: non basta dire che cosa, devi dire perché."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copia dal testo",
+            "Mista",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi tue, maiuscole e punteggiatura a posto."
+        }
+      ],
+      "concetti": [
+        {
+          "k": "sco",
+          "nome": "Scommessa: non si può non scommettere",
+          "sin": [
+            "scommess",
+            "puntare",
+            "scommettere"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "gua",
+          "nome": "Guadagno infinito contro perdita finita",
+          "sin": [
+            "infinito",
+            "guadagno",
+            "guadagno infinito",
+            "perdo poco",
+            "perdita"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ven",
+          "nome": "Valore atteso / convenienza",
+          "sin": [
+            "valore atteso",
+            "convenien",
+            "calcolo",
+            "probabilit"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lim",
+          "nome": "Limite: non è una prova / credere non è un calcolo",
+          "sin": [
+            "non è una prova",
+            "non dimostra",
+            "non stabilisce",
+            "credere non dipende",
+            "molte divinità",
+            "altre divinità",
+            "obiez"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ra",
+          "nome": "Ragione",
+          "sin": [
+            "ragione"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Pascal dimostra Dio",
+            "Pascal dimostrò Dio"
+          ],
+          "msg": "La scommessa non è una dimostrazione dell’esistenza di Dio, ma un argomento di convenienza."
+        }
+      ]
+    }
+  ]
+}

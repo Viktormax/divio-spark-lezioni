@@ -1,0 +1,140 @@
+{
+  "id": "rg1",
+  "titolo": "Dati a coppie e diagramma di dispersione",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Più si studia, più si prende? Più fa caldo, più si vendono gelati? Per rispondere a domande così si guardano due variabili insieme, non una alla volta.",
+    "goals": [
+      "Rappresentare dati a coppie in un diagramma di dispersione",
+      "Riconoscere relazione crescente, decrescente, nulla e non lineare",
+      "Calcolare le medie e il centro dei dati",
+      "Capire la covarianza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>statistica bivariata</b> osserva due caratteri sulle stesse unità: altezza e peso, ore di studio e voto, temperatura e consumo di energia. I dati sono <b>coppie (xᵢ, yᵢ)</b>. Il <b>diagramma di dispersione</b> (<i>scatter plot</i>) li mette come punti nel piano. Dalla forma della nuvola si legge la relazione: punti che salgono = relazione <b>crescente</b> (<b>correlazione positiva</b>); punti che scendono = <b>decrescente</b> (negativa); nuvola senza forma = <b>nessuna relazione</b>; punti su una curva = relazione <b>non lineare</b>. Un punto molto lontano dagli altri si chiama <b>valore anomalo</b> (<i>outlier</i>). Nel simulatore cambia il tipo di relazione e la dispersione.",
+      "spiegazioni_alternative": [
+        "Punti che salgono da sinistra a destra: positiva. Che scendono: negativa. Sparsi: nulla.",
+        "Outlier = un punto strano: un errore di misura oppure un caso davvero speciale. Va controllato, non cancellato di default."
+      ],
+      "esempio_svolto": [
+        "Leggere un grafico",
+        "Ore di studio (x) e voto (y): i punti salgono e sono vicini a una retta → relazione crescente forte. Temperatura e vendite di cappotti → decrescente."
+      ],
+      "prova": {
+        "domanda": "Un diagramma di dispersione con punti che scendono da sinistra a destra indica una correlazione…",
+        "opzioni": [
+          "negativa",
+          "positiva",
+          "nulla",
+          "costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Al crescere di x, y diminuisce."
+      },
+      "perche": "Un grafico mostra in pochi secondi ciò che una tabella di 50 coppie nasconde. È sempre il primo passo di un'analisi: prima si guarda, poi si calcola.",
+      "interattivo": true
+    },
+    {
+      "testo": "Per descrivere i dati con i numeri si parte dalle <b>medie</b> x̄ = Σxᵢ/n e ȳ = Σyᵢ/n: il punto (x̄, ȳ) è il <b>centro</b> della nuvola. Poi si guardano gli <b>scarti</b> dalla media, xᵢ − x̄ e yᵢ − ȳ. Si definiscono: <b>Sxx = Σ(xᵢ − x̄)²</b>, <b>Syy = Σ(yᵢ − ȳ)²</b> e <b>Sxy = Σ(xᵢ − x̄)(yᵢ − ȳ)</b>. Il prodotto degli scarti è positivo quando i due scarti hanno lo stesso segno (entrambi sopra o entrambi sotto la media) e negativo quando hanno segno opposto. La <b>covarianza</b> è Sxy/n: positiva se i dati \"salgono insieme\", negativa se uno sale mentre l'altro scende.",
+      "spiegazioni_alternative": [
+        "Scarto = quanto il dato sta sopra (+) o sotto (−) la media.",
+        "Covarianza > 0: quando x è alto, di solito anche y è alto."
+      ],
+      "esempio_svolto": [
+        "Piccolo esempio",
+        "x: 1, 2, 3, 4, 5; y: 2, 4, 5, 4, 5. x̄ = 3, ȳ = 4.",
+        "Sxy = (−2)(−2) + (−1)(0) + 0·1 + 1·0 + 2·1 = 6; Sxx = 10; Syy = 6."
+      ],
+      "prova": {
+        "domanda": "Se due scarti hanno lo stesso segno, il loro prodotto è…",
+        "opzioni": [
+          "positivo",
+          "negativo",
+          "nullo",
+          "indefinito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Più per più o meno per meno dà più."
+      },
+      "perche": "La covarianza dice se le variabili si muovono nella stessa direzione, ma il suo valore dipende dalle unità di misura (metri o centimetri?). Per confrontare serve normalizzarla: è ciò che fa il coefficiente di correlazione."
+    },
+    {
+      "testo": "Perché guardare la nuvola e non soltanto i numeri? Perché dati molto diversi possono avere le stesse medie. Una relazione a <b>parabola</b> ha forma ben precisa ma covarianza quasi nulla: la nuvola sale e poi scende, e gli effetti si compensano. Un solo <b>outlier</b> può trascinare i valori numerici molto lontano. Un'altra trappola: il diagramma mostra una relazione tra i dati, ma <b>non dice quale grandezza causa l'altra</b>; due variabili possono crescere insieme perché dipendono da una terza (come i gelati e gli annegamenti d'estate). Per sostenere un rapporto di causa servono esperimenti controllati e una spiegazione del meccanismo.",
+      "spiegazioni_alternative": [
+        "Stesse medie non vuol dire stessi dati. Disegna sempre i punti.",
+        "\"Vanno insieme\" ≠ \"uno causa l'altro\"."
+      ],
+      "esempio_svolto": [
+        "Una nuvola curva",
+        "Nel simulatore scegli \"curva (parabola)\": i punti seguono una regola precisa, ma il coefficiente r risulta vicino a 0, perché non è una relazione lineare."
+      ],
+      "prova": {
+        "domanda": "Due variabili con forte correlazione: una causa l'altra?",
+        "opzioni": [
+          "Non necessariamente",
+          "Sempre",
+          "Mai",
+          "Solo se i dati sono tanti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Può esserci una terza causa o il caso."
+      },
+      "perche": "I numeri riassumono, ma riassumere fa perdere informazione. Guardare sempre il grafico protegge da conclusioni sbagliate, e il buon senso protegge dalle cause inventate."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si chiama un punto molto lontano dal resto della nuvola?",
+      "opzioni": [
+        "Valore anomalo (outlier)",
+        "Centro dei dati (baricentro)",
+        "Media aritmetica dei dati",
+        "Scarto medio dei valori"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Valore anomalo (outlier)",
+      "spiegazione": "Può essere un errore o un caso particolare."
+    },
+    {
+      "domanda": "Le coppie (x, y) con x che cresce e y che diminuisce hanno una correlazione…",
+      "opzioni": [
+        "negativa",
+        "positiva",
+        "nulla",
+        "non lineare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "negativa",
+      "spiegazione": "Salgono in direzioni opposte."
+    },
+    {
+      "domanda": "Se i punti formano una parabola, la covarianza è probabilmente…",
+      "opzioni": [
+        "vicina a 0, pur con una relazione precisa",
+        "molto grande e positiva, come in una retta",
+        "sempre negativa, qualunque sia la parabola",
+        "impossibile da calcolare con i dati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "vicina a 0, pur con una relazione precisa",
+      "spiegazione": "La covarianza misura soltanto la tendenza lineare."
+    },
+    {
+      "domanda": "x: 1, 2, 3, 4, 5. Quanto vale la media x̄?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Somma 15, diviso 5.",
+      "spiegazione": "15/5 = 3."
+    },
+    {
+      "domanda": "y: 2, 4, 5, 4, 5. Quanto vale la media ȳ?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Somma 20, diviso 5.",
+      "spiegazione": "20/5 = 4."
+    }
+  ]
+}

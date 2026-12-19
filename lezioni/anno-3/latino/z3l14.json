@@ -1,0 +1,347 @@
+{
+  "id": "z3l14",
+  "titolo": "Verbi anomali: fero, eo, volo, nolo, malo, fio",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Cinque verbi che infrangono tutte le regole: una tabella per ricordarle.",
+    "goals": [
+      "Coniugare fero e composti",
+      "Coniugare eo e composti",
+      "Coniugare volo, nolo, malo",
+      "Coniugare fio come passivo di facio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Fero</b> («porto») è irregolare nel presente: <i>fero, fers, fert, ferimus, fertis, ferunt</i>. Nelle forme <i>fers, fert, fertis</i> la vocale di legame cade. L'infinito è <b>ferre</b>, il perfetto <b>tuli</b>, il supino <b>latum</b>: <i>fero, ferre, tuli, latum</i>. L'imperfetto è regolare (<i>ferebam</i>), il congiuntivo presente <i>feram</i>, l'imperfetto congiuntivo <i>ferrem</i>. L'imperativo è <i>fer</i>, <i>ferte</i>. Il passivo: <i>feror, ferris, fertur</i>. Con i prefissi forma molti composti: <i>affero, aufero, confero, defero, differo, effero, infero, offero, refero, transfero</i>.",
+      "spiegazioni_alternative": [
+        "Fero, fers, fert, ferimus, fertis, ferunt.",
+        "Fero, ferre, tuli, latum."
+      ],
+      "esempio_svolto": [
+        "Riconoscere fero",
+        "Fers, fert: senza la vocale di legame.",
+        "Ferre: infinito irregolare.",
+        "Tuli: perfetto da un altro tema."
+      ],
+      "prova": {
+        "domanda": "Qual è la 3ª singolare del presente di «fero»?",
+        "opzioni": [
+          "fert",
+          "ferat",
+          "feret",
+          "ferit"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Fert (non ferit). Ferat è il congiuntivo, feret il futuro."
+      },
+      "perche": "Differo è composto di fero: <i>hi differunt</i> (Cesare, BG I,1) è «differiscono», cioè «si portano in direzioni diverse».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Eo</b> («vado») ha il tema <i>i-</i> che cambia in <i>e-</i> davanti a vocale scura: <i>eo, is, it, imus, itis, eunt</i>. L'infinito è <b>ire</b>, il perfetto <b>ii</b> (o <i>ivi</i>): <i>eo, ire, ii, itum</i>. Imperfetto <i>ibam</i>, futuro <i>ibo</i>, imperativo <i>i</i>, <i>ite</i>, participio presente <i>iens, euntis</i>, congiuntivo presente <i>eam</i>. Composti frequenti: <i>abeo, adeo, exeo, ineo, pereo, redeo, transeo</i>. Il passivo è solo impersonale: <i>itur</i>, «si va». Il perfetto di <i>pereo</i> è <i>perii</i>: «sono perito».",
+      "spiegazioni_alternative": [
+        "Eo, is, it, imus, itis, eunt.",
+        "Eo, ire, ii (ivi), itum."
+      ],
+      "esempio_svolto": [
+        "Riconoscere eo",
+        "Is, it, imus, itis: tema i-.",
+        "Eunt: tema e-.",
+        "Ii: perfetto, «andai»."
+      ],
+      "prova": {
+        "domanda": "Qual è l'imperativo singolare di «eo»?",
+        "opzioni": [
+          "ire",
+          "i",
+          "is",
+          "it"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'imperativo è i («vai!»), plurale ite."
+      },
+      "perche": "Attenzione: <i>ii</i> è la 1ª singolare del perfetto, ma coincide con il nominativo plurale di <i>is</i> («essi»). Il contesto le distingue.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Volo, nolo, malo.</b> <i>Volo</i> («voglio»): <i>volo, vis, vult, volumus, vultis, volunt</i>; infinito <i>velle</i>, perfetto <i>volui</i>; congiuntivo <i>velim</i>, <i>vellem</i>. <i>Nolo</i> («non voglio», da <i>ne + volo</i>): <i>nolo, non vis, non vult, nolumus, non vultis, nolunt</i>; infinito <i>nolle</i>; imperativo <i>noli, nolite</i> (il divieto). <i>Malo</i> («preferisco», da <i>magis + volo</i>): <i>malo, mavis, mavult, malumus, mavultis, malunt</i>; infinito <i>malle</i>. Reggono l'infinito: <i>Volo venire</i>, «Voglio venire»; <i>Malo tacere</i>, «Preferisco tacere»; con la preposizione <i>quam</i>: <i>Malo mori quam servire</i>, «Preferisco morire che servire».",
+      "spiegazioni_alternative": [
+        "Volo, vis, vult; nolo, non vis, non vult; malo, mavis, mavult.",
+        "Noli, nolite: divieto."
+      ],
+      "esempio_svolto": [
+        "Volo, nolo, malo",
+        "Vult: 3ª singolare di volo.",
+        "Non vult: 3ª singolare di nolo.",
+        "Mavult: 3ª singolare di malo."
+      ],
+      "prova": {
+        "domanda": "«Mavult» è la 3ª singolare di:",
+        "opzioni": [
+          "nolo: «non vuole»",
+          "fero: «porta»",
+          "volo: «vuole»",
+          "malo: «preferisce»"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Mavult viene da malo (magis volo): «preferisce»."
+      },
+      "perche": "Nolo non ha una forma negativa propria: è già una negazione. Per questo il divieto è noli + infinito (lezione sul congiuntivo indipendente).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Fio</b> è il passivo di <i>facio</i> nei tempi del presente: <i>fio, fis, fit, fimus, fitis, fiunt</i> («divento, vengo fatto»); l'infinito è <b>fieri</b>, il perfetto <i>factus sum</i> (cioè il participio di facio). Imperfetto <i>fiebam</i>, futuro <i>fiam</i>; congiuntivo presente <i>fiam, fias, fiat</i>, imperfetto <i>fierem</i>. Significa «divento» (<i>Caesar consul fit</i>, «Cesare diventa console») e «accade» (<i>Fit ut + congiuntivo</i>, «accade che»): <i>Fit ut multi errent</i>, «Accade che molti sbaglino». Il perfetto attivo non esiste: si usa <i>factus sum</i>.",
+      "spiegazioni_alternative": [
+        "Fio, fis, fit, fimus, fitis, fiunt.",
+        "Fit ut + congiuntivo = «accade che»."
+      ],
+      "esempio_svolto": [
+        "Riconoscere fio",
+        "Fit: «diventa, accade».",
+        "Fieri: infinito.",
+        "Factus sum: perfetto."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa «Fit ut multi errent»?",
+        "opzioni": [
+          "Si fa che molti sbaglino",
+          "Molti sbagliano per essere fatti",
+          "Accade che molti sbaglino",
+          "Molti sono fatti sbagliare"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Fit ut + congiuntivo è una completiva con il significato di «accade che»."
+      },
+      "perche": "Un trucco: fio è il «passivo» di facio, ma si coniuga come un verbo di 4ª coniugazione con la i lunga, tranne l'infinito fieri.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Riepilogo.</b> I cinque verbi irregolari hanno forme da imparare a memoria. Strategia di studio: 1) le 2ª e 3ª singolare di fero (<i>fers, fert</i>); 2) il tema <i>i-/e-</i> di eo; 3) le tre forme <i>vult, non vult, mavult</i>; 4) <i>fieri</i> e <i>factus sum</i> di fio. Usa le tabelle. Nei testi, riconosci il verbo dalla forma e dal composto: <i>differunt</i>, <i>redit</i>, <i>noli</i>, <i>fit</i>.",
+      "spiegazioni_alternative": [
+        "Fero, eo, volo, nolo, malo, fio: forme irregolari frequenti.",
+        "Composti: riconosci il verbo base."
+      ],
+      "esempio_svolto": [
+        "Leggere un composto",
+        "Redit: re- + eo, 3ª singolare.",
+        "Differunt: dis- + fero, 3ª plurale.",
+        "Prefisso più verbo base."
+      ],
+      "prova": {
+        "domanda": "«Redit» è la 3ª singolare del presente di:",
+        "opzioni": [
+          "redeo",
+          "refero",
+          "reddo",
+          "rego"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Redit = re- + it, da redeo: «ritorna»."
+      },
+      "perche": "Se non sei sicuro di una forma, prova a vedere se è un composto di fero o di eo: i prefissi sono gli stessi (ab-, ad-, ex-, re-, trans-).",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è la 3ª singolare del presente di «fero»?",
+      "opzioni": [
+        "feret",
+        "ferat",
+        "ferit",
+        "fert"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "fert",
+      "spiegazione": "Fert (la vocale di legame cade). Ferat è il congiuntivo, feret il futuro."
+    },
+    {
+      "domanda": "Come si traduce «Noli timere»?",
+      "opzioni": [
+        "Non temere",
+        "Preferisco temere",
+        "Voglio temere",
+        "Non voglio temere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Non temere",
+      "spiegazione": "Noli + infinito è il divieto: «non temere»."
+    },
+    {
+      "domanda": "«Mavult» è la 3ª singolare di:",
+      "opzioni": [
+        "volo: «vuole»",
+        "fero: «porta»",
+        "nolo: «non vuole»",
+        "malo: «preferisce»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "malo: «preferisce»",
+      "spiegazione": "Mavult viene da malo (magis volo)."
+    },
+    {
+      "domanda": "Quale forma è un imperfetto congiuntivo di «volo»?",
+      "opzioni": [
+        "vellem",
+        "velim",
+        "volebam",
+        "voluissem"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "vellem",
+      "spiegazione": "Vellem da velle + m. Velim è il presente congiuntivo, volebam l'imperfetto indicativo."
+    },
+    {
+      "domanda": "Che cosa significa «Fit ut» + congiuntivo?",
+      "opzioni": [
+        "Bisogna che",
+        "È fatto per",
+        "Accade che",
+        "Affinché"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Accade che",
+      "spiegazione": "Fit ut introduce una completiva con il significato di «accade che»."
+    },
+    {
+      "domanda": "Qual è il perfetto di «eo» alla 1ª singolare?",
+      "opzioni": [
+        "eam",
+        "ivi",
+        "isti",
+        "ibam"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "ivi",
+      "spiegazione": "Il perfetto di eo è ivi. Ibam è l'imperfetto, eam il congiuntivo, isti la 2ª singolare."
+    },
+    {
+      "domanda": "Quante forme del presente indicativo di fero differiscono dal modello della 3ª coniugazione (rego, regis, regit, regimus, regitis, regunt)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Fers, fert, fertis.",
+      "spiegazione": "Fers, fert e fertis sono irregolari; fero, ferimus e ferunt seguono il modello."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l14-a",
+      "type": "completa",
+      "lez": "z3l14",
+      "liv": "base",
+      "titolo": "Riconosci i verbi anomali",
+      "q": "Completa le traduzioni e scegli.",
+      "righe": [
+        "<i>Fert</i>: 3ª singolare di {{s:*fero|fio|volo}}",
+        "<i>Eunt</i> significa «{{r:vanno}}».",
+        "<i>Noli timere.</i> «Non {{r:temere|avere paura|aver paura}}.»",
+        "<i>Mavult tacere.</i> «{{r:Preferisce}} tacere.»",
+        "<i>Fit ut errent.</i> «{{r:Accade|Succede}} che sbaglino.»"
+      ],
+      "hint": [
+        "Noli + infinito: divieto.",
+        "Fit ut: «accade che»."
+      ],
+      "svolto": [
+        "Fert: fero.",
+        "Eunt: eo, 3ª plurale.",
+        "Noli + infinito: divieto.",
+        "Mavult: malo.",
+        "Fit ut + congiuntivo: «accade che»."
+      ]
+    },
+    {
+      "id": "esla3-z3l14-b",
+      "type": "completa",
+      "lez": "z3l14",
+      "liv": "medio",
+      "titolo": "Scrivi le forme",
+      "q": "Scrivi la forma richiesta.",
+      "righe": [
+        "Presente di fero, 2ª singolare: {{t:fers}}",
+        "Presente di volo, 2ª singolare: {{t:vis}}",
+        "Presente di eo, 3ª singolare: {{t:it}}",
+        "Infinito di nolo: {{t:nolle}}",
+        "Perfetto di fero, 1ª singolare: {{t:tuli}}"
+      ],
+      "hint": [
+        "Fero, ferre, tuli, latum.",
+        "Volo, vis, vult."
+      ],
+      "svolto": [
+        "Fero: fers.",
+        "Volo: vis.",
+        "Eo: it.",
+        "Nolo: nolle.",
+        "Fero: tuli."
+      ]
+    },
+    {
+      "id": "esla3-z3l14-c",
+      "type": "problema",
+      "lez": "z3l14",
+      "liv": "verifica",
+      "titolo": "Volo e deponente",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Malo mori quam servire.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Malo» è:",
+          "o": [
+            "1ª singolare del presente di volo: «voglio»",
+            "1ª singolare del presente di malo: «preferisco»",
+            "ablativo di malum: «dal male»",
+            "ablativo di malus: «con il cattivo»"
+          ],
+          "a": 1,
+          "svolto": [
+            "Malo da magis + volo: «preferisco»; regge l'infinito."
+          ],
+          "hint": [
+            "Il verbo regge mori e servire."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Mori» è:",
+          "o": [
+            "infinito di morior, deponente",
+            "dativo di mos",
+            "infinito passivo di moveo",
+            "dativo plurale di mors"
+          ],
+          "a": 0,
+          "svolto": [
+            "Morior, mori: infinito con forma passiva e senso attivo."
+          ],
+          "hint": [
+            "È il verbo retto da malo."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Muoio per servire",
+            "Voglio morire per servire",
+            "Preferisco morire che servire",
+            "Preferisco il male di servire"
+          ],
+          "a": 2,
+          "svolto": [
+            "Malo + infinito + quam + infinito."
+          ],
+          "hint": [
+            "Quam introduce il secondo termine."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

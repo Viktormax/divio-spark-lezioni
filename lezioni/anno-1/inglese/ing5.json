@@ -1,0 +1,272 @@
+{
+  "id": "ing5",
+  "titolo": "Comparativi e superlativi",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Cagliari is smaller than Rome but more beautiful than many cities. Per confrontare si usano due strutture, a seconda della lunghezza dell'aggettivo.",
+    "goals": [
+      "Formare il comparativo",
+      "Formare il superlativo",
+      "Conoscere gli irregolari",
+      "Usare as … as"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Aggettivi brevi</b> (una sillaba, o due in -y): <b>-er than</b> e <b>the -est</b>: tall → taller → the tallest; big → bigger → the biggest; happy → happier → the happiest. <b>Aggettivi lunghi</b> (due o più sillabe): <b>more … than</b> e <b>the most …</b>: beautiful → more beautiful → the most beautiful; interesting. <b>Irregolari</b>: good → better → the best; bad → worse → the worst; far → farther/further → the farthest/furthest. <b>Uguaglianza</b>: <b>as … as</b> (He is as tall as me), negativa <b>not as … as</b>. Il secondo termine si introduce con <b>than</b>; il superlativo è seguito da <b>in</b> o <b>of</b>: the highest mountain <b>in</b> Italy, the best <b>of</b> all.",
+      "spiegazioni_alternative": [
+        "Breve: -er / -est. Lungo: more / most.",
+        "Good → better → best. Bad → worse → worst."
+      ],
+      "esempio_svolto": [
+        "Scrivi",
+        "old → older → the oldest; expensive → more expensive → the most expensive."
+      ],
+      "prova": {
+        "domanda": "Comparativo di \"interesting\":",
+        "opzioni": [
+          "more interesting",
+          "interestinger",
+          "most interesting",
+          "more interestinger"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Lungo."
+      },
+      "perche": "In inglese non si mescolano le due forme: non more taller, non the most tallest."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "This book is ___ than that one.",
+      "opzioni": [
+        "better",
+        "gooder",
+        "more good",
+        "best"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "better",
+      "spiegazione": "Irregolare."
+    },
+    {
+      "domanda": "She is the ___ student in the class.",
+      "opzioni": [
+        "tallest",
+        "taller",
+        "most tall",
+        "more tall"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tallest",
+      "spiegazione": "Superlativo breve."
+    },
+    {
+      "domanda": "Mount Etna is ___ than Vesuvius.",
+      "opzioni": [
+        "higher",
+        "more high",
+        "highest",
+        "high"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "higher",
+      "spiegazione": "Breve."
+    },
+    {
+      "domanda": "He is as ___ as his brother.",
+      "opzioni": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tall",
+      "spiegazione": "Uguaglianza: aggettivo base."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen1-ing5-a",
+      "type": "completa",
+      "lez": "ing5",
+      "liv": "medio",
+      "titolo": "Comparativi e superlativi",
+      "q": "Completa.",
+      "righe": [
+        "Rome is {{t:bigger}} than Milan.",
+        "This book is {{t:more interesting|more interesting}} than that one.",
+        "He is the {{t:tallest}} boy in the class.",
+        "Today is {{t:better}} than yesterday.",
+        "This is the {{t:most expensive|most expensive}} shop in town."
+      ]
+    },
+    {
+      "id": "esen1-ing5-ap",
+      "type": "aperta",
+      "lez": "ing5",
+      "liv": "medio",
+      "titolo": "Compare two places",
+      "q": "Write 40-70 words comparing two cities or two places you know. Use at least two comparatives and one superlative.",
+      "parole": [
+        40,
+        80
+      ],
+      "modello": "Cagliari is smaller than Rome, but it is quieter and cleaner. Rome is bigger and more crowded. The beach in Cagliari is the most beautiful place in the city, I think, because the sea is clear. I like Rome for its museums, but I prefer Cagliari because it is more relaxing.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: two places are really compared",
+          "peso": 3,
+          "auto": "concetti"
+        },
+        {
+          "k": "gra",
+          "nome": "Grammar: comparatives and superlatives",
+          "peso": 3,
+          "liv": [
+            "Forms are mostly wrong",
+            "Some forms are correct",
+            "Correct forms with than / the most / -er / -est"
+          ],
+          "desc": "Valuta tu: -er than (smaller), more + adjective (more crowded), the -est / the most."
+        },
+        {
+          "k": "les",
+          "nome": "Vocabulary: adjectives",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Very few adjectives",
+            "Some adjectives",
+            "Varied adjectives"
+          ]
+        },
+        {
+          "k": "len",
+          "nome": "Length",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Spelling and punctuation",
+          "peso": 1,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "th",
+          "nome": "Comparison with than",
+          "sin": [
+            "than"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cmp",
+          "nome": "Comparative forms",
+          "sin": [
+            "smaller",
+            "bigger",
+            "larger",
+            "quieter",
+            "cleaner",
+            "older",
+            "newer",
+            "prettier",
+            "more beautiful",
+            "more crowded",
+            "more expensive",
+            "more interesting",
+            "more relaxing",
+            "more modern",
+            "noisier",
+            "cheaper",
+            "better",
+            "warmer",
+            "colder"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sup",
+          "nome": "A superlative",
+          "sin": [
+            "the most",
+            "the biggest",
+            "the smallest",
+            "the best",
+            "the oldest",
+            "the nicest",
+            "the prettiest",
+            "the quietest"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "adj",
+          "nome": "Descriptive adjectives",
+          "sin": [
+            "beautiful",
+            "crowded",
+            "quiet",
+            "clean",
+            "noisy",
+            "nice",
+            "big",
+            "small",
+            "old",
+            "modern",
+            "relaxing",
+            "famous",
+            "clear",
+            "interesting"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "opi",
+          "nome": "An opinion",
+          "sin": [
+            "I like",
+            "I prefer",
+            "I think",
+            "in my opinion"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "more bigger",
+            "more smaller",
+            "more better",
+            "more cheaper",
+            "more nicer"
+          ],
+          "msg": "Non si usano insieme «more» e -er: bigger (non more bigger), better (non more better)."
+        },
+        {
+          "sin": [
+            "beautifuller",
+            "interestinger",
+            "expensiver"
+          ],
+          "msg": "Gli aggettivi lunghi non prendono -er: more beautiful, more interesting."
+        }
+      ]
+    }
+  ]
+}

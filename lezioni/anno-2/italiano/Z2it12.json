@@ -1,0 +1,272 @@
+{
+  "id": "Z2it12",
+  "titolo": "Il verso: sillabe, accenti, endecasillabo e settenario",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Batti il ritmo con la mano su «Nel mezzo del cammin di nostra vita». Senti undici colpi leggeri e quattro più forti. Non è un caso: da settecento anni i poeti italiani costruiscono i versi contando sillabe e accenti, come un batterista conta i tempi.",
+    "goals": [
+      "Contare le posizioni metriche di un verso",
+      "Applicare sinalefe e dialefe",
+      "Riconoscere versi piani, tronchi e sdruccioli",
+      "Dare il nome al verso: quinario, settenario, endecasillabo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In metrica si conta fino all’<b>ultimo accento</b> del verso e poi si aggiunge <b>una sillaba</b>. Così il verso ha sempre lo stesso numero di posizioni, qualunque sia la parola finale. Nel verso di Dante, l’ultimo accento cade sulla 10ª sillaba («<i>vi</i>-ta»): 10 + 1 = 11. Il verso è un <b>endecasillabo</b>.",
+      "spiegazioni_alternative": [
+        "Ultimo accento + 1 sillaba = numero del verso."
+      ],
+      "esempio_svolto": [
+        "Contare un endecasillabo",
+        "«Nel mezzo del cammin di nostra vita»: Nel-mez-zo-del-cam-min-di-no-stra-vi-ta.",
+        "Ultimo accento sulla 10ª («vi»). 10 + 1 = 11."
+      ],
+      "prova": {
+        "domanda": "Quante posizioni metriche ha un verso con ultimo accento sulla 6ª sillaba, nel caso di un verso piano?",
+        "opzioni": [
+          "7",
+          "6",
+          "8",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si conta fino all’ultimo accento (6) e si aggiunge una sillaba: 7. È un settenario."
+      },
+      "perche": "Le sillabe si contano per come si pronunciano: dopo l’ultimo accento, quello che resta (una sillaba) pesa come una sola posizione.",
+      "interattivo": true
+    },
+    {
+      "testo": "La poesia permette alle vocali vicine di <b>fondersi</b>. Quando una parola finisce in vocale e la successiva comincia in vocale, spesso le due sillabe si fondono in una (<b>sinalefe</b>, simbolo ‿). Se invece restano separate si ha la <b>dialefe</b>. Per contare, ogni sinalefe toglie una sillaba dalle sillabe scritte.",
+      "spiegazioni_alternative": [
+        "Vocale + vocale tra due parole = di solito sinalefe: una sillaba sola."
+      ],
+      "esempio_svolto": [
+        "Applicare la sinalefe",
+        "«Tanto gentile e tanto onesta pare»: Tan-to gen-ti-le e tan-to o-ne-sta pa-re.",
+        "Due sinalefi (le+e, to+o). 13 sillabe scritte - 2 = 11."
+      ],
+      "prova": {
+        "domanda": "«Ahi quanto a dir qual era è cosa dura» ha 13 sillabe scritte e 2 sinalefi. Quante posizioni metriche ha?",
+        "opzioni": [
+          "10",
+          "12",
+          "11",
+          "9"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Le due sinalefi (quanto a, era è) tolgono due sillabe: 13 - 2 = 11."
+      },
+      "perche": "La sinalefe è la regola più frequente: senza di essa i conti non tornano. Dopo averla applicata, controlla sempre che il verso abbia il numero di sillabe giusto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il verso ha un nome che dipende dalle posizioni metriche. <b>Quinario</b> (5), <b>senario</b> (6), <b>settenario</b> (7), <b>ottonario</b> (8), <b>novenario</b> (9), <b>decasillabo</b> (10), <b>endecasillabo</b> (11). I più usati nella poesia italiana sono due: l’<b>endecasillabo</b> (il verso della Commedia e dei sonetti) e il <b>settenario</b> (il «verso breve», spesso unito all’endecasillabo).",
+      "spiegazioni_alternative": [
+        "Endecasillabo: dal greco «undici». Si conta fino alla decima sillaba, poi si aggiunge una."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il nome",
+        "«La nebbia a gl’irti colli»: 7 posizioni, è un settenario.",
+        "«Nel mezzo del cammin di nostra vita»: 11, endecasillabo."
+      ],
+      "prova": {
+        "domanda": "Come si chiama un verso di 7 posizioni?",
+        "opzioni": [
+          "Ottonario",
+          "Senario",
+          "Settenario",
+          "Novenario"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Sette posizioni: settenario."
+      },
+      "perche": "Il nome indica il numero di posizioni metriche: un endecasillabo è un verso di «undici» posizioni, anche se le sillabe scritte possono essere di più o di meno.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il verso si chiama <b>piano</b> se l’ultima parola ha l’accento sulla penultima sillaba (la maggior parte). È <b>tronco</b> se l’accento è sull’ultima sillaba (<i>la terra al nunzio sta</i>): si conta una sillaba in più. È <b>sdrucciolo</b> se l’accento è sulla terzultima (<i>Ei fu. Siccome immobile</i>): si conta una sillaba in meno. In tutti i casi il verso resta «settenario» o «endecasillabo» secondo la regola dell’ultimo accento.",
+      "spiegazioni_alternative": [
+        "Piano: accento sulla penultima. Tronco: sull’ultima. Sdrucciolo: sulla terzultima."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il tipo",
+        "«cantò» (can-TÒ): l’accento è sull’ultima: verso tronco.",
+        "«parola» (pa-RÒ-la): accento sulla penultima: piano.",
+        "«immobile» (im-MÒ-bi-le): accento sulla terzultima: sdrucciolo."
+      ],
+      "prova": {
+        "domanda": "Un verso che termina con la parola «immobile» è…",
+        "opzioni": [
+          "Sdrucciolo",
+          "Piano",
+          "Tronco",
+          "Bisdrucciolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L’accento cade sulla terzultima sillaba: im-MÒ-bi-le."
+      },
+      "perche": "Il poeta sa che tronchi e sdruccioli cambiano la «lunghezza scritta»: per questo scrive il verso in modo che la regola dell’ultimo accento dia sempre lo stesso risultato.",
+      "interattivo": true
+    },
+    {
+      "testo": "Perché proprio questi versi? L’<b>endecasillabo</b> è lungo, scorrevole, adatto ai ragionamenti e alle storie: lo usano Dante, Petrarca, Ariosto, Leopardi. Il <b>settenario</b> è più breve, quasi un respiro: dà un tono leggero o musicale. Mescolarli, come fa Leopardi nelle canzoni libere, dà variazione. Un verso senza rima si dice <b>sciolto</b>: l’<i>Infinito</i> è fatto di 15 endecasillabi sciolti.",
+      "spiegazioni_alternative": [
+        "Lungo = riflettere. Breve = cantare."
+      ],
+      "esempio_svolto": [
+        "Perché usare due metri",
+        "Leopardi, in «A Silvia», alterna settenari ed endecasillabi per creare onde: respiro breve, respiro lungo."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa «verso sciolto»?",
+        "opzioni": [
+          "Un verso con troppe sillabe",
+          "Un verso tronco",
+          "Un verso a rima baciata",
+          "Un verso senza rima"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "«Sciolto» vuol dire senza vincolo di rima."
+      },
+      "perche": "Conoscere il metro aiuta a leggere meglio: un verso lungo invita a una lettura lenta, uno breve a una lettura più rapida.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un verso con ultimo accento sulla 10ª sillaba (piano) è un…",
+      "opzioni": [
+        "Decasillabo",
+        "Endecasillabo",
+        "Settenario",
+        "Novenario"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Endecasillabo",
+      "spiegazione": "10 + 1 = 11."
+    },
+    {
+      "domanda": "La sinalefe è…",
+      "opzioni": [
+        "La separazione di due vocali in due sillabe",
+        "La fusione di due vocali vicine in una sillaba",
+        "Un accento che cade sulla terzultima sillaba",
+        "Una rima tra la prima e l’ultima parola"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "La fusione di due vocali vicine in una sillaba",
+      "spiegazione": "Due sillabe si contano come una."
+    },
+    {
+      "domanda": "«Ei fu. Siccome immobile» ha 9 sillabe scritte e una sinalefe. È un verso…",
+      "opzioni": [
+        "Piano, ottonario",
+        "Tronco, senario",
+        "Piano, endecasillabo",
+        "Sdrucciolo, settenario"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Sdrucciolo, settenario",
+      "spiegazione": "9 - 1 = 8, e poiché è sdrucciolo si toglie una sillaba: 7."
+    },
+    {
+      "domanda": "Quale verso è tronco?",
+      "opzioni": [
+        "Quello che finisce con «città»",
+        "Quello che finisce con «parola»",
+        "Quello che finisce con «abitano»",
+        "Quello che finisce con «immobile»"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Quello che finisce con «città»",
+      "spiegazione": "L’accento è sull’ultima sillaba (cit-tà)."
+    },
+    {
+      "domanda": "Quante posizioni ha un ottonario?",
+      "opzioni": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "8",
+      "spiegazione": "Il nome dice il numero."
+    },
+    {
+      "domanda": "Quale verso usano di solito i sonetti?",
+      "opzioni": [
+        "Quinario",
+        "Settenario",
+        "Endecasillabo",
+        "Novenario"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Endecasillabo",
+      "spiegazione": "Il sonetto è composto da 14 endecasillabi."
+    },
+    {
+      "domanda": "Il «verso sciolto» è…",
+      "opzioni": [
+        "Senza rima",
+        "In rima baciata",
+        "Sempre sdrucciolo",
+        "Sempre breve"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Senza rima",
+      "spiegazione": "Non è legato da rime."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2it-12a",
+      "type": "completa",
+      "lez": "Z2it12",
+      "liv": "base",
+      "titolo": "Misure del verso",
+      "q": "Completa.",
+      "righe": [
+        "Un endecasillabo ha {{n:11}} posizioni metriche.",
+        "La fusione di due vocali vicine in una sola sillaba si chiama {{t:sinalefe}}.",
+        "Un verso di 7 posizioni è un {{t:settenario}}.",
+        "Se l’ultimo accento è sulla terzultima sillaba il verso è {{t:sdrucciolo}}."
+      ],
+      "mod": "z2itapo"
+    },
+    {
+      "id": "esz2it-12b",
+      "type": "ordina",
+      "lez": "Z2it12",
+      "liv": "medio",
+      "titolo": "Contare un verso",
+      "q": "Ordina i passi per contare un endecasillabo.",
+      "items": [
+        "Divido il verso in sillabe",
+        "Cerco le sinalefi e le fondo",
+        "Trovo l’ultimo accento",
+        "Aggiungo una sillaba dopo l’ultimo accento",
+        "Confronto il risultato con 11"
+      ],
+      "nota": "La regola è: fino all’ultimo accento, più uno.",
+      "mod": "z2itapo"
+    },
+    {
+      "id": "esz2it-12c",
+      "type": "completa",
+      "lez": "Z2it12",
+      "liv": "verifica",
+      "titolo": "Ei fu. Siccome immobile",
+      "q": "Il verso «Ei fu. Siccome immobile» ha 9 sillabe scritte.",
+      "righe": [
+        "Ha {{n:1}} sinalefe.",
+        "Le sillabe dopo la sinalefe sono {{n:8}}.",
+        "La parola «immobile» è {{s:piana|tronca|*sdrucciola}}.",
+        "Il verso ha {{n:7}} posizioni metriche: è un {{t:settenario}}."
+      ],
+      "mod": "z2itapo"
+    }
+  ]
+}

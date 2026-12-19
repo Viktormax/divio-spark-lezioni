@@ -1,0 +1,131 @@
+{
+  "id": "gs2",
+  "titolo": "Prismi e parallelepipedi",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quanta acqua entra in una piscina? Quanto rivestimento serve per una scatola? Volume e superficie dei solidi servono ogni volta che costruisci qualcosa. Si parte dal più semplice: il parallelepipedo.",
+    "goals": [
+      "Calcolare volume e superficie di prismi e parallelepipedi",
+      "Usare Pitagora nello spazio per la diagonale",
+      "Capire perché volume = area di base × altezza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>parallelepipedo rettangolo</b> ha tre dimensioni a, b, c. <b>Volume V = a·b·c</b>. <b>Superficie totale S = 2(ab + bc + ac)</b>: sei facce, a coppie uguali. Cambia le misure.",
+      "spiegazioni_alternative": [
+        "Una scatola ha sei facce a due a due uguali: due di dimensioni a×b, due b×c, due a×c. Sommi le tre aree e raddoppi. Il volume conta quanti cubetti unitari ci stanno: a righe per b colonne per c strati."
+      ],
+      "esempio_svolto": [
+        "Scatola 4 × 3 × 2",
+        "V = 4 · 3 · 2 = <b>24</b>.",
+        "S = 2(12 + 6 + 8) = 2 · 26 = <b>52</b>."
+      ],
+      "prova": {
+        "domanda": "Volume di un parallelepipedo 5 × 2 × 3?",
+        "opzioni": [
+          "30",
+          "10",
+          "31",
+          "62"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5 · 2 · 3 = 30."
+      },
+      "perche": "Il volume conta quanti cubetti unitari entrano: a per b riempie uno strato e c strati dànno il totale.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>diagonale</b> del parallelepipedo è il segmento tra due vertici opposti. Si trova con Pitagora due volte: <b>d = √(a² + b² + c²)</b>. Per il cubo di lato ℓ è d = ℓ√3.",
+      "spiegazioni_alternative": [
+        "È Pitagora a due gradini: prima sul piano, poi in verticale."
+      ],
+      "esempio_svolto": [
+        "Diagonale di un parallelepipedo 2 × 3 × 6",
+        "d² = 4 + 9 + 36 = 49.",
+        "d = √49 = <b>7</b>."
+      ],
+      "prova": {
+        "domanda": "Diagonale di un cubo di lato 1?",
+        "opzioni": [
+          "√3",
+          "√2",
+          "3",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(1 + 1 + 1) = √3."
+      },
+      "perche": "Prima la diagonale di base √(a² + b²). Poi è un cateto di un triangolo rettangolo con l'altezza c: d² = (a² + b²) + c².",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Prismi</b>: due basi uguali e parallele, facce laterali parallelogrammi. In ogni prisma <b>V = Area di base · altezza</b>. Superficie laterale di un prisma retto = perimetro di base · altezza.",
+      "approfondimento": "È il <b>principio di Cavalieri</b>: due solidi con la stessa altezza e sezioni di uguale area a ogni quota hanno lo stesso volume. Un prisma obliquo ha lo stesso volume di uno retto con la stessa base e la stessa altezza.",
+      "spiegazioni_alternative": [
+        "Un prisma è una \"pila\" di basi uguali una sopra l'altra: il volume è area di una base per quanti strati (cioè l'altezza). La superficie laterale srotolata è un rettangolo con base uguale al perimetro e altezza uguale a quella del prisma."
+      ],
+      "esempio_svolto": [
+        "Prisma retto con base triangolo rettangolo di cateti 3 e 4, altezza 10",
+        "Area di base = 3 · 4 / 2 = 6.",
+        "Volume = 6 · 10 = <b>60</b>.",
+        "Ipotenusa 5, perimetro 12: superficie laterale = 12 · 10 = 120."
+      ],
+      "prova": {
+        "domanda": "Prisma con base di area 8 e altezza 5. Volume?",
+        "opzioni": [
+          "40",
+          "13",
+          "80",
+          "20"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8 · 5 = 40."
+      },
+      "perche": "Lo stesso ragionamento dei cubetti: a ogni altezza la sezione è uguale alla base, quindi basta moltiplicare l'area per l'altezza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Volume di un parallelepipedo 2 × 3 × 4",
+      "risposta_numerica": 24,
+      "tolleranza": 0.01,
+      "suggerimento": "2 · 3 · 4.",
+      "spiegazione": "24."
+    },
+    {
+      "domanda": "Superficie di un cubo di lato 3",
+      "risposta_numerica": 54,
+      "tolleranza": 0.01,
+      "suggerimento": "Sei facce da 9.",
+      "spiegazione": "54."
+    },
+    {
+      "domanda": "Diagonale di un parallelepipedo 1 × 2 × 2",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "√(1 + 4 + 4).",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Volume di un prisma con area di base 12 e altezza 7",
+      "risposta_numerica": 84,
+      "tolleranza": 0.01,
+      "suggerimento": "Base per altezza.",
+      "spiegazione": "84."
+    },
+    {
+      "domanda": "Se raddoppi tutte le dimensioni di un cubo, il volume…",
+      "opzioni": [
+        "diventa 8 volte",
+        "raddoppia",
+        "diventa 4 volte",
+        "diventa 6 volte"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diventa 8 volte",
+      "spiegazione": "2³ = 8."
+    }
+  ]
+}

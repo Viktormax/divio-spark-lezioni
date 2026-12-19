@@ -1,0 +1,397 @@
+{
+  "id": "Z5sc20",
+  "titolo": "Il motore della dinamica terrestre: convezione, pennacchi, ciclo di Wilson",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Il mantello è roccia solida, eppure scorre: in 58 milioni di anni la roccia che sale e quella che scende compie un viaggio di 2900 chilometri. Dalla tettonica a placche (4° anno) si risale ora alla causa: da dove viene l'energia che muove i continenti?",
+    "goals": [
+      "Descrivere le fonti di calore e la convezione del mantello",
+      "Distinguere forze motrici delle placche (slab pull, ridge push) e pennacchi",
+      "Descrivere il ciclo di Wilson",
+      "Calcolare tempi e velocità con dati reali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b> (4° anno: tettonica a placche, margini, orogenesi). Le placche sono porzioni di litosfera che si muovono sull'astenosfera. <b>Da dove viene il calore?</b> Il flusso termico medio uscente dalla Terra è circa <b>92 mW/m²</b> (circa 47 TW totali). Due fonti: il calore primordiale (accrescimento, differenziazione, cristallizzazione del nucleo) e il <b>decadimento radioattivo</b> di uranio, torio e potassio nel mantello e nella crosta. Il flusso geotermico è piccolo rispetto alla radiazione solare: la luce del Sole che arriva in media su un m² (circa 340 W/m²) è circa <b>3700 volte</b> maggiore (340/0,092); ma il calore interno agisce da miliardi di anni e muove i continenti. <b>Trasmissione</b>: conduzione nella litosfera, <b>convezione</b> nel mantello (roccia calda e meno densa sale, fredda e densa scende) e nel nucleo esterno liquido (che genera il campo magnetico). Il mantello è solido, ma su tempi lunghi si comporta come un fluido molto viscoso. Velocità tipiche: 2-10 cm/anno, circa la velocità di crescita delle unghie.",
+      "spiegazioni_alternative": [
+        "Flusso medio 92 mW/m²; Sole/geotermico ≈ 3700.",
+        "Conduzione (litosfera), convezione (mantello, nucleo esterno)."
+      ],
+      "esempio_svolto": [
+        "340/0,092 = 3696.",
+        "Attraverso il mantello (2900 km) a 5 cm/anno: 2,9·10⁸ cm/5 = 5,8·10⁷ anni = 58 milioni di anni."
+      ],
+      "prova": {
+        "domanda": "Perché il mantello, pur essendo solido, può convergere?",
+        "opzioni": [
+          "perché su tempi geologici la roccia si deforma e scorre molto lentamente",
+          "perché in realtà il mantello è quasi tutto fuso e liquido",
+          "perché la pressione trasforma tutta la roccia in un gas denso",
+          "perché i continenti spingono la roccia con forze esterne"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Viscosità enorme, ma finita: la deformazione lenta è un flusso."
+      },
+      "perche": "Le due energie del pianeta sono diverse: quella solare guida clima e vita in superficie; quella interna guida vulcani, terremoti e montagne. Si incontrano nel ciclo del carbonio (Z5sc23)."
+    },
+    {
+      "testo": "<b>Che cosa muove le placche?</b> Forze principali: <b>slab pull</b> (la lastra litosferica fredda e densa che sprofonda in subduzione tira la placca: la forza più importante), <b>ridge push</b> (la dorsale è più alta e la litosfera che si raffredda scivola lontano), <b>trascinamento basale</b> (minore). Le placche che hanno un lungo margine in subduzione, come la placca del Pacifico, sono fra le più veloci (7-10 cm/anno), mentre quelle senza subduzione sono lente (Eurasia, Nord America: 1-2 cm/anno). La <b>tomografia sismica</b> (onde sismiche che attraversano il mantello a velocità diverse) mostra lastre fredde che scendono fino a oltre 1000 km e in alcuni punti fino alla base del mantello. Il modello non è una semplice «cella» di convezione sotto ogni placca: placche e mantello formano un unico sistema accoppiato. <b>Pennacchi mantellici</b> (<i>plumes</i>): colonne di roccia calda che salgono da profondità (forse dal confine nucleo-mantello). Producono <b>punti caldi</b> (Hawaii, Islanda, Yellowstone): la placca scorre sopra una sorgente fissa e forma una catena di vulcani sempre più antichi (Hawaii-Emperor, con la piega a 47 Ma). La loro natura è ancora oggetto di discussione.",
+      "spiegazioni_alternative": [
+        "Slab pull > ridge push > trascinamento basale.",
+        "Punti caldi: Hawaii, Islanda, Yellowstone."
+      ],
+      "esempio_svolto": [
+        "Placca Pacifica 7-10 cm/anno contro Eurasia 1-2: fattore 5-10.",
+        "Hawaii-Emperor: piega a circa 47 Ma."
+      ],
+      "prova": {
+        "domanda": "Quale forza è considerata la più importante per muovere le placche?",
+        "opzioni": [
+          "il ridge push, cioè la spinta alle dorsali",
+          "lo slab pull, cioè la trazione della lastra che sprofonda",
+          "la forza di marea dovuta alla Luna e al Sole",
+          "la rotazione terrestre che trascina i continenti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le placche con molta subduzione sono le più veloci."
+      },
+      "perche": "L'ordine di importanza delle forze è uno dei risultati meglio supportati dai dati di velocità e geometria delle placche; i pennacchi, al contrario, sono ancora discussi nella loro profondità e frequenza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il ciclo di Wilson.</b> J. Tuzo Wilson (1966) notò che gli oceani si aprono e si chiudono. Fasi: (1) <b>rifting</b> continentale (Rift dell'Africa orientale oggi); (2) <b>oceano giovane</b> (Mar Rosso); (3) <b>oceano maturo</b> con dorsali (Atlantico); (4) <b>inizio della subduzione</b> ai margini e restringimento (Pacifico); (5) <b>collisione</b> continentale e formazione di catene montuose (Mediterraneo che si chiude; Himalaya e Alpi); (6) <b>fine</b>: montagne che si erodono e ricomincia il ciclo. Durata tipica: 200-500 milioni di anni. Il ciclo ha lasciato tracce: i resti di antichi oceani sono le <b>ofioliti</b> (frammenti di crosta oceanica nelle catene montuose, per esempio nelle Alpi occidentali: il Monviso). Un esempio quantitativo: l'Atlantico si apre di circa 2,5 cm/anno: in 100 milioni di anni la distanza è 2500 km; la distanza Lisbona-New York di oggi è circa 5400 km.",
+      "spiegazioni_alternative": [
+        "Rift → oceano giovane → maturo → subduzione → collisione.",
+        "Ofioliti = resti di antica crosta oceanica nelle catene."
+      ],
+      "esempio_svolto": [
+        "2,5 cm/anno · 10⁸ anni = 2,5·10⁶ m = 2500 km.",
+        "Durata tipica del ciclo: 200-500 Ma."
+      ],
+      "prova": {
+        "domanda": "Che cosa sono le ofioliti?",
+        "opzioni": [
+          "rocce di origine vulcanica formate soltanto nei punti caldi",
+          "rocce metamorfiche formate soltanto ai margini dei continenti",
+          "depositi di sedimenti di mare poco profondo di epoca recente",
+          "frammenti di antica crosta oceanica inglobati in una catena"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Testimoni di oceani scomparsi, per esempio nelle Alpi."
+      },
+      "perche": "Il ciclo spiega perché rocce di fondo oceano si trovano su cime di 3000 metri e perché i continenti si uniscono in supercontinenti a intervalli di centinaia di milioni di anni (Z5sc21).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Strumenti e prove.</b> (1) <b>Sismologia</b>: gli ipocentri disegnano i piani di Wadati-Benioff, che mostrano la lastra in discesa. (2) <b>GPS</b>: misure dirette in mm/anno; l'Africa si avvicina all'Eurasia di circa 5 mm/anno; l'Italia ruota. (3) <b>Anomalie magnetiche</b> simmetriche ai lati delle dorsali (Vine-Matthews, 1963). (4) <b>Età del fondo oceanico</b>: la più antica circa 180-200 Ma, contro i 4 miliardi di anni di alcune rocce continentali: la crosta oceanica viene continuamente riciclata. Esempio: se due punti si allontanano di 2,5 cm/anno (2,5 cm · 10⁸ = 2500 km in 100 Ma) e la distanza oggi è 5000 km, quanto è stata l'apertura dell'oceano? Se la velocità è stata costante, la sua apertura sarebbe iniziata circa 200 milioni di anni fa. Con 5000 km e 2,5 cm/anno: t = 5·10⁸ cm/2,5 = <b>2·10⁸ anni</b>. È proprio l'età dell'Atlantico centrale (circa 180-200 Ma): un controllo a ritroso.",
+      "spiegazioni_alternative": [
+        "t = distanza/velocità: 5·10⁸ cm / 2,5 cm/anno = 2·10⁸ anni.",
+        "Fondale più antico 180-200 Ma: la crosta oceanica si ricicla."
+      ],
+      "esempio_svolto": [
+        "5000 km = 5·10⁸ cm; /2,5 = 2·10⁸ anni.",
+        "Africa-Eurasia: 5 mm/anno = 5 km per milione di anni."
+      ],
+      "prova": {
+        "domanda": "Perché il fondo oceanico non è più vecchio di circa 200 milioni di anni?",
+        "opzioni": [
+          "perché viene riciclato nel mantello nelle zone di subduzione",
+          "perché prima di allora gli oceani non esistevano affatto",
+          "perché le rocce oceaniche si dissolvono nell'acqua marina",
+          "perché i fondali più antichi sono stati coperti dai ghiacci"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si forma alle dorsali e scompare nelle fosse."
+      },
+      "perche": "Una teoria scientifica è forte quando indipendenti linee di prova convergono: sismologia, GPS, magnetismo e età dei fondali portano alla stessa conclusione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Flusso termico medio 92 mW/m² e flusso solare medio 340 W/m². Quante volte è maggiore il secondo? (arrotonda all'intero)",
+      "risposta_numerica": 3696,
+      "tolleranza": 40,
+      "suggerimento": "340/0,092.",
+      "spiegazione": "340/0,092 ≈ 3700."
+    },
+    {
+      "domanda": "Quanti milioni di anni servono a una roccia per percorrere 2900 km a 5 cm/anno?",
+      "risposta_numerica": 58,
+      "tolleranza": 1,
+      "suggerimento": "2,9·10⁸ cm / 5 cm/anno.",
+      "spiegazione": "5,8·10⁷ anni = 58 Ma."
+    },
+    {
+      "domanda": "Quale forza è considerata dominante nel moto delle placche?",
+      "opzioni": [
+        "il ridge push",
+        "la forza di marea",
+        "lo slab pull",
+        "il trascinamento dei venti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "lo slab pull",
+      "spiegazione": "La lastra che affonda tira la placca."
+    },
+    {
+      "domanda": "Che cosa produce una catena di vulcani sempre più antichi lungo la direzione del moto?",
+      "opzioni": [
+        "una faglia trasforme orizzontale lungo la placca",
+        "una zona di subduzione con angolo molto basso",
+        "un punto caldo fisso sotto una placca in movimento",
+        "un'unica grande eruzione dalla dorsale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un punto caldo fisso sotto una placca in movimento",
+      "spiegazione": "Hawaii-Emperor."
+    },
+    {
+      "domanda": "Due continenti si allontanano di 2,5 cm/anno. Dopo 80 milioni di anni, di quanti km?",
+      "risposta_numerica": 2000,
+      "tolleranza": 20,
+      "suggerimento": "2,5 cm/anno = 25 km per milione di anni.",
+      "spiegazione": "25 km/Ma · 80 = 2000 km."
+    },
+    {
+      "domanda": "In quale fase del ciclo di Wilson si trova oggi il Mar Rosso?",
+      "opzioni": [
+        "oceano giovane, dopo il rifting",
+        "collisione continentale con formazione di montagne",
+        "chiusura dell'oceano per subduzione",
+        "erosione finale della catena montuosa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "oceano giovane, dopo il rifting",
+      "spiegazione": "Africa e Arabia si stanno allontanando."
+    },
+    {
+      "domanda": "Che cosa dimostra l'età massima del fondo oceanico (circa 200 Ma)?",
+      "opzioni": [
+        "che prima di 200 Ma la Terra non aveva oceani",
+        "che i continenti si formano dopo gli oceani",
+        "che l'età della Terra è pari a 200 milioni di anni",
+        "che la crosta oceanica è continuamente riciclata"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "che la crosta oceanica è continuamente riciclata",
+      "spiegazione": "Rocce continentali sono molto più antiche (4 Ga)."
+    },
+    {
+      "domanda": "Quale strumento mostra direttamente il movimento attuale delle placche in mm/anno?",
+      "opzioni": [
+        "la datazione al carbonio-14",
+        "il GPS",
+        "l'analisi dei fossili",
+        "le fotografie aeree"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "il GPS",
+      "spiegazione": "Misure geodetiche a lunga base."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-20a",
+      "type": "problema",
+      "lez": "Z5sc20",
+      "liv": "base",
+      "titolo": "Calore interno e tempi del mantello",
+      "q": "Flusso geotermico medio 92 mW/m²; flusso solare medio 340 W/m²; spessore del mantello 2900 km; velocità 5 cm/anno.",
+      "dati": [
+        "0,092 W/m²",
+        "340 W/m²",
+        "2900 km",
+        "5 cm/anno"
+      ],
+      "parti": [
+        {
+          "q": "Quante volte il flusso solare è maggiore di quello geotermico (intero)?",
+          "sol": {
+            "v": 3696,
+            "tol": 5
+          },
+          "hint": [
+            "340 ÷ 0,092."
+          ],
+          "svolto": [
+            "340 ÷ 0,092 = 3696."
+          ]
+        },
+        {
+          "q": "Tempo per attraversare il mantello (milioni di anni).",
+          "sol": {
+            "v": 58,
+            "tol": 0.5
+          },
+          "hint": [
+            "2900 km = 2,9·10⁸ cm; divisi per 5."
+          ],
+          "svolto": [
+            "2,9·10⁸ ÷ 5 = 5,8·10⁷ anni = 58 Ma."
+          ]
+        },
+        {
+          "q": "Distanza percorsa a 2,5 cm/anno in 80 milioni di anni (km).",
+          "sol": {
+            "v": 2000,
+            "tol": 5
+          },
+          "hint": [
+            "2,5 cm/anno = 25 km/Ma."
+          ],
+          "svolto": [
+            "25 · 80 = 2000 km."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-20b",
+      "type": "ordina",
+      "lez": "Z5sc20",
+      "liv": "medio",
+      "titolo": "Il ciclo di Wilson",
+      "q": "Ordina le fasi di un ciclo di Wilson.",
+      "items": [
+        "Rifting continentale (Africa orientale)",
+        "Oceano giovane (Mar Rosso)",
+        "Oceano maturo con dorsale (Atlantico)",
+        "Inizio della subduzione e restringimento (Pacifico)",
+        "Collisione continentale e catena montuosa (Himalaya)"
+      ],
+      "nota": "Dopo la collisione la catena si erode e può ricominciare il ciclo."
+    },
+    {
+      "id": "esz5sc-20c",
+      "type": "problema",
+      "lez": "Z5sc20",
+      "liv": "verifica",
+      "titolo": "Quanto è antico un oceano",
+      "q": "L'Atlantico centrale si apre di circa 2,5 cm/anno. La superficie terrestre è 5,1·10¹⁴ m²; il flusso di calore totale uscente è circa 47 TW.",
+      "dati": [
+        "distanza attuale: 5000 km",
+        "2,5 cm/anno",
+        "47·10¹² W",
+        "5,1·10¹⁴ m²"
+      ],
+      "parti": [
+        {
+          "q": "Tempo di apertura se la velocità fosse costante (milioni di anni).",
+          "sol": {
+            "v": 200,
+            "tol": 2
+          },
+          "hint": [
+            "5·10⁸ cm ÷ 2,5 cm/anno."
+          ],
+          "svolto": [
+            "2·10⁸ anni = 200 Ma."
+          ]
+        },
+        {
+          "q": "Flusso medio per m² in mW/m².",
+          "sol": {
+            "v": 92,
+            "tol": 1
+          },
+          "hint": [
+            "47·10¹² ÷ 5,1·10¹⁴ W/m², poi ×1000."
+          ],
+          "svolto": [
+            "0,0922 W/m² = 92 mW/m²."
+          ]
+        },
+        {
+          "q": "Placca pacifica a 8 cm/anno per 50 milioni di anni: km percorsi.",
+          "sol": {
+            "v": 4000,
+            "tol": 10
+          },
+          "hint": [
+            "8 cm/anno = 80 km/Ma."
+          ],
+          "svolto": [
+            "80 · 50 = 4000 km."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-20ap",
+      "type": "aperta",
+      "lez": "Z5sc20",
+      "liv": "medio",
+      "titolo": "Che cosa muove le placche",
+      "q": "Descrivi le principali forze che muovono le placche e indica le prove che le placche si muovono.",
+      "parole": [
+        60,
+        130
+      ],
+      "traccia": [
+        "Quale forza è la più importante?",
+        "Quali strumenti misurano il moto?"
+      ],
+      "modello": "Il calore interno della Terra genera una lenta convezione nel mantello. Le placche sono mosse soprattutto dallo slab pull, cioè dalla trazione della lastra fredda e densa che sprofonda nelle zone di subduzione, e in parte dal ridge push, la spinta che si esercita alle dorsali oceaniche. Che le placche si muovano è provato dal GPS, che misura spostamenti di millimetri all'anno, dalle anomalie magnetiche simmetriche ai lati delle dorsali e dall'età del fondo oceanico, che non supera i 200 milioni di anni perché viene riciclato.",
+      "concetti": [
+        {
+          "k": "con",
+          "nome": "Convezione del mantello",
+          "sin": [
+            "convezione",
+            "calore"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sla",
+          "nome": "Slab pull",
+          "sin": [
+            "slab pull",
+            "trazione",
+            "sprofonda",
+            "subduzione"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "rid",
+          "nome": "Ridge push",
+          "sin": [
+            "ridge push",
+            "dorsal"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "gps",
+          "nome": "GPS",
+          "sin": [
+            "gps"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "mag",
+          "nome": "Anomalie magnetiche",
+          "sin": [
+            "magnetic"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "eta",
+          "nome": "Età del fondo oceanico",
+          "sin": [
+            "età del fondo",
+            "200 milioni",
+            "riciclat"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

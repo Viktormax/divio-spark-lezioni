@@ -1,0 +1,247 @@
+{
+  "id": "Z2la04",
+  "titolo": "La quarta declinazione: forme, genere e usi",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Fructus» può essere quattro cose diverse: soggetto singolare, genitivo singolare, soggetto plurale o oggetto plurale. È una piccola trappola della quarta declinazione. Per uscirne servono due abitudini: guardare l'aggettivo accanto e il verbo.",
+    "goals": [
+      "Declinare i nomi in -us e in -u",
+      "Riconoscere le quattro letture di fructus",
+      "Usare domus e le sue forme particolari",
+      "Tradurre frasi con nomi della quarta declinazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>quarta declinazione</b> ha il genitivo singolare in <b>-us</b>. I nomi sono per lo più maschili in <b>-us</b> (<i>fructus, exercitus, senatus</i>), pochi neutri in <b>-u</b> (<i>cornu, genu</i>) e alcuni femminili (<i>manus, domus</i>). Tema in <b>-u-</b>. Desinenze del maschile: -us, -us, -ui, -um, -u; plurale -us, -uum, -ibus, -us, -ibus. Il neutro <i>cornu</i> ha -u in quasi tutto il singolare e -ua al nominativo e accusativo plurale. Nota: il dativo plurale è <b>-ibus</b>, come nella terza declinazione.",
+      "spiegazioni_alternative": [
+        "Genitivo singolare in -us; dativo singolare -ui; ablativo singolare -u.",
+        "Neutri: cornu, cornus, cornu, cornu, cornu; cornua, cornuum, cornibus, cornua, cornibus."
+      ],
+      "esempio_svolto": [
+        "Declinare fructus al plurale",
+        "Nominativo: fructus. Genitivo: fructuum.",
+        "Dativo e ablativo: fructibus.",
+        "Accusativo: fructus."
+      ],
+      "prova": {
+        "domanda": "Qual è il genitivo plurale di «manus»?",
+        "opzioni": [
+          "manibus",
+          "manus",
+          "manuorum",
+          "manuum"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Nella quarta il genitivo plurale è -uum: manuum."
+      },
+      "perche": "La quarta è la declinazione delle forme «ripetute»: tante forme finiscono in -us. È il motivo per cui conviene sempre controllare il contesto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Perché <b>fructus</b> è ambiguo? Perché la stessa forma è: nominativo singolare, genitivo singolare, nominativo plurale, accusativo plurale. Come si risolve? Con il <b>contesto</b>. L'aggettivo concordato aiuta: «fructus <b>dulcis</b>» (singolare, nominativo/accusativo: dulcis è singolare). «Fructus <b>dulces</b>» (plurale: dulces è nominativo o accusativo plurale). Il verbo aiuta ancora di più: «Fructus dulces sunt»: soggetto plurale. «Pueri fructus carpunt»: «I ragazzi colgono i frutti»: fructus è oggetto (accusativo plurale). Prima cerca il verbo e il soggetto: la funzione di fructus segue.",
+      "spiegazioni_alternative": [
+        "Stessa forma, più letture: controlla aggettivo, verbo e funzione già occupata.",
+        "Il genitivo singolare in -us ha di solito un altro nome che lo regge."
+      ],
+      "esempio_svolto": [
+        "Leggere «Fructus arboris dulces sunt»",
+        "<b>Fructus</b>: plurale, perché dulces e sunt sono plurali.",
+        "<b>Arboris</b>: genitivo di arbor, «dell'albero».",
+        "«I frutti dell'albero sono dolci»."
+      ],
+      "prova": {
+        "domanda": "«Pueri fructus carpunt»: che caso è «fructus»?",
+        "opzioni": [
+          "Genitivo singolare, specificazione",
+          "Ablativo singolare, mezzo",
+          "Accusativo plurale, oggetto",
+          "Nominativo singolare, soggetto"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il soggetto è pueri (con carpunt, plurale). fructus resta come oggetto: accusativo plurale."
+      },
+      "perche": "Quando una forma ha più letture, non cercare di indovinare: elimina le possibilità impossibili (singolare/plurale col verbo, funzione già occupata)."
+    },
+    {
+      "testo": "<b>Domus</b> (la casa) ha forme della 2ª e della 4ª declinazione mischiate. Singolare: domus, domus, domui, <b>domum</b>, <b>domo</b>. Plurale: domus, <b>domuum</b> (anche domorum), domibus, <b>domus</b> (anche domos), domibus. Inoltre ha il <b>locativo</b> <b>domi</b> (a casa). Tre costrutti da ricordare, tutti <b>senza preposizione</b>: <b>domi</b> = «a casa» (stato in luogo); <b>domum</b> = «a casa» (moto a luogo); <b>domo</b> = «da casa» (moto da luogo). Esempi: «<b>Domi</b> mansi» (sono rimasto a casa), «<b>Domum</b> redeo» (torno a casa), «<b>Domo</b> discedunt» (partono da casa).",
+      "spiegazioni_alternative": [
+        "domi = a casa; domum = verso casa; domo = da casa.",
+        "Il locativo domi somiglia a un genitivo/dativo: non lo confondere."
+      ],
+      "esempio_svolto": [
+        "Scegliere la forma di «casa» in «torno a casa»",
+        "È un moto a luogo: serve l'accusativo senza preposizione.",
+        "Forma: <b>domum</b>.",
+        "«Domum redeo»."
+      ],
+      "prova": {
+        "domanda": "«Pueri domo discedunt» significa:",
+        "opzioni": [
+          "I ragazzi partono verso la casa",
+          "I ragazzi tornano a casa",
+          "I ragazzi stanno a casa",
+          "I ragazzi partono da casa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "domo è ablativo: moto da luogo (senza preposizione)."
+      },
+      "perche": "Con i nomi di città e con domus il moto non vuole preposizione: Romam (a Roma), Roma (da Roma), Romae (a Roma, stato). Domus segue lo stesso modello.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nomi della quarta declinazione da conoscere: <b>exercitus</b> (esercito), <b>senatus</b> (senato), <b>magistratus</b> (magistrato, magistratura), <b>adventus</b> (arrivo), <b>impetus</b> (assalto), <b>metus</b> (paura), <b>portus</b> (porto), <b>casus</b> (caso, caduta), <b>usus</b> (uso, esperienza), <b>manus</b> (mano, anche «schiera»), <b>domus</b>, <b>lacus</b> (lago), <b>vultus</b> (volto), <b>gradus</b> (passo, grado). Alcuni hanno derivati italiani evidenti: «senato», «impeto», «uso», «caso». <b>Manus</b>, <b>domus</b> e <b>porticus</b> sono femminili: conta quindi l'aggettivo: «<b>magna</b> manus» (una grande schiera), «<b>prima</b> manus» (la prima mano).",
+      "spiegazioni_alternative": [
+        "manus, domus, porticus, tribus, acus: femminili. Tutti gli altri nomi in -us della 4ª: maschili.",
+        "cornu, genu, veru: neutri."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Exercitus magno impetu hostes oppugnavit»",
+        "Soggetto: exercitus. Oggetto: hostes.",
+        "<b>Magno impetu</b>: ablativo di modo: «con grande impeto».",
+        "«L'esercito assalì i nemici con grande impeto»."
+      ],
+      "prova": {
+        "domanda": "Quale nome della quarta declinazione è femminile?",
+        "opzioni": [
+          "senatus",
+          "impetus",
+          "manus",
+          "exercitus"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "manus è un'eccezione: femminile (magna manus). Gli altri sono maschili."
+      },
+      "perche": "Non fidarti di -us per il genere: i nomi in -us della 4ª sono maschili, ma manus e domus sono femminili. L'aggettivo te lo dice.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Qual è il dativo singolare di «fructus»?",
+      "opzioni": [
+        "fructo",
+        "fructui",
+        "fructu",
+        "fructi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "fructui",
+      "spiegazione": "Nella quarta declinazione il dativo singolare è -ui."
+    },
+    {
+      "domanda": "Qual è il genitivo plurale di «exercitus»?",
+      "opzioni": [
+        "exercitus",
+        "exercitorum",
+        "exercitibus",
+        "exercituum"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "exercituum",
+      "spiegazione": "La quarta ha il genitivo plurale in -uum."
+    },
+    {
+      "domanda": "«Milites manibus pugnaverunt». «Manibus» è:",
+      "opzioni": [
+        "Dativo singolare: «alla mano»",
+        "Ablativo plurale: mezzo (con le mani)",
+        "Genitivo plurale: «delle mani»",
+        "Accusativo plurale: «le mani»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Ablativo plurale: mezzo (con le mani)",
+      "spiegazione": "manibus è dativo e ablativo plurale; qui è un ablativo di mezzo."
+    },
+    {
+      "domanda": "«Domum redeo» significa:",
+      "opzioni": [
+        "Parto da casa",
+        "Torno a casa",
+        "Vedo la casa",
+        "Sto a casa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Torno a casa",
+      "spiegazione": "domum, senza preposizione, indica il moto a luogo."
+    },
+    {
+      "domanda": "Quale frase ha «fructus» come soggetto plurale?",
+      "opzioni": [
+        "Puer fructum carpit",
+        "Fructus dulces in horto sunt",
+        "Fructus magnus est",
+        "Pater fructus arboris amat"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Fructus dulces in horto sunt",
+      "spiegazione": "dulces e sunt sono plurali: i frutti sono dolci. Nelle altre fructus è singolare o genitivo."
+    },
+    {
+      "domanda": "Quanti di questi nomi sono femminili: manus, exercitus, domus, senatus, porticus, cornu?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Femminili in -us: manus, domus, porticus.",
+      "spiegazione": "manus, domus e porticus sono femminili (3). cornu è neutro."
+    },
+    {
+      "domanda": "«Cornua» è:",
+      "opzioni": [
+        "Genitivo plurale",
+        "Nominativo singolare femminile",
+        "Ablativo singolare",
+        "Nominativo o accusativo plurale neutro"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Nominativo o accusativo plurale neutro",
+      "spiegazione": "cornu è neutro: al plurale cornua per nominativo e accusativo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-04-a",
+      "type": "completa",
+      "lez": "Z2la04",
+      "liv": "base",
+      "titolo": "Forme della quarta",
+      "q": "Completa con la forma richiesta.",
+      "righe": [
+        "Nominativo plurale di «fructus»: {{t:fructus}}",
+        "Genitivo plurale di «manus»: {{t:manuum}}",
+        "Dativo singolare di «exercitus»: {{t:exercitui}}",
+        "Ablativo plurale di «cornu»: {{t:cornibus}}",
+        "Il nome «manus» è {{s:maschile|*femminile|neutro}}."
+      ]
+    },
+    {
+      "id": "esz2la-04-b",
+      "type": "completa",
+      "lez": "Z2la04",
+      "liv": "medio",
+      "titolo": "Domus: tre usi",
+      "q": "Completa con la forma di domus e traduci.",
+      "righe": [
+        "Sto a casa: {{t:domi}} maneo.",
+        "Torno a casa: {{t:domum}} redeo.",
+        "Parto da casa: {{t:domo}} discedo.",
+        "<b>Pueri manibus fructus carpunt.</b>",
+        "Traduci: {{r:I ragazzi colgono i frutti con le mani|I fanciulli colgono i frutti con le mani|I ragazzi raccolgono i frutti con le mani}}"
+      ]
+    },
+    {
+      "id": "esz2la-04-c",
+      "type": "completa",
+      "lez": "Z2la04",
+      "liv": "verifica",
+      "titolo": "Quattro letture di «fructus»",
+      "q": "Per ogni frase, scegli la funzione di «fructus».",
+      "righe": [
+        "<b>Pueri fructus carpunt.</b> «fructus» è {{s:nominativo singolare|*accusativo plurale|genitivo singolare}}.",
+        "<b>Fructus dulces in horto sunt.</b> «fructus» è {{s:nominativo singolare|*nominativo plurale|accusativo singolare}}.",
+        "<b>Fructus arboris dulcis est.</b> «fructus» è {{s:*nominativo singolare|genitivo singolare|ablativo plurale}}.",
+        "<b>Magister fructuum copiam laudat.</b> «fructuum» è {{s:dativo singolare|*genitivo plurale|accusativo plurale}}."
+      ]
+    }
+  ]
+}

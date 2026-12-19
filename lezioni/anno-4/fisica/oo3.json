@@ -1,0 +1,130 @@
+{
+  "id": "oo3",
+  "titolo": "Polarizzazione, colore e dispersione",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Gli occhiali polarizzati tolgono i riflessi dall'acqua, l'arcobaleno separa i colori, il cielo è blu: tutto ciò dice qualcosa sulla natura trasversale e sulla frequenza della luce.",
+    "goals": [
+      "Spiegare la polarizzazione e la legge di Malus",
+      "Descrivere la dispersione",
+      "Spiegare l'arcobaleno",
+      "Capire perché il cielo è blu e il tramonto rosso"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La luce è un'onda <b>trasversale</b>: il campo elettrico oscilla ⟂ alla propagazione. La luce naturale ha polarizzazioni in tutte le direzioni; un <b>polarizzatore</b> lascia passare solo una. <b>Legge di Malus</b>: luce già polarizzata che attraversa un polarizzatore ruotato di θ ha intensità <b>I = I₀·cos²θ</b>. Due polarizzatori incrociati (90°) bloccano tutto. La luce riflessa da superfici (acqua, asfalto) è parzialmente polarizzata: gli occhiali polarizzati la filtrano.",
+      "spiegazioni_alternative": [
+        "Un polarizzatore è come una grata verticale per una corda: passano solo le oscillazioni verticali."
+      ],
+      "esempio_svolto": [
+        "Luce polarizzata I₀ = 100 W/m² su un polarizzatore a 60°",
+        "I = 100·cos²60° = 100·0,25 = <b>25 W/m²</b>"
+      ],
+      "prova": {
+        "domanda": "Due polarizzatori a 90° tra loro lasciano passare…",
+        "opzioni": [
+          "nulla",
+          "tutta la luce",
+          "metà",
+          "un quarto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos²90° = 0."
+      },
+      "perche": "Solo le onde trasversali possono essere polarizzate: il suono, longitudinale, non lo è. La polarizzazione fu la prova che la luce è trasversale. Luce naturale che attraversa un polarizzatore perde metà dell'intensità."
+    },
+    {
+      "testo": "<b>Dispersione e colore</b>. L'indice di rifrazione dipende da λ: nel vetro n è maggiore per il violetto che per il rosso, quindi il violetto devia di più: il <b>prisma</b> scompone la luce bianca (Newton). L'<b>arcobaleno</b>: gocce d'acqua che rifrangono, riflettono internamente e rifrangono di nuovo; il rosso esce a 42° dalla direzione opposta al Sole, il violetto a 40°. I colori sono lunghezze d'onda: rosso 700 nm, verde 550, violetto 400.",
+      "spiegazioni_alternative": [
+        "Una mela rossa riflette il rosso e assorbe gli altri colori. In luce blu pura apparirebbe nera."
+      ],
+      "esempio_svolto": [
+        "Vetro: n = 1,51 per il rosso e 1,53 per il violetto, incidenza 50°",
+        "θ_rosso = arcsin(0,766/1,51) ≈ 30,5°; θ_violetto ≈ 30,0°: separazione di mezzo grado."
+      ],
+      "prova": {
+        "domanda": "Il prisma scompone la luce bianca perché…",
+        "opzioni": [
+          "n dipende dal colore",
+          "assorbe i colori",
+          "la polarizza",
+          "la riflette"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dispersione."
+      },
+      "perche": "Il colore che vediamo è legato alla frequenza (che non cambia entrando nel mezzo), non alla lunghezza d'onda (che cambia). Gli oggetti ci appaiono colorati perché assorbono alcune frequenze e ne riflettono altre."
+    },
+    {
+      "testo": "<b>Perché il cielo è blu</b>. Le molecole dell'aria diffondono la luce con intensità proporzionale a <b>1/λ⁴</b> (diffusione di Rayleigh): il blu (450 nm) è diffuso circa 5-6 volte più del rosso (700 nm). Perciò il cielo da qualunque direzione appare blu. Al tramonto la luce attraversa molta più atmosfera: il blu è diffuso via e arriva quasi solo il rosso. Le nuvole (gocce grandi) diffondono tutti i colori allo stesso modo: sono bianche.",
+      "spiegazioni_alternative": [
+        "Più a lungo la luce attraversa l'aria, più blu perde. Al tramonto resta il rosso."
+      ],
+      "esempio_svolto": [
+        "Rapporto di diffusione blu/rosso (450 e 700 nm)",
+        "(700/450)⁴ ≈ <b>5,9</b>"
+      ],
+      "prova": {
+        "domanda": "La diffusione di Rayleigh è proporzionale a…",
+        "opzioni": [
+          "1/λ⁴",
+          "λ",
+          "1/λ",
+          "λ²"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Onde corte più diffuse."
+      },
+      "perche": "Le particelle molto più piccole di λ diffondono preferenzialmente le onde corte. Con particelle confrontabili a λ (gocce) la diffusione è uniforme."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Malus: I₀ = 40 W/m², θ = 45°: I (W/m²)",
+      "risposta_numerica": 20,
+      "tolleranza": 0.3,
+      "suggerimento": "cos²45° = 0,5.",
+      "spiegazione": "20."
+    },
+    {
+      "domanda": "I₀ → polarizzatore a 30°: frazione trasmessa",
+      "risposta_numerica": 0.75,
+      "tolleranza": 0.01,
+      "suggerimento": "cos²30°.",
+      "spiegazione": "0,75."
+    },
+    {
+      "domanda": "Quale colore devia di più in un prisma?",
+      "opzioni": [
+        "violetto",
+        "rosso",
+        "verde",
+        "giallo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "violetto",
+      "spiegazione": "n maggiore."
+    },
+    {
+      "domanda": "Rapporto diffusione 400/700 nm: (700/400)⁴",
+      "risposta_numerica": 9.4,
+      "tolleranza": 0.2,
+      "suggerimento": "1,75⁴.",
+      "spiegazione": "9,4."
+    },
+    {
+      "domanda": "Le onde sonore non si possono polarizzare perché sono…",
+      "opzioni": [
+        "longitudinali",
+        "trasversali",
+        "troppo lente",
+        "elettromagnetiche"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "longitudinali",
+      "spiegazione": "Solo le trasversali."
+    }
+  ]
+}

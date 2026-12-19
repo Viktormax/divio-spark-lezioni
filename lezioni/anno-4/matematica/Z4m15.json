@@ -1,0 +1,309 @@
+{
+  "id": "Z4m15",
+  "titolo": "Equivalenza e principio di Cavalieri",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una pila di monete dritta e una inclinata contengono le stesse monete: stesso volume. Questa idea semplice basta per ricavare il volume della sfera.",
+    "goals": [
+      "Definire solidi equivalenti",
+      "Enunciare il principio di Cavalieri",
+      "Calcolare il volume di un prisma obliquo",
+      "Ricavare i volumi di emisfero e sfera con Cavalieri",
+      "Risolvere problemi di equivalenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Due solidi sono <b>equivalenti</b> se hanno lo <b>stesso volume</b>, anche con forme diverse. Solidi congruenti sono sempre equivalenti, ma non il contrario: un cubo di lato 6 e un parallelepipedo 4 × 9 × 6 hanno volume 216, ma non si sovrappongono.",
+      "esempio_svolto": [
+        "Un cubo di lato 6 cm è equivalente a un parallelepipedo con base quadrata di lato 4 cm. Quanto è alto?",
+        "Volume del cubo: 6³ = 216 cm³. Area di base: 16 cm².",
+        "Altezza = 216/16 = <b>13,5 cm</b>.",
+        "Con un cilindro di raggio 3 cm: h = 216/(9π) = 24/π ≈ <b>7,64 cm</b>."
+      ],
+      "prova": {
+        "domanda": "Due solidi equivalenti hanno sempre…",
+        "opzioni": [
+          "lo stesso volume",
+          "la stessa forma",
+          "la stessa superficie",
+          "le stesse facce"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Equivalenti significa stesso volume; forma e superficie possono differire."
+      },
+      "perche": "L'equivalenza riguarda solo la quantità di spazio occupata. È il concetto giusto quando si fonde, si versa o si ricompone un materiale: la forma cambia, il volume resta."
+    },
+    {
+      "testo": "<b>Principio di Cavalieri</b>: se due solidi sono compresi tra due piani paralleli e ogni piano parallelo ai primi li taglia in sezioni di <b>area uguale</b>, i due solidi hanno lo <b>stesso volume</b>. Conseguenza: un prisma <b>obliquo</b> ha V = A<sub>base</sub>·h, dove h è l'<b>altezza</b> (distanza tra i piani delle basi), non lo spigolo laterale.",
+      "esempio_svolto": [
+        "Parallelepipedo obliquo con base rettangolare 5 × 4 e spigolo laterale di 10 inclinato di 60° sulla base.",
+        "Altezza = 10·sin 60° = 5√3 ≈ 8,66.",
+        "V = 20·5√3 = <b>100√3 ≈ 173,2</b>.",
+        "Non è 20·10 = 200: lo spigolo non è l'altezza."
+      ],
+      "prova": {
+        "domanda": "Prisma obliquo con base di area 12 e spigolo laterale 10 inclinato di 30° sulla base. Volume?",
+        "opzioni": [
+          "120",
+          "60",
+          "104",
+          "12"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "h = 10·sin 30° = 5, V = 12·5 = 60. Con 120 si userebbe lo spigolo come altezza."
+      },
+      "perche": "La pila di monete inclinata è fatta delle stesse monete di quella dritta: ogni sezione orizzontale è un cerchio uguale. Si sposta solo la posizione laterale, non l'area delle sezioni. Il principio prende il nome da Bonaventura Cavalieri, matematico del Seicento."
+    },
+    {
+      "testo": "Confronta a ogni quota x un <b>emisfero</b> di raggio r con un <b>cilindro</b> (raggio r, altezza r) a cui togli un <b>cono</b> con il vertice al centro della base inferiore e la base sulla faccia superiore. Emisfero: sezione di raggio √(r² − x²), area π(r² − x²). Cilindro meno cono: area πr² − πx². Sono <b>uguali</b>. Quindi V<sub>emisfero</sub> = πr³ − πr³/3 = <b>2πr³/3</b> e la sfera ha <b>V = 4πr³/3</b>.",
+      "approfondimento": "Anche il cono si ricava così: a distanza x dal vertice la sezione ha area πr²·(x/h)², la stessa di una piramide con base di area πr² e stessa altezza. Cono e piramide con basi equivalenti e stessa altezza hanno lo stesso volume: V = ⅓·A·h.",
+      "esempio_svolto": [
+        "Raggio 3: emisfero = ⅔·π·27 = <b>18π ≈ 56,55</b>.",
+        "Cilindro (r = 3, h = 3) = 27π; cono = 9π; differenza = 18π ✓.",
+        "Sfera intera: 36π ≈ <b>113,10</b>."
+      ],
+      "prova": {
+        "domanda": "Volume di una sfera di raggio 3?",
+        "opzioni": [
+          "36π",
+          "12π",
+          "27π",
+          "108π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4/3·π·3³ = 4/3·27π = 36π."
+      },
+      "perche": "A quota x il cono ha una sezione circolare di raggio x, perché alto quanto il suo raggio. Resta una corona di area πr² − πx². L'emisfero ha area π(r² − x²) per il teorema di Pitagora.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nei problemi di equivalenza il volume si conserva: si <b>uguagliano i volumi</b> e si risolve per l'incognita. Esempi tipici: una sfera che si scioglie in un cono, oggetti piccoli ricavati da uno grande.",
+      "esempio_svolto": [
+        "Una pallina di gelato (sfera, r = 3 cm) si scioglie in un cono di raggio 6 cm. Altezza del cono perché sia pieno?",
+        "Volume della sfera: 4/3·π·27 = 36π.",
+        "Cono: ⅓·π·6²·h = 12πh.",
+        "12πh = 36π, quindi h = <b>3 cm</b>.",
+        "Da una sfera di raggio 6 cm si ricavano sfere di raggio 3 cm: (6/3)³ = <b>8</b> sfere."
+      ],
+      "prova": {
+        "domanda": "Una sfera di raggio 6 cm viene fusa e se ne ricavano sfere di raggio 3 cm. Quante?",
+        "opzioni": [
+          "2",
+          "4",
+          "16",
+          "8"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "I volumi stanno come i cubi dei raggi: (6/3)³ = 8."
+      },
+      "perche": "La forma cambia, il volume no. Tra solidi simili i volumi stanno come il cubo del rapporto di similitudine: una sfera di raggio doppio ha un volume otto volte maggiore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Parallelepipedo obliquo con base di area 30 e spigolo laterale 8 inclinato di 30° sulla base. Volume?",
+      "risposta_numerica": 120,
+      "tolleranza": 0.01,
+      "suggerimento": "Altezza = spigolo·sin 30°.",
+      "spiegazione": "h = 4, V = 30·4 = 120."
+    },
+    {
+      "domanda": "Un cubo di lato 6 è equivalente a un parallelepipedo con base quadrata di lato 4. Altezza del parallelepipedo.",
+      "risposta_numerica": 13.5,
+      "tolleranza": 0.01,
+      "suggerimento": "Uguaglia i volumi: 216 = 16·h.",
+      "spiegazione": "h = 216/16 = 13,5."
+    },
+    {
+      "domanda": "Volume di un emisfero di raggio 3, in unità di π.",
+      "risposta_numerica": 18,
+      "tolleranza": 0.01,
+      "suggerimento": "⅔·π·r³.",
+      "spiegazione": "⅔·27 = 18, cioè 18π."
+    },
+    {
+      "domanda": "Per applicare il principio di Cavalieri a due solidi tra due piani paralleli serve che…",
+      "opzioni": [
+        "le sezioni alla stessa quota abbiano area uguale",
+        "i due solidi abbiano la stessa forma esterna",
+        "le basi siano poligoni regolari con gli stessi lati",
+        "i solidi abbiano lo stesso numero di facce"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "le sezioni alla stessa quota abbiano area uguale",
+      "spiegazione": "La condizione riguarda le aree delle sezioni alla stessa quota."
+    },
+    {
+      "domanda": "Una sfera di raggio 3 si scioglie in un cono di raggio 6. Altezza del cono perché sia pieno.",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Uguaglia 4/3·π·27 con ⅓·π·36·h.",
+      "spiegazione": "36π = 12πh, quindi h = 3."
+    },
+    {
+      "domanda": "Una pila di 50 monete viene inclinata senza togliere nessuna moneta. Rispetto alla pila dritta il volume è…",
+      "opzioni": [
+        "minore",
+        "maggiore",
+        "uguale",
+        "dipende dall'angolo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "uguale",
+      "spiegazione": "Ogni sezione orizzontale resta un cerchio uguale: per Cavalieri il volume è lo stesso."
+    },
+    {
+      "domanda": "Una sfera di raggio 6 viene fusa e se ne ricavano sfere di raggio 3. Quante?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "I volumi stanno come i cubi dei raggi.",
+      "spiegazione": "(6/3)³ = 8."
+    },
+    {
+      "domanda": "Anna calcola il volume di un prisma obliquo con base di area 20 e spigolo 10 come 20·10 = 200. Perché è sbagliato?",
+      "opzioni": [
+        "La base va moltiplicata per 3",
+        "Lo spigolo non è l'altezza del prisma",
+        "Va divisa per 3 come nelle piramidi",
+        "Il prisma obliquo ha volume diverso"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Lo spigolo non è l'altezza del prisma",
+      "spiegazione": "Serve la distanza tra i piani delle basi, che è minore dello spigolo se il prisma è inclinato."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m2-15a",
+      "type": "ordina",
+      "lez": "Z4m15",
+      "mod": "gs",
+      "liv": "base",
+      "titolo": "Volume dell’emisfero con Cavalieri",
+      "q": "Ordina i passaggi che portano al volume dell’emisfero.",
+      "items": [
+        "A quota x l’emisfero ha una sezione di raggio √(r² − x²), area π(r² − x²).",
+        "A quota x il cilindro senza il cono ha una corona di area πr² − πx².",
+        "Le due sezioni hanno la stessa area a ogni quota.",
+        "Per il principio di Cavalieri i due solidi hanno lo stesso volume.",
+        "Volume dell’emisfero = πr³ − πr³/3 = 2πr³/3."
+      ],
+      "nota": "Il cilindro ha raggio r e altezza r; il cono ha vertice al centro della base inferiore e base sulla faccia superiore."
+    },
+    {
+      "id": "esz4m2-15b",
+      "type": "espressione",
+      "lez": "Z4m15",
+      "mod": "gs",
+      "liv": "medio",
+      "titolo": "Emisfero come differenza",
+      "q": "Per r = 3 scrivi il volume dell’emisfero come differenza tra cilindro (r, h = r) e cono (r, h = r) e semplifica in funzione di π.",
+      "start": "pi*3^3-1/3*pi*3^3",
+      "forma": [
+        "ris"
+      ],
+      "ris": "18*pi",
+      "min": 3,
+      "hint": [
+        "Il cilindro vale π·r²·r = 27π, il cono un terzo."
+      ],
+      "svolto": [
+        {
+          "e": "27*pi-9*pi",
+          "c": "cono = ⅓·27π"
+        },
+        {
+          "e": "18*pi",
+          "c": "differenza"
+        }
+      ],
+      "errs": [
+        {
+          "e": "27*pi/3",
+          "msg": "Hai preso solo il cono: l’emisfero è cilindro meno cono."
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-15c",
+      "type": "problema",
+      "lez": "Z4m15",
+      "mod": "gs",
+      "liv": "verifica",
+      "titolo": "Gelato, sfere e prisma obliquo",
+      "min": 10,
+      "q": "Una pallina di gelato ha raggio 4 cm.",
+      "dati": [
+        "r = 4 cm"
+      ],
+      "parti": [
+        {
+          "q": "Volume della pallina (cm³, due decimali).",
+          "sol": {
+            "v": 268.08,
+            "u": "cm^3",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "V = 4/3·π·r³."
+          ],
+          "svolto": [
+            "4/3·π·64 = 256π/3 ≈ 268,08 cm³."
+          ]
+        },
+        {
+          "q": "La pallina si scioglie in un cono di raggio 8 cm. Quanto deve essere alto perché sia pieno?",
+          "sol": {
+            "v": 4,
+            "u": "cm"
+          },
+          "hint": [
+            "Uguaglia 256π/3 con ⅓·π·64·h."
+          ],
+          "svolto": [
+            "64πh/3 = 256π/3, quindi h = 4 cm."
+          ]
+        },
+        {
+          "q": "Quante palline di raggio 2 cm si ottengono fondendo quella di raggio 4 cm?",
+          "sol": {
+            "v": 8
+          },
+          "hint": [
+            "I volumi stanno come i cubi dei raggi."
+          ],
+          "errs": [
+            {
+              "v": 2,
+              "msg": "Il volume cresce con il cubo del raggio, non linearmente."
+            }
+          ],
+          "svolto": [
+            "(4/2)³ = 8."
+          ]
+        },
+        {
+          "q": "Un parallelepipedo obliquo ha base 8 cm × 6 cm e spigolo laterale di 10 cm inclinato di 30° sulla base. Volume (cm³).",
+          "sol": {
+            "v": 240,
+            "u": "cm^3"
+          },
+          "hint": [
+            "L’altezza è lo spigolo per sin 30°."
+          ],
+          "errs": [
+            {
+              "v": 480,
+              "msg": "Hai usato lo spigolo (10 cm) come altezza: l’altezza è 10·sin 30° = 5 cm."
+            }
+          ],
+          "svolto": [
+            "h = 10·0,5 = 5 cm; V = 48·5 = 240 cm³."
+          ]
+        }
+      ]
+    }
+  ]
+}

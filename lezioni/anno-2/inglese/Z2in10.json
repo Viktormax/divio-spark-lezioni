@@ -1,0 +1,323 @@
+{
+  "id": "Z2in10",
+  "titolo": "La forma passiva: present simple e past simple",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "«The Mona Lisa was painted by Leonardo.» Non dice «Leonardo painted the Mona Lisa»: mette al centro il quadro, non l'autore. Quando ti interessa l'oggetto, o quando non sai (o non importa) chi ha fatto l'azione, l'inglese usa la forma passiva.",
+    "goals": [
+      "Formare la passiva con be + participio passato",
+      "Passare da una frase attiva a una passiva",
+      "Usare by + chi agisce solo quando serve",
+      "Distinguere passiva al presente e al passato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nella <b>frase attiva</b> il soggetto <b>fa</b> l'azione: <i>Leonardo painted the Mona Lisa.</i> Nella <b>frase passiva</b> il soggetto <b>subisce</b> l'azione: <i>The Mona Lisa was painted by Leonardo.</i> Struttura: <b>soggetto + be + participio passato</b> (+ <i>by</i> + chi agisce). Il tempo della frase è dato da <b>be</b>: <i>is/are</i> al presente, <i>was/were</i> al passato.",
+      "esempio_svolto": [
+        "Trasforma una frase",
+        "Attiva: «Maria writes the reports.»",
+        "1) L'oggetto (the reports) diventa soggetto.",
+        "2) be al presente plurale: are + participio written.",
+        "Passiva: The reports are written by Maria."
+      ],
+      "prova": {
+        "domanda": "Quale frase è la passiva di «They build houses here»?",
+        "opzioni": [
+          "Houses were building here.",
+          "Houses are built here.",
+          "Houses are build here.",
+          "Houses built here."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Present simple passivo: are + participio built."
+      },
+      "perche": "Pensa alla passiva come a un cambio di inquadratura: nella attiva la telecamera è sulla persona che agisce, nella passiva è sull'oggetto. Il significato è lo stesso, cambia ciò di cui parli.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Present simple passivo</b>: <b>am / is / are + participio passato</b>. <i>The shops are closed on Sunday. English is spoken here. I am taught by a great teacher.</i> Negativa: <i>isn't / aren't + participio</i>. Domanda: <i>Is the car repaired?</i> <i>Where are these cheeses made?</i> Si usa per dire che cosa si fa di solito, per descrivere processi e prodotti.",
+      "esempio_svolto": [
+        "Scrivi la passiva",
+        "Attiva: «People speak Spanish in Mexico.»",
+        "Soggetto nuovo: Spanish.",
+        "Present simple: is + spoken.",
+        "Passiva: Spanish is spoken in Mexico."
+      ],
+      "prova": {
+        "domanda": "Completa: «Football ___ by millions of people.»",
+        "opzioni": [
+          "plays",
+          "are played",
+          "is played",
+          "is playing"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Soggetto singolare e present simple passivo: is + participio."
+      },
+      "perche": "Una domanda utile: «Chi fa l'azione?» Se la risposta è «nessuno in particolare» o «la gente in generale», la passiva è la scelta naturale: <i>Wine is produced in Italy.</i>",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Past simple passivo</b>: <b>was / were + participio passato</b>. <i>The bridge was built in 1950. These paintings were stolen last night.</i> Negativa: <i>wasn't / weren't + participio</i>. Domanda: <i>When was Rome founded? Were the windows broken?</i> Il participio è lo stesso del present perfect: <i>write → written, steal → stolen</i>.",
+      "esempio_svolto": [
+        "Metti al passato",
+        "Presente: «The museum is visited by many tourists.»",
+        "Cambio be: is → was.",
+        "Passato: The museum was visited by many tourists.",
+        "Plurale: The museums were visited by many tourists."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "The letter is writed by my aunt.",
+          "The letter were written by my aunt.",
+          "The letter was written by my aunt.",
+          "The letter was wrote by my aunt."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Was + participio (written), soggetto singolare."
+      },
+      "perche": "Il tempo della frase passiva si vede soltanto in <i>be</i>. Il participio non cambia mai: per questo conviene conoscere bene i participi irregolari.",
+      "interattivo": true
+    },
+    {
+      "testo": "Quando si dice <b>by + chi agisce</b>? Solo se l'informazione è <b>utile</b>: <i>The Divine Comedy was written by Dante.</i> Si omette se chi agisce è ovvio, sconosciuto o poco importante: <i>My bike was stolen</i> (non so chi). <i>The streets are cleaned every night</i> (il comune, è ovvio). Il pronome dopo by passa al caso complemento: <i>by him, by her, by them</i>, non <i>by he</i>.",
+      "esempio_svolto": [
+        "Decidi se serve by",
+        "Frase: «The Eiffel Tower was built ___.»",
+        "Per una torre famosa, l'autore (Gustave Eiffel) è interessante: by Gustave Eiffel.",
+        "Se il punto è «quando», si dice: in 1889.",
+        "Passiva: The Eiffel Tower was built in 1889."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "This song was sung by she.",
+          "This song sung by her.",
+          "This song was sung for she.",
+          "This song was sung by her."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Dopo by si usa il pronome complemento: her."
+      },
+      "perche": "La passiva senza by è molto frequente nei giornali e nei cartelli: <i>Smoking is not allowed. Cars are washed here.</i> Nessuno dice chi, perché non serve.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tre errori comuni. 1) <b>Dimenticare be</b>: <i>The house built in 1900</i> è sbagliato, serve <i>was built</i>. 2) <b>Verbo base invece del participio</b>: <i>was make</i> è sbagliato, serve <i>was made</i>. 3) <b>Soggetto e be che non si accordano</b>: <i>The windows was broken</i> è sbagliato, serve <i>were broken</i>. In più, i verbi che non hanno oggetto (come <i>arrive, happen, sleep</i>) <b>non</b> si mettono in passiva.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «These cakes was made by my brother.»",
+        "Soggetto plurale: serve were.",
+        "Frase corretta: These cakes were made by my brother.",
+        "Controllo: made è il participio di make."
+      ],
+      "prova": {
+        "domanda": "Quale frase NON può essere passiva?",
+        "opzioni": [
+          "The thief was arrested yesterday.",
+          "The cake was eaten yesterday.",
+          "The windows were cleaned yesterday.",
+          "The accident happened yesterday."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Happen non ha oggetto: non esiste «was happened»."
+      },
+      "perche": "Controllo a tre passi: 1) c'è be al tempo giusto? 2) il participio è quello giusto? 3) be concorda con il soggetto? Poi chiediti se il verbo ha un oggetto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase è passiva?",
+      "opzioni": [
+        "The children ate the pizza.",
+        "The children were eating the pizza.",
+        "The children are eating.",
+        "The pizza was eaten by the children."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "The pizza was eaten by the children.",
+      "spiegazione": "Soggetto che subisce l'azione: was + participio."
+    },
+    {
+      "domanda": "Completa: «Rice ___ in Asia.»",
+      "opzioni": [
+        "are grown",
+        "is grown",
+        "is growing",
+        "grows"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "is grown",
+      "spiegazione": "Present simple passivo: is + participio."
+    },
+    {
+      "domanda": "Completa: «These houses ___ in 1990.»",
+      "opzioni": [
+        "was built",
+        "are built",
+        "built",
+        "were built"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "were built",
+      "spiegazione": "Soggetto plurale al passato: were + participio."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Spanish isn't speak in Brazil.",
+        "Spanish not is spoken in Brazil.",
+        "Spanish isn't spoken in Brazil.",
+        "Spanish doesn't spoken in Brazil."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Spanish isn't spoken in Brazil.",
+      "spiegazione": "Negativa passiva: isn't + participio."
+    },
+    {
+      "domanda": "Quale domanda è corretta?",
+      "opzioni": [
+        "When did this castle built?",
+        "When this castle was built?",
+        "When was this castle build?",
+        "When was this castle built?"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "When was this castle built?",
+      "spiegazione": "Domanda passiva al passato: was + soggetto + participio."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "My phone was steal yesterday.",
+        "My phone was stolen yesterday.",
+        "My phone was taken yesterday.",
+        "My phone was lost yesterday."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "My phone was steal yesterday.",
+      "spiegazione": "Il participio di steal è stolen."
+    },
+    {
+      "domanda": "Passiva di «Someone cleans the classroom every day»:",
+      "opzioni": [
+        "The classroom is cleaned every day.",
+        "The classroom cleans every day.",
+        "The classroom is cleaning every day.",
+        "The classroom was cleaned every day."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "The classroom is cleaned every day.",
+      "spiegazione": "Present simple passivo; chi pulisce non serve."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in10-a",
+      "type": "completa",
+      "lez": "Z2in10",
+      "liv": "base",
+      "titolo": "Present e past simple passivo",
+      "q": "Scrivi la forma passiva del verbo tra parentesi.",
+      "lingua": "en",
+      "righe": [
+        "English {{t:is spoken}} (speak) in many countries.",
+        "These cakes {{t:were made}} (make) by my grandmother.",
+        "The museum {{t:is visited}} (visit) by thousands of tourists every year.",
+        "The bridge {{t:was built}} (build) in 1950."
+      ],
+      "hint": [
+        "Be + participio passato. Presente: is/are. Passato: was/were."
+      ],
+      "svolto": [
+        "Present simple passivo: is spoken.",
+        "Past simple passivo plurale: were made.",
+        "Present simple passivo: is visited.",
+        "Past simple passivo: was built."
+      ]
+    },
+    {
+      "id": "esz2in10-b",
+      "type": "problema",
+      "lez": "Z2in10",
+      "liv": "medio",
+      "titolo": "Da attiva a passiva",
+      "q": "Scegli la versione passiva di ogni frase.",
+      "lingua": "en",
+      "min": 6,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Attiva: «People speak Spanish in Mexico.»",
+          "o": [
+            "Spanish is speaking in Mexico.",
+            "Spanish are spoken in Mexico.",
+            "Spanish is spoken in Mexico.",
+            "Spanish speaks in Mexico."
+          ],
+          "a": 2,
+          "svolto": [
+            "Present simple passivo: is spoken."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Attiva: «Leonardo painted the Mona Lisa.»",
+          "o": [
+            "The Mona Lisa painted by Leonardo.",
+            "The Mona Lisa is painted by Leonardo.",
+            "The Mona Lisa were painted by Leonardo.",
+            "The Mona Lisa was painted by Leonardo."
+          ],
+          "a": 3,
+          "svolto": [
+            "Past simple passivo: was painted."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Attiva: «Someone stole my bike.»",
+          "o": [
+            "My bike is stolen.",
+            "My bike stolen by someone.",
+            "My bike was stolen.",
+            "My bike was stole."
+          ],
+          "a": 2,
+          "svolto": [
+            "Steal, stole, stolen. Chi agisce (someone) si omette."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «This song was ___ by a famous singer.» (write)",
+          "sol": [
+            "written"
+          ],
+          "svolto": [
+            "Il participio di write è written."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in10-c",
+      "type": "ordina",
+      "lez": "Z2in10",
+      "liv": "verifica",
+      "titolo": "Una frase passiva",
+      "q": "Metti in ordine i pezzi della frase.",
+      "lingua": "en",
+      "items": [
+        "The Eiffel Tower",
+        "was built",
+        "by Gustave Eiffel",
+        "for the 1889 World's Fair."
+      ],
+      "nota": "Soggetto, was + participio, by + chi agisce, complemento."
+    }
+  ]
+}

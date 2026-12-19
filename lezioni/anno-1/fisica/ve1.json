@@ -1,0 +1,210 @@
+{
+  "id": "ve1",
+  "titolo": "Scalari, vettori e somma",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "\"Cammina 5 km\" non basta per ritrovare qualcuno: in che direzione? Alcune grandezze hanno bisogno di un numero e di una direzione. Sono i vettori, e si sommano con una regola tutta loro.",
+    "goals": [
+      "Distinguere scalari e vettori",
+      "Rappresentare un vettore con modulo, direzione e verso",
+      "Sommare vettori con la regola del parallelogramma",
+      "Capire perché 3 + 4 non fa sempre 7"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>grandezza scalare</b> è descritta da un solo numero (con l'unità): massa, tempo, temperatura, energia. Una <b>grandezza vettoriale</b> richiede tre informazioni: <b>modulo</b> (quanto vale), <b>direzione</b> (la retta su cui agisce) e <b>verso</b> (uno dei due sensi sulla retta). Si disegna come una <b>freccia</b>: la lunghezza è il modulo, la retta è la direzione, la punta indica il verso. Sono vettori lo spostamento, la velocità, l'accelerazione, la forza.",
+      "spiegazioni_alternative": [
+        "Il test: ha senso chiedere \"in che direzione?\" Se sì (spostamento, forza), è un vettore. Se no (massa, tempo), è uno scalare.",
+        "Come le indicazioni stradali: \"2 km\" (modulo) \"verso nord\" (direzione e verso)."
+      ],
+      "esempio_svolto": [
+        "Classifica",
+        "Temperatura → scalare",
+        "Velocità dell'auto con direzione → vettore",
+        "Massa → scalare",
+        "Forza di gravità → <b>vettore</b> (verso il basso)"
+      ],
+      "prova": {
+        "domanda": "Quale è una grandezza vettoriale?",
+        "opzioni": [
+          "Forza",
+          "Massa",
+          "Tempo",
+          "Temperatura"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ha modulo, direzione e verso."
+      },
+      "perche": "Se spingi un carrello con 20 N verso destra o verso sinistra il risultato è opposto: il solo \"20 N\" non basta. Per le grandezze scalari invece \"20 °C\" dice tutto: non ha senso chiedersi \"20 gradi verso dove?\"."
+    },
+    {
+      "testo": "<b>Somma di vettori, caso semplice</b>. Due vettori nella <b>stessa direzione e stesso verso</b> si sommano: i moduli si <b>sommano</b> (3 N + 4 N = 7 N). Nella <b>stessa direzione ma verso opposto</b> i moduli si <b>sottraggono</b> e il risultato ha il verso del più grande (3 N verso destra + 4 N verso sinistra = 1 N verso sinistra). Per <b>direzioni qualsiasi</b> non basta sommare i numeri: serve la geometria.",
+      "spiegazioni_alternative": [
+        "Metti un segno: verso destra \"+\" e verso sinistra \"−\". Poi fai la somma algebrica normale: +3 −4 = −1."
+      ],
+      "esempio_svolto": [
+        "Tiro alla fune: A tira 400 N a sinistra, B 380 N a destra",
+        "Scegli destra positiva: −400 + 380 = <b>−20 N</b>",
+        "La risultante è 20 N verso sinistra."
+      ],
+      "prova": {
+        "domanda": "5 N verso destra e 8 N verso sinistra: la risultante è…",
+        "opzioni": [
+          "3 N verso sinistra",
+          "13 N verso sinistra",
+          "3 N verso destra",
+          "13 N verso destra"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "8 − 5 = 3, verso del più grande."
+      },
+      "perche": "Il tiro alla fune è l'esempio perfetto: squadre che tirano in versi opposti con 400 N e 380 N non producono 780 N, ma 20 N (a favore della più forte). I vettori portano con sé il verso e quindi possono annullarsi."
+    },
+    {
+      "testo": "<b>Regola del parallelogramma</b> (e metodo punta-coda). Per sommare A e B in direzioni diverse: disegna i due vettori con la <b>stessa origine</b>, completa il parallelogramma con i lati paralleli: il <b>vettore somma R</b> è la diagonale uscente dall'origine. Equivalentemente: attacca la coda di B alla punta di A; R va dalla coda di A alla punta di B. Il modulo di R dipende dall'<b>angolo</b> tra i due vettori: massimo (somma dei moduli) se sono paralleli e concordi, minimo (differenza) se opposti. Muovi gli angoli nella simulazione.",
+      "spiegazioni_alternative": [
+        "Metodo punta-coda: cammina 3 m verso est e poi 4 m verso nord. Dalla partenza all'arrivo la freccia somma è l'ipotenusa: 5 m (non 7 m).",
+        "Nella simulazione porta i due vettori sullo stesso angolo: somma dei moduli. Poi mettili opposti (angolo 180° tra loro): differenza."
+      ],
+      "esempio_svolto": [
+        "A = 3 m verso est, B = 4 m verso nord (angolo retto)",
+        "R = √(3² + 4²) = <b>5 m</b>",
+        "Direzione: 53° a nord di est (tan θ = 4/3)."
+      ],
+      "prova": {
+        "domanda": "Due forze perpendicolari di 6 N e 8 N hanno risultante di modulo…",
+        "opzioni": [
+          "10 N",
+          "14 N",
+          "2 N",
+          "48 N"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pitagora: √(36 + 64) = 10."
+      },
+      "perche": "La regola nasce dall'esperienza: due persone che tirano una barca con due corde formano un angolo; la barca si muove lungo la diagonale, e il modulo della forza totale è <b>minore</b> della somma dei moduli se le corde non sono parallele. Il parallelogramma \"calcola\" questo effetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Differenza e prodotto per uno scalare</b>. Il vettore <b>−A</b> ha lo stesso modulo di A e verso opposto. La <b>differenza</b> A − B è la somma A + (−B). Moltiplicare un vettore per uno scalare k cambia il modulo di k volte (e il verso se k è negativo): 2A è lungo il doppio; −3A è triplo e opposto. Le leggi della fisica sono scritte in modo vettoriale: F = m·a vuol dire che a ha la <b>stessa direzione e verso</b> di F.",
+      "spiegazioni_alternative": [
+        "A − B = \"da B ad A\": è il vettore che porta la punta di B alla punta di A."
+      ],
+      "esempio_svolto": [
+        "A = 5 m/s, B = 3 m/s nello stesso verso",
+        "A − B = 5 − 3 = <b>2 m/s</b> nello stesso verso.",
+        "Se B fosse opposto: A − B = 5 + 3 = <b>8 m/s</b>."
+      ],
+      "prova": {
+        "domanda": "Il vettore −A rispetto ad A è…",
+        "opzioni": [
+          "uguale in modulo, verso opposto",
+          "doppio",
+          "perpendicolare",
+          "più piccolo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cambia solo il verso."
+      },
+      "perche": "La velocità relativa è una differenza di vettori: se due auto vanno nella stessa direzione a 100 e 80 km/h, la velocità dell'una rispetto all'altra è 20 km/h; se vanno in versi opposti è 180 km/h. Il segno (il verso) fa la differenza."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale grandezza è scalare?",
+      "opzioni": [
+        "energia",
+        "forza",
+        "velocità",
+        "spostamento"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "energia",
+      "spiegazione": "Ha solo un valore."
+    },
+    {
+      "domanda": "Due forze concordi di 7 N e 9 N: modulo della risultante (N):",
+      "risposta_numerica": 16,
+      "tolleranza": 0.1,
+      "suggerimento": "Stesso verso: si sommano.",
+      "spiegazione": "16."
+    },
+    {
+      "domanda": "Due forze opposte di 7 N e 9 N: modulo della risultante (N):",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Si sottraggono.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Due vettori perpendicolari di 9 e 12 unità: il modulo della somma è…",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "Pitagora.",
+      "spiegazione": "√(81+144) = 15."
+    },
+    {
+      "domanda": "Il modulo della somma di due vettori è massimo se l'angolo tra loro è…",
+      "opzioni": [
+        "0°",
+        "90°",
+        "180°",
+        "270°"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0°",
+      "spiegazione": "Paralleli e concordi: i moduli si sommano."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esf1-ve1-a",
+      "type": "problema",
+      "lez": "ve1",
+      "liv": "medio",
+      "titolo": "Due forze perpendicolari",
+      "q": "Su un punto agiscono due forze perpendicolari tra loro: 30 N verso est e 40 N verso nord.",
+      "dati": [
+        "F₁ = 30 N",
+        "F₂ = 40 N",
+        "angolo tra le forze = 90°"
+      ],
+      "parti": [
+        {
+          "q": "Quanto vale la forza risultante?",
+          "sol": {
+            "v": 50,
+            "u": "N"
+          },
+          "hint": [
+            "Le forze formano i cateti di un triangolo rettangolo."
+          ],
+          "errs": [
+            {
+              "v": 70,
+              "msg": "Le forze non sono nella stessa direzione: non si sommano i moduli. Usa Pitagora."
+            }
+          ],
+          "svolto": [
+            "R = √(30² + 40²) = √2500 = 50 N."
+          ]
+        },
+        {
+          "q": "Che angolo forma la risultante con la forza di 30 N? Scrivi i gradi (un decimale non serve: arrotonda all’unità).",
+          "sol": {
+            "v": 53,
+            "tol": 1
+          },
+          "hint": [
+            "tan θ = 40/30."
+          ],
+          "svolto": [
+            "θ = arctan(40/30) ≈ 53°."
+          ]
+        }
+      ]
+    }
+  ]
+}

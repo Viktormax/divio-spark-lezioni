@@ -1,0 +1,457 @@
+{
+  "id": "Z4fi13",
+  "titolo": "Hume: dalle impressioni alla causalità",
+  "anno": 4,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Hai visto mille volte una palla colpirne un'altra e farla muovere. Hai mai visto la «causa»? Hume risponde: hai visto una palla che si muove, poi un'altra che si muove. Il legame fra le due non l'ha visto nessuno.",
+    "goals": [
+      "Distinguere impressioni e idee",
+      "Distinguere relazioni di idee e questioni di fatto",
+      "Spiegare la critica della causalità (congiunzione costante e abitudine)",
+      "Formulare il problema dell'induzione",
+      "Spiegare lo scetticismo mitigato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>David Hume</b> (1711-1776), scozzese, scrive il <i>Trattato sulla natura umana</i> (1739-40) e poi la <i>Ricerca sull'intelletto umano</i> (1748). Parte da Locke e distingue due tipi di percezioni. Le <b>impressioni</b>: sensazioni ed emozioni vive e immediate (vedere il rosso, provare dolore). Le <b>idee</b>: copie sbiadite delle impressioni (ricordare il rosso). Ogni idea vera deve derivare da un'impressione.",
+      "esempio_svolto": [
+        "Il test dell'impressione",
+        "Idea di «arancia»: ho visto, toccato, gustato arance.",
+        "Idea di «montagna d'oro»: combino due idee che hanno impressioni.",
+        "Idea di «connessione necessaria»: da quale impressione viene? Se non c'è, va esaminata."
+      ],
+      "prova": {
+        "domanda": "Qual è la differenza fra impressione e idea?",
+        "opzioni": [
+          "L'idea è sempre più viva e immediata dell'impressione",
+          "L'impressione è viva e immediata, l'idea ne è una copia più debole",
+          "Sono la stessa cosa con due nomi diversi",
+          "L'impressione viene soltanto dalla ragione pura"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'idea è una copia sbiadita."
+      },
+      "perche": "Il test dell'impressione serve a smascherare le idee vuote."
+    },
+    {
+      "testo": "Hume divide le conoscenze in due gruppi. <b>Relazioni di idee</b>: matematica e logica; sono certe e negarle è contraddittorio («3×5 = 16» è assurdo). <b>Questioni di fatto</b>: ciò che accade nel mondo; si conoscono con l'esperienza e il loro contrario è sempre possibile senza contraddizione («domani il sole non sorgerà» non è contraddittorio).",
+      "esempio_svolto": [
+        "Classifico",
+        "«Un celibe non è sposato»: relazione di idee.",
+        "«Roma è la capitale d'Italia»: questione di fatto.",
+        "«Domani pioverà»: questione di fatto.",
+        "«La somma degli angoli di un triangolo è 180°»: relazione di idee."
+      ],
+      "prova": {
+        "domanda": "«L'acqua bolle a 100 °C a livello del mare» è...",
+        "opzioni": [
+          "una relazione di idee",
+          "una questione di fatto",
+          "un'impressione",
+          "una contraddizione"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Si conosce con l'esperienza e il contrario non è contraddittorio."
+      },
+      "perche": "Questa distinzione prepara la critica della causalità: le cause riguardano fatti."
+    },
+    {
+      "testo": "Quando diciamo che A causa B pensiamo a una connessione necessaria. Ma che cosa osserviamo? <b>Contiguità</b> (A e B sono vicini), <b>precedenza</b> (A viene prima), <b>congiunzione costante</b> (ogni volta che c'è A segue B). Mai la connessione necessaria. Da dove viene l'idea? Dall'<b>abitudine</b>: dopo molte ripetizioni la mente si aspetta B quando vede A.",
+      "esempio_svolto": [
+        "Dalla ripetizione all'attesa",
+        "Vedo molte volte che il fuoco brucia la mano.",
+        "La mente associa fuoco e dolore.",
+        "Davanti a un fuoco nuovo mi aspetto il dolore.",
+        "Quell'attesa è abitudine, non una connessione osservata."
+      ],
+      "prova": {
+        "domanda": "Che cosa nasce dalla ripetizione di eventi simili, secondo Hume?",
+        "opzioni": [
+          "Una dimostrazione logica della connessione necessaria",
+          "Una connessione necessaria visibile ai sensi",
+          "Un'idea innata presente alla nascita",
+          "Un'abitudine della mente ad aspettarsi il secondo evento"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La nostra idea di causa nasce dall'abitudine."
+      },
+      "perche": "La necessità è una sensazione della mente, non qualcosa che si vede nella natura.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come ragioniamo sul futuro? Dall'esperienza passata. Ma perché il futuro dovrebbe somigliare al passato? Per dimostrarlo dovremmo usare l'esperienza passata, cioè il principio da dimostrare: un circolo. È il <b>problema dell'induzione</b>.",
+      "esempio_svolto": [
+        "Il problema in quattro passi",
+        "Il sole è sorto ogni giorno finora.",
+        "Concludo che sorgerà domani.",
+        "Questo presuppone che il futuro somigli al passato.",
+        "Per giustificarlo uso l'esperienza passata: circolo."
+      ],
+      "perche": "Non è un invito a non fare previsioni: è una domanda sul fondamento delle previsioni.",
+      "interattivo": true
+    },
+    {
+      "testo": "Hume è scettico, ma non nel modo estremo degli antichi pirroniani. Dice che la natura ci spinge a vivere e a credere anche senza prove ultime. Propone uno <b>scetticismo mitigato</b>: accettare le conoscenze utili basate sull'esperienza, con prudenza e limiti, evitando ciò che non si può né osservare né calcolare. <b>Che cosa NON ha detto</b>: non dice che le cause non esistano né che il fuoco non bruci; dice che non possiamo dimostrare con la ragione la connessione necessaria.",
+      "prova": {
+        "domanda": "Quale frase attribuisce a Hume una tesi che non sostiene?",
+        "opzioni": [
+          "Non vediamo la connessione necessaria",
+          "L'idea di causa nasce dall'abitudine",
+          "Le cause non esistono: tutto accade a caso",
+          "Nella vita pratica ci basiamo sull'esperienza"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Hume non nega la causalità: ne discute il fondamento."
+      },
+      "perche": "Un conto è dire «non lo posso dimostrare», un altro dire «non esiste»."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale è una relazione di idee?",
+      "opzioni": [
+        "Un triangolo ha tre lati",
+        "Domani pioverà in città",
+        "Roma è sul Tevere",
+        "Il sole è caldo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Un triangolo ha tre lati",
+      "spiegazione": "È certa e negarla è contraddittorio."
+    },
+    {
+      "domanda": "Chi direbbe: «Anche se ho visto il sole sorgere diecimila volte, non ho una dimostrazione logica che sorgerà domani»?",
+      "opzioni": [
+        "Cartesio",
+        "Un fautore dell'innatismo",
+        "Un aristotelico",
+        "Hume"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Hume",
+      "spiegazione": "È il problema dell'induzione."
+    },
+    {
+      "domanda": "Quale affermazione su Hume è sbagliata?",
+      "opzioni": [
+        "Parla di abitudine",
+        "Sostiene che la causa non esista",
+        "Distingue impressioni e idee",
+        "Distingue relazioni di idee e questioni di fatto"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Sostiene che la causa non esista",
+      "spiegazione": "Ne contesta la dimostrabilità, non l'esistenza."
+    },
+    {
+      "domanda": "Quali tre elementi osserviamo secondo Hume quando parliamo di causa?",
+      "opzioni": [
+        "Forza, necessità e volontà dei corpi",
+        "Contiguità, precedenza, congiunzione costante",
+        "Colore, peso e forma",
+        "Ragione, passione e abitudine"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Contiguità, precedenza, congiunzione costante",
+      "spiegazione": "La connessione necessaria non si osserva."
+    },
+    {
+      "domanda": "Perché il problema dell'induzione è un circolo?",
+      "opzioni": [
+        "Perché per provarlo servirebbe un ragionamento matematico infinito",
+        "Perché la matematica è circolare e senza uscita",
+        "Perché le abitudini si ripetono sempre uguali",
+        "Per giustificare l'uniformità della natura usiamo l'esperienza passata"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Per giustificare l'uniformità della natura usiamo l'esperienza passata",
+      "spiegazione": "Si presuppone ciò che si vuole dimostrare."
+    },
+    {
+      "domanda": "Che cosa nasce dall'abitudine secondo Hume?",
+      "opzioni": [
+        "L'aspettativa e l'idea di necessità",
+        "La verità matematica",
+        "Una connessione osservabile",
+        "L'esistenza di Dio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'aspettativa e l'idea di necessità",
+      "spiegazione": "L'abitudine ci fa aspettare B dopo A."
+    },
+    {
+      "domanda": "Come si rapporta Hume a Locke?",
+      "opzioni": [
+        "Lo rifiuta e difende l'innatismo",
+        "Difende l'innatismo di Cartesio",
+        "Sviluppa e radicalizza l'empirismo",
+        "Non conosce l'opera di Locke"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Sviluppa e radicalizza l'empirismo",
+      "spiegazione": "Parte da Locke e ne trae conseguenze più radicali."
+    },
+    {
+      "domanda": "Che cosa è lo scetticismo mitigato?",
+      "opzioni": [
+        "Il rifiuto totale di ogni conoscenza e di ogni credenza",
+        "La fede cieca nella ragione e nei sensi",
+        "Un dubbio prudente che si limita a ciò che l'esperienza può indicare",
+        "Il dubbio senza fine e senza scopo pratico"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un dubbio prudente che si limita a ciò che l'esperienza può indicare",
+      "spiegazione": "Moderazione e utilità."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esfi4-z4fi13-a",
+      "type": "completa",
+      "lez": "Z4fi13",
+      "mod": "fi4emp",
+      "liv": "base",
+      "titolo": "Il lessico di Hume",
+      "q": "Completa.",
+      "righe": [
+        "Le percezioni vive e immediate sono le {{t:impressioni}}.",
+        "Le idee sono {{s:cause|*copie più deboli|conclusioni logiche}} delle impressioni.",
+        "Quando vediamo una causa osserviamo {{s:forza, necessità e volontà dei corpi|*contiguità, precedenza e congiunzione costante|volontà e scopo}}.",
+        "L’idea di necessità nasce dall’{{t:abitudine}}."
+      ],
+      "nota": "Trattato 1739-40; Ricerca 1748."
+    },
+    {
+      "id": "esfi4-z4fi13-b",
+      "type": "problema",
+      "lez": "Z4fi13",
+      "mod": "fi4emp",
+      "liv": "medio",
+      "titolo": "Relazione di idee o questione di fatto?",
+      "q": "Classifica ogni enunciato secondo Hume.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Un triangolo ha tre lati.»",
+          "o": [
+            "Questione di fatto",
+            "Impressione",
+            "Abitudine",
+            "Relazione di idee"
+          ],
+          "a": 3,
+          "svolto": [
+            "Negarla è contraddittorio."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Domani pioverà.»",
+          "o": [
+            "Questione di fatto",
+            "Relazione di idee",
+            "Contraddizione",
+            "Definizione"
+          ],
+          "a": 0,
+          "svolto": [
+            "Si conosce con l’esperienza; il contrario è pensabile."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Roma è la capitale d’Italia.»",
+          "o": [
+            "Relazione di idee",
+            "Impressione",
+            "Questione di fatto",
+            "Idea innata"
+          ],
+          "a": 2,
+          "svolto": [
+            "È un fatto contingente."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«7 + 5 = 12.»",
+          "o": [
+            "Questione di fatto",
+            "Idea innata",
+            "Relazione di idee",
+            "Impressione"
+          ],
+          "a": 2,
+          "svolto": [
+            "Matematica: certa e indipendente dall’esperienza."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Il fuoco scalda.»",
+          "o": [
+            "Questione di fatto",
+            "Relazione di idee",
+            "Definizione",
+            "Tautologia"
+          ],
+          "a": 0,
+          "svolto": [
+            "È causale, quindi di fatto."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Un celibe non è sposato.»",
+          "o": [
+            "Questione di fatto",
+            "Impressione",
+            "Abitudine",
+            "Relazione di idee"
+          ],
+          "a": 3,
+          "svolto": [
+            "Vero per definizione."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esfi4-z4fi13-ap",
+      "type": "aperta",
+      "lez": "Z4fi13",
+      "mod": "fi4emp",
+      "liv": "medio",
+      "titolo": "Il sole di domani",
+      "q": "Spiega perché, secondo Hume, non possiamo dimostrare con la ragione che il sole sorgerà domani.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che tipo di enunciato è?",
+        "Perché l’esperienza passata non basta come prova?"
+      ],
+      "modello": "Secondo Hume, «domani il sole sorgerà» è una questione di fatto: il suo contrario non è contraddittorio e si può pensare senza assurdità. Per prevederla ci basiamo sull’esperienza passata, ma questo presuppone che il futuro somigli al passato. Per giustificarlo dovremmo usare ancora l’esperienza, e quindi cadiamo in un circolo. Ciò che ci spinge ad aspettarci il sole è l’abitudine, non una dimostrazione. Hume però non nega che ci siano cause: dice solo che la ragione non può provare la connessione necessaria.",
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: dici che cosa sostiene l’autore",
+          "peso": 4,
+          "auto": "concetti",
+          "liv": [
+            "Assente",
+            "Parziale",
+            "Chiara"
+          ],
+          "desc": "Le idee principali ci sono, anche con parole tue."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: spieghi perché lo sostiene",
+          "peso": 3,
+          "liv": [
+            "Assente",
+            "Elenca soltanto",
+            "Collega le ragioni"
+          ],
+          "desc": "Valuta tu: non basta dire che cosa, devi dire perché."
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copia dal testo",
+            "Mista",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi tue, maiuscole e punteggiatura a posto."
+        }
+      ],
+      "concetti": [
+        {
+          "k": "fat",
+          "nome": "Questione di fatto, contrario pensabile",
+          "sin": [
+            "questione di fatto",
+            "questioni di fatto",
+            "contrario",
+            "contraddittori",
+            "contraddizione",
+            "si può pensare"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "cir",
+          "nome": "Circolo: l’esperienza presuppone ciò che vuole provare",
+          "sin": [
+            "circolo",
+            "somigli",
+            "assume che",
+            "presuppone",
+            "presupposto",
+            "futuro simile",
+            "passato"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "abi",
+          "nome": "Abitudine",
+          "sin": [
+            "abitudin",
+            "costume",
+            "consuetudin"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ind",
+          "nome": "Induzione",
+          "sin": [
+            "induzion"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "con",
+          "nome": "Connessione necessaria",
+          "sin": [
+            "connessione necessaria",
+            "necessità",
+            "causalit"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "Hume nega la causa",
+            "Hume nega l’esistenza della causa",
+            "Hume nega che esistano cause"
+          ],
+          "msg": "Hume non nega che esistano cause: ne contesta la dimostrabilità."
+        }
+      ]
+    }
+  ]
+}

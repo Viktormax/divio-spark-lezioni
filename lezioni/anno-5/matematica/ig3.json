@@ -1,0 +1,116 @@
+{
+  "id": "ig3",
+  "titolo": "Teorema fondamentale e calcolo di aree",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il teorema fondamentale lega i due mondi: l'integrale definito (area) si calcola con la primitiva (derivate al contrario). È il risultato più importante dell'analisi.",
+    "goals": [
+      "Enunciare il teorema fondamentale",
+      "Calcolare integrali definiti",
+      "Calcolare aree tra curve"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Teorema fondamentale del calcolo</b>: se F è una primitiva di f, <b>∫ₐᵇ f(x) dx = F(b) − F(a)</b>. L'area si calcola con una sottrazione, senza sommare rettangoli.",
+      "spiegazioni_alternative": [
+        "Il teorema fondamentale evita di sommare rettangoli: trovi una primitiva F e calcoli F(b) − F(a). Esempio: ∫₀² x dx = [x²/2] da 0 a 2 = 2 − 0 = 2."
+      ],
+      "esempio_svolto": [
+        "∫₀² x² dx",
+        "F(x) = x³/3.",
+        "F(2) − F(0) = 8/3 − 0 = <b>8/3 ≈ 2,67</b>.",
+        "È il valore esatto che la somma dei rettangoli rincorreva."
+      ],
+      "prova": {
+        "domanda": "∫₁⁴ 2x dx =",
+        "opzioni": [
+          "15",
+          "16",
+          "12",
+          "8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "[x²]₁⁴ = 16 − 1."
+      },
+      "perche": "Se F′ = f, F(b) − F(a) è la variazione totale di F, e questa è la somma di tutte le variazioni infinitesime f(x)dx."
+    },
+    {
+      "testo": "<b>Area tra due curve</b>: se f ≥ g su [a, b], l'area è <b>∫ₐᵇ [f(x) − g(x)] dx</b>. I limiti di integrazione sono le ascisse delle intersezioni.",
+      "spiegazioni_alternative": [
+        "L'area tra due curve è l'integrale della differenza (curva sopra meno curva sotto). Trova prima dove si incontrano: le ascisse delle intersezioni sono gli estremi. Se le curve si scambiano di posto, spezza l'intervallo."
+      ],
+      "esempio_svolto": [
+        "Area tra y = x e y = x² da 0 a 1",
+        "Intersezioni: x = x², cioè x = 0 e x = 1.",
+        "∫₀¹ (x − x²) dx = [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = <b>1/6</b>."
+      ],
+      "prova": {
+        "domanda": "L'area tra y = 4 e y = x² per 0 ≤ x ≤ 2 è…",
+        "opzioni": [
+          "16/3",
+          "8",
+          "4",
+          "8/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "∫(4 − x²) = 8 − 8/3."
+      },
+      "perche": "È l'area sotto f meno l'area sotto g: la parte compresa tra le due."
+    },
+    {
+      "testo": "<b>Tecniche</b>: per sostituzione (cambiando variabile, e cambiando anche gli estremi) e <b>per parti</b>: ∫ f·g′ dx = f·g − ∫ f′·g dx. Per parti si usa quando c'è un prodotto, ad esempio x·eˣ o x·sin x.",
+      "spiegazioni_alternative": [
+        "Per sostituzione: cambi variabile per semplificare. Per parti: si usa quando ci sono due funzioni di tipo diverso moltiplicate (x · eˣ). Scegli come f quella che si semplifica derivando (x) e come g′ quella facile da integrare (eˣ)."
+      ],
+      "esempio_svolto": [
+        "∫ x·eˣ dx",
+        "Scelgo f = x, g′ = eˣ: f′ = 1, g = eˣ.",
+        "= x·eˣ − ∫ eˣ dx = <b>x·eˣ − eˣ + c</b>."
+      ],
+      "prova": {
+        "domanda": "∫ x·cos x dx per parti dà…",
+        "opzioni": [
+          "x sin x + cos x + c",
+          "x sin x − cos x + c",
+          "−x sin x + c",
+          "sin x + c"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x sin x − ∫ sin x = x sin x + cos x."
+      },
+      "perche": "La formula per parti è la regola del prodotto delle derivate letta al contrario."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "∫₀³ x² dx =",
+      "risposta_numerica": 9,
+      "tolleranza": 0.01,
+      "suggerimento": "[x³/3] da 0 a 3.",
+      "spiegazione": "9."
+    },
+    {
+      "domanda": "∫₀^π sin x dx =",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "[−cos x] da 0 a π.",
+      "spiegazione": "1 + 1 = 2."
+    },
+    {
+      "domanda": "Area tra y = x e l'asse x da 0 a 6.",
+      "risposta_numerica": 18,
+      "tolleranza": 0.01,
+      "suggerimento": "[x²/2].",
+      "spiegazione": "18."
+    },
+    {
+      "domanda": "∫₁^e (1/x) dx =",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "ln e − ln 1.",
+      "spiegazione": "1."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "t7",
+  "titolo": "Il grafico del seno",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il suono, la luce, le onde del mare, la corrente delle prese di casa: tutte oscillazioni. Il seno è il mattoncino con cui si descrivono. Capirlo qui ti serve anche in fisica, quando arriveranno onde e moto armonico.",
+    "goals": [
+      "Collegare il cerchio al grafico del seno",
+      "Leggere periodo e ampiezza di una sinusoide",
+      "Capire come seno e coseno sono legati tra loro"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Srotola il cerchio: a ogni angolo x (in orizzontale) associ l'altezza di P, cioè sin x (in verticale). Il punto che gira disegna una curva, la <b>sinusoide</b>. Premi Avvia.",
+      "spiegazioni_alternative": [
+        "Immagina una cabina della ruota panoramica e una persona che la guarda dal fianco: la vede solo salire e scendere. La sua altezza nel tempo è la sinusoide."
+      ],
+      "perche": "Perché ti interessa? Un moto circolare visto di lato è un'oscillazione: l'ombra di una ruota che gira su un muro sale e scende come un pendolo.",
+      "interattivo": true
+    },
+    {
+      "testo": "La curva si ripete ogni 2π: è il <b>periodo</b>. Sale fino a 1 e scende fino a −1: l'<b>ampiezza</b> è 1. Parte da 0, sale, torna a 0 in π, scende, e a 2π ricomincia.",
+      "approfondimento": "Una funzione che si ripete uguale si dice periodica. Moltiplicando x per un numero cambi il periodo (sin 2x si ripete ogni π). Moltiplicando il risultato cambi l'ampiezza (3 sin x oscilla tra −3 e 3).",
+      "spiegazioni_alternative": [
+        "Come un battito: stessa forma, sempre uguale, ogni 2π."
+      ],
+      "prova": {
+        "domanda": "Dopo quanto si ripete sin x?",
+        "opzioni": [
+          "π",
+          "2π",
+          "3π",
+          "π/2"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Un giro completo del cerchio."
+      },
+      "perche": "Si ripete perché dopo un giro completo P è tornato nello stesso punto, quindi stessi valori: sin(x + 2π) = sin x.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il coseno è la stessa onda ma partita da 1: è il seno <b>anticipato di π/2</b>. Quando uno è al massimo, l'altro vale 0. La linea rosa è il coseno.",
+      "approfondimento": "In fisica due grandezze sfasate di un quarto di periodo sono tipiche: posizione e velocità di un oscillatore armonico, oppure tensione e corrente in alcuni circuiti.",
+      "spiegazioni_alternative": [
+        "Se sposti il grafico del seno di un quarto di periodo a sinistra, ottieni il coseno."
+      ],
+      "perche": "Le coordinate x e y di P sono sfasate di un quarto di giro. Quando P è in cima (sin = 1) è sull'asse y, quindi x = 0 e cos = 0.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dopo quanto il seno si ripete (periodo)?",
+      "opzioni": [
+        "π",
+        "2π",
+        "4π",
+        "π/2"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "2π",
+      "spiegazione": "Un giro completo del cerchio è 2π."
+    },
+    {
+      "domanda": "Qual è il valore massimo di sin x?",
+      "opzioni": [
+        "1",
+        "π",
+        "2",
+        "nessuno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "P non sale oltre il raggio 1."
+    },
+    {
+      "domanda": "Il grafico del coseno, per x = 0, parte da…",
+      "opzioni": [
+        "0",
+        "1",
+        "−1",
+        "π"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "cos 0 = 1."
+    },
+    {
+      "domanda": "Quanto vale sin π?",
+      "opzioni": [
+        "1",
+        "−1",
+        "0",
+        "π"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "0",
+      "spiegazione": "π è mezzo giro: P è a sinistra, a quota 0."
+    },
+    {
+      "domanda": "Il grafico del coseno è quello del seno…",
+      "opzioni": [
+        "spostato di π/2 verso sinistra",
+        "spostato di π/2 verso destra",
+        "ribaltato rispetto all'asse x",
+        "allungato lungo l'asse y"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "spostato di π/2 verso sinistra",
+      "spiegazione": "cos x = sin(x + π/2): il grafico del seno si sposta verso sinistra."
+    }
+  ]
+}

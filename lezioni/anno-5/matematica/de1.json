@@ -1,0 +1,122 @@
+{
+  "id": "de1",
+  "titolo": "La derivata",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quanto è ripida una curva in un punto? Per una retta è facile: la pendenza. Per una curva basta prendere una secante sempre più corta, fino a farla diventare la tangente. La pendenza della tangente è la derivata.",
+    "goals": [
+      "Definire il rapporto incrementale",
+      "Capire la derivata come limite",
+      "Interpretarla come pendenza e come velocità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>rapporto incrementale</b> di f tra x₀ e x₀ + h è <b>[f(x₀ + h) − f(x₀)] / h</b>: la pendenza della <b>secante</b> che passa per i due punti. Riduci h con lo slider e guarda la secante avvicinarsi alla tangente.",
+      "spiegazioni_alternative": [
+        "Il rapporto incrementale è la pendenza della retta che passa per due punti del grafico (secante): quanto cambia y diviso quanto cambia x. Se avvicini i due punti, la secante si avvicina alla tangente."
+      ],
+      "esempio_svolto": [
+        "f(x) = x², x₀ = 1, h = 0,5",
+        "f(1,5) = 2,25 e f(1) = 1.",
+        "Rapporto: (2,25 − 1)/0,5 = <b>2,5</b>."
+      ],
+      "prova": {
+        "domanda": "Rapporto incrementale di f(x) = 2x + 1 tra x = 0 e x = 3.",
+        "opzioni": [
+          "2",
+          "7",
+          "6",
+          "3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(7 − 1)/3."
+      },
+      "perche": "È la variazione di f divisa per la variazione di x: \"di quanto cresce f per ogni unità di x\" in media nell'intervallo.",
+      "interattivo": true
+    },
+    {
+      "testo": "La <b>derivata</b> di f in x₀ è il limite del rapporto incrementale per h → 0: <b>f′(x₀) = lim (h → 0) [f(x₀ + h) − f(x₀)] / h</b>. Geometricamente è la pendenza della <b>tangente</b> al grafico in x₀.",
+      "spiegazioni_alternative": [
+        "La derivata è il limite del rapporto incrementale: la pendenza della tangente in quel punto, cioè la velocità con cui la funzione cresce lì. Un valore positivo vuol dire che sale, negativo che scende."
+      ],
+      "esempio_svolto": [
+        "f(x) = x² in x₀ = 1",
+        "[ (1 + h)² − 1 ] / h = (2h + h²)/h = 2 + h.",
+        "Per h → 0: <b>f′(1) = 2</b>."
+      ],
+      "prova": {
+        "domanda": "f(x) = x². Quanto vale f′(3)?",
+        "opzioni": [
+          "6",
+          "9",
+          "3",
+          "2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f′(x) = 2x."
+      },
+      "perche": "Quando h diventa piccolissimo la secante coincide con la tangente: la pendenza di una curva in un punto è quella della sua retta \"migliore approssimazione\"."
+    },
+    {
+      "testo": "Significato fisico: se s(t) è la posizione, <b>s′(t)</b> è la <b>velocità</b> istantanea; se v(t) è la velocità, <b>v′(t)</b> è l'<b>accelerazione</b>. Non tutte le funzioni sono derivabili: nei punti angolosi (come |x| in 0) la derivata non esiste.",
+      "spiegazioni_alternative": [
+        "Se la funzione è la posizione, la derivata è la velocità (quanto cambia la posizione al secondo). Se è la velocità, la derivata è l'accelerazione. In un punto angoloso, come |x| in 0, non c'è una sola tangente: la derivata non esiste."
+      ],
+      "prova": {
+        "domanda": "La derivata di |x| in x = 0…",
+        "opzioni": [
+          "non esiste",
+          "vale 0",
+          "vale 1",
+          "vale −1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Pendenza −1 a sinistra, +1 a destra."
+      },
+      "perche": "La velocità del tachimetro è la derivata dello spazio: è lo spazio percorso diviso il tempo, con tempo che tende a zero.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f(x) = x². Rapporto incrementale tra 2 e 3.",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "(9 − 4)/1.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "La derivata in un punto è la pendenza della…",
+      "opzioni": [
+        "tangente",
+        "secante",
+        "normale",
+        "parabola"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tangente",
+      "spiegazione": "Limite delle secanti."
+    },
+    {
+      "domanda": "Se s(t) è la posizione, s′(t) è…",
+      "opzioni": [
+        "la velocità",
+        "l'accelerazione",
+        "lo spazio",
+        "il tempo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la velocità",
+      "spiegazione": "Derivata della posizione."
+    },
+    {
+      "domanda": "Se f è costante, f′ vale…",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "Nessuna variazione.",
+      "spiegazione": "0."
+    }
+  ]
+}

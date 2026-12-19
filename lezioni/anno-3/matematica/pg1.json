@@ -1,0 +1,146 @@
+{
+  "id": "pg1",
+  "titolo": "Successioni numeriche",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "1, 1, 2, 3, 5, 8, 13… I numeri di Fibonacci compaiono nei petali dei fiori e nelle spirali dei girasoli. Una successione è semplicemente un elenco infinito di numeri con una regola.",
+    "goals": [
+      "Definire una successione e il suo termine generale",
+      "Distinguere forma esplicita e ricorsiva",
+      "Studiare monotonia e limitatezza",
+      "Capire intuitivamente dove \"va\" una successione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>successione</b> è una funzione che a ogni numero naturale n = 1, 2, 3, … associa un numero reale aₙ. Si scrive a₁, a₂, a₃, …, aₙ, …; aₙ è il <b>termine generale</b>. Due modi per assegnarla: <b>forma esplicita</b>, una formula in n (aₙ = n² dà 1, 4, 9, 16, …); <b>forma ricorsiva</b>, un primo termine e una regola che ricava ogni termine dai precedenti (a₁ = 3, aₙ₊₁ = aₙ + 2 dà 3, 5, 7, 9, …). I numeri di <b>Fibonacci</b> sono ricorsivi: F₁ = F₂ = 1, Fₙ = Fₙ₋₁ + Fₙ₋₂. Il simulatore disegna i primi termini: cambia successione e numero di termini.",
+      "spiegazioni_alternative": [
+        "Successione = elenco ordinato di numeri con una regola. Il posto è n, il valore è aₙ.",
+        "Esplicita: ho la formula pronta. Ricorsiva: devo partire dall'inizio e costruire."
+      ],
+      "esempio_svolto": [
+        "Calcolare un termine",
+        "aₙ = n² − 1: a₅ = 25 − 1 = <b>24</b>.",
+        "a₁ = 3, aₙ₊₁ = aₙ + 2: a₂ = 5, a₃ = 7, a₄ = 9."
+      ],
+      "prova": {
+        "domanda": "Data aₙ = 2n + 1, quanto vale a₁₀?",
+        "opzioni": [
+          "21",
+          "20",
+          "22",
+          "19"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2·10 + 1 = 21."
+      },
+      "perche": "La forma esplicita permette di calcolare subito il termine di posto qualsiasi (a₁₀₀ senza fare 99 passaggi). La ricorsiva è più naturale quando \"ogni passo dipende dal precedente\" (un debito che cresce, una popolazione).",
+      "interattivo": true
+    },
+    {
+      "testo": "Una successione è <b>crescente</b> se aₙ₊₁ > aₙ per ogni n, <b>decrescente</b> se aₙ₊₁ < aₙ, <b>costante</b> se sono tutti uguali; se non è nessuna delle due, non è monotòna. Per studiarla si guarda il segno di <b>aₙ₊₁ − aₙ</b>. È <b>limitata</b> se esistono due numeri m e M con m ≤ aₙ ≤ M per ogni n. Esempio: aₙ = n/(n+1). Si ha aₙ₊₁ − aₙ = (n+1)/(n+2) − n/(n+1) = 1/((n+1)(n+2)) &gt; 0, quindi è crescente. I termini sono 1/2, 2/3, 3/4, …: restano tra 1/2 e 1, quindi è limitata.",
+      "spiegazioni_alternative": [
+        "Per vedere se cresce: calcola aₙ₊₁ − aₙ. Se è sempre positivo: crescente.",
+        "Limitata = rimane dentro una \"striscia\" orizzontale, non scappa a infinito."
+      ],
+      "esempio_svolto": [
+        "Monotonia di aₙ = 1/n",
+        "aₙ₊₁ − aₙ = 1/(n+1) − 1/n = −1/(n(n+1)) &lt; 0: <b>decrescente</b>. È limitata tra 0 e 1."
+      ],
+      "prova": {
+        "domanda": "La successione aₙ = 1/n è…",
+        "opzioni": [
+          "decrescente",
+          "crescente",
+          "costante",
+          "illimitata"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I termini 1, 1/2, 1/3, … diminuiscono."
+      },
+      "perche": "Monotonia e limitatezza dicono molto sul comportamento a lungo termine. Una successione crescente e limitata non può che avvicinarsi a un valore: è un risultato che diventa fondamentale con i limiti."
+    },
+    {
+      "testo": "Che cosa succede quando n diventa molto grande? Si studia il <b>comportamento a lungo termine</b>. aₙ = 1/n si avvicina a 0: <b>converge a 0</b>. aₙ = n/(n+1) si avvicina a 1: converge a 1. aₙ = n² cresce senza limite: <b>diverge</b> a +∞. aₙ = (−1)ⁿ alterna −1, 1, −1, 1, …: non si avvicina a nessun numero, è <b>irregolare</b> (oscillante). La definizione rigorosa di <b>limite di una successione</b> arriva in quinto anno insieme ai limiti di funzione; per ora basta questa idea: da un certo n in poi, i termini restano vicini quanto si vuole al valore limite.",
+      "spiegazioni_alternative": [
+        "Converge = si avvicina a un numero. Diverge = cresce o decresce senza fermarsi. Irregolare = oscilla.",
+        "1/n → 0, ma resta sempre positiva: \"tende a 0\" non è \"uguale a 0\"."
+      ],
+      "esempio_svolto": [
+        "Quanto vicino a 1?",
+        "aₙ = n/(n+1): per n = 99 vale 99/100 = 0,99; per n = 999 vale 0,999. Più n cresce, più ci si avvicina a 1."
+      ],
+      "prova": {
+        "domanda": "La successione aₙ = (−1)ⁿ…",
+        "opzioni": [
+          "non ha limite, oscilla tra −1 e 1",
+          "converge a 0",
+          "converge a 1",
+          "diverge a +∞"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Alterna due valori e non si avvicina a un solo numero."
+      },
+      "perche": "Convergere non significa raggiungere il limite: 1/n non vale mai esattamente 0, ma si avvicina quanto si vuole. È la stessa idea del paradosso di Achille e la tartaruga.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Data aₙ = n² − 1, quanto vale a₅?",
+      "opzioni": [
+        "24",
+        "25",
+        "26",
+        "20"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "24",
+      "spiegazione": "25 − 1 = 24."
+    },
+    {
+      "domanda": "Quale successione è ricorsiva?",
+      "opzioni": [
+        "a₁ = 3, aₙ₊₁ = aₙ + 2",
+        "aₙ = 2n + 1, per ogni n",
+        "aₙ = n² + 1, per ogni n",
+        "aₙ = 1/n, per ogni n"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "a₁ = 3, aₙ₊₁ = aₙ + 2",
+      "spiegazione": "Ogni termine si ricava dal precedente."
+    },
+    {
+      "domanda": "Per sapere se una successione è crescente si studia il segno di…",
+      "opzioni": [
+        "aₙ₊₁ − aₙ",
+        "aₙ · aₙ₊₁",
+        "aₙ + aₙ₊₁",
+        "aₙ / n"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "aₙ₊₁ − aₙ",
+      "spiegazione": "Se è sempre positivo, è crescente."
+    },
+    {
+      "domanda": "La successione aₙ = n/(n+1) converge a…",
+      "opzioni": [
+        "1",
+        "0",
+        "+∞",
+        "1/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1",
+      "spiegazione": "Per n grande, n/(n+1) è molto vicino a 1."
+    },
+    {
+      "domanda": "Nella successione di Fibonacci (F₁ = F₂ = 1), quanto vale F₇?",
+      "risposta_numerica": 13,
+      "tolleranza": 0,
+      "suggerimento": "1, 1, 2, 3, 5, 8, …",
+      "spiegazione": "1, 1, 2, 3, 5, 8, 13."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "z3l01",
+  "titolo": "Il congiuntivo presente e imperfetto",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Amat o amet? Una sola vocale separa il fatto dal desiderio: «ama» contro «ami».",
+    "goals": [
+      "Riconoscere i segni modali (-e-, -a-, -rem)",
+      "Formare presente e imperfetto delle quattro coniugazioni e di sum",
+      "Distinguere amat da amet e regit da regat",
+      "Tradurre senza «che» automatico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Il congiuntivo</b> è il modo di ciò che non è semplicemente un fatto: un desiderio, un dubbio, una possibilità, oppure una frase che dipende da un'altra. L'indicativo dice <i>amat</i>, «ama»; il congiuntivo dice <i>amet</i>. Si riconosce da un <b>segno modale</b> tra il tema e la desinenza. Nel presente della 1ª coniugazione il segno è <b>-e-</b> al posto di -a-: <i>amem, ames, amet, amemus, ametis, ament</i>. Muovi i menu e guarda i segmenti della forma.",
+      "spiegazioni_alternative": [
+        "Presente della 1ª coniugazione: -a- diventa -e-.",
+        "Le desinenze sono quelle di sempre: -m, -s, -t, -mus, -tis, -nt."
+      ],
+      "esempio_svolto": [
+        "Dal tema al congiuntivo",
+        "am-a-t è l'indicativo: «ama».",
+        "am-e-t è il congiuntivo: «ami» o «che ami».",
+        "Cambia solo la vocale, cambia il modo."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un congiuntivo presente?",
+        "opzioni": [
+          "amabas",
+          "amas",
+          "amavit",
+          "ames"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il segno -e- al posto di -a- dà ames. Le altre sono indicativi: presente, imperfetto, perfetto."
+      },
+      "perche": "In italiano il congiuntivo è un modo che si usa sempre meno; in latino compare molto più spesso, anche dove l'italiano usa l'indicativo. Conviene imparare i segni (-e-, -a-, -re-) prima delle regole d'uso.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nelle altre coniugazioni il segno è <b>-a-</b>: <i>moneam, regam, audiam, capiam</i>. Il verbo <i>sum</i> ha forme proprie: <i>sim, sis, sit, simus, sitis, sint</i>. Nella 3ª coniugazione la differenza è tutta qui: <i>regit</i> (indicativo, -i-) e <i>regat</i> (congiuntivo, -a-). Guarda sempre la vocale prima della desinenza.",
+      "spiegazioni_alternative": [
+        "1ª coniugazione: -e- (amet). Le altre: -a- (moneat, regat, audiat, capiat).",
+        "Sum: sim, sis, sit."
+      ],
+      "esempio_svolto": [
+        "Regit o regat?",
+        "regit ha -i-: indicativo, «regge».",
+        "regat ha -a-: congiuntivo, «regga».",
+        "Con -a- non c'è dubbio sul modo."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un congiuntivo presente?",
+        "opzioni": [
+          "audiebat",
+          "audit",
+          "audivit",
+          "audiat"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Audiat ha il segno -a- tra audi- e -t. Le altre sono indicativi: presente, imperfetto, perfetto."
+      },
+      "perche": "Chi ha già studiato il futuro nota una trappola: alla 1ª persona singolare <i>regam</i> e <i>audiam</i> sono anche futuri indicativi. Se ne parla nella quarta carta.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>congiuntivo imperfetto</b> è il più facile: si prende l'<b>infinito presente</b> e si aggiungono le desinenze personali <b>-m, -s, -t, -mus, -tis, -nt</b>. <i>amare → amarem</i>, <i>monere → monerem</i>, <i>regere → regerem</i>, <i>audire → audirem</i>, <i>capere → caperem</i>, <i>esse → essem</i>. Il segno è <b>-re-</b>: <i>-rem, -res, -ret, -remus, -retis, -rent</i>. Una forma così, accanto a un <i>ut</i> o a un <i>cum</i>, è quasi sempre un imperfetto congiuntivo.",
+      "spiegazioni_alternative": [
+        "Imperfetto congiuntivo = infinito presente + -m, -s, -t, -mus, -tis, -nt.",
+        "Sum: essem, esses, esset (dall'infinito esse)."
+      ],
+      "esempio_svolto": [
+        "Costruire l'imperfetto",
+        "Parti dall'infinito: regere.",
+        "Aggiungi -m: regerem.",
+        "Coniuga: regerem, regeres, regeret, regeremus, regeretis, regerent."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un imperfetto congiuntivo?",
+        "opzioni": [
+          "audiret",
+          "audiat",
+          "audiebat",
+          "audivit"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Audire + t dà audiret. Audiebat è l'imperfetto indicativo; audiat è il presente congiuntivo; audivit è il perfetto."
+      },
+      "perche": "Non confonderlo con l'imperfetto indicativo: <i>amabam</i> ha il segno -ba-, <i>amarem</i> ha il segno -re-. Due segni diversi, due modi diversi.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Amat o amet?</b> Prima si guarda la vocale, poi la frase. Le coppie più frequenti: <i>amat/amet</i>, <i>regit/regat</i>, <i>audit/audiat</i>, <i>monet/moneat</i>. Resta una trappola: alla 1ª singolare della 3ª e 4ª coniugazione <i>regam, audiam, capiam</i> sono anche <b>futuri indicativi</b> («reggerò»). Decide il contesto: dopo <i>ut</i>, <i>ne</i> o un pronome interrogativo è un congiuntivo; in una frase da sola, riferita al domani, è un futuro.",
+      "spiegazioni_alternative": [
+        "Coppie minime: amat/amet, regit/regat, audit/audiat.",
+        "Regam e audiam: futuro o congiuntivo, decide il contesto."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la forma ambigua",
+        "Cras audiam: cras = «domani», futuro: «ascolterò».",
+        "Venit ut audiam: ut + verbo, congiuntivo: «viene perché io ascolti».",
+        "Stessa forma, due modi."
+      ],
+      "prova": {
+        "domanda": "Nella frase «Venit ut audiam» il verbo audiam è:",
+        "opzioni": [
+          "un futuro indicativo",
+          "un congiuntivo presente",
+          "un perfetto indicativo",
+          "un presente indicativo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Dopo ut finale il verbo va al congiuntivo. Audiam è un congiuntivo presente: «viene perché io ascolti»."
+      },
+      "perche": "Il metodo è breve: 1) cerca la congiunzione (ut, ne, cum, qui, quis); 2) guarda la vocale; 3) cerca un avverbio di futuro (cras, mox).",
+      "interattivo": true
+    },
+    {
+      "testo": "Il congiuntivo <b>non ha un'unica traduzione</b>: dipende dalla funzione. <i>Vivamus</i> (esortazione) è «viviamo»; <i>Veni ut videam</i> (finale) è «venni per vedere»; <i>Quaero quid agas</i> (interrogativa indiretta) è «chiedo che cosa fai», con l'indicativo; <i>Utinam veniat</i> (desiderio) è «magari venga». Non serve un «che» automatico: prima si individua la funzione, poi si sceglie l'italiano più naturale. Nelle prossime lezioni li vedremo uno per uno.",
+      "spiegazioni_alternative": [
+        "Si traduce secondo la funzione, non secondo la forma.",
+        "«Che» + congiuntivo italiano non è automatico."
+      ],
+      "esempio_svolto": [
+        "Un modo, quattro traduzioni",
+        "Vivamus: esortazione, «viviamo».",
+        "Veni ut videam: scopo, «per vedere».",
+        "Quaero quid agas: domanda riferita, «che cosa fai»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce meglio «Quaero quid agas»?",
+        "opzioni": [
+          "Chiedo che tu faccia qualcosa",
+          "Chiedo che cosa farai",
+          "Chiedo che cosa hai fatto",
+          "Chiedo che cosa fai"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È una domanda riferita: in italiano il verbo resta all'indicativo. Le altre traduzioni cambiano tempo o funzione."
+      },
+      "perche": "Una regola pratica: il congiuntivo latino si traduce spesso con l'indicativo, con l'infinito o con il condizionale italiano. Il congiuntivo italiano è una delle possibilità, non l'unica."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale di queste forme NON è un congiuntivo?",
+      "opzioni": [
+        "sit",
+        "monet",
+        "moneat",
+        "monerem"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "monet",
+      "spiegazione": "Monet è l'indicativo presente («avverte»). Moneat è il congiuntivo presente, monerem l'imperfetto, sit il presente di sum."
+    },
+    {
+      "domanda": "Come si forma il congiuntivo imperfetto di «regere»?",
+      "opzioni": [
+        "Tema + -ba-: regebam",
+        "Tema + -a-: regam",
+        "Tema del perfetto + -erim: rexerim",
+        "Infinito + -m: regerem"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Infinito + -m: regerem",
+      "spiegazione": "L'imperfetto congiuntivo si ottiene dall'infinito presente più le desinenze personali. Le altre forme sono futuro, imperfetto indicativo e perfetto congiuntivo."
+    },
+    {
+      "domanda": "Quale coppia associa bene segno modale e coniugazione al presente?",
+      "opzioni": [
+        "1ª: -e- (ames); 3ª: -i- (regis)",
+        "1ª: -i- (amis); 3ª: -u- (regus)",
+        "1ª: -e- (ames); 3ª: -a- (regas)",
+        "1ª: -a- (amas); 3ª: -e- (reges)"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "1ª: -e- (ames); 3ª: -a- (regas)",
+      "spiegazione": "Il presente congiuntivo ha -e- nella 1ª e -a- nelle altre. Amas e regis sono indicativi presenti; reges è un futuro."
+    },
+    {
+      "domanda": "Perché la forma «regam» può essere ambigua?",
+      "opzioni": [
+        "Può essere infinito o participio",
+        "Futuro indicativo o congiuntivo presente",
+        "Può essere imperfetto o futuro",
+        "Può essere perfetto o piuccheperfetto"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Futuro indicativo o congiuntivo presente",
+      "spiegazione": "Alla 1ª singolare della 3ª e 4ª coniugazione futuro e congiuntivo presente coincidono: decide il contesto."
+    },
+    {
+      "domanda": "Quale forma è un congiuntivo imperfetto di sum?",
+      "opzioni": [
+        "fuerim",
+        "eram",
+        "sim",
+        "essem"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "essem",
+      "spiegazione": "Essem viene da esse + -m. Eram è l'imperfetto indicativo, fuerim il perfetto congiuntivo, sim il presente congiuntivo."
+    },
+    {
+      "domanda": "In «Rogo quid agas» il verbo agas si traduce meglio con:",
+      "opzioni": [
+        "il passato: «che cosa hai fatto»",
+        "l'indicativo presente: «che cosa fai»",
+        "l'imperativo: «fa' qualcosa»",
+        "il futuro: «che cosa farai»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "l'indicativo presente: «che cosa fai»",
+      "spiegazione": "L'interrogativa indiretta in italiano usa di norma l'indicativo; il tempo è lo stesso del congiuntivo latino (presente)."
+    },
+    {
+      "domanda": "Quante di queste forme sono congiuntivi: amet, regit, audiat, moneat, capit, sit, est?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Cerca il segno -e- o -a-, oppure sit.",
+      "spiegazione": "Sono congiuntivi amet, audiat, moneat e sit. Regit, capit ed est sono indicativi."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l01-a",
+      "type": "completa",
+      "lez": "z3l01",
+      "liv": "base",
+      "titolo": "Forme del presente",
+      "q": "Scrivi la forma richiesta del congiuntivo presente (o imperfetto di sum).",
+      "righe": [
+        "Congiuntivo presente di amo, 3ª singolare: {{t:amet}}",
+        "Congiuntivo presente di moneo, 1ª plurale: {{t:moneamus}}",
+        "Congiuntivo presente di rego, 3ª plurale: {{t:regant}}",
+        "Congiuntivo presente di audio, 2ª singolare: {{t:audias}}",
+        "Congiuntivo imperfetto di sum, 3ª singolare: {{t:esset}}"
+      ],
+      "hint": [
+        "Nella 1ª coniugazione il segno è -e-; nelle altre è -a-.",
+        "L'imperfetto di sum viene dall'infinito esse."
+      ],
+      "svolto": [
+        "amo: am-e-t = amet.",
+        "moneo: mone-a-mus = moneamus.",
+        "rego: reg-a-nt = regant.",
+        "audio: audi-a-s = audias.",
+        "esse + t = esset."
+      ]
+    },
+    {
+      "id": "esla3-z3l01-b",
+      "type": "completa",
+      "lez": "z3l01",
+      "liv": "medio",
+      "titolo": "Imperfetto e riconoscimento",
+      "q": "Completa gli imperfetti e scegli la forma di congiuntivo.",
+      "righe": [
+        "Congiuntivo imperfetto di rego, 3ª singolare: {{t:regeret}}",
+        "Congiuntivo imperfetto di amo, 1ª plurale: {{t:amaremus}}",
+        "Congiuntivo imperfetto di audio, 3ª plurale: {{t:audirent}}",
+        "Congiuntivo imperfetto di capio, 2ª singolare: {{t:caperes}}",
+        "Quale forma è un congiuntivo presente? {{s:regit|*regat|regebat}}"
+      ],
+      "hint": [
+        "Parti dall'infinito: regere, amare, audire, capere.",
+        "Aggiungi -m, -s, -t, -mus, -tis, -nt."
+      ],
+      "svolto": [
+        "regere + t = regeret.",
+        "amare + mus = amaremus.",
+        "audire + nt = audirent.",
+        "capere + s = caperes.",
+        "Regat ha -a-: congiuntivo."
+      ]
+    },
+    {
+      "id": "esla3-z3l01-c",
+      "type": "problema",
+      "lez": "z3l01",
+      "liv": "verifica",
+      "titolo": "Analisi di una finale",
+      "q": "Rispondi alle tre domande sulla frase.",
+      "dati": [
+        "<i>Pontem facit ut exercitum traducat.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Traducat» è:",
+          "o": [
+            "congiuntivo presente di traduco, 3ª singolare",
+            "futuro indicativo di traduco, 3ª singolare",
+            "presente indicativo di traduco, 3ª singolare",
+            "imperfetto congiuntivo di traduco, 3ª singolare"
+          ],
+          "a": 0,
+          "svolto": [
+            "Traduc-a-t: il segno -a- della 3ª coniugazione dà il congiuntivo presente."
+          ],
+          "hint": [
+            "Guarda la vocale prima di -t."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Perché è un congiuntivo?",
+          "o": [
+            "Perché c'è un soggetto sottinteso",
+            "Perché è alla 3ª coniugazione",
+            "Dipende da ut ed esprime lo scopo",
+            "Perché è all'imperativo"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ut + congiuntivo è la costruzione della finale: la forma verbale è subordinata."
+          ],
+          "hint": [
+            "Che cosa c'è prima del verbo?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Costruisce un ponte perché passa l'esercito",
+            "Costruisce un ponte che l'esercito passerà",
+            "Costruisce un ponte per far passare l'esercito",
+            "Costruisce un ponte e l'esercito passa"
+          ],
+          "a": 2,
+          "svolto": [
+            "Ut + congiuntivo finale si rende con «per + infinito» quando il soggetto è lo stesso."
+          ],
+          "hint": [
+            "La finale dice lo scopo."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

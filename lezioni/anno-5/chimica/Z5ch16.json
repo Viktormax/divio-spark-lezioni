@@ -1,0 +1,394 @@
+{
+  "id": "Z5ch16",
+  "titolo": "Nucleotidi e acidi nucleici",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Se si stendesse in fila il DNA di una sola cellula umana, sarebbe lungo circa due metri. E sta in un nucleo di pochi micrometri. Come è fatto questo filo, e come è possibile che quattro «lettere» contengano le istruzioni per costruire un organismo?",
+    "goals": [
+      "Descrivere un nucleotide e il legame fosfodiestere",
+      "Descrivere la doppia elica con i legami a idrogeno e le regole di Chargaff",
+      "Confrontare DNA e RNA",
+      "Usare il codice genetico e fare calcoli sulle lunghezze"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo</b>: DNA e RNA sono polimeri di nucleotidi. Un <b>nucleotide</b> = <b>base azotata</b> + <b>pentoso</b> + da 1 a 3 <b>fosfati</b>. Senza fosfato si chiama <b>nucleoside</b>. Le basi: <b>purine</b> (A, G, a due anelli) e <b>pirimidine</b> (C, T, U, a un anello). Pentoso: <b>desossiribosio</b> (DNA, senza –OH sul C2′) o <b>ribosio</b> (RNA). L'<b>ATP</b> è un nucleotide: adenina + ribosio + 3 fosfati. L'AMP ciclico (cAMP) è un messaggero cellulare.",
+      "esempio_svolto": [
+        "Quanti anelli hanno la guanina e la citosina?",
+        "G è una purina: due anelli fusi.",
+        "C è una pirimidina: un anello.",
+        "Per questo una coppia G–C (3 legami a idrogeno) è formata da una purina e una pirimidina.",
+        "Ogni coppia A–T o G–C ha un solo ingombro costante: l'elica ha larghezza regolare."
+      ],
+      "prova": {
+        "domanda": "Quale base si trova nell'RNA e non nel DNA?",
+        "opzioni": [
+          "Uracile",
+          "Timina",
+          "Guanina",
+          "Citosina"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Nell'RNA l'uracile sostituisce la timina."
+      },
+      "perche": "L'accoppiamento purina–pirimidina mantiene costante la distanza tra i due filamenti (circa 2 nm)."
+    },
+    {
+      "testo": "I nucleotidi si uniscono con il <b>legame fosfodiestere</b>: il fosfato in 5′ di un nucleotide si lega all'–OH in 3′ del precedente. La catena ha una direzione: un estremo <b>5′</b> (con fosfato libero) e uno <b>3′</b> (con –OH libero). Lo <b>scheletro</b> zucchero-fosfato è carico negativamente: per questo il DNA migra verso il polo positivo in elettroforesi. In una catena di n nucleotidi ci sono <b>n − 1</b> legami fosfodiestere.",
+      "esempio_svolto": [
+        "Qual è il filamento complementare di 5′-ATGC-3′?",
+        "Appaiamenti: A con T, T con A, G con C, C con G.",
+        "Il complementare è antiparallelo: si legge 3′-TACG-5′.",
+        "Riscritto in direzione 5′→3′: <b>5′-GCAT-3′</b>.",
+        "Legami fosfodiestere in 5′-ATGC-3′: 4 − 1 = 3."
+      ],
+      "prova": {
+        "domanda": "Qual è il filamento complementare di 5′-GGTA-3′, scritto in direzione 5′→3′?",
+        "opzioni": [
+          "5′-CCAT-3′",
+          "5′-GGTA-3′",
+          "5′-TACC-3′",
+          "5′-ATGG-3′"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Complementare 3′-CCAT-5′; letto da 5′: TACC."
+      },
+      "perche": "I due filamenti hanno direzioni opposte (antiparalleli): è una regola che serve per leggere le sequenze."
+    },
+    {
+      "testo": "<b>La doppia elica</b> (Watson e Crick, 1953, anche grazie alle immagini di diffrazione a raggi X di Rosalind Franklin e Maurice Wilkins). I due filamenti si tengono con legami a idrogeno: <b>A=T</b> con <b>2</b>, <b>G≡C</b> con <b>3</b>. Regole di Chargaff: A = T e G = C. B-DNA: 0,34 nm per coppia di basi, circa 10 coppie per giro (3,4 nm). Più è alto il contenuto G–C, più è alta la temperatura per separare i filamenti.",
+      "esempio_svolto": [
+        "Un frammento ha 4 coppie A–T e 6 coppie G–C. Quanti legami a idrogeno?",
+        "A–T: 4 · 2 = 8.",
+        "G–C: 6 · 3 = 18.",
+        "Totale: 8 + 18 = <b>26</b> legami a idrogeno.",
+        "Ogni coppia G–C è più stabile di ogni coppia A–T."
+      ],
+      "prova": {
+        "domanda": "Quanti legami a idrogeno forma una coppia G–C?",
+        "opzioni": [
+          "2",
+          "4",
+          "1",
+          "3"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Tre. L'accoppiamento A–T ne ha 2."
+      },
+      "perche": "Ogni singolo legame a idrogeno è debole, ma migliaia insieme rendono stabile la doppia elica."
+    },
+    {
+      "testo": "<b>RNA</b>: ribosio, uracile, di solito a singolo filamento. Tipi: <b>mRNA</b> (messaggero), <b>tRNA</b> (trasporta gli amminoacidi), <b>rRNA</b> (nei ribosomi). <b>Dogma centrale</b>: DNA → RNA (trascrizione) → proteina (traduzione).<br><b>Codice genetico</b>: ogni <b>codone</b> è una tripletta di basi; 4³ = <b>64</b> codoni: 61 specificano amminoacidi, 3 sono di stop; AUG è start e codifica Met. Il codice è <b>degenerato</b> (più codoni per lo stesso amminoacido) e quasi universale.",
+      "esempio_svolto": [
+        "Quanti nucleotidi codificanti servono per una proteina di 300 amminoacidi?",
+        "Ogni amminoacido: 1 codone = 3 nucleotidi.",
+        "300 · 3 = 900 nucleotidi.",
+        "Più il codone di stop: 903 nucleotidi.",
+        "Il gene, con gli introni, è molto più lungo."
+      ],
+      "prova": {
+        "domanda": "Quante combinazioni di triplette si possono fare con 4 basi?",
+        "opzioni": [
+          "16",
+          "12",
+          "64",
+          "20"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "4 · 4 · 4 = 64."
+      },
+      "perche": "Il codice è a triplette: 4 basi, 20 amminoacidi. Con coppie di basi si avrebbero solo 16 combinazioni, poche."
+    },
+    {
+      "testo": "<b>Per il colloquio: collegamenti.</b><br>• <b>Storia della scienza</b>: Franklin, Watson, Crick e Wilkins; il riconoscimento è stato nel tempo un tema di dibattito storico.<br>• <b>Biologia</b>: replicazione, mutazioni, sintesi proteica.<br>• <b>Educazione civica</b>: i dati genetici sono dati personali protetti (regolamento europeo GDPR).<br>• <b>Matematica</b>: potenze di 2 e 4, probabilità.",
+      "esempio_svolto": [
+        "Il genoma umano diploide ha circa 6,4·10⁹ coppie di basi. Quanto sarebbe lungo il DNA di una cellula, a 0,34 nm per coppia?",
+        "Lunghezza: 6,4·10⁹ · 0,34·10⁻⁹ m.",
+        "= 6,4 · 0,34 = 2,18 m.",
+        "Circa <b>2 m</b>, come dice il gancio della lezione."
+      ],
+      "prova": {
+        "domanda": "Perché i dati genetici sono considerati particolarmente sensibili?",
+        "opzioni": [
+          "Sono sempre errati o inutili",
+          "Identificano e rivelano dati sui familiari",
+          "Non cambiano mai di significato",
+          "Possono essere letti solo da laboratori italiani"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Un genoma è unico e condiviso in parte con i parenti: per questo è protetto."
+      },
+      "perche": "Dalle proprietà chimiche (carica, forma) alle implicazioni sociali: i temi della prova orale passano spesso da qui."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti legami a idrogeno ha un frammento con 5 coppie A–T e 5 coppie G–C?",
+      "risposta_numerica": 25,
+      "tolleranza": 0.1,
+      "suggerimento": "2 per A–T e 3 per G–C.",
+      "spiegazione": "5·2 + 5·3 = 25."
+    },
+    {
+      "domanda": "Quanti nucleotidi servono per codificare 100 amminoacidi (stop escluso)?",
+      "risposta_numerica": 300,
+      "tolleranza": 0.1,
+      "suggerimento": "3 per amminoacido.",
+      "spiegazione": "100 · 3 = 300."
+    },
+    {
+      "domanda": "Quanti legami fosfodiestere ci sono in un filamento di 50 nucleotidi?",
+      "risposta_numerica": 49,
+      "tolleranza": 0.1,
+      "suggerimento": "n − 1.",
+      "spiegazione": "50 − 1 = 49."
+    },
+    {
+      "domanda": "Quale lunghezza ha un frammento di 1000 coppie di basi, in nm (0,34 nm per coppia)?",
+      "risposta_numerica": 340,
+      "tolleranza": 1,
+      "suggerimento": "1000 · 0,34.",
+      "spiegazione": "340 nm."
+    },
+    {
+      "domanda": "Quale coppia di basi è legata da 3 legami a idrogeno?",
+      "opzioni": [
+        "G–C",
+        "A–T",
+        "A–U",
+        "A–G"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "G–C",
+      "spiegazione": "La coppia G–C ne ha tre."
+    },
+    {
+      "domanda": "Se in un DNA a doppia elica A = 22%, quanto è G?",
+      "risposta_numerica": 28,
+      "tolleranza": 0.1,
+      "suggerimento": "A = T, quindi G + C = 56%.",
+      "spiegazione": "T = 22%; G + C = 56%; G = C = 28%."
+    },
+    {
+      "domanda": "Quale zucchero si trova nell'RNA?",
+      "opzioni": [
+        "Ribosio",
+        "Desossiribosio",
+        "Fruttosio",
+        "Saccarosio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ribosio",
+      "spiegazione": "RNA = acido ribonucleico."
+    },
+    {
+      "domanda": "Quale base azotata è una purina?",
+      "opzioni": [
+        "Citosina",
+        "Timina",
+        "Adenina",
+        "Uracile"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Adenina",
+      "spiegazione": "Purine: A e G. Pirimidine: C, T, U."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-16-b",
+      "type": "problema",
+      "lez": "Z5ch16",
+      "liv": "base",
+      "titolo": "Legami e lunghezze del DNA",
+      "min": 6,
+      "q": "Un frammento di DNA a doppia elica ha 8 coppie A–T e 12 coppie G–C.",
+      "parti": [
+        {
+          "q": "Quanti legami a idrogeno tiene unito il frammento?",
+          "sol": {
+            "v": 52
+          },
+          "hint": [
+            "2 per A–T e 3 per G–C."
+          ],
+          "svolto": [
+            "8 · 2 + 12 · 3 = 16 + 36 = 52."
+          ]
+        },
+        {
+          "q": "Quanto è lungo, con 0,34 nm per coppia?",
+          "sol": {
+            "v": 6.8,
+            "u": "nm"
+          },
+          "svolto": [
+            "20 · 0,34 = 6,8 nm."
+          ]
+        },
+        {
+          "q": "Quanti giri dell'elica (10 coppie per giro)?",
+          "sol": {
+            "v": 2
+          },
+          "svolto": [
+            "20 / 10 = 2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-16-m",
+      "type": "completa",
+      "lez": "Z5ch16",
+      "liv": "medio",
+      "titolo": "Il filamento complementare",
+      "min": 6,
+      "q": "Scrivi il filamento complementare in direzione 5′→3′ (solo lettere maiuscole).",
+      "righe": [
+        "5′-ATGGC-3′ ha complementare 5′-{{t:GCCAT}}-3′.",
+        "5′-TTAGC-3′ ha complementare 5′-{{t:GCTAA}}-3′.",
+        "5′-GGGATC-3′ ha complementare 5′-{{t:GATCCC}}-3′.",
+        "Nell'RNA al posto della timina c'è l'{{t:uracile}}."
+      ]
+    },
+    {
+      "id": "esz5ch-16-v",
+      "type": "problema",
+      "lez": "Z5ch16",
+      "liv": "verifica",
+      "titolo": "Dal DNA alla proteina",
+      "min": 8,
+      "q": "Un DNA a doppia elica contiene il 18% di adenina.",
+      "parti": [
+        {
+          "q": "Quanta guanina contiene (in percentuale)?",
+          "sol": {
+            "v": 32
+          },
+          "hint": [
+            "A = T, G = C: 2A + 2G = 100%."
+          ],
+          "errs": [
+            {
+              "v": 18,
+              "msg": "18% è la percentuale di timina (T = A)."
+            }
+          ],
+          "svolto": [
+            "T = 18%; G + C = 64%; G = 32%."
+          ]
+        },
+        {
+          "q": "Quanti nucleotidi codificanti servono per una proteina di 200 amminoacidi, codone di stop escluso?",
+          "sol": {
+            "v": 600
+          },
+          "svolto": [
+            "200 · 3 = 600."
+          ]
+        },
+        {
+          "q": "Quanti codoni diversi esistono in tutto?",
+          "sol": {
+            "v": 64
+          },
+          "svolto": [
+            "4³ = 64."
+          ]
+        },
+        {
+          "q": "Quanti codoni sono di stop?",
+          "sol": {
+            "v": 3
+          },
+          "svolto": [
+            "UAA, UAG, UGA."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-16-o",
+      "type": "ordina",
+      "lez": "Z5ch16",
+      "liv": "base",
+      "titolo": "Dal gene alla proteina",
+      "q": "Ordina le tappe dell'espressione genica.",
+      "items": [
+        "Il gene (DNA) contiene l'informazione",
+        "La trascrizione produce l'mRNA",
+        "L'mRNA arriva al ribosoma",
+        "La traduzione legge i codoni e unisce gli amminoacidi",
+        "Si forma la proteina"
+      ],
+      "nota": "DNA → RNA → proteina: il dogma centrale della biologia molecolare.",
+      "min": 3
+    },
+    {
+      "id": "esz5ch-16-ap",
+      "type": "aperta",
+      "lez": "Z5ch16",
+      "liv": "medio",
+      "titolo": "La stabilità della doppia elica",
+      "q": "Spiega perché la doppia elica del DNA è stabile pur essendo tenuta da legami deboli, e che cosa cambia in un tratto ricco di G–C.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Quanti sono i legami a idrogeno nelle coppie?",
+        "Che cosa accade con più G–C?"
+      ],
+      "modello": "I due filamenti sono tenuti da legami a idrogeno tra le basi complementari: due tra A e T, tre tra G e C. Ogni legame è debole, ma sono migliaia e agiscono insieme, e l'impilamento delle basi dà un ulteriore contributo. La doppia elica è quindi stabile, ma può essere aperta quando serve per replicazione e trascrizione. Un tratto ricco di G–C ha più legami a idrogeno e richiede una temperatura più alta per separare i filamenti.",
+      "concetti": [
+        {
+          "k": "ih",
+          "nome": "Legami a idrogeno",
+          "sin": [
+            "legami a idrogeno",
+            "legame a idrogeno"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "coppie",
+          "nome": "2 legami A–T, 3 legami G–C",
+          "sin": [
+            "due tra",
+            "tre tra",
+            "a–t",
+            "g–c",
+            "a-t",
+            "g-c"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "num",
+          "nome": "Molti legami deboli insieme",
+          "sin": [
+            "migliaia",
+            "molti legami",
+            "insieme",
+            "deboli"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "temp",
+          "nome": "Più G–C, più temperatura",
+          "sin": [
+            "temperatura",
+            "più alta",
+            "maggiore stabilità"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

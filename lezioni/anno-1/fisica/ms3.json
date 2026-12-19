@@ -1,0 +1,173 @@
+{
+  "id": "ms3",
+  "titolo": "Incertezza e proporzionalità",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Nessuna misura è esatta: lo strumento ha una divisione minima, la mano trema, il fenomeno fluttua. Dire quanto ci si può fidare di un risultato è parte del risultato. E quando si hanno molte misure, il passo successivo è cercare la legge che le collega.",
+    "goals": [
+      "Stimare l'incertezza di una misura",
+      "Calcolare errore assoluto e relativo",
+      "Riconoscere proporzionalità diretta, inversa e quadratica",
+      "Leggere un grafico per trovare la legge"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Quando misuri con un righello diviso in millimetri non puoi dire \"8,3714 cm\": puoi dire \"8,4 cm, più o meno mezzo millimetro\". L'<b>incertezza</b> di una misura (o errore assoluto) è la metà della <b>sensibilità</b> dello strumento, cioè della divisione più piccola. Il risultato si scrive <b>x = (valore ± incertezza) unità</b>: (8,40 ± 0,05) cm. Nella simulazione cambia la divisione del righello e osserva la lettura e l'incertezza.",
+      "spiegazioni_alternative": [
+        "Pensa all'ora sul tuo orologio senza lancette dei secondi: sai l'ora al minuto, non al secondo. L'incertezza è il \"minuto\" dello strumento.",
+        "Strumento più fine = incertezza più piccola. Il righello con i mm è più preciso di quello con i cm."
+      ],
+      "esempio_svolto": [
+        "Una bilancia ha divisione minima di 1 g e segna 53 g",
+        "Incertezza = 1/2 = 0,5 g",
+        "Risultato: <b>(53,0 ± 0,5) g</b>"
+      ],
+      "prova": {
+        "domanda": "Un cronometro segna centesimi di secondo. L'incertezza è circa…",
+        "opzioni": [
+          "0,005 s",
+          "0,01 s",
+          "0,5 s",
+          "0,1 s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Metà della divisione: 0,01/2."
+      },
+      "perche": "L'incertezza non è un difetto da nascondere: è un'informazione. Dire \"(8,40 ± 0,05) cm\" significa \"il valore vero sta con ottima probabilità tra 8,35 e 8,45 cm\". Se due misure hanno intervalli che si sovrappongono, sono compatibili.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Errore assoluto</b> (Δx): quanto vale l'incertezza, nella stessa unità della misura. <b>Errore relativo</b>: Δx/x, il rapporto, un numero senza unità, spesso scritto in percentuale. Misurare 1 cm ± 0,05 cm è molto peggio che misurare 100 cm ± 0,05 cm: lo stesso errore assoluto pesa il 5% nel primo caso e lo 0,05% nel secondo. Per questo serve l'<b>errore relativo</b>: dice quanto è buona la misura rispetto alla sua grandezza.",
+      "spiegazioni_alternative": [
+        "Un errore di 1 euro è enorme se compri un caffè e trascurabile se compri una casa. L'errore relativo è proprio il \"peso\" dell'errore.",
+        "Formula: errore relativo % = (Δx / x) × 100."
+      ],
+      "esempio_svolto": [
+        "(25,0 ± 0,5) cm e (2,50 ± 0,05) m. Quale misura è più precisa?",
+        "Prima: 0,5/25 = 2%",
+        "Seconda: 0,05/2,50 = 2%",
+        "Sono <b>ugualmente precise</b>: stessa misura in unità diverse."
+      ],
+      "prova": {
+        "domanda": "(200 ± 2) m: l'errore relativo è…",
+        "opzioni": [
+          "1%",
+          "2%",
+          "0,1%",
+          "10%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2/200 = 0,01."
+      },
+      "perche": "L'errore relativo permette di confrontare misure di grandezze diverse (un chilometro e un millimetro). Una misura è \"buona\" se il suo errore relativo è piccolo, non il suo errore assoluto."
+    },
+    {
+      "testo": "Come si comporta una grandezza quando ne cambi un'altra? Tre casi fondamentali. <b>Proporzionalità diretta</b> (y = k·x): se x raddoppia, y raddoppia; il rapporto y/x è costante e il grafico è una retta per l'origine (esempio: spazio e tempo a velocità costante). <b>Proporzionalità inversa</b> (y = k/x): se x raddoppia, y si dimezza; il <b>prodotto</b> x·y è costante (iperbole: velocità e tempo per fare 100 km). <b>Quadratica</b> (y = k·x²): se x raddoppia, y diventa <b>quattro</b> volte (la distanza di caduta in funzione del tempo).",
+      "spiegazioni_alternative": [
+        "Test veloce: prendi due righe della tabella dei dati. Fai il rapporto y/x: costante? diretta. Fai il prodotto x·y: costante? inversa. Fai y/x²: costante? quadratica.",
+        "Il grafico dice il tipo: retta dall'origine = diretta; curva che scende e non tocca gli assi = inversa; parabola che parte dall'origine = quadratica."
+      ],
+      "esempio_svolto": [
+        "Dati: (1; 3), (2; 6), (4; 12)",
+        "y/x = 3, 3, 3 → costante",
+        "<b>Proporzionalità diretta</b> con k = 3: y = 3x."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando x, y diventa quattro volte più grande. La relazione è…",
+        "opzioni": [
+          "quadratica",
+          "diretta",
+          "inversa",
+          "costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y = k·x²: (2x)² = 4x²."
+      },
+      "perche": "Riconoscere il tipo di legge è il primo passo per scoprirla. Se nella tabella dei dati raddoppiando x raddoppia y, è diretta; se y si dimezza, è inversa; se y quadruplica, è quadratica. Cambia la relazione scegliendo diretta, inversa, quadratica nella simulazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Dai dati alla legge</b>. 1) Misura più valori della variabile y per vari valori di x. 2) Riporta i punti su un grafico: non devono stare esattamente sulla curva, ma <b>distribuiti attorno</b> (l'errore di misura li sposta). 3) Traccia la curva (o retta) che passa vicino a tutti i punti. 4) Leggi il coefficiente: nella retta y = kx, k è la <b>pendenza</b> e si calcola con Δy/Δx. 5) Verifica che k abbia le unità giuste: se y è in m e x in s, k è in m/s.",
+      "spiegazioni_alternative": [
+        "Non unire i punti \"a zig-zag\": non è una legge. Traccia una linea semplice che passi in mezzo alla nuvola di punti.",
+        "Se la retta non passa per l'origine ma intercetta l'asse y in q, la legge è y = kx + q (proporzionalità lineare, non diretta)."
+      ],
+      "esempio_svolto": [
+        "Dati molla: forze 2, 4, 6 N → allungamenti 1, 2, 3 cm",
+        "Δy/Δx = (4 − 2)/(2 − 1) = 2 N/cm",
+        "La legge è <b>F = 2 N/cm · x</b>: una molla con k = 200 N/m (legge di Hooke)."
+      ],
+      "prova": {
+        "domanda": "I punti sperimentali sono vicini a una retta che passa per l'origine. Che relazione c'è?",
+        "opzioni": [
+          "diretta",
+          "inversa",
+          "quadratica",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "y = kx."
+      },
+      "perche": "Una legge fisica nasce così: dalla regolarità nei dati. Galileo scoprì che gli spazi di caduta crescono come i quadrati dei tempi misurando spazi e tempi su piani inclinati. I punti che escono dalla curva possono essere un errore o una scoperta: si ripete la misura."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una bilancia ha divisione minima di 2 g. L'incertezza è…",
+      "opzioni": [
+        "1 g",
+        "2 g",
+        "0,5 g",
+        "4 g"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1 g",
+      "spiegazione": "Metà della sensibilità."
+    },
+    {
+      "domanda": "(50 ± 1) cm: l'errore relativo in percentuale è…",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "1/50 × 100.",
+      "spiegazione": "2%."
+    },
+    {
+      "domanda": "Se x raddoppia e y si dimezza, la relazione è…",
+      "opzioni": [
+        "inversa",
+        "diretta",
+        "quadratica",
+        "costante"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "inversa",
+      "spiegazione": "x·y costante."
+    },
+    {
+      "domanda": "Dati (1; 5), (2; 20), (3; 45). Qual è la relazione?",
+      "opzioni": [
+        "y = 5x²",
+        "y = 5x",
+        "y = 5/x",
+        "y = 5 + x"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = 5x²",
+      "spiegazione": "y/x² = 5 ovunque."
+    },
+    {
+      "domanda": "Due misure sono compatibili se…",
+      "opzioni": [
+        "i loro intervalli di incertezza si sovrappongono",
+        "danno esattamente lo stesso numero decimale",
+        "sono state fatte con lo stesso strumento",
+        "sono entrambe espresse nella stessa unità"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i loro intervalli di incertezza si sovrappongono",
+      "spiegazione": "Le differenze sono entro l'errore."
+    }
+  ]
+}

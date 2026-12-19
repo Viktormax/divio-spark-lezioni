@@ -1,0 +1,136 @@
+{
+  "id": "gc3",
+  "titolo": "Ottagono, pentagono e decagono",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "L'ottagono è facile: un quadrato e qualche bisettrice. Il pentagono e il decagono sono i più difficili del programma: nascondono il numero aureo.",
+    "goals": [
+      "Costruire l'ottagono dal quadrato",
+      "Costruire il pentagono con la costruzione classica",
+      "Ricavare il decagono dallo stesso procedimento",
+      "Riconoscere il rapporto aureo nel lato del decagono"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>L'ottagono regolare.</b> Se hai il quadrato inscritto, hai già 4 dei vertici. Gli altri 4 stanno nel mezzo di ogni arco: li ottieni tracciando le <b>bisettrici degli angoli al centro</b> (cioè gli assi dei quattro lati del quadrato). Costruzione: cerchio e due diametri perpendicolari; costruisci la bisettrice dell'angolo retto in ognuno dei quattro quadranti; i punti dove le bisettrici incontrano la circonferenza, con i 4 di partenza, sono gli 8 vertici; uniscili. L'angolo al centro è 45°. Lo stesso metodo (raddoppiare i lati con le bisettrici) dà il <b>poligono di 16 lati</b>, e dall'esagono si ottiene il <b>dodecagono</b> (12 lati). Usa la figura \"Ottagono regolare\".",
+      "spiegazioni_alternative": [
+        "Quadrato + bisettrici = ottagono. Esagono + bisettrici = dodecagono.",
+        "Gli 8 vertici stanno a 45° uno dall'altro."
+      ],
+      "esempio_svolto": [
+        "Raddoppio",
+        "Dall'esagono (6 lati) con le bisettrici si arriva al dodecagono (12 lati), con angolo al centro 30°."
+      ],
+      "prova": {
+        "domanda": "Per passare dal quadrato all'ottagono si costruiscono…",
+        "opzioni": [
+          "le bisettrici degli angoli al centro",
+          "le diagonali",
+          "le tangenti",
+          "le altezze"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cadono a metà di ogni arco."
+      },
+      "perche": "Raddoppiare il numero dei lati con le bisettrici è la strategia generale: 4 → 8 → 16, oppure 3 → 6 → 12, oppure 5 → 10 → 20.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il pentagono regolare.</b> Costruzione classica con riga e compasso. (1) Traccia la circonferenza di centro O e due diametri perpendicolari; chiama C l'estremo in alto e B quello a destra. (2) Trova il <b>punto medio M del raggio OB</b>. (3) Punta in M, apri il compasso fino a C e traccia un arco che incontra il diametro orizzontale, a sinistra di O, in D. (4) Il segmento <b>CD è il lato del pentagono</b>: apri il compasso di CD e, partendo da C, riportalo cinque volte sulla circonferenza. (5) Unisci i 5 punti. Perché funziona: con Pitagora, MC = R·√5/2, quindi CD = R·√((5−√5)/2) ≈ 1,176·R, che è proprio il lato del pentagono (2R·sen 36°). Passa i passi nel simulatore (figura \"Pentagono regolare\").",
+      "spiegazioni_alternative": [
+        "Cinque passi: cerchio e diametri, punto medio M, arco da M per C, lato CD, riportare 5 volte.",
+        "Controlla alla fine: dopo 5 segni devi tornare esattamente al punto di partenza."
+      ],
+      "esempio_svolto": [
+        "Lato del pentagono",
+        "R = 5 cm: lato ≈ 1,176·5 ≈ <b>5,88 cm</b>. Angolo interno del pentagono: 108°."
+      ],
+      "prova": {
+        "domanda": "Nella costruzione del pentagono, il lato è il segmento…",
+        "opzioni": [
+          "CD",
+          "OD",
+          "MD",
+          "OB"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "C è il vertice in alto, D il punto trovato con l'arco di centro M."
+      },
+      "perche": "Il pentagono è la prima figura che non si ottiene \"per divisione\" di un cerchio facile (come 60° o 90°): serve un trucco. Gli antichi greci lo conoscevano e lo usavano per la stella a cinque punte dei pitagorici.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il decagono regolare.</b> Con la stessa costruzione si ottiene il decagono: il lato è <b>OD</b>, cioè la distanza tra il centro e il punto D. Si calcola che OD = R·(√5 − 1)/2 ≈ <b>0,618·R</b>: è il rapporto aureo del raggio (la <b>sezione aurea</b>): il lato è la parte maggiore del raggio diviso in \"media ed estrema ragione\". Costruzione: come per il pentagono fino al punto D; poi apri il compasso di OD e riportalo 10 volte sulla circonferenza partendo da C; unisci i punti. Il decagono ha angolo al centro 36° e, unendo un punto sì e uno no, si ritrova il pentagono: per questo le due figure sono \"parenti\". Prova la figura \"Decagono regolare\".",
+      "spiegazioni_alternative": [
+        "Pentagono: compasso su CD. Decagono: compasso su OD (più piccolo, 0,618 R).",
+        "Decagono, un punto sì e uno no = pentagono."
+      ],
+      "esempio_svolto": [
+        "Lato del decagono",
+        "R = 10 cm: lato ≈ <b>6,18 cm</b>; angolo interno 144°."
+      ],
+      "prova": {
+        "domanda": "Il lato del decagono inscritto in un cerchio di raggio R vale circa…",
+        "opzioni": [
+          "0,618·R",
+          "R",
+          "1,176·R",
+          "1,414·R"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sezione aurea del raggio."
+      },
+      "perche": "Il numero aureo (circa 1,618; il suo inverso 0,618) compare in architettura e arte da sempre: nel decagono compare dentro una costruzione geometrica esatta.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L'angolo al centro di un ottagono regolare è (gradi)…",
+      "risposta_numerica": 45,
+      "tolleranza": 0,
+      "suggerimento": "360/8.",
+      "spiegazione": "360/8 = 45°."
+    },
+    {
+      "domanda": "Il lato di un pentagono inscritto in un cerchio di raggio 5 cm misura circa (cm)…",
+      "risposta_numerica": 5.88,
+      "tolleranza": 0.05,
+      "suggerimento": "1,176·R.",
+      "spiegazione": "1,1756·5 = 5,88."
+    },
+    {
+      "domanda": "Il lato di un decagono inscritto in un cerchio di raggio 10 cm misura circa (cm)…",
+      "risposta_numerica": 6.18,
+      "tolleranza": 0.05,
+      "suggerimento": "0,618·R.",
+      "spiegazione": "0,618·10 = 6,18."
+    },
+    {
+      "domanda": "Nella costruzione del pentagono, M è…",
+      "opzioni": [
+        "il punto medio del raggio OB",
+        "il centro del cerchio",
+        "un vertice del pentagono",
+        "il punto D"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il punto medio del raggio OB",
+      "spiegazione": "Serve come centro dell'arco che passa per C."
+    },
+    {
+      "domanda": "Dal decagono, unendo un vertice sì e uno no, si ottiene…",
+      "opzioni": [
+        "un pentagono",
+        "un ottagono",
+        "un esagono",
+        "un quadrato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un pentagono",
+      "spiegazione": "10/2 = 5 lati."
+    }
+  ]
+}

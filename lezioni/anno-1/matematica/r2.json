@@ -1,0 +1,135 @@
+{
+  "id": "r2",
+  "titolo": "L'equazione y = mx + q",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Come descrivi una retta infinita con una frase? Con un'equazione: ti dice, per ogni valore di x, quanto vale y. Con due numeri, m e q, descrivi qualsiasi retta non verticale.",
+    "goals": [
+      "Leggere pendenza e intercetta da y = mx + q",
+      "Controllare se un punto appartiene a una retta",
+      "Riconoscere rette orizzontali e verticali"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'equazione esplicita è <b>y = mx + q</b>. Il numero <b>m</b> è la pendenza. Il numero <b>q</b> è l'<b>intercetta</b>: dove la retta taglia l'asse y (con x = 0 ottieni y = q). Muovi i cursori.",
+      "spiegazioni_alternative": [
+        "Come un taxi: q è la tariffa di partenza, m è quanto paghi per ogni chilometro. Il costo totale dopo x km è y = mx + q."
+      ],
+      "prova": {
+        "domanda": "Nella retta y = 3x − 5, quanto vale l'intercetta q?",
+        "opzioni": [
+          "3",
+          "−5",
+          "5",
+          "−3"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "q è il termine senza x: −5."
+      },
+      "perche": "Parti dal punto (0, q). Per ogni passo di 1 verso destra, y cambia di m. Dopo x passi sei a q + m·x. Quella è l'equazione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un punto appartiene alla retta se le sue coordinate <b>verificano</b> l'equazione: sostituisci x e y e controlla che l'uguaglianza sia vera.",
+      "spiegazioni_alternative": [
+        "Come una password: se le coordinate fanno tornare l'equazione, il punto \"entra\"."
+      ],
+      "esempio_svolto": [
+        "Il punto (3, 5) sta sulla retta y = 2x − 1?",
+        "Sostituisci x = 3: 2·3 − 1 = <b>5</b>.",
+        "Confronta con y = 5. Sono uguali: <b>sì</b>, il punto appartiene alla retta."
+      ],
+      "prova": {
+        "domanda": "Il punto (2, 7) sta sulla retta y = 3x + 1?",
+        "opzioni": [
+          "Sì",
+          "No",
+          "Solo se x = 0",
+          "Dipende"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3 · 2 + 1 = 7."
+      },
+      "perche": "L'equazione è una regola: tutti e soli i punti che la rispettano stanno sulla retta. Un punto che non la rispetta ne sta fuori.",
+      "interattivo": true
+    },
+    {
+      "testo": "Due casi speciali. La retta <b>orizzontale</b> y = k ha m = 0. La retta <b>verticale</b> x = k <b>non</b> si scrive come y = mx + q.",
+      "spiegazioni_alternative": [
+        "Pensa alla pendenza come a \"quanto sale per ogni passo a destra\". Una strada piana non sale: m = 0, quindi y resta sempre uguale a k. Un muro verticale sale all'infinito senza avanzare: la pendenza non esiste e la sua equazione dice solo \"x vale sempre k\"."
+      ],
+      "prova": {
+        "domanda": "Quale di queste rette NON si può scrivere come y = mx + q?",
+        "opzioni": [
+          "y = 2x",
+          "y = 5",
+          "x = 3",
+          "y = −x + 1"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "x = 3 è verticale."
+      },
+      "perche": "Sulla orizzontale y non cambia mai: m = 0. Sulla verticale x non cambia mai, e per ogni x non c'è un solo y: la forma y = mx + q non può descriverla.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nell'equazione y = 3x − 5 l'intercetta con l'asse y è…",
+      "opzioni": [
+        "3",
+        "−5",
+        "5",
+        "−3"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "−5",
+      "spiegazione": "Con x = 0 ottieni y = −5."
+    },
+    {
+      "domanda": "Il punto (2, 7) appartiene alla retta y = 3x + 1?",
+      "opzioni": [
+        "Sì",
+        "No",
+        "Solo se x = 0",
+        "Dipende"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sì",
+      "spiegazione": "3 · 2 + 1 = 7."
+    },
+    {
+      "domanda": "L'equazione della retta orizzontale per (0, 4) è…",
+      "opzioni": [
+        "x = 4",
+        "y = 4",
+        "y = 4x",
+        "y = x + 4"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "y = 4",
+      "spiegazione": "Orizzontale: y costante."
+    },
+    {
+      "domanda": "Quale retta non si scrive come y = mx + q?",
+      "opzioni": [
+        "y = 2x",
+        "y = 5",
+        "x = 3",
+        "y = −x + 1"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "x = 3",
+      "spiegazione": "È verticale."
+    },
+    {
+      "domanda": "Retta y = 2x − 3: quanto vale y per x = 4?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "2·4 − 3.",
+      "spiegazione": "8 − 3 = 5."
+    }
+  ]
+}

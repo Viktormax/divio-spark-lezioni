@@ -1,0 +1,246 @@
+{
+  "id": "Z2la20",
+  "titolo": "Causali e concessive: perché e benché",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Perché non sei venuto?» «Perché pioveva.» Una risposta di una riga: una proposizione causale. In latino le congiunzioni sono tre, quasi sinonime. E per dire «benché» ne servono altre, con modi diversi.",
+    "goals": [
+      "Usare quod, quia, quoniam con l'indicativo",
+      "Riconoscere quamquam e etsi con l'indicativo",
+      "Riconoscere quamvis e licet con il congiuntivo",
+      "Costruire un quadro delle subordinate (quando, perché, benché)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le <b>causali</b> si introducono con <b>quod</b>, <b>quia</b>, <b>quoniam</b> («perché, poiché»), con il verbo all'<b>indicativo</b> quando la causa è un fatto reale. «Romani, <b>quod</b> hostes <b>timebant</b>, muros aedificaverunt» = «I Romani, <b>poiché</b> temevano i nemici, costruirono mura». «<b>Quia</b> pluit, domi manemus» = «<b>Poiché</b> piove, restiamo a casa». «<b>Quoniam</b> tu venisti, laetus sum» = «<b>Poiché</b> sei venuto, sono lieto». <b>Quoniam</b> introduce una causa già nota; <b>quia</b> e <b>quod</b> sono i più usati. Altra via: <b>nam</b> e <b>enim</b> (che si mette al secondo posto) significano «infatti». «Domi maneo; pluit <b>enim</b>.» = «Resto a casa: infatti piove».",
+      "spiegazioni_alternative": [
+        "quod, quia, quoniam + indicativo = poiché, perché.",
+        "nam, enim = infatti (enim non sta mai al primo posto)."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Quia pluit, domi manemus»",
+        "<b>Quia pluit</b>: causale, «poiché piove».",
+        "<b>Domi manemus</b>: «restiamo a casa».",
+        "«Poiché piove, restiamo a casa»."
+      ],
+      "prova": {
+        "domanda": "«Quoniam pater venit, pueri laeti sunt» significa:",
+        "opzioni": [
+          "Benché il padre venga, i ragazzi sono lieti",
+          "Se il padre viene, i ragazzi sono lieti",
+          "Poiché il padre viene, i ragazzi sono lieti",
+          "Quando il padre viene, i ragazzi sono lieti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "quoniam è una causale: «poiché»."
+      },
+      "perche": "Quod, quia, quoniam sono quasi sinonimi. Nei testi del biennio li traduci tutti con «poiché» o «perché».",
+      "interattivo": true
+    },
+    {
+      "testo": "Per dire «<b>benché</b>» si usano le <b>concessive</b>. <b>Quamquam</b> (e <b>etsi, tametsi</b>) + <b>indicativo</b>: «<b>Quamquam</b> hostes <b>fortes erant</b>, Romani vicerunt» = «<b>Benché</b> i nemici fossero forti, i Romani vinsero». <b>Quamvis</b> e <b>licet</b> + <b>congiuntivo</b>: «<b>Quamvis</b> fessus <b>esset</b>, Marcus laboravit» = «<b>Benché</b> fosse stanco, Marco lavorò». Il cum concessivo si vede dal <b>tamen</b> nella principale. In italiano la concessiva ha il congiuntivo («benché fosse forte»): non confonderlo con il modo latino. Il modo latino dipende dalla congiunzione: <i>quamquam</i> = indicativo, <i>quamvis</i> = congiuntivo.",
+      "spiegazioni_alternative": [
+        "quamquam, etsi, tametsi + indicativo; quamvis, licet + congiuntivo.",
+        "tamen = tuttavia: segnale di concessione."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Quamquam fessus erat, Marcus laboravit»",
+        "<b>Quamquam</b> + indicativo: «benché».",
+        "Fessus erat: imperfetto: «era stanco».",
+        "«Benché fosse stanco, Marco lavorò»."
+      ],
+      "prova": {
+        "domanda": "Quale congiunzione concessiva vuole l'indicativo?",
+        "opzioni": [
+          "licet",
+          "quamquam",
+          "quamvis",
+          "ut"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "quamquam + indicativo; quamvis e licet vogliono il congiuntivo."
+      },
+      "perche": "Una frase concessiva dice «non ostante X, accade Y». Spesso nella principale trovi <b>tamen</b>: «tuttavia».",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>quadro delle subordinate</b> del biennio, in una tabella. <b>Quando?</b> <b>Cum</b> + indicativo (data semplice), <b>cum</b> + congiuntivo (narrativo, passato), <b>dum, postquam, ubi, simul ac, antequam</b> + indicativo. <b>Perché?</b> <b>Quod, quia, quoniam</b> + indicativo; <b>cum</b> + congiuntivo (causale). <b>Benché?</b> <b>Quamquam, etsi</b> + indicativo; <b>quamvis, licet, cum</b> + congiuntivo. Questo schema riassume la sintassi del periodo che hai visto; nel terzo anno aggiungerai finali e consecutive (<i>ut</i>, <i>ne</i>) e il resto del congiuntivo.",
+      "spiegazioni_alternative": [
+        "Quando? / Perché? / Benché?",
+        "Modo: indicativo (fatto reale) o congiuntivo (cum narrativo, quamvis, licet)."
+      ],
+      "esempio_svolto": [
+        "Classificare «Cum pluviam timerent, domi manserunt»",
+        "Cum + imperfetto: narrativo o causale.",
+        "Il senso: restare a casa perché si teme la pioggia → causale.",
+        "«Poiché temevano la pioggia, rimasero a casa»."
+      ],
+      "prova": {
+        "domanda": "Quale congiunzione risponde alla domanda «benché?»",
+        "opzioni": [
+          "dum",
+          "quoniam",
+          "quamquam",
+          "postquam"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "quamquam = benché. Le altre sono temporali o causali."
+      },
+      "perche": "Una domanda per volta: la subordinata risponde a «quando?», «perché?» o «benché?». Poi guarda il modo e il tempo del verbo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Esercizio di riepilogo: tre frasi, tre tipi. <b>1)</b> «<b>Postquam</b> hostes fugerunt, Romani laeti fuerunt» = «Dopo che i nemici fuggirono, i Romani furono lieti» (temporale, indicativo). <b>2)</b> «<b>Cum</b> hostes <b>fugissent</b>, Romani laeti fuerunt» = «Dopo che i nemici erano fuggiti, i Romani furono lieti» (narrativa, piuccheperfetto congiuntivo). <b>3)</b> «<b>Quod</b> hostes fugerunt, Romani laeti fuerunt» = «Poiché i nemici fuggirono, i Romani furono lieti» (causale, indicativo). Nota come il solo cambio della congiunzione cambia il rapporto logico fra i due fatti: tempo, narrazione, causa.",
+      "spiegazioni_alternative": [
+        "postquam = dopo che; quod = poiché; cum + cong. = quando/poiché/benché.",
+        "Leggi il senso: perché i Romani sono lieti?"
+      ],
+      "esempio_svolto": [
+        "Confrontare «Postquam» e «Quod» con la stessa subordinata",
+        "Postquam hostes fugerunt: sequenza temporale.",
+        "Quod hostes fugerunt: motivo della gioia.",
+        "Cambia il legame: tempo o causa."
+      ],
+      "prova": {
+        "domanda": "«Quod hostes fugerunt, Romani laeti fuerunt»: la fuga dei nemici è:",
+        "opzioni": [
+          "Un fatto successivo alla gioia",
+          "Un fatto sconosciuto",
+          "Una concessione",
+          "La causa della gioia"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "quod introduce la causa: «poiché i nemici fuggirono»."
+      },
+      "perche": "La congiunzione dice se la frase racconta una sequenza (postquam), un contesto (cum) o una ragione (quod). Una scelta di una parola, tre sfumature."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Quia pluit, domi maneo» significa:",
+      "opzioni": [
+        "Quando piove, resto a casa",
+        "Poiché piove, resto a casa",
+        "Se piove, resto a casa",
+        "Benché piova, resto a casa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Poiché piove, resto a casa",
+      "spiegazione": "quia = poiché."
+    },
+    {
+      "domanda": "Quale congiunzione vuole il congiuntivo?",
+      "opzioni": [
+        "quamvis",
+        "quamquam",
+        "quia",
+        "postquam"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quamvis",
+      "spiegazione": "quamvis + congiuntivo; le altre vogliono l'indicativo."
+    },
+    {
+      "domanda": "«Quamquam fessi erant, milites pugnaverunt» significa:",
+      "opzioni": [
+        "Se erano stanchi, i soldati combatterono",
+        "Quando erano stanchi, i soldati combattevano",
+        "Poiché erano stanchi, i soldati combatterono",
+        "Benché fossero stanchi, i soldati combatterono"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Benché fossero stanchi, i soldati combatterono",
+      "spiegazione": "quamquam + indicativo = benché."
+    },
+    {
+      "domanda": "«Enim» significa:",
+      "opzioni": [
+        "Allora, e sta all'inizio",
+        "Infatti, e sta all'inizio",
+        "Infatti, e sta in seconda posizione",
+        "Tuttavia, e sta in seconda posizione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Infatti, e sta in seconda posizione",
+      "spiegazione": "enim = infatti (postpositivo: non apre mai la frase)."
+    },
+    {
+      "domanda": "«Cum Galli fortes essent, tamen victi sunt». Valore del cum:",
+      "opzioni": [
+        "Causale",
+        "Concessivo (tamen)",
+        "Temporale con indicativo",
+        "Finale"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Concessivo (tamen)",
+      "spiegazione": "tamen nella principale segnala il cum concessivo."
+    },
+    {
+      "domanda": "Quante di queste congiunzioni sono causali: quod, quia, dum, quoniam, quamquam, postquam?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Cerca perché/poiché.",
+      "spiegazione": "quod, quia, quoniam (3)."
+    },
+    {
+      "domanda": "«Postquam» e «quod» con la stessa subordinata cambiano:",
+      "opzioni": [
+        "Il caso dei nomi comuni",
+        "Il soggetto della subordinata",
+        "Il legame logico: tempo contro causa",
+        "Il verbo della principale"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il legame logico: tempo contro causa",
+      "spiegazione": "postquam indica un rapporto temporale; quod una causa."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-20-a",
+      "type": "completa",
+      "lez": "Z2la20",
+      "liv": "base",
+      "titolo": "Causali e concessive",
+      "q": "Scegli la congiunzione giusta.",
+      "righe": [
+        "«Poiché piove, restiamo a casa»: {{s:*quia|quamquam|postquam}} pluit, domi manemus.",
+        "«Benché fossero stanchi, combatterono»: {{s:quia|*quamquam|dum}} fessi erant, pugnaverunt.",
+        "«Infatti piove»: pluit {{t:enim}}.",
+        "Quale congiunzione vuole il congiuntivo? {{s:quamquam|*quamvis|quod}}"
+      ]
+    },
+    {
+      "id": "esz2la-20-b",
+      "type": "completa",
+      "lez": "Z2la20",
+      "liv": "medio",
+      "titolo": "Tradurre le subordinate",
+      "q": "Traduci.",
+      "righe": [
+        "<b>Romani, quod hostes timebant, muros aedificaverunt.</b>",
+        "Traduci: {{r:I Romani, poiché temevano i nemici, costruirono le mura|I Romani, poiché temevano i nemici, costruirono mura|I Romani, perché temevano i nemici, costruirono le mura|I Romani, perché temevano i nemici, costruirono mura}}",
+        "<b>Quamquam hostes fortes erant, Romani vicerunt.</b>",
+        "Traduci: {{r:Benché i nemici fossero forti, i Romani vinsero|Sebbene i nemici fossero forti, i Romani vinsero|Anche se i nemici erano forti, i Romani vinsero}}"
+      ]
+    },
+    {
+      "id": "esz2la-20-c",
+      "type": "completa",
+      "lez": "Z2la20",
+      "liv": "verifica",
+      "titolo": "Quando, perché, benché",
+      "q": "Classifica ciascuna subordinata.",
+      "righe": [
+        "<b>Postquam hostes fugerunt...</b> {{s:*temporale|causale|concessiva}}",
+        "<b>Quod hostes fugerunt...</b> {{s:temporale|*causale|concessiva}}",
+        "<b>Quamquam hostes fugerunt...</b> {{s:temporale|causale|*concessiva}}",
+        "<b>Simul ac hostes fugerunt...</b> {{s:*temporale|causale|concessiva}}",
+        "<b>Dum hostes fugiunt...</b> {{s:*temporale|causale|concessiva}}"
+      ]
+    }
+  ]
+}

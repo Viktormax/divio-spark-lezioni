@@ -1,0 +1,130 @@
+{
+  "id": "ar1",
+  "titolo": "Moto armonico semplice",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un'altalena, una corda di chitarra, un atomo in un cristallo: tutto ciò che oscilla \"vicino a un equilibrio\" si comporta quasi sempre allo stesso modo. Capire un oscillatore vuol dire capire mille sistemi.",
+    "goals": [
+      "Definire il moto armonico",
+      "Usare periodo, frequenza, pulsazione",
+      "Scrivere posizione, velocità, accelerazione",
+      "Collegare il moto armonico al moto circolare"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un moto è <b>armonico semplice</b> se la forza (e quindi l'accelerazione) è <b>proporzionale allo spostamento dall'equilibrio e opposta</b>: <b>F = −k·x</b>. La soluzione è <b>x(t) = A·cos(ωt + φ)</b>, con <b>A</b> l'ampiezza, <b>ω = √(k/m)</b> la pulsazione (rad/s), φ la fase iniziale. <b>Periodo T = 2π/ω</b>, <b>frequenza f = 1/T</b>. Nella simulazione cambia massa, k e ampiezza e guarda cosa cambia.",
+      "spiegazioni_alternative": [
+        "Più k è grande (molla dura), più veloce è l'oscillazione. Più m è grande (più inerzia), più lenta.",
+        "Il periodo non dipende dall'ampiezza (isocronismo): un orologio a pendolo batte allo stesso ritmo anche se l'oscillazione si smorza."
+      ],
+      "esempio_svolto": [
+        "Massa 0,5 kg su molla con k = 50 N/m",
+        "ω = √(50/0,5) = <b>10 rad/s</b>",
+        "T = 2π/10 ≈ <b>0,63 s</b>, f ≈ 1,6 Hz"
+      ],
+      "prova": {
+        "domanda": "Quadruplicando la massa (k costante), il periodo…",
+        "opzioni": [
+          "raddoppia",
+          "quadruplica",
+          "si dimezza",
+          "resta uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "T ∝ √m."
+      },
+      "perche": "Una forza di richiamo proporzionale allo spostamento fa \"tornare indietro\" il corpo con più forza quanto più è lontano: oscilla. Per piccole deviazioni quasi ogni equilibrio stabile si comporta così (si approssima l'energia potenziale con una parabola), per questo il moto armonico è ovunque.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Velocità e accelerazione</b>. Da x = A·cos(ωt): <b>v = −A·ω·sin(ωt)</b> e <b>a = −A·ω²·cos(ωt) = −ω²·x</b>. La velocità è massima (A·ω) al centro (x = 0), nulla agli estremi; l'accelerazione è massima agli estremi (A·ω²), nulla al centro, sempre diretta verso il centro. Spostamento, velocità e accelerazione sono sfasati di un quarto di periodo.",
+      "spiegazioni_alternative": [
+        "Come un'altalena: agli estremi, per un istante sei fermo ma senti la spinta più forte; al centro vai più veloce e senti la spinta zero."
+      ],
+      "esempio_svolto": [
+        "A = 0,1 m, ω = 10 rad/s",
+        "v_max = 0,1 · 10 = <b>1 m/s</b>",
+        "a_max = 0,1 · 100 = <b>10 m/s²</b>"
+      ],
+      "prova": {
+        "domanda": "Dove è massima la velocità nell'oscillatore?",
+        "opzioni": [
+          "al centro",
+          "agli estremi",
+          "a metà",
+          "è costante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x = 0."
+      },
+      "perche": "Dove il corpo si ferma e inverte il moto (agli estremi) la forza è massima: per questo l'accelerazione è massima proprio lì, anche se v = 0. Non confondere velocità nulla con accelerazione nulla."
+    },
+    {
+      "testo": "<b>Moto armonico e moto circolare</b>. La <b>proiezione</b> su un diametro di un punto che ruota di moto circolare uniforme (raggio A, velocità angolare ω) compie un moto armonico di ampiezza A e pulsazione ω. È l'ombra di una pallina su una ruota che gira, vista di lato. Questo spiega il significato di ω come \"velocità angolare\" e la fase φ come angolo iniziale.",
+      "spiegazioni_alternative": [
+        "Quando il punto sulla ruota ha fatto un giro completo, la sua ombra ha fatto un'oscillazione completa."
+      ],
+      "esempio_svolto": [
+        "Ruota di raggio 0,2 m che gira a 3 giri/s",
+        "ω = 2π · 3 ≈ 18,8 rad/s",
+        "L'ombra oscilla con ampiezza <b>0,2 m</b> e f = <b>3 Hz</b>."
+      ],
+      "prova": {
+        "domanda": "Nel moto armonico, ω corrisponde a…",
+        "opzioni": [
+          "la velocità angolare del moto circolare associato",
+          "la massa",
+          "l'ampiezza",
+          "la forza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Proiezione."
+      },
+      "perche": "Mostra che il coseno non è un artificio: è la proiezione di una rotazione. Nelle onde, in elettricità e in astronomia ritroverai lo stesso legame fra rotazioni e oscillazioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "m = 2 kg, k = 200 N/m: ω (rad/s)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "√(k/m).",
+      "spiegazione": "10."
+    },
+    {
+      "domanda": "T = 0,5 s: frequenza (Hz)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "1/T.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "A = 0,2 m, ω = 5 rad/s: v_max (m/s)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.05,
+      "suggerimento": "Aω.",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "A = 0,2 m, ω = 5 rad/s: a_max (m/s²)",
+      "risposta_numerica": 5,
+      "tolleranza": 0.1,
+      "suggerimento": "Aω².",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "Raddoppiando l'ampiezza, il periodo…",
+      "opzioni": [
+        "resta uguale",
+        "raddoppia",
+        "si dimezza",
+        "quadruplica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "resta uguale",
+      "spiegazione": "Isocronismo."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "y2it1",
+  "titolo": "Il verbo: modi e tempi",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Il verbo è il motore della frase: dice che cosa succede, quando succede e quanto sei sicuro di ciò che dici. «Piove», «forse piove», «magari piovesse» sono tre modi di parlare della stessa pioggia.",
+    "goals": [
+      "Distinguere i modi finiti e i modi indefiniti",
+      "Scegliere tra imperfetto, passato prossimo, passato remoto e trapassato",
+      "Usare congiuntivo e condizionale nelle frasi con «se»",
+      "Riconoscere e correggere gli errori più comuni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>modo</b> del verbo dice con quale atteggiamento parli. L'<b>indicativo</b> presenta un fatto reale (<i>Marta studia</i>). Il <b>congiuntivo</b> esprime dubbio, desiderio, opinione (<i>Credo che Marta studi</i>). Il <b>condizionale</b> dice una possibilità o una richiesta gentile (<i>Vorrei un caffè</i>). L'<b>imperativo</b> dà un ordine o un consiglio (<i>Studia!</i>). Poi ci sono tre modi <b>indefiniti</b>, senza persona: infinito, participio, gerundio.",
+      "approfondimento": "Il congiuntivo non è «più elegante» ovunque: dopo i verbi di certezza si usa l'indicativo anche in una frase lunga (<i>Ti assicuro che è tutto pronto</i>). Errore tipico del parlato: <i>Penso che hai ragione</i>; a scuola e nei testi scritti si scrive <i>Penso che tu abbia ragione</i>. Un trucco: metti davanti «Credo che»; se la frase richiede un cambio di forma, ci vuole il congiuntivo.",
+      "spiegazioni_alternative": [
+        "Indicativo = «è così». Congiuntivo = «mi pare, spero, può darsi». Condizionale = «se fosse possibile». Imperativo = «fallo!».",
+        "Dopo «benché», «sebbene», «affinché» il congiuntivo è sempre obbligatorio: sono parole che introducono qualcosa di non presentato come fatto."
+      ],
+      "esempio_svolto": [
+        "Riconosci il modo",
+        "1. «Magari domani non piovesse!» È un desiderio difficile da realizzare: congiuntivo imperfetto.",
+        "2. «Domani pioverà.» Previsione detta come fatto: indicativo futuro.",
+        "3. «Domani potrebbe piovere.» Possibilità: condizionale presente.",
+        "4. «Prendi l'ombrello.» Consiglio: imperativo."
+      ],
+      "prova": {
+        "domanda": "In quale frase il verbo è al congiuntivo?",
+        "opzioni": [
+          "Luca arriverebbe presto.",
+          "Luca, arriva presto!",
+          "Dubito che Luca arrivi presto.",
+          "Luca arriverà presto."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "«Arrivi» dopo «dubito che» è congiuntivo presente. Le altre frasi sono al futuro, al condizionale e all'imperativo."
+      },
+      "perche": "Il modo cambia il significato. «Sono sicuro che vincerà» presenta la vittoria come un fatto; «Spero che vinca» la presenta come un desiderio. Chi ascolta capisce subito quanto sei certo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Al passato l'indicativo ha quattro tempi principali. L'<b>imperfetto</b> descrive lo sfondo o un'abitudine (<i>pioveva</i>, <i>io leggevo ogni sera</i>). Il <b>passato prossimo</b> indica un'azione conclusa con un legame con il presente (<i>ho finito il libro</i>). Il <b>passato remoto</b> indica un'azione conclusa e lontana, tipica dei testi scritti (<i>Dante nacque a Firenze</i>). Il <b>trapassato prossimo</b> indica un'azione avvenuta <i>prima</i> di un'altra al passato (<i>era già uscito quando arrivai</i>).",
+      "approfondimento": "Errori tipici. 1) Usare l'imperfetto per fatti singoli e conclusi: «Ieri andavo al cinema e vedevo un film» → <i>Ieri sono andato al cinema e ho visto un film</i>. 2) Dimenticare il trapassato per l'azione anteriore: «Quando arrivai, lui è già uscito» → <i>era già uscito</i>. 3) Mescolare senza motivo passato prossimo e remoto nello stesso racconto. Nel parlato di gran parte d'Italia il remoto è poco usato, ma nei testi narrativi è normale.",
+      "spiegazioni_alternative": [
+        "Domanda guida: l'azione è «in corso» nella scena (imperfetto) o è un fatto che si è concluso (passato)?",
+        "Per l'anteriorità: due azioni al passato, quale è venuta per prima? Quella va al trapassato."
+      ],
+      "esempio_svolto": [
+        "Scegli il tempo",
+        "Frase: «Mentre (leggere) sul divano, (squillare) il telefono.»",
+        "Quale azione è lo sfondo? «Leggere» dura nel tempo: imperfetto, <i>leggevo</i>.",
+        "Quale azione è l'evento che interrompe? «Squillare»: passato prossimo, <i>è squillato</i> (oppure remoto, <i>squillò</i>).",
+        "Frase completa: «Mentre leggevo sul divano, è squillato il telefono.»"
+      ],
+      "prova": {
+        "domanda": "«Quando siamo arrivati, il film ___.» Quale forma è corretta, sapendo che il film era iniziato prima del nostro arrivo?",
+        "opzioni": [
+          "iniziava già",
+          "inizierà già",
+          "starebbe già iniziando",
+          "era già iniziato"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'azione anteriore a un'altra al passato si esprime con il trapassato prossimo: era già iniziato."
+      },
+      "perche": "L'imperfetto è come una telecamera che inquadra la scena. Il passato prossimo e il remoto sono gli scatti che fanno avanzare la storia. Senza imperfetto un racconto è un elenco; senza passati puntuali non succede niente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>periodo ipotetico</b> unisce una condizione (<i>se…</i>) e una conseguenza. Tre tipi. Della <b>realtà</b>: <i>Se piove, resto a casa</i> (indicativo + indicativo). Della <b>possibilità</b>: <i>Se avessi tempo, verrei</i> (congiuntivo imperfetto + condizionale presente). Dell'<b>irrealtà</b>: <i>Se avessi studiato, avrei superato la prova</i> (congiuntivo trapassato + condizionale passato). Dopo «se» non si mette mai il condizionale: <i>Se avrei tempo</i> è un errore.",
+      "approfondimento": "Nel parlato è diffuso <i>Se lo sapevo, venivo</i>: imperfetto al posto di congiuntivo e condizionale. Si capisce, ma nei testi scritti e a scuola si usa la forma standard. Un altro errore frequente è mescolare i tempi: <i>Se avessi studiato, sarei promosso</i> mescola passato e presente; funziona solo se il senso lo richiede («se avessi studiato allora, oggi sarei promosso»).",
+      "spiegazioni_alternative": [
+        "Schema da ricordare: se + congiuntivo → condizionale; se + indicativo → indicativo.",
+        "L'ipotesi non realizzata sta al congiuntivo, la conseguenza che non si è avverata al condizionale."
+      ],
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «Se avrei più tempo, leggerei di più.»",
+        "Dopo «se» non va il condizionale. Serve il congiuntivo imperfetto: <i>avessi</i>.",
+        "Frase corretta: «Se avessi più tempo, leggerei di più.»",
+        "Controllo: ipotesi (avessi) + conseguenza (leggerei): periodo ipotetico della possibilità."
+      ],
+      "prova": {
+        "domanda": "Quale frase è scritta correttamente?",
+        "opzioni": [
+          "Se avrei saputo, sarei venuto.",
+          "Se avrei saputo, sarò venuto.",
+          "Se avessi saputo, ero venuto.",
+          "Se avessi saputo, sarei venuto."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Per l'irrealtà nel passato: congiuntivo trapassato (avessi saputo) + condizionale passato (sarei venuto)."
+      },
+      "perche": "Dopo «se» serve il modo che dice «ipotesi»: indicativo se la condizione è reale, congiuntivo se è solo immaginata. Il condizionale dice che cosa accadrebbe, quindi appartiene alla conseguenza.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nella frase «Spero che Giulia abbia capito la spiegazione» il verbo «abbia capito» è…",
+      "opzioni": [
+        "participio passato",
+        "congiuntivo passato",
+        "indicativo passato prossimo",
+        "condizionale passato"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "congiuntivo passato",
+      "spiegazione": "Dopo «spero che» si usa il congiuntivo. «Abbia capito» è il congiuntivo passato di capire."
+    },
+    {
+      "domanda": "Completa: «Mentre noi ___ la cena, è saltata la luce.»",
+      "opzioni": [
+        "prepareremmo",
+        "preparavamo",
+        "abbiamo preparato",
+        "prepareremo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "preparavamo",
+      "spiegazione": "La preparazione è lo sfondo, dura nel tempo: imperfetto. L'evento che interrompe è «è saltata la luce»."
+    },
+    {
+      "domanda": "Quale frase usa il condizionale per fare una richiesta gentile?",
+      "opzioni": [
+        "Ha aperto la finestra stamattina.",
+        "Chiudi subito la finestra, per favore.",
+        "Potrebbe aprire la finestra, per favore?",
+        "Apri la finestra, per favore!"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Potrebbe aprire la finestra, per favore?",
+      "spiegazione": "«Potrebbe» è condizionale presente: attenua la richiesta. Le altre frasi sono indicativo e imperativo."
+    },
+    {
+      "domanda": "«Credevo che Paola ___ quando sono arrivato.» La partenza è avvenuta prima del mio arrivo. Quale forma è corretta?",
+      "opzioni": [
+        "sarebbe già partita",
+        "fosse già partita",
+        "sia già partita",
+        "era già partita"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "fosse già partita",
+      "spiegazione": "La reggente è al passato (credevo) e l'azione è anteriore: serve il congiuntivo trapassato, fosse partita."
+    },
+    {
+      "domanda": "Conta i verbi di modo finito in: «Credo che Marta abbia capito perché le ho spiegato il problema due volte.»",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Un tempo composto (ho spiegato) conta come un solo verbo.",
+      "spiegazione": "Credo, abbia capito, ho spiegato: tre verbi di modo finito, quindi tre proposizioni."
+    },
+    {
+      "domanda": "Quale periodo ipotetico è dell'irrealtà e si riferisce al passato?",
+      "opzioni": [
+        "Se studi di più, prendi un voto migliore.",
+        "Se avessi studiato di più, avrei preso un voto migliore.",
+        "Se studio di più, prenderò un voto migliore.",
+        "Se studiassi di più, prenderei un voto migliore."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Se avessi studiato di più, avrei preso un voto migliore.",
+      "spiegazione": "Congiuntivo trapassato (avessi studiato) + condizionale passato (avrei preso): è l'ipotesi non realizzata nel passato."
+    },
+    {
+      "domanda": "Perché in «Esco benché piova» il verbo «piova» è al congiuntivo?",
+      "opzioni": [
+        "Perché il verbo è al presente",
+        "Perché «esco» è un indicativo",
+        "Perché piovere è irregolare",
+        "«Benché» regge sempre il congiuntivo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "«Benché» regge sempre il congiuntivo",
+      "spiegazione": "Le congiunzioni concessive come benché e sebbene richiedono il congiuntivo."
+    }
+  ]
+}

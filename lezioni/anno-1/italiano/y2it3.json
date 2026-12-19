@@ -1,0 +1,168 @@
+{
+  "id": "y2it3",
+  "titolo": "Come nascono le parole",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Da «pane» nascono panino, panettiere, pancotto, impanare. Le parole non sono mattoni isolati: si costruiscono, e capire come ti permette di indovinare il significato di parole che non hai mai incontrato.",
+    "goals": [
+      "Scomporre una parola in radice, desinenza, prefisso e suffisso",
+      "Distinguere derivazione, alterazione e composizione",
+      "Riconoscere i falsi alterati",
+      "Dedurre il significato di una parola nuova dai suoi pezzi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una parola si scompone in <b>morfemi</b>. La <b>radice</b> porta il significato di base (<i>cant-</i>). La <b>desinenza</b> dice genere, numero, persona (<i>cant-are</i>, <i>cant-o</i>). I <b>prefissi</b> stanno davanti alla radice (<i>ri-cantare</i>), i <b>suffissi</b> dopo (<i>cant-ante</i>). Le parole con la stessa radice formano una <b>famiglia</b>: <i>terra, terreno, interrare, terrazza, territorio</i>.",
+      "approfondimento": "Attenzione: due parole che si somigliano non sono sempre della stessa famiglia. <i>Capo</i> viene dal latino caput, mentre <i>capello</i> viene da capillus: stesse lettere iniziali, radici diverse. Il controllo è il significato condiviso: se non c'è un filo di significato in comune, non sono parenti.",
+      "spiegazioni_alternative": [
+        "Radice = significato. Desinenza = grammatica. Prefisso e suffisso = sfumature e nuove parole.",
+        "Togli pezzi finché resta una parola che ha senso: quella è la base. «Infelicemente» → infelice → felice."
+      ],
+      "esempio_svolto": [
+        "Scomponi «irrispettoso»",
+        "Il prefisso è <i>ir-</i>: forma di <i>in-</i> davanti a r, vuol dire «non».",
+        "La radice è <i>rispett-</i>, da «rispetto».",
+        "Il suffisso è <i>-os-</i>: «pieno di».",
+        "La desinenza è <i>-o</i> (maschile singolare).",
+        "Significato: «pieno di non-rispetto», cioè che manca di rispetto."
+      ],
+      "prova": {
+        "domanda": "Nella parola «ricostruzione» il prefisso è…",
+        "opzioni": [
+          "-zione",
+          "-struzione",
+          "co-",
+          "ri-"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Ri- indica ripetizione; costru- è la radice e -zione il suffisso che forma il nome."
+      },
+      "perche": "Riconoscere la radice permette di capire parole mai viste: «trasportabile» è tras-port-abile, cioè «che si può portare oltre». Allarga il vocabolario più dello studio di liste di parole."
+    },
+    {
+      "testo": "<b>Derivazione</b>: dalla base nasce una parola nuova con un altro significato. Con suffisso: <i>pane → panettiere</i>, <i>leggere → leggibile</i>. Con prefisso: <i>felice → infelice</i>. Con entrambi: <i>ordine → disordinato</i>. <b>Alterazione</b>: la parola resta la stessa e cambia solo la sfumatura: <b>diminutivo</b> (<i>libretto</i>), <b>accrescitivo</b> (<i>librone</i>), <b>vezzeggiativo</b> (<i>gattino</i>), <b>peggiorativo</b> (<i>libraccio</i>).",
+      "approfondimento": "Attenzione ai <b>falsi alterati</b>: il suffisso fa parte della parola e non cambia una base. <i>Bottone</i> non è un grande «botto», <i>cannone</i> non è un grande «canna», <i>burrone</i> non è un grande «burro», <i>tacchino</i> non è un piccolo «tacco», <i>mulino</i> non è un piccolo «mulo». Il test: la parola base ha un significato in relazione con quella nuova, e la differenza è solo di misura o giudizio?",
+      "spiegazioni_alternative": [
+        "Derivato = un'altra parola con la stessa radice. Alterato = la stessa parola «ritoccata».",
+        "Domanda di controllo: «un X piccolo (grande, brutto)» descrive la nuova parola? Se sì, è un alterato."
+      ],
+      "esempio_svolto": [
+        "Derivato, alterato o falso alterato?",
+        "«Giardiniere»: giardino + -iere, «chi si occupa di». Il significato cambia: derivato.",
+        "«Giardinetto»: giardino + -etto, un giardino piccolo: alterato.",
+        "«Bottone»: non è un grande «botto»: falso alterato."
+      ],
+      "prova": {
+        "domanda": "Quale parola è un falso alterato?",
+        "opzioni": [
+          "libretto",
+          "casetta",
+          "tacchino",
+          "gattino"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il tacchino non è un piccolo tacco: -ino fa parte della parola. Le altre sono diminutivi veri."
+      },
+      "perche": "La derivazione arricchisce il lessico: da poche radici si formano migliaia di parole. L'alterazione serve invece a dare una misura o un giudizio: «casetta» e «casaccia» non dicono la stessa cosa di «casa».",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Composizione</b>: due parole si uniscono in una sola. Tipi frequenti: verbo + nome (<i>porta + lettere = portalettere</i>), nome + nome (<i>pesce + spada = pescespada</i>), aggettivo + nome (<i>cassa + forte = cassaforte</i>), preposizione o avverbio + nome o verbo (<i>sotto + passaggio</i>, <i>sotto + scrivere</i>). Esistono poi i <b>prestiti</b> da altre lingue (<i>computer, sport</i>), i <b>calchi</b> (<i>grattacielo</i> da skyscraper) e i <b>neologismi</b> (<i>selfie</i>).",
+      "approfondimento": "Il plurale dei composti è irregolare e va verificato sul dizionario: <i>i portalettere</i> (invariato), <i>le casseforti</i> (cambiano entrambe le parti), <i>i capostazione</i> o <i>i capistazione</i> (due forme ammesse). I prestiti restano invariati: <i>i computer</i>, non «i computers». Un neologismo può durare (selfie) o scomparire dopo pochi anni.",
+      "spiegazioni_alternative": [
+        "Composto = due parole in una. Derivato = una parola + un pezzo che non esiste da solo.",
+        "Prova a dividere la parola: se ottieni due parole che esistono, è un composto."
+      ],
+      "esempio_svolto": [
+        "Riconosci il meccanismo",
+        "«Lavastoviglie»: verbo (lava) + nome (stoviglie): composto.",
+        "«Sottopassaggio»: sotto + passaggio: composto.",
+        "«Gattino»: gatto + -ino, una sfumatura: alterato.",
+        "«Scarpiera»: scarpa + -iera, «mobile per le scarpe»: derivato."
+      ],
+      "prova": {
+        "domanda": "«Portafoglio» è…",
+        "opzioni": [
+          "un composto (verbo + nome)",
+          "un alterato",
+          "un derivato con prefisso",
+          "un prestito dall'inglese"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Porta (verbo portare) + foglio: due parole unite."
+      },
+      "perche": "Le lingue crescono combinando parole esistenti e accogliendo parole da fuori. Capire il meccanismo aiuta anche a scrivere: se esiste una parola italiana equivalente, nei testi scolastici è preferibile."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Nella parola «imprevedibile», quale parte è la radice?",
+      "opzioni": [
+        "-ibile",
+        "pre-",
+        "-ved-",
+        "im-"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "-ved-",
+      "spiegazione": "Im- e pre- sono prefissi, -ibile è un suffisso: resta la radice -ved- (vedere)."
+    },
+    {
+      "domanda": "Quale gruppo contiene solo parole della stessa famiglia?",
+      "opzioni": [
+        "pane, panno, panettiere, pantano",
+        "mare, marmo, marinaio, marmellata",
+        "terra, terreno, interrare, terrazza",
+        "capo, capello, capoluogo, capanna"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "terra, terreno, interrare, terrazza",
+      "spiegazione": "Negli altri gruppi c'è sempre almeno una parola che somiglia alle altre ma ha un'altra origine, come capello, panno, marmo, marmellata."
+    },
+    {
+      "domanda": "«Giardinetto» e «giardiniere» sono, nell'ordine…",
+      "opzioni": [
+        "alterato e derivato",
+        "entrambi alterati",
+        "entrambi derivati",
+        "derivato e alterato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "alterato e derivato",
+      "spiegazione": "Giardinetto è un giardino piccolo (alterato); giardiniere è una persona, quindi una parola nuova (derivato)."
+    },
+    {
+      "domanda": "Quanti morfemi ha «irrispettoso» (prefisso, radice, suffisso, desinenza)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Conta: ir- + rispett- + -os- + -o.",
+      "spiegazione": "Ir- (prefisso), rispett- (radice), -os- (suffisso), -o (desinenza): quattro."
+    },
+    {
+      "domanda": "Quale parola NON è un alterato?",
+      "opzioni": [
+        "bottone",
+        "libretto",
+        "casaccia",
+        "ragazzone"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "bottone",
+      "spiegazione": "Il bottone non è un grande «botto»: è un falso alterato."
+    },
+    {
+      "domanda": "Ragionando sui pezzi, che cosa significa probabilmente «ricostruibile»?",
+      "opzioni": [
+        "costruito male",
+        "che si può costruire di nuovo",
+        "che costruisce molto",
+        "che non si può costruire"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "che si può costruire di nuovo",
+      "spiegazione": "Ri- indica ripetizione, costru- è la radice, -ibile significa «che si può». Insieme: che si può costruire di nuovo."
+    }
+  ]
+}

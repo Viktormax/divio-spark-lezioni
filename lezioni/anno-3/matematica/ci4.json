@@ -1,0 +1,130 @@
+{
+  "id": "ci4",
+  "titolo": "Trovare l'equazione di una circonferenza",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Per trovare un'equazione servono sempre tre informazioni, perché i parametri sono tre: centro (h, k) e raggio r. Si può partire da tre punti, da un diametro o da una tangenza.",
+    "goals": [
+      "Usare tre punti con la forma generale",
+      "Usare gli estremi di un diametro",
+      "Combinare tangenza e centro noto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Tre punti</b>: nella forma <b>x² + y² + αx + βy + γ = 0</b> le incognite sono α, β, γ. Sostituendo le coordinate di ogni punto si ottiene un sistema di tre equazioni.",
+      "spiegazioni_alternative": [
+        "Tre punti individuano una sola circonferenza. Nella forma generale ci sono tre incognite α, β, γ: sostituisci i punti uno alla volta e ottieni tre equazioni lineari, da risolvere a sistema."
+      ],
+      "esempio_svolto": [
+        "Circonferenza per A(0; 0), B(4; 0), C(0; 2)",
+        "A: γ = 0.",
+        "B: 16 + 4α = 0, quindi α = −4.",
+        "C: 4 + 2β = 0, quindi β = −2.",
+        "Equazione: <b>x² + y² − 4x − 2y = 0</b>, con centro (2; 1) e r² = 4 + 1 = 5."
+      ],
+      "prova": {
+        "domanda": "Se il punto è l'origine, nella forma generale si ha subito…",
+        "opzioni": [
+          "γ = 0",
+          "α = 0",
+          "β = 0",
+          "α = β"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sostituendo (0; 0) rimane solo γ = 0."
+      },
+      "perche": "Tre equazioni in tre incognite: soluzione di solito unica, perché per tre punti non allineati passa una sola circonferenza."
+    },
+    {
+      "testo": "<b>Diametro</b>: se A e B sono gli estremi di un diametro, il <b>centro è il punto medio</b> e il <b>raggio è metà di AB</b>.",
+      "spiegazioni_alternative": [
+        "Per r² non serve la radice: r² = (AB²)/4 = (Δx² + Δy²)/4."
+      ],
+      "esempio_svolto": [
+        "Diametro con A(1; 1) e B(5; 7)",
+        "Centro: M(3; 4).",
+        "AB = √(16 + 36) = √52, quindi r² = AB²/4 = 52/4 = 13.",
+        "Equazione: <b>(x − 3)² + (y − 4)² = 13</b>."
+      ],
+      "prova": {
+        "domanda": "Diametro con A(0; 0) e B(6; 8): centro?",
+        "opzioni": [
+          "(3; 4)",
+          "(6; 8)",
+          "(4; 3)",
+          "(0; 0)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Punto medio."
+      },
+      "perche": "Il centro sta a metà strada tra due punti opposti, il raggio è la distanza dal centro a uno dei due."
+    },
+    {
+      "testo": "<b>Tangenza e centro noto</b>: se conosci il centro e sai che la circonferenza è tangente a una retta, il raggio è la <b>distanza dal centro alla retta</b>.",
+      "spiegazioni_alternative": [
+        "Se sai il centro e che la circonferenza tocca una retta, il raggio è la distanza dal centro alla retta. Poi scrivi (x − h)² + (y − k)² = r² con quel raggio."
+      ],
+      "esempio_svolto": [
+        "Centro (2; 3), tangente alla retta 3x + 4y − 5 = 0",
+        "r = |6 + 12 − 5|/5 = 13/5.",
+        "Equazione: <b>(x − 2)² + (y − 3)² = 169/25</b>."
+      ],
+      "prova": {
+        "domanda": "Centro (1; 1), tangente all'asse y: raggio?",
+        "opzioni": [
+          "1",
+          "2",
+          "0",
+          "√2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La distanza da x = 0 vale |h| = 1."
+      },
+      "perche": "Nella tangenza la distanza dal centro alla retta coincide con il raggio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Circonferenza per (0; 0), (6; 0), (0; 8): quanto vale α?",
+      "risposta_numerica": -6,
+      "tolleranza": 0.01,
+      "suggerimento": "36 + 6α = 0.",
+      "spiegazione": "α = −6."
+    },
+    {
+      "domanda": "Diametro con A(−2; 0) e B(4; 0): centro?",
+      "opzioni": [
+        "(1; 0)",
+        "(2; 0)",
+        "(3; 0)",
+        "(−1; 0)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(1; 0)",
+      "spiegazione": "Punto medio."
+    },
+    {
+      "domanda": "Diametro con A(−2; 0) e B(4; 0): raggio?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "AB = 6.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Centro (0; 0), tangente a 3x + 4y = 10: raggio?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "10/5.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Quante condizioni indipendenti servono per fissare una circonferenza?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Centro (2 numeri) e raggio (1).",
+      "spiegazione": "3."
+    }
+  ]
+}

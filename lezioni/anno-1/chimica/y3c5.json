@@ -1,0 +1,193 @@
+{
+  "id": "y3c5",
+  "titolo": "Composizione percentuale e formule: minima e molecolare",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Dalla massa si risale alla formula: dato un campione, quanta massa è carbonio, quanta idrogeno, quanta ossigeno? Da queste percentuali si ricostruisce la formula minima, e con la massa molare la formula molecolare. È il lavoro del chimico che identifica una sostanza sconosciuta.",
+    "goals": [
+      "Calcolare massa molare e composizione percentuale di un composto",
+      "Passare con la mole da massa a quantità di sostanza e a numero di particelle",
+      "Ricavare la formula minima dalle percentuali in massa",
+      "Ricavare la formula molecolare dalla massa molare"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Massa molare e composizione percentuale</b>. La massa molare M (g/mol) è la somma delle masse atomiche della formula. Fe₂O₃: 2·55,8 + 3·16,0 = <b>159,6 g/mol</b>. Percentuale in massa di un elemento = (n · massa atomica / M) · 100: Fe = 111,6/159,6 = <b>69,9%</b>; O = 48,0/159,6 = <b>30,1%</b> (somma 100%). CaCO₃: M = 40,1 + 12,0 + 48,0 = 100,1 g/mol; Ca 40,1%; C 12,0%; O 47,9%.",
+      "esempio_svolto": [
+        "Calcola M e la percentuale di Fe in Fe₂O₃; quanto ferro in 1,0 t di minerale puro?",
+        "M = 2 · 55,8 + 3 · 16,0 = <b>159,6 g/mol</b>.",
+        "Fe: 111,6/159,6 = <b>69,9%</b>.",
+        "Su 1000 kg: <b>699 kg</b> di ferro."
+      ],
+      "prova": {
+        "domanda": "La percentuale in massa di O in H₂O (M = 18,0) è…",
+        "opzioni": [
+          "11,1%",
+          "50,0%",
+          "88,9%",
+          "16,0%"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "16,0/18,0 = 0,889."
+      },
+      "perche": "La composizione percentuale è la \"carta d'identità\" di un composto: per la legge di Proust è sempre la stessa. Serve per sapere quanto ferro si ricava da una tonnellata di minerale: 1000 kg · 0,699 = 699 kg."
+    },
+    {
+      "testo": "<b>La mole</b>. Una mole contiene N_A = 6,022·10²³ particelle. Quantità di sostanza <b>n = m/M</b>; numero di particelle <b>N = n · N_A</b>. Acqua: 36,0 g → n = 36,0/18,0 = <b>2,00 mol</b> → N = 2,00 · 6,022·10²³ = <b>1,20·10²⁴ molecole</b>. Per CaCO₃: 50,0 g → 50,0/100,1 = <b>0,500 mol</b>. Per passare da n a m: m = n · M.",
+      "esempio_svolto": [
+        "36,0 g di acqua: quante moli e quante molecole? E quanti atomi di idrogeno?",
+        "n = 36,0/18,0 = <b>2,00 mol</b>.",
+        "N = 2,00 · 6,022·10²³ = <b>1,20·10²⁴</b> molecole.",
+        "Atomi di H: il doppio, <b>2,41·10²⁴</b>."
+      ],
+      "prova": {
+        "domanda": "Quante moli sono 5,85 g di NaCl (M = 58,5 g/mol)?",
+        "opzioni": [
+          "0,100 mol",
+          "1,00 mol",
+          "0,0100 mol",
+          "10,0 mol"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "5,85/58,5 = 0,100."
+      },
+      "perche": "La mole permette di contare le particelle pesandole: il legame tra mondo macroscopico (grammi) e microscopico (atomi). Una mole di una sostanza ha una massa pari alla massa molare, qualunque sostanza sia."
+    },
+    {
+      "testo": "<b>Formula minima dalle percentuali</b>. Procedura: (1) assumi 100 g di campione, le percentuali diventano grammi; (2) dividi per la massa atomica ottenendo moli; (3) dividi tutte le moli per la più piccola; (4) se non sono interi, moltiplica per un fattore comune (2, 3). Esempio: 70,0% Fe e 30,0% O: Fe 70,0/55,8 = 1,254; O 30,0/16,0 = 1,875; rapporto O/Fe = 1,495 ≈ 1,5 → moltiplica per 2: Fe : O = 2 : 3. Formula minima <b>Fe₂O₃</b>.",
+      "approfondimento": "Rapporti come 1,33 o 1,67 si moltiplicano per 3; 1,25 e 1,75 per 4; 1,5 per 2. Non si arrotonda mai 1,5 a 1 o 2.",
+      "esempio_svolto": [
+        "Un composto ha 40,0% C, 6,7% H, 53,3% O. Formula minima.",
+        "Moli su 100 g: C 40,0/12,0 = 3,33; H 6,7/1,0 = 6,7; O 53,3/16,0 = 3,33.",
+        "Dividi per 3,33: C : H : O = 1 : 2 : 1.",
+        "Formula minima <b>CH₂O</b>."
+      ],
+      "prova": {
+        "domanda": "Un composto contiene 1,0 mol di Fe ogni 1,5 mol di O. La formula minima è…",
+        "opzioni": [
+          "FeO",
+          "Fe₂O₃",
+          "Fe₃O₂",
+          "FeO₃"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Moltiplica per 2: Fe₂O₃."
+      },
+      "perche": "La formula minima è il rapporto più semplice tra gli atomi; non dice quanti atomi ci siano nella molecola. Gli ossidi ionici come Fe₂O₃ non sono molecole e la formula minima è proprio la formula del composto."
+    },
+    {
+      "testo": "<b>Formula molecolare</b>. La formula molecolare è un multiplo intero della minima: n = M(molecolare)/M(minima). CH₂O ha M = 30,0 g/mol. Se la massa molare misurata è 180 g/mol, n = 180/30,0 = 6 e la formula molecolare è <b>C₆H₁₂O₆</b> (glucosio). Con M = 60 g/mol sarebbe C₂H₄O₂ (acido acetico) e con M = 30 g/mol sarebbe CH₂O (formaldeide): stessa formula minima, sostanze diverse.",
+      "esempio_svolto": [
+        "Formula minima CH₂O; massa molare 180 g/mol. Formula molecolare e percentuale di C.",
+        "M(CH₂O) = 12,0 + 2·1,0 + 16,0 = 30,0 g/mol.",
+        "n = 180/30,0 = 6 → <b>C₆H₁₂O₆</b>.",
+        "%C = 72,0/180 = <b>40,0%</b>, uguale a quella di CH₂O."
+      ],
+      "prova": {
+        "domanda": "La formula minima di C₆H₁₂O₆ è…",
+        "opzioni": [
+          "C₂H₄O₂",
+          "C₃H₆O₃",
+          "C₆H₁₂O₆",
+          "CH₂O"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Si divide per il massimo divisore comune: 6."
+      },
+      "perche": "Senza la massa molare non si può distinguere tra formule con la stessa percentuale. Per questo si misura sempre una massa molare (spettrometria di massa, densità del gas, abbassamento del punto di congelamento)."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) arrotondare un rapporto tipo 1,5 a 1 o 2; (2) dividere le percentuali per le masse atomiche sbagliate (H = 1,0, non 2,0); (3) usare M di H₂O come 18 senza controllare; (4) confondere la formula minima con la molecolare; (5) calcolare le moli come m·M; (6) dimenticare che N si ottiene moltiplicando per N_A e non dividendo. Controllo: le percentuali devono sommare 100 e le moli degli elementi devono avere rapporti vicini a interi piccoli.",
+      "esempio_svolto": [
+        "Un idrocarburo contiene 1,20 g di C e 0,200 g di H. Formula minima.",
+        "C: 1,20/12,0 = 0,100 mol; H: 0,200/1,0 = 0,200 mol.",
+        "Rapporto H/C = 2: formula minima <b>CH₂</b>.",
+        "Con M = 56 g/mol (CH₂ = 14): n = 4 → molecolare <b>C₄H₈</b>."
+      ],
+      "prova": {
+        "domanda": "Quale numero ricavi per n = M(molecolare)/M(minima) se M = 180 e la minima è CH₂O (30,0)?",
+        "opzioni": [
+          "3",
+          "12",
+          "6",
+          "30"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "180/30 = 6."
+      },
+      "perche": "I rapporti molari devono essere interi piccoli perché gli atomi si combinano in numero intero: se non lo sono (1,23; 1,41) c'è probabilmente un errore di percentuale o l'analisi non è accurata."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Massa molare (g/mol) di Fe₂O₃ (Fe 55,8; O 16,0):",
+      "risposta_numerica": 159.6,
+      "tolleranza": 0.05,
+      "suggerimento": "2 · 55,8 + 3 · 16,0.",
+      "spiegazione": "111,6 + 48,0."
+    },
+    {
+      "domanda": "Percentuale in massa di ferro in Fe₂O₃:",
+      "risposta_numerica": 69.9,
+      "tolleranza": 0.1,
+      "suggerimento": "111,6/159,6.",
+      "spiegazione": "0,6992."
+    },
+    {
+      "domanda": "Quante moli sono 36,0 g di H₂O (M = 18,0 g/mol)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "n = m/M.",
+      "spiegazione": "36,0/18,0 = 2,00."
+    },
+    {
+      "domanda": "Numero di molecole in 36,0 g di H₂O, in unità di 10²⁴ (N_A = 6,022·10²³):",
+      "risposta_numerica": 1.2,
+      "tolleranza": 0.02,
+      "suggerimento": "N = n · N_A.",
+      "spiegazione": "2,00 · 6,022·10²³ = 1,20·10²⁴."
+    },
+    {
+      "domanda": "Quante moli sono 50,0 g di CaCO₃ (M = 100,1 g/mol)?",
+      "risposta_numerica": 0.5,
+      "tolleranza": 0.005,
+      "suggerimento": "50,0/100,1.",
+      "spiegazione": "0,4995."
+    },
+    {
+      "domanda": "Percentuale in massa di O in CaCO₃ (M = 100,1; O₃ = 48,0):",
+      "risposta_numerica": 47.9,
+      "tolleranza": 0.1,
+      "suggerimento": "48,0/100,1.",
+      "spiegazione": "0,4795."
+    },
+    {
+      "domanda": "Composto con 70,0% Fe e 30,0% O: rapporto moli O/Fe (due decimali):",
+      "risposta_numerica": 1.49,
+      "tolleranza": 0.02,
+      "suggerimento": "Moli: 70,0/55,8 e 30,0/16,0.",
+      "spiegazione": "1,875/1,254 = 1,495."
+    },
+    {
+      "domanda": "Un idrocarburo con formula minima CH₂ ha M = 56 g/mol (CH₂ = 14). La formula molecolare è…",
+      "opzioni": [
+        "CH₂",
+        "C₂H₄",
+        "C₄H₈",
+        "C₈H₁₆"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "C₄H₈",
+      "spiegazione": "56/14 = 4: moltiplica per 4."
+    },
+    {
+      "domanda": "Un composto con formula minima CH₂O ha M = 180 g/mol: quanti atomi di H ha la molecola?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "n = 180/30,0 = 6.",
+      "spiegazione": "6 · 2 = 12."
+    }
+  ]
+}

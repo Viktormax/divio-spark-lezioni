@@ -1,0 +1,167 @@
+{
+  "id": "y4dg4",
+  "titolo": "Applicazioni delle proiezioni: solidi composti, viste, scale e formati",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Un pezzo di legno con un foro, uno scalino e un incavo non è un solido «da libro». Per costruirlo serve un disegno che non lasci dubbi, scelto in scala su un foglio di formato adatto. È il lavoro vero del disegno tecnico.",
+    "goals": [
+      "Disegnare e leggere un solido composto con i tipi di linea corretti",
+      "Ricostruire un solido a cubetti dalle viste e calcolare volume e superficie",
+      "Usare le scale unificate e convertire misure di disegno e misure reali",
+      "Scegliere formato e scala adatti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>solido composto</b> si ottiene unendo (<i>somma</i>) o togliendo (<i>differenza</i>) solidi semplici: una base con un parallelepipedo sopra, un blocco con un foro cilindrico, un prisma con una tacca. Ogni vista mostra la silhouette complessiva; i dettagli interni compaiono come <b>linee nascoste</b>. I <b>tipi di linea</b> hanno significati precisi: <b>continua grossa</b> per contorni e spigoli in vista; <b>tratteggiata</b> per spigoli nascosti; <b>tratto e punto</b> per gli assi di simmetria e le tracce dei piani di sezione; <b>continua sottile</b> per linee di quota, di riferimento e tratteggio delle sezioni. Se due linee coincidono, prevale la più importante: la linea in vista copre quella nascosta, la nascosta copre l'asse. Si scelgono <b>le viste minime</b> che descrivono il pezzo senza ambiguità; la <b>vista principale</b> (prospetto) è quella che mostra meglio la forma e le funzioni del pezzo. Un foro passante cilindrico con asse perpendicolare alla vista è un cerchio; nelle altre viste è un rettangolo tratteggiato. Prima di consegnare si controllano le tre coincidenze (larghezza di PV e PO, altezza di PV e PL, profondità di PO e PL) viste nella lezione precedente.",
+      "spiegazioni_alternative": [
+        "Grossa = in vista. Tratteggiata = nascosta. Tratto e punto = asse o traccia. Sottile = quote.",
+        "Foro passante: cerchio nella vista di fronte, rettangolo tratteggiato nelle altre."
+      ],
+      "esempio_svolto": [
+        "Quale linea?",
+        "Un foro passante che nel prospetto non si vede: si disegna con due linee tratteggiate parallele, e l'asse con tratto e punto."
+      ],
+      "prova": {
+        "domanda": "Un foro cilindrico passante, visto lateralmente, si disegna come",
+        "opzioni": [
+          "un cerchio a tratto pieno",
+          "due linee tratteggiate parallele",
+          "una linea tratto e punto soltanto",
+          "un rettangolo pieno"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Nella vista in cui il foro è nascosto si usano le linee tratteggiate dei suoi contorni."
+      },
+      "perche": "Una vista da sola può ingannare: un cubo e un cilindro hanno entrambi un quadrato o un rettangolo come prospetto. Le altre viste tolgono l'ambiguità."
+    },
+    {
+      "testo": "<b>Dal modello alle viste e ritorno.</b> Un solido fatto di cubetti uguali (lato 1 cm) si descrive con una <b>griglia di altezze</b>: ogni casella dice quanti cubetti sono impilati. Dalla griglia si ricavano le viste: la <b>pianta</b> mostra la griglia stessa; il <b>prospetto</b> mostra per ogni colonna l'altezza massima (ciò che si vede davanti); la <b>vista laterale</b> mostra per ogni riga l'altezza massima. Il <b>volume</b> è la somma delle altezze (in cm³). La <b>superficie totale</b> è il numero di facce libere dei cubetti: per ogni casella con altezza v c'è una faccia in alto e una in basso, più le facce laterali libere, cioè v − w per ogni lato confinante con una casella di altezza w (o w = 0 fuori dal solido) quando v &gt; w. Esempio con griglia (righe dal fondo al fronte) 3 2 1 / 2 1 0 / 1 0 0: volume = 3+2+1+2+1+0+1+0+0 = 10 cm³, superficie 36 cm². Il passaggio inverso (dalle viste al solido) può non avere una sola soluzione: più solidi hanno lo stesso prospetto. Nel simulatore scegli un solido e confronta le tre viste; poi chiediti quali informazioni mancherebbero se ne avessi solo una.",
+      "spiegazioni_alternative": [
+        "Volume = somma delle altezze. Superficie = facce libere (alto, basso, lati).",
+        "Prospetto = massimo per colonna. Vista laterale = massimo per riga."
+      ],
+      "esempio_svolto": [
+        "Dai cubetti alle viste",
+        "Griglia 2 0 0 / 2 0 0 / 2 2 2 (a L): 10 cubetti. Prospetto: colonne di altezza 2, 2, 2. Vista laterale: righe di altezza 2, 2, 2. Pianta: sagoma a L."
+      ],
+      "prova": {
+        "domanda": "Il solo prospetto di un solido a cubetti mostra, per ogni colonna,",
+        "opzioni": [
+          "il numero totale di cubetti",
+          "la superficie esposta",
+          "l'altezza massima",
+          "la profondità del solido"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Davanti si vede solo la pila più alta di ogni colonna: ciò che sta dietro, più basso, è nascosto."
+      },
+      "perche": "Se hai due viste e non puoi decidere fra due solidi, ti serve la terza. È la ragione per cui il disegno tecnico usa tre viste e non una sola.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Scala e formato.</b> La <b>scala</b> è il rapporto fra una misura sul disegno e la misura reale: <b>1:50</b> significa che 1 cm sul foglio rappresenta 50 cm reali. Scala <b>1:1</b> = naturale; <b>1:n</b> = riduzione; <b>n:1</b> = ingrandimento (per pezzi piccoli: 2:1, 5:1, 10:1). Scale unificate (UNI EN ISO 5455): ridurre 1:2, 1:5, 1:10, 1:20, 1:50, 1:100, 1:200, ...; ingrandire 2:1, 5:1, 10:1. In architettura si usano 1:50 e 1:100 per le piante, 1:20 e 1:10 per i dettagli. Le <b>quote</b> riportano sempre la misura reale. Per passare dalla misura reale a quella sul foglio si divide per n; per il contrario si moltiplica. Una parete di 7,5 m in scala 1:50 diventa 750 / 50 = 15 cm. Per scegliere la scala: dividi la misura reale più grande per lo spazio disponibile e prendi, fra le <b>scale unificate</b>, la più grande (cioè con n minore) che lascia il disegno dentro il foglio. I <b>formati</b> della serie A hanno lati nel rapporto 1 : √2 e ciascun formato è metà del precedente. A0 misura 841 × 1189 mm e ha area di 1 m²; A4 misura 210 × 297 mm. Un A1 contiene otto fogli A4 (A1 = 2 A2 = 4 A3 = 8 A4). Un oggetto lungo 1,2 m che deve stare in 250 mm: 1200 / 250 = 4,8, cioè serve una riduzione di almeno 4,8: la scala unificata che va bene è 1:5, perché 1:2 è troppo grande.",
+      "spiegazioni_alternative": [
+        "Disegno = reale / n. Reale = disegno × n.",
+        "Serie A: ogni formato è la metà del precedente; A0 = 1 m²."
+      ],
+      "esempio_svolto": [
+        "Scegli la scala",
+        "Edificio 12 m × 8 m su un A3 (297 × 420 mm) con 30 mm di margine: spazio utile circa 360 × 237 mm. 12 000 / 360 = 33; 8000 / 237 = 34: serve almeno 1:34, cioè la scala unificata 1:50. Dimensioni sul foglio: 240 × 160 mm."
+      ],
+      "prova": {
+        "domanda": "In scala 1:50 una misura di 4 cm sul disegno corrisponde a",
+        "opzioni": [
+          "2 m",
+          "20 cm",
+          "4 m",
+          "200 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 cm · 50 = 200 cm = 2 m."
+      },
+      "perche": "Dividere per la scala è un'operazione di proporzionalità, la stessa dei problemi di matematica: 1 : n = misura disegno : misura reale."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un solido è fatto di cubetti da 1 cm; la griglia delle altezze (dal fondo al fronte) è: 3 2 1 / 2 1 0 / 1 0 0. Quanti cubetti contiene?",
+      "risposta_numerica": 10,
+      "tolleranza": 0,
+      "suggerimento": "Somma le altezze di tutte le caselle.",
+      "spiegazione": "3+2+1+2+1+0+1+0+0 = 10."
+    },
+    {
+      "domanda": "Per il solido della domanda precedente (griglia 3 2 1 / 2 1 0 / 1 0 0, cubetti da 1 cm), quanto vale la superficie totale in cm²? (alto + basso + facce laterali libere)",
+      "risposta_numerica": 36,
+      "tolleranza": 0,
+      "suggerimento": "6 caselle non vuote: 6 facce in alto e 6 in basso. Poi conta le facce laterali libere.",
+      "spiegazione": "Alto e basso: 12. Laterali: 24. Totale 36 cm²."
+    },
+    {
+      "domanda": "Una parete lunga 7,5 m va disegnata in scala 1:50. Quanto è lunga sul disegno, in mm?",
+      "risposta_numerica": 150,
+      "tolleranza": 0.5,
+      "suggerimento": "Dividi la misura reale per 50 e converti in mm.",
+      "spiegazione": "7500 mm / 50 = 150 mm."
+    },
+    {
+      "domanda": "In scala 1:50 una porta misura 4,2 cm sul disegno. Quanto è alta in realtà, in metri?",
+      "risposta_numerica": 2.1,
+      "tolleranza": 0.01,
+      "suggerimento": "Moltiplica per 50 e converti.",
+      "spiegazione": "4,2 · 50 = 210 cm = 2,1 m."
+    },
+    {
+      "domanda": "Un pezzo di 3 mm viene disegnato in scala 5:1. Quanto misura sul foglio, in mm?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "Ingrandimento: moltiplica per 5.",
+      "spiegazione": "3 · 5 = 15 mm."
+    },
+    {
+      "domanda": "Quanti fogli A4 stanno in un foglio A1?",
+      "risposta_numerica": 8,
+      "tolleranza": 0,
+      "suggerimento": "Ogni formato è metà del precedente: A1 → A2 → A3 → A4.",
+      "spiegazione": "A1 = 2 A2 = 4 A3 = 8 A4."
+    },
+    {
+      "domanda": "Un oggetto lungo 1,2 m deve stare in 250 mm sul foglio. La scala unificata adatta è",
+      "opzioni": [
+        "1:5",
+        "1:2",
+        "1:10",
+        "1:20"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1:5",
+      "spiegazione": "1200 / 250 = 4,8: serve almeno 1:4,8. Fra le scale unificate la prima che basta è 1:5."
+    },
+    {
+      "domanda": "Un cubo e un cilindro con diametro uguale al lato e uguale altezza hanno lo stesso prospetto. Che cosa lo dimostra?",
+      "opzioni": [
+        "Che il prospetto basta sempre a decidere",
+        "Che il cubo non ha una pianta",
+        "Il solo prospetto non decide fra i due solidi",
+        "Che i due solidi sono uguali"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il solo prospetto non decide fra i due solidi",
+      "spiegazione": "Serve la pianta: quadrato per il cubo, cerchio per il cilindro."
+    },
+    {
+      "domanda": "Se una linea nascosta e una in vista coincidono nel disegno si traccia",
+      "opzioni": [
+        "quella nascosta",
+        "quella in vista",
+        "entrambe, una sopra l'altra",
+        "nessuna delle due"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "quella in vista",
+      "spiegazione": "La linea in vista ha priorità sulla linea nascosta."
+    }
+  ]
+}

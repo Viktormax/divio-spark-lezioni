@@ -1,0 +1,138 @@
+{
+  "id": "ga4",
+  "titolo": "Retta e sfera",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un raggio laser nello spazio è una retta. Una palla è una sfera. Retta, piano e sfera possono toccarsi in molti modi, e con le formule che hai ora puoi dire quando e dove.",
+    "goals": [
+      "Scrivere la retta in forma parametrica",
+      "Riconoscere retta parallela o perpendicolare a un piano",
+      "Scrivere la sfera e trovare centro e raggio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>retta</b> per P₀(x₀; y₀; z₀) con direzione <b>(l; m; n)</b> è <b>x = x₀ + lt, y = y₀ + mt, z = z₀ + nt</b>. Al variare di t percorri la retta. Per due punti A e B, la direzione è il vettore AB.",
+      "spiegazioni_alternative": [
+        "Una retta nello spazio si descrive con un punto e una direzione: parti dal punto e ti sposti di t volte il vettore direzione. Il parametro t è come un tempo: ogni valore ti dà un punto. Per due punti la direzione è la loro differenza."
+      ],
+      "esempio_svolto": [
+        "Retta per A(1; 2; 3) e B(3; 2; 0)",
+        "Direzione: AB = (2; 0; −3).",
+        "Equazioni: <b>x = 1 + 2t, y = 2, z = 3 − 3t</b>.",
+        "Con t = 1 ritrovi B(3; 2; 0)."
+      ],
+      "prova": {
+        "domanda": "Per t = 0 su x = 1 + 2t, y = 2, z = 3 − 3t, quale punto ottieni?",
+        "opzioni": [
+          "(1; 2; 3)",
+          "(3; 2; 0)",
+          "(0; 0; 0)",
+          "(2; 0; −3)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con t = 0 resta il punto di partenza."
+      },
+      "perche": "Parti da P₀ e ti sposti t volte il vettore direzione: ogni valore di t dà un punto della retta. Cambiare t è come muoversi lungo di essa."
+    },
+    {
+      "testo": "Una retta con direzione d e un piano con normale n: se <b>d · n = 0</b> sono <b>paralleli</b> (la retta non punta contro il piano); se <b>d è proporzionale a n</b> la retta è <b>perpendicolare</b> al piano.",
+      "spiegazioni_alternative": [
+        "Confronta la direzione della retta (d) con la normale del piano (n). Se d · n = 0 la retta non \"punta contro\" il piano: è parallela (o contenuta). Se d e n sono proporzionali la retta è perpendicolare al piano."
+      ],
+      "prova": {
+        "domanda": "Retta con direzione (1; 1; 1) e piano x + y + z = 3. Come stanno?",
+        "opzioni": [
+          "Perpendicolari",
+          "Paralleli",
+          "La retta è sul piano",
+          "Non si può dire"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La direzione coincide con la normale (1; 1; 1)."
+      },
+      "perche": "La normale è la direzione \"uscente\" dal piano. Se la retta è perpendicolare a n non esce dal piano; se coincide con n, esce dritta."
+    },
+    {
+      "testo": "La <b>sfera</b> di centro C(a; b; c) e raggio r ha equazione <b>(x − a)² + (y − b)² + (z − c)² = r²</b>. Dalla forma <b>x² + y² + z² + αx + βy + γz + δ = 0</b> il centro è (−α/2; −β/2; −γ/2). Un piano è <b>tangente</b> se la distanza del centro dal piano vale il raggio.",
+      "spiegazioni_alternative": [
+        "La sfera è l'insieme dei punti a distanza r dal centro: è l'equazione della circonferenza con un termine in più, (z − c)². Un piano tocca la sfera in un punto solo (tangente) se la distanza del centro dal piano è uguale al raggio."
+      ],
+      "esempio_svolto": [
+        "x² + y² + z² − 2x + 4y − 6z − 11 = 0",
+        "Centro: (1; −2; 3).",
+        "r² = 1 + 4 + 9 + 11 = 25, quindi <b>r = 5</b>."
+      ],
+      "prova": {
+        "domanda": "Centro O e raggio 3. Il piano z = 3 è…",
+        "opzioni": [
+          "tangente",
+          "secante",
+          "esterno",
+          "passante per il centro"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La distanza dal centro al piano z = 3 è 3, uguale al raggio."
+      },
+      "perche": "È la definizione di sfera: tutti i punti a distanza r dal centro, con la distanza in tre dimensioni. La tangenza al piano è lo stesso criterio della circonferenza e della retta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Retta per A(0; 0; 0) con direzione (1; 2; 3). Il punto per t = 2 è…",
+      "opzioni": [
+        "(2; 4; 6)",
+        "(1; 2; 3)",
+        "(3; 4; 5)",
+        "(0; 0; 2)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(2; 4; 6)",
+      "spiegazione": "2 · (1; 2; 3)."
+    },
+    {
+      "domanda": "Sfera x² + y² + z² = 16: quanto vale il raggio?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "r² = 16.",
+      "spiegazione": "r = 4."
+    },
+    {
+      "domanda": "Sfera x² + y² + z² − 4x = 0: qual è il centro?",
+      "opzioni": [
+        "(2; 0; 0)",
+        "(−2; 0; 0)",
+        "(4; 0; 0)",
+        "(0; 0; 0)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(2; 0; 0)",
+      "spiegazione": "−α/2 con α = −4."
+    },
+    {
+      "domanda": "Una retta con direzione (1; 0; 0) e un piano con normale (0; 0; 1) sono…",
+      "opzioni": [
+        "paralleli",
+        "perpendicolari",
+        "incidenti obliqui",
+        "coincidenti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "paralleli",
+      "spiegazione": "d · n = 0."
+    },
+    {
+      "domanda": "Centro (0; 0; 0), raggio 2: il punto (1; 1; √2) sta…",
+      "opzioni": [
+        "sulla sfera",
+        "dentro",
+        "fuori",
+        "sul centro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sulla sfera",
+      "spiegazione": "1 + 1 + 2 = 4 = r²."
+    }
+  ]
+}

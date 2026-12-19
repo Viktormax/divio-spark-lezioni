@@ -1,0 +1,97 @@
+{
+  "id": "in1",
+  "titolo": "Gli insiemi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Gli studenti di una classe, i numeri pari, le lettere di una parola: raggruppare cose in insiemi è il primo passo per parlare in modo preciso. La matematica moderna usa gli insiemi come linguaggio.",
+    "goals": [
+      "Rappresentare un insieme (elenco, proprietà, diagramma)",
+      "Usare ∈, ∉, ⊂ e ∅",
+      "Contare gli elementi di un insieme finito"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un insieme si descrive <b>elencando</b> gli elementi, A = {2; 4; 6; 8}, o con una <b>proprietà</b>, A = {x pari, 1 &lt; x &lt; 9}. Un elemento <b>appartiene</b> (∈) o <b>non appartiene</b> (∉). L'insieme vuoto ∅ non ha elementi.",
+      "spiegazioni_alternative": [
+        "Un insieme è una \"collezione\" senza ripetizioni e senza ordine. Lo puoi elencare o descrivere con una proprietà. ∈ vuol dire \"appartiene a\", ∉ \"non appartiene a\". Un insieme senza elementi è l'insieme vuoto."
+      ],
+      "prova": {
+        "domanda": "Se A = {2; 4; 6; 8}, quale affermazione è vera?",
+        "opzioni": [
+          "6 ∈ A",
+          "5 ∈ A",
+          "8 ∉ A",
+          "A = ∅"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6 è elencato in A."
+      },
+      "perche": "Un insieme è definito quando, dato un oggetto, puoi dire senza dubbio se ci sta o no. \"I numeri grandi\" non è un insieme ben definito; \"i numeri maggiori di 100\" sì."
+    },
+    {
+      "testo": "B è <b>sottoinsieme</b> di A (B ⊂ A) se ogni elemento di B sta anche in A. Gli insiemi numerici si includono: <b>N ⊂ Z ⊂ Q ⊂ R</b>. Un insieme di n elementi ha <b>2ⁿ sottoinsiemi</b> (compresi ∅ e se stesso).",
+      "spiegazioni_alternative": [
+        "B ⊂ A significa che tutto ciò che sta in B sta anche in A, come i gatti sono un sottoinsieme degli animali. Per contare i sottoinsiemi di un insieme di n elementi: per ogni elemento scegli \"dentro\" o \"fuori\", quindi 2ⁿ."
+      ],
+      "esempio_svolto": [
+        "Sottoinsiemi di {a; b; c}",
+        "Con 3 elementi ce ne sono 2³ = 8.",
+        "∅, {a}, {b}, {c}, {a; b}, {a; c}, {b; c}, {a; b; c}."
+      ],
+      "prova": {
+        "domanda": "Quanti sottoinsiemi ha un insieme di 4 elementi?",
+        "opzioni": [
+          "16",
+          "8",
+          "4",
+          "24"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2⁴ = 16."
+      },
+      "perche": "Per ogni elemento hai due scelte: lo includi o no. Con n elementi le scelte si moltiplicano: 2 · 2 · … · 2 = 2ⁿ."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "A = {x numero primo, x &lt; 10}. Quanti elementi ha?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "2, 3, 5, 7.",
+      "spiegazione": "4 elementi."
+    },
+    {
+      "domanda": "Quale inclusione è corretta?",
+      "opzioni": [
+        "Z ⊂ Q",
+        "Q ⊂ Z",
+        "R ⊂ N",
+        "Z ⊂ N"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Z ⊂ Q",
+      "spiegazione": "Ogni intero è razionale (n = n/1)."
+    },
+    {
+      "domanda": "Sottoinsiemi di un insieme con 5 elementi.",
+      "risposta_numerica": 32,
+      "tolleranza": 0.01,
+      "suggerimento": "2⁵.",
+      "spiegazione": "32."
+    },
+    {
+      "domanda": "L'insieme vuoto è sottoinsieme di…",
+      "opzioni": [
+        "ogni insieme",
+        "nessun insieme",
+        "solo di N",
+        "solo di se stesso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ogni insieme",
+      "spiegazione": "Non ha elementi che possano mancare."
+    }
+  ]
+}

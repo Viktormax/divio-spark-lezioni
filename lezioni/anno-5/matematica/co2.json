@@ -1,0 +1,126 @@
+{
+  "id": "co2",
+  "titolo": "Teoremi sulle funzioni continue",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Se una funzione è continua su un intervallo chiuso, succedono cose che puoi garantire senza calcolare nulla: ha un massimo, un minimo, e passa per ogni valore intermedio. Sono i tre teoremi fondamentali.",
+    "goals": [
+      "Enunciare il teorema di Weierstrass",
+      "Usare il teorema dei valori intermedi",
+      "Usare il teorema degli zeri"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Teorema di Weierstrass</b>: una funzione continua su un intervallo <b>chiuso e limitato</b> [a, b] ha un <b>massimo</b> e un <b>minimo</b> assoluti. Servono entrambe le condizioni: 1/x su (0, 1] è continua ma non ha massimo.",
+      "spiegazioni_alternative": [
+        "Se una funzione continua è definita su un intervallo chiuso e limitato, ha un punto più alto e uno più basso. Se l'intervallo non è chiuso (come (0; 1]) può non avere il massimo: 1/x cresce senza fine verso 0."
+      ],
+      "prova": {
+        "domanda": "f continua su [0, 5]: ha un massimo?",
+        "opzioni": [
+          "Sì",
+          "No",
+          "Solo se è crescente",
+          "Solo se è pari"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Teorema di Weierstrass."
+      },
+      "perche": "Su un intervallo chiuso la funzione non può \"scappare\" all'infinito né avvicinarsi a un estremo senza raggiungerlo."
+    },
+    {
+      "testo": "<b>Teorema dei valori intermedi</b>: se f è continua su [a, b], assume tutti i valori compresi tra f(a) e f(b). In particolare se f(a) e f(b) hanno <b>segno opposto</b>, esiste almeno un c in (a, b) con f(c) = 0: è il <b>teorema degli zeri</b>.",
+      "spiegazioni_alternative": [
+        "Se il grafico continuo va da sotto a sopra l'asse x senza staccare la penna, deve attraversare l'asse: esiste almeno uno zero. Più in generale, tocca tutti i valori intermedi tra f(a) e f(b)."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ + x − 1 su [0, 1]",
+        "f(0) = −1 &lt; 0 e f(1) = 1 &gt; 0.",
+        "Per il teorema degli zeri <b>esiste almeno una soluzione</b> in (0, 1)."
+      ],
+      "prova": {
+        "domanda": "f continua, f(1) = −2, f(3) = 4. Cosa garantisce il teorema degli zeri?",
+        "opzioni": [
+          "Uno zero in (1, 3)",
+          "Che f sia crescente",
+          "Uno zero in x = 2",
+          "Nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Segni opposti agli estremi."
+      },
+      "perche": "Per andare da un valore negativo a uno positivo senza staccare la penna, devi passare per lo zero."
+    },
+    {
+      "testo": "Il teorema degli zeri non dice dove sia lo zero né quanti ne esistano: si può cercare con il <b>metodo di bisezione</b>. Dividi l'intervallo a metà, tieni la metà in cui il segno cambia, ripeti.",
+      "spiegazioni_alternative": [
+        "Il teorema degli zeri garantisce che c'è uno zero ma non dove. Con la bisezione dimezzi l'intervallo scegliendo ogni volta la metà dove f cambia segno. Ogni passo dimezza l'incertezza."
+      ],
+      "esempio_svolto": [
+        "Zero di x³ + x − 1 in [0, 1]",
+        "Punto medio 0,5: f = −0,375 &lt; 0 → zero in [0,5; 1].",
+        "Punto medio 0,75: f = 0,17 &gt; 0 → zero in [0,5; 0,75].",
+        "Lo zero è circa <b>0,68</b>."
+      ],
+      "prova": {
+        "domanda": "Nella bisezione, dopo ogni passo l'intervallo si…",
+        "opzioni": [
+          "dimezza",
+          "raddoppia",
+          "resta uguale",
+          "triplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si tiene metà dell'intervallo."
+      },
+      "perche": "Ogni passo dimezza l'incertezza: dopo 10 passi l'intervallo è 1000 volte più piccolo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Per Weierstrass l'intervallo deve essere…",
+      "opzioni": [
+        "chiuso e limitato",
+        "aperto",
+        "illimitato",
+        "di lunghezza 1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "chiuso e limitato",
+      "spiegazione": "Teorema."
+    },
+    {
+      "domanda": "f(x) = x² − 2 su [1, 2]: segni agli estremi?",
+      "opzioni": [
+        "−1 e 2: esiste uno zero",
+        "entrambi positivi",
+        "entrambi negativi",
+        "0 e 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−1 e 2: esiste uno zero",
+      "spiegazione": "f(1) = −1, f(2) = 2."
+    },
+    {
+      "domanda": "Quanto vale approssimativamente lo zero di x² − 2 in [1, 2]?",
+      "risposta_numerica": 1.41,
+      "tolleranza": 0.05,
+      "suggerimento": "√2.",
+      "spiegazione": "1,41."
+    },
+    {
+      "domanda": "Il teorema degli zeri richiede f…",
+      "opzioni": [
+        "continua",
+        "derivabile",
+        "crescente",
+        "pari"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "continua",
+      "spiegazione": "Continuità su [a, b]."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "fl3",
+  "titolo": "Calcolo dei limiti",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Nei casi facili basta sostituire. Nei casi in cui esce 0/0 o ∞/∞ (forme indeterminate) serve un'idea in più: scomporre, razionalizzare, raccogliere il termine dominante.",
+    "goals": [
+      "Calcolare limiti per sostituzione",
+      "Risolvere le forme 0/0 e ∞/∞",
+      "Trovare gli asintoti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Algebra dei limiti</b>: il limite di una somma, un prodotto, un rapporto è la somma, il prodotto, il rapporto dei limiti (se esistono e il denominatore non tende a 0). Per le funzioni continue basta <b>sostituire</b> il valore.",
+      "spiegazioni_alternative": [
+        "Se le funzioni sono \"buone\" (continue) il limite si calcola sostituendo. Se esiste il limite di ciascun pezzo, il limite della somma, del prodotto e del quoziente è la somma, il prodotto, il quoziente dei limiti, a meno che il denominatore tenda a 0."
+      ],
+      "esempio_svolto": [
+        "lim (x → 3) (x² − 2x)/(x + 1)",
+        "Sostituisco: (9 − 6)/4 = <b>3/4</b>."
+      ],
+      "prova": {
+        "domanda": "lim (x → 1) (2x + 3).",
+        "opzioni": [
+          "5",
+          "3",
+          "2",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 + 3."
+      },
+      "perche": "Se f è un polinomio, il valore di f in a coincide con il limite. Per questo molti limiti si fanno \"a occhio\"."
+    },
+    {
+      "testo": "<b>Forma 0/0</b>: sostituendo viene 0/0. Si scompone numeratore e denominatore e si semplifica il fattore che si annulla. Questa è la forma indeterminata più frequente: la derivata nasce da qui.",
+      "spiegazioni_alternative": [
+        "Se la sostituzione dà 0/0, significa che sopra e sotto c'è un fattore (x − a) che si annulla. Scomponi, semplifica e riprova. Esempio: (x² − 9)/(x − 3) = (x + 3) → 6 per x → 3."
+      ],
+      "esempio_svolto": [
+        "lim (x → 1) (x² − 1)/(x − 1)",
+        "Scompongo: (x − 1)(x + 1)/(x − 1) = x + 1.",
+        "Per x → 1: <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "lim (x → 2) (x² − 4)/(x − 2).",
+        "opzioni": [
+          "4",
+          "0",
+          "2",
+          "non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(x + 2) con x → 2."
+      },
+      "perche": "(x² − 1)/(x − 1) in x = 1 dà 0/0, ma per x ≠ 1 coincide con x + 1: il grafico è una retta con un \"buco\" in x = 1. Il limite è il valore che il buco \"dovrebbe\" avere.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Forma ∞/∞</b> (rapporti di polinomi per x → ∞): conta solo il termine di grado più alto. Se i gradi sono uguali, il limite è il rapporto dei coefficienti; se il numeratore ha grado maggiore è ±∞; se minore, 0.",
+      "spiegazioni_alternative": [
+        "Per x grande, in un polinomio comanda il termine di grado più alto: gli altri sono trascurabili. Esempio: (3x² + 5)/(x² − 2) ha limite 3/1 = 3. Se il grado sopra è maggiore il rapporto cresce all'infinito, se è minore tende a 0."
+      ],
+      "esempio_svolto": [
+        "lim (x → ∞) (3x² + x)/(2x² − 5)",
+        "Termini dominanti: 3x²/2x² = 3/2.",
+        "Il limite è <b>3/2</b>: asintoto orizzontale y = 3/2."
+      ],
+      "prova": {
+        "domanda": "lim (x → ∞) (x + 1)/(x² + 5).",
+        "opzioni": [
+          "0",
+          "1",
+          "+∞",
+          "non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il denominatore ha grado maggiore."
+      },
+      "perche": "Per x enorme, 3x² + x + 7 è praticamente 3x²: gli altri termini diventano trascurabili."
+    },
+    {
+      "testo": "<b>Asintoti</b>: se lim f(x) = ±∞ per x → a, la retta <b>x = a</b> è asintoto verticale. Se lim f(x) = L per x → ±∞, la retta <b>y = L</b> è asintoto orizzontale. Un limite notevole: <b>lim (x → 0) sin x / x = 1</b>.",
+      "spiegazioni_alternative": [
+        "Un asintoto verticale è dove la funzione \"esplode\" avvicinandosi a un punto; l'orizzontale è il valore verso cui si stabilizza quando x diventa molto grande. Il limite notevole sin x / x → 1 per x → 0 si ricorda come \"per angoli piccoli sin x ≈ x\"."
+      ],
+      "prova": {
+        "domanda": "f(x) = 1/(x − 2): quale asintoto verticale?",
+        "opzioni": [
+          "x = 2",
+          "y = 2",
+          "x = 0",
+          "y = 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il denominatore si annulla in x = 2 e f → ±∞."
+      },
+      "perche": "Gli asintoti sono le rette a cui il grafico si avvicina senza toccarle (o toccandole solo in qualche punto). Servono per disegnare il grafico."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "lim (x → 3) (x² − 9)/(x − 3).",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "(x + 3).",
+      "spiegazione": "6."
+    },
+    {
+      "domanda": "lim (x → ∞) (5x² + 1)/(x² + 3).",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "Rapporto dei coefficienti.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "lim (x → ∞) (x³ + 1)/(x² + 1).",
+      "opzioni": [
+        "+∞",
+        "0",
+        "1",
+        "−∞"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "+∞",
+      "spiegazione": "Grado del numeratore maggiore."
+    },
+    {
+      "domanda": "lim (x → 0) sin(x)/x.",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "Limite notevole.",
+      "spiegazione": "1."
+    }
+  ]
+}

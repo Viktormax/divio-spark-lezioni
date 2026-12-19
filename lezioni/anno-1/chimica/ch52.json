@@ -1,0 +1,129 @@
+{
+  "id": "ch52",
+  "titolo": "Molecole, formule e atomicità",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "CO₂, H₂O, NaCl: leggere una formula significa sapere di cosa è fatta una sostanza e in che proporzione.",
+    "goals": [
+      "Leggere una formula",
+      "Distinguere indice e coefficiente",
+      "Riconoscere molecole e unità formula"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>formula chimica</b> indica gli elementi e il numero di atomi: il <b>pedice</b> (in basso, a destra del simbolo) indica quanti atomi in una molecola o unità formula. In H₂SO₄ ci sono 2 H, 1 S, 4 O: 7 atomi in tutto. Il <b>coefficiente</b> (davanti alla formula) indica quante molecole: 3 H₂O sono 3 molecole d'acqua, quindi 6 H e 3 O.",
+      "spiegazioni_alternative": [
+        "Il pedice è \"dentro\" la sostanza. Il coefficiente è \"fuori\": quante copie ne hai."
+      ],
+      "esempio_svolto": [
+        "Conta gli atomi in 2 Ca(OH)₂",
+        "Una unità ha 1 Ca, 2 O, 2 H.",
+        "Per 2 unità: <b>2 Ca, 4 O, 4 H</b>"
+      ],
+      "prova": {
+        "domanda": "Quanti atomi di H in 3 H₂O?",
+        "opzioni": [
+          "6",
+          "3",
+          "2",
+          "9"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3 × 2."
+      },
+      "perche": "Confondere pedice e coefficiente è l'errore più frequente: il primo definisce la sostanza, il secondo la quantità."
+    },
+    {
+      "testo": "<b>Molecola</b>: gruppo di atomi legati, entità discreta (H₂O, CO₂, O₂). I <b>composti ionici</b> (NaCl) non formano molecole: la loro formula è una <b>unità formula</b>, che indica solo il rapporto tra ioni nel reticolo. I <b>gas nobili</b> (He, Ne, Ar) sono formati da atomi singoli.",
+      "spiegazioni_alternative": [
+        "Se è fatto di non metalli legati, è una molecola. Se è un metallo con un non metallo (sale), è un reticolo ionico."
+      ],
+      "prova": {
+        "domanda": "Il cloruro di sodio NaCl è…",
+        "opzioni": [
+          "un composto ionico",
+          "un gas",
+          "una molecola biatomica",
+          "un elemento"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Reticolo di ioni."
+      },
+      "perche": "Dire \"molecola di NaCl\" è imperfetto: nel sale ci sono ioni Na⁺ e Cl⁻ in un reticolo, non molecole separate."
+    },
+    {
+      "testo": "<b>Formula minima e molecolare</b>: la formula minima è il rapporto più semplice tra gli atomi (CH₂O); la formula molecolare dice il numero effettivo (il glucosio è C₆H₁₂O₆, che ha stessa formula minima CH₂O). Le <b>molecole biatomiche</b> degli elementi: H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂.",
+      "prova": {
+        "domanda": "La formula minima di C₆H₁₂O₆ è…",
+        "opzioni": [
+          "CH₂O",
+          "C₂HO",
+          "C₃H₆O₃",
+          "C₆H₁₂O₆"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dividi per 6."
+      },
+      "perche": "Più sostanze diverse possono avere la stessa formula minima: la formula molecolare le distingue."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Atomi totali in H₂SO₄:",
+      "risposta_numerica": 7,
+      "tolleranza": 0.1,
+      "suggerimento": "2 + 1 + 4.",
+      "spiegazione": "7 atomi."
+    },
+    {
+      "domanda": "In 2 H₂O, il \"2\" davanti indica…",
+      "opzioni": [
+        "il numero di molecole",
+        "gli atomi di H",
+        "gli atomi di O",
+        "la carica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il numero di molecole",
+      "spiegazione": "Coefficiente."
+    },
+    {
+      "domanda": "Quale è una molecola biatomica?",
+      "opzioni": [
+        "N₂",
+        "NaCl",
+        "He",
+        "CO₂"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "N₂",
+      "spiegazione": "Due atomi uguali."
+    },
+    {
+      "domanda": "Atomi di O in 3 Ca(OH)₂:",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "2 per unità × 3.",
+      "spiegazione": "6 atomi di O."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esc1-ch52-a",
+      "type": "completa",
+      "lez": "ch52",
+      "liv": "base",
+      "titolo": "Leggere le formule",
+      "q": "Completa.",
+      "righe": [
+        "Nella formula H₂O ci sono {{n:2}} atomi di idrogeno e {{n:1}} atomo di ossigeno.",
+        "Una molecola di CO₂ contiene in tutto {{n:3}} atomi.",
+        "Nella formula Ca(OH)₂ ci sono {{n:2}} atomi di ossigeno.",
+        "Con 3 H₂O gli atomi totali sono {{n:9}}.",
+        "Il coefficiente davanti a una formula indica il numero di {{s:atomi dello stesso elemento|*molecole o unità formula|elettroni}}."
+      ]
+    }
+  ]
+}

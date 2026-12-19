@@ -1,0 +1,171 @@
+{
+  "id": "fg2",
+  "titolo": "Addizione e duplicazione",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "sin(30° + 45°) non è sin 30° + sin 45°: provare per credere. Esiste una formula precisa, e da lì escono duplicazione e bisezione. Servono per angoli come 75° e 15° e per molte equazioni.",
+    "goals": [
+      "Usare le formule di addizione e sottrazione",
+      "Ricavare e usare la duplicazione",
+      "Calcolare valori esatti di angoli non notevoli"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Errore tipico: <b>sin(α + β) ≠ sin α + sin β</b>. Controllo: sin(30° + 60°) = sin 90° = 1, ma sin 30° + sin 60° = 1/2 + √3/2 ≈ 1,37. Non può essere. La formula giusta è un'altra.",
+      "spiegazioni_alternative": [
+        "Le formule non si \"distribuiscono\" come una moltiplicazione. Prova con numeri facili: sin 90° vale 1, ma sin 30° + sin 60° ≈ 0,5 + 0,87 = 1,37. Il seno non può superare 1, quindi la somma separata è sbagliata."
+      ],
+      "prova": {
+        "domanda": "sin(45° + 45°) = sin 90° = 1. Quanto vale sin 45° + sin 45°?",
+        "opzioni": [
+          "√2 ≈ 1,41",
+          "1",
+          "2",
+          "√2/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√2/2 + √2/2 = √2, diverso da 1."
+      },
+      "perche": "Il seno non \"distribuisce\" sulla somma, come √(a + b) ≠ √a + √b. Nessuna funzione non lineare lo fa."
+    },
+    {
+      "testo": "<b>Addizione</b>: <b>sin(α + β) = sin α cos β + cos α sin β</b> e <b>cos(α + β) = cos α cos β − sin α sin β</b>. Per la sottrazione cambi i segni: sin(α − β) = sin α cos β − cos α sin β e cos(α − β) = cos α cos β + sin α sin β.",
+      "approfondimento": "Con i numeri complessi la dimostrazione è una riga: (cos α + i sin α)(cos β + i sin β) = cos(α + β) + i sin(α + β). Sviluppando il prodotto, la parte reale è cos α cos β − sin α sin β e quella immaginaria è sin α cos β + cos α sin β.",
+      "spiegazioni_alternative": [
+        "Filastrocca: per il seno \"sin cos più cos sin\", per il coseno \"cos cos meno sin sin\". Il segno del coseno è opposto a quello dell'angolo."
+      ],
+      "esempio_svolto": [
+        "Calcolare sin 75°",
+        "75° = 45° + 30°.",
+        "sin 75° = sin 45° cos 30° + cos 45° sin 30°.",
+        "= (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4.",
+        "sin 75° = <b>(√6 + √2)/4</b> ≈ 0,966."
+      ],
+      "prova": {
+        "domanda": "Con la formula, cos(60° + 30°) vale…",
+        "opzioni": [
+          "0",
+          "1",
+          "√3/2",
+          "1/2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos 60° cos 30° − sin 60° sin 30° = (1/2)(√3/2) − (√3/2)(1/2) = 0."
+      },
+      "perche": "Ruotare un punto di α e poi di β equivale a ruotarlo di α + β. Seno e coseno dell'angolo somma escono dal prodotto delle due rotazioni."
+    },
+    {
+      "testo": "Con α = β ottieni la <b>duplicazione</b>: <b>sin 2α = 2 sin α cos α</b> e <b>cos 2α = cos²α − sin²α</b>. Con sin²α + cos²α = 1 il coseno ha altre due forme: cos 2α = 1 − 2sin²α = 2cos²α − 1.",
+      "spiegazioni_alternative": [
+        "Parti da sin(α + β) e metti β = α: i due addendi diventano uguali e si sommano, da cui 2 sin α cos α. Per il coseno, sostituisci sin² = 1 − cos² (oppure cos² = 1 − sin²) e ottieni le altre due forme equivalenti."
+      ],
+      "esempio_svolto": [
+        "Se sin α = 3/5 con α nel primo quadrante, calcolare sin 2α",
+        "cos α = √(1 − 9/25) = 4/5 (positivo nel primo quadrante).",
+        "sin 2α = 2 · (3/5) · (4/5) = <b>24/25</b>."
+      ],
+      "prova": {
+        "domanda": "Con la duplicazione, 2 sin 30° cos 30° vale…",
+        "opzioni": [
+          "√3/2",
+          "1/2",
+          "1",
+          "√3/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 · (1/2) · (√3/2) = √3/2 = sin 60°."
+      },
+      "perche": "Basta scrivere 2α = α + α. Le tre forme del coseno servono a scegliere quella che lascia solo seno o solo coseno."
+    },
+    {
+      "testo": "Da cos 2α = 1 − 2sin²α ricavi la <b>bisezione</b>: <b>sin²(α/2) = (1 − cos α)/2</b> e <b>cos²(α/2) = (1 + cos α)/2</b>. Serve per angoli come 15° o 22,5° e la ritroverai negli integrali.",
+      "spiegazioni_alternative": [
+        "Se fai la radice, scegli il segno guardando il quadrante di α/2."
+      ],
+      "esempio_svolto": [
+        "Calcolare cos 15°",
+        "cos²15° = (1 + cos 30°)/2 = (1 + √3/2)/2 = (2 + √3)/4.",
+        "cos 15° è positivo, quindi cos 15° = <b>√(2 + √3)/2</b>. È un radicale doppio, che si può semplificare.",
+        "Provo il quadrato di (√6 + √2)/4: (6 + 2 + 2√12)/16 = (8 + 4√3)/16 = (2 + √3)/4. È proprio il radicando.",
+        "Quindi <b>cos 15° = (√6 + √2)/4</b> (circa 0,966), lo stesso valore di sin 75°, com'è giusto: 15° e 75° sono complementari."
+      ],
+      "prova": {
+        "domanda": "sin²45° con la bisezione di 90°: (1 − cos 90°)/2 vale…",
+        "opzioni": [
+          "1/2",
+          "1",
+          "0",
+          "1/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "(1 − 0)/2 = 1/2, ed è davvero (√2/2)²."
+      },
+      "perche": "Chiama α/2 l'angolo di partenza: 1 − 2sin²(α/2) = cos α, poi isoli sin²(α/2)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "cos(α + β) = ?",
+      "opzioni": [
+        "cos α cos β − sin α sin β",
+        "cos α cos β + sin α sin β",
+        "cos α + cos β",
+        "sin α cos β − cos α sin β"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "cos α cos β − sin α sin β",
+      "spiegazione": "Nel coseno c'è il meno."
+    },
+    {
+      "domanda": "sin 2α = ?",
+      "opzioni": [
+        "2 sin α cos α",
+        "2 sin α",
+        "sin²α",
+        "cos²α − sin²α"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2 sin α cos α",
+      "spiegazione": "Dall'addizione con α = β."
+    },
+    {
+      "domanda": "sin α = 3/5 e cos α = 4/5. Quanto vale cos 2α?",
+      "opzioni": [
+        "7/25",
+        "24/25",
+        "1",
+        "−7/25"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "7/25",
+      "spiegazione": "cos²α − sin²α = 16/25 − 9/25 = 7/25."
+    },
+    {
+      "domanda": "Usa cos 75° = cos(45° + 30°). Quanto vale?",
+      "opzioni": [
+        "(√6 − √2)/4",
+        "(√6 + √2)/4",
+        "(√2 + √3)/2",
+        "1/4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(√6 − √2)/4",
+      "suggerimento": "cos α cos β − sin α sin β.",
+      "spiegazione": "(√2/2)(√3/2) − (√2/2)(1/2) = (√6 − √2)/4, circa 0,26."
+    },
+    {
+      "domanda": "Quale NON è una forma corretta di cos 2α?",
+      "opzioni": [
+        "1 + 2sin²α",
+        "1 − 2sin²α",
+        "2cos²α − 1",
+        "cos²α − sin²α"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1 + 2sin²α",
+      "spiegazione": "La forma giusta con il seno ha il meno."
+    }
+  ]
+}

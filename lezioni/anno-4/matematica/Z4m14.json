@@ -1,0 +1,394 @@
+{
+  "id": "Z4m14",
+  "titolo": "Poliedri e formula di Eulero",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un pallone da calcio ha 12 pentagoni e 20 esagoni. Quanti vertici ha? Non serve contarli: basta una formula scoperta da Eulero nel Settecento.",
+    "goals": [
+      "Contare facce, spigoli e vertici di un poliedro convesso",
+      "Usare la formula V − S + F = 2",
+      "Spiegare perché i poliedri regolari sono cinque",
+      "Riconoscere i duali, per esempio cubo e ottaedro"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un <b>poliedro</b> è un solido limitato da poligoni, le <b>facce</b>. Due facce si incontrano in uno <b>spigolo</b>; più spigoli si incontrano in un <b>vertice</b>. Indichiamo con <b>V</b> i vertici, <b>S</b> gli spigoli, <b>F</b> le facce. Per ogni poliedro convesso vale la <b>formula di Eulero: V − S + F = 2</b>.",
+      "approfondimento": "Se il solido ha un buco, come una cornice con le facce divise in poligoni semplici, la somma V − S + F vale 0 e non 2. Il 2 vale per i solidi senza buchi.",
+      "esempio_svolto": [
+        "Controlla la formula su tre solidi.",
+        "Cubo: V = 8, S = 12, F = 6, quindi 8 − 12 + 6 = <b>2</b>.",
+        "Piramide a base quadrata: V = 5, S = 8, F = 5, quindi 5 − 8 + 5 = <b>2</b>.",
+        "Prisma a base triangolare: V = 6, S = 9, F = 5, quindi 6 − 9 + 5 = <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "Una piramide a base esagonale ha 7 vertici e 7 facce. Quanti spigoli?",
+        "opzioni": [
+          "12",
+          "14",
+          "13",
+          "11"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "7 − S + 7 = 2, quindi S = 12 (6 spigoli di base e 6 laterali)."
+      },
+      "perche": "Il numero 2 non dipende dalle misure: cubo, piramide schiacciata o cubo storto danno lo stesso risultato. È una proprietà della forma, non della lunghezza degli spigoli."
+    },
+    {
+      "testo": "Eulero permette di ricostruire numeri che non si vedono. Pallone: <b>12 pentagoni e 20 esagoni</b>, con 3 facce in ogni vertice. Facce: F = 12 + 20 = 32. Ogni spigolo è condiviso da 2 facce, quindi S = (12·5 + 20·6)/2 = 180/2 = 90. Dalla formula: V = 2 + S − F = 2 + 90 − 32 = <b>60</b>.",
+      "esempio_svolto": [
+        "Poliedro con 12 facce tutte pentagonali, 3 spigoli per vertice.",
+        "S = 12·5/2 = 30.",
+        "V = 2 + 30 − 12 = <b>20</b>. Controllo: 60 angoli, 3 per vertice, 60/3 = 20 ✓.",
+        "Poliedro con 10 facce triangolari: S = 10·3/2 = 15 e V = 2 + 15 − 10 = <b>7</b>."
+      ],
+      "prova": {
+        "domanda": "Un poliedro convesso ha 14 facce e 24 spigoli. Quanti vertici?",
+        "opzioni": [
+          "10",
+          "8",
+          "12",
+          "36"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "V = 2 + S − F = 2 + 24 − 14 = 12."
+      },
+      "perche": "Sommando i lati di tutte le facce ogni spigolo è contato due volte: per questo si divide per 2. Per i vertici c'è una seconda strada: 180 angoli di faccia, 3 per vertice, 180/3 = 60. Due strade diverse, stesso risultato."
+    },
+    {
+      "testo": "Un poliedro è <b>regolare</b> se ha facce uguali (poligoni regolari) e lo stesso numero di facce in ogni vertice. In un vertice si incontrano almeno 3 facce e la somma degli angoli deve essere <b>minore di 360°</b>. Triangoli equilateri (60°): 3, 4 o 5 per vertice. Quadrati (90°): solo 3. Pentagoni (108°): solo 3. Esagoni (120°): tre fanno 360°, impossibile. Quindi i poliedri regolari sono <b>cinque</b>.",
+      "esempio_svolto": [
+        "Tetraedro: V = 4, S = 6, F = 4 (3 triangoli per vertice).",
+        "Cubo: V = 8, S = 12, F = 6.",
+        "Ottaedro: V = 6, S = 12, F = 8 (4 triangoli per vertice).",
+        "Dodecaedro: V = 20, S = 30, F = 12.",
+        "Icosaedro: V = 12, S = 30, F = 20 (5 triangoli per vertice).",
+        "In ogni riga V − S + F = <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "Perché non esiste un poliedro regolare con 3 esagoni regolari in ogni vertice?",
+        "opzioni": [
+          "Tre angoli da 120° fanno 360°: il vertice è piatto",
+          "Gli esagoni non si possono unire per lo spigolo",
+          "Servono almeno 4 facce in ogni vertice",
+          "L'esagono ha troppi pochi lati"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "3·120° = 360°: la somma non è minore di 360°, quindi non si forma un angolo solido."
+      },
+      "perche": "Con 6 triangoli equilateri la somma è 360°: il vertice è piatto e si ottiene un pavimento, non un solido. Con facce di 7 o più lati anche tre angoli superano 360°."
+    },
+    {
+      "testo": "Unendo i centri delle facce di un poliedro regolare si ottiene un altro poliedro regolare, il <b>duale</b>. Le facce diventano vertici e i vertici diventano facce, mentre gli spigoli restano in ugual numero: <b>V e F si scambiano, S resta uguale</b>. Il duale del <b>cubo</b> (8, 12, 6) è l'<b>ottaedro</b> (6, 12, 8). Il duale del <b>dodecaedro</b> è l'<b>icosaedro</b>. Il tetraedro è duale di se stesso.",
+      "esempio_svolto": [
+        "Il cubo ha 12 spigoli, quindi l'ottaedro ne ha 12.",
+        "Il dodecaedro ha 20 vertici: l'icosaedro ha 20 facce.",
+        "Controllo con Eulero sull'icosaedro: 12 − 30 + 20 = <b>2</b>."
+      ],
+      "prova": {
+        "domanda": "Un poliedro ha 8 facce e 6 vertici. Il suo duale ha…",
+        "opzioni": [
+          "6 vertici e 8 facce",
+          "8 vertici e 6 facce",
+          "12 vertici e 8 facce",
+          "8 vertici e 12 facce"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Nel duale V e F si scambiano: 8 vertici e 6 facce."
+      },
+      "perche": "Un cubo ha 6 facce, quindi 6 centri: sono i 6 vertici di un ottaedro. Scambiare V e F lascia invariata la somma V − S + F: è un'altra conferma della formula."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un poliedro convesso ha 6 vertici e 8 facce. Quanti spigoli?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "V − S + F = 2.",
+      "spiegazione": "6 − S + 8 = 2, quindi S = 12 (è l'ottaedro)."
+    },
+    {
+      "domanda": "Un pallone ha 12 pentagoni e 20 esagoni. Quanti spigoli?",
+      "risposta_numerica": 90,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma i lati delle facce e dividi per 2.",
+      "spiegazione": "(12·5 + 20·6)/2 = 90."
+    },
+    {
+      "domanda": "Poliedro convesso con 10 facce, tutte triangolari. Quanti vertici?",
+      "risposta_numerica": 7,
+      "tolleranza": 0.01,
+      "suggerimento": "Prima gli spigoli: 3 lati per faccia, ogni spigolo in 2 facce.",
+      "spiegazione": "S = 30/2 = 15; V = 2 + 15 − 10 = 7."
+    },
+    {
+      "domanda": "Uno studente dichiara di avere un poliedro convesso con 7 vertici, 11 spigoli e 5 facce. Che cosa si può dire?",
+      "opzioni": [
+        "Esiste: 7 − 11 + 5 = 2",
+        "Esiste solo se è regolare",
+        "Non esiste: 7 − 11 + 5 = 1",
+        "Esiste solo se le facce sono triangoli"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Non esiste: 7 − 11 + 5 = 1",
+      "spiegazione": "Per un poliedro convesso V − S + F deve valere 2; qui vale 1."
+    },
+    {
+      "domanda": "Il duale di un cubo è…",
+      "opzioni": [
+        "un ottaedro",
+        "un tetraedro",
+        "un dodecaedro",
+        "un icosaedro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un ottaedro",
+      "spiegazione": "Il cubo ha 6 facce: i loro centri sono i 6 vertici di un ottaedro."
+    },
+    {
+      "domanda": "Perché non esiste il poliedro regolare con 6 triangoli equilateri in ogni vertice?",
+      "opzioni": [
+        "I triangoli sono troppo piccoli",
+        "La somma degli angoli è 300°",
+        "Servono almeno 7 triangoli",
+        "La somma degli angoli è 360°"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La somma degli angoli è 360°",
+      "spiegazione": "6·60° = 360°: il vertice è piatto, non c'è un angolo solido."
+    },
+    {
+      "domanda": "Un icosaedro ha 20 facce triangolari. Quanti spigoli?",
+      "risposta_numerica": 30,
+      "tolleranza": 0.01,
+      "suggerimento": "Ogni faccia ha 3 lati e ogni spigolo è in 2 facce.",
+      "spiegazione": "20·3/2 = 30."
+    },
+    {
+      "domanda": "Quanti vertici ha il duale dell'icosaedro (cioè il dodecaedro)?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.01,
+      "suggerimento": "I vertici del duale sono le facce dell'originale.",
+      "spiegazione": "L'icosaedro ha 20 facce, quindi il duale ha 20 vertici."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4m2-14a",
+      "type": "completa",
+      "lez": "Z4m14",
+      "mod": "gs",
+      "liv": "base",
+      "titolo": "Contare con Eulero",
+      "q": "Completa usando V − S + F = 2.",
+      "righe": [
+        "Cubo: V = 8, F = 6, quindi S = {{n:12}}",
+        "Ottaedro: V = 6, F = 8, quindi S = {{n:12}}",
+        "Piramide a base pentagonale: V = 6, F = 6, quindi S = {{n:10}}",
+        "Prisma a base esagonale: F = 8, S = 18, quindi V = {{n:12}}",
+        "Il duale del cubo è l’{{t:ottaedro}}"
+      ]
+    },
+    {
+      "id": "esz4m2-14b",
+      "type": "problema",
+      "lez": "Z4m14",
+      "mod": "gs",
+      "liv": "medio",
+      "titolo": "Poliedro con pentagoni e triangoli",
+      "min": 8,
+      "q": "Un poliedro convesso ha 12 facce pentagonali e 20 facce triangolari. In ogni vertice si incontra lo stesso numero di facce.",
+      "dati": [
+        "12 pentagoni",
+        "20 triangoli"
+      ],
+      "parti": [
+        {
+          "q": "Quante facce ha in tutto?",
+          "sol": {
+            "v": 32
+          },
+          "hint": [
+            "Somma i due gruppi."
+          ],
+          "svolto": [
+            "12 + 20 = 32."
+          ]
+        },
+        {
+          "q": "Quanti spigoli ha?",
+          "sol": {
+            "v": 60
+          },
+          "hint": [
+            "Somma i lati di tutte le facce e dividi per 2."
+          ],
+          "errs": [
+            {
+              "v": 120,
+              "msg": "Ogni spigolo è condiviso da due facce: dividi per 2."
+            }
+          ],
+          "svolto": [
+            "(12·5 + 20·3)/2 = 120/2 = 60."
+          ]
+        },
+        {
+          "q": "Quanti vertici ha?",
+          "sol": {
+            "v": 30
+          },
+          "hint": [
+            "V = 2 + S − F."
+          ],
+          "svolto": [
+            "V = 2 + 60 − 32 = 30."
+          ]
+        },
+        {
+          "q": "Quante facce si incontrano in ogni vertice?",
+          "sol": {
+            "v": 4
+          },
+          "hint": [
+            "Conta gli angoli di tutte le facce e dividi per i vertici."
+          ],
+          "svolto": [
+            "Angoli: 12·5 + 20·3 = 120; 120/30 = 4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-14c",
+      "type": "aperta",
+      "lez": "Z4m14",
+      "mod": "gs",
+      "liv": "verifica",
+      "titolo": "Perché non esiste il poliedro regolare con facce esagonali",
+      "q": "Spiega perché non esiste un poliedro regolare con tre esagoni regolari in ogni vertice.",
+      "parole": [
+        25,
+        80
+      ],
+      "traccia": [
+        "Quanto misura l’angolo di un esagono regolare?",
+        "Che cosa deve valere la somma degli angoli in un vertice?"
+      ],
+      "modello": "L’angolo interno di un esagono regolare misura 120°. Tre esagoni in un vertice danno 360°. In un vertice di un poliedro la somma degli angoli deve essere minore di 360°. Con 360° il vertice resta piatto e le facce formano un piano, non un angolo solido.",
+      "concetti": [
+        {
+          "k": "ang",
+          "nome": "Angolo dell’esagono: 120°",
+          "sin": [
+            "120"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "som",
+          "nome": "Somma di 360°",
+          "sin": [
+            "360"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pia",
+          "nome": "Il vertice resta piatto",
+          "sin": [
+            "piatto",
+            "piana",
+            "piano",
+            "appiattisc",
+            "angolo solido"
+          ],
+          "peso": 3
+        }
+      ]
+    },
+    {
+      "id": "esz4m2-gsv1",
+      "type": "problema",
+      "lez": "Z4m14",
+      "mod": "gs",
+      "liv": "verifica",
+      "titolo": "Il cubo troncato",
+      "min": 10,
+      "q": "Un poliedro convesso ha 8 facce triangolari e 6 facce ottagonali. In ogni vertice si incontrano 3 facce.",
+      "dati": [
+        "8 triangoli",
+        "6 ottagoni"
+      ],
+      "parti": [
+        {
+          "q": "Quante facce ha?",
+          "sol": {
+            "v": 14
+          },
+          "hint": [
+            "8 + 6."
+          ],
+          "svolto": [
+            "F = 14."
+          ]
+        },
+        {
+          "q": "Quanti spigoli ha?",
+          "sol": {
+            "v": 36
+          },
+          "hint": [
+            "(8·3 + 6·8)/2."
+          ],
+          "errs": [
+            {
+              "v": 72,
+              "msg": "Dividi per 2: ogni spigolo appartiene a due facce."
+            }
+          ],
+          "svolto": [
+            "(24 + 48)/2 = 36."
+          ]
+        },
+        {
+          "q": "Quanti vertici ha? Calcolali con Eulero.",
+          "sol": {
+            "v": 24
+          },
+          "hint": [
+            "V = 2 + S − F."
+          ],
+          "svolto": [
+            "V = 2 + 36 − 14 = 24."
+          ]
+        },
+        {
+          "q": "Controlla il numero di vertici contando gli angoli delle facce: quanti angoli in tutto?",
+          "sol": {
+            "v": 72
+          },
+          "hint": [
+            "Somma i lati di tutte le facce."
+          ],
+          "svolto": [
+            "24 + 48 = 72; 72/3 = 24 vertici ✓."
+          ]
+        },
+        {
+          "q": "Quanti vertici ha il poliedro duale?",
+          "sol": {
+            "v": 14
+          },
+          "hint": [
+            "Nel duale V e F si scambiano."
+          ],
+          "svolto": [
+            "Il duale ha 14 vertici e 24 facce."
+          ]
+        }
+      ]
+    }
+  ]
+}

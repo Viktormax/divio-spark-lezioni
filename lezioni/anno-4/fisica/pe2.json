@@ -1,0 +1,130 @@
+{
+  "id": "pe2",
+  "titolo": "Conduttori, equilibrio elettrostatico",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché un conduttore carico ha le scintille sulle punte? Perché la parte più \"affilata\" ha un campo più forte. E perché la carica scappa tutta sulla superficie?",
+    "goals": [
+      "Descrivere le proprietà del conduttore",
+      "Spiegare potere delle punte",
+      "Capire l'induzione e la schermatura",
+      "Calcolare potenziale e capacità di una sfera"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In equilibrio elettrostatico un conduttore ha: <b>E = 0 all'interno</b>, <b>carica solo sulla superficie</b>, <b>potenziale costante</b> in tutto il volume (equipotenziale), E sempre ⟂ alla superficie. Un conduttore sferico di raggio R con carica Q ha fuori E = kQ/r² e potenziale <b>V = kQ/R</b> sulla superficie. Rapporto <b>C = Q/V = R/k = 4πε₀R</b> (capacità, in farad).",
+      "spiegazioni_alternative": [
+        "Il conduttore è una \"piscina\" per le cariche: si dispongono finché non c'è più dislivello."
+      ],
+      "esempio_svolto": [
+        "Sfera R = 10 cm, Q = 10 nC",
+        "V = 9×10⁹·10⁻⁸/0,1 = <b>900 V</b>",
+        "C = 0,1/9×10⁹ ≈ 11 pF"
+      ],
+      "prova": {
+        "domanda": "Il potenziale in tutti i punti di un conduttore è…",
+        "opzioni": [
+          "uguale",
+          "maggiore al centro",
+          "nullo",
+          "variabile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Equipotenziale."
+      },
+      "perche": "Se il potenziale non fosse costante, ci sarebbe un campo tangenziale e le cariche si muoverebbero. L'equilibrio impone V costante."
+    },
+    {
+      "testo": "<b>Potere delle punte</b>: su un conduttore irregolare la densità di carica σ è maggiore dove la curvatura è maggiore (raggio piccolo). Il campo vicino alla punta, E = σ/ε₀, può superare la <b>rigidità dielettrica dell'aria (≈3×10⁶ V/m)</b> e produrre scariche (effetto corona): il <b>parafulmine</b> ne approfitta. Due sfere collegate di raggi diversi hanno lo stesso V, quindi <b>σ₁/σ₂ = R₂/R₁</b>: più carica per area sulla piccola.",
+      "spiegazioni_alternative": [
+        "Punta = piccolo raggio = campo molto forte, anche con poca carica."
+      ],
+      "esempio_svolto": [
+        "Due sfere collegate R₁ = 1 cm, R₂ = 5 cm",
+        "σ₁/σ₂ = 5: la piccola ha <b>5 volte</b> la densità di carica."
+      ],
+      "prova": {
+        "domanda": "Il campo è più intenso dove il raggio di curvatura è…",
+        "opzioni": [
+          "minore",
+          "maggiore",
+          "uguale",
+          "infinito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "σ ∝ 1/R."
+      },
+      "perche": "Con V uguale, Q = 4πε₀RV: la sfera grande ha più carica, ma σ = Q/(4πR²) ∝ 1/R. Quindi la piccola ha σ maggiore."
+    },
+    {
+      "testo": "<b>Induzione e schermatura</b>. Avvicinando un corpo carico a un conduttore neutro, le cariche libere si separano (<b>induzione elettrostatica</b>): lato vicino segno opposto, lato lontano uguale. Dentro una cavità vuota racchiusa da un conduttore il campo è nullo: <b>schermo elettrostatico</b> (gabbia di Faraday), che protegge apparecchi e persone da campi esterni. <b>Messa a terra</b>: collegare a Terra (grande serbatoio di carica) porta il potenziale a 0.",
+      "spiegazioni_alternative": [
+        "Cellulare in un ascensore metallico: segnale debole, il metallo scherma i campi."
+      ],
+      "esempio_svolto": [
+        "Lato vicino al corpo positivo: carica negativa indotta. Lato lontano: positiva. Totale: ancora neutro."
+      ],
+      "prova": {
+        "domanda": "Dentro una gabbia di Faraday il campo esterno statico è…",
+        "opzioni": [
+          "annullato",
+          "raddoppiato",
+          "invertito",
+          "invariato"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cariche indotte."
+      },
+      "perche": "Le cariche indotte creano un campo che cancella esattamente quello esterno all'interno del conduttore. Il campo dentro resta nullo anche se fuori c'è un campo enorme."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Sfera R = 20 cm, V = 1800 V: Q (nC)",
+      "risposta_numerica": 40,
+      "tolleranza": 0.5,
+      "suggerimento": "Q = VR/k.",
+      "spiegazione": "40 nC."
+    },
+    {
+      "domanda": "C di sfera con R = 9 cm (pF)",
+      "risposta_numerica": 10,
+      "tolleranza": 0.2,
+      "suggerimento": "R/k = 0,09/9e9.",
+      "spiegazione": "10 pF."
+    },
+    {
+      "domanda": "Raggio dimezzato a V uguale: σ…",
+      "opzioni": [
+        "raddoppia",
+        "si dimezza",
+        "resta",
+        "quadruplica"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "raddoppia",
+      "spiegazione": "σ ∝ 1/R."
+    },
+    {
+      "domanda": "Rigidità dell'aria 3×10⁶ V/m, ddp massima su 1 cm (kV)",
+      "risposta_numerica": 30,
+      "tolleranza": 0.5,
+      "suggerimento": "E·d.",
+      "spiegazione": "30 kV."
+    },
+    {
+      "domanda": "Carica netta interna a un conduttore carico in equilibrio:",
+      "opzioni": [
+        "zero",
+        "Q",
+        "Q/2",
+        "variabile"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "zero",
+      "spiegazione": "Sta in superficie."
+    }
+  ]
+}

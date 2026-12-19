@@ -1,0 +1,146 @@
+{
+  "id": "dg3",
+  "titolo": "Disequazioni fratte e sistemi",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Quando sopra e sotto compaiono funzioni goniometriche devi confrontare i segni, come con le disequazioni fratte che conosci. Il metodo è lo stesso: studi numeratore e denominatore, poi metti tutto su un solo schema.",
+    "goals": [
+      "Risolvere disequazioni fratte con seno e coseno",
+      "Risolvere sistemi di disequazioni goniometriche",
+      "Controllare la soluzione con un valore di prova"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In una disequazione <b>fratta</b> studi il segno del numeratore e del denominatore sulla circonferenza. Il rapporto è positivo se hanno <b>segno uguale</b>, negativo se hanno segno diverso. Il denominatore non può mai essere zero.",
+      "spiegazioni_alternative": [
+        "Segno di un quoziente: positivo se sopra e sotto hanno lo stesso segno, negativo se hanno segni diversi. Studia numeratore e denominatore separatamente sulla circonferenza, poi combina i segni. I punti in cui il denominatore è zero restano sempre esclusi."
+      ],
+      "esempio_svolto": [
+        "(2 sin x − 1) / cos x &gt; 0 in [0; 2π]",
+        "N &gt; 0: sin x &gt; 1/2, cioè π/6 &lt; x &lt; 5π/6.",
+        "D &gt; 0: cos x &gt; 0, cioè 0 ≤ x &lt; π/2 oppure 3π/2 &lt; x ≤ 2π.",
+        "Segno + · +: <b>π/6 &lt; x &lt; π/2</b>.",
+        "Segno − · −: N &lt; 0 e D &lt; 0, cioè <b>5π/6 &lt; x &lt; 3π/2</b>.",
+        "Controllo con x = π: (0 − 1) / (−1) = 1 &gt; 0. È dentro la seconda soluzione."
+      ],
+      "prova": {
+        "domanda": "Il denominatore cos x non può essere zero. Per quali x in [0; 2π]?",
+        "opzioni": [
+          "π/2 e 3π/2",
+          "0 e π",
+          "π e 2π",
+          "π/4 e 3π/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "cos x = 0 sull'asse verticale della circonferenza."
+      },
+      "perche": "Un quoziente ha il segno del prodotto. Non esiste \"numeratore uguale a denominatore\" per i segni: conta solo se sono concordi o discordi."
+    },
+    {
+      "testo": "La disequazione <b>sin x / cos x &gt; 0</b> è tan x &gt; 0: il rapporto è positivo nei quadranti dove seno e coseno hanno lo stesso segno, cioè <b>primo e terzo quadrante</b>. Non dividere mai entrambi i membri per un'espressione goniometrica senza conoscerne il segno.",
+      "spiegazioni_alternative": [
+        "sin x/cos x > 0 è la stessa cosa di tan x > 0. Funziona perché il quoziente è positivo quando seno e coseno hanno lo stesso segno: primo quadrante (+,+) e terzo (−,−). Non moltiplicare mai per cos x se non ne conosci il segno."
+      ],
+      "prova": {
+        "domanda": "Vuoi risolvere sin x · cos x &gt; 0. In quali quadranti vale?",
+        "opzioni": [
+          "Primo e terzo",
+          "Secondo e quarto",
+          "Primo e secondo",
+          "Terzo e quarto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il prodotto è positivo se sin e cos hanno lo stesso segno: primo (+ +) e terzo (− −)."
+      },
+      "perche": "Dividere per un numero negativo cambia il verso. Con sin x o cos x non sai in anticipo se sono positivi: studia il segno con lo schema invece di dividere."
+    },
+    {
+      "testo": "Nei <b>sistemi</b> risolvi ogni disequazione sulla circonferenza e prendi la <b>parte comune</b> degli archi, tracciati sulla stessa circonferenza.",
+      "spiegazioni_alternative": [
+        "In un sistema ogni disequazione dà una o più zone della circonferenza: devi tenere solo i punti che stanno in tutte insieme. Disegna le zone con colori diversi sulla stessa circonferenza e cerca la sovrapposizione."
+      ],
+      "esempio_svolto": [
+        "sin x &gt; 0 e cos x &gt; 0 in [0; 2π]",
+        "sin x &gt; 0: arco superiore (0; π).",
+        "cos x &gt; 0: arco destro, 0 ≤ x &lt; π/2 oppure 3π/2 &lt; x ≤ 2π.",
+        "Parte comune: <b>0 &lt; x &lt; π/2</b>, il primo quadrante."
+      ],
+      "prova": {
+        "domanda": "sin x &gt; 0 e cos x &lt; 0: in quale quadrante?",
+        "opzioni": [
+          "Secondo",
+          "Primo",
+          "Terzo",
+          "Quarto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Altezza positiva e ascissa negativa: in alto a sinistra."
+      },
+      "perche": "Un sistema chiede che tutte le condizioni valgano insieme: l'insieme delle soluzioni è l'intersezione degli archi."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "tan x &gt; 0: in quali quadranti?",
+      "opzioni": [
+        "Primo e terzo",
+        "Primo e secondo",
+        "Secondo e quarto",
+        "Solo il primo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Primo e terzo",
+      "spiegazione": "Seno e coseno concordi."
+    },
+    {
+      "domanda": "sin x &gt; 0 e cos x &gt; 0 in [0; 2π]: la soluzione è…",
+      "opzioni": [
+        "0 < x < π/2",
+        "π/2 < x < π",
+        "0 < x < π",
+        "π < x < 3π/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "0 < x < π/2",
+      "spiegazione": "Parte comune: primo quadrante."
+    },
+    {
+      "domanda": "Dividi sin x &gt; 0 per sin x. È lecito?",
+      "opzioni": [
+        "No, il segno di sin x non è noto",
+        "Sì, sempre",
+        "Sì, se x è positivo",
+        "Sì, ma si cambia il verso"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, il segno di sin x non è noto",
+      "spiegazione": "Può essere negativo, e il verso dipenderebbe dal segno."
+    },
+    {
+      "domanda": "(sin x) / (1 + cos x): per quale x in [0; 2π] non esiste?",
+      "opzioni": [
+        "x = π",
+        "x = 0",
+        "x = π/2",
+        "x = 2π"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = π",
+      "spiegazione": "1 + cos π = 0."
+    },
+    {
+      "domanda": "Perché si usa un valore di prova per controllare?",
+      "opzioni": [
+        "Per scoprire errori nella soluzione",
+        "Per evitare di fare i calcoli completi",
+        "Perché la soluzione è sempre unica",
+        "Per poter dividere per il seno"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Per scoprire errori nella soluzione",
+      "spiegazione": "Se la disuguaglianza non vale in un punto dichiarato soluzione, qualcosa è sbagliato."
+    }
+  ]
+}

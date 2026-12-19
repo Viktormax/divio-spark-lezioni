@@ -1,0 +1,178 @@
+{
+  "id": "y4bm2",
+  "titolo": "Proteine, enzimi e acidi nucleici",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un uovo cotto non torna crudo. Un uovo intero contiene le stesse molecole prima e dopo, eppure l'albume cambia per sempre: dipende dalla forma delle proteine. Le stesse forme decidono che cosa fa un enzima e che cosa scrive il DNA.",
+    "goals": [
+      "Descrivere la struttura di una proteina dall'amminoacido alla forma tridimensionale",
+      "Spiegare come lavora un enzima e leggere i dati sull'effetto di temperatura e pH",
+      "Distinguere DNA e RNA e applicare la regola di Chargaff",
+      "Descrivere il ruolo dell'ATP"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Le <b>proteine</b> sono polimeri di <b>amminoacidi</b>. Ogni amminoacido ha un carbonio centrale legato a un gruppo <b>amminico</b> (–NH₂), a un gruppo <b>carbossilico</b> (–COOH), a un idrogeno e a una <b>catena laterale R</b>. Le catene laterali sono 20 diverse: è la R a dare a ogni amminoacido le sue proprietà. Il legame fra due amminoacidi si chiama <b>legame peptidico</b> (condensazione: si libera acqua). Una proteina ha quattro livelli di struttura. <b>Primaria</b>: la sequenza degli amminoacidi. <b>Secondaria</b>: avvolgimenti locali stabilizzati da legami a idrogeno, come l'<b>α-elica</b> e il <b>foglietto β</b>. <b>Terziaria</b>: il ripiegamento complessivo in 3D, dovuto alle interazioni fra le catene laterali. <b>Quaternaria</b>: l'unione di più catene (l'emoglobina ne ha quattro). La forma determina la funzione. Se calore, acidi o altri fattori distruggono i livelli secondario e terziario, la proteina si <b>denatura</b>: perde forma e funzione, mentre i legami peptidici restano. Per questo l'albume dell'uovo cotto diventa bianco e solido. Funzioni: <b>strutturali</b> (collagene, cheratina), <b>enzimi</b>, <b>trasporto</b> (emoglobina), <b>difesa</b> (anticorpi), <b>ormoni</b> (insulina), <b>movimento</b> (actina, miosina). Per l'adulto, 9 dei 20 amminoacidi sono <b>essenziali</b>: vanno assunti con il cibo.",
+      "spiegazioni_alternative": [
+        "Sequenza (primaria) → avvolgimenti (secondaria) → forma 3D (terziaria) → più catene (quaternaria).",
+        "Denaturazione: cambia la forma, non la sequenza."
+      ],
+      "esempio_svolto": [
+        "Conta le sequenze",
+        "Quanti tripeptidi diversi si possono formare con 20 amminoacidi? 20 · 20 · 20 = 8000. Per un peptide di 10 unità: 20¹⁰, circa 10¹³."
+      ],
+      "prova": {
+        "domanda": "Quando una proteina si denatura perde",
+        "opzioni": [
+          "la forma 3D e la funzione",
+          "i suoi legami peptidici",
+          "la sequenza di amminoacidi",
+          "tutto l'azoto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si rompono i legami deboli che mantengono la struttura; la sequenza e i legami peptidici restano."
+      },
+      "perche": "Con 20 amminoacidi possibili in ogni posizione, il numero di sequenze cresce in modo esplosivo: una catena di sole 4 unità ha già 20⁴ = 160 000 possibilità. Questa varietà permette funzioni diversissime.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli <b>enzimi</b> sono <b>catalizzatori biologici</b>, quasi tutti proteine. Accelerano una reazione <b>abbassando l'energia di attivazione</b>, cioè l'«ostacolo» che i reagenti devono superare. Non vengono consumati e non cambiano il punto di equilibrio: rendono la reazione più rapida, non più «possibile». Il <b>substrato</b> si lega al <b>sito attivo</b>, una tasca con forma e cariche adatte: <b>specificità</b> (modello chiave-serratura, raffinato dall'<i>adattamento indotto</i>). Il complesso enzima-substrato libera il <b>prodotto</b> e l'enzima torna disponibile. Fattori che modificano l'attività: <b>temperatura</b> (aumenta fino a un ottimo, poi crolla per denaturazione), <b>pH</b> (la pepsina lavora a pH circa 2 nello stomaco, la tripsina a pH circa 8 nell'intestino), <b>concentrazione del substrato</b> (la velocità cresce fino alla saturazione degli enzimi) e gli <b>inibitori</b>. Molti enzimi richiedono <b>coenzimi</b>, spesso derivati dalle vitamine. Esempio: l'<b>amilasi</b> della saliva scinde l'amido in zuccheri più piccoli, per questo un pezzo di pane masticato a lungo diventa dolce; la <b>lattasi</b> scinde il lattosio.",
+      "spiegazioni_alternative": [
+        "Enzima = catalizzatore proteico: abbassa l'energia di attivazione, non si consuma.",
+        "Curva della temperatura: sale fino all'ottimo, poi scende bruscamente."
+      ],
+      "esempio_svolto": [
+        "Leggi i dati",
+        "Attività relativa di un enzima a 10, 20, 30, 40, 50, 60 °C: 20, 45, 80, 100, 35, 0. L'ottimo è a 40 °C (100). A 50 °C l'attività è già 35: l'enzima comincia a denaturarsi. A 60 °C è 0: struttura distrutta. Il calo dopo l'ottimo è più rapido della salita: la denaturazione è brusca."
+      ],
+      "prova": {
+        "domanda": "Un enzima",
+        "opzioni": [
+          "aumenta la quantità di prodotti all'equilibrio",
+          "si trasforma in prodotto durante la reazione",
+          "abbassa l'energia di attivazione di una reazione",
+          "fornisce energia ai reagenti"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Accelera la reazione senza spostare l'equilibrio e senza consumarsi."
+      },
+      "perche": "Un enzima è molto specifico: la lattasi taglia il lattosio e non il saccarosio. Se la forma del sito attivo cambia (denaturazione) l'enzima non funziona più."
+    },
+    {
+      "testo": "Gli <b>acidi nucleici</b> sono polimeri di <b>nucleotidi</b>. Ogni nucleotide ha tre parti: uno <b>zucchero a cinque atomi di carbonio</b> (desossiribosio nel DNA, ribosio nell'RNA), un <b>gruppo fosfato</b> e una <b>base azotata</b>: <b>adenina (A)</b> e <b>guanina (G)</b> (purine, a doppio anello), <b>citosina (C)</b>, <b>timina (T)</b> e <b>uracile (U)</b> (pirimidine, a un anello). Il <b>DNA</b> è formato da due filamenti avvolti a <b>doppia elica</b> (modello proposto da Watson e Crick nel 1953, sulla base anche delle immagini di diffrazione ai raggi X di Rosalind Franklin), con le basi all'interno appaiate: <b>A–T</b> con 2 legami a idrogeno, <b>G–C</b> con 3. Ne segue la <b>regola di Chargaff</b>: nel DNA a doppio filamento A = T e G = C, quindi A + G = 50% dei nucleotidi. L'<b>RNA</b> ha ribosio, uracile al posto della timina e di solito un solo filamento; ne esistono diversi tipi (mRNA, tRNA, rRNA). Il DNA conserva l'informazione genetica, l'RNA la usa per costruire le proteine (argomento di terza). Anche l'<b>ATP</b> è un nucleotide: adenina, ribosio e <b>tre fosfati</b>. È la «moneta energetica» della cellula: staccando un fosfato si libera energia utilizzabile.",
+      "spiegazioni_alternative": [
+        "A–T (2 legami H), G–C (3 legami H). A = T, G = C.",
+        "DNA: desossiribosio, T, doppia elica. RNA: ribosio, U, filamento singolo."
+      ],
+      "esempio_svolto": [
+        "Dalla % di A alle altre",
+        "In un DNA l'adenina è il 22% dei nucleotidi. T = 22%. Restano 100 − 44 = 56% per G + C, quindi G = C = 28%."
+      ],
+      "prova": {
+        "domanda": "L'RNA si distingue dal DNA perché ha",
+        "opzioni": [
+          "desossiribosio e timina, a doppio filamento",
+          "ribosio e uracile, di solito a filamento singolo",
+          "solo purine come basi",
+          "tre fosfati per nucleotide"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono le tre differenze principali. Le altre alternative descrivono il DNA o l'ATP."
+      },
+      "perche": "Dalla regola di Chargaff si ricava tutto da un solo dato: se conosci la percentuale di una base, conosci le altre tre. E questa regola ha suggerito l'appaiamento nella doppia elica.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quante sequenze diverse sono possibili per un peptide di 4 amminoacidi scelti fra 20?",
+      "risposta_numerica": 160000,
+      "tolleranza": 0,
+      "suggerimento": "20 possibilità per ciascuna delle 4 posizioni.",
+      "spiegazione": "20⁴ = 160 000."
+    },
+    {
+      "domanda": "In un tratto di DNA a doppio filamento di 2000 nucleotidi l'adenina è il 22%. Quanti nucleotidi di citosina contiene?",
+      "risposta_numerica": 560,
+      "tolleranza": 2,
+      "suggerimento": "T = A. Poi G + C è ciò che resta, diviso in due parti uguali.",
+      "spiegazione": "A + T = 44%; G + C = 56%; C = 28% di 2000 = 560."
+    },
+    {
+      "domanda": "Un tratto di DNA ha 10 coppie di basi: 4 coppie A–T e 6 coppie G–C. Quanti legami a idrogeno tengono uniti i due filamenti?",
+      "risposta_numerica": 26,
+      "tolleranza": 0,
+      "suggerimento": "A–T ha 2 legami, G–C ne ha 3.",
+      "spiegazione": "4·2 + 6·3 = 8 + 18 = 26."
+    },
+    {
+      "domanda": "In un DNA a doppio filamento la timina è il 30%. Qual è la percentuale di guanina?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.5,
+      "suggerimento": "A = T e A + T + G + C = 100%.",
+      "spiegazione": "A = T = 30%, quindi G + C = 40% e G = 20%."
+    },
+    {
+      "domanda": "Le prove sperimentali mostrano che un enzima lavora al massimo a 40 °C, perde molta attività a 50 °C e nessuna a 60 °C. La spiegazione più corretta dell'azzeramento è che",
+      "opzioni": [
+        "l'enzima si è consumato",
+        "il substrato è finito",
+        "la temperatura ha fuso il DNA",
+        "la proteina si denatura"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "la proteina si denatura",
+      "spiegazione": "Il sito attivo perde la forma e l'enzima non riconosce più il substrato; la denaturazione è brusca."
+    },
+    {
+      "domanda": "Cuocendo un uovo l'albume solidifica perché",
+      "opzioni": [
+        "si formano nuovi legami peptidici",
+        "gli amminoacidi si trasformano in lipidi",
+        "le proteine si denaturano e si aggregano",
+        "l'acqua si lega alla cellulosa"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "le proteine si denaturano e si aggregano",
+      "spiegazione": "Il calore distrugge la struttura 3D, non i legami peptidici; le molecole denaturate si aggregano."
+    },
+    {
+      "domanda": "Gli enzimi aumentano la velocità di una reazione perché",
+      "opzioni": [
+        "abbassano l'energia di attivazione",
+        "alzano la temperatura del sistema",
+        "aumentano la massa dei reagenti",
+        "spostano l'equilibrio verso i prodotti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "abbassano l'energia di attivazione",
+      "spiegazione": "Offrono un percorso con una barriera più bassa, senza cambiare l'equilibrio."
+    },
+    {
+      "domanda": "In una proteina il legame fra due amminoacidi si forma per",
+      "opzioni": [
+        "idrolisi, con acquisto di una molecola d'acqua",
+        "ossidazione, con perdita di ossigeno",
+        "fusione dei due gruppi R",
+        "condensazione, con perdita di una molecola d'acqua"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "condensazione, con perdita di una molecola d'acqua",
+      "spiegazione": "È il legame peptidico fra il gruppo carbossilico di uno e il gruppo amminico dell'altro."
+    },
+    {
+      "domanda": "Quale molecola è un nucleotide con tre gruppi fosfato e funziona come «moneta energetica»?",
+      "opzioni": [
+        "Il glicogeno",
+        "L'ATP",
+        "La cheratina",
+        "Il colesterolo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "L'ATP",
+      "spiegazione": "Adenina, ribosio e tre fosfati: staccando un fosfato si libera energia."
+    }
+  ]
+}

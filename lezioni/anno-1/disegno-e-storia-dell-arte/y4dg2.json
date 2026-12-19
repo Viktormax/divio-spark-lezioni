@@ -1,0 +1,177 @@
+{
+  "id": "y4dg2",
+  "titolo": "Sezioni di solidi e vera forma",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Per vedere l'interno di un pomodoro lo si taglia. Nel disegno tecnico si fa lo stesso: un piano immaginario «taglia» il solido e si disegna ciò che compare sul taglio. La forma di quella superficie dipende dall'inclinazione del piano.",
+    "goals": [
+      "Leggere e disegnare una sezione secondo le convenzioni (traccia, frecce, tratteggio)",
+      "Determinare la forma e l'area della sezione di cubo e piramide",
+      "Descrivere le sezioni di cilindro e cono e riconoscere le coniche",
+      "Calcolare l'area di una sezione obliqua"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>sezione</b> si ottiene tagliando il solido con un <b>piano secante</b> e togliendo con il pensiero la parte davanti al piano. Si disegna ciò che si vede sulla superficie del taglio, e le parti che stanno oltre il piano. Convenzioni UNI: la posizione del piano è indicata nel disegno da una <b>linea di traccia</b> (tratto e punto, più spessa alle estremità) con due <b>frecce</b> che indicano il verso in cui si guarda e due lettere uguali (A–A); la sezione ha lo stesso titolo «Sezione A–A». Le superfici tagliate si riempiono con il <b>tratteggio</b>: linee <b>sottili</b>, inclinate di <b>45°</b>, equidistanti; stesso pezzo = stesso tratteggio. Le linee nascoste, nella sezione, di norma non si disegnano: è uno dei motivi per cui si sezionano i pezzi cavi. In architettura la <b>pianta</b> è una sezione orizzontale a circa un metro-un metro e venti dal pavimento: per questo si vedono le porte e le finestre tagliate. Una distinzione importante: la sezione piana ha una <b>vera forma</b> (quella che si vedrebbe guardando il piano frontalmente), che nelle proiezioni ortogonali appare deformata se il piano di taglio è inclinato. La si ottiene <b>ribaltando</b> il piano di taglio sul piano di proiezione.",
+      "spiegazioni_alternative": [
+        "Piano di taglio: traccia + frecce + lettere. Tagliato = tratteggio a 45°.",
+        "Pianta = sezione orizzontale a circa 1-1,2 m dal pavimento."
+      ],
+      "esempio_svolto": [
+        "Leggere una sezione",
+        "Sezione A–A di un tubo: due strisce tratteggiate rettangolari (la parete tagliata) separate da un vuoto (il foro). Il tratteggio mostra la materia; il vuoto no."
+      ],
+      "prova": {
+        "domanda": "Nel disegno tecnico le superfici tagliate si riconoscono dal",
+        "opzioni": [
+          "bordo più spesso del contorno",
+          "colore più scuro obbligatorio",
+          "tratteggio sottile inclinato di 45°",
+          "tratto e punto dentro la superficie"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È una convenzione UNI: linee sottili, equidistanti, a 45°."
+      },
+      "perche": "Il tratteggio non è decorazione: dice al lettore dove c'è materiale tagliato. Un tubo sezionato mostra due strisce tratteggiate (la parete) e un vuoto fra esse."
+    },
+    {
+      "testo": "<b>Sezioni di poliedri.</b> Il <b>cubo</b> di spigolo a ha sezioni molto varie. Piano <b>parallelo a una faccia</b>: quadrato di lato a. Piano per due <b>spigoli opposti</b> (piano diagonale): <b>rettangolo a × a√2</b>, con area a²√2. Piano per i tre vertici adiacenti a uno stesso vertice: <b>triangolo equilatero</b> di lato a√2. Piano per il centro e perpendicolare a una diagonale del cubo: <b>esagono regolare</b> di lato a√2/2 e area (3√3/2)·(a√2/2)². Con a = 10 cm l'esagono ha lato 7,07 cm e area circa 129,9 cm². Una <b>piramide</b> tagliata con un piano <b>parallelo alla base</b> dà un poligono <b>simile</b> alla base: se la sezione è a distanza k·h dall'apice (con h altezza e 0 &lt; k &lt; 1) i lati si moltiplicano per k e l'area per <b>k²</b>. Piramide con base di 100 cm² tagliata a metà altezza (k = 1/2): area 25 cm². Il rapporto non è 1/2 ma 1/4, perché le aree crescono col quadrato. Il piano parallelo alla base lascia sopra una piramide più piccola e sotto un <b>tronco di piramide</b>.",
+      "spiegazioni_alternative": [
+        "Parallela alla base: figura simile, area × k².",
+        "Cubo: quadrato, rettangolo a×a√2, triangolo, esagono regolare."
+      ],
+      "esempio_svolto": [
+        "Area di una sezione",
+        "Cubo di spigolo 6 cm, piano diagonale: rettangolo 6 × 6√2 = 6 × 8,485 = 50,91 cm²."
+      ],
+      "prova": {
+        "domanda": "Un piano parallelo alla base taglia una piramide a metà dell'altezza. Rispetto alla base l'area della sezione è",
+        "opzioni": [
+          "un quarto",
+          "la metà",
+          "un terzo",
+          "uguale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Rapporto di similitudine 1/2; le aree stanno nel rapporto (1/2)² = 1/4."
+      },
+      "perche": "Le sezioni di un solido sono un buon allenamento: ogni sezione si riconduce a figure che conosci (quadrato, rettangolo, triangolo, esagono) e alle loro formule."
+    },
+    {
+      "testo": "<b>Solidi di rotazione.</b> <b>Cilindro</b> di raggio r. Piano <b>parallelo alla base</b>: cerchio di raggio r. Piano che <b>contiene l'asse</b>: rettangolo. Piano <b>obliquo</b>, inclinato di un angolo α rispetto alla base: <b>ellisse</b> con semiasse minore r e semiasse maggiore <b>r / cos α</b> (per α = 0 è un cerchio); area π · r · (r / cos α). Con r = 3 cm e α = 60°: semiasse maggiore 6 cm, area π · 3 · 6 ≈ 56,55 cm², il doppio del cerchio di base. <b>Cono</b> con semiapertura θ (angolo fra asse e generatrice). Se il piano forma con l'asse un angolo φ: <b>φ = 90°</b> cerchio; <b>θ &lt; φ &lt; 90°</b> ellisse; <b>φ = θ</b> (piano parallelo a una generatrice) <b>parabola</b>; <b>φ &lt; θ</b> <b>iperbole</b> (taglia entrambe le falde). Se il piano contiene l'asse la sezione è un triangolo. Cerchio, ellisse, parabola e iperbole sono le <b>coniche</b>, che incontrerai in matematica. Per disegnare la vera forma di una sezione obliqua si ribalta il piano: l'asse maggiore è la lunghezza della traccia del piano nel prospetto, l'asse minore è il diametro (nel cilindro).",
+      "spiegazioni_alternative": [
+        "Cilindro obliquo: ellisse, a = r/cos α, b = r.",
+        "Cono: φ > θ ellisse, φ = θ parabola, φ < θ iperbole."
+      ],
+      "esempio_svolto": [
+        "Cono con θ = 30°",
+        "Piano a 50° dall'asse: 50 > 30, ellisse. A 30°: parabola. A 15°: iperbole."
+      ],
+      "prova": {
+        "domanda": "Un piano parallelo a una generatrice del cono dà come sezione",
+        "opzioni": [
+          "una parabola",
+          "un'ellisse",
+          "un'iperbole",
+          "un cerchio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È il caso φ = θ: la curva si apre senza chiudersi."
+      },
+      "perche": "Le coniche nascono tutte dallo stesso solido, il cono, cambiando solo l'inclinazione del piano. Il simulatore mostra che i passaggi fra le forme avvengono ad angoli precisi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un cilindro di raggio 3 cm è tagliato da un piano inclinato di 60° rispetto alla base. Quanto vale l'area dell'ellisse di sezione, in cm²?",
+      "risposta_numerica": 56.55,
+      "tolleranza": 0.05,
+      "suggerimento": "Semiasse maggiore = r / cos 60°; area = π · a · b.",
+      "spiegazione": "a = 3 / 0,5 = 6 cm, b = 3 cm; area = π · 6 · 3 ≈ 56,55 cm²."
+    },
+    {
+      "domanda": "Un cubo di spigolo 6 cm è tagliato da un piano che passa per due spigoli opposti. Quanto vale l'area della sezione, in cm²?",
+      "risposta_numerica": 50.91,
+      "tolleranza": 0.05,
+      "suggerimento": "La sezione è un rettangolo a × a√2.",
+      "spiegazione": "6 · 6√2 = 36√2 ≈ 50,91 cm²."
+    },
+    {
+      "domanda": "Un cubo di spigolo 10 cm è tagliato da un piano che passa per il centro, perpendicolare a una diagonale, e la sezione è un esagono regolare di lato a√2/2. Quanto vale l'area, in cm²?",
+      "risposta_numerica": 129.9,
+      "tolleranza": 0.1,
+      "suggerimento": "Il lato è 10√2/2; area esagono = (3√3/2) · lato².",
+      "spiegazione": "Lato² = 50; area = (3√3/2) · 50 ≈ 129,90 cm²."
+    },
+    {
+      "domanda": "Una piramide con base di 100 cm² e altezza 20 cm è tagliata da un piano parallelo alla base, a 5 cm dall'apice. Quanto vale l'area della sezione, in cm²?",
+      "risposta_numerica": 6.25,
+      "tolleranza": 0.05,
+      "suggerimento": "Rapporto di similitudine k = 5/20; l'area si moltiplica per k².",
+      "spiegazione": "k = 1/4; area = 100 · (1/16) = 6,25 cm²."
+    },
+    {
+      "domanda": "Un piano forma con l'asse di un cono (semiapertura 30°) un angolo di 20°. La sezione è",
+      "opzioni": [
+        "un'ellisse",
+        "una parabola",
+        "un'iperbole",
+        "un cerchio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "un'iperbole",
+      "spiegazione": "20° è minore di 30°: il piano è più «verticale» della generatrice e taglia entrambe le falde."
+    },
+    {
+      "domanda": "Un cilindro è sezionato da un piano che contiene l'asse. La sezione è",
+      "opzioni": [
+        "un cerchio",
+        "un rettangolo",
+        "un'ellisse",
+        "un triangolo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "un rettangolo",
+      "spiegazione": "Il piano passa per due generatrici opposte: rettangolo di lati 2r e altezza."
+    },
+    {
+      "domanda": "Nel disegno tecnico, sulla traccia del piano di sezione le due lettere A–A e le frecce indicano",
+      "opzioni": [
+        "la lunghezza del piano di taglio",
+        "la scala di riduzione del disegno",
+        "il materiale e la sua densità",
+        "il verso di vista e il nome del disegno"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il verso di vista e il nome del disegno",
+      "spiegazione": "Le frecce dicono da quale parte si osserva; le lettere collegano la traccia alla sezione disegnata."
+    },
+    {
+      "domanda": "Perché la vera forma di una sezione obliqua si ottiene ribaltando il piano di taglio?",
+      "opzioni": [
+        "Perché il piano è sempre parallelo alla base",
+        "Perché il tratteggio è sottile",
+        "Un piano inclinato appare deformato",
+        "Perché le linee nascoste si cancellano"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Un piano inclinato appare deformato",
+      "spiegazione": "Solo un piano parallelo al piano di proiezione si vede in vera forma; l'inclinato va ribaltato."
+    },
+    {
+      "domanda": "In una sezione le superfici tagliate sono tratteggiate perché il tratteggio indica",
+      "opzioni": [
+        "dove il piano taglia il materiale",
+        "la parte più alta del solido",
+        "le parti nascoste",
+        "la direzione della luce"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dove il piano taglia il materiale",
+      "spiegazione": "Il tratteggio distingue la materia tagliata dai vuoti e dalle parti che stanno oltre il piano."
+    }
+  ]
+}

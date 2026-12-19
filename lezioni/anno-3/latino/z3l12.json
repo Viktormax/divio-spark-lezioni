@@ -1,0 +1,359 @@
+{
+  "id": "z3l12",
+  "titolo": "Le relative con il congiuntivo e il nesso relativo",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Qui può significare «che», «perché egli», «tale che»: dipende dal modo.",
+    "goals": [
+      "Distinguere relativa propria (indicativo) e impropria (congiuntivo)",
+      "Riconoscere finale, consecutiva, causale",
+      "Riconoscere il nesso relativo",
+      "Tradurre"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>relativa propria</b> ha l'<b>indicativo</b> e descrive un nome: <i>Vir qui venit</i>, «L'uomo che viene». La <b>relativa impropria</b> ha il <b>congiuntivo</b> e dà alla relativa un valore in più: scopo, conseguenza, causa, concessione. Il pronome <i>qui, quae, quod</i> si traduce sempre con «che», ma il significato cambia. <i>Legatos misit qui pacem peterent</i> non vuol dire «mandò ambasciatori che chiedevano la pace»: vuol dire «mandò ambasciatori a chiedere la pace». Il modo ti dice quale lettura scegliere.",
+      "spiegazioni_alternative": [
+        "Relativa propria: indicativo.",
+        "Relativa impropria: congiuntivo, con valore di scopo, effetto, causa."
+      ],
+      "esempio_svolto": [
+        "Propria o impropria?",
+        "Vir qui venit: indicativo, descrive.",
+        "Missus qui rogaret: congiuntivo, scopo.",
+        "Il modo cambia il valore."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene una relativa impropria?",
+        "opzioni": [
+          "Legatos misit qui pacem peterent.",
+          "Vir qui venit amicus est.",
+          "Liber quem lego bonus est.",
+          "Puer qui currit meus est."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Solo la prima ha il congiuntivo dopo il relativo; le altre sono relative proprie con l'indicativo."
+      },
+      "perche": "Il modo del verbo è il segnale: indicativo = relativa semplice; congiuntivo = valore aggiunto (scopo, effetto, causa).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I valori della relativa impropria.</b> <b>Finale</b>: <i>qui = ut is</i>: <i>Legatos misit qui pacem peterent</i> («a chiedere»). <b>Consecutiva</b>: <i>Nemo est qui hoc nesciat</i> («non c'è nessuno che non lo sappia»). <b>Causale</b>: <i>qui = cum is</i>, spesso con <i>ut qui</i> e <i>quippe qui</i>: <i>Stultus es qui hoc credas</i> («sei sciocco a credere questo»). Più rara è la <b>concessiva</b>. Per decidere, sostituisci il relativo con <i>ut is</i> (scopo o effetto) o con <i>cum is</i> (causa).",
+      "spiegazioni_alternative": [
+        "Finale: qui = ut is. Consecutiva: qui = ut is (tale che). Causale: qui = cum is.",
+        "Quippe qui, ut qui + congiuntivo: causale."
+      ],
+      "esempio_svolto": [
+        "Provare la sostituzione",
+        "Misit qui peterent: ut ii peterent, scopo.",
+        "Nemo est qui nesciat: ut is nesciat, effetto.",
+        "Stultus es qui credas: cum credas, causa."
+      ],
+      "prova": {
+        "domanda": "«Stultus es qui hoc credas»: qui + congiuntivo è:",
+        "opzioni": [
+          "finale: «per credere»",
+          "propria: «che credi»",
+          "causale: «poiché credi»",
+          "consecutiva: «tale che creda»"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Qui + congiuntivo dopo un giudizio su una persona ha valore causale."
+      },
+      "perche": "La traduzione italiana sceglie la formula: «a» + infinito per lo scopo, «tale che» per l'effetto, «poiché egli» o «a» + infinito per la causa.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Nesso relativo.</b> All'inizio di una frase il pronome relativo può collegare la frase alla precedente e valere come un dimostrativo: <b>nesso relativo</b>. <i>Quae cum ita sint</i>: «Stando così le cose»; <i>Quibus rebus cognitis</i>: «Conosciuti questi fatti»; <i>Qua re</i>: «perciò». Si traduce con un dimostrativo e una congiunzione: «e questo», «ma questo», «perciò». Cicerone, dopo aver smascherato Catilina, conclude: <i>Quae cum ita sint, Catilina, perge, quo coepisti, egredere aliquando ex urbe; patent portae; proficiscere.</i> (I,10). «Stando così le cose, Catilina, continua come hai cominciato: esci finalmente dalla città; le porte sono aperte; parti.»",
+      "spiegazioni_alternative": [
+        "Nesso relativo = relativo a inizio periodo con valore di dimostrativo.",
+        "Traduzione: «e questo», «perciò», «stando così le cose»."
+      ],
+      "esempio_svolto": [
+        "Riconoscere il nesso relativo",
+        "Quae cum ita sint: relativo a inizio periodo.",
+        "Nessun antecedente nella frase.",
+        "«Stando così le cose»: lega a quanto detto."
+      ],
+      "prova": {
+        "domanda": "«Quibus rebus cognitis» si traduce:",
+        "opzioni": [
+          "Poiché i fatti non si conoscevano",
+          "Con quali cose conosciute",
+          "Conosciuti questi fatti",
+          "Le cose che non conoscevano"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Quibus rebus è un nesso relativo (= his rebus): «questi fatti»; cognitis è un participio."
+      },
+      "perche": "Per riconoscerlo: il relativo è all'inizio del periodo e non ha un antecedente nella stessa frase. Lega il periodo a quello prima."
+    },
+    {
+      "testo": "<b>Applicazione.</b> Analizza un periodo con più relative. <i>Hostes legatos miserunt qui pacem peterent quod proelium amiserant.</i> La reggente è <i>Hostes legatos miserunt</i>; <i>qui pacem peterent</i> è una relativa finale (congiuntivo imperfetto dopo un tempo storico); <i>quod proelium amiserant</i> è una causale oggettiva con l'indicativo (pqp): la ragione è un fatto. Con l'albero del periodo si vedono i due livelli: reggente e due subordinate di primo grado.",
+      "spiegazioni_alternative": [
+        "Relativa impropria: congiuntivo. Causale reale: indicativo.",
+        "Albero: reggente più due subordinate di primo grado."
+      ],
+      "esempio_svolto": [
+        "Analizzare un periodo",
+        "Reggente: hostes legatos miserunt.",
+        "Qui peterent: relativa finale, congiuntivo.",
+        "Quod amiserant: causale reale, indicativo."
+      ],
+      "prova": {
+        "domanda": "Perché «amiserant» è all'indicativo?",
+        "opzioni": [
+          "Perché è una relativa finale",
+          "La causa è un fatto reale, non pensiero altrui",
+          "Perché dipende da un verbo di timore",
+          "Perché è un cum narrativo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Quod + indicativo introduce una causa oggettiva."
+      },
+      "perche": "Nel periodo con più subordinate, parti sempre dalla reggente e poi cerca la parola che introduce ogni proposizione.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale frase contiene una relativa impropria?",
+      "opzioni": [
+        "Legatos misit qui pacem peterent.",
+        "Puer qui currit meus est.",
+        "Vir qui venit amicus est.",
+        "Liber quem lego bonus est."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Legatos misit qui pacem peterent.",
+      "spiegazione": "Il congiuntivo dopo il relativo dà un valore di scopo: relativa impropria."
+    },
+    {
+      "domanda": "«Nemo est qui hoc nesciat» significa:",
+      "opzioni": [
+        "Non c'è nessuno che non lo sappia",
+        "Non c'è nessuno perché non lo sa",
+        "Nessuno sa che non lo sa",
+        "Nessuno è qui per non saperlo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Non c'è nessuno che non lo sappia",
+      "spiegazione": "Nemo est qui + congiuntivo ha valore consecutivo."
+    },
+    {
+      "domanda": "Come si traduce «Quibus rebus cognitis»?",
+      "opzioni": [
+        "Le cose che non conoscevano",
+        "Con quali cose conosciute",
+        "Poiché i fatti non si conoscevano",
+        "Conosciuti questi fatti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Conosciuti questi fatti",
+      "spiegazione": "Quibus rebus è un nesso relativo: «questi fatti»."
+    },
+    {
+      "domanda": "«Stultus es qui hoc credas»: qui + congiuntivo è:",
+      "opzioni": [
+        "consecutiva",
+        "causale",
+        "finale",
+        "relativa propria"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "causale",
+      "spiegazione": "Qui + congiuntivo dopo un giudizio sulla persona ha valore causale: «a credere»."
+    },
+    {
+      "domanda": "Perché «peterent» è all'imperfetto?",
+      "opzioni": [
+        "Perché la relativa è sempre all'imperfetto",
+        "Perché indica un fatto anteriore",
+        "Perché è un futuro",
+        "La reggente è un tempo storico"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La reggente è un tempo storico",
+      "spiegazione": "Misit è un perfetto storico: la finale va all'imperfetto."
+    },
+    {
+      "domanda": "Che funzione ha «Quae cum ita sint» all'inizio del periodo?",
+      "opzioni": [
+        "Interrogativa diretta",
+        "Nesso relativo con la frase precedente",
+        "Finale",
+        "Relativa propria con antecedente"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Nesso relativo con la frase precedente",
+      "spiegazione": "Il relativo a inizio periodo vale come un dimostrativo e collega al discorso precedente."
+    },
+    {
+      "domanda": "Quanti qui reggono il congiuntivo? 1) Misit legatos qui pacem peterent. 2) Vir qui venit. 3) Nemo est qui hoc nesciat. 4) Servus qui fugit.",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Conta la 1 e la 3.",
+      "spiegazione": "Reggono il congiuntivo peterent e nesciat; venit e fugit sono indicativi."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l12-a",
+      "type": "completa",
+      "lez": "z3l12",
+      "liv": "base",
+      "titolo": "Relative e nesso relativo",
+      "q": "Scegli e completa le traduzioni.",
+      "righe": [
+        "<i>Vir qui venit</i>: relativa {{s:*propria|impropria|finale}}",
+        "<i>Legatos misit qui pacem peterent</i>: relativa {{s:propria|consecutiva|*finale}}",
+        "<i>Nemo est qui hoc nesciat.</i> «Non c'è nessuno che non {{r:lo sappia|lo sa|sappia questo|sappia ciò}}.»",
+        "<i>Quibus rebus cognitis...</i> «{{r:Conosciuti|Saputi|Appresi}} questi fatti...»",
+        "Il nesso relativo è un relativo a inizio periodo che vale come {{s:*dimostrativo|interrogativo|congiunzione di scopo}}."
+      ],
+      "hint": [
+        "Congiuntivo = relativa impropria.",
+        "Il nesso relativo lega a quanto detto prima."
+      ],
+      "svolto": [
+        "Indicativo: propria.",
+        "Misit qui peterent: finale.",
+        "Nemo est qui: «tale che».",
+        "Quibus rebus cognitis: «conosciuti questi fatti».",
+        "Nesso relativo: dimostrativo."
+      ]
+    },
+    {
+      "id": "esla3-z3l12-b",
+      "type": "problema",
+      "lez": "z3l12",
+      "liv": "medio",
+      "titolo": "Relativa finale",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Hostes legatos miserunt qui pacem peterent.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Qui pacem peterent» è:",
+          "o": [
+            "una relativa propria",
+            "una temporale",
+            "una relativa finale",
+            "una consecutiva con ut"
+          ],
+          "a": 2,
+          "svolto": [
+            "Qui + congiuntivo dopo un verbo di invio: scopo."
+          ],
+          "hint": [
+            "Il modo del verbo."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Peterent» è:",
+          "o": [
+            "perfetto indicativo di peto, 3ª plurale",
+            "imperfetto congiuntivo di peto, 3ª plurale",
+            "imperfetto indicativo di peto, 3ª plurale",
+            "presente congiuntivo di peto, 3ª plurale"
+          ],
+          "a": 1,
+          "svolto": [
+            "Petere + nt dà peterent."
+          ],
+          "hint": [
+            "Segno -re-."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "I nemici mandarono ambasciatori tanto da chiedere la pace",
+            "I nemici mandarono ambasciatori che chiedevano la pace",
+            "I nemici mandarono ambasciatori a chiedere la pace",
+            "I nemici mandarono ambasciatori e chiesero la pace"
+          ],
+          "a": 2,
+          "svolto": [
+            "Relativa finale = «a» + infinito."
+          ],
+          "hint": [
+            "Qui indica lo scopo."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l12-c",
+      "type": "problema",
+      "lez": "z3l12",
+      "liv": "verifica",
+      "titolo": "Una relativa causale",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Stultus es qui hoc credas.</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«Credas» è:",
+          "o": [
+            "congiuntivo imperfetto di credo, 2ª singolare",
+            "congiuntivo presente di credo, 2ª singolare",
+            "indicativo presente di credo, 2ª singolare",
+            "futuro di credo, 2ª singolare"
+          ],
+          "a": 1,
+          "svolto": [
+            "Cred-a-s: segno -a-."
+          ],
+          "hint": [
+            "Guarda la vocale prima di -s."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il valore di «qui credas» è:",
+          "o": [
+            "propria",
+            "finale",
+            "consecutivo",
+            "causale"
+          ],
+          "a": 3,
+          "svolto": [
+            "Qui + congiuntivo dopo un giudizio su una persona ha valore causale."
+          ],
+          "hint": [
+            "Perché è sciocco?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Sei sciocco tanto da credere questo",
+            "Sei sciocco che credi questo",
+            "Sei sciocco a credere questo",
+            "Sei sciocco affinché creda questo"
+          ],
+          "a": 2,
+          "svolto": [
+            "Qui causale = «a» + infinito."
+          ],
+          "hint": [
+            "Valore causale."
+          ]
+        }
+      ],
+      "min": 6
+    }
+  ]
+}

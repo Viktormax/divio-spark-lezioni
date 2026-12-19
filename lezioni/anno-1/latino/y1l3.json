@@ -1,0 +1,174 @@
+{
+  "id": "y1l3",
+  "titolo": "Piuccheperfetto e futuro anteriore",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il perfetto racconta un fatto concluso. Ma a volte il racconto ha bisogno di un fatto che era già concluso prima di un altro: «avevo già mangiato quando arrivasti». Per questo servono due tempi in più.",
+    "goals": [
+      "Formare piuccheperfetto e futuro anteriore",
+      "Riconoscere eram, ero e i loro segni",
+      "Tradurre con trapassato prossimo e futuro anteriore",
+      "Distinguere amaveram da amabam e amavero da amabo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>piuccheperfetto</b> si forma con il <b>tema del perfetto</b> più l'<b>imperfetto di sum</b>: <b>amaveram, amaveras, amaverat, amaveramus, amaveratis, amaverant</b>. Si traduce con il <b>trapassato prossimo</b>: «avevo amato». Indica un fatto concluso <b>prima</b> di un altro fatto passato. Il <b>futuro anteriore</b> si forma con il tema del perfetto più il <b>futuro di sum</b>: <b>amavero, amaveris, amaverit, amaverimus, amaveritis, amaverint</b>. Si traduce con il futuro anteriore italiano: «avrò amato». Nota che la 3ª plurale termina in <b>-erint</b> e non in -erunt come il perfetto. Il segno del tempo è quindi <b>-era-</b> (piuccheperfetto) e <b>-er-</b> (futuro anteriore): sono gli stessi segni di <i>eram</i> e <i>ero</i>.",
+      "approfondimento": "Nel futuro anteriore c'è un'irregolarità poco notata: la 3ª plurale -erint ha la i breve, mentre erunt (futuro di sum, 3ª plurale) ha la u. Il futuro anteriore di rego, <i>rexerint</i>, coincide con il congiuntivo perfetto: sarà un problema più avanti, quando il congiuntivo comparirà. Per ora ricorda che la forma verbale è sempre da leggere in contesto.",
+      "spiegazioni_alternative": [
+        "Piuccheperfetto = tema del perfetto + eram/eras/erat... (avevo amato).",
+        "Futuro anteriore = tema del perfetto + ero/eris/erit... (avrò amato)."
+      ],
+      "esempio_svolto": [
+        "Costruire il piuccheperfetto di moneo, 2ª plurale",
+        "Tema del perfetto: monu- (monui).",
+        "Segno: -era-; 2ª plurale di eram: eratis.",
+        "Forma: <b>monueratis</b>, «voi avevate ammonito»."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un piuccheperfetto?",
+        "opzioni": [
+          "audiemus, perché ha il segno -e- e -mus",
+          "audiebamus, perché ha il segno -eba- dell'imperfetto",
+          "audiveramus, perché ha il tema audiv- e -eramus",
+          "audivimus, perché ha il tema audiv- e -imus"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Audiveramus = audiv- + -eramus (imperfetto di sum). Audivimus è perfetto, audiebamus imperfetto, audiemus futuro."
+      },
+      "perche": "Questi due tempi non introducono una struttura nuova: sono <b>perfetto + sum</b>. Se sai le forme di eram e ero e il tema del perfetto, li hai già. Il latino li usa con precisione, ma solo quando ha bisogno di dire «prima di», cosa che l'italiano fa nello stesso modo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come si distinguono in pratica? Confronta le coppie. <b>amabam</b> (imperfetto: «amavo») contro <b>amaveram</b> (piuccheperfetto: «avevo amato»). Differiscono per <b>-ba-</b> e <b>-v-er-</b>. <b>amabo</b> (futuro: «amerò») contro <b>amavero</b> (futuro anteriore: «avrò amato»). Anche qui conta il tema. Un caso insidioso è <b>amaverit</b>: può essere futuro anteriore (3ª singolare) o, in altre costruzioni che incontrerai in seguito, un'altra forma. Per ora trattalo come futuro anteriore. Il <b>valore</b> dei due tempi si capisce con un esempio. «Il servo aveva scritto la lettera; il padrone la lesse»: il servo scrive <b>prima</b>. In latino: <b>Servus epistulam scripserat; dominus epistulam legit.</b> Verbi: scripserat (piuccheperfetto), legit (perfetto). Il piuccheperfetto indica l'azione precedente.",
+      "approfondimento": "Un'osservazione per la traduzione: in italiano esiste anche il trapassato remoto («ebbi scritto»), usato dopo «dopo che» o «appena». In latino, con <i>postquam</i> («dopo che»), si usa di norma il perfetto, non il piuccheperfetto. Per ora, nelle frasi semplici, il trapassato prossimo basta.",
+      "spiegazioni_alternative": [
+        "Due fatti nel passato: il più vecchio ha il piuccheperfetto, l'altro il perfetto.",
+        "amabam ≠ amaveram. amabo ≠ amavero."
+      ],
+      "esempio_svolto": [
+        "Tradurre Pueri iam ludum reliquerant",
+        "reliquerant: piuccheperfetto di relinquo (reliqui), 3ª plurale, «avevano lasciato».",
+        "pueri: nominativo plurale, soggetto; ludum: accusativo singolare, oggetto; iam: «già».",
+        "Traduzione: «I ragazzi avevano già lasciato la scuola.» ludus qui vale «scuola»."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Servus epistulam scripserat»?",
+        "opzioni": [
+          "Il servo ha scritto la lettera",
+          "Il servo scriverà la lettera",
+          "Il servo scriveva la lettera",
+          "Il servo aveva scritto la lettera"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "scripserat è piuccheperfetto di scribo: trapassato prossimo. Le altre traduzioni usano futuro, imperfetto e passato prossimo."
+      },
+      "perche": "Il piuccheperfetto serve a ordinare gli eventi nel tempo. Un racconto con soli perfetti è una successione di fatti; con il piuccheperfetto compare una gerarchia: questo accadde prima di quello.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>verbo sum</b> ha lo stesso schema, con il tema <b>fu-</b>: <b>fueram, fueras, fuerat, fueramus, fueratis, fuerant</b> («ero stato») e <b>fuero, fueris, fuerit, fuerimus, fueritis, fuerint</b> («sarò stato»). Dunque <b>eram</b> (imperfetto, «ero») e <b>fueram</b> (piuccheperfetto, «ero stato») sono diversi. Guarda gli altri verbi: <b>monueram</b>, <b>rexeram</b>, <b>audiveram</b>. Il pezzo comune è sempre <b>-era-</b>: la prima parte porta il significato (il tema del perfetto), la seconda il tempo. Se vedi <b>-eram, -eras, -erat...</b> dopo un tema del perfetto (amav-, monu-, rex-, vid-), pensa a un piuccheperfetto. Se vedi <b>-ero, -eris, -erit...</b> dopo un tema del perfetto, pensa a un futuro anteriore. Per distinguere il piuccheperfetto dall'imperfetto guarda il segno: l'imperfetto ha <b>-ba-</b> o <b>-eba-</b>, il piuccheperfetto ha <b>-era-</b> preceduto dal tema del perfetto.",
+      "approfondimento": "Un aspetto da sapere: in latino il «sistema del perfetto» (perfetto, piuccheperfetto, futuro anteriore) usa sempre lo stesso tema del perfetto. È per questo che l'enunciato è così importante: ti dà in un colpo le forme di tre tempi, in attivo. Più avanti vedrai che lo stesso vale per il congiuntivo, ma non è ancora il momento.",
+      "spiegazioni_alternative": [
+        "Sistema del perfetto: stesso tema, tre tempi: perfetto, piuccheperfetto, futuro anteriore.",
+        "Sistema del presente: presente, imperfetto, futuro semplice: stesso tema del presente."
+      ],
+      "esempio_svolto": [
+        "Dire «saranno stati» e «ero stato»",
+        "«Saranno stati»: futuro anteriore, 3ª plurale: <b>fuerint</b>.",
+        "«Ero stato»: piuccheperfetto, 1ª singolare: <b>fueram</b>.",
+        "Nota la 3ª plurale: fuerint (futuro anteriore), non fuerunt (perfetto)."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Romani in Gallia fuerant»?",
+        "opzioni": [
+          "I Romani erano stati in Gallia",
+          "I Romani furono in Gallia",
+          "I Romani sarebbero in Gallia",
+          "I Romani erano in Gallia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "fuerant è piuccheperfetto di sum: «erano stati». Furono sarebbe fuerunt, erano sarebbe erant."
+      },
+      "perche": "Una tabella a tre colonne rende visibile la regola: stesso tema (fu-), segni diversi (-i/-isti..., -era-, -er-). Quando impari un tempo nuovo, confronta sempre con quelli che già conosci: capisci prima la differenza.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si forma il piuccheperfetto attivo?",
+      "opzioni": [
+        "Tema del perfetto con le desinenze -i, -isti, -it",
+        "Tema del perfetto con l'imperfetto di sum",
+        "Tema del presente con -ba- e le desinenze personali",
+        "Tema del perfetto con il futuro di sum"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Tema del perfetto con l'imperfetto di sum",
+      "spiegazione": "Piuccheperfetto = tema del perfetto + eram, eras, erat... Con ero, eris, erit si forma il futuro anteriore."
+    },
+    {
+      "domanda": "Traduci «Monueramus».",
+      "opzioni": [
+        "Noi ammonivamo",
+        "Noi ammoniremo",
+        "Noi avevamo ammonito",
+        "Noi avremo ammonito"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Noi avevamo ammonito",
+      "spiegazione": "Monu- + -eramus = piuccheperfetto, 1ª plurale: «noi avevamo ammonito». «Ammonivamo» sarebbe monebamus, «ammoniremo» monebimus."
+    },
+    {
+      "domanda": "Traduci «Amavero».",
+      "opzioni": [
+        "Io ho amato",
+        "Io avevo amato",
+        "Io amerò",
+        "Io avrò amato"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Io avrò amato",
+      "spiegazione": "Amav- + -ero = futuro anteriore, 1ª singolare. «Amerò» è amabo, «ho amato» è amavi."
+    },
+    {
+      "domanda": "Quale forma NON è un piuccheperfetto?",
+      "opzioni": [
+        "amabat, segno -ba- e -t",
+        "audiverant, tema audiv- e -erant",
+        "fuerat, tema fu- e -erat",
+        "rexerat, tema rex- e -erat"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "amabat, segno -ba- e -t",
+      "spiegazione": "Amabat è imperfetto (segno -ba-). Le altre hanno tema del perfetto + -era-."
+    },
+    {
+      "domanda": "Quante delle forme seguenti sono piuccheperfetti: amaveram, amabam, monueras, rexerit, audiveramus, fueram, erit?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Cerca tema del perfetto + -eram/-eras/-erat/-eramus/-eratis/-erant.",
+      "spiegazione": "Piuccheperfetti: amaveram, monueras, audiveramus, fueram (4). amabam è imperfetto, rexerit futuro anteriore, erit futuro."
+    },
+    {
+      "domanda": "Delle sei persone del futuro anteriore (-ero, -eris, -erit, -erimus, -eritis, -erint) e del futuro di sum (ero, eris, erit, erimus, eritis, erunt), quante desinenze sono diverse tra loro, confrontando persona per persona?",
+      "risposta_numerica": 1,
+      "tolleranza": 0,
+      "suggerimento": "Confronta le due liste una forma alla volta.",
+      "spiegazione": "Differisce solo la 3ª plurale: -erint contro erunt. Le prime cinque coincidono."
+    },
+    {
+      "domanda": "«Pueri ludum reliquerant, magister puerum vocavit.» Quale ordine dei fatti è corretto?",
+      "opzioni": [
+        "Prima il maestro chiama, poi i ragazzi lasciano la scuola",
+        "Prima i ragazzi lasciano la scuola, poi il maestro chiama",
+        "I ragazzi lasciano la scuola e il maestro non chiama",
+        "Il maestro chiama mentre i ragazzi lasciano la scuola"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Prima i ragazzi lasciano la scuola, poi il maestro chiama",
+      "spiegazione": "reliquerant è piuccheperfetto (azione anteriore), vocavit è perfetto (azione successiva). Prima i ragazzi lasciano la scuola, poi il maestro chiama."
+    }
+  ]
+}

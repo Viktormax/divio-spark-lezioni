@@ -1,0 +1,148 @@
+{
+  "id": "dg2",
+  "titolo": "Disequazioni riconducibili e lineari",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Molte disequazioni goniometriche sembrano più complicate di quelle elementari, ma si riducono a una elementare con una sostituzione. Il trucco è sempre lo stesso: cambiare nome all'incognita, risolvere, tornare indietro.",
+    "goals": [
+      "Risolvere disequazioni di secondo grado in sin x o cos x",
+      "Risolvere a sin x + b cos x &gt; c",
+      "Riportare il risultato nell'angolo x"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se compaiono solo sin x (o solo cos x), poni <b>t = sin x</b> e risolvi la disequazione di secondo grado in t. Ricorda che t sta sempre tra −1 e 1. Poi riporti ogni risultato su sin x = t, che è una disequazione elementare.",
+      "spiegazioni_alternative": [
+        "Sostituisci sin x con t: ottieni una disequazione di secondo grado normale. Risolvila, ricordando che t deve stare tra −1 e 1. Poi per ogni intervallo di t torni alla disequazione semplice sul seno."
+      ],
+      "esempio_svolto": [
+        "2 sin²x − 3 sin x + 1 &gt; 0, in [0; 2π]",
+        "Poni t = sin x: 2t² − 3t + 1 = (2t − 1)(t − 1) &gt; 0.",
+        "Vale per t &lt; 1/2 oppure t &gt; 1. Ma t &gt; 1 non è possibile.",
+        "Resta <b>sin x &lt; 1/2</b>: sotto la retta y = 1/2, cioè <b>0 ≤ x &lt; π/6</b> e <b>5π/6 &lt; x ≤ 2π</b>."
+      ],
+      "prova": {
+        "domanda": "Nella sostituzione t = cos x, quali valori può avere t?",
+        "opzioni": [
+          "Da −1 a 1",
+          "Tutti i reali",
+          "Solo positivi",
+          "Da 0 a 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il coseno sta sempre tra −1 e 1."
+      },
+      "perche": "Il nome t è solo un'etichetta: una disequazione in sin x non è diversa da una in t. Dopo aver risolto in t, ogni parte della soluzione diventa una disequazione elementare del tipo di prima."
+    },
+    {
+      "testo": "<b>sin²x &lt; 1/4</b> si risolve con il valore assoluto: |sin x| &lt; 1/2 vuol dire −1/2 &lt; sin x &lt; 1/2. Sono due fasce attorno all'asse orizzontale: <b>−π/6 + kπ &lt; x &lt; π/6 + kπ</b>. Il periodo si dimezza perché sin²x ha periodo π.",
+      "spiegazioni_alternative": [
+        "sin²x < 1/4 equivale a |sin x| < 1/2, cioè −1/2 < sin x < 1/2. Sono due fasce attorno all'asse orizzontale della circonferenza, una per ogni \"metà\" del giro, per questo il periodo è π."
+      ],
+      "prova": {
+        "domanda": "Qual è il periodo di sin²x?",
+        "opzioni": [
+          "π",
+          "2π",
+          "π/2",
+          "4π"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "sin(x + π) = −sin x, e al quadrato il segno sparisce."
+      },
+      "perche": "Il quadrato rende il seno sempre positivo: gli angoli x e x + π danno lo stesso valore. La soluzione si ripete ogni π invece che ogni 2π."
+    },
+    {
+      "testo": "Le disequazioni <b>lineari</b> a sin x + b cos x &gt; c si risolvono riscrivendo il primo membro come una sola onda: <b>R · sin(x + φ)</b>, con <b>R = √(a² + b²)</b>. Poi la disequazione è elementare.",
+      "spiegazioni_alternative": [
+        "Anche qui trasformi due onde in una sola: a sin x + b cos x = R sin(x + φ). La disequazione diventa R sin(x + φ) > c, quindi sin(x + φ) > c/R: una disequazione elementare nella variabile x + φ."
+      ],
+      "esempio_svolto": [
+        "√3 sin x + cos x &gt; 1",
+        "R = √(3 + 1) = √4 = 2.",
+        "Divido per R: (√3/2) sin x + (1/2) cos x = cos(π/6) sin x + sin(π/6) cos x = sin(x + π/6).",
+        "Quindi il primo membro è 2 sin(x + π/6).",
+        "Resta sin(x + π/6) &gt; 1/2: <b>π/6 &lt; x + π/6 &lt; 5π/6</b>.",
+        "Sottrai π/6: <b>0 &lt; x &lt; 2π/3</b> (più k · 2π).",
+        "Controllo con x = π/3: √3 · (√3/2) + 1/2 = 3/2 + 1/2 = 2 &gt; 1. Va bene."
+      ],
+      "prova": {
+        "domanda": "Quanto vale R per √3 sin x + cos x?",
+        "opzioni": [
+          "2",
+          "√3",
+          "4",
+          "1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "R = √(3 + 1) = 2."
+      },
+      "perche": "Seno e coseno sono la stessa onda spostata: sommarli dà ancora un'onda, di ampiezza R e fase φ. Una sola funzione è semplice da confrontare con un numero."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2 sin²x − 3 sin x + 1 &gt; 0: quale condizione su t = sin x?",
+      "opzioni": [
+        "t < 1/2 oppure t > 1",
+        "t < 1/2 oppure t > 2",
+        "1/2 < t < 1",
+        "t > 1/2 oppure t < 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "t < 1/2 oppure t > 1",
+      "spiegazione": "Il trinomio è positivo fuori dalle radici 1/2 e 1."
+    },
+    {
+      "domanda": "sin²x &lt; 1/4 è equivalente a…",
+      "opzioni": [
+        "−1/2 < sin x < 1/2",
+        "0 < sin x < 1/2",
+        "−1/4 < sin x < 1/4",
+        "sin x > 1/2 oppure sin x < −1/2"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "−1/2 < sin x < 1/2",
+      "spiegazione": "Il quadrato è minore di 1/4 quando il valore assoluto è minore di 1/2."
+    },
+    {
+      "domanda": "Per sin x + cos x qual è il valore di R?",
+      "opzioni": [
+        "√2",
+        "2",
+        "1",
+        "√3"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "√2",
+      "suggerimento": "√(1 + 1).",
+      "spiegazione": "R = √(1 + 1) = √2 (circa 1,41). Qui φ = π/4, perché cos φ = sin φ = 1/√2 = √2/2."
+    },
+    {
+      "domanda": "sin x + cos x &gt; 0 si scrive √2 sin(x + π/4) &gt; 0. In [0; 2π] la soluzione comprende…",
+      "opzioni": [
+        "x = 0",
+        "x = π",
+        "x = 3π/2",
+        "x = 7π/8"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = 0",
+      "spiegazione": "Per x = 0 è 1 &gt; 0. Gli altri valori danno somma negativa."
+    },
+    {
+      "domanda": "cos²x ≥ 0 è vera…",
+      "opzioni": [
+        "per ogni x",
+        "mai",
+        "solo per x = 0",
+        "solo nel primo quadrante"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "per ogni x",
+      "spiegazione": "Un quadrato non è mai negativo."
+    }
+  ]
+}

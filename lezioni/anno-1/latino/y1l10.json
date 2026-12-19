@@ -1,0 +1,174 @@
+{
+  "id": "y1l10",
+  "titolo": "La voce passiva: presente, imperfetto, futuro",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Il maestro loda il ragazzo» e «Il ragazzo è lodato dal maestro» dicono la stessa cosa da due punti di vista. In latino il passivo ha desinenze proprie e non usa ausiliari: laudatur è una sola parola.",
+    "goals": [
+      "Riconoscere e formare il passivo dei tempi del sistema del presente",
+      "Scrivere le sei desinenze passive: -r, -ris, -tur, -mur, -mini, -ntur",
+      "Distinguere complemento d'agente e causa efficiente",
+      "Trasformare una frase dall'attivo al passivo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il verbo è <b>attivo</b> quando il soggetto compie l'azione (<i>magister laudat</i>), <b>passivo</b> quando la subisce (<i>puer laudatur</i>). Nei tempi del sistema del presente (presente, imperfetto, futuro semplice) il passivo si forma con le <b>stesse forme</b> dell'attivo ma con desinenze personali diverse: <b>-r, -ris, -tur, -mur, -mini, -ntur</b>. Presente di amo: <b>amor, amaris, amatur, amamur, amamini, amantur</b> («sono amato, sei amato, è amato...»). Imperfetto: <b>amabar, amabaris, amabatur...</b> («ero amato»). Futuro della 1ª e 2ª: <b>amabor, amaberis, amabitur...</b> («sarò amato»). Futuro della 3ª e 4ª: <b>regar, regeris, regetur...</b> Il segno del tempo (-ba-, -bi-, -a-/-e-) resta uguale: si cambia solo la desinenza. Una trappola: nella 3ª coniugazione la 2ª persona singolare <b>regeris</b> può essere presente («sei governato») o futuro («sarai governato»): decide il contesto.",
+      "approfondimento": "La 2ª persona singolare passiva ha anche una forma in <b>-re</b> (<i>amare</i> invece di <i>amaris</i>): si incontra in poesia e nei testi arcaici e coincide con l'infinito presente attivo. In prosa classica si usa -ris. Una seconda osservazione: alcuni verbi hanno soltanto forme passive ma significato attivo, i <b>deponenti</b> (<i>loquor</i>, «parlo»), che incontrerai più avanti.",
+      "spiegazioni_alternative": [
+        "Passivo = stesso tema e stesso segno del tempo, nuove desinenze: -r, -ris, -tur, -mur, -mini, -ntur.",
+        "amat → amatur. amabat → amabatur. amabit → amabitur."
+      ],
+      "esempio_svolto": [
+        "Costruire il futuro passivo di rego, 3ª plurale",
+        "Futuro della 3ª coniugazione: segno -e- (rege-), 3ª plurale passiva: -ntur.",
+        "Forma: <b>regentur</b>, «saranno governati».",
+        "Attenzione al presente: <b>reguntur</b>, «sono governati»."
+      ],
+      "prova": {
+        "domanda": "Quale forma significa «egli era lodato»?",
+        "opzioni": [
+          "laudabitur, futuro passivo",
+          "laudabatur, imperfetto passivo",
+          "laudatur, presente passivo",
+          "laudabat, imperfetto attivo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "laudabatur = tema laudaba- + -tur. Laudabitur è futuro, laudatur presente, laudabat è attivo."
+      },
+      "perche": "L'italiano rende il passivo con ausiliare + participio («è lodato»); il latino lo ha incorporato nel verbo. Per questo il passivo è un nuovo insieme di desinenze, non una nuova costruzione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Chi compie l'azione in una frase passiva? Il <b>complemento d'agente</b>, quando è una persona (o un essere animato), si esprime con <b>a / ab + ablativo</b>: <b>Puer a magistro laudatur</b> («Il ragazzo è lodato dal maestro»). La <b>causa efficiente</b> (una cosa, un fatto, una forza naturale) va in <b>ablativo senza preposizione</b>: <b>Navis tempestate frangebatur</b> («La nave veniva spezzata dalla tempesta»). La differenza è utile: <i>a magistro</i> ha preposizione, <i>tempestate</i> no. Per passare dall'attivo al passivo: 1) l'<b>oggetto</b> (accusativo) diventa <b>soggetto</b> (nominativo); 2) il <b>soggetto</b> diventa agente (a + ablativo) o causa efficiente (ablativo); 3) il verbo passa al passivo, nello <b>stesso tempo</b>. Attivo: <i>Magister puerum laudat</i>. Passivo: <i>Puer a magistro laudatur</i>. Solo i verbi <b>transitivi</b> hanno il passivo personale: un verbo come <i>venio</i> non ha un oggetto e quindi non ha un passivo normale.",
+      "approfondimento": "I confini non sono rigidi: gli animali o i gruppi possono essere trattati come agenti (<i>a lupis</i>), e un nome di persona che funge da strumento può stare in ablativo senza preposizione (<i>militibus</i> «per mezzo dei soldati», spesso come mezzo). Se il manuale usa «complemento di causa efficiente» anche per gli agenti, il criterio resta persona (a/ab) contro cosa (ablativo semplice).",
+      "spiegazioni_alternative": [
+        "Attivo → passivo: oggetto → soggetto; soggetto → a + abl. (persona) o abl. semplice (cosa); stesso tempo.",
+        "a magistro = dal maestro. tempestate = dalla tempesta."
+      ],
+      "esempio_svolto": [
+        "Trasformare Hostes urbem oppugnabant",
+        "Oggetto: urbem → soggetto <i>urbs</i>. Soggetto: hostes → agente <i>ab hostibus</i>.",
+        "Verbo: oppugnabant (imperfetto attivo) → <b>oppugnabatur</b> (3ª singolare, perché il nuovo soggetto urbs è singolare).",
+        "Frase: <b>Urbs ab hostibus oppugnabatur.</b> «La città era assalita dai nemici.»"
+      ],
+      "prova": {
+        "domanda": "Quale frase è la trasformazione passiva corretta di «Magister puerum laudat»?",
+        "opzioni": [
+          "Puerum a magistro laudatur",
+          "Puer magistrum laudatur",
+          "Puer a magistro laudatur",
+          "Magister a puero laudatur"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'oggetto puerum diventa soggetto (puer), il soggetto diventa a magistro, il verbo diventa laudatur. Le altre mantengono l'accusativo, il verbo attivo all'oggetto o invertono i ruoli."
+      },
+      "perche": "La preposizione ha un valore preciso: se il tuo ablativo è una persona che agisce, serve <i>a/ab</i>; se è una cosa che causa, no. In pratica, quando vedi <i>a/ab + ablativo</i> con un verbo passivo, è un agente quasi certamente.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un metodo per <b>riconoscere il passivo</b> in un testo. Cerca nel verbo <b>-r</b> finale (amor), <b>-ris</b>, <b>-tur</b>, <b>-mur</b>, <b>-mini</b>, <b>-ntur</b>. Poi cerca il <b>segno del tempo</b> (-ba-, -bi-, -e-, -a-) e il <b>tema</b>. Esempi: <b>amabimur</b> = ama + bi + mur → futuro passivo, 1ª plurale, «saremo amati»; <b>audiebantur</b> = audie + ba + ntur → imperfetto passivo, 3ª plurale, «erano ascoltati»; <b>capitur</b> = cap + i + tur → presente passivo, 3ª singolare, «è preso». Nella traduzione italiana il passivo si rende con <b>essere</b> o <b>venire</b> + participio: «è lodato» o «viene lodato». Se il testo contiene un oggetto all'accusativo con un verbo che sembra passivo, c'è un errore: i verbi passivi regolari non hanno oggetto. Un errore frequente è tradurre <i>laudatur</i> con «loda» o <i>amabitur</i> con «amerà». Controlla sempre la desinenza: -tur indica il soggetto che <b>subisce</b>.",
+      "approfondimento": "Quando la 3ª plurale della 3ª coniugazione è al presente, ha una vocale diversa dalla desinenza attiva: <i>regunt</i> (attivo) → <i>reguntur</i> (passivo). Nei verbi in -io e nella 4ª compare la <b>-u-</b> (<i>audiuntur</i>, <i>capiuntur</i>). Il futuro ha invece <i>-entur</i>: <i>regentur</i>, <i>audientur</i>. Sono le uniche vere differenze rispetto al sistema che già conosci.",
+      "spiegazioni_alternative": [
+        "Riconoscere: desinenza passiva → segno del tempo → tema → traduzione con essere/venire + participio.",
+        "reguntur (presente) ≠ regentur (futuro)."
+      ],
+      "esempio_svolto": [
+        "Analizzare audiebamur",
+        "Desinenza: -mur (1ª plurale passiva).",
+        "Segno: -ba- (imperfetto), dopo il tema audie-.",
+        "Traduzione: «eravamo ascoltati» (imperfetto passivo, 1ª plurale)."
+      ],
+      "prova": {
+        "domanda": "Che forma è «regentur»?",
+        "opzioni": [
+          "Imperfetto passivo, 3ª plurale: erano governati",
+          "Presente passivo, 3ª plurale: sono governati",
+          "Futuro attivo, 3ª plurale: governeranno",
+          "Futuro passivo, 3ª plurale: saranno governati"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Futuro della 3ª con -e- e desinenza -ntur: regentur. Il presente passivo è reguntur, il futuro attivo regent, l'imperfetto regebantur."
+      },
+      "perche": "Imparare a scomporre la forma vale più che memorizzare le tabelle: se separi tema, segno e desinenza, ogni tempo è lo stesso schema con pezzi diversi. Con il kit puoi cambiare verbo, tempo e persona e vedere i pezzi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Traduci «laudantur».",
+      "opzioni": [
+        "Essi sono lodati",
+        "Essi lodano",
+        "Essi furono lodati",
+        "Essi saranno lodati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Essi sono lodati",
+      "spiegazione": "-ntur è la 3ª plurale passiva: «sono lodati». Lodano sarebbe laudant; saranno lodati laudabuntur."
+    },
+    {
+      "domanda": "Traduci «amabitur».",
+      "opzioni": [
+        "Era amato",
+        "Sarà amato",
+        "È amato",
+        "Amerà"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Sarà amato",
+      "spiegazione": "Il segno -bi- indica il futuro, -tur il passivo, 3ª singolare: «sarà amato»."
+    },
+    {
+      "domanda": "Traduci «Urbs ab hostibus oppugnabatur».",
+      "opzioni": [
+        "La città assaliva i nemici",
+        "La città è assalita dai nemici",
+        "La città era assalita dai nemici",
+        "I nemici erano assaliti dalla città"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La città era assalita dai nemici",
+      "spiegazione": "urbs è soggetto, ab hostibus è agente, oppugnabatur è imperfetto passivo. Le altre cambiano la voce, il tempo o invertono i ruoli."
+    },
+    {
+      "domanda": "In «Navis tempestate frangebatur» che funzione ha «tempestate»?",
+      "opzioni": [
+        "Agente, perché la tempesta compie l'azione sulla nave",
+        "Termine, perché risponde alla domanda «a chi?»",
+        "Compagnia, perché indica chi accompagna la nave",
+        "Causa efficiente: ablativo semplice, perché è una cosa"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Causa efficiente: ablativo semplice, perché è una cosa",
+      "spiegazione": "La tempesta è una forza naturale, non una persona: causa efficiente in ablativo semplice. L'agente richiederebbe a/ab e un essere animato."
+    },
+    {
+      "domanda": "Quante delle forme amatur, amabitur, amabatur, amantur, amabuntur, amabantur, amabimur sono alla 3ª persona singolare?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "La 3ª singolare passiva termina in -tur: controlla anche che non finisca in -ntur.",
+      "spiegazione": "amatur, amabitur, amabatur: 3. amantur, amabuntur, amabantur sono 3ª plurale; amabimur è 1ª plurale."
+    },
+    {
+      "domanda": "Delle sei desinenze passive -r, -ris, -tur, -mur, -mini, -ntur, quante terminano con la lettera r?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Escludi -ris e -mini.",
+      "spiegazione": "-r, -tur, -mur, -ntur: 4. -ris termina in s, -mini in i."
+    },
+    {
+      "domanda": "In «Regeris» (3ª coniugazione, passivo) quali significati sono possibili?",
+      "opzioni": [
+        "Presente o futuro: sei governato o sarai governato",
+        "Solo futuro: sarai governato",
+        "Solo presente: sei governato",
+        "Presente o imperfetto: sei o eri governato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Presente o futuro: sei governato o sarai governato",
+      "spiegazione": "Nella 3ª coniugazione la 2ª persona singolare passiva è identica al presente e al futuro (regeris). Il contesto decide."
+    }
+  ]
+}

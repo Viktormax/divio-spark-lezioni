@@ -1,0 +1,142 @@
+{
+  "id": "cb2",
+  "titolo": "I grandi gruppi di viventi",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Un fungo non è una pianta, un ragno non è un insetto, una balena non è un pesce. Imparare i criteri di classificazione significa smettere di fidarsi dell'aspetto.",
+    "goals": [
+      "Descrivere i regni e i domini",
+      "Distinguere piante principali",
+      "Riconoscere i gruppi di invertebrati",
+      "Distinguere le cinque classi di vertebrati"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Fuori dagli animali e dalle piante: <b>Bacteria</b> e <b>Archaea</b> sono <b>procarioti</b>, unicellulari, senza nucleo (archei: spesso ambienti estremi). Tra gli eucarioti: i <b>protisti</b> (alghe unicellulari, protozoi; un gruppo eterogeneo, di solito unicellulari); i <b>funghi</b>, eterotrofi che assorbono il cibo dopo aver digerito all'esterno, con parete di <b>chitina</b> (lieviti, muffe, funghi con cappello); le <b>piante</b>, pluricellulari, autotrofe (fotosintesi), con parete di <b>cellulosa</b>; gli <b>animali</b>, pluricellulari, eterotrofi per ingestione, senza parete cellulare, quasi tutti mobili in qualche fase della vita. I funghi sono più vicini filogeneticamente agli animali che alle piante.",
+      "spiegazioni_alternative": [
+        "Piante = cellulosa + fotosintesi. Funghi = chitina + assorbimento. Animali = niente parete + ingestione."
+      ],
+      "esempio_svolto": [
+        "Chi è chi",
+        "Lievito: fungo. Alga verde unicellulare: protista. <i>Escherichia coli</i>: batterio. Fungo porcino: fungo, non pianta."
+      ],
+      "prova": {
+        "domanda": "La parete delle cellule dei funghi è fatta di…",
+        "opzioni": [
+          "chitina",
+          "cellulosa",
+          "calcare",
+          "proteine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cellulosa nelle piante, chitina nei funghi."
+      },
+      "perche": "Un fungo cresce fermo come una pianta, ma non fa fotosintesi e ha chitina, la stessa sostanza dell'esoscheletro degli insetti. Per questo non si può classificare per l'aspetto."
+    },
+    {
+      "testo": "Le <b>piante</b> si dividono in: <b>briofite</b> (muschi: piccole, senza vasi, in luoghi umidi); <b>pteridofite</b> (felci: con vasi, si riproducono con spore); <b>gimnosperme</b> (conifere: semi nudi, in coni, come pini e abeti); <b>angiosperme</b> (piante con fiori e frutti: i semi sono racchiusi nel frutto; sono il gruppo più numeroso, dalle margherite al grano). Gli <b>animali invertebrati</b>, senza colonna vertebrale, sono la grande maggioranza delle specie: <b>spugne</b> (porifere), <b>cnidari</b> (meduse, coralli), <b>vermi</b> (platelminti, nematodi, anellidi), <b>molluschi</b> (chiocciole, calamari), <b>artropodi</b> (insetti, ragni, crostacei: esoscheletro e zampe articolate), <b>echinodermi</b> (stelle di mare, ricci).",
+      "spiegazioni_alternative": [
+        "Insetti: 6 zampe, corpo in tre parti (capo, torace, addome), di solito 2 antenne. Ragni: 8 zampe, due parti, nessuna antenna.",
+        "Piante: senza vasi → con vasi → con semi nudi → con fiori e frutti."
+      ],
+      "esempio_svolto": [
+        "Contare le zampe",
+        "3 formiche (6 zampe) e 2 ragni (8 zampe): 3·6 + 2·8 = 18 + 16 = <b>34 zampe</b>."
+      ],
+      "prova": {
+        "domanda": "Quale gruppo ha semi racchiusi in un frutto?",
+        "opzioni": [
+          "le angiosperme",
+          "le gimnosperme",
+          "le felci",
+          "i muschi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Sono le piante con fiori."
+      },
+      "perche": "Più del 95% delle specie animali sono invertebrate e gli insetti da soli ne rappresentano più della metà. L'idea di \"animale\" come mammifero è molto distorta."
+    },
+    {
+      "testo": "I <b>vertebrati</b> hanno una colonna vertebrale e sono divisi in cinque classi. <b>Pesci</b>: respirano con le branchie, pinne, vivono in acqua; sono eterotermi (la temperatura segue l'ambiente). <b>Anfibi</b> (rane, salamandre): pelle umida e nuda, uova in acqua, larve con branchie e adulti con polmoni. <b>Rettili</b> (lucertole, serpenti, tartarughe): pelle con squame, uova con guscio, polmoni, eterotermi. <b>Uccelli</b>: penne, becco, uova con guscio, spesso volo, omeotermi (temperatura corporea costante). <b>Mammiferi</b>: peli, ghiandole mammarie (allattano), omeotermi, di norma partoriscono piccoli già formati. Le balene e i delfini sono mammiferi, non pesci: respirano con i polmoni e allattano.",
+      "spiegazioni_alternative": [
+        "Omeotermi = temperatura costante (uccelli, mammiferi). Eterotermi = varia con l'ambiente (pesci, anfibi, rettili).",
+        "Pipistrello: mammifero. Pinguino: uccello. Coccodrillo: rettile."
+      ],
+      "esempio_svolto": [
+        "Classifica con un criterio",
+        "Ha peli e allatta? Mammifero. Ha penne e becco? Uccello. Ha squame e uova con guscio? Rettile."
+      ],
+      "prova": {
+        "domanda": "La balena è…",
+        "opzioni": [
+          "un mammifero",
+          "un pesce",
+          "un rettile",
+          "un anfibio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Allatta i piccoli e respira con i polmoni."
+      },
+      "perche": "La classificazione guarda caratteri profondi, come l'allattamento, non l'aspetto. Un delfino somiglia a un pesce per adattamento allo stesso ambiente (<b>convergenza</b>), ma è un mammifero."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale gruppo ha la parete cellulare di chitina?",
+      "opzioni": [
+        "I funghi",
+        "Le piante",
+        "Gli animali",
+        "I batteri"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I funghi",
+      "spiegazione": "I funghi hanno chitina."
+    },
+    {
+      "domanda": "Quale gruppo di piante ha semi nudi, in coni?",
+      "opzioni": [
+        "Le gimnosperme",
+        "Le angiosperme",
+        "Le briofite",
+        "Le pteridofite"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Le gimnosperme",
+      "spiegazione": "I pini e gli abeti."
+    },
+    {
+      "domanda": "Quanti sono i segmenti del corpo e le zampe di un insetto?",
+      "opzioni": [
+        "3 parti del corpo e 6 zampe",
+        "2 parti del corpo e 8 zampe",
+        "1 parte del corpo e 4 zampe",
+        "3 parti del corpo e 8 zampe"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "3 parti del corpo e 6 zampe",
+      "spiegazione": "Capo, torace, addome; sei zampe."
+    },
+    {
+      "domanda": "Quale caratteristica è esclusiva dei mammiferi?",
+      "opzioni": [
+        "Ghiandole mammarie",
+        "La colonna vertebrale",
+        "Respirazione polmonare",
+        "Il sangue caldo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ghiandole mammarie",
+      "spiegazione": "Gli uccelli sono omeotermi e vertebrati come i mammiferi: solo i mammiferi allattano."
+    },
+    {
+      "domanda": "Quante zampe hanno in tutto 4 insetti e 3 ragni?",
+      "risposta_numerica": 48,
+      "tolleranza": 0,
+      "suggerimento": "4·6 + 3·8.",
+      "spiegazione": "24 + 24 = 48."
+    }
+  ]
+}

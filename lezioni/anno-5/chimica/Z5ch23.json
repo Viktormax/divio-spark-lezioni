@@ -1,0 +1,479 @@
+{
+  "id": "Z5ch23",
+  "titolo": "Editing genetico, OGM e bioetica",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "I batteri hanno un sistema immunitario che «ricorda»: conservano frammenti del DNA dei virus che li hanno attaccati e li usano per riconoscerli. Nel 2012 Emmanuelle Charpentier e Jennifer Doudna hanno trasformato questo sistema, chiamato CRISPR-Cas9, in uno strumento per modificare il DNA. Che cosa si può fare, e che cosa si deve fare?",
+    "goals": [
+      "Descrivere CRISPR-Cas9: RNA guida, PAM, taglio e riparazione",
+      "Calcolare la specificità con 4ⁿ",
+      "Descrivere applicazioni mediche e OGM, con le regole principali",
+      "Ragionare in modo argomentato su benefici, rischi e limiti etici"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>CRISPR-Cas9.</b> Un <b>RNA guida</b> di circa 20 basi si appaia con il DNA bersaglio; accanto al bersaglio serve una breve sequenza <b>PAM</b> (NGG per la Cas9 più usata). La nucleasi <b>Cas9</b> taglia entrambi i filamenti, circa 3 basi prima del PAM. La cellula ripara in due modi: <b>NHEJ</b> (unione delle estremità, spesso con errori: il gene viene «spento») oppure <b>HDR</b> (se si fornisce uno stampo, il gene è corretto o inserito con precisione).",
+      "esempio_svolto": [
+        "Quanto è specifica una guida di 20 basi? Quante sequenze diverse ci sono? E quante volte, in media, ci si aspetta di trovare una data sequenza di 20 basi in un genoma di 3,2·10⁹ basi (due filamenti)?",
+        "Sequenze diverse di 20 basi: 4²⁰ = 1,1·10¹².",
+        "Posizioni nel genoma: circa 6,4·10⁹ (due filamenti).",
+        "Attese per caso: 6,4·10⁹ / 1,1·10¹² ≈ <b>0,006</b>.",
+        "Una guida di 20 basi è in teoria molto specifica, ma tollera alcuni errori: esistono effetti fuori bersaglio (<i>off-target</i>)."
+      ],
+      "prova": {
+        "domanda": "Che cosa succede alla cellula se, dopo il taglio, usa la riparazione NHEJ?",
+        "opzioni": [
+          "Corregge il gene in modo sempre perfetto",
+          "La cellula muore sempre",
+          "Può introdurre errori nel gene",
+          "Raddoppia tutti i cromosomi"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'unione delle estremità può inserire o togliere basi."
+      },
+      "perche": "La specificità cresce come 4ⁿ. Nella pratica va controllata sperimentalmente, perché la Cas9 può tagliare anche sequenze simili."
+    },
+    {
+      "testo": "<b>Applicazioni in medicina.</b> Nel 2023-2024 il primo trattamento basato su CRISPR (<b>exagamglogene autotemcel</b>, Casgevy) è stato approvato nel Regno Unito, negli Stati Uniti e nell'Unione europea per l'<b>anemia falciforme</b> e la <b>β-talassemia</b> dipendente da trasfusioni. Si prelevano cellule staminali del midollo del paziente, si modifica una sequenza regolatrice del gene <i>BCL11A</i> per riattivare l'emoglobina fetale, e si reinfondono. La β-talassemia è una malattia presente in Sardegna.<br>Altri campi: studi sul cancro, diagnostica, vaccini, agricoltura.",
+      "esempio_svolto": [
+        "Perché una terapia come questa è detta «somatica»?",
+        "Modifica le cellule del corpo del paziente (cellule del sangue).",
+        "Non tocca le cellule germinali (ovociti, spermatozoi).",
+        "Le modifiche non si trasmettono ai figli.",
+        "Si distingue dalla modifica della linea germinale, vietata o molto limitata in molti Paesi."
+      ],
+      "prova": {
+        "domanda": "Quale malattia è stata curata con la prima terapia CRISPR approvata?",
+        "opzioni": [
+          "Anemia falciforme e β-talassemia",
+          "Fibrosi cistica e distrofia",
+          "Diabete di tipo 1 e celiachia",
+          "Influenza e raffreddore"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Casgevy riattiva l'emoglobina fetale."
+      },
+      "perche": "Somatica o germinale è la distinzione etica centrale: nel primo caso il paziente decide per sé, nel secondo si decide per le generazioni future."
+    },
+    {
+      "testo": "<b>OGM.</b> In Europa un <b>organismo geneticamente modificato</b> è un organismo il cui materiale genetico è stato modificato in modo non avvenuto in natura per incrocio o ricombinazione naturale (Direttiva 2001/18/CE). Esempi: mais <b>Bt</b> (con un gene del batterio <i>Bacillus thuringiensis</i> per una proteina insetticida); soia tollerante a un erbicida; <b>riso dorato</b> con β-carotene (provitamina A). In UE gli OGM autorizzati devono essere <b>etichettati</b>; le tracce accidentali sotto lo 0,9% di un ingrediente non richiedono etichetta. La coltivazione in Italia è oggi vietata, ma si importano mangimi e alimenti autorizzati. Le nuove tecniche genomiche (NGT) sono oggetto di una discussione normativa europea: lo stato va controllato su fonti aggiornate.",
+      "esempio_svolto": [
+        "Un lotto di 2000 kg di soia contiene, per contaminazione accidentale, 14 kg di soia OGM autorizzata. Serve l'etichetta?",
+        "Percentuale: 14 / 2000 = 0,007 = 0,7%.",
+        "Soglia di tolleranza: 0,9%.",
+        "0,7% &lt; 0,9%, e la presenza è accidentale: <b>non serve</b> l'etichetta OGM.",
+        "Se fosse stato il 2%, l'etichetta sarebbe stata obbligatoria."
+      ],
+      "prova": {
+        "domanda": "Che cosa caratterizza il mais Bt?",
+        "opzioni": [
+          "Contiene più vitamina A del normale",
+          "Resiste solo al freddo intenso",
+          "È un ibrido naturale di due piante",
+          "Produce una proteina insetticida"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Contiene un gene di <i>Bacillus thuringiensis</i>."
+      },
+      "perche": "La regola equilibra due esigenze: informare il consumatore e riconoscere che una piccola contaminazione involontaria è inevitabile."
+    },
+    {
+      "testo": "<b>Bioetica.</b> Nel 2018 il ricercatore cinese He Jiankui annunciò la nascita di bambine con il genoma modificato con CRISPR; fu condannato nel 2019 per pratiche mediche illegali, e il caso suscitò una condanna quasi unanime della comunità scientifica. La <b>Convenzione di Oviedo</b> (1997), art. 13, ammette interventi sul genoma solo per finalità preventive, diagnostiche o terapeutiche e solo se non mirano a modificare il genoma dei discendenti (in Italia ratificata con la legge 145/2001).<br>Posizioni: il <b>principio di precauzione</b> (se un danno è possibile ma incerto, si agisce con prudenza), il <b>principio di responsabilità</b> (Hans Jonas, 1979), e chi sostiene che rifiutare terapie sicure sia a sua volta un danno.",
+      "esempio_svolto": [
+        "Elenca due argomenti a favore e due contro la modifica della linea germinale.",
+        "A favore: prevenire malattie ereditarie gravi; evitare ai discendenti sofferenze.",
+        "Contro: rischio di errori non reversibili che si trasmettono; le generazioni future non possono consentire.",
+        "Contro: rischio di disuguaglianze e di usi non terapeutici.",
+        "In un'argomentazione d'esame si espongono tesi e antitesi, poi si prende una posizione motivata."
+      ],
+      "prova": {
+        "domanda": "Che cosa prevede, in sintesi, l'art. 13 della Convenzione di Oviedo?",
+        "opzioni": [
+          "Vieta ogni forma di terapia genica",
+          "Vieta di modificare il genoma dei discendenti",
+          "Obbliga a modificare i geni difettosi",
+          "Riguarda solo gli animali da allevamento"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sono ammessi interventi su cellule somatiche con finalità terapeutiche, non sulla linea germinale."
+      },
+      "perche": "Un dilemma bioetico non ha una sola risposta: si valutano fatti scientifici, principi e conseguenze, e si motiva la propria scelta."
+    },
+    {
+      "testo": "<b>Per il colloquio: collegamenti.</b><br>• <b>Filosofia</b>: Hans Jonas e il principio responsabilità; Habermas sul futuro della natura umana; precauzione e libertà della ricerca.<br>• <b>Diritto ed Educazione civica</b>: Convenzione di Oviedo, GDPR e dati genetici, etichettatura degli alimenti.<br>• <b>Biologia</b>: genetica delle popolazioni e talassemia in Sardegna (selezione e malaria).<br>• <b>Storia</b>: eugenetica del Novecento e le sue conseguenze: perché oggi il confine tra cura e potenziamento è discusso.<br>• <b>Matematica</b>: 4ⁿ, probabilità.",
+      "esempio_svolto": [
+        "Prepara una scaletta di 4 punti per una risposta orale su «Possiamo modificare il genoma umano?»",
+        "1. Fatto scientifico: che cos'è CRISPR e che cosa permette.",
+        "2. Applicazione: terapia somatica (esempio: β-talassemia).",
+        "3. Problema etico: linea germinale e Convenzione di Oviedo.",
+        "4. Posizione motivata, con un riferimento filosofico (Jonas)."
+      ],
+      "prova": {
+        "domanda": "Quale scelta è più adatta per aprire una risposta orale sulle biotecnologie?",
+        "opzioni": [
+          "Un giudizio generico su scienza e natura",
+          "Un fatto scientifico preciso",
+          "Una citazione senza spiegazione",
+          "Un semplice elenco di date"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Partire da un caso concreto rende l'argomentazione solida."
+      },
+      "perche": "In un colloquio pluridisciplinare si parte da un fatto scientifico preciso e si arriva a un ragionamento."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il numero di sequenze diverse di 20 basi, 4²⁰, è circa 1,1·10ⁿ. Quanto vale n?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.1,
+      "suggerimento": "4²⁰ = 1,1·10¹².",
+      "spiegazione": "4²⁰ ≈ 1,1·10¹²: n = 12."
+    },
+    {
+      "domanda": "Quale percentuale è 14 kg di soia OGM in 2000 kg di lotto?",
+      "risposta_numerica": 0.7,
+      "tolleranza": 0.05,
+      "suggerimento": "14/2000 · 100.",
+      "spiegazione": "0,7%."
+    },
+    {
+      "domanda": "Quale sequenza deve essere presente accanto al bersaglio per la Cas9 più usata?",
+      "opzioni": [
+        "TATA",
+        "GAATTC",
+        "AUG",
+        "PAM (NGG)"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "PAM (NGG)",
+      "spiegazione": "Senza PAM la Cas9 non taglia."
+    },
+    {
+      "domanda": "Che cosa è la riparazione HDR?",
+      "opzioni": [
+        "Riparazione guidata da uno stampo",
+        "Una riparazione casuale con errori",
+        "Un taglio che non si ripara mai",
+        "Un'amplificazione del DNA bersaglio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Riparazione guidata da uno stampo",
+      "spiegazione": "Con uno stampo fornito si può ottenere una modifica precisa."
+    },
+    {
+      "domanda": "Quale legame c'è fra CRISPR e l'immunità dei batteri?",
+      "opzioni": [
+        "Produce antibiotici per i batteri",
+        "Taglia solo il DNA batterico",
+        "Conserva frammenti del DNA dei virus",
+        "Non ha alcun legame con i virus"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Conserva frammenti del DNA dei virus",
+      "spiegazione": "CRISPR nasce come difesa dei procarioti contro i fagi."
+    },
+    {
+      "domanda": "Quale malattia è presente in Sardegna e può essere trattata con CRISPR (Casgevy)?",
+      "opzioni": [
+        "Malaria",
+        "Colera",
+        "Rosolia",
+        "β-talassemia"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "β-talassemia",
+      "spiegazione": "Casgevy ha ricevuto l'autorizzazione per la β-talassemia dipendente da trasfusioni."
+    },
+    {
+      "domanda": "Che cosa prevede la soglia dello 0,9% per gli OGM in UE?",
+      "opzioni": [
+        "Si possono vendere OGM non autorizzati",
+        "Vieta qualunque presenza di OGM",
+        "Tracce sotto soglia: niente etichetta",
+        "Obbliga a distruggere ogni lotto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Tracce sotto soglia: niente etichetta",
+      "spiegazione": "Vale per presenze accidentali e tecnicamente inevitabili di OGM autorizzati."
+    },
+    {
+      "domanda": "Quale principio afferma che, in presenza di un rischio possibile ma incerto, si deve agire con prudenza?",
+      "opzioni": [
+        "Principio di indeterminazione",
+        "Principio di precauzione",
+        "Legge di Hardy-Weinberg",
+        "Regola di Markovnikov"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Principio di precauzione",
+      "spiegazione": "È il principio di precauzione, citato nel dibattito su OGM e biotecnologie."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-23-b",
+      "type": "completa",
+      "lez": "Z5ch23",
+      "liv": "base",
+      "titolo": "CRISPR e terapia genica",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "CRISPR-Cas9 taglia il DNA dove la {{s:*guida di RNA|polimerasi|ligasi}} trova una sequenza complementare.",
+        "Una terapia che modifica le cellule del corpo e non si trasmette ai figli è detta {{s:*somatica|germinale|ereditaria}}.",
+        "Una modifica delle cellule germinali {{s:*si trasmette ai discendenti|non si trasmette ai discendenti}}.",
+        "Un organismo con geni di un'altra specie è detto {{t:transgenico}}."
+      ]
+    },
+    {
+      "id": "esz5ch-23-m",
+      "type": "problema",
+      "lez": "Z5ch23",
+      "liv": "medio",
+      "titolo": "Quanto è specifica la guida",
+      "min": 7,
+      "q": "Una guida di CRISPR è lunga 20 basi. Il genoma umano ha circa 3,2·10⁹ basi, quindi circa 6,4·10⁹ posizioni contando i due filamenti.",
+      "parti": [
+        {
+          "q": "Quante sequenze diverse di 20 basi esistono? Dai il risultato in unità di 10¹² (un decimale).",
+          "sol": {
+            "v": 1.1,
+            "tol": 0.05
+          },
+          "hint": [
+            "4²⁰ ≈ 1,1·10¹²."
+          ],
+          "svolto": [
+            "4²⁰ = 1,0995·10¹²."
+          ]
+        },
+        {
+          "q": "Quante volte ci si attende una data sequenza di 20 basi per caso nel genoma? (tre decimali)",
+          "sol": {
+            "v": 0.006,
+            "tol": 0.001
+          },
+          "hint": [
+            "6,4·10⁹ / 1,1·10¹²."
+          ],
+          "svolto": [
+            "6,4·10⁹ / 1,1·10¹² = 0,0058, cioè circa 0,006."
+          ]
+        },
+        {
+          "q": "Se la guida fosse lunga solo 10 basi, quante sequenze diverse esisterebbero? (4¹⁰)",
+          "sol": {
+            "v": 1048576,
+            "tolRel": 0.001
+          },
+          "svolto": [
+            "4¹⁰ = 1 048 576, troppo poche rispetto a 6,4·10⁹ posizioni: la guida taglierebbe in migliaia di posti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-23-v",
+      "type": "problema",
+      "lez": "Z5ch23",
+      "liv": "verifica",
+      "titolo": "Etichettatura OGM",
+      "min": 8,
+      "q": "Nell'Unione europea un alimento con ingredienti OGM autorizzati deve essere etichettato se la presenza supera lo 0,9% e non è accidentale o inevitabile; sotto lo 0,9% e accidentale, non serve l'etichetta.",
+      "parti": [
+        {
+          "q": "Un lotto di 2000 kg di soia contiene 14 kg di soia OGM autorizzata. Quanto vale la percentuale? (un decimale)",
+          "sol": {
+            "v": 0.7,
+            "tol": 0.05
+          },
+          "svolto": [
+            "14 / 2000 = 0,007 = 0,7%."
+          ]
+        },
+        {
+          "q": "La presenza è accidentale: serve l'etichetta?",
+          "kind": "scelta",
+          "o": [
+            "Sì, qualunque quantità",
+            "Sì, perché supera lo 0,9%",
+            "No, 0,7% è sotto lo 0,9%",
+            "Dipende dal colore"
+          ],
+          "a": 2,
+          "hint": [
+            "Confronta 0,7 con la soglia."
+          ]
+        },
+        {
+          "q": "Quanti kg di OGM farebbero superare la soglia di 0,9% in 2000 kg?",
+          "sol": {
+            "v": 18,
+            "u": "kg",
+            "tol": 0.1
+          },
+          "hint": [
+            "0,009 · 2000."
+          ],
+          "svolto": [
+            "0,009 · 2000 = 18 kg: oltre 18 kg serve l'etichetta."
+          ]
+        },
+        {
+          "q": "Un contaminante al 2% in 1000 kg di mais, quanti kg sono?",
+          "sol": {
+            "v": 20,
+            "u": "kg",
+            "tol": 0.1
+          },
+          "svolto": [
+            "0,02 · 1000 = 20 kg: sopra la soglia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-23-o",
+      "type": "ordina",
+      "lez": "Z5ch23",
+      "liv": "base",
+      "titolo": "Una terapia con CRISPR",
+      "q": "Ordina le tappe di una terapia somatica con CRISPR (esempio: β-talassemia).",
+      "items": [
+        "Si prelevano cellule staminali del sangue dal paziente",
+        "Le cellule sono modificate con CRISPR-Cas9 in laboratorio",
+        "Il paziente riceve un trattamento che libera il midollo dalle cellule malate",
+        "Le cellule modificate sono reinfuse",
+        "Le cellule producono globuli rossi con emoglobina funzionante"
+      ],
+      "nota": "Terapia somatica: modifica solo le cellule del paziente, non i suoi discendenti.",
+      "min": 4
+    },
+    {
+      "id": "esz5ch-23-ap",
+      "type": "aperta",
+      "lez": "Z5ch23",
+      "liv": "medio",
+      "titolo": "Terapia somatica e linea germinale",
+      "q": "Spiega la differenza tra modifica somatica e modifica della linea germinale e indica una ragione etica per trattarle in modo diverso.",
+      "parole": [
+        50,
+        130
+      ],
+      "traccia": [
+        "Quali cellule vengono modificate?",
+        "Chi subisce le conseguenze?"
+      ],
+      "modello": "La terapia somatica modifica le cellule del corpo di un paziente, per esempio le cellule del sangue: l'effetto riguarda solo quella persona, che può dare un consenso informato, e non si trasmette ai figli. La modifica della linea germinale riguarda ovociti, spermatozoi o embrioni: il cambiamento passa a tutta la discendenza. Le generazioni future non possono dare il consenso e gli errori sarebbero difficili da correggere. Per questo la Convenzione di Oviedo e molti Paesi vietano o limitano molto la modifica germinale, mentre accettano la terapia somatica, valutando rischi e benefici.",
+      "concetti": [
+        {
+          "k": "som",
+          "nome": "Somatica: cellule del corpo, non ereditata",
+          "sin": [
+            "somatic",
+            "non si trasmette"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "ger",
+          "nome": "Germinale: si trasmette ai discendenti",
+          "sin": [
+            "germinal",
+            "discendenti",
+            "figli",
+            "ereditar"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "con",
+          "nome": "Consenso e generazioni future",
+          "sin": [
+            "consenso",
+            "generazioni future",
+            "future generazioni"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ovi",
+          "nome": "Convenzione di Oviedo o divieti",
+          "sin": [
+            "oviedo",
+            "vietat",
+            "divieto",
+            "limit"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-23-ap2",
+      "type": "aperta",
+      "lez": "Z5ch23",
+      "liv": "verifica",
+      "titolo": "Gli OGM: dati e valutazioni",
+      "q": "Scrivi un breve testo con due argomenti a favore e due argomenti di cautela sull'uso degli OGM in agricoltura, senza prendere posizione politica.",
+      "parole": [
+        60,
+        150
+      ],
+      "traccia": [
+        "Pensa a resa, uso di pesticidi, biodiversità, brevetti.",
+        "Distingui i fatti dalle valutazioni."
+      ],
+      "modello": "A favore: alcune piante modificate resistono a insetti o a malattie e possono richiedere meno pesticidi; si può migliorare il valore nutrizionale, per esempio con il riso arricchito di provitamina A. Di cautela: si devono valutare caso per caso gli effetti sull'ambiente e sulla biodiversità, per esempio il passaggio di geni a specie selvatiche; si discute inoltre dei brevetti sulle sementi e della dipendenza degli agricoltori da poche aziende. Ogni prodotto è valutato in modo diverso: i dati scientifici dicono quali rischi esistono, le scelte sui limiti sono decisioni della società.",
+      "concetti": [
+        {
+          "k": "fav",
+          "nome": "Argomenti a favore (resa, pesticidi, nutrizione)",
+          "sin": [
+            "pesticid",
+            "resa",
+            "resiste",
+            "nutriz",
+            "provitamina"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "cau",
+          "nome": "Argomenti di cautela (ambiente, biodiversità)",
+          "sin": [
+            "ambient",
+            "biodiversit",
+            "selvatic"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "bre",
+          "nome": "Brevetti e dipendenza",
+          "sin": [
+            "brevett",
+            "dipend",
+            "aziende"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "caso",
+          "nome": "Valutazione caso per caso",
+          "sin": [
+            "caso per caso",
+            "ogni prodotto",
+            "valutat"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

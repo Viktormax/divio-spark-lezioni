@@ -1,0 +1,363 @@
+{
+  "id": "Z5ch02",
+  "titolo": "Nomenclatura IUPAC di alcani e cicloalcani",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il butano ha un «fratello» con la stessa formula C₄H₁₀ ma forma diversa. Se la formula non basta, come lo chiamiamo senza ambiguità? Una regola unica per tutto il mondo: la nomenclatura IUPAC, che si può leggere come una piccola frase.",
+    "goals": [
+      "Individuare la catena principale e numerarla",
+      "Nominare i sostituenti alchilici e metterli in ordine alfabetico",
+      "Passare dal nome alla formula e viceversa",
+      "Nominare i cicloalcani e usare CₙH₂ₙ"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un nome IUPAC si costruisce in quattro passi.<br>1. Trova la <b>catena continua più lunga</b>: dà il nome base (pentano, esano...).<br>2. Numera la catena da un estremo all'altro, in modo che il <b>primo ramo</b> abbia il numero <b>più basso</b>.<br>3. Nomina i rami (<b>sostituenti</b>): CH₃– <b>metil</b>, CH₃CH₂– <b>etil</b>, CH₃CH₂CH₂– <b>propil</b>.<br>4. Scrivi: numero – sostituente + nome base. Esempio: CH₃–CH(CH₃)–CH₂–CH₃ è il <b>2-metilbutano</b>.",
+      "spiegazioni_alternative": [
+        "Pensa a una strada con una traversa: dai alla traversa l'indirizzo con il numero civico più basso."
+      ],
+      "esempio_svolto": [
+        "Dai un nome a CH₃–CH₂–CH(CH₃)–CH₂–CH₂–CH₃.",
+        "Catena più lunga: 6 C in linea. Il CH₃ laterale non la allunga. Base: esano.",
+        "Il ramo CH₃ è sul terzo atomo da sinistra (e sul quarto da destra): scelgo il numero più basso.",
+        "Posizione 3, sostituente metil.",
+        "Nome: <b>3-metilesano</b>."
+      ],
+      "prova": {
+        "domanda": "CH₃–CH(CH₃)–CH₂–CH₂–CH₃ si chiama:",
+        "opzioni": [
+          "4-metilpentano",
+          "3-metilbutano",
+          "2-metilpentano",
+          "metilesano"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Catena di 5 C (pentano); ramo in posizione 2 contando dall'estremo vicino."
+      },
+      "perche": "Numerare dal lato «giusto» è la regola più importante: il primo ramo prende il numero più piccolo possibile."
+    },
+    {
+      "testo": "Con più rami uguali si usano i prefissi <b>di-, tri-, tetra-</b> e si ripete il numero per ogni ramo: <b>2,2-dimetilpropano</b>, <b>2,3-dimetilbutano</b>. I numeri sono separati da virgole, i numeri dalle parole da trattini. Con rami diversi si elencano in <b>ordine alfabetico</b> (di-, tri- non contano): <b>3-etil-2-metilpentano</b> (e prima di m). La numerazione cerca sempre il gruppo di numeri più basso: 2,2,4 e non 2,4,4.",
+      "esempio_svolto": [
+        "Nomina CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₃ (la benzina «100 ottani»).",
+        "Catena più lunga: 5 C, pentano.",
+        "I rami sono tre CH₃: due sul C numero 2, uno sul C numero 4 (numerando da sinistra).",
+        "Da destra sarebbero 2,4,4: peggio. Scelgo 2,2,4.",
+        "Nome: <b>2,2,4-trimetilpentano</b>. Formula C₈H₁₈ (5 + 3 = 8 C)."
+      ],
+      "prova": {
+        "domanda": "Quanti atomi di carbonio ha il 3-etil-2-metilpentano?",
+        "opzioni": [
+          "7",
+          "8",
+          "6",
+          "9"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Pentano (5) + etil (2) + metil (1) = 8 C."
+      },
+      "perche": "Il numero di carboni totale è la somma della catena principale e dei rami: serve per controllare la formula."
+    },
+    {
+      "testo": "I rami possono essere anche atomi: <b>fluoro</b>, <b>cloro</b>, <b>bromo</b>, <b>iodo</b>. Si trattano come i gruppi alchilici, in ordine alfabetico. Esempi: <b>clorometano</b> CH₃Cl; <b>2-bromo-3-metilbutano</b> (bromo viene prima di metil per ordine alfabetico). Se la scelta fra due numerazioni è indifferente, parte dal ramo che viene prima in ordine alfabetico.<br>Al contrario, dal nome si risale alla formula: si scrive la catena base e si attaccano i rami nelle posizioni indicate.",
+      "esempio_svolto": [
+        "Scrivi la formula del 2,3-dimetilbutano e conta gli H.",
+        "Butano: C–C–C–C, numerati 1, 2, 3, 4.",
+        "Un CH₃ sul C2 e uno sul C3.",
+        "Formula condensata: CH₃–CH(CH₃)–CH(CH₃)–CH₃.",
+        "C = 4 + 2 = 6. H: 3 + 1 + 3 + 1 + 3 + 3 = 14. Formula <b>C₆H₁₄</b> (2n + 2 = 14, corretto)."
+      ],
+      "prova": {
+        "domanda": "Quanti atomi di H ha il 2-bromo-3-metilbutano? (C₅H₁₁Br)",
+        "opzioni": [
+          "11",
+          "12",
+          "10",
+          "9"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il C₅H₁₂ perde un H e prende il Br al suo posto: restano 11 H."
+      },
+      "perche": "Ogni nome corretto deve poter essere letto «all'indietro» e riportare alla stessa molecola. Se due strutture diverse hanno lo stesso nome, il nome è sbagliato."
+    },
+    {
+      "testo": "I <b>cicloalcani</b> hanno la catena chiusa ad anello: perdono 2 idrogeni rispetto agli alcani e hanno formula <b>C<sub>n</sub>H<sub>2n</sub></b>. Si nominano con <b>ciclo-</b> davanti: ciclopropano C₃H₆, ciclobutano C₄H₈, ciclopentano C₅H₁₀, <b>cicloesano C₆H₁₂</b>. Con un ramo non serve il numero (metilcicloesano); con due rami si numera in modo da avere i numeri più bassi (1,2-dimetilcicloesano).<br>Gli angoli di 109,5° non stanno in un anello piccolo: il ciclopropano (60°) è <b>teso</b> e molto reattivo. Il cicloesano si piega a <b>sedia</b> e non è teso.",
+      "esempio_svolto": [
+        "Qual è la massa molare del cicloesano? (C 12, H 1)",
+        "Formula: C₆H₁₂ (n = 6, quindi 2n = 12).",
+        "6 · 12 = 72 per il carbonio.",
+        "12 · 1 = 12 per l'idrogeno.",
+        "Massa molare: 72 + 12 = <b>84 g/mol</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula del ciclopentano?",
+        "opzioni": [
+          "C₅H₁₀",
+          "C₅H₁₂",
+          "C₅H₈",
+          "C₆H₁₀"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Cicloalcano: CₙH₂ₙ con n = 5."
+      },
+      "perche": "Un anello toglie 2 H rispetto alla catena aperta con lo stesso numero di C. Per questo il cicloesano (C₆H₁₂) e l'esene (C₆H₁₂) hanno la stessa formula."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si chiama CH₃–CH₂–CH(CH₃)–CH₂–CH₃?",
+      "opzioni": [
+        "2-etilbutano",
+        "2-metilpentano",
+        "3-metilpentano",
+        "metilpentano"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "3-metilpentano",
+      "spiegazione": "La catena più lunga ha 5 C (pentano); il ramo CH₃ sta sul C3."
+    },
+    {
+      "domanda": "Quanti atomi di carbonio ha il 2,2,4-trimetilpentano?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "Catena di 5 + tre metili.",
+      "spiegazione": "5 + 3 = 8 C: C₈H₁₈."
+    },
+    {
+      "domanda": "Quanti atomi di idrogeno ha il 2,3-dimetilbutano?",
+      "risposta_numerica": 14,
+      "tolleranza": 0.1,
+      "suggerimento": "È un alcano con 6 C: H = 2n + 2.",
+      "spiegazione": "C₆H₁₄: 2·6 + 2 = 14."
+    },
+    {
+      "domanda": "In 3-etil-2-metilpentano quale sostituente si elenca per primo?",
+      "opzioni": [
+        "Metil, perché ha il numero più basso",
+        "Etil, per ordine alfabetico",
+        "Metil, perché è più piccolo",
+        "Etil, perché sta sul C3"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Etil, per ordine alfabetico",
+      "spiegazione": "I sostituenti si elencano in ordine alfabetico: e viene prima di m. I numeri non cambiano l'ordine."
+    },
+    {
+      "domanda": "Qual è la massa molare del metilcicloesano C₇H₁₄ (C 12, H 1), in g/mol?",
+      "risposta_numerica": 98,
+      "tolleranza": 0.1,
+      "suggerimento": "7 · 12 + 14.",
+      "spiegazione": "84 + 14 = 98 g/mol."
+    },
+    {
+      "domanda": "Qual è la formula molecolare di un cicloalcano con 8 atomi di carbonio?",
+      "opzioni": [
+        "C₈H₁₈",
+        "C₈H₁₄",
+        "C₈H₂₀",
+        "C₈H₁₆"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "C₈H₁₆",
+      "spiegazione": "Cicloalcano: CₙH₂ₙ, quindi C₈H₁₆."
+    },
+    {
+      "domanda": "Perché il ciclopropano è più reattivo del cicloesano?",
+      "opzioni": [
+        "Contiene sempre un doppio legame",
+        "Ha più carboni degli alcani",
+        "Gli angoli di 60° sono molto tesi",
+        "È un composto ionico solubile"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Gli angoli di 60° sono molto tesi",
+      "spiegazione": "L'angolo di 60° è molto più piccolo di quello tetraedrico: l'anello è teso e si apre facilmente."
+    },
+    {
+      "domanda": "CH₃–CH(Br)–CH₂–CH₃ si chiama:",
+      "opzioni": [
+        "2-bromobutano",
+        "3-bromobutano",
+        "1-metilbromopropano",
+        "bromoetilmetano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "2-bromobutano",
+      "spiegazione": "Catena di 4 C (butano), numerata dal lato più vicino al bromo: posizione 2."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-02-b",
+      "type": "completa",
+      "lez": "Z5ch02",
+      "liv": "base",
+      "titolo": "Nomi di alcani ramificati",
+      "min": 5,
+      "q": "Scrivi il nome IUPAC.",
+      "righe": [
+        "CH₃–CH(CH₃)–CH₂–CH₃ è il {{t:2-metilbutano|2 metilbutano}}.",
+        "CH₃–CH₂–CH(CH₃)–CH₂–CH₃ è il {{t:3-metilpentano|3 metilpentano}}.",
+        "CH₃–C(CH₃)₂–CH₃ è il {{t:2,2-dimetilpropano|2,2 dimetilpropano}}.",
+        "Il gruppo CH₃CH₂– si chiama {{t:etil}}.",
+        "Un anello di cinque atomi di carbonio saturo è il {{t:ciclopentano}}."
+      ]
+    },
+    {
+      "id": "esz5ch-02-m",
+      "type": "problema",
+      "lez": "Z5ch02",
+      "liv": "medio",
+      "titolo": "Dal nome alla formula",
+      "min": 6,
+      "q": "Considera il 3-etil-2-metilpentano.",
+      "dati": [
+        "C 12; H 1"
+      ],
+      "parti": [
+        {
+          "q": "Quanti atomi di carbonio ha?",
+          "sol": {
+            "v": 8
+          },
+          "hint": [
+            "Catena principale + rami."
+          ],
+          "errs": [
+            {
+              "v": 5,
+              "msg": "5 sono solo i carboni della catena principale: aggiungi i rami."
+            }
+          ],
+          "svolto": [
+            "Pentano (5) + etil (2) + metil (1) = 8."
+          ]
+        },
+        {
+          "q": "Quanti atomi di idrogeno ha?",
+          "sol": {
+            "v": 18
+          },
+          "hint": [
+            "Alcano: 2n + 2."
+          ],
+          "svolto": [
+            "2 · 8 + 2 = 18: C₈H₁₈."
+          ]
+        },
+        {
+          "q": "Qual è la sua massa molare?",
+          "sol": {
+            "v": 114,
+            "u": "g/mol"
+          },
+          "svolto": [
+            "96 + 18 = 114 g/mol."
+          ]
+        },
+        {
+          "q": "Quale regola decide da che parte numerare la catena?",
+          "kind": "scelta",
+          "o": [
+            "Si parte sempre da destra",
+            "Si parte dal sostituente più lungo",
+            "Si parte dal gruppo più pesante",
+            "I numeri più bassi ai sostituenti"
+          ],
+          "a": 3
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-02-v",
+      "type": "problema",
+      "lez": "Z5ch02",
+      "liv": "verifica",
+      "titolo": "Il 2,2,4-trimetilpentano",
+      "min": 9,
+      "q": "Una benzina di riferimento contiene 2,2,4-trimetilpentano (C₈H₁₈).",
+      "dati": [
+        "C 12; H 1; O 16",
+        "2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O"
+      ],
+      "parti": [
+        {
+          "q": "Quanti atomi di carbonio hanno i suoi rami?",
+          "sol": {
+            "v": 3
+          },
+          "hint": [
+            "Tre gruppi metil."
+          ],
+          "svolto": [
+            "Tre metili: 3 C."
+          ]
+        },
+        {
+          "q": "Quante moli sono 57 g?",
+          "sol": {
+            "v": 0.5,
+            "u": "mol"
+          },
+          "hint": [
+            "M = 114 g/mol."
+          ],
+          "svolto": [
+            "57 / 114 = 0,50 mol."
+          ]
+        },
+        {
+          "q": "Quante moli di O₂ servono per bruciarle?",
+          "sol": {
+            "v": 6.25,
+            "u": "mol"
+          },
+          "hint": [
+            "25 O₂ ogni 2 C₈H₁₈."
+          ],
+          "errs": [
+            {
+              "v": 12.5,
+              "msg": "12,5 è il rapporto per una mole intera di ottano; hai 0,50 mol."
+            }
+          ],
+          "svolto": [
+            "0,50 · 25 / 2 = 6,25 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di CO₂ si formano?",
+          "sol": {
+            "v": 176,
+            "u": "g"
+          },
+          "hint": [
+            "8 CO₂ per ogni C₈H₁₈."
+          ],
+          "svolto": [
+            "0,50 · 8 = 4,0 mol; 4,0 · 44 = 176 g."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-02-o",
+      "type": "ordina",
+      "lez": "Z5ch02",
+      "liv": "base",
+      "titolo": "I passi della nomenclatura",
+      "q": "Ordina i passaggi per dare il nome IUPAC a un alcano ramificato.",
+      "items": [
+        "Trovo la catena continua più lunga: è il nome base",
+        "Numero la catena dal lato che dà il numero più basso al primo ramo",
+        "Nomino i rami (metil, etil...) e conto quanti sono",
+        "Metto i rami in ordine alfabetico, con i numeri",
+        "Scrivo il nome intero: numeri, rami, nome base"
+      ],
+      "nota": "Sempre in questo ordine: base, numerazione, rami, alfabeto.",
+      "min": 4
+    }
+  ]
+}

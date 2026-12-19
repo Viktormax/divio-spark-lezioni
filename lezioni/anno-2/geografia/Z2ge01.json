@@ -1,0 +1,382 @@
+{
+  "id": "Z2ge01",
+  "titolo": "L'Europa fisica: confini, rilievi, fiumi e climi",
+  "anno": 2,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Un treno parte da Lisbona, un altro da Mosca. Nessuna delle due città è «al bordo» dell'Europa, eppure a est il continente non ha una linea netta. Dove finisce, allora? E perché a Dublino si va in giro d'inverno senza cappotto pesante, mentre a Mosca no?",
+    "goals": [
+      "Spiegare perché il confine orientale dell'Europa è una convenzione",
+      "Riconoscere i principali rilievi e fiumi europei",
+      "Distinguere i climi oceanico, continentale e mediterraneo",
+      "Calcolare una densità di popolazione e un'escursione termica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>Europa</b> è la parte occidentale di un'unica grande massa di terra, l'<b>Eurasia</b>. Ha confini naturali a ovest (Atlantico), a nord (Oceano Artico) e a sud (Mediterraneo). A <b>est</b> non c'è un mare: si usa una convenzione, che segue i monti Urali, il fiume Ural, il Mar Caspio e il Caucaso. L'Europa misura circa <b>10,2 milioni di km²</b> ed è il secondo continente più piccolo dopo l'Oceania. Ha circa <b>750 milioni</b> di abitanti (stime ONU, circa 2022, arrotondate; compresa la Russia europea).",
+      "spiegazioni_alternative": [
+        "Tre lati sono mari. Il lato a est è una linea tracciata dagli studiosi.",
+        "Eurasia = Europa + Asia: una sola massa di terra, due continenti per convenzione."
+      ],
+      "esempio_svolto": [
+        "Densità dell'Europa",
+        "Dati: 750 milioni di abitanti su 10,2 milioni di km².",
+        "Densità = abitanti / superficie.",
+        "750 / 10,2 ≈ 73,5.",
+        "Risposta: circa 74 abitanti per km²."
+      ],
+      "prova": {
+        "domanda": "Una regione ha 6 milioni di abitanti su 20.000 km². Qual è la densità?",
+        "opzioni": [
+          "120 ab/km²",
+          "3.000 ab/km²",
+          "300 ab/km²",
+          "30 ab/km²"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "6.000.000 / 20.000 = 300 abitanti per km²."
+      },
+      "perche": "I confini dei continenti li hanno decisi gli studiosi, non la natura. Quello fra Europa e Asia è nato in epoca antica ed è stato spostato più volte: per questo i libri non sono tutti d'accordo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>rilievo</b> dell'Europa ha due metà. A nord e a est ci sono vaste <b>pianure</b>: la Pianura europea va dalla Francia del nord fino alla Russia. A sud ci sono le <b>montagne giovani e alte</b>: Alpi (Monte Bianco, 4.806 m), Pirenei, Appennini, Carpazi. A nord e a ovest ci sono montagne <b>antiche, più basse e consumate dall'erosione</b>: monti scandinavi, Highlands scozzesi, Urali. Se si considera il Caucaso parte dell'Europa, la vetta più alta è l'Elbrus (5.642 m).",
+      "spiegazioni_alternative": [
+        "Giovane = alta e aguzza. Antica = bassa e arrotondata.",
+        "Pianure a nord e a est, montagne alte a sud."
+      ],
+      "esempio_svolto": [
+        "Dislivello fra due vette",
+        "Dati: Elbrus 5.642 m; Monte Bianco 4.806 m.",
+        "La differenza si trova sottraendo le quote.",
+        "5.642 − 4.806 = 836.",
+        "L'Elbrus è più alto del Monte Bianco di 836 m."
+      ],
+      "prova": {
+        "domanda": "Quale catena montuosa europea è «antica e bassa»?",
+        "opzioni": [
+          "Le Alpi",
+          "I Pirenei",
+          "I Carpazi",
+          "Gli Urali"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Gli Urali sono molto antichi e molto erosi; le altre catene sono giovani e più alte."
+      },
+      "perche": "Le montagne alte e giovani si trovano dove le placche si sono scontrate da poco. Le montagne antiche hanno avuto più tempo per essere erose e sono più basse.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>fiumi</b> europei sono vie di trasporto. Il <b>Volga</b> (circa 3.530 km) è il più lungo d'Europa e sfocia nel Mar Caspio, un mare chiuso. Il <b>Danubio</b> (circa 2.850 km) attraversa o tocca <b>10 Stati</b> e sfocia nel Mar Nero. Il <b>Reno</b> (circa 1.230 km) nasce in Svizzera e sfocia nel Mare del Nord: è una delle vie commerciali più trafficate del continente. Le lunghezze dei fiumi variano un poco da fonte a fonte, perché dipendono da dove si misura la sorgente e la foce.",
+      "spiegazioni_alternative": [
+        "Volga: il più lungo. Danubio: il più internazionale. Reno: il più trafficato.",
+        "Il Volga sfocia in un mare chiuso, il Caspio."
+      ],
+      "esempio_svolto": [
+        "Quanto è più lungo il Danubio?",
+        "Dati: Danubio circa 2.850 km; Reno circa 1.230 km.",
+        "Differenza: 2.850 − 1.230 = 1.620 km.",
+        "Rapporto: 2.850 / 1.230 ≈ 2,3.",
+        "Il Danubio è circa 2,3 volte il Reno."
+      ],
+      "prova": {
+        "domanda": "Il Danubio sfocia…",
+        "opzioni": [
+          "nel Mar Caspio",
+          "nel Mar Baltico",
+          "nel Mar Nero",
+          "nel Mare del Nord"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il Danubio attraversa l'Europa centrale e orientale e si getta nel Mar Nero."
+      },
+      "perche": "Un fiume navigabile fa nascere città, porti e fabbriche lungo le sue rive. Per questo molte grandi città europee sorgono su un fiume.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>clima</b> europeo dipende da tre cose: la <b>latitudine</b>, la <b>distanza dal mare</b> e le <b>correnti</b>. Il clima <b>oceanico</b> (Irlanda, Gran Bretagna, Francia occidentale) ha inverni miti, estati fresche e piogge in tutte le stagioni. Il clima <b>continentale</b> (Polonia, Ucraina, Russia) ha inverni freddi, estati calde e poca pioggia: l'<b>escursione termica</b> è grande. Il clima <b>mediterraneo</b> (coste del Sud) ha estati calde e asciutte e inverni miti. A nord ci sono il clima subartico e la tundra.",
+      "approfondimento": "La <b>Corrente del Golfo</b> porta acqua calda dai Caraibi verso l'Atlantico del Nord e scalda l'Europa occidentale. Londra (circa 51,5° N) ha una media di gennaio intorno ai 5 °C; Calgary, in Canada, alla stessa latitudine, intorno a −7 °C (valori arrotondati e indicativi).",
+      "spiegazioni_alternative": [
+        "Vicino al mare: poca differenza fra estate e inverno. Lontano dal mare: molta.",
+        "Piove tutto l'anno = oceanico. Estate asciutta = mediterraneo."
+      ],
+      "esempio_svolto": [
+        "Escursione termica",
+        "Dati: città A, luglio 17 °C e gennaio 5 °C. Città B, luglio 20 °C e gennaio −9 °C (valori indicativi).",
+        "Escursione = mese più caldo − mese più freddo.",
+        "Città A: 17 − 5 = 12 °C.",
+        "Città B: 20 − (−9) = 29 °C.",
+        "La città B ha clima continentale, la A oceanico."
+      ],
+      "prova": {
+        "domanda": "Una città ha media di luglio 24 °C e di gennaio −6 °C. L'escursione termica è…",
+        "opzioni": [
+          "−30 °C",
+          "30 °C",
+          "18 °C",
+          "24 °C"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "24 − (−6) = 30 °C: è un'escursione grande, tipica di un clima continentale."
+      },
+      "perche": "Il mare scalda e raffredda lentamente, quindi tiene le temperature vicine alla media. Lontano dal mare l'aria si scalda e si raffredda in fretta: estati calde e inverni freddi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Metti alla prova quello che hai letto. Qui sotto ci sono sei città: mettile nel clima giusto, cioè <b>oceanico</b>, <b>continentale</b> o <b>mediterraneo</b>. Pensa alla posizione: vicino all'Atlantico, nell'interno verso est, oppure sulle coste del Sud.",
+      "spiegazioni_alternative": [
+        "Domande utili: il mare è vicino? Piove d'estate? L'inverno è sotto zero?"
+      ],
+      "prova": {
+        "domanda": "Quale città ha più probabilità di avere estati asciutte e inverni miti?",
+        "opzioni": [
+          "Varsavia",
+          "Cagliari",
+          "Mosca",
+          "Dublino"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Cagliari è sul Mediterraneo: clima mediterraneo con estati calde e asciutte."
+      },
+      "perche": "Per classificare un clima non basta il nome dello Stato: conta dove si trova la città rispetto al mare.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "A est l'Europa è separata dall'Asia da…",
+      "opzioni": [
+        "la catena delle Alpi da ovest a est",
+        "un grande mare interno a sud-est",
+        "una convenzione: Urali, Caspio, Caucaso",
+        "il corso del fiume Danubio fino al mare"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "una convenzione: Urali, Caspio, Caucaso",
+      "spiegazione": "Non c'è un confine naturale netto: si usa una convenzione."
+    },
+    {
+      "domanda": "L'Europa ha circa 750 milioni di abitanti su circa 10,2 milioni di km². La densità è circa…",
+      "risposta_numerica": 74,
+      "tolleranza": 2,
+      "suggerimento": "750 / 10,2.",
+      "spiegazione": "750 / 10,2 ≈ 73,5, quindi circa 74 ab/km²."
+    },
+    {
+      "domanda": "Il Monte Bianco è alto 4.806 m, l'Elbrus 5.642 m. Quanti metri in più misura l'Elbrus?",
+      "risposta_numerica": 836,
+      "tolleranza": 1,
+      "suggerimento": "Sottrai le due quote.",
+      "spiegazione": "5.642 − 4.806 = 836 m."
+    },
+    {
+      "domanda": "Il fiume più lungo d'Europa è…",
+      "opzioni": [
+        "il Po",
+        "il Volga",
+        "il Reno",
+        "il Danubio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "il Volga",
+      "spiegazione": "Il Volga misura circa 3.530 km."
+    },
+    {
+      "domanda": "Una città ha luglio 21 °C e gennaio −4 °C. L'escursione termica è…",
+      "risposta_numerica": 25,
+      "tolleranza": 0.5,
+      "suggerimento": "Mese più caldo meno mese più freddo.",
+      "spiegazione": "21 − (−4) = 25 °C."
+    },
+    {
+      "domanda": "Quale caratteristica è tipica del clima oceanico?",
+      "opzioni": [
+        "Quasi nessuna pioggia in tutto l'anno",
+        "Inverni gelidi ed estati molto torride",
+        "Piogge in tutte le stagioni e inverni miti",
+        "Estati siccitose e inverni molto miti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Piogge in tutte le stagioni e inverni miti",
+      "spiegazione": "L'oceano rende le temperature miti e porta pioggia tutto l'anno."
+    },
+    {
+      "domanda": "Perché a Londra gennaio è più mite che a Calgary, alla stessa latitudine?",
+      "opzioni": [
+        "Perché Londra è molto più a sud",
+        "Perché Londra è costruita in montagna",
+        "Perché in Canada non c'è mai il mare",
+        "Per la Corrente del Golfo e il mare vicino"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Per la Corrente del Golfo e il mare vicino",
+      "spiegazione": "La Corrente del Golfo porta acqua calda verso l'Europa e il mare addolcisce l'inverno."
+    },
+    {
+      "domanda": "Quale catena è «giovane e alta»?",
+      "opzioni": [
+        "I monti scandinavi",
+        "Le Alpi",
+        "Gli Urali",
+        "Le Highlands scozzesi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Le Alpi",
+      "spiegazione": "Le Alpi sono nate dallo scontro fra placche in tempi geologici recenti."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ge-01-a",
+      "type": "ordina",
+      "lez": "Z2ge01",
+      "liv": "base",
+      "titolo": "I fiumi europei per lunghezza",
+      "q": "Ordina i fiumi dal più lungo al più corto.",
+      "items": [
+        "Volga (circa 3.530 km)",
+        "Danubio (circa 2.850 km)",
+        "Reno (circa 1.230 km)",
+        "Po (circa 652 km)"
+      ],
+      "nota": "Volga 3.530 km, Danubio 2.850 km, Reno 1.230 km, Po 652 km."
+    },
+    {
+      "id": "esz2ge-01-c",
+      "type": "completa",
+      "lez": "Z2ge01",
+      "liv": "base",
+      "titolo": "Rilievi, fiumi e climi",
+      "q": "Completa.",
+      "righe": [
+        "A est il confine con l’Asia segue i monti {{t:Urali}}.",
+        "Il fiume più lungo d’Europa è il {{t:Volga}}.",
+        "Un clima con piogge in tutte le stagioni e inverni miti è {{s:continentale|*oceanico|mediterraneo}}.",
+        "L’escursione termica è la differenza fra il mese più {{s:*caldo|freddo|piovoso}} e il mese più freddo.",
+        "La Corrente del {{t:Golfo}} scalda l’Europa occidentale."
+      ]
+    },
+    {
+      "id": "esz2ge-01-p",
+      "type": "problema",
+      "lez": "Z2ge01",
+      "liv": "medio",
+      "titolo": "Densità a confronto",
+      "q": "Calcola e confronta due Stati europei. I dati sono arrotondati (circa 2023).",
+      "min": 6,
+      "dati": [
+        "Paesi Bassi: circa 17,9 milioni di abitanti; circa 41.500 km²",
+        "Finlandia: circa 5,6 milioni di abitanti; circa 338.000 km²"
+      ],
+      "parti": [
+        {
+          "q": "Densità dei Paesi Bassi (abitanti per km², arrotonda all’intero).",
+          "sol": {
+            "v": 431,
+            "tol": 3
+          },
+          "hint": [
+            "Densità = abitanti / superficie.",
+            "17.900.000 / 41.500."
+          ],
+          "errs": [
+            {
+              "v": 0.43,
+              "msg": "Hai diviso in milioni e in km² senza correggere l’unità: 17,9 milioni sono 17.900.000."
+            }
+          ],
+          "svolto": [
+            "17.900.000 / 41.500 ≈ 431 ab/km²."
+          ]
+        },
+        {
+          "q": "Densità della Finlandia (un decimale).",
+          "sol": {
+            "v": 16.6,
+            "tol": 0.2
+          },
+          "hint": [
+            "5.600.000 / 338.000."
+          ],
+          "svolto": [
+            "5.600.000 / 338.000 ≈ 16,6 ab/km²."
+          ]
+        },
+        {
+          "q": "Quante volte è più densa la popolazione dei Paesi Bassi rispetto alla Finlandia (intero)?",
+          "sol": {
+            "v": 26,
+            "tol": 1
+          },
+          "hint": [
+            "Dividi le due densità."
+          ],
+          "svolto": [
+            "431 / 16,6 ≈ 26."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ge-01-ap",
+      "type": "aperta",
+      "lez": "Z2ge01",
+      "liv": "medio",
+      "titolo": "Dublino e Mosca",
+      "q": "Perché a Dublino gli inverni sono più miti che a Mosca, anche se le due città sono a latitudini abbastanza vicine?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che influenza ha il mare?",
+        "Che cos’è la Corrente del Golfo?",
+        "Che differenza c’è fra il clima oceanico e quello continentale?"
+      ],
+      "modello": "Dublino è vicina all’oceano Atlantico: il mare si scalda e si raffredda lentamente e la Corrente del Golfo porta acqua calda, quindi gli inverni sono miti e l’escursione termica è piccola. Mosca è lontana dal mare e ha un clima continentale: gli inverni sono molto freddi e le estati calde, con una grande escursione termica.",
+      "concetti": [
+        {
+          "k": "mar",
+          "nome": "Influenza del mare o dell’oceano",
+          "sin": [
+            "oceano",
+            "mare",
+            "atlantico"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cor",
+          "nome": "Corrente del Golfo",
+          "sin": [
+            "corrente del golfo",
+            "corrente calda",
+            "acqua calda"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "con",
+          "nome": "Clima continentale",
+          "sin": [
+            "continentale",
+            "lontana dal mare",
+            "lontano dal mare"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "esc",
+          "nome": "Escursione termica",
+          "sin": [
+            "escursione",
+            "differenza di temperatura"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

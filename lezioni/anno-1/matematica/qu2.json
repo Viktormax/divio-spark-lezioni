@@ -1,0 +1,125 @@
+{
+  "id": "qu2",
+  "titolo": "Parallelogrammi",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Un parallelogramma ha due coppie di lati paralleli. Da questa sola definizione discendono tutte le sue proprietà: lati e angoli opposti uguali, diagonali che si dimezzano.",
+    "goals": [
+      "Definire il parallelogramma",
+      "Usare le sue proprietà",
+      "Riconoscere un parallelogramma da condizioni sufficienti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Proprietà del parallelogramma</b>: i lati opposti sono uguali; gli angoli opposti sono uguali; gli angoli consecutivi sono supplementari; le <b>diagonali si dividono scambievolmente a metà</b>.",
+      "spiegazioni_alternative": [
+        "Nel parallelogramma i lati opposti sono paralleli e uguali, gli angoli opposti sono uguali, gli angoli accanto sono supplementari e le diagonali si incontrano nel punto medio di entrambe."
+      ],
+      "esempio_svolto": [
+        "Parallelogramma ABCD con angolo A = 70°",
+        "C = 70° (opposti). B = D = 180° − 70° = <b>110°</b>.",
+        "Controllo: 70 + 110 + 70 + 110 = 360°."
+      ],
+      "prova": {
+        "domanda": "In un parallelogramma un angolo è 80°. L'angolo consecutivo è…",
+        "opzioni": [
+          "100°",
+          "80°",
+          "10°",
+          "280°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Supplementari."
+      },
+      "perche": "Si dimostrano con la congruenza dei triangoli formati da una diagonale (e con gli alterni interni)."
+    },
+    {
+      "testo": "<b>Parallelogrammi particolari</b>: il <b>rettangolo</b> ha 4 angoli retti (diagonali uguali); il <b>rombo</b> ha 4 lati uguali (diagonali perpendicolari e bisettrici degli angoli); il <b>quadrato</b> è rettangolo e rombo insieme.",
+      "spiegazioni_alternative": [
+        "Il rettangolo è un parallelogramma con 4 angoli retti (diagonali uguali). Il rombo ha 4 lati uguali (diagonali perpendicolari). Il quadrato ha tutte le proprietà insieme: è rettangolo e rombo."
+      ],
+      "prova": {
+        "domanda": "Un quadrato è anche…",
+        "opzioni": [
+          "rombo e rettangolo",
+          "solo rombo",
+          "solo rettangolo",
+          "trapezio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ha lati uguali e angoli retti."
+      },
+      "perche": "Ogni figura eredita le proprietà del parallelogramma e ne aggiunge altre: è una gerarchia, non un elenco. Con la stessa logica ogni parallelogramma è anche un trapezio (ha almeno una coppia di lati paralleli): nei libri la definizione di trapezio varia, qui usiamo quella inclusiva."
+    },
+    {
+      "testo": "<b>Quando un quadrilatero è un parallelogramma</b>: basta una condizione: lati opposti uguali, oppure due lati opposti uguali e paralleli, oppure le diagonali che si dimezzano, oppure angoli opposti uguali.",
+      "spiegazioni_alternative": [
+        "Per essere sicuro che un quadrilatero sia un parallelogramma basta una di queste condizioni: lati opposti uguali; due lati opposti uguali e paralleli; diagonali che si tagliano a metà; angoli opposti uguali."
+      ],
+      "esempio_svolto": [
+        "ABCD ha le diagonali che si incontrano nel loro punto medio",
+        "È una delle condizioni sufficienti.",
+        "Quindi <b>ABCD è un parallelogramma</b>."
+      ],
+      "prova": {
+        "domanda": "Quale condizione basta per un parallelogramma?",
+        "opzioni": [
+          "Diagonali che si dimezzano",
+          "Un solo angolo retto",
+          "Due lati uguali",
+          "Diagonali uguali"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È un criterio."
+      },
+      "perche": "Sono i teoremi inversi: servono per dimostrare che una figura è un parallelogramma senza sapere che ha due coppie di lati paralleli."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Parallelogramma con angolo 60°: l'angolo consecutivo?",
+      "risposta_numerica": 120,
+      "tolleranza": 0.01,
+      "suggerimento": "180° − 60°.",
+      "spiegazione": "120°."
+    },
+    {
+      "domanda": "Le diagonali del rombo sono…",
+      "opzioni": [
+        "perpendicolari",
+        "uguali",
+        "parallele",
+        "lunghe come i lati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "perpendicolari",
+      "spiegazione": "Proprietà del rombo."
+    },
+    {
+      "domanda": "Le diagonali del rettangolo sono…",
+      "opzioni": [
+        "uguali",
+        "perpendicolari",
+        "parallele",
+        "diverse"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "uguali",
+      "spiegazione": "Proprietà del rettangolo."
+    },
+    {
+      "domanda": "Che cosa deve avere un quadrilatero per essere un trapezio?",
+      "opzioni": [
+        "Almeno una coppia di lati paralleli",
+        "Due coppie di lati paralleli",
+        "Nessun lato parallelo",
+        "Quattro angoli retti"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Almeno una coppia di lati paralleli",
+      "spiegazione": "Definizione inclusiva: anche i parallelogrammi sono trapezi particolari."
+    }
+  ]
+}

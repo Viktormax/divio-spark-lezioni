@@ -1,0 +1,180 @@
+{
+  "id": "y4ro1",
+  "titolo": "Le rocce: magmatiche, sedimentarie, metamorfiche e il loro ciclo",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Il marmo di una statua era un calcare formato sul fondo di un mare; il calcare conteneva gusci di organismi; quei gusci provenivano da acqua che aveva sciolto rocce più antiche. Le rocce non sono eterne: si trasformano l'una nell'altra.",
+    "goals": [
+      "Distinguere i tre grandi gruppi di rocce dal processo che le forma",
+      "Collegare la grana di una roccia magmatica alla velocità di raffreddamento",
+      "Descrivere il processo sedimentario e leggere una successione di strati",
+      "Seguire un percorso nel ciclo litogenetico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Rocce magmatiche</b> (o ignee): nascono dal raffreddamento e dalla solidificazione del <b>magma</b> (roccia fusa nel sottosuolo) o della <b>lava</b> (magma arrivato in superficie). Se il raffreddamento è <b>lento</b>, in profondità, gli atomi hanno tempo di organizzarsi e crescono cristalli grandi, visibili a occhio nudo: rocce <b>intrusive</b> (o plutoniche), come granito e gabbro. Se è <b>rapido</b>, in superficie, i cristalli sono minuscoli o non si formano affatto: rocce <b>effusive</b> (o vulcaniche), come riolite e basalto; nell'ossidiana il raffreddamento è stato così rapido da dare un vetro. La <b>composizione</b> dipende dal contenuto di silice (SiO₂): rocce <b>acide</b> (oltre il 65% di silice, chiare, ricche di quarzo e feldspati), <b>intermedie</b> (52-65%), <b>basiche</b> (45-52%, scure, ricche di Fe e Mg) e <b>ultrabasiche</b> (meno del 45%, peridotite). Caso limite: granito e riolite hanno la <b>stessa composizione</b> e differiscono solo per la grana; lo stesso vale per gabbro e basalto. In Sardegna: graniti in Gallura, basalti sull'altopiano della Giara di Gesturi.",
+      "spiegazioni_alternative": [
+        "Lento = cristalli grandi = intrusiva. Rapido = cristalli piccoli o vetro = effusiva.",
+        "Più silice = più chiara. Meno silice = più scura."
+      ],
+      "esempio_svolto": [
+        "Leggi una roccia",
+        "Roccia chiara, cristalli di 3-5 mm ben visibili, ricca di quarzo: raffreddamento lento (intrusiva) e composizione acida: granito. Se avesse la stessa composizione ma cristalli microscopici sarebbe una riolite."
+      ],
+      "prova": {
+        "domanda": "Granito e riolite si differenziano soprattutto per",
+        "opzioni": [
+          "la quantità di silice contenuta",
+          "il tipo di acqua presente",
+          "la velocità di raffreddamento",
+          "la presenza di fossili nella roccia"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Hanno la stessa composizione: il granito si raffredda in profondità, la riolite in superficie."
+      },
+      "perche": "La grana racconta dove e come si è raffreddata la roccia; il colore e il nome raccontano di che cosa è fatta. Sono due informazioni indipendenti.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Rocce sedimentarie.</b> Nascono dall'accumulo e dalla trasformazione di sedimenti, in quattro fasi. 1) <b>Alterazione ed erosione</b> di rocce preesistenti (fisica: gelo e disgelo; chimica: dissoluzione). 2) <b>Trasporto</b> (acqua, vento, ghiaccio, gravità). 3) <b>Deposizione</b> in strati, in genere orizzontali. 4) <b>Diagenesi</b>: <i>compattazione</i> (il peso espelle l'acqua) e <i>cementazione</i> (minerali che incollano i grani). Si dividono in: <b>clastiche</b>, fatte di frammenti, classificate dalla dimensione dei grani (ghiaia oltre 2 mm → <i>conglomerato</i>; sabbia da 0,06 a 2 mm → <i>arenaria</i>; argilla sotto 0,004 mm → <i>argillite</i>); <b>chimiche</b>, per precipitazione o evaporazione (salgemma, gesso, travertino); <b>organogene</b>, da gusci o resti di organismi (calcari di scogliera, carbone). Sono le uniche rocce che contengono <b>fossili</b>. Una successione di strati si legge con il <b>principio di sovrapposizione</b>: se non sono stati deformati, lo strato più in basso è il più antico. Una frattura o un filone che taglia gli strati è più recente degli strati che attraversa.",
+      "spiegazioni_alternative": [
+        "Sedimentarie = frammenti o precipitati o resti organici, in strati.",
+        "Sopra = più recente. Ciò che taglia gli strati = più recente degli strati tagliati."
+      ],
+      "esempio_svolto": [
+        "Ordina nel tempo",
+        "Tre strati A (alto), B, C (basso) e un filone di basalto che taglia B e C ma non A. C è il più antico, poi B; il filone è successivo a B; A si è depositato sopra il filone ormai solidificato. Ordine: C, B, filone, A."
+      ],
+      "prova": {
+        "domanda": "Un sedimento composto da grani di 0,3 mm cementati forma",
+        "opzioni": [
+          "un'arenaria",
+          "un conglomerato",
+          "un'argillite",
+          "un granito"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,3 mm è nell'intervallo delle sabbie (0,06-2 mm): arenaria. Un granito è magmatico."
+      },
+      "perche": "I fossili stanno nelle sedimentarie perché i sedimenti seppelliscono gli organismi senza distruggerli; il calore delle magmatiche e delle metamorfiche li cancella."
+    },
+    {
+      "testo": "<b>Rocce metamorfiche.</b> Una roccia già esistente (<b>protolito</b>) cambia minerali e tessitura, <b>allo stato solido</b>, per l'aumento di temperatura e pressione (da qualche centinaio di °C in su, ma sotto la fusione). Se la roccia fonde si torna al magma e non si parla più di metamorfismo. <b>Metamorfismo di contatto</b>: vicino a una massa di magma, dominato dal calore. <b>Regionale</b>: su grandi aree, durante la formazione delle catene montuose, con alte pressioni. Se la pressione è diretta i minerali piatti si dispongono in bande: <b>rocce foliate</b> (ardesia, scisto, gneiss). Altrimenti restano <b>non foliate</b>: marmo (dal calcare), quarzite (dall'arenaria). Una sequenza di grado crescente a partire dall'argilla: argillite → <b>ardesia</b> → <b>fillade</b> → <b>micascisto</b> → <b>gneiss</b>. Il <b>ciclo litogenetico</b> unisce i tre gruppi: il magma solidifica (magmatiche), l'erosione e la sedimentazione producono sedimentarie, il metamorfismo le trasforma, la fusione riporta al magma. Non è un percorso obbligato: ogni roccia può passare a qualsiasi altro tipo, e i tempi sono di milioni di anni.",
+      "spiegazioni_alternative": [
+        "Metamorfismo = trasformazione allo stato solido con T e P.",
+        "Il ciclo non ha un ordine fisso: sono possibili molte scorciatoie."
+      ],
+      "esempio_svolto": [
+        "Segui un percorso",
+        "Un granito emerge in una catena montuosa → erosione → sabbia → mare → arenaria (diagenesi) → seppellimento profondo → quarzite (metamorfica). Da magmatica a metamorfica passando per una sedimentaria."
+      ],
+      "prova": {
+        "domanda": "Il marmo deriva per metamorfismo da",
+        "opzioni": [
+          "un calcare",
+          "un'arenaria",
+          "un basalto",
+          "un'argillite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il calcare (CaCO₃) ricristallizza in marmo; l'arenaria dà la quarzite, l'argillite l'ardesia."
+      },
+      "perche": "Il marmo non ha fossili anche se viene da un calcare ricco di fossili: la ricristallizzazione cancella i gusci. È un indizio per riconoscere l'origine."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una roccia con cristalli grandi e visibili è quasi certamente nata",
+      "opzioni": [
+        "da un raffreddamento rapido, in superficie",
+        "dalla cementazione di sedimenti",
+        "da un raffreddamento lento, in profondità",
+        "dalla compattazione di fossili"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "da un raffreddamento lento, in profondità",
+      "spiegazione": "I cristalli grandi richiedono tempo: roccia intrusiva. La cementazione e i fossili riguardano le sedimentarie."
+    },
+    {
+      "domanda": "Un bacino accumula sedimenti alla velocità di 0,2 mm all'anno. Quanti anni servono per formare uno strato spesso 10 m?",
+      "risposta_numerica": 50000,
+      "tolleranza": 100,
+      "suggerimento": "Converti 10 m in millimetri, poi dividi per la velocità.",
+      "spiegazione": "10 m = 10 000 mm; 10 000 / 0,2 = 50 000 anni."
+    },
+    {
+      "domanda": "In una scarpata si vedono, dal basso all'alto, gli strati C, B, A. Un filone di basalto attraversa C e B ma si ferma sotto A. Dal più antico al più recente l'ordine è",
+      "opzioni": [
+        "A, B, C, filone",
+        "C, B, filone, A",
+        "C, filone, B, A",
+        "filone, C, B, A"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "C, B, filone, A",
+      "spiegazione": "Sovrapposizione: C prima di B. Il filone taglia B, quindi è dopo; A, che non è tagliato, si deposita dopo il filone."
+    },
+    {
+      "domanda": "Un campione scuro, con cristalli microscopici e pochissima silice (circa 48%), è più probabilmente",
+      "opzioni": [
+        "un granito",
+        "una riolite",
+        "una peridotite",
+        "un basalto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "un basalto",
+      "spiegazione": "Poca silice = basica, grana fine = effusiva. Il granito è acido e a grana grossa, la riolite è acida, la peridotite ultrabasica."
+    },
+    {
+      "domanda": "Una roccia con fossili marini ben conservati, in strati orizzontali, è con tutta probabilità",
+      "opzioni": [
+        "magmatica effusiva",
+        "metamorfica di alto grado",
+        "sedimentaria",
+        "magmatica intrusiva"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "sedimentaria",
+      "spiegazione": "I fossili sopravvivono nei sedimenti. Le alte temperature delle altre tre li distruggono."
+    },
+    {
+      "domanda": "Il metamorfismo si distingue dalla fusione perché nel metamorfismo",
+      "opzioni": [
+        "la roccia resta allo stato solido",
+        "la roccia diventa liquida",
+        "non cambiano mai i minerali",
+        "la pressione è sempre nulla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la roccia resta allo stato solido",
+      "spiegazione": "Nel metamorfismo T e P cambiano minerali e tessitura senza fondere; se la roccia fonde si forma magma."
+    },
+    {
+      "domanda": "Quale percorso del ciclo litogenetico è possibile?",
+      "opzioni": [
+        "Le sedimentarie non possono mai fondere",
+        "Il magma può diventare solo roccia metamorfica",
+        "Un granito può trasformarsi solo in marmo",
+        "Una metamorfica erosa diventa sedimentaria"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Una metamorfica erosa diventa sedimentaria",
+      "spiegazione": "Ogni roccia, se erosa, produce sedimenti; il ciclo ha molte scorciatoie."
+    },
+    {
+      "domanda": "Il processo che trasforma sedimenti sciolti in roccia, con compattazione e cementazione, si chiama",
+      "opzioni": [
+        "fusione parziale",
+        "diagenesi",
+        "cristallizzazione frazionata",
+        "anatessi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "diagenesi",
+      "spiegazione": "La diagenesi è il passaggio da sedimento a roccia sedimentaria. Fusione e anatessi riguardano la formazione di magma."
+    }
+  ]
+}

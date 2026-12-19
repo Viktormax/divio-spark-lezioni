@@ -1,0 +1,494 @@
+{
+  "id": "Z4f02",
+  "titolo": "Il centro di massa",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Nel salto in alto, lo stile inventato da Dick Fosbury fa passare il corpo sopra l'asticella inarcato all'indietro. Il corpo sta sopra, il centro di massa può passare sotto. Il centro di massa è un punto che può trovarsi fuori dal corpo.",
+    "goals": [
+      "Calcolare x_cm di punti e di corpi omogenei, in 1D e 2D",
+      "Spiegare il moto del centro di massa sotto forze esterne",
+      "Collegare a quantità di moto totale e urti",
+      "Distinguere baricentro e centro di massa"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>centro di massa</b> di più punti materiali è la media delle posizioni pesata con le masse: <b>x_cm = (m₁x₁ + m₂x₂ + …)/(m₁ + m₂ + …)</b>, e allo stesso modo y_cm (e z_cm). Nella simulazione sposta il corpo 3 e cambia le masse: il centro di massa sta sempre tra i corpi, più vicino a quelli pesanti.",
+      "spiegazioni_alternative": [
+        "Se le masse sono uguali, il centro di massa è la posizione media."
+      ],
+      "esempio_svolto": [
+        "Tre masse su una retta: 2 kg in x = 0, 3 kg in x = 5 m, 5 kg in x = 8 m",
+        "Numeratore: 2·0 + 3·5 + 5·8 = 55 kg·m.",
+        "Massa totale: 10 kg.",
+        "x_cm = <b>5,5 m</b>."
+      ],
+      "prova": {
+        "domanda": "1 kg in x = 0 e 3 kg in x = 8 m. Il centro di massa è in…",
+        "opzioni": [
+          "x = 4 m",
+          "x = 2 m",
+          "x = 6 m",
+          "x = 8 m"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "x_cm = (0 + 3·8)/4 = 6 m, più vicino alla massa maggiore. Il valore 4 è la media semplice."
+      },
+      "perche": "È il punto che rappresenta il sistema quando lo si tratta come un unico corpo di massa M = Σmᵢ. Se un corpo ha massa molto maggiore degli altri, il centro di massa quasi coincide con lui.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nei corpi <b>omogenei</b> il centro di massa sta sul centro o sugli assi di simmetria: centro di un rettangolo, di un disco, a metà di un'asta. Per una figura composta la si divide in parti semplici e si usa la formula con le masse (o con le aree, se lo spessore è uniforme).",
+      "spiegazioni_alternative": [
+        "Lamina omogenea: massa proporzionale all'area."
+      ],
+      "esempio_svolto": [
+        "Lamina a L: barra orizzontale 40 cm × 10 cm e barra verticale 10 cm × 30 cm",
+        "Aree 400 e 300 cm²; centri (20; 5) e (5; 25) cm.",
+        "x_cm = (400·20 + 300·5)/700 = <b>13,6 cm</b>.",
+        "y_cm = (400·5 + 300·25)/700 = <b>13,6 cm</b>.",
+        "Il punto (13,6; 13,6) cade nell'angolo vuoto: il centro di massa è fuori dal corpo."
+      ],
+      "prova": {
+        "domanda": "Il centro di massa di un anello omogeneo si trova…",
+        "opzioni": [
+          "al centro, nel vuoto",
+          "sul bordo dell'anello",
+          "a metà del raggio",
+          "in un punto a caso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La media delle posizioni, per simmetria, cade al centro, anche se lì non c'è nulla."
+      },
+      "perche": "Ogni parte conta come un punto materiale posto nel suo centro, con massa proporzionale all'area. Non serve nessun integrale."
+    },
+    {
+      "testo": "<b>Il centro di massa si muove come un punto</b> di massa M su cui agiscono solo le forze esterne: <b>M·a_cm = F_est</b>. Le forze interne si annullano a coppie (terzo principio). Nella simulazione un corpo in volo esplode in tre frammenti: i frammenti si disperdono, ma il centro di massa continua sulla parabola del corpo intero.",
+      "esempio_svolto": [
+        "Due pattinatori su ghiaccio, 60 kg e 80 kg, a 7,0 m uno dall'altro, si tirano con una corda",
+        "x_cm dal più leggero: (80 · 7,0)/140 = <b>4,0 m</b>.",
+        "Non ci sono forze esterne orizzontali: il centro di massa resta fermo e si incontrano lì.",
+        "Il più leggero percorre 4,0 m, il più pesante 3,0 m."
+      ],
+      "prova": {
+        "domanda": "Un petardo lanciato in aria esplode in volo. Trascurando l'aria, il suo centro di massa subito dopo…",
+        "opzioni": [
+          "si ferma",
+          "continua sulla stessa parabola",
+          "sale in verticale",
+          "segue il frammento più grosso"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'esplosione è una forza interna: non cambia il moto del centro di massa."
+      },
+      "perche": "La quantità di moto totale vale P = M·v_cm. Senza forze esterne P si conserva e il centro di massa va a velocità costante, qualunque cosa succeda dentro il sistema.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Urti e baricentro</b>. In un urto le forze sono interne al sistema dei due corpi: la quantità di moto totale e la velocità del centro di massa non cambiano. Dopo un urto completamente anelastico i corpi si muovono insieme proprio con v_cm. Il <b>baricentro</b> è il punto di applicazione della forza peso; coincide con il centro di massa se g è uniforme, cioè per tutti gli oggetti di dimensioni terrestri.",
+      "esempio_svolto": [
+        "2 kg a 6 m/s urta e si aggancia a 4 kg fermi",
+        "v_cm = 12/6 = <b>2,0 m/s</b>.",
+        "K prima = ½·2·36 = 36 J; dopo = ½·6·4 = 12 J.",
+        "Si perdono 24 J (calore e deformazioni)."
+      ],
+      "prova": {
+        "domanda": "Due corpi si urtano. La velocità del loro centro di massa cambia solo se…",
+        "opzioni": [
+          "l'urto è anelastico",
+          "le masse sono diverse",
+          "l'urto è elastico",
+          "agisce una forza esterna"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Le forze dell'urto sono interne e non spostano il centro di massa."
+      },
+      "perche": "Prima dell'urto v_cm = (m₁v₁ + m₂v₂)/(m₁ + m₂). L'energia cinetica invece cambia: nell'urto anelastico ne resta solo la parte del centro di massa."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "1 kg in x = 0, 2 kg in x = 3 m, 3 kg in x = 6 m. Quanto vale x_cm (m)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Σmx/M.",
+      "spiegazione": "(0 + 6 + 18)/6 = 4,0."
+    },
+    {
+      "domanda": "2 kg in (0; 0), 2 kg in (4; 0), 4 kg in (2; 6). Quanto vale y_cm (m)?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.05,
+      "suggerimento": "y_cm = Σm·y/M.",
+      "spiegazione": "(0 + 0 + 24)/8 = 3,0."
+    },
+    {
+      "domanda": "Lamina a L (barre 40×10 cm e 10×30 cm). Quanto vale x_cm in cm?",
+      "risposta_numerica": 13.6,
+      "tolleranza": 0.1,
+      "suggerimento": "Pesa con le aree: 400 e 300 cm².",
+      "spiegazione": "(400·20 + 300·5)/700 = 13,6."
+    },
+    {
+      "domanda": "Quale affermazione sul centro di massa è corretta?",
+      "opzioni": [
+        "sta sempre dentro il corpo",
+        "può trovarsi fuori dal corpo",
+        "coincide col punto più pesante",
+        "è fermo se il corpo ruota"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "può trovarsi fuori dal corpo",
+      "spiegazione": "Per un anello o un boomerang cade nel vuoto."
+    },
+    {
+      "domanda": "Due pattinatori di 60 kg e 80 kg stanno a 7,0 m. A che distanza dal più leggero si incontrano (m)?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Si incontrano nel centro di massa.",
+      "spiegazione": "(80 · 7,0)/140 = 4,0."
+    },
+    {
+      "domanda": "Un carrello da 2 kg a 6 m/s urta e si aggancia a uno da 4 kg fermo. Velocità dopo (m/s)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.02,
+      "suggerimento": "Conserva la quantità di moto.",
+      "spiegazione": "12/6 = 2,0."
+    },
+    {
+      "domanda": "Uno studente dice: «dopo l'esplosione il centro di massa del petardo si ferma, perché il petardo non c'è più». Dov'è l'errore?",
+      "opzioni": [
+        "il centro di massa si ferma solo a terra",
+        "i frammenti vanno tutti nella stessa direzione",
+        "la massa totale diminuisce",
+        "le forze interne non cambiano il moto del centro di massa"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "le forze interne non cambiano il moto del centro di massa",
+      "spiegazione": "L'esplosione è interna: cambia solo la forma del sistema."
+    },
+    {
+      "domanda": "In quale caso baricentro e centro di massa non coincidono?",
+      "opzioni": [
+        "corpo enorme in un campo g non uniforme",
+        "corpo omogeneo di qualunque forma",
+        "sfera piena sulla Terra",
+        "asta di un metro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "corpo enorme in un campo g non uniforme",
+      "spiegazione": "Coincidono se g è uniforme. Per corpi molto estesi può non esserlo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4f1-f02-a",
+      "type": "equazione",
+      "lez": "Z4f02",
+      "liv": "base",
+      "titolo": "Dove mettere la terza massa",
+      "q": "Su un asse stanno 2 kg in x = 0, 3 kg in x = 5 m e 5 kg in x incognita. Il centro di massa deve stare in x = 5,5 m. Trova x (in metri).",
+      "sub": "eq",
+      "eq": "(2*0+3*5+5*x)/10=5.5",
+      "sol": [
+        "8"
+      ],
+      "hint": [
+        "x_cm = Σmx/Σm con Σm = 10 kg.",
+        "Isola 5x: 55 − 15 = 40."
+      ],
+      "svolto": [
+        {
+          "e": "(2*0+3*5+5*x)/10=5.5",
+          "c": "formula del centro di massa"
+        },
+        {
+          "e": "15+5*x=55",
+          "c": "moltiplico per 10"
+        },
+        {
+          "e": "x=8",
+          "c": "5x = 40"
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f02-b",
+      "type": "aperta",
+      "lez": "Z4f02",
+      "liv": "medio",
+      "titolo": "Centro di massa fuori dal corpo",
+      "q": "Spiega perché il centro di massa di un corpo può trovarsi fuori dal corpo e fai un esempio.",
+      "parole": [
+        30,
+        100
+      ],
+      "traccia": [
+        "Che cos’è il centro di massa dal punto di vista del calcolo?",
+        "Pensa a un anello o a un boomerang."
+      ],
+      "modello": "Il centro di massa è una media delle posizioni di tutte le parti del corpo, pesata con le masse. Se il corpo ha una forma curva o con un vuoto, la media può cadere in una zona dove non c’è materia. Nell’anello il centro di massa è al centro, nel vuoto. Lo stesso vale per un boomerang o per un saltatore inarcato.",
+      "concetti": [
+        {
+          "k": "med",
+          "nome": "Media pesata delle posizioni",
+          "sin": [
+            "media",
+            "pesata",
+            "masse"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "for",
+          "nome": "Forma curva o vuoto",
+          "sin": [
+            "forma curva",
+            "vuoto",
+            "curva",
+            "nessuna materia",
+            "non c’è materia"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "es",
+          "nome": "Esempio (anello, boomerang…)",
+          "sin": [
+            "anello",
+            "boomerang",
+            "saltatore",
+            "ferro di cavallo"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pos",
+          "nome": "Posizioni delle parti",
+          "sin": [
+            "posizioni",
+            "parti"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f02-c",
+      "type": "problema",
+      "lez": "Z4f02",
+      "liv": "verifica",
+      "titolo": "Lamina a L",
+      "q": "Una lamina omogenea a L è formata da una barra orizzontale di 40 cm × 10 cm e da una barra verticale di 10 cm × 30 cm, sopra la prima e allineata a sinistra. L’origine è nello spigolo in basso a sinistra; la densità superficiale è 1,0 g/cm².",
+      "dati": [
+        "barra 1: 40 cm × 10 cm, centro (20; 5) cm",
+        "barra 2: 10 cm × 30 cm, centro (5; 25) cm"
+      ],
+      "min": 10,
+      "parti": [
+        {
+          "q": "Calcola l’area totale.",
+          "sol": {
+            "v": 700,
+            "u": "cm^2"
+          },
+          "hint": [
+            "Somma le aree dei due rettangoli."
+          ],
+          "svolto": [
+            "400 + 300 = 700 cm²."
+          ]
+        },
+        {
+          "q": "Calcola la massa della lamina in kg.",
+          "sol": {
+            "v": 0.7,
+            "u": "kg",
+            "sf": 3,
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Massa = densità · area; poi converti i grammi."
+          ],
+          "errs": [
+            {
+              "v": 700,
+              "msg": "Questa è la massa in grammi: dividi per 1000."
+            }
+          ],
+          "svolto": [
+            "m = 1,0 · 700 = 700 g = 0,700 kg."
+          ]
+        },
+        {
+          "kind": "vettore",
+          "q": "Scrivi la posizione del centro di massa come (x; y).",
+          "sol": {
+            "v": [
+              "95/7",
+              "95/7"
+            ],
+            "u": "cm",
+            "tolRel": 0.005
+          },
+          "nota": "Scrivi (x; y) seguito dall’unità.",
+          "hint": [
+            "Pesa le posizioni dei centri con le aree."
+          ],
+          "svolto": [
+            "x = (400·20 + 300·5)/700 = 13,6 cm; y = (400·5 + 300·25)/700 = 13,6 cm."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Dove si trova il centro di massa?",
+          "o": [
+            "Nella barra orizzontale",
+            "Nella barra verticale",
+            "Fuori dalla lamina, nell’angolo vuoto",
+            "Nello spigolo (0; 0)"
+          ],
+          "a": 2,
+          "hint": [
+            "Confronta (13,6; 13,6) con le due barre."
+          ],
+          "svolto": [
+            "Il punto ha x > 10 e y > 10 cm: è fuori da entrambe le barre."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Due corpi di masse a e b si trovano in x e y su una retta. Scrivi la posizione del centro di massa.",
+          "sol": {
+            "f": "(a*x+b*y)/(a+b)"
+          },
+          "hint": [
+            "Media pesata con le masse."
+          ],
+          "svolto": [
+            "x_cm = (a·x + b·y)/(a + b)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-m-rot-2",
+      "type": "problema",
+      "lez": "Z4f02",
+      "liv": "verifica",
+      "titolo": "Fuoco d’artificio",
+      "q": "Un petardo di 5,0 kg è fermo al culmine della salita, a 80 m di quota, ed esplode in tre frammenti: 1,0 kg con velocità (10; 6) m/s, 2,0 kg con (−5; 3) m/s, e un terzo da 2,0 kg. Trascura l’aria; g = 9,8 m/s².",
+      "dati": [
+        "M = 5,0 kg, ferma prima dell’esplosione",
+        "frammento 1: 1,0 kg, (10; 6) m/s",
+        "frammento 2: 2,0 kg, (−5; 3) m/s",
+        "frammento 3: 2,0 kg"
+      ],
+      "min": 12,
+      "parti": [
+        {
+          "kind": "vettore",
+          "q": "Calcola la quantità di moto del frammento 1.",
+          "sol": {
+            "v": [
+              10,
+              6
+            ],
+            "u": "kg·m/s"
+          },
+          "hint": [
+            "p = m·v, componente per componente."
+          ],
+          "svolto": [
+            "p₁ = 1,0 · (10; 6) = (10; 6) kg·m/s."
+          ]
+        },
+        {
+          "kind": "vettore",
+          "q": "Calcola la velocità del frammento 3.",
+          "sol": {
+            "v": [
+              0,
+              -6
+            ],
+            "u": "m/s"
+          },
+          "hint": [
+            "La quantità di moto totale subito dopo vale zero.",
+            "m₃v₃ = −(p₁ + p₂)."
+          ],
+          "svolto": [
+            "p₁ + p₂ = (0; 12); quindi p₃ = (0; −12) e v₃ = (0; −6) m/s."
+          ]
+        },
+        {
+          "q": "Esprimi il modulo di v₃ in km/h.",
+          "sol": {
+            "v": 21.6,
+            "u": "km/h",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "1 m/s = 3,6 km/h."
+          ],
+          "errs": [
+            {
+              "v": 1.67,
+              "msg": "Hai diviso per 3,6: per passare da m/s a km/h si moltiplica."
+            }
+          ],
+          "svolto": [
+            "6 · 3,6 = 21,6 km/h."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Subito dopo l’esplosione, l’accelerazione del centro di massa è…",
+          "o": [
+            "g, verso il basso",
+            "nulla",
+            "diretta come v₃",
+            "dipende dal frammento più pesante"
+          ],
+          "a": 0,
+          "hint": [
+            "Sul sistema agisce solo il peso, forza esterna."
+          ],
+          "svolto": [
+            "M·a_cm = M·g: l’esplosione è una forza interna."
+          ]
+        },
+        {
+          "q": "Calcola l’energia cinetica totale acquistata dai frammenti.",
+          "sol": {
+            "v": 138,
+            "u": "J",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Somma ½mv² dei tre frammenti."
+          ],
+          "svolto": [
+            "68 + 34 + 36 = 138 J."
+          ]
+        },
+        {
+          "q": "Dopo quanto tempo il centro di massa tocca il suolo?",
+          "sol": {
+            "v": 4.041,
+            "u": "s",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Caduta da 80 m con v₀ = 0: h = ½gt²."
+          ],
+          "svolto": [
+            "t = √(2·80/9,8) = 4,04 s."
+          ]
+        }
+      ]
+    }
+  ]
+}

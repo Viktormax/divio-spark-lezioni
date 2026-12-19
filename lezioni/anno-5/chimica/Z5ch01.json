@@ -1,0 +1,383 @@
+{
+  "id": "Z5ch01",
+  "titolo": "Gli alcani: la famiglia più semplice",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il gas della cucina, la benzina e la cera di una candela sembrano sostanze molto diverse. Sono parenti stretti: atomi di carbonio e idrogeno in catene di lunghezza diversa. Come fa una sola famiglia a coprire un gas, un liquido e un solido?",
+    "goals": [
+      "Riconoscere un alcano e usare la formula CₙH₂ₙ₊₂",
+      "Scrivere formula molecolare, condensata e a scheletro dei primi dieci alcani",
+      "Collegare lunghezza della catena e temperatura di ebollizione",
+      "Scrivere e bilanciare la combustione e usarla per un calcolo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Richiamo.</b> Il carbonio fa quattro legami (vedi «Le molecole della vita»). Gli <b>idrocarburi</b> contengono solo carbonio e idrogeno. Gli <b>alcani</b> sono idrocarburi <b>saturi</b>: hanno solo legami singoli. Ogni carbonio è ibridato <b>sp³</b>: i quattro legami puntano ai vertici di un tetraedro, con angoli di circa 109,5°. La formula generale è <b>C<sub>n</sub>H₂ₙ₊₂</b>. Nomi: metano (n = 1), etano, propano, butano, pentano, esano, eptano, ottano, nonano, decano (n = 10).",
+      "spiegazioni_alternative": [
+        "Ogni gruppo CH₂ in più allunga la catena. Gli estremi hanno un H in più, per questo +2."
+      ],
+      "esempio_svolto": [
+        "Qual è la formula dell'eptano (7 atomi di C)?",
+        "Eptano: n = 7.",
+        "Idrogeni: 2n + 2 = 2·7 + 2 = <b>16</b>.",
+        "Formula: <b>C₇H₁₆</b>.",
+        "Controllo: ogni C ha 4 legami; 7 C hanno 28 «posti», 6 legami C–C ne usano 12, restano 16 per H."
+      ],
+      "prova": {
+        "domanda": "Qual è la formula dell'alcano con 9 atomi di carbonio?",
+        "opzioni": [
+          "C₉H₁₈",
+          "C₉H₂₂",
+          "C₉H₂₀",
+          "C₈H₂₀"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "2·9 + 2 = 20 idrogeni: C₉H₂₀, il nonano."
+      },
+      "perche": "Gli alcani seguono una formula fissa: dato n, il numero di H è 2n + 2. Dopo il butano i nomi usano i prefissi greci (pent-, es-, ept-, ott-, non-, dec-)."
+    },
+    {
+      "testo": "Una molecola si può scrivere in quattro modi.<br><b>Molecolare</b>: C₄H₁₀ (solo il conteggio).<br><b>Condensata</b>: CH₃–CH₂–CH₂–CH₃ (si vede la catena).<br><b>Di struttura</b>: tutti i legami disegnati.<br><b>A scheletro</b>: una linea a zig-zag, ogni vertice o estremità è un C e gli H si sottintendono.<br>Nello scheletro ogni C ha 4 legami in tutto: gli H sono quelli che mancano per arrivare a 4.",
+      "esempio_svolto": [
+        "Uno zig-zag ha 3 segmenti. Di quale alcano si tratta e quanti H ha?",
+        "3 segmenti = 4 vertici = 4 atomi di C: butano.",
+        "C terminali: 1 legame C–C, quindi 3 H ciascuno (2 · 3 = 6).",
+        "C centrali: 2 legami C–C, quindi 2 H ciascuno (2 · 2 = 4).",
+        "Totale 6 + 4 = <b>10</b> H: C₄H₁₀, in accordo con 2n + 2."
+      ],
+      "prova": {
+        "domanda": "Nella formula condensata CH₃CH₂CH₂CH₂CH₃ quanti atomi di H ci sono in totale?",
+        "opzioni": [
+          "12",
+          "10",
+          "14",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "È il pentano C₅H₁₂: 3 + 2 + 2 + 2 + 3 = 12."
+      },
+      "perche": "Lo scheletro è il linguaggio dei chimici: veloce da disegnare, ma obbliga a contare gli H che non si vedono."
+    },
+    {
+      "testo": "Gli alcani sono <b>apolari</b>: tra molecole agiscono solo le deboli forze di London. Più la catena è lunga, più le forze crescono e più sale la temperatura di ebollizione.<br>Metano −162 °C, etano −89 °C, propano −42 °C, butano −1 °C, pentano 36 °C, esano 69 °C, ottano 126 °C, decano 174 °C.<br>A 25 °C da C₁ a C₄ sono gas, da C₅ a circa C₁₆ liquidi, poi solidi cerosi. Non si sciolgono in acqua e galleggiano (densità circa 0,7 g/mL).",
+      "spiegazioni_alternative": [
+        "Due catene lunghe si «abbracciano» su una superficie ampia: servono più energia e più calore per separarle."
+      ],
+      "esempio_svolto": [
+        "Perché il butano esce dalla bomboletta come liquido, ma sul fornello brucia come gas?",
+        "Il butano bolle a circa −1 °C.",
+        "A temperatura ambiente è gas, ma nella bombola è compresso e diventa liquido.",
+        "Aprendo la valvola la pressione scende e il liquido evapora.",
+        "Il pentano (36 °C) invece, a 25 °C, resta liquido anche all'aperto."
+      ],
+      "prova": {
+        "domanda": "Quale alcano è liquido a 25 °C?",
+        "opzioni": [
+          "Metano",
+          "Propano",
+          "Etano",
+          "Esano"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'esano bolle a 69 °C. Metano, etano e propano sono gas a 25 °C."
+      },
+      "perche": "La temperatura di ebollizione sale con la massa e con la superficie di contatto: catene più lunghe, più forze di London."
+    },
+    {
+      "testo": "Gli alcani reagiscono poco, perché i legami C–C e C–H sono forti e poco polari. La reazione più importante è la <b>combustione</b>. Con ossigeno in eccesso: C<sub>n</sub>H₂ₙ₊₂ + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O. Con poco ossigeno si forma anche <b>monossido di carbonio</b> (CO, velenoso) e fuliggine (C).<br>Con la luce UV gli alcani reagiscono anche con gli alogeni: CH₄ + Cl₂ → CH₃Cl + HCl (alogenazione, per sostituzione).",
+      "esempio_svolto": [
+        "Quanta CO₂ produce la combustione di 1,00 kg di ottano (C₈H₁₈)? Masse: C 12, H 1, O 16.",
+        "Equazione: 2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O. Da 1 mol di ottano escono 8 mol di CO₂.",
+        "Massa molare dell'ottano: 8·12 + 18 = 114 g/mol. Moli: 1000 / 114 = 8,77 mol.",
+        "CO₂: 8 · 8,77 = 70,2 mol, massa molare 44 g/mol: 70,2 · 44 ≈ 3090 g.",
+        "Un chilo di ottano produce circa <b>3,1 kg</b> di CO₂."
+      ],
+      "prova": {
+        "domanda": "Quante mol di O₂ servono per bruciare 1 mol di propano (C₃H₈)? C₃H₈ + ? O₂ → 3 CO₂ + 4 H₂O",
+        "opzioni": [
+          "3",
+          "5",
+          "4",
+          "7"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "O nei prodotti: 3·2 + 4 = 10 atomi, cioè 5 molecole di O₂."
+      },
+      "perche": "Il carbonio dell'alcano diventa CO₂: per questo i combustibili fossili aumentano la CO₂ nell'atmosfera. La massa di CO₂ supera quella del combustibile perché porta l'ossigeno dell'aria."
+    },
+    {
+      "testo": "Il <b>petrolio</b> è una miscela di centinaia di idrocarburi. Si separa con la <b>distillazione frazionata</b>: si scalda e si raccolgono le frazioni a diverse temperature. In alto escono le molecole piccole (GPL, benzina), in basso le più lunghe (gasolio, oli lubrificanti, bitume).<br>La <b>benzina</b> resiste alla detonazione in base al <b>numero di ottano</b>: 100 per il 2,2,4-trimetilpentano (un isomero dell'ottano, molto ramificato) e 0 per l'eptano lineare. Le molecole ramificate bruciano più regolarmente.",
+      "esempio_svolto": [
+        "Perché una benzina «a 95 ottani» si comporta come una miscela di isottano ed eptano?",
+        "Il numero di ottano si definisce confrontando il carburante con una miscela di due idrocarburi.",
+        "95 ottani: si comporta come una miscela con il 95% di 2,2,4-trimetilpentano e il 5% di eptano.",
+        "Non contiene davvero queste due sostanze: è un confronto."
+      ],
+      "prova": {
+        "domanda": "Quale frazione del petrolio contiene le molecole con la catena più lunga?",
+        "opzioni": [
+          "Il GPL",
+          "Il bitume",
+          "La benzina",
+          "Il metano"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le molecole più lunghe hanno temperature di ebollizione più alte e restano nel fondo della torre di distillazione."
+      },
+      "perche": "La struttura conta quanto la formula: ottano lineare e isottano hanno la stessa formula C₈H₁₈, ma un comportamento opposto nel motore."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un alcano ha 12 atomi di carbonio. Quanti atomi di idrogeno ha?",
+      "risposta_numerica": 26,
+      "tolleranza": 0.1,
+      "suggerimento": "H = 2n + 2.",
+      "spiegazione": "2·12 + 2 = 26: C₁₂H₂₆."
+    },
+    {
+      "domanda": "Quanti atomi di idrogeno ha una molecola di esano?",
+      "risposta_numerica": 14,
+      "tolleranza": 0.1,
+      "suggerimento": "Esano: n = 6.",
+      "spiegazione": "2·6 + 2 = 14: C₆H₁₄."
+    },
+    {
+      "domanda": "Quale ibridazione hanno i carboni negli alcani?",
+      "opzioni": [
+        "sp²",
+        "sp",
+        "Nessuna ibridazione",
+        "sp³"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "sp³",
+      "spiegazione": "Quattro legami singoli: geometria tetraedrica, ibridazione sp³."
+    },
+    {
+      "domanda": "Quale sostanza ha la temperatura di ebollizione più alta?",
+      "opzioni": [
+        "Decano",
+        "Pentano",
+        "Propano",
+        "Metano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Decano",
+      "spiegazione": "Catena più lunga, forze di London più forti: il decano bolle a 174 °C."
+    },
+    {
+      "domanda": "Calcola la massa molare del propano C₃H₈ (C 12, H 1), in g/mol.",
+      "risposta_numerica": 44,
+      "tolleranza": 0.1,
+      "suggerimento": "3·12 + 8·1.",
+      "spiegazione": "36 + 8 = 44 g/mol."
+    },
+    {
+      "domanda": "Quante mol di CO₂ si ottengono bruciando completamente 2 mol di butano (C₄H₁₀)?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.1,
+      "suggerimento": "Ogni molecola di butano contiene 4 atomi di C.",
+      "spiegazione": "1 mol di butano dà 4 mol di CO₂: 2 mol ne danno 8."
+    },
+    {
+      "domanda": "Perché gli alcani non si sciolgono in acqua?",
+      "opzioni": [
+        "Hanno legami ionici",
+        "Sono troppo pesanti",
+        "Sono apolari e l'acqua è polare",
+        "Reagiscono con l'acqua formando alcoli"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Sono apolari e l'acqua è polare",
+      "spiegazione": "Sostanze apolari si mescolano con apolari. L'acqua forma legami a idrogeno che gli alcani non possono formare."
+    },
+    {
+      "domanda": "Che cosa si forma, oltre a CO₂, quando un alcano brucia con poco ossigeno?",
+      "opzioni": [
+        "Solo vapore acqueo",
+        "Idrogeno e carbonio",
+        "Ozono e azoto",
+        "CO e fuliggine"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "CO e fuliggine",
+      "spiegazione": "La combustione incompleta lascia carbonio non ossidato (C) e ossida a CO invece che a CO₂."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-01-b",
+      "type": "problema",
+      "lez": "Z5ch01",
+      "liv": "base",
+      "titolo": "Un alcano con undici carboni",
+      "min": 5,
+      "q": "Un alcano ha 11 atomi di carbonio.",
+      "dati": [
+        "C 12; H 1"
+      ],
+      "parti": [
+        {
+          "q": "Quanti atomi di idrogeno ha?",
+          "sol": {
+            "v": 24
+          },
+          "hint": [
+            "La formula degli alcani è CₙH₂ₙ₊₂."
+          ],
+          "errs": [
+            {
+              "v": 22,
+              "msg": "22 è 2n: manca il +2 degli estremi della catena."
+            }
+          ],
+          "svolto": [
+            "2 · 11 + 2 = 24: C₁₁H₂₄."
+          ]
+        },
+        {
+          "q": "Qual è la massa molare?",
+          "sol": {
+            "v": 156,
+            "u": "g/mol"
+          },
+          "hint": [
+            "11 · 12 + 24 · 1."
+          ],
+          "svolto": [
+            "132 + 24 = 156 g/mol."
+          ]
+        },
+        {
+          "q": "Qual è la formula di un cicloalcano con lo stesso numero di C?",
+          "kind": "scelta",
+          "o": [
+            "C₁₁H₂₄",
+            "C₁₁H₂₂",
+            "C₁₁H₂₀",
+            "C₁₀H₂₂"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-01-m",
+      "type": "completa",
+      "lez": "Z5ch01",
+      "liv": "medio",
+      "titolo": "Formule e nomi degli alcani",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Il nome dell'alcano con 4 atomi di carbonio è {{t:butano}}.",
+        "L'esano ha formula {{t:C₆H₁₄|C6H14}}.",
+        "Il decano ha {{n:22}} atomi di idrogeno.",
+        "Gli alcani sono idrocarburi {{s:*saturi|insaturi|aromatici}}.",
+        "I carboni degli alcani hanno ibridazione {{s:*sp³|sp²|sp}}."
+      ]
+    },
+    {
+      "id": "esz5ch-01-v",
+      "type": "problema",
+      "lez": "Z5ch01",
+      "liv": "verifica",
+      "titolo": "Combustione del butano",
+      "min": 9,
+      "q": "Bruci 29 g di butano C₄H₁₀ con ossigeno in eccesso: 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.",
+      "dati": [
+        "C 12; H 1; O 16",
+        "Vₘ = 22,4 L/mol (STP)"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di butano?",
+          "sol": {
+            "v": 0.5,
+            "u": "mol"
+          },
+          "hint": [
+            "Massa molare: 4 · 12 + 10 = 58 g/mol."
+          ],
+          "svolto": [
+            "29 / 58 = 0,50 mol."
+          ]
+        },
+        {
+          "q": "Quante moli di O₂ servono?",
+          "sol": {
+            "v": 3.25,
+            "u": "mol"
+          },
+          "hint": [
+            "Rapporto 13 : 2."
+          ],
+          "errs": [
+            {
+              "v": 6.5,
+              "msg": "6,5 è il rapporto 13 : 1. Il rapporto è 13 : 2."
+            }
+          ],
+          "svolto": [
+            "0,50 · 13 / 2 = 3,25 mol."
+          ]
+        },
+        {
+          "q": "Quanti grammi di CO₂ si formano?",
+          "sol": {
+            "v": 88,
+            "u": "g"
+          },
+          "hint": [
+            "8 mol di CO₂ ogni 2 di butano."
+          ],
+          "svolto": [
+            "0,50 · 4 = 2,0 mol; 2,0 · 44 = 88 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di H₂O si formano?",
+          "sol": {
+            "v": 45,
+            "u": "g"
+          },
+          "hint": [
+            "10 H₂O ogni 2 C₄H₁₀."
+          ],
+          "svolto": [
+            "0,50 · 5 = 2,5 mol; 2,5 · 18 = 45 g."
+          ]
+        },
+        {
+          "q": "Quanti litri di CO₂ a STP?",
+          "sol": {
+            "v": 44.8,
+            "u": "L"
+          },
+          "hint": [
+            "2,0 mol · 22,4 L/mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-01-o",
+      "type": "ordina",
+      "lez": "Z5ch01",
+      "liv": "base",
+      "titolo": "Dal più basso al più alto punto di ebollizione",
+      "q": "Ordina dal punto di ebollizione più basso al più alto.",
+      "items": [
+        "Metano (−162 °C)",
+        "Propano (−42 °C)",
+        "Pentano (36 °C)",
+        "Ottano (126 °C)"
+      ],
+      "nota": "Più lunga è la catena, più forti sono le forze di London e più alta è la temperatura di ebollizione.",
+      "min": 3
+    }
+  ]
+}

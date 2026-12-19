@@ -1,0 +1,354 @@
+{
+  "id": "Z2st05",
+  "titolo": "L'impero di Augusto: esercito, province, pace",
+  "anno": 2,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Settembre del 9 d.C.: tre legioni romane marciano in una foresta tedesca e non ne escono. Secondo Svetonio, Augusto, ormai vecchio, sbatté la testa contro la porta ripetendo: «Quintilio Varo, rendimi le mie legioni!». Un impero tanto potente può perdere oltre 15.000 uomini in pochi giorni?",
+    "goals": [
+      "Descrivere l'esercito permanente e il suo costo",
+      "Distinguere province imperiali e province senatorie",
+      "Spiegare che cos'è la pax Augusta e come veniva raccontata",
+      "Valutare le fonti sulla sconfitta di Teutoburgo (9 d.C.)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dopo Azio i soldati sono circa 60 legioni. Augusto ne congeda molti, dando loro terre e denaro, e ne tiene <b>28</b>. Per la prima volta Roma ha un <b>esercito permanente</b>: i soldati restano alle armi per anni (prima 16, poi 20, più 5 da richiamati). Ogni legionario riceve una paga fissa di <b>225 denari all'anno</b>. Alla fine del servizio ha un premio in denaro o in terra. Per pagare i veterani Augusto crea nel 6 d.C. una cassa apposita, l'<i>aerarium militare</i>, finanziata con nuove tasse. Fai il calcolo: se una legione ha circa 5.000 uomini, quanto costa all'anno solo la paga delle 28 legioni?",
+      "spiegazioni_alternative": [
+        "28 legioni × 5.000 uomini × 225 denari = 31.500.000 denari all'anno.",
+        "Soldati professionisti = paga fissa + premio finale = nuove tasse."
+      ],
+      "esempio_svolto": [
+        "Calcola la paga annua delle legioni, in denari.",
+        "Uomini: 28 × 5.000 = 140.000.",
+        "Paga: 140.000 × 225 = <b>31.500.000 denari</b>.",
+        "Sono stime: le legioni non avevano sempre 5.000 uomini."
+      ],
+      "prova": {
+        "domanda": "Quanto costa all'anno solo la paga di 100 legionari, a 225 denari ciascuno?",
+        "opzioni": [
+          "2.250 denari",
+          "225.000 denari",
+          "22.500 denari",
+          "2.250.000 denari"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "100 × 225 = 22.500 denari."
+      },
+      "perche": "Un esercito professionale rende lo Stato più sicuro, ma costa moltissimo e dipende da chi lo paga: così il comandante supremo diventa un punto fisso del governo."
+    },
+    {
+      "testo": "Le province sono divise in due gruppi. Quelle <b>imperiali</b>, dove stanno le legioni, sono governate da legati scelti da Augusto. Quelle <b>senatorie</b>, più tranquille, hanno proconsoli scelti dal Senato. L'Egitto, ricco di grano, è un caso a parte: lo governa un prefetto, un cavaliere, e i senatori non possono entrarvi senza permesso. Tutte pagano tasse e vengono censite. Confronta i due tipi.",
+      "spiegazioni_alternative": [
+        "Imperiali = legioni e governatori di Augusto. Senatorie = pace e proconsoli del Senato."
+      ],
+      "esempio_svolto": [
+        "Perché le legioni stanno nelle province imperiali?",
+        "Le province di confine hanno più rischi di invasione.",
+        "Così Augusto può controllare l'esercito senza muovere il Senato.",
+        "Una rivolta militare diventa più difficile."
+      ],
+      "prova": {
+        "domanda": "Dove stanno quasi tutte le legioni?",
+        "opzioni": [
+          "Nelle province senatorie più ricche",
+          "Nelle province imperiali, vicine ai confini",
+          "Dentro la città di Roma, per la sicurezza",
+          "Nelle province più lontane dall'Italia"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Le province di confine servono da difesa e sono affidate ad Augusto."
+      },
+      "perche": "La divisione conserva al Senato prestigio e province, ma dà ad Augusto le legioni. Ogni scelta rafforza il suo potere senza dichiararlo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Alla morte di Augusto (14 d.C.) i confini dell'impero sono: il <b>Reno</b> e il <b>Danubio</b> a nord, l'<b>Eufrate</b> a est (sul confine con i Parti), il deserto a sud, l'Atlantico a ovest. Nel corso del suo principato Augusto ha conquistato l'Egitto (30 a.C.), le Alpi e le regioni fino al Danubio, il nord-ovest della Spagna. La mappa è schematica: tocca le aree.",
+      "spiegazioni_alternative": [
+        "Confini: Reno, Danubio, Eufrate, deserto, oceano.",
+        "L'Egitto e il Danubio sono le grandi aggiunte di Augusto."
+      ],
+      "esempio_svolto": [
+        "Perché i fiumi sono buoni confini?",
+        "Sono facili da riconoscere sulla carta.",
+        "Sono ostacoli naturali contro un attacco.",
+        "Le navi sul fiume muovono truppe e viveri in fretta."
+      ],
+      "prova": {
+        "domanda": "Quale territorio conquista Augusto nel 30 a.C. e perché è importante?",
+        "opzioni": [
+          "L'Egitto, per il grano che nutre Roma",
+          "La Britannia, per le miniere di stagno",
+          "La Germania, per i boschi e il legno",
+          "La Dacia, per l'oro dei suoi monti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'Egitto è il granaio dell'impero: chi lo controlla nutre la capitale."
+      },
+      "perche": "L'impero di Augusto è una fascia di province attorno al Mediterraneo, con confini sui grandi fiumi. Non tutte le conquiste sono mantenute.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Pax Augusta</b> significa «pace di Augusto». Dopo un secolo di guerre civili, per molti è un sollievo. Augusto fa chiudere le porte del tempio di Giano, costruisce a Roma l'<b>Ara Pacis</b> (13-9 a.C.), sostiene poeti come Virgilio, Orazio e storici come Livio. Ma la pace è anche propaganda, e per le province di frontiera non è sempre pace. Valuta tre testimonianze: Augusto stesso, il monumento, e uno storico critico, Tacito, che parla di una pace «macchiata di sangue».",
+      "spiegazioni_alternative": [
+        "Res gestae = pace raccontata dal capo. Ara Pacis = pace in pietra. Tacito = pace con un prezzo."
+      ],
+      "esempio_svolto": [
+        "Che cosa ha di nuovo la pace di Augusto?",
+        "Dopo circa cento anni di guerre civili si può viaggiare senza paura.",
+        "Il commercio cresce e le città si abbelliscono.",
+        "Ma alle frontiere si continua a combattere e le libertà politiche si riducono."
+      ],
+      "prova": {
+        "domanda": "Che cosa vuol dire Tacito quando parla di una pace «macchiata di sangue»?",
+        "opzioni": [
+          "Che la pace costò sconfitte e guerre ai confini",
+          "Che nessuno in Italia poté più portare armi",
+          "Che Augusto fece uccidere tutti i senatori",
+          "Che il Senato votò una guerra civile"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dentro l'impero c'è pace, ma ai confini si combatte e si perdono battaglie come quella di Varo."
+      },
+      "perche": "Per capire la pace di Augusto servono più voci: il suo messaggio ufficiale, i monumenti e chi la giudica dopo, con distacco.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>9 d.C.</b> il governatore <b>Publio Quintilio Varo</b> guida tre legioni (la XVII, la XVIII e la XIX) attraverso una zona boscosa della Germania. Un capo germanico, <b>Arminio</b>, ufficiale romano di origine germanica e cittadino romano, lo inganna e lo attacca. Le tre legioni sono distrutte. Augusto rinuncia a conquistare la Germania oltre il Reno. Leggi la parafrasi di Velleio Patercolo, storico contemporaneo, vicino a Tiberio.",
+      "spiegazioni_alternative": [
+        "9 d.C.: Varo e tre legioni distrutte. Il Reno resta il confine. Velleio incolpa Varo."
+      ],
+      "esempio_svolto": [
+        "Quante legioni restano dopo Teutoburgo, partendo da 28?",
+        "Le legioni perdute sono 3.",
+        "28 − 3 = <b>25</b>.",
+        "Secondo la tradizione, i numeri XVII, XVIII e XIX non furono più usati per altre legioni."
+      ],
+      "prova": {
+        "domanda": "Quale conseguenza ha Teutoburgo sulla politica di Augusto?",
+        "opzioni": [
+          "Raddoppia le conquiste in Germania oltre il Reno",
+          "Perde il controllo del Senato e dei consoli",
+          "Ritira tutte le legioni dall'Italia e dalla Gallia",
+          "Rinuncia a conquistare la Germania"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il Reno diventa il confine stabile verso la Germania libera."
+      },
+      "perche": "La sconfitta di Teutoburgo mostra che la frontiera non è sicura. Un testimone vicino a Tiberio dà la colpa a Varo. Anche questa è una scelta: così il disastro non ricade su Augusto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quante legioni restano dopo la sconfitta di Teutoburgo, partendo da 28 e perdendone 3?",
+      "risposta_numerica": 25,
+      "tolleranza": 0,
+      "suggerimento": "28 − 3.",
+      "spiegazione": "28 − 3 = 25 legioni."
+    },
+    {
+      "domanda": "Che cosa è l'aerarium militare?",
+      "opzioni": [
+        "Una flotta per proteggere il mare dai pirati",
+        "Una scuola per giovani ufficiali",
+        "Una cassa per i premi ai veterani",
+        "Un tribunale per i soldati"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Una cassa per i premi ai veterani",
+      "spiegazione": "Creato nel 6 d.C. con nuove tasse per i premi di fine servizio."
+    },
+    {
+      "domanda": "Quale caratteristica distingue le province imperiali da quelle senatorie?",
+      "opzioni": [
+        "Hanno le legioni e un governatore di Augusto",
+        "Hanno più abitanti e meno città di tutte",
+        "Pagano meno tasse al fisco imperiale",
+        "Sono in Italia e sotto il popolo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Hanno le legioni e un governatore di Augusto",
+      "spiegazione": "Le imperiali sono i territori di frontiera, con le legioni."
+    },
+    {
+      "domanda": "Perché l'Egitto è un caso particolare?",
+      "opzioni": [
+        "Perché è la provincia più povera di tutte",
+        "Perché è libero da ogni tassa romana",
+        "Perché ha un re ereditario e indipendente",
+        "Perché ha un prefetto che risponde ad Augusto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Perché ha un prefetto che risponde ad Augusto",
+      "spiegazione": "L'Egitto ricco di grano è sotto controllo diretto di Augusto."
+    },
+    {
+      "domanda": "Una legione ha circa 5.000 uomini. Quanti legionari hanno le 25 legioni dopo Teutoburgo?",
+      "risposta_numerica": 125000,
+      "tolleranza": 0,
+      "suggerimento": "25 × 5.000.",
+      "spiegazione": "25 × 5.000 = 125.000 (stima)."
+    },
+    {
+      "domanda": "Perché la «pace di Augusto» è anche un messaggio politico?",
+      "opzioni": [
+        "Perché nessun esercito si muove più dai suoi confini",
+        "Perché monumenti e poesia diffondono l'idea del buon governo",
+        "Perché il Senato proibisce per legge ogni guerra",
+        "Perché si abolisce la leva e si chiude il porto di Roma"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché monumenti e poesia diffondono l'idea del buon governo",
+      "spiegazione": "Monumenti, poeti e testi ufficiali costruiscono l'immagine di un'epoca di pace."
+    },
+    {
+      "domanda": "Quale fonte della lezione è più critica verso Augusto e il principato?",
+      "opzioni": [
+        "Le Res gestae",
+        "Tacito",
+        "L'Ara Pacis",
+        "Virgilio"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Tacito",
+      "spiegazione": "Tacito, un senatore che scrive un secolo dopo, riconosce i danni del regime."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2st-02-d",
+      "type": "completa",
+      "lez": "Z2st05",
+      "liv": "base",
+      "titolo": "Teutoburgo",
+      "min": 4,
+      "q": "Completa il testo.",
+      "righe": [
+        "Nel {{n:9}} d.C. tre legioni guidate da {{t:Varo|Publio Quintilio Varo}} furono distrutte nella selva di {{t:Teutoburgo}}.",
+        "Il capo dei Germani che le attaccò si chiamava {{t:Arminio}}.",
+        "Dopo la sconfitta il confine con la Germania resta lungo il {{t:Reno}}."
+      ]
+    },
+    {
+      "id": "esz2st-02-e",
+      "type": "problema",
+      "lez": "Z2st05",
+      "liv": "medio",
+      "titolo": "Quanto costa l'esercito",
+      "min": 7,
+      "q": "Fai un calcolo di ordine di grandezza. Ipotesi: ogni legione ha 5000 uomini; la paga di un legionario è 225 denari all'anno.",
+      "dati": [
+        "28 legioni prima di Teutoburgo",
+        "3 legioni distrutte",
+        "5000 uomini per legione",
+        "225 denari all'anno per legionario"
+      ],
+      "parti": [
+        {
+          "q": "Quanti legionari ci sono con 28 legioni?",
+          "sol": {
+            "v": 140000,
+            "tol": 0
+          },
+          "hint": [
+            "28 × 5000."
+          ],
+          "svolto": [
+            "28 × 5000 = 140 000."
+          ]
+        },
+        {
+          "q": "Quante legioni restano dopo la perdita di 3?",
+          "sol": {
+            "v": 25,
+            "tol": 0
+          },
+          "svolto": [
+            "28 − 3 = 25."
+          ]
+        },
+        {
+          "q": "Quanti legionari sono con 25 legioni?",
+          "sol": {
+            "v": 125000,
+            "tol": 0
+          },
+          "svolto": [
+            "25 × 5000 = 125 000."
+          ]
+        },
+        {
+          "q": "Quanti denari costa ogni anno la sola paga di 140 000 legionari?",
+          "sol": {
+            "v": 31500000,
+            "tol": 0
+          },
+          "hint": [
+            "140 000 × 225."
+          ],
+          "errs": [
+            {
+              "v": 630000,
+              "msg": "Hai usato 4,5 invece di 225."
+            }
+          ],
+          "svolto": [
+            "140 000 × 225 = 31 500 000 denari."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2st-02-f",
+      "type": "aperta",
+      "lez": "Z2st05",
+      "liv": "medio",
+      "titolo": "La pace di Augusto",
+      "min": 10,
+      "q": "Spiega che cosa si intende per «pace augustea» e perché non fu una pace senza guerre.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Dopo quale periodo arriva?",
+        "Che cosa succede ai confini?"
+      ],
+      "modello": "La pace augustea è il lungo periodo di stabilità interna che segue le guerre civili: nell'impero non ci sono più scontri fra generali romani. Ai confini però si continua a combattere, e l'esercito professionale controlla le province. Nel 9 d.C. la sconfitta di Teutoburgo mostra che la pace era garantita dalla forza militare.",
+      "concetti": [
+        {
+          "k": "civ",
+          "nome": "Fine delle guerre civili",
+          "sin": [
+            "guerre civili",
+            "stabilità",
+            "pace interna"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "con",
+          "nome": "Guerre ai confini",
+          "sin": [
+            "confini",
+            "frontier",
+            "Germani",
+            "Teutoburgo"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ese",
+          "nome": "Esercito",
+          "sin": [
+            "esercit",
+            "legion"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

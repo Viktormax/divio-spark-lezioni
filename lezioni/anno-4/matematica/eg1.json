@@ -1,0 +1,210 @@
+{
+  "id": "eg1",
+  "titolo": "sin x = a e cos x = a",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "\"Per quale angolo il seno vale 1/2?\" ha infinite risposte: ogni giro del cerchio ne porta di nuove. Qui impari a trovarle tutte con il cerchio, senza memorizzare niente a caso.",
+    "goals": [
+      "Risolvere sin x = a e cos x = a",
+      "Trovare le due soluzioni nel giro e scrivere la soluzione generale",
+      "Riconoscere i casi senza soluzione e i casi particolari"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per risolvere <b>sin x = a</b> disegna la retta orizzontale all'altezza a: i punti in cui taglia il cerchio sono gli angoli cercati. Di solito sono <b>due</b>, simmetrici rispetto all'asse y: x e π − x. Muovi a o scegli un valore.",
+      "spiegazioni_alternative": [
+        "Come una finestra orizzontale sul cerchio: guardi quali punti stanno a quell'altezza. Ne vedi uno a destra e uno a sinistra."
+      ],
+      "prova": {
+        "domanda": "sin x = 1/2: un angolo è 30°. L'altro nel giro è…",
+        "opzioni": [
+          "150°",
+          "60°",
+          "210°",
+          "330°"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "180° − 30° = 150°, il supplementare."
+      },
+      "perche": "Il seno è l'altezza del punto: cercare tutti gli angoli con altezza a significa cercare dove la retta y = a incontra il cerchio.",
+      "interattivo": true
+    },
+    {
+      "testo": "Dopo 2π il punto torna allo stesso posto: le soluzioni sono infinite. <b>Soluzione generale di sin x = a</b>: se α è una soluzione, allora <b>x = α + 2kπ</b> oppure <b>x = π − α + 2kπ</b>, con k intero. Se |a| > 1 non c'è nessuna soluzione: il seno non esce da [−1, 1]. Con il cursore porta a oltre 1 e guarda cosa succede.",
+      "spiegazioni_alternative": [
+        "Il seno è l'altezza di un punto che gira sulla circonferenza: dopo ogni giro il punto riparte da capo, per questo le soluzioni sono infinite (+2kπ). Per ogni altezza a ci sono due punti sulla circonferenza (uno a destra, uno a sinistra): α e π − α. Se a supera 1, non esiste nessun punto così in alto."
+      ],
+      "esempio_svolto": [
+        "Risolvere sin x = √2/2",
+        "Angolo noto: α = π/4.",
+        "Altra soluzione nel giro: π − π/4 = 3π/4.",
+        "<b>x = π/4 + 2kπ</b> oppure <b>x = 3π/4 + 2kπ</b>."
+      ],
+      "prova": {
+        "domanda": "L'equazione sin x = 2 ha soluzioni?",
+        "opzioni": [
+          "No, il seno non supera 1",
+          "Sì, due",
+          "Sì, infinite",
+          "Una sola"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La retta y = 2 sta fuori dal cerchio."
+      },
+      "perche": "Ogni giro completo riporta allo stesso punto: aggiungi 2π quante volte vuoi, anche all'indietro (k negativo).",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>cos x = a</b>: stavolta conta l'ascissa. Disegna la retta verticale x = a: taglia il cerchio in due punti simmetrici rispetto all'asse x, cioè α e −α. Soluzione generale: <b>x = ±α + 2kπ</b>.",
+      "spiegazioni_alternative": [
+        "Per il coseno guarda a destra e sinistra dell'asse y: x = a è una retta verticale. Le due soluzioni stanno una sopra e una sotto l'asse x."
+      ],
+      "esempio_svolto": [
+        "Risolvere cos x = −1/2",
+        "cos 60° = 1/2, ma serve −1/2: secondo e terzo quadrante.",
+        "Nel giro: 2π/3 e 4π/3 (cioè −2π/3 + 2π).",
+        "<b>x = ±2π/3 + 2kπ</b>."
+      ],
+      "prova": {
+        "domanda": "cos x = 0 con 0 ≤ x < 2π: le soluzioni sono…",
+        "opzioni": [
+          "π/2 e 3π/2",
+          "0 e π",
+          "π/2 soltanto",
+          "π/4 e 3π/4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ascissa 0: il punto è in cima o in fondo al cerchio."
+      },
+      "perche": "Il coseno è l'ascissa del punto. Due punti specchiati sull'asse x hanno la stessa ascissa.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Casi particolari</b>: sin x = 1 dà x = π/2 + 2kπ (una sola famiglia: la retta è tangente). sin x = 0 dà <b>x = kπ</b>. cos x = 1 dà x = 2kπ. cos x = 0 dà <b>x = π/2 + kπ</b>. Qui le due soluzioni coincidono o si fondono in un'unica formula.",
+      "spiegazioni_alternative": [
+        "Quando l'altezza è 1 (o 0) non ci sono due punti diversi ma uno solo: il punto più alto della circonferenza, a π/2. Le due formule \"α + 2kπ\" e \"π − α + 2kπ\" danno lo stesso risultato, quindi ne basta una."
+      ],
+      "prova": {
+        "domanda": "Le soluzioni di sin x = 0 sono…",
+        "opzioni": [
+          "x = kπ",
+          "x = 2kπ",
+          "x = π/2 + kπ",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0, π, 2π, −π…: tutti i multipli di π."
+      },
+      "perche": "Con la retta tangente le due soluzioni coincidono. Per sin x = 0 sono 0 e π, che distano π: si scrivono insieme come kπ.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "sin x = 1/2, con 0 ≤ x < 2π. Le soluzioni sono…",
+      "opzioni": [
+        "π/6 e 5π/6",
+        "π/6 e 7π/6",
+        "π/3 e 2π/3",
+        "π/6 e 11π/6"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/6 e 5π/6",
+      "spiegazione": "α = π/6 e π − π/6 = 5π/6."
+    },
+    {
+      "domanda": "cos x = √3/2, con 0 ≤ x < 2π. Le soluzioni sono…",
+      "opzioni": [
+        "π/6 e 11π/6",
+        "π/6 e 5π/6",
+        "π/3 e 5π/3",
+        "π/6 e 7π/6"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "π/6 e 11π/6",
+      "spiegazione": "±π/6, cioè π/6 e 2π − π/6 = 11π/6."
+    },
+    {
+      "domanda": "Quante soluzioni ha sin x = 3/2?",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "Il seno sta tra −1 e 1.",
+      "spiegazione": "Nessuna."
+    },
+    {
+      "domanda": "Le soluzioni di cos x = −1 sono…",
+      "opzioni": [
+        "x = π + 2kπ",
+        "x = 2kπ",
+        "x = π/2 + kπ",
+        "x = kπ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "x = π + 2kπ",
+      "spiegazione": "Ascissa −1: il punto a sinistra, angolo π."
+    },
+    {
+      "domanda": "sin x = −√3/2, con 0 ≤ x < 2π. Le soluzioni sono…",
+      "opzioni": [
+        "4π/3 e 5π/3",
+        "π/3 e 2π/3",
+        "2π/3 e 4π/3",
+        "5π/6 e 7π/6"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "4π/3 e 5π/3",
+      "spiegazione": "Altezza negativa: terzo e quarto quadrante, riferimento π/3."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-eg1-a",
+      "type": "equazione",
+      "sub": "eq",
+      "lez": "eg1",
+      "liv": "base",
+      "titolo": "sin x = 1/2",
+      "q": "Risolvi nell’intervallo [0; 2π). Separa le soluzioni con il punto e virgola. Scrivi π come «pi».",
+      "eq": "sin(x)=1/2",
+      "int": [
+        "0",
+        "2*pi"
+      ],
+      "intTxt": "[0; 2π)",
+      "sol": [
+        "pi/6",
+        "5*pi/6"
+      ],
+      "hint": [
+        "Il seno vale 1/2 in due punti del cerchio: uno nel primo quadrante, uno nel secondo."
+      ],
+      "svolto": [
+        "sin x = 1/2 per x = π/6 e per x = π − π/6 = 5π/6."
+      ]
+    },
+    {
+      "id": "esm4-eg1-b",
+      "type": "equazione",
+      "sub": "diseq",
+      "lez": "eg1",
+      "liv": "medio",
+      "titolo": "sin x > 1/2",
+      "q": "Risolvi la disequazione nell’intervallo [0; 2π). Scrivi per esempio «pi/6<x<pi».",
+      "dis": "sin(x)>1/2",
+      "int": [
+        "0",
+        "2*pi"
+      ],
+      "intTxt": "[0; 2π)",
+      "ans": "pi/6<x<5pi/6",
+      "hint": [
+        "Sul cerchio il seno è l’altezza: dove l’altezza supera 1/2?"
+      ],
+      "svolto": [
+        "sin x > 1/2 per <b>π/6 &lt; x &lt; 5π/6</b>."
+      ]
+    }
+  ]
+}

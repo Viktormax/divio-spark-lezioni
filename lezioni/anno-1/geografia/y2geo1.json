@@ -1,0 +1,160 @@
+{
+  "id": "y2geo1",
+  "titolo": "I rilievi: montagne, colline, altopiani, curve di livello e pendenza",
+  "anno": 1,
+  "materia": "Geografia",
+  "introduzione": {
+    "hook": "Una cartina con le linee marroni sembra un disegno astratto, ma ogni linea è una quota precisa. Se impari a leggerle, da una carta capisci dove sale una strada, dove scorre un fiume e quanto fatica fai a salire.",
+    "goals": [
+      "Distinguere montagna, collina, altopiano e pianura",
+      "Spiegare come nascono le montagne (orogenesi, vulcani, erosione)",
+      "Leggere le curve di livello e calcolare un dislivello",
+      "Calcolare una pendenza in percentuale"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Quota assoluta</b>: altezza sul livello del mare. <b>Quota relativa</b> (dislivello): differenza di altezza tra due punti. Orientativamente: la <b>pianura</b> è bassa e quasi piana (sotto circa 200 m), la <b>collina</b> ha rilievi arrotondati fino a circa 600 m, la <b>montagna</b> supera questa soglia con forti dislivelli, l'<b>altopiano</b> è un'area elevata e piatta, delimitata da versanti ripidi. I criteri ufficiali (ad esempio quelli ISTAT) usano soglie leggermente diverse. Le montagne nascono soprattutto dall'<b>orogenesi</b>: lo scontro tra placche solleva la crosta (Alpi, Appennini, Himalaya). Altri modi: <b>vulcani</b> (Etna, Vesuvio) e <b>erosione</b> che scolpisce gli altipiani in rilievi isolati.",
+      "approfondimento": "Casi limite. Le soglie tra pianura, collina e montagna non sono universali: dipendono dal paese e dal criterio (altitudine, dislivello). Un altopiano può essere altissimo (Tibet, oltre 4.000 m) e rimanere piatto. Il Monte Bianco misura circa 4.806 m: la quota ufficiale viene rimisurata e varia di qualche decimetro (la neve sulla vetta cambia), perciò si trova scritta con valori leggermente diversi. Errore tipico: confondere quota assoluta e dislivello (un rilievo di 600 m sul mare, a 500 m di quota di partenza, ha solo 100 m di dislivello).",
+      "spiegazioni_alternative": [
+        "Quota = riferita al mare. Dislivello = differenza tra due quote: sottrai.",
+        "Origine: orogenesi (scontro tra placche) → catene; vulcanismo → coni; erosione → rilievi residui."
+      ],
+      "esempio_svolto": [
+        "Quota e dislivello",
+        "Dati: un rifugio è a 2.150 m; il passo vicino è a 2.600 m.",
+        "La quota assoluta del rifugio è 2.150 m, quella del passo è 2.600 m.",
+        "Dislivello = 2.600 − 2.150 = 450 m.",
+        "Se cammini dal rifugio al passo, sali di 450 m."
+      ],
+      "prova": {
+        "domanda": "Un'escursionista parte da una valle a 1.200 m e arriva a una cima a 2.850 m. Qual è il dislivello?",
+        "opzioni": [
+          "1.650 m",
+          "2.850 m",
+          "4.050 m",
+          "1.200 m"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si sottraggono le quote: 2.850 − 1.200 = 1.650 m."
+      },
+      "perche": "Le quote e le forme dei rilievi decidono dove si vive e come: sulle Alpi insediamenti nelle valli, sugli Appennini borghi sui crinali, in pianura le grandi città. Capire come nasce un rilievo spiega perché ha una certa forma.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le <b>curve di livello</b> (isoipse) uniscono i punti che hanno la stessa quota. La differenza di quota tra due curve vicine si chiama <b>equidistanza</b> (ad esempio 20 m). Regole di lettura: curve <b>vicine</b> = pendio ripido; curve <b>distanti</b> = pendio dolce; curve <b>chiuse concentriche</b> = cima (se le quote crescono verso il centro) o depressione (se calano); curve a <b>V</b> con la punta verso monte = valle, curve a V con la punta verso valle = crinale o sperone. Le curve non si incrociano mai, tranne in rari casi di strapiombo.",
+      "approfondimento": "Casi limite. Le curve «direttrici» (ogni quinta curva) sono più spesse e hanno la quota scritta. Per capire se un cerchio concentrico è una cima o una depressione servono le quote o il segno (nelle carte le depressioni hanno trattini rivolti all'interno). L'acqua scorre sempre perpendicolare alle curve, nel verso della discesa. Errore tipico: dire che curve fitte significano «più alto»: indicano un pendio più ripido, non una quota maggiore.",
+      "spiegazioni_alternative": [
+        "Pendenza ripida → curve fitte. Piana → curve rade. Valle → V verso monte.",
+        "Per sapere se sali o scendi guarda i numeri sulle curve direttrici."
+      ],
+      "esempio_svolto": [
+        "Calcola il dislivello",
+        "Carta con equidistanza 20 m. Il punto A è sulla curva a 400 m. Tra A e B ci sono 5 curve da attraversare, B è più in alto.",
+        "Ogni curva attraversata aggiunge 20 m: 5 × 20 = 100 m.",
+        "Quota di B = 400 + 100 = 500 m.",
+        "Dislivello A-B = 100 m."
+      ],
+      "prova": {
+        "domanda": "In una carta con equidistanza di 25 m, vai dal punto A (quota 300 m) al punto B attraversando 6 curve, tutte in salita. A che quota è B?",
+        "opzioni": [
+          "325 m",
+          "150 m",
+          "600 m",
+          "450 m"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "6 curve × 25 m = 150 m di dislivello; 300 + 150 = 450 m."
+      },
+      "perche": "Il disegno con le curve trasforma uno spazio a tre dimensioni in due. Con poche regole puoi dire dove sale un sentiero, dove scorre l'acqua e dove conviene costruire.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>La pendenza</b> misura quanto ripido è un percorso: <b>pendenza % = dislivello / distanza orizzontale × 100</b>. Una pendenza del 10 % significa 10 m di dislivello ogni 100 m in orizzontale. Per calcolarla dalla carta serve la distanza reale: <b>distanza reale = distanza sulla carta × denominatore della scala</b>. Esempio: 4 cm su una carta 1:25.000 sono 4 × 25.000 = 100.000 cm = 1.000 m. Prova a cambiare dislivello e distanza nel simulatore.",
+      "approfondimento": "Casi limite. La pendenza in % può superare il 100 % (oltre 45°): 100 % corrisponde a 45°, non a 90°. La distanza da usare è quella <i>orizzontale</i>, non quella lungo il pendio: per pendenze piccole la differenza è trascurabile, per pendenze forti no. Errore tipico: dividere il dislivello per la distanza sulla carta senza trasformarla in metri reali (ad esempio usare i centimetri).",
+      "spiegazioni_alternative": [
+        "Percentuale = (dislivello ÷ distanza orizzontale) × 100, entrambi in metri.",
+        "Conversione scala: cm sulla carta × denominatore = cm reali; poi dividi per 100 per i metri."
+      ],
+      "esempio_svolto": [
+        "Pendenza di un sentiero",
+        "Dati: carta 1:25.000. Tra A e B ci sono 3 cm in linea d'aria. Dislivello 100 m.",
+        "Distanza reale: 3 × 25.000 = 75.000 cm = 750 m.",
+        "Pendenza = 100 / 750 × 100 = 13,3 %.",
+        "Risultato: pendenza media circa 13 %, un sentiero abbastanza ripido."
+      ],
+      "prova": {
+        "domanda": "Un sentiero sale di 120 m su 800 m di distanza orizzontale. Qual è la pendenza?",
+        "opzioni": [
+          "1,5 %",
+          "15 %",
+          "6,7 %",
+          "120 %"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "120 / 800 = 0,15, cioè 15 %."
+      },
+      "perche": "La pendenza ti dice se un tratto è percorribile in bici, se serve una strada con tornanti, se un versante è soggetto a frane. Su una strada una pendenza del 10 % è già impegnativa.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Su una carta 1:50.000 la distanza tra due rifugi è 6 cm. Quanti metri sono in realtà?",
+      "risposta_numerica": 3000,
+      "tolleranza": 0,
+      "suggerimento": "6 cm × 50.000 = 300.000 cm; poi converti in metri.",
+      "spiegazione": "6 × 50.000 = 300.000 cm = 3.000 m."
+    },
+    {
+      "domanda": "I due rifugi sono a 1.800 m e 2.250 m di quota. Calcola la pendenza media del percorso (distanza reale di 3.000 m), in percentuale.",
+      "risposta_numerica": 15,
+      "tolleranza": 0.2,
+      "suggerimento": "Dislivello = 2.250 − 1.800; poi dividi per la distanza e moltiplica per 100.",
+      "spiegazione": "Dislivello 450 m; 450 / 3.000 × 100 = 15 %."
+    },
+    {
+      "domanda": "In una carta le curve di livello sono molto vicine su un lato di una cima e rade sull'altro. Che cosa indica?",
+      "opzioni": [
+        "Due cime della stessa quota",
+        "Un versante ripido e uno dolce",
+        "Una pianura molto estesa",
+        "Un lago sul lato ripido"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un versante ripido e uno dolce",
+      "spiegazione": "Curve fitte = pendio ripido; curve rade = pendio dolce."
+    },
+    {
+      "domanda": "Quale affermazione sull'orogenesi è corretta?",
+      "opzioni": [
+        "Le catene montuose nascono dall'accumulo di sedimenti nei laghi",
+        "Le catene montuose nascono dai terremoti delle pianure",
+        "Le catene montuose nascono soprattutto dallo scontro tra placche",
+        "Le catene montuose nascono solo dall'erosione dei fiumi"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Le catene montuose nascono soprattutto dallo scontro tra placche",
+      "spiegazione": "Lo scontro tra placche solleva e piega la crosta formando le catene."
+    },
+    {
+      "domanda": "Due punti hanno quota 450 m e 1.050 m. In carta (equidistanza 50 m) quante curve di livello si attraversano al minimo passando dall'uno all'altro?",
+      "risposta_numerica": 12,
+      "tolleranza": 0,
+      "suggerimento": "Dislivello 600 m; ogni curva è 50 m.",
+      "spiegazione": "1.050 − 450 = 600 m; 600 / 50 = 12 curve."
+    },
+    {
+      "domanda": "Quale delle seguenti indica una depressione chiusa nelle curve di livello?",
+      "opzioni": [
+        "Curve chiuse concentriche con quote in calo verso il centro",
+        "Curve a V con punta verso monte, quote in salita",
+        "Curve parallele e rade lungo un versante dolce",
+        "Curve chiuse concentriche con quote in aumento al centro"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Curve chiuse concentriche con quote in calo verso il centro",
+      "spiegazione": "Se le quote calano verso l'interno si tratta di una conca, non di una cima."
+    }
+  ]
+}

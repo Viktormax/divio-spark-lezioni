@@ -1,0 +1,199 @@
+{
+  "id": "y3c6",
+  "titolo": "Le leggi dei gas: Boyle, Charles, Gay-Lussac",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Un pneumatico si gonfia, una bombola si scalda, una siringa tappata resiste quando premi lo stantuffo. Tre grandezze, pressione, volume e temperatura, sono legate da leggi semplici. Capire quale resta costante in ciascuna situazione è metà del problema.",
+    "goals": [
+      "Enunciare le leggi di Boyle, Charles e Gay-Lussac con le relative condizioni",
+      "Usare sempre la temperatura assoluta nei calcoli",
+      "Combinare le tre leggi nell'equazione dei gas a quantità costante",
+      "Risolvere problemi con più trasformazioni e controllare i risultati"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Boyle (T e n costanti)</b>: <b>P·V = costante</b>. Se il volume si dimezza la pressione raddoppia (iperbole). Una siringa da 5,0 L a 1,0 atm viene compressa a 2,0 L: P₂ = P₁V₁/V₂ = 1,0 · 5,0/2,0 = <b>2,5 atm</b>. Interpretazione: le particelle urtano più spesso le pareti perché hanno meno spazio. Prova nella simulazione (Boyle) cambiando la pressione.",
+      "esempio_svolto": [
+        "5,0 L di gas a 1,0 atm compressi isotermicamente a 2,0 L. Pressione finale; poi il volume a 0,50 atm.",
+        "P₂ = 1,0 · 5,0/2,0 = <b>2,5 atm</b>.",
+        "A 0,50 atm: V = 1,0 · 5,0/0,50 = <b>10 L</b> (la pressione dimezza, il volume raddoppia)."
+      ],
+      "prova": {
+        "domanda": "A temperatura costante, se la pressione triplica il volume…",
+        "opzioni": [
+          "diventa triplo",
+          "diventa un terzo",
+          "resta uguale",
+          "diventa la metà"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "P·V costante: P ×3 → V ÷3."
+      },
+      "perche": "A temperatura costante l'energia cinetica media delle particelle non cambia; a volume minore urtano le pareti più spesso e la pressione cresce in proporzione inversa.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Charles (P e n costanti)</b>: <b>V/T = costante</b>, con T in kelvin. 10 L a 300 K portati a 450 K occupano 10 · 450/300 = <b>15 L</b>. In °C le due leggi non sono proporzionali: 27 °C → 127 °C non fa V × 127/27 ma V × 400/300. Estrapolando il volume a zero si trova la temperatura di −273,15 °C: lo <b>zero assoluto</b>. Il rapporto V/T costante vale solo per un gas ideale e per temperature non troppo basse (poi il gas liquefa).",
+      "esempio_svolto": [
+        "Un palloncino di 10 L a 27 °C viene portato a 127 °C a pressione costante. Volume finale. Perché non basta il rapporto in °C?",
+        "T₁ = 300 K; T₂ = 400 K.",
+        "V₂ = 10 · 400/300 = <b>13,3 L</b>.",
+        "Con i °C si avrebbe 10 · 127/27 = 47 L: assurdo."
+      ],
+      "prova": {
+        "domanda": "A pressione costante, scaldando un gas da 200 K a 400 K il volume…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta uguale",
+          "cresce di 200 L"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "V/T costante: T × 2 → V × 2."
+      },
+      "perche": "Nei problemi bisogna scrivere T in kelvin <b>prima</b> di sostituire. L'errore più comune è usare i gradi Celsius: il risultato sembra plausibile ma è sbagliato di molto.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Gay-Lussac (V e n costanti)</b>: <b>P/T = costante</b>. Una bombola a 2,0 atm e 300 K viene scaldata a 450 K: P₂ = 2,0 · 450/300 = <b>3,0 atm</b>. Una lattina spray da 3,0 atm a 20 °C portata a 120 °C: P₂ = 3,0 · 393,15/293,15 = <b>4,0 atm</b>: per questo le lattine non vanno lasciate al sole o sul fuoco. Il pneumatico che a 15 °C ha 2,2 bar (assoluti) a 35 °C arriva a 2,2 · 308,15/288,15 = <b>2,35 bar</b>.",
+      "esempio_svolto": [
+        "Una lattina a 3,0 atm e 20 °C viene scaldata a 120 °C. Pressione finale; di quanto è aumentata?",
+        "T₁ = 293,15 K; T₂ = 393,15 K.",
+        "P₂ = 3,0 · 393,15/293,15 = <b>4,02 atm</b> (≈ 4,0 atm).",
+        "Aumento: +1,0 atm, cioè +34%."
+      ],
+      "prova": {
+        "domanda": "In un recipiente rigido la temperatura assoluta si triplica. La pressione…",
+        "opzioni": [
+          "si riduce a un terzo",
+          "resta uguale",
+          "si triplica",
+          "aumenta di 3 atm"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "P/T costante."
+      },
+      "perche": "Se il volume non può cambiare, l'aumento di agitazione termica si traduce tutto in pressione. In un contenitore rigido il pericolo di scoppio è maggiore proprio perché V non può aumentare.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Legge combinata</b> (quantità costante di gas): <b>P₁V₁/T₁ = P₂V₂/T₂</b>. Esempio: 4,0 L a 1,0 atm e 300 K (27 °C) portati a 2,0 atm e 400 K: V₂ = V₁ · (P₁/P₂) · (T₂/T₁) = 4,0 · (1,0/2,0) · (400/300) = <b>2,67 L</b>. Le tre leggi sono casi particolari: T costante (Boyle), P costante (Charles), V costante (Gay-Lussac). Si controlla il segno di ogni correzione: più pressione → meno volume; più temperatura → più volume.",
+      "esempio_svolto": [
+        "4,0 L a 1,0 atm e 27 °C vengono portati a 2,0 atm e 127 °C. Volume finale.",
+        "T₁ = 300 K, T₂ = 400 K.",
+        "Fattore pressione: 1,0/2,0 = 0,50; fattore temperatura: 400/300 = 1,33.",
+        "V₂ = 4,0 · 0,50 · 1,33 = <b>2,67 L</b>."
+      ],
+      "prova": {
+        "domanda": "Quale effetto riduce il volume di un gas?",
+        "opzioni": [
+          "aumentare la temperatura",
+          "aumentare la pressione",
+          "diminuire la pressione",
+          "aggiungere calore a P costante"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Per Boyle V ∝ 1/P."
+      },
+      "perche": "Per non sbagliare i rapporti, scrivi ogni fattore e chiedi \"ci aspettiamo che il volume aumenti o diminuisca?\". Qui il fattore di pressione (1/2) lo riduce, quello di temperatura (4/3) lo aumenta, il totale (2/3) è la combinazione."
+    },
+    {
+      "testo": "<b>Errori tipici</b>: (1) usare i °C; (2) capovolgere i rapporti; (3) applicare le leggi quando cambia la quantità di gas (allora serve l'equazione di stato); (4) scambiare pressione assoluta e relativa (il manometro del pneumatico segna la differenza rispetto all'atmosfera: 2,2 bar sul manometro sono 3,2 bar assoluti); (5) sbagliare le unità di P (1 atm = 1,013 bar = 101 325 Pa = 760 mmHg); (6) dimenticare che il volume del gas è quello del recipiente, non del gas \"ideale\".",
+      "esempio_svolto": [
+        "Un manometro segna 2,2 bar (relativi) a 15 °C. Pressione assoluta e relativa a 35 °C a V costante (patm = 1,0 bar).",
+        "P assoluta iniziale: 2,2 + 1,0 = 3,2 bar.",
+        "P₂ = 3,2 · 308,15/288,15 = <b>3,42 bar</b> assoluti.",
+        "Relativa: 3,42 − 1,0 = <b>2,42 bar</b> (non 2,35: il calcolo con la pressione relativa è sbagliato)."
+      ],
+      "prova": {
+        "domanda": "Un manometro segna 1,5 bar relativi a pressione atmosferica di 1,0 bar. La pressione assoluta è…",
+        "opzioni": [
+          "2,5 bar",
+          "1,5 bar",
+          "0,5 bar",
+          "1,0 bar"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Assoluta = relativa + atmosferica."
+      },
+      "perche": "La pressione assoluta è quella reale del gas; il manometro dà la differenza con l'atmosfera. Nelle leggi dei gas si usa sempre quella assoluta."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "5,0 L di gas a 1,0 atm vengono compressi a 2,0 L a T costante. Pressione finale (atm):",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.01,
+      "suggerimento": "P₁V₁ = P₂V₂.",
+      "spiegazione": "1,0 · 5,0/2,0 = 2,5."
+    },
+    {
+      "domanda": "10 L a 300 K sono portati a 450 K a P costante. Volume finale (L):",
+      "risposta_numerica": 15,
+      "tolleranza": 0.05,
+      "suggerimento": "V/T costante.",
+      "spiegazione": "10 · 450/300 = 15."
+    },
+    {
+      "domanda": "2,0 atm e 300 K in recipiente rigido; si scalda a 450 K. Pressione finale (atm):",
+      "risposta_numerica": 3,
+      "tolleranza": 0.02,
+      "suggerimento": "P/T costante.",
+      "spiegazione": "2,0 · 450/300 = 3,0."
+    },
+    {
+      "domanda": "4,0 L a 1,0 atm e 27 °C vengono portati a 2,0 atm e 127 °C. Volume finale (L, due decimali):",
+      "risposta_numerica": 2.67,
+      "tolleranza": 0.02,
+      "suggerimento": "Converti in kelvin.",
+      "spiegazione": "4,0 · 0,50 · 400/300 = 2,67."
+    },
+    {
+      "domanda": "Una lattina a 3,0 atm e 20 °C viene scaldata a 120 °C a V costante. Pressione finale (atm):",
+      "risposta_numerica": 4.02,
+      "tolleranza": 0.05,
+      "suggerimento": "T in kelvin.",
+      "spiegazione": "3,0 · 393,15/293,15 = 4,02."
+    },
+    {
+      "domanda": "Un gas occupa 6,0 L a 2,0 atm. Quale volume (L) occuperebbe a 0,50 atm, a T costante?",
+      "risposta_numerica": 24,
+      "tolleranza": 0.1,
+      "suggerimento": "P·V costante.",
+      "spiegazione": "2,0 · 6,0/0,50 = 24."
+    },
+    {
+      "domanda": "Quale legge dei gas ha come condizione \"volume costante\"?",
+      "opzioni": [
+        "Boyle",
+        "Charles",
+        "Gay-Lussac",
+        "Avogadro"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Gay-Lussac",
+      "spiegazione": "P/T costante a V costante."
+    },
+    {
+      "domanda": "Perché nelle leggi dei gas si usa la temperatura assoluta?",
+      "opzioni": [
+        "serve uno zero assoluto",
+        "i °C sono negativi",
+        "per pura comodità",
+        "il kelvin è più grande"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "serve uno zero assoluto",
+      "spiegazione": "Solo con lo zero assoluto come origine vale la proporzionalità."
+    },
+    {
+      "domanda": "Un manometro segna 2,2 bar relativi a 15 °C (patm = 1,0 bar). A 35 °C e V costante la pressione assoluta (bar, due decimali) diventa:",
+      "risposta_numerica": 3.42,
+      "tolleranza": 0.03,
+      "suggerimento": "Prima la pressione assoluta iniziale.",
+      "spiegazione": "3,2 · 308,15/288,15 = 3,42."
+    }
+  ]
+}

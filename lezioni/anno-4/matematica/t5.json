@@ -1,0 +1,191 @@
+{
+  "id": "t5",
+  "titolo": "Triangoli rettangoli",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Come misuri l'altezza di un albero senza arrampicarti? Misuri la distanza da cui lo guardi e l'angolo con cui vedi la cima. La trigonometria fa il resto. È il modo con cui si misurano palazzi, montagne e anche la distanza della Luna.",
+    "goals": [
+      "Riconoscere ipotenusa, cateto opposto e cateto adiacente",
+      "Scegliere la funzione giusta in base ai lati che hai",
+      "Risolvere un triangolo rettangolo passo passo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In un triangolo rettangolo guardi un angolo acuto α. I lati prendono nomi in base ad α: <b>ipotenusa</b> (di fronte all'angolo retto, la più lunga), <b>cateto opposto</b> (di fronte ad α), <b>cateto adiacente</b> (accanto ad α).",
+      "spiegazioni_alternative": [
+        "Mettiti nel vertice di α e guarda: quello che hai di fronte è l'opposto. Quello che ti sta accanto (e non è l'ipotenusa) è l'adiacente."
+      ],
+      "perche": "I nomi opposto e adiacente cambiano se guardi l'altro angolo. Prima scegli α, poi dai i nomi ai lati.",
+      "interattivo": true
+    },
+    {
+      "testo": "Ricollega tutto al cerchio unitario: ingrandisci il triangolo di un fattore c, i lati si moltiplicano per c. Quindi <b>opposto = c · sin α</b> e <b>adiacente = c · cos α</b>.",
+      "approfondimento": "Questa è la vera forza della trigonometria: i rapporti dipendono solo dall'angolo. Misuri un angolo e una distanza facile, e ottieni lunghezze impossibili da misurare direttamente.",
+      "spiegazioni_alternative": [
+        "È come una fotocopia ingrandita: le proporzioni non cambiano. sin α è la proporzione \"altezza / ipotenusa\" di quella forma."
+      ],
+      "prova": {
+        "domanda": "Ipotenusa 20 e angolo 30°. Quanto misura il cateto opposto?",
+        "opzioni": [
+          "5",
+          "10",
+          "17,3",
+          "20"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "20 · sin 30° = 20 · 1/2 = 10."
+      },
+      "perche": "Triangoli con gli stessi angoli sono simili: i rapporti tra i lati non cambiano. Per questo sin α = opposto / ipotenusa vale per qualsiasi triangolo, non solo per raggio 1.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se conosci un cateto usa la tangente: <b>opposto = adiacente · tan α</b>. È la formula dell'albero: distanza dall'albero × tan(angolo con cui vedi la cima) = altezza.",
+      "spiegazioni_alternative": [
+        "Scegli la funzione in base ai lati: opposto e adiacente → tan. Opposto e ipotenusa → sin. Adiacente e ipotenusa → cos."
+      ],
+      "esempio_svolto": [
+        "Altezza di un albero",
+        "Stai a 20 m dall'albero e vedi la cima con angolo 30°.",
+        "altezza = 20 · tan 30° = 20 · √3/3 = 20√3/3.",
+        "Resta in forma esatta: <b>20√3/3 m</b>. Con √3 ≈ 1,73 sono circa 11,5 m (più l'altezza dei tuoi occhi)."
+      ],
+      "prova": {
+        "domanda": "Quale funzione lega cateto opposto e cateto adiacente?",
+        "opzioni": [
+          "sin",
+          "cos",
+          "tan",
+          "nessuna"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "tan α = opposto / adiacente."
+      },
+      "perche": "Perché non il seno? Il seno richiede l'ipotenusa, cioè la distanza fino alla cima, che non puoi misurare. La tangente usa solo cateti: il terreno e l'altezza.",
+      "interattivo": true
+    },
+    {
+      "testo": "Metodo fisso per ogni problema: 1) disegna e segna α, 2) etichetta i lati, 3) scegli la funzione in base ai lati che hai e che cerchi, 4) risolvi. Per trovare un angolo si usano le funzioni inverse <b>arcsin, arccos, arctan</b>.",
+      "approfondimento": "Sulla calcolatrice arcsin è il tasto \"sin⁻¹\": dato il rapporto, ti restituisce l'angolo. Controlla che sia in gradi (DEG) o in radianti (RAD) come ti serve.",
+      "spiegazioni_alternative": [
+        "Pensa a una ricetta: stessi quattro passi ogni volta, cambiano solo gli ingredienti."
+      ],
+      "esempio_svolto": [
+        "Trovare un angolo",
+        "Cateto opposto 3, ipotenusa 6.",
+        "sin α = opposto / ipotenusa = 3/6 = <b>1/2</b>.",
+        "α = arcsin(1/2) = <b>30°</b>."
+      ],
+      "perche": "I problemi cambiano i numeri ma non i passi. Con un metodo fisso diventano meccanici, e meno ansiosi.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Ipotenusa 10, angolo 30°. Quanto misura il cateto opposto?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.02,
+      "suggerimento": "opposto = c · sin 30° = 10 · 1/2.",
+      "spiegazione": "10 · 1/2 = 5."
+    },
+    {
+      "domanda": "Ipotenusa 8, angolo 60°. Quanto misura il cateto adiacente?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.02,
+      "suggerimento": "adiacente = c · cos 60°.",
+      "spiegazione": "8 · 1/2 = 4."
+    },
+    {
+      "domanda": "Quale formula dà il cateto opposto ad α, conoscendo l'ipotenusa c?",
+      "opzioni": [
+        "c · cos α",
+        "c · sin α",
+        "c / sin α",
+        "c · tan α"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "c · sin α",
+      "spiegazione": "sin α = opposto / c, quindi opposto = c · sin α."
+    },
+    {
+      "domanda": "Cateto adiacente 6, angolo 45°. Quanto misura il cateto opposto?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.02,
+      "suggerimento": "opposto = adiacente · tan 45°.",
+      "spiegazione": "6 · 1 = 6."
+    },
+    {
+      "domanda": "Ipotenusa 12, angolo 60°. Cateto opposto, con 2 decimali?",
+      "risposta_numerica": 10.39,
+      "tolleranza": 0.03,
+      "suggerimento": "12 · sin 60° = 12 · √3/2 = 6√3.",
+      "spiegazione": "6√3 ≈ 10,39."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esm4-t5-a",
+      "type": "problema",
+      "lez": "t5",
+      "liv": "base",
+      "titolo": "Triangolo rettangolo con un angolo noto",
+      "q": "In un triangolo rettangolo l’ipotenusa misura 10 cm e un angolo acuto α è di 30°.",
+      "dati": [
+        "ipotenusa = 10 cm",
+        "α = 30°"
+      ],
+      "incognite": "i due cateti e l’area",
+      "parti": [
+        {
+          "q": "Quanto misura il cateto opposto ad α?",
+          "sol": {
+            "v": 5,
+            "u": "cm",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Cateto opposto = ipotenusa · sin α."
+          ],
+          "svolto": [
+            "c₁ = 10 · sin 30° = 10 · 1/2 = 5 cm."
+          ]
+        },
+        {
+          "q": "Quanto misura il cateto adiacente ad α? (due decimali)",
+          "sol": {
+            "v": 8.66,
+            "u": "cm",
+            "tolRel": 0.003
+          },
+          "hint": [
+            "Cateto adiacente = ipotenusa · cos α."
+          ],
+          "errs": [
+            {
+              "v": 5,
+              "msg": "5 cm è il cateto opposto. Per l’adiacente serve il coseno."
+            }
+          ],
+          "svolto": [
+            "c₂ = 10 · cos 30° = 10 · √3/2 = 5√3 ≈ 8,66 cm."
+          ]
+        },
+        {
+          "q": "Calcola l’area del triangolo. (due decimali)",
+          "sol": {
+            "v": 21.65,
+            "u": "cm^2",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "Area = cateto · cateto / 2."
+          ],
+          "svolto": [
+            "A = 5 · 5√3 / 2 = 25√3/2 ≈ 21,65 cm²."
+          ]
+        }
+      ]
+    }
+  ]
+}

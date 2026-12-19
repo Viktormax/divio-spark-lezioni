@@ -1,0 +1,350 @@
+{
+  "id": "Z4s18",
+  "titolo": "La Costituzione degli Stati Uniti",
+  "anno": 4,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Quattro mesi di discussioni a porte chiuse, nell'estate del 1787. Ne escono sette articoli che reggono ancora oggi. Si litiga su tutto: sul peso degli Stati grandi e piccoli, sui poteri del governo, sulla schiavitù.",
+    "goals": [
+      "Spiegare perché gli Articoli della Confederazione falliscono",
+      "Descrivere la Convenzione di Filadelfia (1787), il federalismo e la separazione dei poteri",
+      "Spiegare il compromesso dei tre quinti e il nodo della schiavitù",
+      "Descrivere il Bill of Rights (1791)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Dopo l'indipendenza gli Stati sono uniti dagli <b>Articoli della Confederazione</b> (in vigore dal 1781). Il governo centrale è debole: il Congresso ha un voto per Stato, <b>non può imporre tasse</b>, non regola il commercio tra gli Stati, non ha un presidente. Per modificare gli Articoli serve l'unanimità. Nel 1786-87 la ribellione di contadini indebitati nel Massachusetts (rivolta di Shays) mostra che il governo non ha i mezzi per mantenere l'ordine. Confronta i due sistemi.",
+      "spiegazioni_alternative": [
+        "Confederazione: governo debole, niente tasse, niente presidente."
+      ],
+      "esempio_svolto": [
+        "Perché fallisce",
+        "Se per tassare serve il consenso di tutti i tredici Stati, basta che uno dica no: il governo resta senza soldi."
+      ],
+      "prova": {
+        "domanda": "Quale limite aveva il Congresso della Confederazione?",
+        "opzioni": [
+          "Non poteva riunirsi",
+          "Non poteva imporre tasse",
+          "Non aveva Stati membri",
+          "Non poteva votare"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Doveva chiedere i fondi agli Stati."
+      },
+      "perche": "Gli Stati Uniti nascono come una lega di Stati sovrani. Il problema è che una lega di Stati sovrani non riesce a pagare i debiti né a difendersi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nel <b>maggio 1787</b> i delegati si riuniscono a Filadelfia per rivedere gli Articoli. Sono 55 in tutto, di dodici Stati (il Rhode Island non manda nessuno), presieduti da Washington. Decidono di scrivere una <b>nuova Costituzione</b> e di tenere segreti i lavori. Il 17 settembre la firmano 39 delegati. Entra in vigore quando nove Stati su tredici la ratificano, nel giugno 1788. Washington è eletto primo presidente nel 1789. Sull'idea di fondo, il <b>federalismo</b>: il potere è diviso tra governo federale e Stati. Dentro il governo federale, il potere è diviso in tre: <b>Congresso</b> (legislativo, art. I), <b>presidente</b> (esecutivo, art. II), <b>Corte suprema</b> (giudiziario, art. III), come aveva suggerito Montesquieu.",
+      "spiegazioni_alternative": [
+        "Federalismo = potere diviso tra centro e Stati. Tre poteri: Congresso, presidente, Corte suprema."
+      ],
+      "esempio_svolto": [
+        "Chi fa che cosa",
+        "Una legge viene votata dal Congresso (art. I), applicata dal presidente (art. II), interpretata dai giudici (art. III)."
+      ],
+      "prova": {
+        "domanda": "Quale articolo della Costituzione riguarda il Congresso?",
+        "opzioni": [
+          "L'articolo II",
+          "L'articolo III",
+          "L'articolo I",
+          "L'articolo VII"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'art. I tratta del potere legislativo."
+      },
+      "perche": "Qui ci sono due divisioni diverse: verticale (federazione tra Stati e centro) e orizzontale (tre poteri). Insieme limitano ogni potere.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il primo scontro è sulla <b>rappresentanza</b>: gli Stati grandi (Virginia) vogliono contare in base alla popolazione, quelli piccoli (New Jersey) vogliono un voto uguale per ogni Stato. Sei un delegato: che cosa proponi? Il compromesso reale si chiama <b>Grande Compromesso</b>.",
+      "spiegazioni_alternative": [
+        "Grande Compromesso: Camera per popolazione, Senato con due senatori per Stato."
+      ],
+      "esempio_svolto": [
+        "Calcola",
+        "Con due senatori per ognuno dei 13 Stati, il Senato ha 26 membri: ogni Stato conta nello stesso modo."
+      ],
+      "prova": {
+        "domanda": "Che cosa prevede il Grande Compromesso?",
+        "opzioni": [
+          "Un solo voto a testa per ciascuno Stato dell'Unione",
+          "Una sola Camera per tutta l'Unione, eletta dagli Stati",
+          "Una Camera per popolazione e un Senato paritario",
+          "Un re ereditario con poteri limitati dal Congresso"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Concilia gli interessi di grandi e piccoli."
+      },
+      "perche": "I compromessi non accontentano tutti, ma rendono possibile l'accordo. La Costituzione è anche un insieme di compromessi, alcuni dolorosi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il secondo scontro è sulla <b>schiavitù</b>. Il Sud ha molti schiavi e vuole contarli per avere più deputati. Il Nord obietta. Il compromesso dei <b>tre quinti</b>: ogni schiavo conta come i 3/5 di una persona per stabilire i deputati e le tasse dirette. Gli Stati schiavisti ottengono così più peso nel Congresso. La tratta non può essere vietata prima del 1808, e una clausola impone di restituire gli schiavi fuggiti. La parola «schiavo» non compare mai nel testo. Fu un compromesso con il quale la nuova nazione rinviò la questione.",
+      "spiegazioni_alternative": [
+        "Tre quinti: uno schiavo conta come 3/5 di persona per deputati e tasse. Tratta vietabile dal 1808."
+      ],
+      "esempio_svolto": [
+        "Calcola",
+        "Uno Stato con 100.000 liberi e 50.000 schiavi: popolazione conteggiata = 100.000 + (3/5 × 50.000) = 100.000 + 30.000 = 130.000."
+      ],
+      "prova": {
+        "domanda": "Uno Stato ha 200.000 liberi e 100.000 schiavi. Quante persone si contano con il compromesso dei tre quinti?",
+        "opzioni": [
+          "300.000",
+          "200.000",
+          "180.000",
+          "260.000"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "200.000 + 60.000 = 260.000."
+      },
+      "perche": "Chi aveva scritto «tutti gli uomini sono creati uguali» accetta qui di contare le persone schiave come una frazione: la contraddizione nasce con la nazione, e la risolverà solo la guerra civile del 1861-65 (lezioni dell'anno prossimo)."
+    },
+    {
+      "testo": "I <b>Federalisti</b> (Hamilton, Madison, Jay) difendono la Costituzione con 85 articoli di giornale, raccolti ne <i>Il Federalista</i> (1787-88). Gli <b>Antifederalisti</b> temono un governo troppo forte e chiedono una dichiarazione dei diritti. Il compromesso: nel 1791 si aggiungono i primi <b>dieci emendamenti</b>, il <b>Bill of Rights</b>: libertà di religione, parola, stampa, riunione; processo con giuria; protezione dalle perquisizioni arbitrarie. Leggi il Federalista n. 51 in parafrasi.",
+      "spiegazioni_alternative": [
+        "Bill of Rights: primi dieci emendamenti, 1791."
+      ],
+      "esempio_svolto": [
+        "Riconosci",
+        "«Se gli uomini fossero angeli non servirebbe un governo»: è l'idea alla base dei pesi e contrappesi."
+      ],
+      "prova": {
+        "domanda": "Che cos'è il Bill of Rights?",
+        "opzioni": [
+          "La prima parte della Dichiarazione d'indipendenza",
+          "Una legge contro la schiavitù",
+          "I primi dieci emendamenti sui diritti",
+          "Un trattato firmato con la Francia"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Approvato nel 1791."
+      },
+      "perche": "Madison parte dalla diffidenza verso il potere: ogni potere deve avere un altro potere che lo controlla. È la risposta americana a Montesquieu.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale limite principale avevano gli Articoli della Confederazione?",
+      "opzioni": [
+        "Il governo centrale non poteva imporre tasse",
+        "Non era previsto alcun organo come un Congresso",
+        "Il presidente aveva troppo potere sugli Stati",
+        "Era previsto un re ereditario con poteri limitati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il governo centrale non poteva imporre tasse",
+      "spiegazione": "Il governo centrale era debole."
+    },
+    {
+      "domanda": "In che anno si riunisce la Convenzione di Filadelfia?",
+      "risposta_numerica": 1787,
+      "tolleranza": 0,
+      "suggerimento": "Un anno prima della ratifica.",
+      "spiegazione": "1787."
+    },
+    {
+      "domanda": "Quali sono i tre poteri della Costituzione?",
+      "opzioni": [
+        "Re, nobiltà e clero dello Stato",
+        "Stati, contee e singole città",
+        "Congresso, presidente, Corte suprema",
+        "Esercito, banca e Chiesa unita"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Congresso, presidente, Corte suprema",
+      "spiegazione": "Legislativo, esecutivo, giudiziario."
+    },
+    {
+      "domanda": "Uno Stato ha 200.000 liberi e 100.000 schiavi. Quante persone si contano con il compromesso dei tre quinti?",
+      "risposta_numerica": 260000,
+      "tolleranza": 0,
+      "suggerimento": "200.000 + (3/5 × 100.000).",
+      "spiegazione": "200.000 + 60.000 = 260.000."
+    },
+    {
+      "domanda": "Che cosa prevede il Grande Compromesso?",
+      "opzioni": [
+        "Camera per popolazione, Senato per Stato",
+        "Un solo voto per ogni Stato",
+        "Un re ereditario per l'Unione",
+        "L'abolizione immediata della schiavitù"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Camera per popolazione, Senato per Stato",
+      "spiegazione": "Concilia Stati grandi e piccoli."
+    },
+    {
+      "domanda": "Perché gli Antifederalisti chiedono il Bill of Rights?",
+      "opzioni": [
+        "Vogliono abolire del tutto la Costituzione",
+        "Vogliono mettere un re a capo dell'Unione",
+        "Non vogliono più gli Stati separati",
+        "Temono che un governo forte minacci i diritti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Temono che un governo forte minacci i diritti",
+      "spiegazione": "Chiedono garanzie sui diritti."
+    },
+    {
+      "domanda": "Quando entra in vigore la Costituzione?",
+      "opzioni": [
+        "Quando firma Washington",
+        "Quando firma il re di Francia",
+        "Quando la approva il Congresso della Confederazione all'unanimità",
+        "Quando nove Stati su tredici la ratificano"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Quando nove Stati su tredici la ratificano",
+      "spiegazione": "Dal giugno 1788."
+    },
+    {
+      "domanda": "Quale limite alla tratta compare nella Costituzione?",
+      "opzioni": [
+        "È vietata subito in tutta l'Unione",
+        "Non può essere vietata prima del 1808",
+        "È resa obbligatoria per tutti gli Stati",
+        "Non è citata e non ha limiti"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Non può essere vietata prima del 1808",
+      "spiegazione": "Fu un compromesso con gli Stati del Sud."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst4-z4s18-a",
+      "type": "ordina",
+      "lez": "Z4s18",
+      "liv": "medio",
+      "titolo": "Dalla Confederazione alla Costituzione",
+      "q": "Ordina gli eventi.",
+      "items": [
+        "Entrano in vigore gli Articoli della Confederazione (1781)",
+        "Rivolta di Shays (1786)",
+        "Convenzione di Filadelfia (1787)",
+        "Washington è il primo presidente (1789)",
+        "Bill of Rights (1791)"
+      ]
+    },
+    {
+      "id": "esst4-z4s18-b",
+      "type": "completa",
+      "lez": "Z4s18",
+      "liv": "medio",
+      "titolo": "La Costituzione",
+      "q": "Completa.",
+      "righe": [
+        "Il potere è diviso tra Congresso, presidente e {{t:Corte suprema}}.",
+        "Il Grande Compromesso prevede una Camera per popolazione e un {{t:Senato}} con due senatori per Stato.",
+        "I primi dieci emendamenti si chiamano Bill of {{t:Rights}}.",
+        "Per il compromesso dei {{s:due terzi|*tre quinti|cinque noni}} ogni schiavo conta come una frazione di persona."
+      ]
+    },
+    {
+      "id": "esst4-z4s18-c",
+      "type": "problema",
+      "lez": "Z4s18",
+      "liv": "verifica",
+      "titolo": "Il compromesso dei tre quinti",
+      "q": "Uno Stato ha 200.000 persone libere e 100.000 schiavi. Per la rappresentanza ogni schiavo conta come tre quinti di persona.",
+      "parti": [
+        {
+          "q": "Quanti schiavi si contano ai fini della rappresentanza?",
+          "sol": {
+            "v": 60000
+          },
+          "svolto": [
+            "100.000 × 3/5 = 60.000."
+          ]
+        },
+        {
+          "q": "Quanti abitanti si contano in tutto?",
+          "sol": {
+            "v": 260000
+          },
+          "svolto": [
+            "200.000 + 60.000 = 260.000."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Chi aveva interesse a contare gli schiavi?",
+          "o": [
+            "Il re d’Inghilterra, per tassare di più",
+            "Gli Stati del Sud, per avere più seggi",
+            "Gli Stati del Nord, per avere meno seggi",
+            "Gli stessi schiavi, che votavano"
+          ],
+          "a": 1,
+          "svolto": [
+            "Contare gli schiavi aumentava i seggi degli Stati del Sud, anche se gli schiavi non votavano."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esst4-z4s18-ap",
+      "type": "aperta",
+      "lez": "Z4s18",
+      "liv": "verifica",
+      "titolo": "Che cosa risolve la Costituzione del 1787",
+      "q": "Spiega quali problemi degli Articoli della Confederazione la Costituzione del 1787 voleva risolvere e come divide il potere.",
+      "parole": [
+        45,
+        120
+      ],
+      "modello": "Negli Articoli della Confederazione il governo centrale era debole e non poteva imporre tasse. La Costituzione del 1787 crea un governo federale più forte e divide il potere tra Congresso, presidente e Corte suprema, così che ogni potere controlli gli altri. Il Grande Compromesso concilia gli Stati grandi e piccoli con una Camera per popolazione e un Senato con due senatori per Stato.",
+      "concetti": [
+        {
+          "k": "deb",
+          "nome": "Governo centrale debole, senza tasse",
+          "sin": [
+            "debole",
+            "non poteva+tasse",
+            "imporre tasse",
+            "tasse"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "fed",
+          "nome": "Governo federale più forte",
+          "sin": [
+            "forte",
+            "federale",
+            "federalism"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "tre",
+          "nome": "Tre poteri divisi e in equilibrio",
+          "sin": [
+            "Congresso",
+            "presidente",
+            "Corte suprema",
+            "tre poteri",
+            "controll"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "com",
+          "nome": "Grande Compromesso",
+          "sin": [
+            "Compromesso",
+            "Senato",
+            "due senatori"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

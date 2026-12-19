@@ -1,0 +1,135 @@
+{
+  "id": "qm3",
+  "titolo": "Urti",
+  "anno": 2,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Due palle da biliardo, due auto, un meteorite: gli urti sono ovunque. Dire quanto è conservata l'energia distingue urti elastici e anelastici, ma la quantità di moto si conserva sempre.",
+    "goals": [
+      "Distinguere urti elastici e anelastici",
+      "Risolvere un urto completamente anelastico",
+      "Risolvere un urto elastico in 1D",
+      "Verificare la conservazione con la simulazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In ogni urto isolato si conserva la <b>quantità di moto</b>. L'<b>energia cinetica</b> invece: si conserva negli urti <b>elastici</b> (palle da biliardo, atomi); non si conserva in quelli <b>anelastici</b> (parte diventa deformazione e calore); nell'urto <b>completamente anelastico</b> i corpi restano attaccati e la perdita di energia è massima. Prova con la simulazione: urto elastico o completamente anelastico, controlla p ed Eₖ.",
+      "spiegazioni_alternative": [
+        "Elastico: i corpi rimbalzano senza deformarsi (idealmente). Anelastico: si deformano o si incollano.",
+        "Se i due corpi restano uniti dopo l'urto, è completamente anelastico."
+      ],
+      "esempio_svolto": [
+        "Un carrello di 2 kg a 6 m/s urta uno uguale fermo, restano uniti",
+        "p = 12 = 4·v → v = <b>3 m/s</b>",
+        "Eₖ: da 36 J a 18 J (metà persa)."
+      ],
+      "prova": {
+        "domanda": "In un urto completamente anelastico si conserva…",
+        "opzioni": [
+          "la quantità di moto",
+          "l'energia cinetica",
+          "la velocità",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p sempre."
+      },
+      "perche": "Distinguere i due casi è fondamentale: \"p si conserva sempre\" è una legge generale; \"Eₖ si conserva\" è una proprietà del tipo di urto. In un incidente d'auto l'urto è fortemente anelastico: l'energia va nella deformazione delle lamiere.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Urto completamente anelastico</b>: i corpi restano uniti e si muovono con <b>v = (m₁v₁ + m₂v₂)/(m₁ + m₂)</b>. L'energia cinetica persa è <b>ΔEₖ = ½·μ·v_rel²</b>, con μ = m₁m₂/(m₁ + m₂) (massa ridotta). Un uso classico è il <b>pendolo balistico</b>: un proiettile si conficca in un blocco sospeso, che sale di h: dalla conservazione di p ed E si ricava la velocità del proiettile.",
+      "spiegazioni_alternative": [
+        "Due passi nel pendolo balistico: 1) urto anelastico (conservo p); 2) salita del blocco (conservo l'energia meccanica)."
+      ],
+      "esempio_svolto": [
+        "Proiettile 10 g a 400 m/s in un blocco da 2 kg fermo",
+        "v = 0,01·400/2,01 ≈ <b>1,99 m/s</b>",
+        "Salita: h = v²/2g = 3,96/19,6 ≈ <b>0,2 m</b>"
+      ],
+      "prova": {
+        "domanda": "Nell'urto completamente anelastico l'energia cinetica totale…",
+        "opzioni": [
+          "diminuisce",
+          "aumenta",
+          "si conserva",
+          "raddoppia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si dissipa."
+      },
+      "perche": "Dopo l'urto il sistema ha una sola velocità, quindi c'è una sola incognita e basta la conservazione di p. La perdita di energia è sempre positiva (non si \"guadagna\" energia da un urto anelastico)."
+    },
+    {
+      "testo": "<b>Urto elastico unidimensionale</b>. Si conservano p ed Eₖ. Le velocità finali: <b>v₁' = ((m₁ − m₂)·v₁ + 2·m₂·v₂)/(m₁ + m₂)</b> e <b>v₂' = ((m₂ − m₁)·v₂ + 2·m₁·v₁)/(m₁ + m₂)</b>. Casi: masse uguali → si scambiano le velocità (biliardo!); m₁ ≪ m₂ (palla contro muro) → la palla rimbalza con la stessa velocità opposta; m₁ ≫ m₂ → la grande non cambia, la piccola parte a 2v₁.",
+      "spiegazioni_alternative": [
+        "Masse uguali: la prima si ferma e la seconda parte con la velocità della prima (come il \"pendolo di Newton\")."
+      ],
+      "esempio_svolto": [
+        "m₁ = m₂ = 2 kg, v₁ = 6, v₂ = 0 (elastico)",
+        "v₁' = 0, v₂' = <b>6 m/s</b>",
+        "Controllo p: 12 → 12 ✓; Eₖ: 36 → 36 ✓"
+      ],
+      "prova": {
+        "domanda": "Urto elastico fra masse uguali, la seconda ferma: dopo…",
+        "opzioni": [
+          "la prima si ferma, la seconda parte",
+          "vanno entrambe a metà",
+          "rimbalzano entrambe",
+          "restano unite"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si scambiano le velocità."
+      },
+      "perche": "Le due leggi di conservazione danno due equazioni e due incognite (v₁', v₂'). Una conseguenza elegante: la velocità relativa si inverte, v₂' − v₁' = −(v₂ − v₁)."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2 kg a 5 m/s urta anelasticamente 3 kg fermi: v finale (m/s)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "10 = 5v.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "Stesse masse: energia cinetica persa (J)",
+      "risposta_numerica": 15,
+      "tolleranza": 0.2,
+      "suggerimento": "25 − 10.",
+      "spiegazione": "25 − 10 = 15."
+    },
+    {
+      "domanda": "Elastico, masse uguali, 4 m/s contro fermo: velocità del bersaglio (m/s)",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Si scambiano.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "In un urto elastico si conservano…",
+      "opzioni": [
+        "p ed Eₖ",
+        "solo p",
+        "solo Eₖ",
+        "nessuna"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "p ed Eₖ",
+      "spiegazione": "Definizione."
+    },
+    {
+      "domanda": "Pendolo balistico: per trovare la velocità del proiettile si usano…",
+      "opzioni": [
+        "conservazione di p e poi di E",
+        "solo la conservazione di E totale",
+        "solo la conservazione di p totale",
+        "la legge di Hooke sulla molla"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "conservazione di p e poi di E",
+      "spiegazione": "Due fasi."
+    }
+  ]
+}

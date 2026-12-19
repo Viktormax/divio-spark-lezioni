@@ -1,0 +1,290 @@
+{
+  "id": "Z2la11",
+  "titolo": "L'ablativo assoluto",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Presa la città, i nemici fuggirono.» «Letta la lettera, partì.» In italiano sono costruzioni brevi e solenni. In latino hanno un nome: ablativo assoluto. Vuol dire «sciolto» dal resto della frase: ha un soggetto tutto suo.",
+    "goals": [
+      "Riconoscere nome e participio in ablativo",
+      "Distinguere l'ablativo assoluto dal participio congiunto",
+      "Tradurre con una subordinata esplicita",
+      "Riconoscere l'ablativo assoluto nominale (Caesare duce)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "L'<b>ablativo assoluto</b> è formato da un <b>nome</b> e un <b>participio</b>, tutti e due in <b>ablativo</b>. Il nome è il «soggetto» del participio, ma <b>non è</b> né soggetto né oggetto della frase principale. «<b>Urbe capta</b>, hostes fugerunt» = «<b>Presa la città</b> (dopo che la città fu presa), i nemici fuggirono.» «<b>Pueris dormientibus</b>, mater in horto laborabat» = «<b>Mentre i ragazzi dormivano</b>, la madre lavorava nell'orto.» Il nome non compare altrove nella frase: per questo si dice «assoluto» (sciolto). Si scrive tra due virgole.",
+      "spiegazioni_alternative": [
+        "Ablativo assoluto = nome + participio in ablativo, indipendenti dal resto.",
+        "Si traduce con una subordinata (temporale, causale, ...) o con un participio passato in italiano."
+      ],
+      "esempio_svolto": [
+        "Riconoscere l'ablativo assoluto in «Hostibus victis, Caesar Romam rediit»",
+        "<b>Hostibus victis</b>: nome + participio, entrambi ablativi plurali.",
+        "Hostes non ha altra funzione nella frase principale.",
+        "«Vinti i nemici, Cesare tornò a Roma»."
+      ],
+      "prova": {
+        "domanda": "Quale gruppo è un ablativo assoluto?",
+        "opzioni": [
+          "urbs capta",
+          "urbis captae",
+          "urbem captam",
+          "urbe capta"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "urbe capta: ablativo singolare di nome + participio. Le altre sono accusativo, nominativo e genitivo."
+      },
+      "perche": "Per riconoscerlo cerca due parole vicine in ablativo che si accordano: un nome e un participio. Se il nome ha un altro ruolo nella frase, non è assoluto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>tempo</b> dell'ablativo assoluto è <b>relativo</b>, come per tutti i participi. <b>Participio perfetto</b> = azione <b>anteriore</b>: «urbe <b>capta</b>» = «dopo che la città fu presa». <b>Participio presente</b> = azione <b>contemporanea</b>: «hostibus <b>fugientibus</b>» = «mentre i nemici fuggivano». Il participio perfetto è passivo: se vuoi dire «avendo vinto i nemici» (attivo) il latino non può usare un perfetto attivo, perciò usa l'altra costruzione: «hostibus victis». I tempi servono come nelle subordinate: la scelta di quale traduzione dipende dalla frase.",
+      "spiegazioni_alternative": [
+        "Perfetto: «dopo che»; presente: «mentre».",
+        "Il participio perfetto è passivo: «hostibus victis» = «vinti i nemici»."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Caesare vincente, Romani laeti erant»",
+        "<b>Caesare vincente</b>: ablativo assoluto, presente: contemporaneo.",
+        "«Mentre Cesare vinceva» (o «Cesare vincendo»).",
+        "«Mentre Cesare vinceva, i Romani erano lieti»."
+      ],
+      "prova": {
+        "domanda": "«Rege mortuo, regnum divisum est» significa:",
+        "opzioni": [
+          "Morto il re, il regno fu diviso",
+          "Il re mori mentre il regno era diviso",
+          "Il re morirà prima della divisione",
+          "Il regno uccise il re"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "rege mortuo = ablativo assoluto con participio perfetto: «dopo che il re morì»."
+      },
+      "perche": "Se vuoi dire in latino «dopo aver vinto i nemici», trasformi il verbo in passivo e il nome in ablativo: «hostibus victis». Il soggetto della frase principale può essere diverso.",
+      "interattivo": true
+    },
+    {
+      "testo": "L'ablativo assoluto è spesso fatto di un <b>nome + nome</b> o <b>nome + aggettivo</b>, perché il participio di sum (<i>ens</i>) manca. Si sottintende «essendo». «<b>Caesare duce</b>, Romani vicerunt» = «<b>Sotto la guida di Cesare</b> (essendo Cesare il comandante), i Romani vinsero.» «<b>Te duce</b>» = «sotto la tua guida». «<b>Me invito</b>» = «contro la mia volontà». «<b>Natura duce</b>» = «seguendo la natura». Il significato di questi gruppi è fisso, quindi li impari a memoria. Un altro caso frequente: «<b>rebus sic stantibus</b>» = «stando così le cose».",
+      "approfondimento": "Il latino scritto ha molti ablativi assoluti nominali nei testi storici: «Cicerone consule», «Augusto imperatore». Servono anche a datare un fatto: «sotto il consolato di...».",
+      "spiegazioni_alternative": [
+        "nome + nome (o aggettivo) in ablativo: sottintendi «essendo».",
+        "te duce, me invito, Caesare duce: formule fisse."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Marco duce, milites fortiter pugnaverunt»",
+        "<b>Marco duce</b>: ablativo assoluto nominale: «essendo Marco il comandante».",
+        "In italiano: «sotto la guida di Marco».",
+        "«Sotto la guida di Marco, i soldati combatterono con valore»."
+      ],
+      "prova": {
+        "domanda": "«Me invito» significa:",
+        "opzioni": [
+          "Contro la mia volontà",
+          "Con il mio invito",
+          "Io invito",
+          "Senza di me"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "invitus = che non vuole; me invito, ablativo assoluto nominale, «io non volendo»."
+      },
+      "perche": "Se vedi due ablativi vicini (un nome e un altro nome o aggettivo) senza preposizione e senza altra funzione, sospetta un assoluto con sum sottinteso."
+    },
+    {
+      "testo": "Come distinguere un ablativo assoluto da un participio congiunto? <b>Congiunto</b>: il nome ha una funzione nella frase principale (soggetto, oggetto, altro) e il participio concorda con esso. «<b>Pueri</b>, a magistro <b>vocati</b>, venerunt» (pueri è anche soggetto di venerunt). <b>Assoluto</b>: il nome è in ablativo e non compare altrove. «<b>Pueris vocatis</b>, magister in scholam rediit» («Chiamati i ragazzi, il maestro tornò a scuola»). In questa frase i pueri non sono soggetto di rediit. Un errore frequente: usare l'assoluto quando il nome è già nella frase. Se il nome è lo stesso soggetto, il latino preferisce il congiunto.",
+      "spiegazioni_alternative": [
+        "Nome in ablativo + participio, ruolo altrove nella frase: no, assoluto.",
+        "Nome nello stesso caso del soggetto: congiunto."
+      ],
+      "esempio_svolto": [
+        "Classificare «Cives, hostibus visis, in urbem fugerunt»",
+        "<b>Hostibus visis</b>: ablativi, nome non ripreso altrove.",
+        "Soggetto della principale: cives (non coincide).",
+        "È un ablativo assoluto: «Visti i nemici, i cittadini fuggirono in città»."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene un ablativo assoluto?",
+        "opzioni": [
+          "Pater filium venientem vidit",
+          "Hostibus victis, Caesar discessit",
+          "Milites hostes videntes fugerunt",
+          "Puer matrem vocatam audivit"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Solo la prima ha nome (hostibus) e participio (victis) in ablativo, senza altra funzione."
+      },
+      "perche": "Il test: «il nome in ablativo ha un altro ruolo nella principale?». Se sì, congiunto. Se no, assoluto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale parte di «Urbe capta, hostes fugerunt» è l'ablativo assoluto?",
+      "opzioni": [
+        "capta hostes",
+        "urbe fugerunt",
+        "urbe capta",
+        "hostes fugerunt"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "urbe capta",
+      "spiegazione": "urbe capta (nome + participio in ablativo singolare) è l'assoluto."
+    },
+    {
+      "domanda": "Come si traduce «Hostibus victis, Romani laeti erant»?",
+      "opzioni": [
+        "I nemici vinsero i Romani lieti",
+        "Vinti i nemici, i Romani erano lieti",
+        "I Romani erano lieti con i nemici",
+        "I Romani vincono i nemici"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Vinti i nemici, i Romani erano lieti",
+      "spiegazione": "hostibus victis = ablativo assoluto perfetto: anteriore."
+    },
+    {
+      "domanda": "«Caesare duce» significa:",
+      "opzioni": [
+        "Sotto la guida di Cesare",
+        "Con Cesare, che condurrà",
+        "Cesare condusse",
+        "Cesare è condotto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sotto la guida di Cesare",
+      "spiegazione": "ablativo assoluto nominale: essendo Cesare il comandante."
+    },
+    {
+      "domanda": "Nell'ablativo assoluto il participio perfetto indica:",
+      "opzioni": [
+        "Un'azione contemporanea, attiva",
+        "Un'azione anteriore, passiva",
+        "Un'azione abituale",
+        "Un'azione futura, attiva"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Un'azione anteriore, passiva",
+      "spiegazione": "Il perfetto è anteriore e passivo."
+    },
+    {
+      "domanda": "In quale frase c'è un participio congiunto e non un ablativo assoluto?",
+      "opzioni": [
+        "Duce vulnerato, milites fugerunt",
+        "Hostibus timentibus, milites fugerunt",
+        "Urbe capta, milites fugerunt",
+        "Milites, hostes timentes, fugerunt"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Milites, hostes timentes, fugerunt",
+      "spiegazione": "timentes concorda con milites, che è soggetto della principale: congiunto."
+    },
+    {
+      "domanda": "Quanti ablativi assoluti ci sono in «Gallis victis et urbe capta, senatus gaudebat»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Conta i gruppi nome + participio in ablativo.",
+      "spiegazione": "Gallis victis e urbe capta (2)."
+    },
+    {
+      "domanda": "«Pueris dormientibus, mater cantabat» significa:",
+      "opzioni": [
+        "Mentre i ragazzi dormivano, la madre cantava",
+        "Dopo che i ragazzi ebbero dormito, la madre cantò",
+        "Poiché i ragazzi dormirono, la madre canterà",
+        "I ragazzi dormivano la madre"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Mentre i ragazzi dormivano, la madre cantava",
+      "spiegazione": "dormientibus è presente: contemporaneo. Pueris è il «soggetto» del participio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-11-a",
+      "type": "completa",
+      "lez": "Z2la11",
+      "liv": "base",
+      "titolo": "Trovare l'ablativo assoluto",
+      "q": "Scrivi il gruppo in ablativo assoluto (due parole).",
+      "righe": [
+        "<b>Urbe capta, hostes fugerunt.</b> {{t:urbe capta}}",
+        "<b>Gallis victis, Caesar Romam rediit.</b> {{t:gallis victis}}",
+        "<b>Pueris dormientibus, mater cantabat.</b> {{t:pueris dormientibus}}"
+      ]
+    },
+    {
+      "id": "esz2la-11-b",
+      "type": "completa",
+      "lez": "Z2la11",
+      "liv": "medio",
+      "titolo": "Tradurre l'assoluto",
+      "q": "Traduci. Sono accettate più varianti.",
+      "righe": [
+        "<b>Hostibus victis, Caesar Romam rediit.</b>",
+        "Traduci: {{r:Vinti i nemici, Cesare tornò a Roma|Dopo aver vinto i nemici, Cesare tornò a Roma|Dopo che i nemici furono vinti, Cesare tornò a Roma|Sconfitti i nemici, Cesare tornò a Roma}}",
+        "<b>Pueris dormientibus, mater cantabat.</b>",
+        "Traduci: {{r:Mentre i ragazzi dormivano, la madre cantava|Mentre i bambini dormivano, la madre cantava|Dormendo i ragazzi, la madre cantava}}"
+      ]
+    },
+    {
+      "id": "esz2la-11-ap",
+      "type": "aperta",
+      "lez": "Z2la11",
+      "liv": "medio",
+      "titolo": "L'ablativo assoluto",
+      "q": "Che cos'è un ablativo assoluto e come lo distingui da un participio congiunto? Fai un esempio.",
+      "parole": [
+        40,
+        110
+      ],
+      "modello": "L'ablativo assoluto è formato da un nome e un participio in ablativo. Il nome non ha altra funzione nella frase principale. Per esempio «Urbe capta, hostes fugerunt» significa «Presa la città, i nemici fuggirono». Il participio congiunto invece concorda con un nome che ha una funzione nella frase, per esempio il soggetto o l'oggetto.",
+      "concetti": [
+        {
+          "k": "abl",
+          "nome": "Nome e participio in ablativo",
+          "sin": [
+            "ablativo",
+            "participio"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ass",
+          "nome": "Il nome non ha altra funzione nella frase",
+          "sin": [
+            "altra funzione",
+            "non compare",
+            "sciolto",
+            "indipendente",
+            "non è soggetto",
+            "non ha un ruolo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "con",
+          "nome": "Il congiunto concorda con un nome della frase",
+          "sin": [
+            "congiunto",
+            "soggetto",
+            "oggetto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ese",
+          "nome": "Esempio",
+          "sin": [
+            "urbe capta",
+            "hostibus victis",
+            "esempio",
+            "per esempio"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": []
+    }
+  ]
+}

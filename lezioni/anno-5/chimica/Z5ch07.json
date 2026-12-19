@@ -1,0 +1,457 @@
+{
+  "id": "Z5ch07",
+  "titolo": "Acidi carbossilici, esteri e ammidi",
+  "anno": 5,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Il burro rancido, il pizzicore di una formica, l'aceto e il profumo di una banana sono quattro volti di un solo gruppo: il carbonile attaccato a un ossigeno o a un azoto. Come si passa dall'acido all'aroma?",
+    "goals": [
+      "Nominare gli acidi carbossilici e spiegarne la debole acidità",
+      "Scrivere l'esterificazione e usare l'equilibrio per calcolare una resa",
+      "Scrivere idrolisi e saponificazione",
+      "Riconoscere l'ammide e il legame peptidico e calcolare una resa di sintesi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Acidi carbossilici</b> R–COOH. Nome: <b>acido ...-oico</b>: metanoico (formico, nelle formiche), <b>etanoico</b> (acetico, aceto), propanoico, butanoico (butirrico, burro rancido). Sono <b>acidi deboli</b>: CH₃COOH ⇌ CH₃COO⁻ + H⁺, con <b>K<sub>a</sub> = 1,8·10⁻⁵</b> (pK<sub>a</sub> = 4,76). Il carbossilato è stabilizzato dalla risonanza. Si formano <b>dimeri</b> con due legami a idrogeno: temperature di ebollizione alte (acido acetico 118 °C).",
+      "spiegazioni_alternative": [
+        "In una soluzione di acido acetico, quasi tutte le molecole restano intere: solo una su cento cede il suo H⁺."
+      ],
+      "esempio_svolto": [
+        "Calcola il pH di una soluzione 0,10 mol/L di acido acetico (K<sub>a</sub> = 1,8·10⁻⁵).",
+        "Acido debole: [H⁺] ≈ √(K<sub>a</sub> · C).",
+        "[H⁺] = √(1,8·10⁻⁵ · 0,10) = √(1,8·10⁻⁶) ≈ 1,3·10⁻³ mol/L.",
+        "pH = −log(1,3·10⁻³) ≈ <b>2,9</b>.",
+        "Un acido forte 0,10 mol/L avrebbe pH 1: l'acido acetico ionizza meno del 2%."
+      ],
+      "prova": {
+        "domanda": "Come si chiama HCOOH?",
+        "opzioni": [
+          "Acido etanoico",
+          "Metanolo",
+          "Acido metanoico",
+          "Metanale"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Un solo atomo di carbonio: metan- + -oico."
+      },
+      "perche": "Un acido organico è «debole» ma non innocuo: il pH 2,9 corrisponde a un ambiente acido, ben più acido del latte (circa 6,7)."
+    },
+    {
+      "testo": "Gli acidi carbossilici reagiscono con le basi e danno <b>sali</b>: CH₃COOH + NaOH → CH₃COONa + H₂O (<b>etanoato di sodio</b>). Con i carbonati e i bicarbonati sviluppano CO₂: CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂. È la reazione di aceto e bicarbonato.",
+      "esempio_svolto": [
+        "Quanta CO₂ (in litri a STP) si forma da 6,0 g di acido acetico con bicarbonato in eccesso? (CH₃COOH 60 g/mol; V<sub>m</sub> = 22,4 L/mol)",
+        "Moli di acido: 6,0 / 60 = 0,10 mol.",
+        "Rapporto 1 : 1: si formano 0,10 mol di CO₂.",
+        "Volume: 0,10 · 22,4 = <b>2,24 L</b>."
+      ],
+      "prova": {
+        "domanda": "Quale sale si forma da CH₃CH₂COOH + NaOH?",
+        "opzioni": [
+          "Etanoato di sodio",
+          "Propanolo",
+          "Acetato di propile",
+          "Propanoato di sodio"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Acido propanoico → propanoato di sodio."
+      },
+      "perche": "Il bicarbonato è il «test» degli acidi: la CO₂ che esce come bolle è la prova."
+    },
+    {
+      "testo": "<b>Esterificazione (di Fischer).</b> Acido + alcol ⇌ <b>estere</b> + acqua, con un acido forte come catalizzatore. R–COOH + R′–OH ⇌ R–COO–R′ + H₂O. Nome: <b>-oato di -ile</b>: etanoato di etile (acetato di etile). Molti esteri sono <b>aromi</b>: ananas (butanoato di etile), banana (acetato di isoamile). La reazione è un <b>equilibrio</b>: la costante per acido acetico + etanolo vale circa 4. Si sposta verso l'estere usando un eccesso di reagente o togliendo l'acqua (principio di Le Châtelier).",
+      "esempio_svolto": [
+        "Si mescolano 1,0 mol di acido acetico e 1,0 mol di etanolo, K = 4. Quanto estere si forma all'equilibrio?",
+        "Sia x le mol di estere (e di acqua): restano (1 − x) di acido e (1 − x) di alcol.",
+        "K = x² / (1 − x)² = 4, quindi x / (1 − x) = 2.",
+        "x = 2 − 2x, 3x = 2, x = 0,67 mol.",
+        "Resa: <b>67%</b>. Per ottenere di più serve un eccesso di uno dei reagenti."
+      ],
+      "prova": {
+        "domanda": "Quale esito ha l'aggiunta di un grande eccesso di etanolo all'equilibrio di esterificazione?",
+        "opzioni": [
+          "Si forma meno estere",
+          "Cambia il valore di K",
+          "Si forma più estere",
+          "Non succede nulla"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Aggiungere un reagente sposta l'equilibrio a destra: K non cambia."
+      },
+      "perche": "In un equilibrio non si arriva al 100%. Spostare l'equilibrio è una scelta di processo."
+    },
+    {
+      "testo": "<b>Idrolisi dell'estere.</b> È la reazione inversa: in acido si arriva a un equilibrio. In ambiente <b>basico</b> si ha la <b>saponificazione</b>: CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH. Questa è <b>irreversibile</b>, perché il carbossilato non torna indietro. Con i trigliceridi (esteri del glicerolo) dà glicerolo e <b>saponi</b>, i sali di sodio degli acidi grassi.<br><b>Aspirina</b> (acido acetilsalicilico, C₉H₈O₄): ha un gruppo acido e un gruppo estere. Si prepara dall'acido salicilico con anidride acetica.",
+      "esempio_svolto": [
+        "Si ottiene aspirina da 13,8 g di acido salicilico C₇H₆O₃ (138 g/mol) con anidride acetica in eccesso. Resa 70%. Quanta aspirina (180 g/mol)?",
+        "Moli di acido salicilico: 13,8 / 138 = 0,100 mol.",
+        "Rapporto 1 : 1: teoricamente 0,100 mol di aspirina.",
+        "Massa teorica: 0,100 · 180 = 18,0 g.",
+        "Resa 70%: 18,0 · 0,70 = <b>12,6 g</b>."
+      ],
+      "prova": {
+        "domanda": "Quale sostanza non si forma nella saponificazione di un trigliceride con NaOH?",
+        "opzioni": [
+          "Glicerolo",
+          "Acido grasso libero",
+          "Sapone",
+          "Sale di sodio di un acido grasso"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "In ambiente basico l'acido è presente come carbossilato (sapone), non come acido libero."
+      },
+      "perche": "La resa percentuale confronta quanto si ottiene davvero con il massimo possibile calcolato dalla stechiometria."
+    },
+    {
+      "testo": "<b>Ammidi</b> R–CO–NH₂. Nome: <b>-ammide</b> (etanammide, CH₃CONH₂). Derivano da un acido e da ammoniaca o ammina (con perdita di acqua). Il legame C–N è <b>planare e rigido</b>, per la risonanza tra il doppio legame C=O e la coppia di elettroni dell'azoto. Il N dell'ammide <b>non è basico</b>. Nelle proteine questo è il <b>legame peptidico</b>: la rigidità fissa la forma delle catene.",
+      "esempio_svolto": [
+        "Scrivi la reazione tra acido acetico e metilammina per dare un'ammide.",
+        "CH₃COOH + CH₃NH₂ → CH₃CONHCH₃ + H₂O.",
+        "L'OH dell'acido e un H dell'ammina escono come acqua.",
+        "Si forma l'<b>N-metiletanammide</b>, con il legame C(=O)–N.",
+        "Lo stesso legame unisce gli amminoacidi: è l'ammide tra –COOH e –NH₂."
+      ],
+      "prova": {
+        "domanda": "Quale piccola molecola si perde nella formazione di un'ammide da acido e ammina?",
+        "opzioni": [
+          "Acqua",
+          "Ammoniaca",
+          "Anidride carbonica",
+          "Idrogeno"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Condensazione: esce H₂O."
+      },
+      "perche": "Il legame ammidico è un legame «condensato»: due molecole si uniscono e una piccola (H₂O) esce. Lo stesso schema vale per proteine e nylon."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Calcola il pH di una soluzione 0,10 mol/L di acido acetico (Kₐ = 1,8·10⁻⁵), con un decimale.",
+      "risposta_numerica": 2.9,
+      "tolleranza": 0.1,
+      "suggerimento": "[H⁺] = √(Kₐ·C).",
+      "spiegazione": "√(1,8·10⁻⁶) = 1,3·10⁻³; pH ≈ 2,9."
+    },
+    {
+      "domanda": "Qual è la massa molare dell'etanoato di etile C₄H₈O₂ (C 12, H 1, O 16), in g/mol?",
+      "risposta_numerica": 88,
+      "tolleranza": 0.1,
+      "suggerimento": "4·12 + 8 + 2·16.",
+      "spiegazione": "48 + 8 + 32 = 88 g/mol."
+    },
+    {
+      "domanda": "Quale è il nome di CH₃COOCH₂CH₃?",
+      "opzioni": [
+        "Etanoato di etile",
+        "Etanoato di metile",
+        "Acido etanoico",
+        "Etil etere"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Etanoato di etile",
+      "spiegazione": "Parte acida: etanoato (2 C). Parte alcolica: etile."
+    },
+    {
+      "domanda": "Si mescolano 1,0 mol di acido e 1,0 mol di alcol con K = 4. Quante mol di estere si formano? Rispondi con due decimali.",
+      "risposta_numerica": 0.67,
+      "tolleranza": 0.02,
+      "suggerimento": "x² / (1 − x)² = 4.",
+      "spiegazione": "x / (1 − x) = 2, quindi x = 2/3 = 0,67 mol."
+    },
+    {
+      "domanda": "Per spostare l'equilibrio di esterificazione verso l'estere puoi:",
+      "opzioni": [
+        "Aggiungere acqua",
+        "Abbassare la concentrazione dell'alcol",
+        "Togliere l'acqua che si forma",
+        "Diminuire la quantità di acido"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Togliere l'acqua che si forma",
+      "spiegazione": "Togliendo un prodotto l'equilibrio si sposta verso destra."
+    },
+    {
+      "domanda": "Quanti grammi di NaOH (40 g/mol) servono per saponificare 0,10 mol di acetato di etile?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.05,
+      "suggerimento": "Rapporto 1 : 1.",
+      "spiegazione": "0,10 mol · 40 g/mol = 4,0 g."
+    },
+    {
+      "domanda": "Quale gruppo funzionale è presente nell'aspirina?",
+      "opzioni": [
+        "Aldeide e chetone insieme",
+        "Acido carbossilico ed estere",
+        "Ammina ed ammide insieme",
+        "Etere e alcol insieme"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Acido carbossilico ed estere",
+      "spiegazione": "L'aspirina ha un –COOH e un gruppo acetile legato all'O come estere."
+    },
+    {
+      "domanda": "Perché il legame peptidico è planare?",
+      "opzioni": [
+        "Contiene un triplo legame C≡N",
+        "Gli atomi sono tutti ibridati sp³",
+        "L'ossigeno è polarizzato al contrario",
+        "Per risonanza il C–N è quasi doppio"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Per risonanza il C–N è quasi doppio",
+      "spiegazione": "La coppia di elettroni dell'azoto si delocalizza sul carbonile: C–N parzialmente doppio e rigido."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5ch-07-b",
+      "type": "problema",
+      "lez": "Z5ch07",
+      "liv": "base",
+      "titolo": "pH di un acido debole",
+      "min": 7,
+      "q": "L'acido acetico ha Kₐ = 1,8·10⁻⁵. Considera una soluzione 0,10 mol/L e usa [H⁺] = √(Kₐ·C).",
+      "parti": [
+        {
+          "q": "Quanto vale [H⁺] in mol/L?",
+          "sol": {
+            "v": 0.00134,
+            "u": "mol/L",
+            "tolRel": 0.02
+          },
+          "hint": [
+            "√(1,8·10⁻⁶)."
+          ],
+          "svolto": [
+            "√(1,8·10⁻⁶) = 1,34·10⁻³ mol/L."
+          ]
+        },
+        {
+          "q": "Quanto vale il pH?",
+          "sol": {
+            "v": 2.87,
+            "tol": 0.05
+          },
+          "hint": [
+            "−log[H⁺]."
+          ],
+          "svolto": [
+            "−log(1,34·10⁻³) = 2,87."
+          ]
+        },
+        {
+          "q": "Quale frazione approssimata di molecole è ionizzata?",
+          "kind": "scelta",
+          "o": [
+            "Circa il 50%",
+            "Circa l'1%",
+            "Circa il 100%",
+            "Circa il 10%"
+          ],
+          "a": 1,
+          "hint": [
+            "1,34·10⁻³ / 0,10."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-07-m",
+      "type": "problema",
+      "lez": "Z5ch07",
+      "liv": "medio",
+      "titolo": "Equilibrio di esterificazione",
+      "min": 8,
+      "q": "Si mescolano 2,0 mol di acido acetico e 2,0 mol di etanolo con K = 4.",
+      "parti": [
+        {
+          "q": "Quante mol di estere si formano all'equilibrio?",
+          "sol": {
+            "v": 1.33,
+            "u": "mol",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "x²/(2 − x)² = 4, quindi x/(2 − x) = 2."
+          ],
+          "errs": [
+            {
+              "v": 2,
+              "msg": "2 sarebbe la resa del 100%: all'equilibrio i reagenti non scompaiono."
+            }
+          ],
+          "svolto": [
+            "x/(2 − x) = 2; x = 4 − 2x; x = 4/3 = 1,33 mol."
+          ]
+        },
+        {
+          "q": "Qual è la resa percentuale?",
+          "sol": {
+            "v": 66.7,
+            "tol": 1
+          },
+          "hint": [
+            "1,33 / 2,0."
+          ],
+          "svolto": [
+            "(4/3) / 2 = 0,667, cioè 66,7%."
+          ]
+        },
+        {
+          "q": "Come si può aumentare la resa?",
+          "kind": "scelta",
+          "o": [
+            "Aggiungendo acqua",
+            "Togliendo l'acqua",
+            "Diminuendo l'alcol",
+            "Raffreddando e basta"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-07-v",
+      "type": "problema",
+      "lez": "Z5ch07",
+      "liv": "verifica",
+      "titolo": "Sintesi dell'aspirina",
+      "min": 9,
+      "q": "Si fanno reagire 27,6 g di acido salicilico C₇H₆O₃ con anidride acetica in eccesso. C₇H₆O₃ + (CH₃CO)₂O → C₉H₈O₄ + CH₃COOH.",
+      "dati": [
+        "C 12; H 1; O 16"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di acido salicilico?",
+          "sol": {
+            "v": 0.2,
+            "u": "mol"
+          },
+          "hint": [
+            "M = 138 g/mol."
+          ],
+          "svolto": [
+            "27,6 / 138 = 0,20 mol."
+          ]
+        },
+        {
+          "q": "Qual è la massa teorica di aspirina (180 g/mol)?",
+          "sol": {
+            "v": 36,
+            "u": "g"
+          },
+          "svolto": [
+            "0,20 · 180 = 36 g."
+          ]
+        },
+        {
+          "q": "Se la resa è del 75%, quanti grammi di aspirina si ottengono?",
+          "sol": {
+            "v": 27,
+            "u": "g"
+          },
+          "svolto": [
+            "36 · 0,75 = 27 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di acido acetico (60 g/mol) si formano come sottoprodotto, nel caso di resa del 100%?",
+          "sol": {
+            "v": 12,
+            "u": "g"
+          },
+          "svolto": [
+            "0,20 · 60 = 12 g. Controllo di massa: 27,6 + 20,4 = 48 = 36 + 12."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5ch-07-c",
+      "type": "completa",
+      "lez": "Z5ch07",
+      "liv": "medio",
+      "titolo": "Nomi e reazioni",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "CH₃COOCH₂CH₃ è l'{{t:etanoato di etile|acetato di etile}}.",
+        "La reazione di un estere con NaOH si chiama {{t:saponificazione}}.",
+        "Acido + alcol → {{t:estere}} + acqua.",
+        "Il gruppo –CONH₂ caratterizza le {{s:*ammidi|ammine|aldeidi}}."
+      ]
+    },
+    {
+      "id": "esz5ch-07-ap",
+      "type": "aperta",
+      "lez": "Z5ch07",
+      "liv": "medio",
+      "titolo": "Idrolisi acida e saponificazione",
+      "q": "Confronta l'idrolisi acida di un estere con la saponificazione: che cosa cambia nelle condizioni e nel risultato?",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Una è reversibile e l'altra no: perché?",
+        "Quali sono i prodotti?"
+      ],
+      "modello": "L'idrolisi acida di un estere avviene in ambiente acido e dà un acido carbossilico e un alcol: è una reazione reversibile e si arriva a un equilibrio. La saponificazione avviene con una base forte, come NaOH, e dà un alcol e il sale dell'acido carbossilico, cioè un carbossilato. È irreversibile, perché il carbossilato non reagisce di nuovo con l'alcol. Con i trigliceridi la saponificazione produce glicerolo e sapone.",
+      "concetti": [
+        {
+          "k": "rev",
+          "nome": "Idrolisi acida reversibile, equilibrio",
+          "sin": [
+            "reversibile",
+            "equilibrio"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "irr",
+          "nome": "Saponificazione irreversibile",
+          "sin": [
+            "irreversibile",
+            "non torna",
+            "non reagisce di nuovo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sal",
+          "nome": "Si forma un sale (carbossilato)",
+          "sin": [
+            "sale",
+            "carbossilato",
+            "sapone"
+          ],
+          "peso": 3,
+          "les": true
+        },
+        {
+          "k": "base",
+          "nome": "Ambiente basico (NaOH)",
+          "sin": [
+            "base",
+            "NaOH",
+            "basico"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ac",
+          "nome": "Si forma l'acido con l'idrolisi acida",
+          "sin": [
+            "acido carbossilico",
+            "forma un acido",
+            "dà un acido"
+          ],
+          "peso": 2
+        }
+      ]
+    }
+  ]
+}

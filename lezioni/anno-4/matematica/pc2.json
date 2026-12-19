@@ -1,0 +1,141 @@
+{
+  "id": "pc2",
+  "titolo": "Probabilità totale e teorema di Bayes",
+  "anno": 4,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una fabbrica ha più macchine, e tutte producono qualche pezzo difettoso. Se prendi un pezzo a caso: qual è la probabilità che sia difettoso? E se è difettoso, da quale macchina è più probabile che venga? Sono i due teoremi di questa lezione.",
+    "goals": [
+      "Calcolare una probabilità sommando i contributi di casi alternativi",
+      "Invertire una probabilità condizionata con Bayes",
+      "Leggere un diagramma ad albero"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se i casi A₁, A₂, … sono <b>alternativi e completi</b>, la probabilità di B è la somma dei contributi: <b>p(B) = p(A₁) p(B|A₁) + p(A₂) p(B|A₂) + …</b>. È la <b>probabilità totale</b>.",
+      "spiegazioni_alternative": [
+        "Se B può arrivare da diverse \"strade\" alternative A₁, A₂, … (che coprono tutti i casi), la probabilità di B è la somma di ciò che arriva da ogni strada: probabilità della strada per probabilità di B su quella strada."
+      ],
+      "esempio_svolto": [
+        "Urna 1 con 2 rosse e 1 blu. Urna 2 con 1 rossa e 3 blu. Scegli un'urna a caso ed estrai una pallina: probabilità che sia rossa?",
+        "Urna 1: 1/2 · 2/3 = 1/3.",
+        "Urna 2: 1/2 · 1/4 = 1/8.",
+        "<b>p(rossa) = 1/3 + 1/8 = 11/24</b>."
+      ],
+      "prova": {
+        "domanda": "Macchina A fa il 60% dei pezzi con il 2% di difettosi. Macchina B il 40% con il 5%. Probabilità di un pezzo difettoso?",
+        "opzioni": [
+          "3,2%",
+          "3,5%",
+          "7%",
+          "2,5%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,6 · 0,02 + 0,4 · 0,05 = 0,012 + 0,020 = 0,032."
+      },
+      "perche": "B può accadere passando da A₁ oppure da A₂: sono percorsi diversi, quindi sommi le probabilità dei percorsi, ognuna calcolata con la regola del prodotto."
+    },
+    {
+      "testo": "<b>Teorema di Bayes</b>: sai come è andata (B) e vuoi la probabilità della causa (A): <b>p(A | B) = p(A) · p(B | A) / p(B)</b>. Si <b>inverte</b> la condizione: da \"dato A, B\" a \"dato B, A\".",
+      "spiegazioni_alternative": [
+        "Bayes risponde a: \"se B è accaduto, quanto è probabile che sia accaduto per la causa A?\". Prendi la probabilità che B arrivi da A (p(A)·p(B|A)) e dividi per la probabilità totale di B. Si leggono al contrario la causa e l'effetto."
+      ],
+      "esempio_svolto": [
+        "Nel problema delle urne, la pallina estratta è rossa. Probabilità che venga dall'urna 1?",
+        "Numeratore: p(urna 1) · p(rossa | urna 1) = 1/3.",
+        "Denominatore: p(rossa) = 11/24.",
+        "<b>p = (1/3) / (11/24) = 8/11</b> ≈ 73%."
+      ],
+      "prova": {
+        "domanda": "Dopo aver visto una pallina rossa, la probabilità che l'urna sia la 1 è maggiore di 1/2. Perché?",
+        "opzioni": [
+          "Nell'urna 1 le rosse sono più frequenti",
+          "L'urna 1 è scelta più spesso",
+          "Le rosse sono dispari",
+          "Per caso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il dato \"rossa\" è più probabile con l'urna 1: aumenta la fiducia in quell'urna."
+      },
+      "perche": "Lo ottieni scrivendo p(A ∩ B) in due modi con la regola del prodotto, p(A) p(B|A) = p(B) p(A|B), e dividendo per p(B). Il denominatore è la probabilità totale."
+    },
+    {
+      "testo": "Il <b>diagramma ad albero</b> organizza tutto: ogni ramo ha la sua probabilità, i rami successivi si <b>moltiplicano</b>, i percorsi alternativi si <b>sommano</b>. Bayes confronta un percorso con la somma di tutti quelli che portano allo stesso risultato.",
+      "spiegazioni_alternative": [
+        "Disegna l'albero: sul ramo scrivi la probabilità, lungo un percorso moltiplichi, tra percorsi alternativi sommi. Per Bayes, il percorso che ti interessa va diviso per la somma di tutti i percorsi che finiscono nell'evento osservato."
+      ],
+      "esempio_svolto": [
+        "Pezzo difettoso: da quale macchina viene?",
+        "Percorso A e difettoso: 0,6 · 0,02 = 0,012.",
+        "Percorso B e difettoso: 0,4 · 0,05 = 0,020.",
+        "Totale difettosi: 0,032.",
+        "p(A | difettoso) = 0,012 / 0,032 = <b>0,375</b>."
+      ],
+      "prova": {
+        "domanda": "Con gli stessi dati, probabilità che un pezzo difettoso venga dalla macchina B?",
+        "opzioni": [
+          "62,5%",
+          "37,5%",
+          "40%",
+          "5%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "0,020 / 0,032 = 0,625. È il complemento di 0,375."
+      },
+      "perche": "L'albero è la regola del prodotto e della probabilità totale disegnate: non devi ricordare formule, ma leggere i rami."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Due urne uguali con rispettivamente 1 rossa su 2 e 3 rosse su 4 palline. Scelta a caso, probabilità di rossa.",
+      "risposta_numerica": 0.625,
+      "tolleranza": 0.01,
+      "suggerimento": "½ · 1/2 + ½ · 3/4.",
+      "spiegazione": "0,25 + 0,375 = 0,625."
+    },
+    {
+      "domanda": "p(B) = p(A) p(B|A) + p(non A) p(B|non A) è…",
+      "opzioni": [
+        "la probabilità totale",
+        "la regola di Bayes",
+        "l'indipendenza",
+        "la legge dei grandi numeri"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la probabilità totale",
+      "spiegazione": "Somma dei percorsi alternativi."
+    },
+    {
+      "domanda": "Con p(A) = 0,3, p(B|A) = 0,5 e p(B) = 0,25: quanto vale p(A|B)?",
+      "risposta_numerica": 0.6,
+      "tolleranza": 0.01,
+      "suggerimento": "0,3 · 0,5 / 0,25.",
+      "spiegazione": "0,15 / 0,25 = 0,6."
+    },
+    {
+      "domanda": "Su un albero, due rami consecutivi si…",
+      "opzioni": [
+        "moltiplicano",
+        "sommano",
+        "sottraggono",
+        "dividono"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "moltiplicano",
+      "spiegazione": "Regola del prodotto."
+    },
+    {
+      "domanda": "Su un albero, due percorsi diversi verso lo stesso risultato si…",
+      "opzioni": [
+        "sommano",
+        "moltiplicano",
+        "sottraggono",
+        "ignorano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sommano",
+      "spiegazione": "Probabilità totale."
+    }
+  ]
+}

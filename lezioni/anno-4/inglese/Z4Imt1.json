@@ -1,0 +1,320 @@
+{
+  "id": "Z4Imt1",
+  "titolo": "Come è fatto B2 First",
+  "anno": 4,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Il giorno dell'esame ti consegnano un fascicolo, un orologio e 75 minuti. Quante parti ci sono? Quante domande? Chi lo sa già non perde i primi cinque minuti a capire che cosa gli chiedono.",
+    "goals": [
+      "Elencare le 4 prove e il loro peso",
+      "Conoscere le 7 parti di Reading and Use of English",
+      "Conoscere le parti di Listening, Speaking e Writing",
+      "Capire che cosa significa livello B2"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "B2 First è un esame Cambridge di livello <b>B2</b>. Ha quattro prove. <b>Reading and Use of English</b>: 1 ora e 15 minuti, 7 parti, 52 domande, il 40% del voto. <b>Writing</b>: 1 ora e 20 minuti, 2 testi da 140-190 parole, 20%. <b>Listening</b>: circa 40 minuti, 4 parti, 30 domande, 20%. <b>Speaking</b>: 14 minuti in coppia, 4 parti, 20%.",
+      "esempio_svolto": [
+        "Quanto pesa ogni prova?",
+        "Reading and Use of English: 40%.",
+        "Writing, Listening, Speaking: 20% ciascuna.",
+        "Somma: 40 + 20 + 20 + 20 = 100%.",
+        "Un buon Reading and Use of English pesa quanto due prove delle altre."
+      ],
+      "prova": {
+        "domanda": "Quanto pesa Reading and Use of English sul voto finale?",
+        "opzioni": [
+          "40%",
+          "20%",
+          "25%",
+          "50%"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il 40%; le altre tre prove pesano il 20% ciascuna."
+      },
+      "perche": "Reading and Use of English pesa il doppio delle altre prove: contiene anche grammatica e lessico. È dove si guadagnano o si perdono più punti.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le sette parti di <b>Reading and Use of English</b>. <b>Part 1</b>: cloze a scelta multipla (8, lessico). <b>Part 2</b>: cloze aperto (8, una parola per spazio). <b>Part 3</b>: word formation (8, dalla parola data si forma quella giusta). <b>Part 4</b>: key word transformation (6, riscrivi la frase con una parola data). <b>Part 5</b>: scelta multipla su un testo (6). <b>Part 6</b>: gapped text (6, frasi tolte da rimettere). <b>Part 7</b>: multiple matching (10, trova l'informazione nei testi).",
+      "esempio_svolto": [
+        "A che parte appartiene?",
+        "Compito: «Scrivi una sola parola in ogni spazio.»",
+        "Una sola parola, senza opzioni: cloze aperto.",
+        "Parte: Part 2.",
+        "Compito con parola data e frase da riscrivere: Part 4."
+      ],
+      "prova": {
+        "domanda": "In quale parte devi riscrivere una frase usando una parola data?",
+        "opzioni": [
+          "Part 6",
+          "Part 7",
+          "Part 4",
+          "Part 2"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "È la key word transformation."
+      },
+      "perche": "Conoscere l'ordine ti dice in anticipo che cosa ti chiederanno e quanto tempo dedicare a ciascuna parte.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Listening</b>: Part 1, otto brevi estratti con tre opzioni; Part 2, un monologo con 10 spazi da completare; Part 3, cinque brevi monologhi da abbinare a otto frasi; Part 4, un'intervista con 7 domande. Ogni registrazione si ascolta <b>due volte</b>. <b>Speaking</b>: Part 1 intervista (2 minuti a testa), Part 2 confronto di due foto (1 minuto), Part 3 compito di collaborazione (2 minuti di discussione e 1 di decisione), Part 4 discussione (circa 4 minuti). <b>Writing</b>: Part 1 un saggio obbligatorio; Part 2 un testo a scelta tra article, email o lettera, review, report. Ognuno di 140-190 parole.",
+      "esempio_svolto": [
+        "Quante volte si ascolta?",
+        "Listening: ogni registrazione si ascolta due volte.",
+        "Part 2: 10 spazi da completare durante l'ascolto.",
+        "Part 3: cinque brevi monologhi da abbinare.",
+        "Conclusione: il primo ascolto serve a capire, il secondo a controllare."
+      ],
+      "prova": {
+        "domanda": "Quante volte si ascolta ogni registrazione di Listening?",
+        "opzioni": [
+          "Una volta",
+          "Tre volte",
+          "Quante si vuole",
+          "Due volte"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Due volte."
+      },
+      "perche": "Speaking e Writing sono due prove di produzione: non basta capire, bisogna anche saper dire e scrivere in modo chiaro, con ordine.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>B2</b> è il quarto livello del quadro europeo (CEFR), dopo A1, A2 e B1: «utente autonomo». A B2 capisci le idee principali di testi complessi, parli abbastanza spontaneamente con un madrelingua e scrivi testi chiari su molti argomenti. Il punteggio dell'esame è su una scala Cambridge: <b>160-172</b> grado C (livello B2), <b>173-179</b> grado B (B2), <b>180-190</b> grado A (livello C1); <b>140-159</b> livello B1.",
+      "esempio_svolto": [
+        "Leggi un punteggio",
+        "Punteggio: 165.",
+        "160-172: grado C.",
+        "Livello: B2.",
+        "Con 178 sarebbe grado B; con 185 grado A, livello C1."
+      ],
+      "prova": {
+        "domanda": "Un candidato ottiene 165 sulla scala Cambridge. Quale risultato ha?",
+        "opzioni": [
+          "Grado C, livello B2",
+          "Grado B, livello B2",
+          "Grado A, livello C1",
+          "Livello B1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "160-172 è il grado C, livello B2."
+      },
+      "perche": "Da 160 in su il certificato dice B2; da 140 a 159 dice B1. Non serve il massimo: serve arrivare a 160."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quante parti ha Reading and Use of English?",
+      "opzioni": [
+        "4",
+        "7",
+        "6",
+        "5"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "7",
+      "spiegazione": "Sette parti, 52 domande."
+    },
+    {
+      "domanda": "Quanto dura circa Listening?",
+      "opzioni": [
+        "Circa 75 minuti",
+        "Circa 80 minuti",
+        "Circa 40 minuti",
+        "Circa 14 minuti"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Circa 40 minuti",
+      "spiegazione": "Circa 40 minuti, 30 domande."
+    },
+    {
+      "domanda": "In quale prova si lavora in coppia?",
+      "opzioni": [
+        "Listening",
+        "Reading",
+        "Speaking",
+        "Writing"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Speaking",
+      "spiegazione": "Speaking: 14 minuti a coppia, con due esaminatori."
+    },
+    {
+      "domanda": "Che lunghezza hanno i testi di Writing?",
+      "opzioni": [
+        "250-300 parole",
+        "50-70 parole",
+        "140-190 parole",
+        "80-100 parole"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "140-190 parole",
+      "spiegazione": "Ciascun testo è di 140-190 parole."
+    },
+    {
+      "domanda": "Quale parte è un cloze aperto, con una parola per spazio?",
+      "opzioni": [
+        "Part 4",
+        "Part 6",
+        "Part 2",
+        "Part 1"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Part 2",
+      "spiegazione": "Part 1 è a scelta multipla, Part 2 aperto."
+    },
+    {
+      "domanda": "Quale punteggio rientra nel grado B?",
+      "opzioni": [
+        "185",
+        "150",
+        "175",
+        "165"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "175",
+      "spiegazione": "Il grado B va da 173 a 179."
+    },
+    {
+      "domanda": "Quanto pesano insieme Writing e Speaking?",
+      "opzioni": [
+        "60%",
+        "80%",
+        "40%",
+        "20%"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "40%",
+      "spiegazione": "20% + 20% = 40%."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen4a-Z4Imt1-a",
+      "type": "problema",
+      "lez": "Z4Imt1",
+      "liv": "base",
+      "titolo": "La struttura dell’esame",
+      "q": "Rispondi alle tre domande su B2 First.",
+      "min": 4,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quante domande ha Reading and Use of English?",
+          "o": [
+            "52",
+            "30",
+            "40",
+            "75"
+          ],
+          "a": 0,
+          "svolto": [
+            "Sette parti, 52 domande."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale prova si svolge in coppia?",
+          "o": [
+            "Speaking",
+            "Writing",
+            "Listening",
+            "Reading and Use of English"
+          ],
+          "a": 0,
+          "svolto": [
+            "Speaking: 14 minuti a coppia."
+          ]
+        },
+        {
+          "kind": "num",
+          "q": "Quanti minuti dura Reading and Use of English?",
+          "sol": {
+            "v": 75,
+            "u": "min"
+          },
+          "svolto": [
+            "1 ora e 15 minuti = 75 minuti."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esen4a-Z4Imt1-ap",
+      "type": "aperta",
+      "lez": "Z4Imt1",
+      "liv": "medio",
+      "titolo": "Spiega l’esame a un compagno",
+      "q": "Spiega a un compagno com’è fatto B2 First: le quattro prove, quanto durano e quanto pesano.",
+      "parole": [
+        40,
+        100
+      ],
+      "traccia": [
+        "Nomina le quattro prove.",
+        "Indica durata e peso di almeno due prove."
+      ],
+      "modello": "B2 First ha quattro prove: Reading and Use of English, che dura 75 minuti e pesa il 40 per cento, Writing, di 80 minuti, Listening, di circa 40 minuti, e Speaking, di 14 minuti in coppia. Writing, Listening e Speaking pesano il 20 per cento ciascuna.",
+      "concetti": [
+        {
+          "k": "rea",
+          "nome": "Reading and Use of English",
+          "sin": [
+            "reading",
+            "use of english",
+            "lettura"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "wri",
+          "nome": "Writing",
+          "sin": [
+            "writing",
+            "scrittura",
+            "scritto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lis",
+          "nome": "Listening",
+          "sin": [
+            "listening",
+            "ascolto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "spe",
+          "nome": "Speaking",
+          "sin": [
+            "speaking",
+            "orale"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pes",
+          "nome": "Peso in percentuale",
+          "sin": [
+            "per cento",
+            "percento"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "dur",
+          "nome": "Durata in minuti",
+          "sin": [
+            "minuti"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

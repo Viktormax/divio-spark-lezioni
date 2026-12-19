@@ -1,0 +1,328 @@
+{
+  "id": "Z2sc03",
+  "titolo": "Sedimenti e metamorfismo: ambienti, strutture, gradi",
+  "anno": 2,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Sulla spiaggia un ciottolo tondo ha viaggiato più di uno spigoloso. Una roccia a strati racconta se l'acqua scorreva forte o piano. Una roccia scistosa racconta quanto era profonda quando si è trasformata. Le rocce si leggono come un diario.",
+    "goals": [
+      "Collegare dimensione dei grani ed energia del trasporto",
+      "Riconoscere strutture sedimentarie e che cosa indicano",
+      "Calcolare tempi di sedimentazione",
+      "Mettere in ordine i gradi di metamorfismo e i protoliti"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I sedimenti si classificano per <b>dimensione dei grani</b>: <b>ghiaia</b> oltre 2 mm, <b>sabbia</b> da 0,06 a 2 mm, <b>limo</b> da 0,004 a 0,06 mm, <b>argilla</b> sotto 0,004 mm. La dimensione dice quanta energia aveva l'acqua: un torrente impetuoso trasporta ciottoli, un lago calmo lascia solo argilla. Contano anche l'<b>arrotondamento</b> (i ciottoli tondi hanno viaggiato a lungo) e la <b>cernita</b> (grani tutti simili: trasporto prolungato e selettivo, come nelle dune).",
+      "spiegazioni_alternative": [
+        "Grani grossi: energia alta. Grani fini: energia bassa.",
+        "Grani tondi: trasporto lungo. Grani spigolosi: trasporto breve."
+      ],
+      "esempio_svolto": [
+        "Un conglomerato con ciottoli tondi di quarzo da 3 cm: antico fiume forte, trasporto lungo.",
+        "Un'argillite finissima: lago o mare profondo, acqua calma."
+      ],
+      "prova": {
+        "domanda": "Un deposito è fatto di ciottoli grandi e molto arrotondati. Che cosa suggerisce?",
+        "opzioni": [
+          "corrente forte e trasporto lungo",
+          "acqua ferma e profonda",
+          "deposito vicino alla sorgente",
+          "origine organica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Grani grossi indicano energia alta, forma tonda indica viaggio lungo."
+      },
+      "perche": "Il ciottolo si smussa urtando contro gli altri: più il viaggio è lungo, più è tondo. Una breccia, fatta di frammenti angolosi, indica deposito vicino alla sorgente."
+    },
+    {
+      "testo": "Le <b>strutture sedimentarie</b> conservano la dinamica del deposito. <b>Stratificazione</b>: strati sovrapposti, il più basso è il più antico. <b>Stratificazione incrociata</b>: lamine inclinate di dune e delta, la pendenza indica la direzione della corrente. <b>Ripple marks</b>: increspature di fondale, simmetriche con le onde, asimmetriche con una corrente. <b>Gradazione</b>: i grani passano da grossi (sotto) a fini (sopra), per una corrente che perde energia. <b>Mud cracks</b>: crepe da disseccamento, il fango è rimasto all'aria.",
+      "spiegazioni_alternative": [
+        "Strutture: stratificazione, laminazione incrociata, ripple, gradazione, crepe da disseccamento.",
+        "Crepe da disseccamento = ambiente emerso."
+      ],
+      "esempio_svolto": [
+        "Uno strato con grani grossi alla base e fini in alto: gradazione, una corrente che rallenta.",
+        "Ripple asimmetriche: corrente in una sola direzione, per esempio un fiume."
+      ],
+      "prova": {
+        "domanda": "Nella superficie di uno strato compaiono crepe poligonali nel fango. Che cosa indicano?",
+        "opzioni": [
+          "un fondale marino sempre sommerso",
+          "una corrente molto forte e continua",
+          "un'eruzione vicina con molta cenere",
+          "che il fango è emerso e si è seccato"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Le crepe da disseccamento si formano quando il fango perde acqua all'aria."
+      },
+      "perche": "Alcune strutture sono anche indicatori di polarità: nelle rocce molto piegate dicono quale lato dello strato era in alto."
+    },
+    {
+      "testo": "Quanto tempo serve per accumulare una successione? <b>Tempo = spessore ÷ velocità di sedimentazione</b>. Esempio: 120 m di strati, depositati a 0,2 mm all'anno = 0,0002 m/anno: 120 ÷ 0,0002 = <b>600 000 anni</b>. Le velocità sono molto diverse: pochi decimi di millimetro all'anno in mare aperto, molto di più in un delta. Attenzione: gli strati registrano solo i periodi in cui si depositava; spesso ci sono lacune, perché il deposito si ferma o l'erosione porta via strati.",
+      "spiegazioni_alternative": [
+        "t = spessore ÷ velocità. Stessa unità di lunghezza.",
+        "Le lacune stratigrafiche accorciano il tempo registrato."
+      ],
+      "esempio_svolto": [
+        "Converti 0,2 mm in metri: 0,0002 m. Poi 120 ÷ 0,0002 = 600 000.",
+        "Risultato: 600 000 anni."
+      ],
+      "prova": {
+        "domanda": "Una successione di 30 m si è formata a 0,5 mm/anno. Quanti anni? (30 m = 30 000 mm)",
+        "opzioni": [
+          "6 000 anni",
+          "60 000 anni",
+          "15 anni",
+          "600 000 anni"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "30 000 mm ÷ 0,5 mm/anno = 60 000 anni."
+      },
+      "perche": "Per questo la velocità media calcolata è una stima: tra uno strato e l'altro possono mancare migliaia di anni."
+    },
+    {
+      "testo": "Il <b>metamorfismo</b> trasforma una roccia allo stato solido. Il grado dipende da temperatura e pressione. Da una roccia argillosa si passa per gradi: argillite → <b>ardesia</b> (bassa) → <b>fillade</b> → <b>scisto</b> (media) → <b>gneiss</b> (alta). Nel 1893 il geologo scozzese George Barrow, studiando le Highland, riconobbe minerali che compaiono in ordine con il grado: <b>clorite → biotite → granato → staurolite o cianite → sillimanite</b>. Sono i <b>minerali indice</b>: trovarne uno dice a che grado si è formata la roccia.",
+      "spiegazioni_alternative": [
+        "Grado crescente: ardesia, fillade, scisto, gneiss.",
+        "Minerali indice: clorite, biotite, granato, cianite, sillimanite."
+      ],
+      "esempio_svolto": [
+        "Una roccia con granato e muscovite visibili a occhio nudo: grado medio, probabilmente uno scisto.",
+        "Se contiene sillimanite, il grado è alto."
+      ],
+      "prova": {
+        "domanda": "Quale sequenza mostra un grado di metamorfismo crescente a partire da un'argilla?",
+        "opzioni": [
+          "ardesia, fillade, scisto, gneiss",
+          "gneiss, scisto, fillade, ardesia",
+          "scisto, ardesia, gneiss, fillade",
+          "fillade, gneiss, ardesia, scisto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La ricristallizzazione cresce: da cristalli minuscoli (ardesia) a bande grossolane (gneiss)."
+      },
+      "perche": "Il metamorfismo di contatto, vicino a un'intrusione, è dominato dal calore e produce rocce senza foliazione, come le cornubianiti. Il metamorfismo regionale, con pressione diretta, produce scisti e gneiss."
+    },
+    {
+      "testo": "Ogni <b>protolito</b> (roccia di partenza) dà rocce metamorfiche diverse. <b>Calcare → marmo</b>: la calcite ricristallizza in cristalli più grandi. <b>Arenaria → quarzite</b>. <b>Argillite → ardesia, scisto, gneiss</b>. <b>Granito → gneiss</b>. Il marmo e la quarzite non sono foliati, perché composti da un solo minerale non lamellare. In Sardegna, buona parte del basamento paleozoico (scisti, filladi, gneiss) si è trasformata durante l'orogenesi ercinica, circa 350-300 milioni di anni fa.",
+      "spiegazioni_alternative": [
+        "Protolito → roccia metamorfica: calcare → marmo, arenaria → quarzite.",
+        "Un solo minerale: niente foliazione."
+      ],
+      "esempio_svolto": [
+        "Una roccia bianca, a grani grossi, che fa effervescenza con l'acido: marmo.",
+        "Se non ci sono fossili: ricristallizzazione."
+      ],
+      "prova": {
+        "domanda": "Da quale roccia sedimentaria deriva di solito la quarzite?",
+        "opzioni": [
+          "calcare",
+          "argillite",
+          "arenaria",
+          "salgemma"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'arenaria è ricca di quarzo: con il metamorfismo i grani ricristallizzano in quarzite."
+      },
+      "perche": "Il marmo perde i fossili: la ricristallizzazione cancella i resti degli organismi. Un marmo senza fossili può derivare da un calcare ricco di fossili.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una breccia è formata da frammenti angolosi. Che cosa suggerisce?",
+      "opzioni": [
+        "trasporto lungo in un grande fiume",
+        "trasporto breve, deposito vicino alla sorgente",
+        "origine chimica da evaporazione marina",
+        "deposito in mare aperto e profondo"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "trasporto breve, deposito vicino alla sorgente",
+      "spiegazione": "Frammenti spigolosi non hanno avuto il tempo di arrotondarsi."
+    },
+    {
+      "domanda": "Una successione di 120 m si forma a 0,2 mm/anno. Quanti anni? (anni)",
+      "risposta_numerica": 600000,
+      "tolleranza": 1000,
+      "suggerimento": "Converti 0,2 mm in 0,0002 m.",
+      "spiegazione": "120 ÷ 0,0002 = 600 000 anni."
+    },
+    {
+      "domanda": "Uno strato con grani grossi alla base e fini in alto mostra…",
+      "opzioni": [
+        "ripple marks",
+        "crepe da disseccamento",
+        "foliazione",
+        "gradazione diretta"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "gradazione diretta",
+      "spiegazione": "Una corrente che perde energia deposita prima i grani grossi e poi i fini."
+    },
+    {
+      "domanda": "Quale minerale indice indica il grado più alto fra questi?",
+      "opzioni": [
+        "clorite (grado basso)",
+        "biotite (grado medio-basso)",
+        "granato (grado medio)",
+        "sillimanite"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "sillimanite",
+      "spiegazione": "Nella sequenza di Barrow la sillimanite compare per ultima, al grado più alto."
+    },
+    {
+      "domanda": "Con T₀ = 15 °C e g = 30 °C/km, a quale profondità si raggiungono circa 400 °C? (km, un decimale)",
+      "risposta_numerica": 12.8,
+      "tolleranza": 0.3,
+      "suggerimento": "z = (400 − 15) ÷ 30.",
+      "spiegazione": "385 ÷ 30 = 12,8 km."
+    },
+    {
+      "domanda": "Perché il marmo non è foliato?",
+      "opzioni": [
+        "si è formato senza alcuna pressione",
+        "è fatto quasi solo da calcite, che non forma lamine",
+        "non è mai stato riscaldato in profondità",
+        "contiene molti fossili ben conservati"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "è fatto quasi solo da calcite, che non forma lamine",
+      "spiegazione": "Senza minerali piatti, la pressione diretta non produce bande."
+    },
+    {
+      "domanda": "Quale coppia protolito-roccia metamorfica è corretta?",
+      "opzioni": [
+        "calcare – ardesia",
+        "granito – marmo",
+        "arenaria – quarzite",
+        "argillite – quarzite"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "arenaria – quarzite",
+      "spiegazione": "L'arenaria ricca di quarzo ricristallizza in quarzite. Il calcare dà marmo, l'argillite dà ardesia e scisti."
+    },
+    {
+      "domanda": "Crepe poligonali nel fango di uno strato indicano…",
+      "opzioni": [
+        "un ambiente emerso e asciutto",
+        "un fondale profondo",
+        "un deposito di valanga",
+        "una corrente di torbida"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un ambiente emerso e asciutto",
+      "spiegazione": "Il fango si secca e si fessura quando è all'aria."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2sc-03a",
+      "type": "problema",
+      "lez": "Z2sc03",
+      "liv": "base",
+      "titolo": "Tempo di sedimentazione",
+      "q": "Una successione di strati si è formata a una velocità di 0,3 mm all'anno.",
+      "dati": [
+        "v = 0,3 mm/anno = 0,0003 m/anno"
+      ],
+      "parti": [
+        {
+          "q": "Quanti anni servono per accumulare 90 m di strati?",
+          "sol": {
+            "v": 300000,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Tempo = spessore ÷ velocità, con la stessa unità."
+          ],
+          "svolto": [
+            "90 ÷ 0,0003 = 300 000 anni."
+          ]
+        },
+        {
+          "q": "Quanti metri si accumulano in 1 000 000 di anni a 0,2 mm/anno?",
+          "sol": {
+            "v": 200,
+            "tol": 1
+          },
+          "hint": [
+            "0,2 mm = 0,0002 m."
+          ],
+          "svolto": [
+            "0,0002 · 1 000 000 = 200 m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2sc-03b",
+      "type": "completa",
+      "lez": "Z2sc03",
+      "liv": "medio",
+      "titolo": "Dalla roccia di partenza alla roccia trasformata",
+      "q": "Completa scegliendo dal menu.",
+      "righe": [
+        "Il calcare, con il metamorfismo, diventa {{s:*marmo|quarzite|ardesia}}.",
+        "L'arenaria diventa {{s:marmo|*quarzite|gneiss}}.",
+        "Da un'argillite, a grado crescente, si ottiene prima {{s:*ardesia|gneiss|marmo}}, poi fillade, poi scisto, infine gneiss.",
+        "Grani di diametro oltre 2 mm: {{s:*ghiaia|sabbia|argilla}}.",
+        "Grani molto fini, sotto 0,004 mm: {{s:ghiaia|sabbia|*argilla}}."
+      ]
+    },
+    {
+      "id": "esz2sc-03c",
+      "type": "problema",
+      "lez": "Z2sc03",
+      "liv": "verifica",
+      "titolo": "A quale profondità si trasforma una roccia",
+      "q": "Una roccia si trasforma a circa 550 °C. In superficie la temperatura è 15 °C.",
+      "dati": [
+        "T = 550 °C",
+        "T₀ = 15 °C"
+      ],
+      "parti": [
+        {
+          "q": "Profondità (km) con gradiente 30 °C/km.",
+          "sol": {
+            "v": 17.8,
+            "tol": 0.2
+          },
+          "hint": [
+            "z = (T − T₀) ÷ g."
+          ],
+          "svolto": [
+            "(550 − 15) ÷ 30 = 17,8 km."
+          ]
+        },
+        {
+          "q": "Profondità (km) con gradiente 25 °C/km.",
+          "sol": {
+            "v": 21.4,
+            "tol": 0.2
+          },
+          "hint": [
+            "Stessa formula, g diverso."
+          ],
+          "svolto": [
+            "535 ÷ 25 = 21,4 km."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "In quale regione la roccia si è trasformata più in profondità?",
+          "o": [
+            "dove il gradiente è 30 °C/km",
+            "dove il gradiente è 25 °C/km",
+            "alla stessa profondità",
+            "non si può dire"
+          ],
+          "a": 1
+        }
+      ]
+    }
+  ]
+}

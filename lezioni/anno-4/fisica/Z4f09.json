@@ -1,0 +1,777 @@
+{
+  "id": "Z4f09",
+  "titolo": "Cariche in un campo elettrico uniforme",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un televisore a tubo catodico disegnava l'immagine con un fascio di elettroni. Nessuna lente, nessuno specchio: solo campi elettrici che curvano la traiettoria dei singoli elettroni, riga dopo riga, cinquanta volte al secondo.",
+    "goals": [
+      "Descrivere il moto parabolico di una carica in E uniforme",
+      "Calcolare la deflessione tra le armature",
+      "Spiegare tubo catodico e oscilloscopio",
+      "Calcolare energia e velocità finale con qΔV",
+      "Confrontare con il lancio di un proiettile"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una carica q in un campo elettrico uniforme E subisce la forza <b>F = qE</b> e quindi l'accelerazione <b>a = qE/m</b>. Il verso è quello di E se q è positiva, opposto se q è negativa. Costanti: e = 1,60·10⁻¹⁹ C, mₑ = 9,11·10⁻³¹ kg, mₚ = 1,67·10⁻²⁷ kg.",
+      "esempio_svolto": [
+        "Un protone in un campo di 2,0·10³ N/C",
+        "a = qE/m = 1,60·10⁻¹⁹ · 2,0·10³ / 1,67·10⁻²⁷",
+        "a = <b>1,9·10¹¹ m/s²</b>, nel verso di E.",
+        "Un elettrone nello stesso campo: 3,5·10¹⁴ m/s², verso opposto."
+      ],
+      "prova": {
+        "domanda": "Un elettrone si trova in un campo elettrico uniforme. La sua accelerazione ha…",
+        "opzioni": [
+          "verso opposto a E",
+          "lo stesso verso di E",
+          "direzione perpendicolare a E",
+          "modulo nullo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La carica è negativa: F = qE ha verso opposto a E."
+      },
+      "perche": "Per particelle microscopiche il peso è trascurabile: per un elettrone in E = 1,5·10⁴ N/C la forza elettrica vale 2,4·10⁻¹⁵ N, il peso 8,9·10⁻³⁰ N. Il rapporto è circa 10¹⁴."
+    },
+    {
+      "testo": "Se la carica entra <b>perpendicolarmente</b> al campo con velocità v₀, il moto si scompone. Lungo v₀ nessuna forza: <b>x = v₀t</b>. Lungo E accelerazione costante: <b>y = ½at²</b>. Eliminando t: <b>y = (a/2v₀²)·x²</b>, una parabola. È il lancio orizzontale di un proiettile con qE/m al posto di g. Nella simulazione cambia la particella e le tensioni.",
+      "esempio_svolto": [
+        "Elettrone con v₀ = 2,0·10⁷ m/s tra armature lunghe 5,0 cm, E = 1,5·10⁴ N/C",
+        "a = 2,63·10¹⁵ m/s².",
+        "t = L/v₀ = 0,050/2,0·10⁷ = <b>2,5 ns</b>.",
+        "y = ½at² = <b>8,2 mm</b>; vᵧ = at = 6,6·10⁶ m/s, a 18° dalla direzione iniziale."
+      ],
+      "prova": {
+        "domanda": "Tra le armature la traiettoria di una carica entrata perpendicolarmente al campo è…",
+        "opzioni": [
+          "una retta",
+          "una circonferenza",
+          "una parabola",
+          "un'ellisse"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Moto uniforme in x e uniformemente accelerato in y: y ∝ x²."
+      },
+      "perche": "Elettrone e protone con la stessa v₀ si curvano in versi opposti e l'elettrone molto di più, perché la sua massa è circa 1800 volte più piccola.",
+      "interattivo": true
+    },
+    {
+      "testo": "Di solito la carica viene prima <b>accelerata</b> da una tensione V_acc: ½mv₀² = |q|V_acc. Poi attraversa le armature (lunghezza L, distanza d, tensione ΔV, E = ΔV/d). All'uscita la deflessione è <b>y = ΔV·L²/(4·d·V_acc)</b> e <b>tan θ = 2y/L</b>. Sullo schermo a distanza D dall'uscita: <b>Y = y·(L + 2D)/L</b>.",
+      "spiegazioni_alternative": [
+        "Se raddoppi V_acc la deflessione si dimezza: la particella più veloce resta meno tempo tra le armature."
+      ],
+      "esempio_svolto": [
+        "V_acc = 2000 V, ΔV = 300 V, d = 2,0 cm, L = 5,0 cm, D = 20 cm",
+        "y = 300 · 0,050² /(4 · 0,020 · 2000) = <b>4,7 mm</b>.",
+        "tan θ = 2y/L = 0,19, cioè θ = <b>10,6°</b>.",
+        "Y = 4,69 mm · (5 + 40)/5 = <b>4,2 cm</b> sullo schermo."
+      ],
+      "prova": {
+        "domanda": "Raddoppiando la tensione di accelerazione, la deflessione y tra le armature…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "non cambia",
+          "diventa quattro volte più grande"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "y è inversamente proporzionale a V_acc."
+      },
+      "perche": "In y compaiono solo tensioni e dimensioni: carica e massa si semplificano. Elettroni e protoni accelerati dalla stessa V_acc si deflettono della stessa quantità, in versi opposti. Dopo le armature il moto è rettilineo."
+    },
+    {
+      "testo": "<b>Energia e velocità finale</b>. Il campo compie lavoro: <b>L = qΔV</b>, che diventa energia cinetica. Partendo da fermo: <b>½mv² = |q|·ΔV</b>, quindi <b>v = √(2|q|ΔV/m)</b>. L'<b>elettronvolt</b> è l'energia di una carica e per ΔV = 1 V: 1 eV = 1,60·10⁻¹⁹ J. Il risultato dipende solo da ΔV, non dal percorso.",
+      "esempio_svolto": [
+        "Elettrone accelerato da 2000 V",
+        "v = √(2 · 1,60·10⁻¹⁹ · 2000 / 9,11·10⁻³¹) = <b>2,65·10⁷ m/s</b>",
+        "K = 2,0 keV = 3,2·10⁻¹⁶ J.",
+        "Un protone da 5,0 kV: v = <b>9,8·10⁵ m/s</b>."
+      ],
+      "prova": {
+        "domanda": "Un protone e un elettrone sono accelerati da fermi dalla stessa tensione. Alla fine hanno la stessa…",
+        "opzioni": [
+          "velocità",
+          "quantità di moto",
+          "energia cinetica",
+          "accelerazione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "K = |q|ΔV è uguale. Le velocità differiscono perché le masse sono diverse."
+      },
+      "perche": "È la conservazione dell'energia: l'energia potenziale elettrica diventa cinetica. Vale anche tra armature con la deflessione: all'uscita K finale = K₀ + |q|·E·y."
+    },
+    {
+      "testo": "<b>Tubo catodico e oscilloscopio</b>. Un cannone elettronico emette e accelera gli elettroni. Due coppie di armature li deflettono: una in verticale (segnale da misurare), una in orizzontale (tensione a dente di sega, che fa avanzare il punto da sinistra a destra). Il punto luminoso sullo schermo disegna il grafico della tensione nel tempo.",
+      "spiegazioni_alternative": [
+        "Con il tubo catodico di un televisore la tensione di deflessione orizzontale faceva percorrere ogni riga in circa 64 µs."
+      ],
+      "esempio_svolto": [
+        "Sensibilità del tubo dell'esempio",
+        "Y = 4,22 cm per ΔV = 300 V.",
+        "Y/ΔV = 0,0422/300 = <b>0,14 mm/V</b>.",
+        "Per spostare il punto di 1,0 cm servono circa 71 V."
+      ],
+      "prova": {
+        "domanda": "Nel tubo catodico, la posizione del punto sullo schermo è proporzionale a…",
+        "opzioni": [
+          "la massa dell'elettrone",
+          "il quadrato di V_acc",
+          "la lunghezza d'onda",
+          "la tensione tra le armature"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Y = k·ΔV con k fissato dalla geometria e da V_acc."
+      },
+      "perche": "La deflessione sullo schermo è proporzionale a ΔV: Y/ΔV = 4,22 cm/300 V = 0,14 mm/V per i dati dell'esempio. Per questo l'oscilloscopio può misurare una tensione dalla posizione del punto."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un elettrone è in E = 1,5·10⁴ N/C. Quanto vale a in unità di 10¹⁵ m/s²?",
+      "risposta_numerica": 2.63,
+      "tolleranza": 0.03,
+      "suggerimento": "a = eE/mₑ.",
+      "spiegazione": "1,60·10⁻¹⁹ · 1,5·10⁴ / 9,11·10⁻³¹ = 2,63·10¹⁵."
+    },
+    {
+      "domanda": "Elettrone con v₀ = 2,0·10⁷ m/s tra armature lunghe 5,0 cm. Quanti ns resta tra le armature?",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.05,
+      "suggerimento": "t = L/v₀.",
+      "spiegazione": "0,050/2,0·10⁷ = 2,5·10⁻⁹ s."
+    },
+    {
+      "domanda": "Con a = 2,63·10¹⁵ m/s² e t = 2,5 ns, quanti mm di deflessione y?",
+      "risposta_numerica": 8.2,
+      "tolleranza": 0.1,
+      "suggerimento": "y = ½at².",
+      "spiegazione": "½ · 2,63·10¹⁵ · 6,25·10⁻¹⁸ = 8,2·10⁻³ m."
+    },
+    {
+      "domanda": "Elettrone accelerato da 2000 V. Velocità in unità di 10⁷ m/s?",
+      "risposta_numerica": 2.65,
+      "tolleranza": 0.02,
+      "suggerimento": "½mv² = eV.",
+      "spiegazione": "√(2 · 1,60·10⁻¹⁹ · 2000/9,11·10⁻³¹) = 2,65·10⁷."
+    },
+    {
+      "domanda": "Un protone e un elettrone entrano con la stessa v₀ nello stesso campo. Si deflette di più…",
+      "opzioni": [
+        "l'elettrone, in verso opposto",
+        "il protone, nello stesso verso",
+        "l'elettrone, nello stesso verso",
+        "nessuno dei due"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'elettrone, in verso opposto",
+      "spiegazione": "a = qE/m: stessa |q|, ma massa minore per l'elettrone. Le cariche hanno segno opposto."
+    },
+    {
+      "domanda": "Un elettrone con la stessa V_acc di un protone: quale deflessione y tra le armature?",
+      "opzioni": [
+        "maggiore per l'elettrone",
+        "maggiore per il protone",
+        "nulla per il protone",
+        "uguale, in verso opposto"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "uguale, in verso opposto",
+      "spiegazione": "y = ΔV L²/(4dV_acc) non contiene massa né carica."
+    },
+    {
+      "domanda": "ΔV = 300 V, V_acc = 2000 V, L = 5,0 cm, d = 2,0 cm. Angolo di uscita in gradi?",
+      "risposta_numerica": 10.6,
+      "tolleranza": 0.2,
+      "suggerimento": "tan θ = 2y/L con y = 4,69 mm.",
+      "spiegazione": "tan θ = 0,1875 e θ = 10,6°."
+    },
+    {
+      "domanda": "Un protone accelerato da 5,0 kV. Velocità in unità di 10⁵ m/s?",
+      "risposta_numerica": 9.79,
+      "tolleranza": 0.05,
+      "suggerimento": "v = √(2eV/mₚ).",
+      "spiegazione": "√(2 · 1,60·10⁻¹⁹ · 5000/1,67·10⁻²⁷) = 9,79·10⁵."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz4f1-f09-a",
+      "type": "problema",
+      "lez": "Z4f09",
+      "liv": "base",
+      "titolo": "Elettrone in un campo uniforme",
+      "q": "Un elettrone si trova in un campo elettrico uniforme di intensità E = 2,0 kV/m. Usa e = 1,60·10⁻¹⁹ C e mₑ = 9,11·10⁻³¹ kg.",
+      "min": 7,
+      "parti": [
+        {
+          "q": "Esprimi E in N/C.",
+          "sol": {
+            "v": 2000,
+            "u": "N/C"
+          },
+          "hint": [
+            "1 kV = 1000 V."
+          ],
+          "errs": [
+            {
+              "v": 2,
+              "msg": "Hai lasciato il prefisso k: 1 kV/m = 1000 V/m."
+            }
+          ],
+          "svolto": [
+            "2,0 kV/m = 2000 V/m = 2000 N/C."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi l’accelerazione in funzione di q, E e m.",
+          "sol": {
+            "f": "q*E/m"
+          },
+          "hint": [
+            "F = qE e F = ma."
+          ],
+          "svolto": [
+            "a = qE/m."
+          ]
+        },
+        {
+          "q": "Calcola il modulo dell’accelerazione, in notazione scientifica.",
+          "sol": {
+            "v": 350000000000000,
+            "u": "m/s^2",
+            "sci": true,
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "a = eE/mₑ con E in N/C."
+          ],
+          "svolto": [
+            "a = 1,60·10⁻¹⁹ · 2000 / 9,11·10⁻³¹ = 3,5·10¹⁴ m/s²."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Il verso dell’accelerazione rispetto a E è…",
+          "o": [
+            "lo stesso di E",
+            "opposto a E",
+            "perpendicolare a E",
+            "dipende da v₀"
+          ],
+          "a": 1,
+          "hint": [
+            "La carica dell’elettrone è negativa."
+          ],
+          "svolto": [
+            "Per q < 0 la forza ha verso opposto al campo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f09-b",
+      "type": "aperta",
+      "lez": "Z4f09",
+      "liv": "medio",
+      "titolo": "Perché una parabola",
+      "q": "Una carica entra perpendicolarmente a un campo elettrico uniforme. Spiega perché la sua traiettoria è una parabola.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa accade nella direzione del campo?",
+        "E nella direzione di v₀?",
+        "Come si ottiene y in funzione di x?"
+      ],
+      "modello": "Nella direzione del campo agisce una forza costante, quindi l’accelerazione è costante e il moto è uniformemente accelerato: y = ½at². Nella direzione di v₀ non agisce nessuna forza, quindi la velocità resta costante e x = v₀t. Eliminando il tempo si ottiene y proporzionale a x²: una parabola, come per un proiettile lanciato in orizzontale con qE/m al posto di g.",
+      "concetti": [
+        {
+          "k": "fc",
+          "nome": "Forza e accelerazione costanti",
+          "sin": [
+            "forza costante",
+            "accelerazione costante",
+            "uniformemente accelerato"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "x",
+          "nome": "Moto uniforme lungo v₀",
+          "sin": [
+            "velocità costante",
+            "moto uniforme",
+            "nessuna forza"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "par",
+          "nome": "y proporzionale a x²",
+          "sin": [
+            "x²",
+            "proporzionale",
+            "parabola"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "pr",
+          "nome": "Confronto con il proiettile",
+          "sin": [
+            "proiettile",
+            "lancio orizzontale",
+            "g"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "t",
+          "nome": "Eliminando il tempo",
+          "sin": [
+            "eliminando il tempo",
+            "tempo"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f09-c",
+      "type": "problema",
+      "lez": "Z4f09",
+      "liv": "verifica",
+      "titolo": "Tubo con deflessione",
+      "q": "Un elettrone, accelerato da fermo da V_acc = 1600 V, entra tra due armature lunghe L = 4,0 cm e distanti d = 2,0 cm, con tensione ΔV = 200 V (armatura superiore positiva). Lo schermo dista D = 18 cm dall’uscita. Usa e = 1,60·10⁻¹⁹ C e mₑ = 9,11·10⁻³¹ kg.",
+      "dati": [
+        "V_acc = 1600 V",
+        "ΔV = 200 V",
+        "L = 4,0 cm, d = 2,0 cm, D = 18 cm"
+      ],
+      "min": 14,
+      "parti": [
+        {
+          "q": "Calcola la velocità v₀ all’ingresso delle armature.",
+          "sol": {
+            "v": 23707000,
+            "u": "m/s",
+            "sci": true,
+            "sf": 3,
+            "tolRel": 0.005
+          },
+          "hint": [
+            "½mv₀² = eV_acc."
+          ],
+          "svolto": [
+            "v₀ = √(2·1,60·10⁻¹⁹·1600/9,11·10⁻³¹) = 2,37·10⁷ m/s."
+          ]
+        },
+        {
+          "q": "Calcola l’intensità del campo tra le armature, in V/m.",
+          "sol": {
+            "v": 10000,
+            "u": "V/m",
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "E = ΔV/d, con d in metri."
+          ],
+          "errs": [
+            {
+              "v": 100,
+              "msg": "Non hai convertito d in metri (2,0 cm = 0,020 m)."
+            }
+          ],
+          "svolto": [
+            "E = 200/0,020 = 1,0·10⁴ V/m."
+          ]
+        },
+        {
+          "q": "Calcola la deflessione y all’uscita delle armature, in mm.",
+          "sol": {
+            "v": 2.5,
+            "u": "mm",
+            "tolRel": 0.02
+          },
+          "hint": [
+            "y = ΔV·L²/(4·d·V_acc)."
+          ],
+          "svolto": [
+            "y = 200·0,040²/(4·0,020·1600) = 2,5·10⁻³ m."
+          ]
+        },
+        {
+          "kind": "formula",
+          "q": "Scrivi y in funzione di ΔV (V), L, d e della tensione di accelerazione U.",
+          "sol": {
+            "f": "V*L^2/(4*d*U)"
+          },
+          "hint": [
+            "Ricava y = ½at² con t = L/v₀ e ½mv₀² = eU."
+          ],
+          "svolto": [
+            "y = ΔV·L²/(4·d·U)."
+          ]
+        },
+        {
+          "q": "Calcola lo spostamento Y sullo schermo, in cm.",
+          "sol": {
+            "v": 2.5,
+            "u": "cm",
+            "tolRel": 0.02
+          },
+          "hint": [
+            "Y = y·(L + 2D)/L."
+          ],
+          "svolto": [
+            "Y = 2,5 mm · (4 + 36)/4 = 25 mm = 2,5 cm."
+          ]
+        },
+        {
+          "kind": "vettore",
+          "q": "Scrivi la velocità all’uscita come (vₓ; vᵧ), con y verso l’alto.",
+          "sol": {
+            "v": [
+              23706956,
+              2963369
+            ],
+            "u": "m/s",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "vᵧ = v₀·tan θ con tan θ = 2y/L.",
+            "L’elettrone è attratto dall’armatura positiva, in alto."
+          ],
+          "errs": [
+            {
+              "v": [
+                23706956,
+                -2963369
+              ],
+              "msg": "Il segno di vᵧ è opposto: l’elettrone va verso l’armatura positiva."
+            }
+          ],
+          "svolto": [
+            "tan θ = 0,125; vᵧ = 2,37·10⁷ · 0,125 = 2,96·10⁶ m/s."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-f09-x1",
+      "type": "completa",
+      "lez": "Z4f09",
+      "liv": "medio",
+      "titolo": "Formule e versi",
+      "q": "Completa le relazioni del moto di una carica in un campo uniforme.",
+      "righe": [
+        "L’accelerazione è a = {{e:q*E/m}}.",
+        "Per un protone l’accelerazione ha {{s:*lo stesso verso di E|verso opposto a E}}.",
+        "Con velocità iniziale perpendicolare a E, la traiettoria è {{s:una retta|*una parabola|una circonferenza}}.",
+        "Una carica accelerata da fermo da ΔV = 100 V ha energia cinetica pari a {{n:100}} eV se q = e.",
+        "Il tempo tra le armature, lunghe 5,0 cm, con v₀ = 2,0·10⁷ m/s è {{n:2,5~0,05}} ns."
+      ],
+      "hint": [
+        "K = |q|ΔV.",
+        "t = L/v₀."
+      ]
+    },
+    {
+      "id": "esz4f1-f09-x2",
+      "type": "aperta",
+      "lez": "Z4f09",
+      "liv": "medio",
+      "titolo": "Deflessione e massa della carica",
+      "q": "Elettrone e protone sono accelerati dalla stessa tensione V_acc ed entrano nelle stesse armature. Spiega perché la deflessione y è la stessa in valore assoluto.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa fissa V_acc?",
+        "Che cosa succede a q e m nell’espressione di y?"
+      ],
+      "modello": "La tensione di accelerazione fissa il prodotto m·v₀² = 2qV_acc. La deflessione è y = ½(qE/m)(L/v₀)² = qEL²/(2m v₀²), e sostituendo m·v₀² il rapporto q/m si semplifica: y = E·L²/(4V_acc). Dipende solo dalle tensioni e dalla geometria, non dalla massa né dalla carica. Elettrone e protone si deflettono della stessa quantità, in versi opposti.",
+      "concetti": [
+        {
+          "k": "en",
+          "nome": "V_acc fissa m·v₀² (energia)",
+          "sin": [
+            "energia",
+            "m·v₀²",
+            "mv₀²",
+            "½mv²"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sem",
+          "nome": "q e m si semplificano",
+          "sin": [
+            "si semplificano",
+            "semplifica",
+            "non dipende"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "geo",
+          "nome": "Solo tensioni e geometria",
+          "sin": [
+            "tensioni",
+            "geometria",
+            "dimensioni"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "op",
+          "nome": "Versi opposti",
+          "sin": [
+            "versi opposti",
+            "verso opposto",
+            "opposti"
+          ],
+          "peso": 1
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-m-cel-1",
+      "type": "problema",
+      "lez": "Z4f09",
+      "liv": "verifica",
+      "titolo": "Sensibilità di un oscilloscopio",
+      "q": "Un tubo catodico ha V_acc = 2000 V, armature lunghe L = 5,0 cm distanti d = 2,0 cm e uno schermo a D = 20 cm dall’uscita. Per ΔV = 300 V la deflessione all’uscita è y = 4,69 mm.",
+      "dati": [
+        "V_acc = 2000 V",
+        "L = 5,0 cm, d = 2,0 cm",
+        "D = 20 cm",
+        "ΔV = 300 V"
+      ],
+      "min": 12,
+      "parti": [
+        {
+          "q": "Calcola tan θ all’uscita delle armature.",
+          "sol": {
+            "v": 0.1875,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "tan θ = 2y/L."
+          ],
+          "svolto": [
+            "tan θ = 2·4,69/50 = 0,188."
+          ]
+        },
+        {
+          "q": "Calcola l’angolo di uscita in gradi.",
+          "sol": {
+            "v": 10.6,
+            "u": "°",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "θ = arctan(0,1875)."
+          ],
+          "svolto": [
+            "θ = 10,6°."
+          ]
+        },
+        {
+          "q": "Calcola lo spostamento Y sullo schermo, in cm.",
+          "sol": {
+            "v": 4.22,
+            "u": "cm",
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "Y = y·(L + 2D)/L."
+          ],
+          "errs": [
+            {
+              "v": 0.47,
+              "msg": "Hai preso solo y: manca il tratto rettilineo fino allo schermo."
+            }
+          ],
+          "svolto": [
+            "Y = 4,69 mm · 45/5 = 42,2 mm = 4,22 cm."
+          ]
+        },
+        {
+          "q": "Calcola la sensibilità Y/ΔV in mm/V.",
+          "sol": {
+            "v": 0.14,
+            "u": "mm/V",
+            "sf": 2,
+            "tolRel": 0.02
+          },
+          "hint": [
+            "Y in mm diviso ΔV in V."
+          ],
+          "errs": [
+            {
+              "v": 0.0141,
+              "msg": "Hai diviso Y in cm: converti in mm."
+            }
+          ],
+          "svolto": [
+            "42,2/300 = 0,14 mm/V."
+          ]
+        },
+        {
+          "q": "Che tensione ΔV sposta il punto di 1,0 cm?",
+          "sol": {
+            "v": 71,
+            "u": "V",
+            "tolRel": 0.02
+          },
+          "hint": [
+            "Y è proporzionale a ΔV."
+          ],
+          "svolto": [
+            "ΔV = 300/4,22 = 71 V."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Se V_acc raddoppia, la sensibilità…",
+          "o": [
+            "raddoppia",
+            "si dimezza",
+            "non cambia",
+            "si riduce a un quarto"
+          ],
+          "a": 1,
+          "hint": [
+            "Y è inversamente proporzionale a V_acc."
+          ],
+          "svolto": [
+            "Y ∝ 1/V_acc: la sensibilità si dimezza."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz4f1-m-cel-2",
+      "type": "problema",
+      "lez": "Z4f09",
+      "liv": "verifica",
+      "titolo": "Protone in un campo uniforme",
+      "q": "Un protone con v₀ = 4,0·10⁵ m/s entra perpendicolarmente a un campo uniforme E = 5,0·10³ V/m, esteso per 8,0 cm. Il campo è rivolto verso il basso. Usa e = 1,60·10⁻¹⁹ C, mₚ = 1,67·10⁻²⁷ kg.",
+      "dati": [
+        "v₀ = 4,0·10⁵ m/s",
+        "E = 5,0·10³ V/m",
+        "L = 8,0 cm"
+      ],
+      "min": 12,
+      "parti": [
+        {
+          "q": "Calcola il tempo di attraversamento.",
+          "sol": {
+            "v": 2e-7,
+            "u": "s",
+            "sci": true,
+            "sf": 2,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "t = L/v₀ con L in metri."
+          ],
+          "errs": [
+            {
+              "v": 0.00002,
+              "msg": "Non hai convertito L in metri."
+            }
+          ],
+          "svolto": [
+            "t = 0,080/4,0·10⁵ = 2,0·10⁻⁷ s."
+          ]
+        },
+        {
+          "q": "Calcola l’accelerazione del protone.",
+          "sol": {
+            "v": 479000000000,
+            "u": "m/s^2",
+            "sci": true,
+            "sf": 3,
+            "tolRel": 0.01
+          },
+          "hint": [
+            "a = eE/mₚ."
+          ],
+          "svolto": [
+            "a = 1,60·10⁻¹⁹ · 5,0·10³/1,67·10⁻²⁷ = 4,79·10¹¹ m/s²."
+          ]
+        },
+        {
+          "q": "Calcola la deflessione verso il basso, in mm.",
+          "sol": {
+            "v": 9.58,
+            "u": "mm",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "y = ½at²."
+          ],
+          "svolto": [
+            "y = ½ · 4,79·10¹¹ · (2,0·10⁻⁷)² = 9,6 mm."
+          ]
+        },
+        {
+          "kind": "vettore",
+          "q": "Scrivi la velocità all’uscita (vₓ; vᵧ), con y verso l’alto.",
+          "sol": {
+            "v": [
+              400000,
+              -95808
+            ],
+            "u": "m/s",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "vᵧ = a·t, verso il basso."
+          ],
+          "svolto": [
+            "vᵧ = −4,79·10¹¹ · 2,0·10⁻⁷ = −9,6·10⁴ m/s."
+          ]
+        },
+        {
+          "q": "Calcola la differenza di potenziale percorsa, ΔV = E·y.",
+          "sol": {
+            "v": 47.9,
+            "u": "V",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "E·y con y in metri."
+          ],
+          "svolto": [
+            "ΔV = 5,0·10³ · 9,58·10⁻³ = 47,9 V."
+          ]
+        },
+        {
+          "q": "Calcola l’energia cinetica acquistata, in eV.",
+          "sol": {
+            "v": 47.9,
+            "u": "eV",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "K = qΔV: per q = e, in eV è uguale a ΔV."
+          ],
+          "svolto": [
+            "K = 47,9 eV (7,7·10⁻¹⁸ J)."
+          ]
+        }
+      ]
+    }
+  ]
+}

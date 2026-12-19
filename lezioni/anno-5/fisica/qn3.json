@@ -1,0 +1,129 @@
+{
+  "id": "qn3",
+  "titolo": "Dualismo onda-corpuscolo e principio di indeterminazione",
+  "anno": 5,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un elettrone è una particella o un'onda? Entrambe, a seconda di come lo guardi. È l'idea più strana della fisica: e il fondamento di ogni chip e di ogni laser.",
+    "goals": [
+      "Calcolare la lunghezza d'onda di de Broglie",
+      "Descrivere la diffrazione degli elettroni",
+      "Enunciare il principio di Heisenberg",
+      "Capire il carattere probabilistico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Ipotesi di de Broglie (1924)</b>: se la luce ha aspetto corpuscolare, anche la materia ha aspetto ondulatorio. A una particella di quantità di moto p è associata un'onda di lunghezza <b>λ = h/p = h/(m·v)</b>. Conferma: Davisson e Germer (1927) osservano la <b>diffrazione degli elettroni</b> su un cristallo di nichel. Un elettrone a 100 V ha λ ≈ 0,12 nm, confrontabile con le distanze atomiche. Usato nel <b>microscopio elettronico</b>.",
+      "spiegazioni_alternative": [
+        "Più veloce o più pesante = λ più piccola = meno effetti ondulatori."
+      ],
+      "esempio_svolto": [
+        "Elettrone v = 10⁶ m/s",
+        "λ = 6,63×10⁻³⁴/(9,11×10⁻³¹·10⁶) = <b>7,3×10⁻¹⁰ m</b> = 0,73 nm"
+      ],
+      "prova": {
+        "domanda": "La lunghezza d'onda di de Broglie diminuisce se p…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta",
+          "è nullo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "λ = h/p."
+      },
+      "perche": "Per un oggetto macroscopico p è enorme e λ minuscola: una palla da 0,1 kg a 10 m/s ha λ = 6,6×10⁻³⁵ m, inosservabile. Le onde della materia si vedono solo per masse piccolissime."
+    },
+    {
+      "testo": "<b>Doppia fenditura con elettroni</b>: sparando un elettrone alla volta contro due fenditure, ciascuno arriva in un punto, ma dopo migliaia compare la <b>figura di interferenza</b>. Ogni elettrone \"interferisce con sé stesso\". Se si cerca di rivelare da quale fenditura passa, l'interferenza scompare. La <b>funzione d'onda ψ</b> non è un'onda reale: <b>|ψ|²</b> dà la probabilità di trovare la particella in un punto. Il comportamento è probabilistico, non deterministico.",
+      "spiegazioni_alternative": [
+        "Onda mentre si propaga, particella quando viene rivelata."
+      ],
+      "esempio_svolto": [
+        "Dopo 10 elettroni: punti sparsi. Dopo 10 000: frange nette. È la statistica a rivelare l'onda."
+      ],
+      "prova": {
+        "domanda": "Cos'è |ψ|²?",
+        "opzioni": [
+          "densità di probabilità",
+          "energia",
+          "velocità",
+          "carica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Born."
+      },
+      "perche": "Prima della misura la particella non ha una posizione definita: ha una distribuzione di probabilità. La misura \"scegli\" un punto. Questa è l'interpretazione di Copenaghen; il risultato sperimentale è certo anche se il significato resta dibattuto."
+    },
+    {
+      "testo": "<b>Principio di indeterminazione (Heisenberg, 1927)</b>: non si possono conoscere contemporaneamente posizione e quantità di moto con precisione arbitraria: <b>Δx·Δp ≥ ħ/2</b> (ħ = 1,055×10⁻³⁴ J·s). Analogo per energia e tempo: ΔE·Δt ≥ ħ/2. Non è un limite degli strumenti, è una proprietà della natura. Conseguenze: l'elettrone non può cadere nel nucleo (confinarlo aumenta p e l'energia), esiste l'<b>energia di punto zero</b>, e le particelle possono attraversare barriere (<b>effetto tunnel</b>: fusione nel Sole, microscopio a effetto tunnel, memorie flash).",
+      "spiegazioni_alternative": [
+        "Non è che \"disturbi\" la particella misurandola: la particella semplicemente non ha entrambi i valori definiti."
+      ],
+      "esempio_svolto": [
+        "Elettrone confinato in un atomo, Δx = 10⁻¹⁰ m",
+        "Δp ≥ 1,055×10⁻³⁴/(2·10⁻¹⁰) = 5,3×10⁻²⁵; Δv ≈ <b>5,8×10⁵ m/s</b>"
+      ],
+      "prova": {
+        "domanda": "Restringendo Δx, l'indeterminazione di p…",
+        "opzioni": [
+          "aumenta",
+          "diminuisce",
+          "resta",
+          "si annulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Δx·Δp ≥ ħ/2."
+      },
+      "perche": "Per localizzare una particella con precisione Δx serve un'onda di piccola λ, quindi con p grande e incerto. Più restringi la posizione, più si allarga l'impulso."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Protone v = 10⁴ m/s: λ (pm)",
+      "risposta_numerica": 39.7,
+      "tolleranza": 0.5,
+      "suggerimento": "h/(mv).",
+      "spiegazione": "≈ 39,7 pm."
+    },
+    {
+      "domanda": "Elettrone λ = 0,1 nm: p (×10⁻²⁴ kg m/s)",
+      "risposta_numerica": 6.63,
+      "tolleranza": 0.05,
+      "suggerimento": "h/λ.",
+      "spiegazione": "6,63×10⁻²⁴."
+    },
+    {
+      "domanda": "Δx = 1 nm: Δp minimo (×10⁻²⁶ kg m/s)",
+      "risposta_numerica": 5.3,
+      "tolleranza": 0.1,
+      "suggerimento": "ħ/(2Δx).",
+      "spiegazione": "5,3×10⁻²⁶."
+    },
+    {
+      "domanda": "Il principio di Heisenberg è dovuto a…",
+      "opzioni": [
+        "natura ondulatoria della materia",
+        "strumenti di misura imprecisi",
+        "la forza di gravità sul sistema",
+        "il calore dell'ambiente"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "natura ondulatoria della materia",
+      "spiegazione": "Proprietà intrinseca."
+    },
+    {
+      "domanda": "L'effetto tunnel permette…",
+      "opzioni": [
+        "di attraversare una barriera proibita",
+        "di superare la velocità della luce",
+        "di creare energia dal vuoto",
+        "di fermare il tempo per un osservatore"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "di attraversare una barriera proibita",
+      "spiegazione": "Probabilità non nulla."
+    }
+  ]
+}

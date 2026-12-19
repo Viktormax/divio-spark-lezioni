@@ -1,0 +1,142 @@
+{
+  "id": "es1",
+  "titolo": "La funzione esponenziale",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una cellula si divide in due ogni ora: 1, 2, 4, 8, 16… Dopo 24 ore sono più di 16 milioni. Una crescita così non è né lineare né quadratica: l'incognita sta all'esponente.",
+    "goals": [
+      "Definire la funzione y = aˣ",
+      "Distinguere crescita (a > 1) e decrescita (0 < a < 1)",
+      "Riconoscere le trasformazioni del grafico"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>funzione esponenziale</b> è <b>y = aˣ</b> con <b>a &gt; 0</b> e <b>a ≠ 1</b>. Qui l'incognita è all'esponente, non alla base (come in x²). Per a &gt; 1 cresce, e cresce sempre più in fretta. Passa per <b>(0; 1)</b> e per <b>(1; a)</b>. Cambia la base.",
+      "spiegazioni_alternative": [
+        "Nell'esponenziale l'incognita sta in alto, nell'esponente. Con base maggiore di 1 la curva sale e sale sempre più in fretta, come un'epidemia o gli interessi composti. Ogni curva passa per (0; 1) perché a⁰ = 1."
+      ],
+      "esempio_svolto": [
+        "y = 2ˣ",
+        "x = 0 → 1; x = 1 → 2; x = 2 → 4; x = 3 → 8.",
+        "x = −1 → 1/2; x = −2 → 1/4."
+      ],
+      "prova": {
+        "domanda": "2⁵ = ?",
+        "opzioni": [
+          "32",
+          "10",
+          "25",
+          "16"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2 · 2 · 2 · 2 · 2 = 32."
+      },
+      "perche": "a⁰ = 1 per ogni base: per questo tutte le esponenziali passano per (0; 1). Aggiungendo 1 all'esponente si moltiplica per a.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con <b>0 &lt; a &lt; 1</b> la funzione è <b>decrescente</b>: è il grafico di prima riflesso rispetto all'asse y, perché (1/2)ˣ = 2⁻ˣ. In entrambi i casi <b>aˣ &gt; 0 sempre</b> e l'asse x è un <b>asintoto orizzontale</b>.",
+      "approfondimento": "Perché a = 1 è escluso? 1ˣ = 1 per ogni x: sarebbe una retta orizzontale, non una vera esponenziale. E perché a > 0? Con base negativa, per esempio (−2)^(1/2), la radice non esisterebbe.",
+      "spiegazioni_alternative": [
+        "Con base tra 0 e 1 (per esempio 1/2) la funzione scende: le potenze diventano sempre più piccole. Il grafico è il simmetrico di quello con base 2 rispetto all'asse y. In tutti i casi aˣ è positivo e la curva non scende mai sotto l'asse x."
+      ],
+      "esempio_svolto": [
+        "y = (1/2)ˣ",
+        "x = 0 → 1; x = 1 → 1/2; x = 2 → 1/4.",
+        "x = −1 → 2; x = −2 → 4."
+      ],
+      "prova": {
+        "domanda": "y = (1/3)ˣ è…",
+        "opzioni": [
+          "decrescente",
+          "crescente",
+          "costante",
+          "negativa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Base minore di 1."
+      },
+      "perche": "Una potenza di un numero positivo non può mai essere zero né negativa. Il grafico si avvicina all'asse senza toccarlo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Trasformazioni</b>. y = aˣ + k <b>sposta in verticale</b> di k (l'asintoto diventa y = k). y = aˣ⁻ʰ <b>sposta in orizzontale</b> di h. y = a⁻ˣ <b>riflette</b> rispetto all'asse y. y = −aˣ riflette rispetto all'asse x.",
+      "approfondimento": "Tra le basi c'è una speciale: il <b>numero di Nepero e ≈ 2,718</b>. La funzione eˣ ha la proprietà che la pendenza della tangente in ogni punto è uguale al valore della funzione. Con le derivate lo vedrai bene.",
+      "spiegazioni_alternative": [
+        "Pensa a come spostare il disegno: +k alla fine lo sposta in alto di k, un \"−h\" nell'esponente lo sposta a destra di h, un segno meno nell'esponente lo specchia da sinistra a destra, un segno meno davanti lo specchia sopra/sotto."
+      ],
+      "esempio_svolto": [
+        "y = 2^(x − 1) + 3",
+        "Asintoto: y = 3.",
+        "Per x = 1: 2⁰ + 3 = 4, quindi passa per (1; 4).",
+        "Immagine: <b>y &gt; 3</b>."
+      ],
+      "prova": {
+        "domanda": "L'asintoto di y = 3ˣ − 2 è…",
+        "opzioni": [
+          "y = −2",
+          "y = 2",
+          "x = −2",
+          "y = 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il grafico è traslato verso il basso di 2."
+      },
+      "perche": "Sono le stesse trasformazioni di ogni funzione: i numeri fuori dall'esponente agiscono su y, quelli dentro su x."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "2⁻³ = ?",
+      "opzioni": [
+        "1/8",
+        "−8",
+        "−6",
+        "8"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "1/8",
+      "spiegazione": "2⁻³ = 1/2³."
+    },
+    {
+      "domanda": "Quale funzione è decrescente?",
+      "opzioni": [
+        "y = (0,5)ˣ",
+        "y = (1,5)ˣ",
+        "y = 3ˣ",
+        "y = 10ˣ"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "y = (0,5)ˣ",
+      "spiegazione": "Base minore di 1."
+    },
+    {
+      "domanda": "In quale punto passano tutte le esponenziali aˣ?",
+      "opzioni": [
+        "(0; 1)",
+        "(1; 0)",
+        "(0; 0)",
+        "(1; 1)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(0; 1)",
+      "spiegazione": "a⁰ = 1."
+    },
+    {
+      "domanda": "Quanto vale 5⁰?",
+      "risposta_numerica": 1,
+      "tolleranza": 0.01,
+      "suggerimento": "Qualsiasi base non nulla.",
+      "spiegazione": "1."
+    },
+    {
+      "domanda": "L'asintoto orizzontale di y = 2ˣ + 4 è y = …",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "Il grafico è spostato in alto di 4.",
+      "spiegazione": "4."
+    }
+  ]
+}

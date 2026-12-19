@@ -1,0 +1,127 @@
+{
+  "id": "sf3",
+  "titolo": "Concavità, flessi e grafico completo",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "La derivata seconda dice se il grafico \"si piega\" verso l'alto o verso il basso. Con questa informazione lo studio è completo e il grafico si disegna da sé.",
+    "goals": [
+      "Collegare f″ alla concavità",
+      "Trovare i flessi",
+      "Costruire un grafico completo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Derivata seconda</b> f″ = (f′)′. Se f″ &gt; 0 il grafico è <b>convesso</b> (concavità verso l'alto, come una tazza); se f″ &lt; 0 è <b>concavo</b> (verso il basso). Un <b>flesso</b> è un punto in cui la concavità cambia: f″ cambia segno (e di solito f″ = 0).",
+      "spiegazioni_alternative": [
+        "La derivata seconda dice come cambia la pendenza. Positiva: la pendenza cresce, il grafico è una \"tazza\" (convesso). Negativa: la pendenza diminuisce, il grafico è a \"cupola\" (concavo). Un flesso è il punto in cui passi da uno all'altro."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ − 3x",
+        "f′ = 3x² − 3, f″ = 6x.",
+        "f″ &lt; 0 per x &lt; 0 (concava), f″ &gt; 0 per x &gt; 0 (convessa).",
+        "<b>Flesso in x = 0</b>, punto (0, 0)."
+      ],
+      "prova": {
+        "domanda": "f″ &gt; 0 in un intervallo: il grafico è…",
+        "opzioni": [
+          "convesso",
+          "concavo",
+          "crescente",
+          "piatto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si piega verso l'alto."
+      },
+      "perche": "Se la pendenza cresce (f′ crescente), la curva si piega verso l'alto: f″ &gt; 0 è proprio \"f′ crescente\"."
+    },
+    {
+      "testo": "<b>Criterio di classificazione</b>: se f′(x₀) = 0 e f″(x₀) &gt; 0, x₀ è un minimo; se f″(x₀) &lt; 0, un massimo. Se f″(x₀) = 0 il criterio non decide e si torna al segno di f′.",
+      "spiegazioni_alternative": [
+        "Se in un punto stazionario la curva è una tazza (f″ > 0) hai un minimo; se è una cupola (f″ < 0) un massimo. Se f″ = 0 il test non decide: guarda il segno di f′ intorno al punto."
+      ],
+      "esempio_svolto": [
+        "f(x) = x² − 4x",
+        "f′ = 2x − 4 = 0 in x = 2.",
+        "f″ = 2 &gt; 0: <b>minimo</b>."
+      ],
+      "prova": {
+        "domanda": "f′(1) = 0 e f″(1) = −5. Il punto x = 1 è…",
+        "opzioni": [
+          "un massimo",
+          "un minimo",
+          "un flesso",
+          "non si sa"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "f″ &lt; 0."
+      },
+      "perche": "In un minimo la funzione sale da entrambe le parti: sta \"dentro la tazza\", quindi è convessa."
+    },
+    {
+      "testo": "<b>Grafico completo</b>: si riportano su un piano i dati ricavati: asintoti, intersezioni, massimi e minimi, flessi, e si collegano rispettando crescenza e concavità. Ogni passo è un vincolo: il grafico è l'unica curva che li soddisfa tutti.",
+      "spiegazioni_alternative": [
+        "Il grafico completo è il riassunto di tutti i passaggi: dominio, intersezioni, asintoti, massimi, minimi, flessi. Disegna prima i punti e le rette speciali, poi collegali rispettando dove la funzione sale, scende e come si curva."
+      ],
+      "esempio_svolto": [
+        "f(x) = x³ − 3x",
+        "Dispari, zeri in 0 e ±√3 ≈ ±1,73.",
+        "Massimo (−1, 2), minimo (1, −2), flesso (0, 0).",
+        "Crescente per x &lt; −1 e x &gt; 1, decrescente in mezzo."
+      ],
+      "prova": {
+        "domanda": "Il grafico di x³ − 3x ha quanti punti stazionari?",
+        "opzioni": [
+          "2",
+          "1",
+          "3",
+          "0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "x = ±1."
+      },
+      "perche": "Con un po' di pratica il grafico diventa la sintesi di quello che hai capito della funzione."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "f(x) = x³: dove ha un flesso?",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "f″ = 6x.",
+      "spiegazione": "x = 0."
+    },
+    {
+      "domanda": "f(x) = −x² + 2: f″?",
+      "risposta_numerica": -2,
+      "tolleranza": 0.01,
+      "suggerimento": "f′ = −2x.",
+      "spiegazione": "−2."
+    },
+    {
+      "domanda": "f′(2) = 0 e f″(2) = 3: x = 2 è…",
+      "opzioni": [
+        "un minimo",
+        "un massimo",
+        "un flesso",
+        "un asintoto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un minimo",
+      "spiegazione": "f″ &gt; 0."
+    },
+    {
+      "domanda": "f(x) = x⁴: f″(0) = 0. Cosa succede in 0?",
+      "opzioni": [
+        "minimo (lo dice il segno di f′)",
+        "flesso, perché f″(0) = 0",
+        "massimo, perché f″(0) = 0",
+        "asintoto in x = 0, perché f″(0) = 0"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "minimo (lo dice il segno di f′)",
+      "spiegazione": "f′ = 4x³ passa da − a +."
+    }
+  ]
+}

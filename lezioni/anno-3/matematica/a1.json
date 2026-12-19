@@ -1,0 +1,130 @@
+{
+  "id": "a1",
+  "titolo": "Cos'è una parabola",
+  "anno": 3,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Il getto di una fontana, il cavo di un ponte sospeso, l'antenna parabolica, la traiettoria di un pallone: sono tutte parabole. È il grafico delle funzioni di secondo grado.",
+    "goals": [
+      "Riconoscere la forma y = ax² + bx + c",
+      "Leggere dal segno di a se la parabola sale o scende",
+      "Trovare le intersezioni con gli assi"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il grafico di <b>y = ax² + bx + c</b> (con a ≠ 0) è una <b>parabola</b>. Muovi i tre cursori e osserva come cambia la curva.",
+      "spiegazioni_alternative": [
+        "a, b e c sono tre \"manopole\": a regola l'apertura, b sposta la curva in orizzontale e la inclina, c la alza o la abbassa."
+      ],
+      "perche": "Se a = 0 il termine in x² sparisce e rimane una retta: per questo a deve essere diverso da zero.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il segno di <b>a</b> decide la concavità. <b>a > 0</b>: la parabola è aperta verso l'alto (a \"U\"), ha un punto più basso. <b>a < 0</b>: aperta verso il basso (a \"∩\"), ha un punto più alto. Più |a| è grande, più la parabola è stretta.",
+      "spiegazioni_alternative": [
+        "a positivo: sorriso. a negativo: broncio."
+      ],
+      "prova": {
+        "domanda": "y = −2x² + 5 ha concavità…",
+        "opzioni": [
+          "verso il basso",
+          "verso l'alto",
+          "nessuna",
+          "dipende da b"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = −2 < 0."
+      },
+      "perche": "Per x grande il termine ax² domina su tutti gli altri: se a è positivo y diventa enorme positivo a destra e a sinistra, se è negativo diventa enorme negativo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Intersezioni con gli assi. Con l'asse y: ponendo x = 0 ottieni il punto <b>(0, c)</b> (cerchietto rosa). Con l'asse x: ponendo y = 0 devi risolvere l'equazione ax² + bx + c = 0 (cerchietti viola).",
+      "spiegazioni_alternative": [
+        "Due sostituzioni: x = 0 per l'asse y, y = 0 per l'asse x."
+      ],
+      "esempio_svolto": [
+        "Intersezioni di y = x² − 2x − 3 con gli assi",
+        "Con l'asse y: x = 0 dà y = <b>−3</b>, quindi (0, −3).",
+        "Con l'asse x: x² − 2x − 3 = 0, Δ = 4 + 12 = 16.",
+        "x = (2 ± 4)/2, cioè <b>x = 3</b> e <b>x = −1</b>."
+      ],
+      "prova": {
+        "domanda": "Dove y = x² − 4 taglia l'asse y?",
+        "opzioni": [
+          "(0, −4)",
+          "(−4, 0)",
+          "(2, 0)",
+          "(0, 4)"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con x = 0, y = −4."
+      },
+      "perche": "Un punto è sull'asse y quando x = 0, ed è sull'asse x quando y = 0. Basta sostituire.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il grafico di y = ax² + bx + c (a ≠ 0) è…",
+      "opzioni": [
+        "una parabola",
+        "una retta",
+        "una circonferenza",
+        "un'iperbole"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una parabola",
+      "spiegazione": "È una funzione di secondo grado."
+    },
+    {
+      "domanda": "Se a < 0 la parabola…",
+      "opzioni": [
+        "è aperta verso il basso",
+        "è aperta verso l'alto",
+        "è una retta",
+        "non esiste"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "è aperta verso il basso",
+      "spiegazione": "Concavità verso il basso."
+    },
+    {
+      "domanda": "y = x² − 4 taglia l'asse y in…",
+      "opzioni": [
+        "(0, −4)",
+        "(−4, 0)",
+        "(2, 0)",
+        "(0, 4)"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "(0, −4)",
+      "spiegazione": "x = 0 dà y = −4."
+    },
+    {
+      "domanda": "y = x² − 4 taglia l'asse x in x = …",
+      "opzioni": [
+        "±2",
+        "±4",
+        "2",
+        "4"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "±2",
+      "spiegazione": "x² = 4."
+    },
+    {
+      "domanda": "Se a = 0 il grafico è…",
+      "opzioni": [
+        "una retta",
+        "una parabola più larga",
+        "un punto",
+        "non definito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una retta",
+      "spiegazione": "Rimane y = bx + c."
+    }
+  ]
+}

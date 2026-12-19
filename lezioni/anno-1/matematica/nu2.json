@@ -1,0 +1,124 @@
+{
+  "id": "nu2",
+  "titolo": "Divisibilità, MCD e mcm",
+  "anno": 1,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Dividere una torta in parti uguali, far coincidere due orari di autobus: dietro ci sono multipli e divisori. Qui impari a scomporre un numero in fattori primi e a calcolare MCD e mcm, strumenti che ritroverai con le frazioni e con i polinomi.",
+    "goals": [
+      "Usare i criteri di divisibilità",
+      "Scomporre in fattori primi",
+      "Calcolare MCD e mcm"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un numero è <b>primo</b> se ha solo due divisori: 1 e se stesso (2, 3, 5, 7, 11, …). Criteri: divisibile per <b>2</b> se finisce in cifra pari; per <b>3</b> se la somma delle cifre è multipla di 3; per <b>5</b> se finisce in 0 o 5; per <b>9</b> se la somma delle cifre è multipla di 9.",
+      "spiegazioni_alternative": [
+        "Un numero primo non si può \"spezzare\" in prodotti più piccoli. Criteri: dai la prima occhiata all'ultima cifra (pari → 2; 0 o 5 → 5) e alla somma delle cifre (multiplo di 3 → 3; multiplo di 9 → 9). Esempio: 123 ha somma 6, quindi è multiplo di 3."
+      ],
+      "prova": {
+        "domanda": "Quale numero è divisibile per 9?",
+        "opzioni": [
+          "198",
+          "199",
+          "200",
+          "201"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "1 + 9 + 8 = 18, multiplo di 9."
+      },
+      "perche": "Dieci è una unità più uno meno di nove: ogni potenza di 10 lascia resto 1 nella divisione per 3 e per 9. Per questo conta solo la somma delle cifre."
+    },
+    {
+      "testo": "Ogni numero maggiore di 1 si scrive in modo unico come prodotto di <b>fattori primi</b>. Si divide per i primi in ordine finché resta 1.",
+      "spiegazioni_alternative": [
+        "Per scomporre in fattori primi, dividi il numero per 2 finché si può, poi per 3, poi per 5, e così via. Esempio: 60 → 30 → 15 → 5 → 1 quindi 60 = 2² · 3 · 5."
+      ],
+      "esempio_svolto": [
+        "Scomporre 60",
+        "60 ÷ 2 = 30, 30 ÷ 2 = 15, 15 ÷ 3 = 5, 5 ÷ 5 = 1.",
+        "<b>60 = 2² · 3 · 5</b>."
+      ],
+      "prova": {
+        "domanda": "La scomposizione di 36 è…",
+        "opzioni": [
+          "2² · 3²",
+          "2 · 3³",
+          "2³ · 3",
+          "4 · 9 · 2"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "36 = 4 · 9 = 2² · 3²."
+      },
+      "perche": "È il teorema fondamentale dell'aritmetica. I fattori primi sono i \"mattoncini\" del numero e servono sia per MCD sia per mcm."
+    },
+    {
+      "testo": "<b>MCD</b> (massimo comune divisore): prodotto dei fattori primi <b>comuni</b>, ciascuno con l'<b>esponente minore</b>. <b>mcm</b> (minimo comune multiplo): prodotto di tutti i fattori primi, <b>comuni e non comuni</b>, con l'<b>esponente maggiore</b>.",
+      "spiegazioni_alternative": [
+        "MCD: prendi solo i fattori che compaiono in tutti i numeri, con l'esponente più piccolo. mcm: prendi tutti i fattori, con l'esponente più grande. Esempio: 12 = 2²·3, 18 = 2·3² → MCD = 2·3 = 6, mcm = 2²·3² = 36."
+      ],
+      "esempio_svolto": [
+        "MCD e mcm di 36 e 48",
+        "36 = 2² · 3² e 48 = 2⁴ · 3.",
+        "MCD = 2² · 3 = <b>12</b>.",
+        "mcm = 2⁴ · 3² = <b>144</b>.",
+        "Controllo: MCD · mcm = 12 · 144 = 1728 = 36 · 48."
+      ],
+      "prova": {
+        "domanda": "mcm di 4 e 6?",
+        "opzioni": [
+          "12",
+          "24",
+          "2",
+          "10"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "4 = 2², 6 = 2 · 3: mcm = 2² · 3 = 12."
+      },
+      "perche": "Il MCD è il più grande pezzo che entra in entrambi i numeri: contiene solo ciò che hanno in comune, al minimo. Il mcm deve contenere entrambi: prende tutto, al massimo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale di questi è primo?",
+      "opzioni": [
+        "31",
+        "33",
+        "39",
+        "51"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "31",
+      "spiegazione": "33, 39 e 51 sono multipli di 3."
+    },
+    {
+      "domanda": "MCD di 18 e 24.",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "18 = 2 · 3², 24 = 2³ · 3.",
+      "spiegazione": "2 · 3 = 6."
+    },
+    {
+      "domanda": "mcm di 18 e 24.",
+      "risposta_numerica": 72,
+      "tolleranza": 0.01,
+      "suggerimento": "2³ · 3².",
+      "spiegazione": "8 · 9 = 72."
+    },
+    {
+      "domanda": "Tre autobus passano ogni 6, 8 e 12 minuti. Dopo quanti minuti passano di nuovo insieme?",
+      "risposta_numerica": 24,
+      "tolleranza": 0.01,
+      "suggerimento": "Il mcm.",
+      "spiegazione": "mcm(6, 8, 12) = 24."
+    },
+    {
+      "domanda": "Quanti sono i divisori di 12 (positivi)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.01,
+      "suggerimento": "1, 2, 3, 4, 6, 12.",
+      "spiegazione": "6."
+    }
+  ]
+}

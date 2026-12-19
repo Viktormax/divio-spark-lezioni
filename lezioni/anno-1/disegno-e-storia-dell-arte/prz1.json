@@ -1,0 +1,144 @@
+{
+  "id": "prz1",
+  "titolo": "Il metodo di Monge: prospetto, pianta e fianco",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Un'automobile, un edificio, un pezzo meccanico: come si disegnano su un foglio piatto in modo che chiunque possa costruirli con le stesse misure? Con le proiezioni ortogonali.",
+    "goals": [
+      "Spiegare che cos'è una proiezione ortogonale",
+      "Distinguere PV, PO e PL",
+      "Allineare le viste con le linee di richiamo",
+      "Disegnare le tre viste di un parallelepipedo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Una <b>proiezione ortogonale</b> è l'\"ombra\" di un oggetto su un piano, ottenuta con raggi paralleli e <b>perpendicolari</b> al piano. Un'ombra sola non basta per capire la forma: un cubo e un cilindro possono dare lo stesso quadrato. Per questo il <b>metodo di Monge</b> (Gaspard Monge, 1795) usa <b>più piani</b> tra loro perpendicolari: il <b>piano verticale</b> (PV, davanti all'osservatore), il <b>piano orizzontale</b> (PO, sul pavimento) e il <b>piano laterale</b> (PL, a destra). Le tre proiezioni si chiamano <b>prospetto</b> (o alzato), <b>pianta</b> e <b>vista laterale</b> (fianco). Il disegno nasce <b>ribaltando</b> i piani su un unico foglio.",
+      "spiegazioni_alternative": [
+        "Una sola vista non basta: serve almeno 2 o 3.",
+        "PV = davanti. PO = dall'alto. PL = dal lato destro."
+      ],
+      "esempio_svolto": [
+        "Che vista è?",
+        "Guardo una scatola da sopra: vedo un rettangolo, la pianta (PO). La guardo da davanti: la vedo con la sua altezza, il prospetto (PV)."
+      ],
+      "prova": {
+        "domanda": "La vista dall'alto di un oggetto si chiama…",
+        "opzioni": [
+          "pianta (PO)",
+          "prospetto (PV)",
+          "fianco (PL)",
+          "sezione"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "PO è il piano orizzontale."
+      },
+      "perche": "Il metodo di Monge è la base del disegno tecnico di ogni ingegnere e architetto: ancora oggi i progetti si leggono con le stesse tre viste. È la \"lingua comune\" che permette di costruire un oggetto senza vederlo."
+    },
+    {
+      "testo": "<b>Disposizione delle viste.</b> Sul foglio il <b>prospetto</b> sta in alto a sinistra, la <b>vista laterale</b> a destra del prospetto, e la <b>pianta</b> sotto il prospetto. Le viste sono tra loro <b>allineate</b>: PV e PO hanno la stessa <b>larghezza</b> (linee di richiamo verticali); PV e PL hanno la stessa <b>altezza</b> (linee di richiamo orizzontali); la <b>profondità</b> è visibile in PO (verticale) e in PL (orizzontale). Le linee di richiamo si tracciano sottili. Nel simulatore scegli \"Parallelepipedo\", cambia le tre dimensioni e osserva quali viste si modificano.",
+      "spiegazioni_alternative": [
+        "Larghezza si legge in PV e PO. Altezza in PV e PL. Profondità in PO e PL.",
+        "Se cambio l'altezza, cambiano PV e PL, ma non la pianta."
+      ],
+      "esempio_svolto": [
+        "Dimensioni",
+        "Scatola 50 × 30 × 40 cm (largh. × prof. × alt.). PV: 50×40. PL: 30×40. PO: 50×30."
+      ],
+      "prova": {
+        "domanda": "Quale dimensione si legge sia nel prospetto sia nella pianta?",
+        "opzioni": [
+          "la larghezza",
+          "l'altezza",
+          "la profondità",
+          "nessuna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "PV e PO sono allineati verticalmente."
+      },
+      "perche": "Le linee di richiamo permettono di passare da una vista all'altra senza misurare di nuovo: è il vero vantaggio del metodo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Regole del disegno.</b> Contorni visibili: <b>tratto continuo grosso</b>. Spigoli nascosti: <b>tratteggio</b>. Assi di simmetria: <b>tratto e punto</b> sottile. Linee di richiamo e di misura: <b>continue sottili</b>. Si scrivono le <b>quote</b> (le misure) in millimetri (di solito senza scrivere l'unità) e il disegno si fa in <b>scala</b>: scala 1:2 significa che 2 cm reali diventano 1 cm sul foglio (<b>riduzione</b>); 2:1 significa ingrandimento; 1:1 è la grandezza reale. Per passare dalla misura reale alla misura sul foglio: <b>disegno = reale ÷ denominatore</b>. Una stanza di 4 m in scala 1:50 diventa 400 cm ÷ 50 = <b>8 cm</b>.",
+      "spiegazioni_alternative": [
+        "1:50 → divido per 50. 50:1 → moltiplico per 50.",
+        "Quote = misure vere dell'oggetto, anche se il disegno è in scala."
+      ],
+      "esempio_svolto": [
+        "Scala",
+        "Un muro di 6 m in scala 1:100: 600 cm ÷ 100 = <b>6 cm</b> sul foglio."
+      ],
+      "prova": {
+        "domanda": "Un lato di 3 m disegnato in scala 1:50 misura sul foglio…",
+        "opzioni": [
+          "6 cm",
+          "3 cm",
+          "15 cm",
+          "60 cm"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "300 cm ÷ 50 = 6 cm."
+      },
+      "perche": "La scala permette di disegnare un palazzo su un foglio A3 o un microchip su un foglio più grande dell'oggetto: l'importante è dichiarare sempre la scala nel cartiglio."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Il metodo di Monge usa piani proiettivi…",
+      "opzioni": [
+        "perpendicolari tra loro",
+        "paralleli tra loro",
+        "inclinati di 30°",
+        "sempre due soli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "perpendicolari tra loro",
+      "spiegazione": "PV, PO e PL formano un triedro."
+    },
+    {
+      "domanda": "Le tre viste principali sono…",
+      "opzioni": [
+        "prospetto, pianta, fianco",
+        "sezione, assonometria, prospettiva",
+        "fronte, retro, sopra",
+        "pianta, sezione, rilievo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "prospetto, pianta, fianco",
+      "spiegazione": "PV, PO, PL."
+    },
+    {
+      "domanda": "Un muro lungo 6 m in scala 1:100 sul foglio misura (cm)…",
+      "risposta_numerica": 6,
+      "tolleranza": 0,
+      "suggerimento": "600 cm ÷ 100.",
+      "spiegazione": "6 cm."
+    },
+    {
+      "domanda": "Gli spigoli nascosti si disegnano con…",
+      "opzioni": [
+        "tratteggio",
+        "tratto continuo grosso",
+        "tratto e punto",
+        "linee colorate"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tratteggio",
+      "spiegazione": "Convenzione del disegno tecnico."
+    },
+    {
+      "domanda": "La scala 2:1 indica…",
+      "opzioni": [
+        "ingrandimento",
+        "riduzione",
+        "grandezza reale",
+        "prospettiva"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ingrandimento",
+      "spiegazione": "Sul foglio l'oggetto è due volte più grande."
+    }
+  ]
+}

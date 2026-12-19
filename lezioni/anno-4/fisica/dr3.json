@@ -1,0 +1,139 @@
+{
+  "id": "dr3",
+  "titolo": "Momento angolare e sua conservazione",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una pattinatrice ruota lentamente con le braccia aperte; le avvicina al corpo e comincia a girare vorticosamente. Nessuno la spinge: è la conservazione del momento angolare.",
+    "goals": [
+      "Definire il momento angolare L = Iω",
+      "Enunciare il principio di conservazione",
+      "Spiegare la pattinatrice, il tuffatore, il gatto che cade",
+      "Calcolare variazioni di ω ed energia"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>momento angolare</b> di un corpo rigido che ruota intorno a un asse fisso è <b>L = I·ω</b>, in kg·m²/s. Per un punto materiale: L = m·v·r (se v ⟂ r). La seconda legge si scrive in modo più generale come <b>τ = ΔL/Δt</b> (analoga a F = Δp/Δt). Se il momento delle forze esterne è nullo, <b>L si conserva</b>: <b>I₁ω₁ = I₂ω₂</b>. È una legge fondamentale come la conservazione dell'energia o della quantità di moto, e vale anche a livello atomico. Se I diminuisce, ω deve aumentare, e viceversa.",
+      "spiegazioni_alternative": [
+        "L = Iω. Nessun momento esterno → L costante.",
+        "I diminuisce → ω aumenta, e viceversa."
+      ],
+      "esempio_svolto": [
+        "Pattinatore",
+        "I₁ = 3 kg·m², ω₁ = 2 rad/s → L = 6. Con braccia chiuse I₂ = 1,2: ω₂ = 6/1,2 = <b>5 rad/s</b>."
+      ],
+      "prova": {
+        "domanda": "Se in assenza di momenti esterni il momento d'inerzia dimezza, la velocità angolare…",
+        "opzioni": [
+          "raddoppia",
+          "si dimezza",
+          "resta uguale",
+          "quadruplica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Iω = costante."
+      },
+      "perche": "Il momento angolare spiega perché la Terra gira da miliardi di anni, perché una trottola sta in piedi, perché un frisbee o un pallone da football volano stabili se girano."
+    },
+    {
+      "testo": "<b>Il pattinatore.</b> Con I₁ = 3 kg·m² e ω₁ = 2 rad/s, L = 6 kg·m²/s. Chiudendo le braccia, I₂ = 1,2: ω₂ = 5 rad/s. L'<b>energia cinetica</b> invece non si conserva: K₁ = ½·3·4 = <b>6 J</b>; K₂ = ½·1,2·25 = <b>15 J</b>. Da dove vengono i 9 J in più? Dal <b>lavoro dei muscoli</b> che avvicinano le braccia contro la \"forza centrifuga apparente\": il pattinatore deve tirare, e fare lavoro. Nel simulatore scegli braccia aperte o chiuse e guarda come cambiano ω ed energia. Lo stesso principio permette a un tuffatore di fare capriole raggomitolandosi e di aprirsi poi per l'entrata in acqua, e a un gatto che cade di girarsi in aria.",
+      "spiegazioni_alternative": [
+        "L si conserva, K no: i muscoli fanno lavoro.",
+        "Le braccia vicine → I piccolo → ω grande."
+      ],
+      "esempio_svolto": [
+        "Tuffatore",
+        "In tuck (raccolto) I è circa un terzo di quello in posizione distesa, quindi ω è circa 3 volte più grande: più rotazioni nello stesso tempo."
+      ],
+      "prova": {
+        "domanda": "Nel pattinatore che chiude le braccia, l'energia cinetica…",
+        "opzioni": [
+          "aumenta, grazie al lavoro dei muscoli",
+          "resta uguale",
+          "diminuisce",
+          "vale zero"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "6 J → 15 J: il lavoro interno fornisce la differenza."
+      },
+      "perche": "Una delle domande classiche di fisica: se L si conserva ma K aumenta, dove va l'energia? Il lavoro interno del corpo la fornisce, quindi non c'è contraddizione.",
+      "interattivo": true
+    },
+    {
+      "testo": "Altre applicazioni. <b>Terra e Luna</b>: il momento angolare totale del sistema si conserva, e la Luna si allontana di circa 3,8 cm l'anno mentre la rotazione della Terra rallenta (le maree). <b>Pianeti</b>: la seconda legge di Keplero (aree uguali in tempi uguali) è proprio la conservazione di L: un pianeta più vicino al Sole va più veloce. <b>Stella di neutroni</b>: una stella che collassa fino a raggio molto più piccolo ruota rapidissima (le pulsar fanno decine di giri al secondo). <b>Giroscopio</b>: una ruota che gira conserva la direzione dell'asse, per questo serve per orientare navi e satelliti. <b>Elicottero</b>: il rotore di coda impedisce che il corpo giri in senso opposto al rotore principale.",
+      "spiegazioni_alternative": [
+        "Keplero II = conservazione di L.",
+        "Se qualcosa si restringe, gira più veloce."
+      ],
+      "esempio_svolto": [
+        "Collasso",
+        "Una stella con raggio 10⁶ km collassa a 10 km (10⁵ volte meno): I ∝ R² scende di 10¹⁰, quindi ω aumenta circa di 10¹⁰ volte, ammesso che tutta la massa si conservi."
+      ],
+      "prova": {
+        "domanda": "La seconda legge di Keplero (aree uguali in tempi uguali) è conseguenza della conservazione di…",
+        "opzioni": [
+          "momento angolare",
+          "energia",
+          "quantità di moto",
+          "carica"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La forza gravitazionale è centrale: nessun momento rispetto al Sole."
+      },
+      "perche": "Dalle pulsar al frisbee, un unico principio: il momento angolare non si crea né si distrugge senza momenti esterni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un pattinatore ha I = 3 kg·m², ω = 2 rad/s. Chiude le braccia e I diventa 1,2 kg·m². Quanto vale ω (rad/s)?",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "I₁ω₁ = I₂ω₂.",
+      "spiegazione": "3·2/1,2 = 5."
+    },
+    {
+      "domanda": "Nello stesso esempio, quanto vale l'energia cinetica finale (J)?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.1,
+      "suggerimento": "½·1,2·5².",
+      "spiegazione": "½·1,2·25 = 15 J."
+    },
+    {
+      "domanda": "L'energia cinetica aumenta perché…",
+      "opzioni": [
+        "i muscoli compiono lavoro",
+        "il momento angolare cresce",
+        "l'attrito spinge",
+        "la massa aumenta"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "i muscoli compiono lavoro",
+      "spiegazione": "L si conserva, K no."
+    },
+    {
+      "domanda": "In assenza di momenti esterni, si conserva…",
+      "opzioni": [
+        "il momento angolare",
+        "la velocità angolare",
+        "il momento d'inerzia",
+        "solo l'energia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il momento angolare",
+      "spiegazione": "τ = ΔL/Δt = 0."
+    },
+    {
+      "domanda": "Una pulsar ruota rapidissima perché la stella, collassando, ha…",
+      "opzioni": [
+        "ridotto il momento d'inerzia",
+        "aumentato la propria massa",
+        "perso gran parte dell'energia",
+        "cambiato l'asse di rotazione"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ridotto il momento d'inerzia",
+      "spiegazione": "I piccolo → ω grande."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "id": "Z2ch02",
+  "titolo": "Spettri e livelli di energia: il modello di Bohr",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Perché un'insegna al neon è rossa e un lampione al sodio è giallo? Ogni elemento, se scaldato, emette solo certi colori e mai gli altri. È un'impronta digitale. E nasconde come sono disposti gli elettroni.",
+    "goals": [
+      "Descrivere uno spettro a righe e perché è diverso da uno spettro continuo",
+      "Spiegare con Bohr l'emissione e l'assorbimento di luce",
+      "Collegare salto più grande a luce più energetica",
+      "Dire che cos'è un orbitale e perché il modello di Bohr è superato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un problema per Rutherford: se gli elettroni giravano intorno al nucleo, per la fisica del 1900 avrebbero perso energia e sarebbero caduti nel nucleo. Ma gli atomi non collassano. Un indizio viene dalla luce. Una lampadina emette uno spettro <b>continuo</b>, tutti i colori. Un gas riscaldato o attraversato da scariche emette uno spettro a <b>righe</b>: pochi colori netti, sempre gli stessi per quell'elemento.",
+      "esempio_svolto": [
+        "Si osservano al prisma la luce di una lampadina e quella di una lampada a idrogeno. Che cosa cambia?",
+        "Lampadina: una fascia continua dal rosso al violetto.",
+        "Idrogeno: quattro righe nel visibile, circa 656 nm (rosso), 486 nm (azzurro), 434 nm e 410 nm (violetto).",
+        "Le righe sono sempre le stesse: servono a riconoscere l'elemento, anche in una stella."
+      ],
+      "prova": {
+        "domanda": "Che aspetto ha lo spettro di un gas di idrogeno eccitato?",
+        "opzioni": [
+          "Una fascia continua di tutti i colori",
+          "Una sola riga bianca molto luminosa",
+          "Poche righe colorate su fondo nero",
+          "Nessuna luce, il gas è invisibile"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Lo spettro di emissione di un gas è a righe. Quello continuo è di un corpo molto caldo, come il filamento di una lampadina."
+      },
+      "perche": "Se l'atomo emettesse tutti i colori, gli elettroni potrebbero avere qualunque energia. Poche righe significano che le energie possibili sono poche e fissate."
+    },
+    {
+      "testo": "Bohr (1913) propone: gli elettroni possono stare solo in certi <b>livelli di energia</b>, numerati n = 1, 2, 3... Finché restano in un livello non emettono luce. Per salire a un livello più alto l'atomo <b>assorbe</b> energia. Quando l'elettrone scende <b>emette</b> un fotone di energia uguale alla differenza tra i due livelli. Salto grande: luce molto energetica. Salto piccolo: luce meno energetica.",
+      "spiegazioni_alternative": [
+        "Pensa a una scala: puoi stare solo sui gradini, mai tra uno e l'altro. Il salto tra due gradini fissa la «moneta» di energia scambiata."
+      ],
+      "esempio_svolto": [
+        "Nell'idrogeno il livello n ha energia −13,6/n² eV. Quale luce emette il salto da n = 3 a n = 2?",
+        "E(3) = −13,6/9 = −1,51 eV. E(2) = −13,6/4 = −3,40 eV.",
+        "Differenza: 3,40 − 1,51 = <b>1,89 eV</b>.",
+        "Con λ ≈ 1240/E (nm, E in eV): 1240/1,89 ≈ <b>656 nm</b>, la riga rossa."
+      ],
+      "prova": {
+        "domanda": "Un elettrone scende dal livello 4 al livello 2. L'atomo…",
+        "opzioni": [
+          "Assorbe un fotone",
+          "Emette un fotone",
+          "Non scambia energia",
+          "Perde un protone"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Scendere significa passare a energia minore: la differenza esce come luce."
+      },
+      "perche": "Il fotone porta via esattamente la differenza di energia: per questo escono solo certi colori. Gli stessi salti, al contrario, spiegano le righe scure di assorbimento."
+    },
+    {
+      "testo": "Quale salto emette luce più energetica? Calcola. Livelli dell'idrogeno: E(1) = −13,6 eV, E(2) = −3,40 eV, E(3) = −1,51 eV. Più il livello finale è in basso, più il salto è grande. I salti verso n = 1 emettono <b>ultravioletto</b> (invisibile). Quelli verso n = 2 emettono <b>luce visibile</b>. Verso n = 3 si va nell'<b>infrarosso</b>.",
+      "esempio_svolto": [
+        "Confronta i salti 2 → 1 e 3 → 2 nell'idrogeno.",
+        "2 → 1: −3,40 − (−13,6) = <b>10,2 eV</b>, λ ≈ 1240/10,2 ≈ 122 nm: ultravioletto.",
+        "3 → 2: <b>1,89 eV</b>, λ ≈ 656 nm: rosso, visibile.",
+        "10,2 / 1,89 ≈ 5,4: il primo salto è più di cinque volte più energetico."
+      ],
+      "prova": {
+        "domanda": "Quale salto dell'idrogeno emette luce visibile?",
+        "opzioni": [
+          "Da n = 3 a n = 2",
+          "Da n = 2 a n = 1",
+          "Da n = 3 a n = 1",
+          "Da n = 5 a n = 4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I salti che finiscono in n = 2 danno luce visibile. Quelli che finiscono in n = 1 sono ultravioletti, quelli in n = 4 infrarossi."
+      },
+      "perche": "Energia e lunghezza d'onda sono inversamente legate: più energia, onda più corta. Il visibile va da circa 400 nm (violetto) a 700 nm (rosso)."
+    },
+    {
+      "testo": "Il modello di Bohr funziona bene per l'idrogeno, non per atomi con più elettroni. Oggi si usa il modello a <b>orbitali</b>. Gli elettroni non seguono orbite precise. Un orbitale è la regione intorno al nucleo dove è più probabile trovarli (circa il 90%). Ogni livello n contiene sottolivelli <b>s, p, d, f</b>, fatti di orbitali. Un orbitale ospita al massimo <b>2 elettroni</b>. Restano i livelli di energia, ma al posto delle orbite ci sono nuvole di probabilità.",
+      "esempio_svolto": [
+        "Quanti elettroni stanno al massimo in un sottolivello p, fatto di 3 orbitali?",
+        "Un orbitale: massimo 2 elettroni.",
+        "Tre orbitali: 3 · 2 = <b>6 elettroni</b>.",
+        "Il sottolivello s ha 1 orbitale (2 elettroni), d ne ha 5 (10), f ne ha 7 (14)."
+      ],
+      "prova": {
+        "domanda": "Quanti elettroni può contenere un orbitale?",
+        "opzioni": [
+          "2",
+          "1",
+          "6",
+          "8"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Due, con spin opposto. Sei è la capacità di un sottolivello p (3 orbitali)."
+      },
+      "perche": "Non si può dire dove sia un elettrone in un dato istante, solo dove probabilmente si trova. Questo è il limite imposto dalla meccanica quantistica."
+    },
+    {
+      "testo": "Il saggio alla fiamma usa questi salti. Si porta un sale sulla fiamma: gli elettroni salgono, poi scendono e emettono luce di un colore tipico. Sodio: <b>giallo</b>. Potassio: <b>lilla</b>. Rame: <b>verde-azzurro</b>. Stronzio: <b>rosso</b>. Bario: <b>verde</b>. I fuochi d'artificio colorati sono sali di questi metalli. In astronomia le righe dicono di che cosa è fatta una stella.",
+      "esempio_svolto": [
+        "Un fuoco d'artificio ha un bagliore rosso intenso. Quale sale si è usato, tra cloruro di sodio, di stronzio e di bario?",
+        "Sodio: giallo. Bario: verde.",
+        "Stronzio: rosso.",
+        "Si usa un sale di <b>stronzio</b>."
+      ],
+      "prova": {
+        "domanda": "Una fiamma gialla molto intensa indica…",
+        "opzioni": [
+          "Potassio",
+          "Rame",
+          "Sodio",
+          "Bario"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Il sodio dà una fiamma gialla. Anche tracce di sale da cucina la colorano."
+      },
+      "perche": "Ogni elemento ha livelli diversi, quindi salti diversi e colori diversi. È la stessa idea dello spettro a righe, vista in una fiamma."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Lo spettro di emissione di un elemento allo stato gassoso è…",
+      "opzioni": [
+        "continuo, uguale per tutti gli elementi",
+        "a righe, e diverso per ogni elemento",
+        "a righe, uguale per tutti gli elementi",
+        "assente"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "a righe, e diverso per ogni elemento",
+      "spiegazione": "Le righe sono l'impronta digitale dell'elemento."
+    },
+    {
+      "domanda": "Secondo Bohr un elettrone può avere…",
+      "opzioni": [
+        "qualunque energia",
+        "energia sempre nulla",
+        "energia che dipende dal colore della luce",
+        "solo certe energie fissate"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "solo certe energie fissate",
+      "spiegazione": "L'energia è quantizzata: livelli fissi, come i gradini di una scala."
+    },
+    {
+      "domanda": "Un elettrone di un atomo di idrogeno passa dal livello 2 (−3,40 eV) al livello 4 (−0,85 eV). L'atomo…",
+      "opzioni": [
+        "emette 2,55 eV",
+        "assorbe 4,25 eV",
+        "assorbe 2,55 eV",
+        "emette 4,25 eV"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "assorbe 2,55 eV",
+      "spiegazione": "Sale, quindi assorbe: −0,85 − (−3,40) = 2,55 eV."
+    },
+    {
+      "domanda": "Energia emessa nel salto 3 → 1 dell'idrogeno, in eV (E(1) = −13,6; E(3) = −1,51):",
+      "risposta_numerica": 12.1,
+      "tolleranza": 0.05,
+      "suggerimento": "Differenza tra i due livelli, in valore positivo.",
+      "spiegazione": "−1,51 − (−13,6) = 12,09 eV, circa 12,1."
+    },
+    {
+      "domanda": "Un fotone ha energia 2,48 eV. Lunghezza d'onda in nm, con λ ≈ 1240/E:",
+      "risposta_numerica": 500,
+      "tolleranza": 2,
+      "suggerimento": "Dividi 1240 per l'energia in eV.",
+      "spiegazione": "1240/2,48 = 500 nm: luce verde."
+    },
+    {
+      "domanda": "Perché il salto 2 → 1 emette ultravioletto e il salto 3 → 2 luce visibile?",
+      "opzioni": [
+        "Il primo ha energia maggiore, onda più corta",
+        "Il primo ha energia minore, onda più corta",
+        "Il secondo ha energia maggiore, onda più lunga",
+        "I due salti hanno la stessa energia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il primo ha energia maggiore, onda più corta",
+      "spiegazione": "10,2 eV contro 1,89 eV: più energia, lunghezza d'onda minore."
+    },
+    {
+      "domanda": "Nel modello a orbitali, che cosa è un orbitale?",
+      "opzioni": [
+        "L'orbita circolare di un singolo elettrone",
+        "La zona centrale dove si trova il nucleo",
+        "Il fotone emesso in un salto di livello",
+        "La regione dove è probabile trovare un elettrone"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La regione dove è probabile trovare un elettrone",
+      "spiegazione": "Non si parla di traiettoria ma di probabilità di presenza."
+    },
+    {
+      "domanda": "Quanti elettroni al massimo può contenere un sottolivello d (5 orbitali)?",
+      "risposta_numerica": 10,
+      "tolleranza": 0.1,
+      "suggerimento": "Due elettroni per orbitale.",
+      "spiegazione": "5 · 2 = 10."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-02-b",
+      "type": "completa",
+      "lez": "Z2ch02",
+      "liv": "base",
+      "titolo": "Spettri e salti",
+      "min": 4,
+      "q": "Scegli la risposta giusta.",
+      "righe": [
+        "Lo spettro di una lampadina a incandescenza è {{s:*continuo|a righe}}.",
+        "Lo spettro di un gas idrogeno eccitato è {{s:continuo|*a righe}}.",
+        "Per salire a un livello più alto l'atomo {{s:*assorbe|emette}} energia.",
+        "Scendendo a un livello più basso l'atomo {{s:assorbe|*emette}} un fotone."
+      ]
+    },
+    {
+      "id": "esz2ch-02-m",
+      "type": "problema",
+      "lez": "Z2ch02",
+      "liv": "medio",
+      "titolo": "Il salto 3 → 2 dell'idrogeno",
+      "min": 7,
+      "q": "Nell'idrogeno il livello n ha energia E(n) = −13,6/n² eV. Usa λ ≈ 1240/E, con λ in nm e E in eV.",
+      "dati": [
+        "E(2) = −3,40 eV",
+        "E(3) = −1,51 eV"
+      ],
+      "parti": [
+        {
+          "q": "Quanta energia emette un atomo nel salto da n = 3 a n = 2?",
+          "sol": {
+            "v": 1.89,
+            "u": "eV",
+            "tol": 0.02
+          },
+          "hint": [
+            "Sottrai le due energie e prendi il valore positivo."
+          ],
+          "errs": [
+            {
+              "v": 4.91,
+              "msg": "Hai sommato le due energie: serve la differenza."
+            }
+          ],
+          "svolto": [
+            "−1,51 − (−3,40) = 1,89 eV."
+          ]
+        },
+        {
+          "q": "Qual è la lunghezza d'onda del fotone?",
+          "sol": {
+            "v": 656,
+            "u": "nm",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "λ = 1240/1,89."
+          ],
+          "svolto": [
+            "1240/1,89 ≈ 656 nm."
+          ]
+        },
+        {
+          "q": "Di che colore è la luce?",
+          "kind": "scelta",
+          "o": [
+            "Violetta",
+            "Ultravioletta",
+            "Infrarossa",
+            "Rossa"
+          ],
+          "a": 3
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-02-v",
+      "type": "problema",
+      "lez": "Z2ch02",
+      "liv": "verifica",
+      "titolo": "Due righe dell'idrogeno",
+      "min": 9,
+      "q": "Livelli dell'idrogeno: E(1) = −13,6 eV, E(2) = −3,40 eV, E(4) = −0,85 eV. Usa λ ≈ 1240/E (nm, eV).",
+      "dati": [
+        "E(1) = −13,6 eV",
+        "E(2) = −3,40 eV",
+        "E(4) = −0,85 eV"
+      ],
+      "parti": [
+        {
+          "q": "Energia del salto da n = 4 a n = 2.",
+          "sol": {
+            "v": 2.55,
+            "u": "eV",
+            "tol": 0.02
+          },
+          "hint": [
+            "−0,85 − (−3,40)."
+          ]
+        },
+        {
+          "q": "Lunghezza d'onda del fotone di quel salto.",
+          "sol": {
+            "v": 486,
+            "u": "nm",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "1240/2,55."
+          ]
+        },
+        {
+          "q": "Energia del salto da n = 4 a n = 1.",
+          "sol": {
+            "v": 12.75,
+            "u": "eV",
+            "tol": 0.05
+          },
+          "hint": [
+            "−0,85 − (−13,6)."
+          ]
+        },
+        {
+          "q": "Questo secondo fotone è visibile?",
+          "kind": "scelta",
+          "o": [
+            "No, è ultravioletto",
+            "Sì, è rosso",
+            "Sì, è azzurro",
+            "No, è infrarosso"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-02-o",
+      "type": "ordina",
+      "lez": "Z2ch02",
+      "liv": "medio",
+      "titolo": "Come nasce una riga di emissione",
+      "q": "Ordina i passaggi.",
+      "items": [
+        "L'atomo assorbe energia da una scarica o dal calore",
+        "Un elettrone passa a un livello più alto",
+        "Il livello alto è instabile: l'elettrone ricade",
+        "L'energia in eccesso esce come fotone",
+        "Il colore dipende dalla differenza tra i due livelli"
+      ],
+      "nota": "Ogni riga corrisponde a un salto tra due livelli precisi.",
+      "min": 4
+    },
+    {
+      "id": "esz2ch-02-ap",
+      "type": "aperta",
+      "lez": "Z2ch02",
+      "liv": "medio",
+      "titolo": "Perché le righe e non tutti i colori",
+      "q": "Spiega perché un gas riscaldato emette solo alcuni colori e perché lo spettro è diverso per ogni elemento.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa sono i livelli di energia?",
+        "Che cosa determina il colore della luce emessa?"
+      ],
+      "modello": "Secondo Bohr gli elettroni possono avere solo certe energie, cioè stanno in livelli di energia fissati. Quando un elettrone scende da un livello a uno più basso emette un fotone, la cui energia è uguale alla differenza tra i due livelli. Poiché le differenze possibili sono poche, escono solo certi colori e si vedono righe. Ogni elemento ha livelli diversi, quindi uno spettro diverso, come un'impronta digitale.",
+      "concetti": [
+        {
+          "k": "liv",
+          "nome": "Livelli di energia fissati",
+          "sin": [
+            "livelli",
+            "livello",
+            "quantizz"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sal",
+          "nome": "L'elettrone scende e emette un fotone",
+          "sin": [
+            "scende",
+            "salto",
+            "ricade",
+            "fotone"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dif",
+          "nome": "Energia uguale alla differenza tra i livelli",
+          "sin": [
+            "differenza"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "imp",
+          "nome": "Ogni elemento ha lo spettro diverso (impronta)",
+          "sin": [
+            "impronta",
+            "ogni elemento",
+            "diverso",
+            "diversi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "col",
+          "nome": "Colori",
+          "sin": [
+            "colori",
+            "colore",
+            "luce"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

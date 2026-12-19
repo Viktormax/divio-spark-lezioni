@@ -1,0 +1,115 @@
+{
+  "id": "sa3",
+  "titolo": "Indici di variabilità",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Due classi hanno la stessa media 6, ma in una tutti hanno 6 e nell'altra metà ha 2 e metà ha 10. La media non basta: serve sapere quanto i dati sono dispersi.",
+    "goals": [
+      "Calcolare campo di variazione",
+      "Calcolare scarto medio e varianza",
+      "Calcolare e interpretare la deviazione standard"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Campo di variazione</b>: massimo meno minimo. Dà un'idea rozza della dispersione ma dipende solo dagli estremi.",
+      "spiegazioni_alternative": [
+        "Il campo di variazione è la differenza tra il valore massimo e il minimo. È facile da calcolare ma guarda solo i due estremi: un solo valore anomalo lo fa cambiare molto."
+      ],
+      "esempio_svolto": [
+        "Dati: 4, 6, 7, 9, 14",
+        "14 − 4 = <b>10</b>."
+      ],
+      "prova": {
+        "domanda": "Dati 2, 5, 9. Campo di variazione?",
+        "opzioni": [
+          "7",
+          "9",
+          "5",
+          "16"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "9 − 2."
+      },
+      "perche": "È immediato ma sensibile ai valori anomali: una sola misura estrema cambia tutto."
+    },
+    {
+      "testo": "<b>Scarto</b> = valore − media. La <b>varianza</b> σ² è la media dei <b>quadrati</b> degli scarti; la <b>deviazione standard</b> σ è la sua radice quadrata (stessa unità dei dati).",
+      "spiegazioni_alternative": [
+        "Lo scarto dice di quanto ogni dato si discosta dalla media. Si elevano al quadrato (così i negativi non annullano i positivi), si fa la media (varianza) e si estrae la radice (deviazione standard), per tornare alle unità originali."
+      ],
+      "esempio_svolto": [
+        "Dati: 2, 4, 6",
+        "Media 4. Scarti: −2, 0, 2. Quadrati: 4, 0, 4.",
+        "Varianza = 8/3 ≈ 2,67. Deviazione standard ≈ <b>1,63</b>."
+      ],
+      "prova": {
+        "domanda": "La somma degli scarti dalla media è…",
+        "opzioni": [
+          "0",
+          "1",
+          "la varianza",
+          "il massimo"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Gli scarti si compensano."
+      },
+      "perche": "Gli scarti si annullano (la loro somma è zero), quindi si elevano al quadrato: tutti diventano positivi e gli scarti grandi pesano di più."
+    },
+    {
+      "testo": "Leggere la deviazione standard: se è piccola, i dati stanno vicini alla media; se è grande, sono dispersi. Con σ si confrontano gruppi con la stessa media ma diversa coerenza.",
+      "spiegazioni_alternative": [
+        "Due classi con voto medio 7 possono essere molto diverse: in una tutti prendono circa 7 (σ piccola), nell'altra alcuni 4 e altri 10 (σ grande). La deviazione standard misura quanto un gruppo è omogeneo."
+      ],
+      "prova": {
+        "domanda": "Due gruppi hanno la stessa media; σ = 0,5 per A e σ = 3 per B. Quale è più omogeneo?",
+        "opzioni": [
+          "A",
+          "B",
+          "Uguali",
+          "Non si può dire"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "σ minore = dati più vicini alla media."
+      },
+      "perche": "Due squadre con lo stesso punteggio medio: quella con σ minore è più affidabile, l'altra imprevedibile.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Dati: 4, 4, 4, 4. Deviazione standard?",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "Nessuna dispersione.",
+      "spiegazione": "0."
+    },
+    {
+      "domanda": "Dati 3, 7, 11: campo di variazione?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "11 − 3.",
+      "spiegazione": "8."
+    },
+    {
+      "domanda": "Dati 1, 3, 5: varianza (media dei quadrati degli scarti)?",
+      "risposta_numerica": 2.67,
+      "tolleranza": 0.05,
+      "suggerimento": "Media 3, scarti −2, 0, 2.",
+      "spiegazione": "8/3 ≈ 2,67."
+    },
+    {
+      "domanda": "La varianza si misura in…",
+      "opzioni": [
+        "unità al quadrato",
+        "le stesse unità",
+        "percentuale",
+        "gradi"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "unità al quadrato",
+      "spiegazione": "È un quadrato degli scarti."
+    }
+  ]
+}

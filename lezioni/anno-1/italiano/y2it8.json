@@ -1,0 +1,170 @@
+{
+  "id": "y2it8",
+  "titolo": "Fiaba, favola, leggenda e novella",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "«C'era una volta…» e «Un giorno una volpe…» sembrano la stessa cosa, ma sono generi diversi con scopi diversi. Sapere con quale genere hai a che fare ti dice che cosa aspettarti dal testo e come leggerlo.",
+    "goals": [
+      "Distinguere fiaba, favola, mito, leggenda e novella",
+      "Riconoscere le funzioni di Propp in una fiaba",
+      "Individuare la morale di una favola",
+      "Scegliere il genere dalle caratteristiche del testo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La <b>fiaba</b> racconta in forma fantastica la vicenda di un eroe che supera prove con l'aiuto di oggetti o creature magiche; tempo e luogo sono vaghi (<i>c'era una volta</i>) e il finale è quasi sempre lieto. La <b>favola</b> è breve, ha come personaggi animali o oggetti che si comportano come persone e si chiude con una <b>morale</b>, un insegnamento esplicito. Le favole più antiche sono attribuite a <b>Esopo</b> (Grecia, VI secolo a.C.); a Roma le riprende <b>Fedro</b>; più tardi <b>La Fontaine</b> (XVII secolo). Le fiabe popolari furono raccolte, tra gli altri, dai <b>fratelli Grimm</b> (1812).",
+      "approfondimento": "Casi limite. Le favole non finiscono sempre con una morale scritta: a volte è sottintesa e la deve ricavare il lettore. Alcune fiabe contengono animali parlanti, ma sono fiabe perché hanno un eroe che affronta prove. La differenza di fondo è lo scopo: la fiaba narra una trasformazione dell'eroe, la favola insegna un comportamento.",
+      "spiegazioni_alternative": [
+        "Fiaba = eroe + prove + magia + lieto fine. Favola = animali + breve + morale.",
+        "Domanda di controllo: alla fine c'è un insegnamento esplicito? Se sì, favola."
+      ],
+      "esempio_svolto": [
+        "Riconosci il genere",
+        "Testo: «Una volpe affamata vide un grappolo d'uva molto alto. Saltò e saltò, ma non riuscì ad afferrarlo. Allora se ne andò dicendo: “Tanto è acerbo”.»",
+        "Protagonista: un animale che parla e ragiona come una persona.",
+        "Lunghezza: un solo episodio, brevissimo.",
+        "La lezione: chi non riesce a ottenere una cosa spesso finge di non volerla. È una favola (la tradizione la attribuisce a Esopo)."
+      ],
+      "prova": {
+        "domanda": "Quale caratteristica distingue di solito la favola dalla fiaba?",
+        "opzioni": [
+          "Si apre con «c'era una volta»",
+          "Ha sempre un lieto fine",
+          "Ha una morale e animali che parlano",
+          "Ha un eroe che affronta tre prove"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "La favola è breve, ha animali (o oggetti) come personaggi e si chiude con un insegnamento."
+      },
+      "perche": "Il genere crea un «patto» con chi legge: in una fiaba accetti la magia, in una favola accetti che la volpe parli e cerchi la lezione, in un testo realistico ti aspetti verosimiglianza. Leggere nel genere giusto evita fraintendimenti.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il russo <b>Vladimir Propp</b> (1928) studiò le fiabe popolari e notò che i personaggi cambiano ma le azioni si ripetono, sempre nello stesso ordine: le <b>funzioni</b>. Alcune: <b>situazione iniziale</b> (equilibrio), <b>allontanamento</b> o <b>divieto</b>, <b>danneggiamento</b> (l'antagonista fa un torto), <b>partenza</b> dell'eroe, <b>prove</b> con l'aiuto di un <b>donatore</b> che gli dà un <b>mezzo magico</b>, <b>riparazione</b> del danno, <b>ritorno</b>, <b>nozze</b> o ricompensa. I personaggi sono pochi ruoli: eroe, antagonista, donatore, aiutante, mandante, oggetto del desiderio, falso eroe.",
+      "approfondimento": "Non tutte le fiabe hanno tutte le funzioni (Propp ne individua 31), ma l'ordine è fisso: se ci sono, compaiono sempre nella stessa sequenza. Errore tipico: scambiare il ruolo con il personaggio. Il donatore può essere una vecchia, un animale, un oggetto; un solo personaggio può svolgere più ruoli (l'antagonista può anche essere il falso eroe). Lo schema funziona bene per le fiabe di magia, meno per le fiabe moderne.",
+      "spiegazioni_alternative": [
+        "Mappa di una fiaba: equilibrio → danno → partenza → prove e aiuto → riparazione → ritorno → ricompensa.",
+        "Per capire che funzione ha un episodio chiediti: che cosa cambia nella situazione dell'eroe dopo questo episodio?"
+      ],
+      "esempio_svolto": [
+        "Assegna le funzioni",
+        "Fiaba: un mugnaio lascia al figlio minore solo un gatto; il gatto, in cambio di un paio di stivali, fa ottenere al ragazzo ricchezza e un titolo.",
+        "Il figlio minore è l'eroe; il gatto è l'aiutante (non il donatore: non gli dà un oggetto magico, lo aiuta di persona).",
+        "La situazione iniziale è la povertà.",
+        "Gli stivali sono il mezzo che il gatto chiede per aiutare l'eroe: il gatto ha un ruolo attivo.",
+        "La ricompensa finale è la ricchezza e le nozze: funzione conclusiva."
+      ],
+      "prova": {
+        "domanda": "Nelle fiabe, il «donatore» è…",
+        "opzioni": [
+          "il personaggio che dà all'eroe un mezzo magico dopo una prova",
+          "il personaggio che compie il torto iniziale alla famiglia",
+          "il personaggio che sposa l'eroe alla fine del racconto",
+          "il personaggio che racconta la storia ai lettori"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il donatore mette alla prova l'eroe e gli consegna uno strumento (oggetto o aiuto magico)."
+      },
+      "perche": "Lo schema di Propp spiega perché le fiabe di paesi lontani si somigliano e dà uno strumento di analisi: invece di chiedersi «di che cosa parla?», ci si chiede «che funzione ha questo episodio nella storia?».",
+      "interattivo": true
+    },
+    {
+      "testo": "Altri generi della tradizione. Il <b>mito</b> racconta di dei ed eroi e spiega le origini del mondo e dei fenomeni (è sacro per chi ci crede). La <b>leggenda</b> si lega a un luogo o a un personaggio reale e ha una base storica trasformata dalla fantasia e dal tempo: in Sardegna le <i>domus de janas</i> sono tombe preistoriche scavate nella roccia che la tradizione popolare attribuisce alle <i>janas</i>, piccole fate. La <b>novella</b> è un racconto breve in prosa con personaggi umani e ambienti realistici; il modello è il <i>Decameron</i> di Boccaccio (metà del Trecento), con storie di ingegno, amore e fortuna.",
+      "approfondimento": "Casi limite: i confini sono sfumati. Alcune leggende contengono motivi mitici; alcune novelle del <i>Decameron</i> riprendono motivi di fiabe e di racconti popolari. Un criterio utile: la novella è sempre un testo d'autore, con una struttura e uno stile pensati; mito, fiaba e leggenda nascono invece nella tradizione orale. Il mito e la Bibbia come testi li hai già incontrati nel modulo «Mito e Bibbia».",
+      "spiegazioni_alternative": [
+        "Mito = dei e origini. Leggenda = luogo e personaggio reale deformato. Novella = storia breve, realistica, d'autore.",
+        "La leggenda è spesso legata a un oggetto che esiste ancora: una roccia, una chiesa, una tomba."
+      ],
+      "esempio_svolto": [
+        "Collega testo e genere",
+        "1) «Si racconta che in una grotta del monte i briganti abbiano nascosto un tesoro, e che ogni notte di luna piena si senta il tintinnio delle monete.» → luogo preciso, base storica incerta: leggenda.",
+        "2) «Zeus lanciò il fulmine e dal suo sangue nacque il primo uomo.» → dei e origini: mito.",
+        "3) «Un mercante giovane e furbo riuscì a farsi restituire il denaro con un trucco.» → persone comuni, ambiente realistico, ingegno: novella."
+      ],
+      "prova": {
+        "domanda": "«In un vecchio ponte del paese, si dice, si sente ancora il pianto di una fanciulla caduta nel fiume.» Che genere è?",
+        "opzioni": [
+          "Una leggenda",
+          "Una fiaba di magia",
+          "Una favola",
+          "Una novella"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Si lega a un luogo concreto e a una tradizione popolare, con una parte forse storica: leggenda."
+      },
+      "perche": "Questi generi nascono dall'esigenza di dare un senso al mondo e al passato. Distinguerli aiuta a capire che cosa ci si aspetta dal testo: spiegazione sacra, memoria di un luogo o intrattenimento con una trama ben costruita.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "«Una cicala cantò tutta l'estate e non fece provviste; d'inverno chiese aiuto a una formica, che le rispose di ballare ora.» Quale genere è e qual è l'elemento decisivo?",
+      "opzioni": [
+        "Leggenda: il luogo e il tempo sono ben precisi",
+        "Novella: i personaggi sono persone comuni e credibili",
+        "Favola: animali che parlano e una morale",
+        "Fiaba: c'è un eroe che affronta una prova magica"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Favola: animali che parlano e una morale",
+      "spiegazione": "I personaggi sono animali che agiscono come persone e il racconto serve a insegnare che bisogna prepararsi per tempo."
+    },
+    {
+      "domanda": "In una fiaba di Propp, la sequenza corretta è…",
+      "opzioni": [
+        "ritorno, partenza, riparazione, danneggiamento, nozze finali",
+        "danneggiamento, partenza, prova del donatore, riparazione, ritorno",
+        "partenza, nozze, danneggiamento, ritorno, prova del donatore",
+        "riparazione, danneggiamento, partenza, prova del donatore, ritorno"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "danneggiamento, partenza, prova del donatore, riparazione, ritorno",
+      "spiegazione": "L'ordine delle funzioni è sempre lo stesso: prima il torto, poi la partenza, le prove, la riparazione e il ritorno."
+    },
+    {
+      "domanda": "Nel testo «Un ragazzo scopre che la maga ha rubato la voce del suo villaggio. Parte, incontra un corvo che gli dà una piuma magica e la usa per riportare la voce», chi è il donatore?",
+      "opzioni": [
+        "Il corvo",
+        "Il ragazzo",
+        "La maga",
+        "Il villaggio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il corvo",
+      "spiegazione": "Il corvo consegna un mezzo magico (la piuma): è il donatore. La maga è l'antagonista, il ragazzo l'eroe."
+    },
+    {
+      "domanda": "Le <i>domus de janas</i> e le fate che la tradizione sarda associa a esse sono un esempio di…",
+      "opzioni": [
+        "leggenda",
+        "favola di Esopo",
+        "mito greco",
+        "novella di Boccaccio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "leggenda",
+      "spiegazione": "C'è un luogo reale (le tombe) e una tradizione popolare che lo spiega con la fantasia: leggenda."
+    },
+    {
+      "domanda": "Nella sequenza «Il ragazzo parte; riceve dal pescatore una rete magica; con la rete libera la principessa; torna al villaggio» quante di queste funzioni di Propp compaiono: partenza, mezzo magico, riparazione del danno, ritorno, nozze, divieto?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Controlla ogni funzione una per una nel testo: alcune non ci sono.",
+      "spiegazione": "Compaiono partenza, mezzo magico (la rete), riparazione (libera la principessa) e ritorno: quattro. Nozze e divieto non ci sono."
+    },
+    {
+      "domanda": "Quale caratteristica non appartiene alla novella?",
+      "opzioni": [
+        "Ambientazione realistica",
+        "Struttura breve e compiuta",
+        "Autore che costruisce la storia con uno stile",
+        "Personaggi che sono sempre animali parlanti"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Personaggi che sono sempre animali parlanti",
+      "spiegazione": "La novella ha personaggi umani e ambienti realistici: gli animali parlanti sono tipici della favola."
+    }
+  ]
+}

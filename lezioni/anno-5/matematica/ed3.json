@@ -1,0 +1,112 @@
+{
+  "id": "ed3",
+  "titolo": "Oscillazioni: equazioni del secondo ordine",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una molla, un pendolo, un circuito LC: tutti oscillano e tutti obbediscono a un'equazione di secondo ordine, y″ = −ω²y. La soluzione è un seno o un coseno: il cerchio della trigonometria che ritorna in analisi.",
+    "goals": [
+      "Riconoscere y″ + ω²y = 0",
+      "Scrivere la soluzione generale",
+      "Collegare pulsazione, periodo e frequenza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Equazione dell'oscillatore armonico</b>: <b>y″ + ω²·y = 0</b>. Le soluzioni sono <b>y = A·cos(ωt) + B·sin(ωt)</b>, cioè y = C·cos(ωt + φ). Ampiezza C e fase φ dipendono dalle condizioni iniziali (due, perché l'equazione è di secondo ordine).",
+      "spiegazioni_alternative": [
+        "y″ + ω²y = 0 descrive l'oscillazione: la forza di richiamo è proporzionale allo spostamento (come una molla). Le soluzioni sono seni e coseni, cioè onde. Servono due condizioni iniziali (posizione e velocità) per determinare ampiezza e fase."
+      ],
+      "esempio_svolto": [
+        "y″ + 4y = 0, y(0) = 1, y′(0) = 0",
+        "ω = 2: y = A cos 2t + B sin 2t.",
+        "y(0) = A = 1; y′(0) = 2B = 0 → B = 0.",
+        "<b>y = cos 2t</b>."
+      ],
+      "prova": {
+        "domanda": "y″ + 9y = 0: la pulsazione ω è…",
+        "opzioni": [
+          "3",
+          "9",
+          "81",
+          "1/3"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "ω² = 9."
+      },
+      "perche": "Verifica: se y = cos(ωt), y′ = −ω·sin(ωt), y″ = −ω²·cos(ωt) = −ω²·y. Funziona.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Periodo e frequenza</b>: T = 2π/ω; f = 1/T = ω/2π. Per una molla di massa m e costante elastica k: ω = √(k/m). Più la molla è rigida, più oscilla in fretta; più la massa è grande, più lentamente.",
+      "spiegazioni_alternative": [
+        "T = 2π/ω è il tempo di un'oscillazione completa, f = 1/T quante ne fai al secondo. Per una molla ω = √(k/m): una molla più rigida (k grande) oscilla più in fretta, una massa più grande oscilla più lentamente."
+      ],
+      "esempio_svolto": [
+        "m = 0,5 kg, k = 50 N/m",
+        "ω = √(50/0,5) = 10 rad/s.",
+        "T = 2π/10 ≈ <b>0,63 s</b>."
+      ],
+      "prova": {
+        "domanda": "ω = 4 rad/s: il periodo è…",
+        "opzioni": [
+          "π/2 s",
+          "4 s",
+          "2π s",
+          "8π s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "2π/4."
+      },
+      "perche": "La legge di Hooke F = −k·x e F = m·a danno m·x″ = −k·x, cioè x″ + (k/m)·x = 0."
+    },
+    {
+      "testo": "Con l'<b>attrito</b> compare un termine y′: y″ + 2γ·y′ + ω²·y = 0. Le oscillazioni si <b>smorzano</b> come e^(−γt). Con attrito forte non c'è più oscillazione: il sistema torna all'equilibrio senza oltrepassarlo.",
+      "spiegazioni_alternative": [
+        "L'attrito toglie energia a ogni oscillazione: l'ampiezza si riduce con un fattore esponenziale. Se l'attrito è molto forte il corpo non oscilla più: torna lentamente all'equilibrio, come una porta con il chiudiporta."
+      ],
+      "prova": {
+        "domanda": "Un'oscillazione smorzata ha ampiezza che…",
+        "opzioni": [
+          "diminuisce nel tempo",
+          "aumenta",
+          "resta costante",
+          "oscilla più veloce"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Fattore e^(−γt)."
+      },
+      "perche": "Le sospensioni di un'auto sono progettate per questo: il sistema deve smorzarsi in fretta, senza oscillare a lungo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "y″ + 16y = 0: ω?",
+      "risposta_numerica": 4,
+      "tolleranza": 0.01,
+      "suggerimento": "ω² = 16.",
+      "spiegazione": "4."
+    },
+    {
+      "domanda": "Periodo con ω = π.",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "2π/π.",
+      "spiegazione": "2."
+    },
+    {
+      "domanda": "y = 3·cos(2t): ampiezza?",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Il coefficiente davanti.",
+      "spiegazione": "3."
+    },
+    {
+      "domanda": "Massa m = 2 kg, k = 8 N/m: ω?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.01,
+      "suggerimento": "√(8/2).",
+      "spiegazione": "2 rad/s."
+    }
+  ]
+}

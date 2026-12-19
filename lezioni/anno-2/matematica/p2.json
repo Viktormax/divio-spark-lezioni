@@ -1,0 +1,133 @@
+{
+  "id": "p2",
+  "titolo": "Calcolare un lato",
+  "anno": 2,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Una scala lunga 5 metri è appoggiata a un muro con il piede a 3 metri dalla parete. A che altezza arriva? È uno dei problemi più classici, e si risolve in tre righe.",
+    "goals": [
+      "Trovare l'ipotenusa conoscendo i cateti",
+      "Trovare un cateto conoscendo ipotenusa e altro cateto",
+      "Controllare se il risultato è sensato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Se conosci i due cateti, trovi l'ipotenusa con <b>c = √(a² + b²)</b>. Prima elevi i cateti al quadrato, poi sommi, poi fai la radice.",
+      "spiegazioni_alternative": [
+        "Tre mosse sempre uguali: quadrato, somma, radice. Q-S-R."
+      ],
+      "esempio_svolto": [
+        "Ipotenusa con cateti 6 e 8",
+        "Eleva i cateti: 6² = 36 e 8² = 64.",
+        "Somma: 36 + 64 = <b>100</b>.",
+        "Radice: c = √100 = <b>10</b>."
+      ],
+      "prova": {
+        "domanda": "Cateti 5 e 12. Quanto vale l'ipotenusa?",
+        "opzioni": [
+          "13",
+          "17",
+          "7",
+          "60"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "25 + 144 = 169 e √169 = 13."
+      },
+      "perche": "La radice è l'operazione inversa del quadrato. Se c² = 25, il numero che al quadrato dà 25 è 5. Prendiamo solo il valore positivo perché una lunghezza non è negativa.",
+      "interattivo": true
+    },
+    {
+      "testo": "Se conosci l'ipotenusa e un cateto, trovi l'altro con <b>a = √(c² − b²)</b>. Attenzione: qui si <b>sottrae</b>.",
+      "approfondimento": "Errore classico: sommare invece di sottrarre. Controllo veloce: l'ipotenusa deve venire il lato più lungo. Se un cateto ti viene più lungo dell'ipotenusa, hai sbagliato.",
+      "spiegazioni_alternative": [
+        "Quando cerchi un cateto, \"togli\" il cateto noto dal quadrato grande. Quando cerchi l'ipotenusa, \"unisci\" i due quadrati piccoli."
+      ],
+      "esempio_svolto": [
+        "La scala",
+        "Scala c = 5 m, piede a b = 3 m dal muro. Cerchi l'altezza a.",
+        "a² = 5² − 3² = 25 − 9 = <b>16</b>.",
+        "a = √16 = <b>4 m</b>."
+      ],
+      "prova": {
+        "domanda": "Ipotenusa 13, un cateto 5. L'altro cateto vale…",
+        "opzioni": [
+          "12",
+          "18",
+          "8",
+          "√194"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "169 − 25 = 144 e √144 = 12."
+      },
+      "perche": "Parti da a² + b² = c² e porti b² dall'altra parte: a² = c² − b². L'ipotenusa è il lato più lungo, quindi c² − b² viene sempre positivo.",
+      "interattivo": true
+    },
+    {
+      "testo": "Spesso il risultato non è un numero intero. Con cateti 1 e 1 ottieni c = √2 ≈ 1,414. È un numero <b>irrazionale</b>: ha infinite cifre decimali senza periodo. In geometria si scrive <b>√2</b> per essere precisi, o si approssima.",
+      "approfondimento": "La dimostrazione che √2 non è una frazione è una delle prime dimostrazioni per assurdo. La ritrovi nel modulo Radicali.",
+      "spiegazioni_alternative": [
+        "Se la calcolatrice ti dà 1,41421356…, non è un errore: quel numero non finisce mai."
+      ],
+      "prova": {
+        "domanda": "Diagonale di un quadrato di lato 5, circa…",
+        "opzioni": [
+          "7,07",
+          "10",
+          "5",
+          "25"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(25 + 25) = √50 ≈ 7,07."
+      },
+      "perche": "La diagonale del quadrato di lato 1 misura √2. I matematici greci scoprirono che non si può scrivere come frazione e ne furono sconvolti: i numeri \"giusti\" erano solo le frazioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Cateti 9 e 12. Quanto vale l'ipotenusa?",
+      "risposta_numerica": 15,
+      "tolleranza": 0.01,
+      "suggerimento": "81 + 144 = 225.",
+      "spiegazione": "√225 = 15."
+    },
+    {
+      "domanda": "Ipotenusa 13, un cateto 5. Quanto vale l'altro cateto?",
+      "risposta_numerica": 12,
+      "tolleranza": 0.01,
+      "suggerimento": "169 − 25.",
+      "spiegazione": "√144 = 12."
+    },
+    {
+      "domanda": "Quale formula dà un cateto, conoscendo ipotenusa c e l'altro cateto b?",
+      "opzioni": [
+        "√(c² + b²)",
+        "√(c² − b²)",
+        "c − b",
+        "√(c − b)"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "√(c² − b²)",
+      "spiegazione": "a² = c² − b²."
+    },
+    {
+      "domanda": "Una scala di 10 m è appoggiata a un muro con il piede a 6 m. A che altezza arriva?",
+      "risposta_numerica": 8,
+      "tolleranza": 0.01,
+      "suggerimento": "100 − 36.",
+      "spiegazione": "√64 = 8."
+    },
+    {
+      "domanda": "Hai trovato un cateto di 15 con ipotenusa 12. Cosa è successo?",
+      "opzioni": [
+        "Tutto bene",
+        "Errore: il cateto non può superare l'ipotenusa",
+        "L'ipotenusa è 27",
+        "Il triangolo non è rettangolo ma va bene"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Errore: il cateto non può superare l'ipotenusa",
+      "spiegazione": "L'ipotenusa è sempre il lato più lungo: hai probabilmente sommato invece di sottrarre."
+    }
+  ]
+}

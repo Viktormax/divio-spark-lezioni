@@ -1,0 +1,450 @@
+{
+  "id": "Z5sc04",
+  "titolo": "Il riscaldamento attuale: dati, cause, impatti e risposte",
+  "anno": 5,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Quando si parla di clima, spesso si discute di opinioni. Qui facciamo l'opposto: partiamo dai numeri, dalle fonti e dal loro anno di riferimento. Che cosa è misurato, che cosa è stimato, che cosa dicono i rapporti scientifici e dove comincia la parte che spetta alla politica.",
+    "goals": [
+      "Leggere dati climatici con fonte e anno di riferimento",
+      "Spiegare le prove che il riscaldamento è di origine umana",
+      "Distinguere forzante, retroazioni e sensibilità climatica",
+      "Distinguere mitigazione e adattamento, e ciò che è scienza da ciò che è scelta politica"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Come si è arrivati qui.</b> Fourier (1824) ragiona sul calore trattenuto dall'atmosfera; Eunice Foote (1856) mostra che un cilindro di CO₂ si scalda di più al sole; Tyndall (1859) misura l'assorbimento dell'infrarosso; Arrhenius (1896) calcola l'effetto di un raddoppio di CO₂. Callendar (1938) collega i primi dati con le emissioni. Nel 1958 <b>Charles Keeling</b> comincia le misure continue di CO₂ a Mauna Loa (Hawaii): nasce la «curva di Keeling». Il rapporto Charney (1979) stima 3 ± 1,5 °C per raddoppio. Nel 1988 nasce l'<b>IPCC</b> (WMO e UNEP), che non fa ricerca ma valuta tutta la letteratura scientifica pubblicata. Nel 2021 il Nobel per la Fisica premia Manabe e Hasselmann per i modelli del clima.",
+      "spiegazioni_alternative": [
+        "Fourier 1824 → Tyndall 1859 → Arrhenius 1896 → Keeling 1958 → IPCC 1988.",
+        "L'IPCC valuta la letteratura: non fa esperimenti."
+      ],
+      "esempio_svolto": [
+        "Dal primo calcolo di Arrhenius (1896) alle misure di Keeling (1958): 62 anni.",
+        "Dal 1958 al 2024: 66 anni di serie continua."
+      ],
+      "prova": {
+        "domanda": "Che cosa fa l'IPCC?",
+        "opzioni": [
+          "valuta e sintetizza la letteratura scientifica pubblicata",
+          "misura direttamente la temperatura in tutto il pianeta",
+          "decide quali leggi devono adottare i singoli Stati",
+          "finanzia le centrali che producono energia pulita"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'IPCC non fa ricerca originale né leggi: valuta la letteratura."
+      },
+      "perche": "Le date dei lavori di base vengono da fonti storiche (Fourier 1824, Foote 1856, Tyndall 1859, Arrhenius 1896). Un dato non diventa vero perché è antico: la misura continua della CO₂ dal 1958 è ciò che ha reso possibile controllarlo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I dati, con fonte e anno.</b> Un numero senza anno non vale: i valori cambiano. Alcuni punti fermi dei rapporti recenti:<div class=\"tbl\"><table style=\"margin:6px auto;border-collapse:collapse\"><tr><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Grandezza</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Valore</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Anno</th><th style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Fonte</th></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">CO₂ a Mauna Loa (media annua)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">315,98 ppm</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1959</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">NOAA GML</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">CO₂ a Mauna Loa (media annua)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">421,08 ppm</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2023</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">NOAA GML</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">CO₂ globale (media)</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">423,9 ± 0,2 ppm</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2024</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">WMO (era 278 ppm nel 1750)</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Riscaldamento rispetto al 1850-1900</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1,09 °C</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2011-2020</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">IPCC AR6 WG1</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Anomalia annua</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1,55 ± 0,13 °C</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2024</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">WMO</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Anomalia annua</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1,43 ± 0,13 °C</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2025</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">WMO (2° o 3° anno più caldo)</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Livello del mare</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">+0,20 m</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">1901-2018</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">IPCC AR6 WG1</td></tr><tr><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">Velocità di innalzamento</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">4,1 mm/anno</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">2016-2025</td><td style=\"border:1px solid var(--line);padding:3px 7px;text-align:center\">WMO (2,1 nel 1993-2002)</td></tr></table></div> Nota: <b>una media su 11 anni</b> (2011-2020) e <b>un singolo anno</b> (2024) rispondono a domande diverse. Un solo anno può essere più caldo o più freddo per effetto di El Niño o La Niña.",
+      "spiegazioni_alternative": [
+        "CO₂: 278 (1750) → 316 (1959) → 421 (2023, Mauna Loa) → 424 (2024, globale).",
+        "Anno singolo ≠ media su un periodo."
+      ],
+      "esempio_svolto": [
+        "423,9/278 = 1,525: +52,5% rispetto al 1750.",
+        "2024 − 1959 = 65 anni; (421,08 − 315,98)/64 = 1,64 ppm/anno in media, 1959-2023."
+      ],
+      "prova": {
+        "domanda": "Perché la tabella riporta sempre l'anno?",
+        "opzioni": [
+          "perché l'anno rende il dato più convincente e più facile da citare per i lettori",
+          "perché i valori cambiano nel tempo e un dato senza riferimento temporale non si può verificare",
+          "perché i dati sono validi soltanto per il giorno esatto in cui sono stati misurati",
+          "perché i dati dei decenni passati sono sempre meno affidabili di quelli recenti"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Dato, fonte e anno permettono di controllare e confrontare."
+      },
+      "perche": "Un anno oltre 1,5 °C non significa che l'obiettivo di Parigi sia stato superato: l'obiettivo si riferisce a una media su circa 20 anni. Per questo si dice che lo si sta avvicinando."
+    },
+    {
+      "testo": "<b>Le prove dell'origine umana: le «impronte».</b> (1) <b>Isotopi del carbonio</b>: la CO₂ da combustibili fossili contiene meno ¹³C e nessun ¹⁴C, quindi l'atmosfera mostra un calo del rapporto ¹³C/¹²C e del ¹⁴C (effetto Suess, 1955). (2) <b>Ossigeno</b>: la combustione lo consuma, e l'O₂ atmosferico scende in modo misurabile: l'aumento di CO₂ non viene dagli oceani. (3) <b>Strati</b>: la troposfera si scalda e la stratosfera si raffredda, come ci si aspetta dai gas serra e non da un Sole più attivo. (4) <b>Sole</b>: l'irradianza solare non è aumentata dagli anni '80. (5) <b>Bilancio</b>: le emissioni umane sono molto maggiori di quelle dei vulcani (circa 0,3 GtCO₂/anno contro oltre 40, un rapporto di circa 130). Il <b>Global Carbon Budget 2025</b> indica per il 2025 circa 38,1 GtCO₂ da fossili e 4,1 da uso del suolo; nel decennio 2015-2024 circa il 29% è stato assorbito dall'oceano e il 21% dalla terra, e il resto (circa il 50%) resta in atmosfera. Valutazione IPCC AR6 WG1 (2021): «è inequivocabile che l'influenza umana abbia riscaldato l'atmosfera, l'oceano e la terraferma» (traduzione nostra). Contributo umano stimato 2010-2019: circa 1,07 °C; cause naturali: da −0,1 a +0,1 °C.",
+      "spiegazioni_alternative": [
+        "Impronte: ¹³C e ¹⁴C in calo, O₂ in calo, stratosfera fredda, Sole stabile.",
+        "Metà della CO₂ emessa resta in aria; il resto va in mare e sulla terraferma."
+      ],
+      "esempio_svolto": [
+        "38,1 + 4,1 = 42,2 GtCO₂ di emissioni nel 2025.",
+        "1 ppm di CO₂ ≈ 7,8 GtCO₂: 2,3 ppm di aumento ≈ 18 GtCO₂, cioè il 42% di 42,2."
+      ],
+      "prova": {
+        "domanda": "Perché il calo dell'ossigeno atmosferico prova che l'aumento di CO₂ non è causato solo dal mare?",
+        "opzioni": [
+          "perché il mare produce ossigeno quando rilascia la CO₂ sciolta nelle sue acque",
+          "perché i vulcani assorbono ossigeno quando emettono grandi quantità di CO₂",
+          "perché l'ossigeno è un gas serra molto più potente di quanto sia la CO₂",
+          "perché la combustione consuma O₂, mentre il rilascio dal mare non lo consumerebbe"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "La combustione di carbonio fossile usa O₂; il degassamento oceanico no."
+      },
+      "perche": "«Inequivocabile» è un termine del linguaggio calibrato dell'IPCC: significa che non resta incertezza ragionevole sulla causa principale. Le incertezze riguardano altro: ad esempio quanto, dove e con quali effetti locali."
+    },
+    {
+      "testo": "<b>Forzanti, retroazioni, sensibilità.</b> Il forzante della CO₂ da 278 ppm (1750) a 423,9 ppm (2024) è <b>5,35 · ln(423,9/278) ≈ 2,26 W/m²</b>. Il riscaldamento amplifica se stesso o si frena attraverso <b>retroazioni</b>. <b>Vapore acqueo</b> (positiva): l'aria più calda trattiene circa il 7% in più di vapore per ogni °C (relazione di Clausius-Clapeyron) e il vapore è un gas serra. <b>Albedo del ghiaccio</b> (positiva): meno ghiaccio, più assorbimento. <b>Nubi</b>: l'effetto netto è la maggiore incertezza. <b>Oceano e terra</b>: assorbono circa metà della CO₂ emessa (negativa, ma sensibile alla temperatura). La <b>sensibilità climatica all'equilibrio (ECS)</b> è il riscaldamento per raddoppio di CO₂: stima IPCC AR6 <b>3 °C</b> (intervallo probabile 2,5-4 °C, molto probabile 2-5 °C). La risposta al raddoppio nel momento in cui lo si raggiunge (TCR) è circa 1,8 °C (probabile 1,2-2,4 °C).",
+      "spiegazioni_alternative": [
+        "ΔF = 5,35 ln(C/C₀). Vapore e ghiaccio amplificano; nubi incerte.",
+        "ECS = 3 °C (2,5-4 °C probabile)."
+      ],
+      "esempio_svolto": [
+        "5,35 · ln(1,525) = 2,26 W/m².",
+        "+1,1 °C → circa +7,7% di vapore acqueo (1,07^1,1)."
+      ],
+      "prova": {
+        "domanda": "La retroazione del vapore acqueo è…",
+        "opzioni": [
+          "positiva: più calore, più vapore, più effetto serra",
+          "negativa: più calore, meno vapore, meno effetto serra",
+          "nulla, perché il vapore non è un gas serra",
+          "non misurabile, quindi esclusa dai modelli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'aria più calda contiene più vapore, che è un gas serra: amplifica."
+      },
+      "perche": "Gli intervalli non indicano ignoranza totale: sono stime con probabilità dichiarate. Il limite inferiore è molto più stretto rispetto ai rapporti del passato (1979: 1,5-4,5 °C)."
+    },
+    {
+      "testo": "<b>Impatti documentati.</b> Il <b>livello del mare</b> sale per dilatazione termica e perdita di ghiaccio (4,1 mm/anno nel 2016-2025). Lo scioglimento completo della Groenlandia corrisponderebbe a circa 7,4 m, quello dell'Antartide a circa 58 m (ordini di grandezza, IPCC AR6; scenari su secoli). Gli <b>oceani</b> assorbono circa il 90% del calore in eccesso e CO₂: il pH superficiale è sceso da circa 8,2 a 8,1 dall'epoca preindustriale, un aumento del 26% di ioni H⁺ (10^0,1 = 1,26). Le <b>ondate di calore</b> e le precipitazioni intense sono più frequenti (le seconde: circa +7% per °C, sempre per Clausius-Clapeyron). Il <b>Mediterraneo</b> è considerato un'area vulnerabile: si scalda più della media globale (MedECC 2020), con estati più calde e più siccità. In Sardegna, estati lunghe e secche e incendi estesi rendono rilevante l'adattamento.",
+      "spiegazioni_alternative": [
+        "Mare: dilatazione termica + ghiacci. Oceano: pH da 8,2 a 8,1 (+26% di H⁺).",
+        "Calore estremo e piogge intense: più frequenti."
+      ],
+      "esempio_svolto": [
+        "pH 8,2 → 8,1: [H⁺] cresce di 10^0,1 = 1,26.",
+        "4,1 mm/anno per 30 anni: 123 mm, circa 12 cm."
+      ],
+      "prova": {
+        "domanda": "Il pH dell'oceano scende da 8,2 a 8,1. Di quanto aumenta la concentrazione di ioni H⁺?",
+        "opzioni": [
+          "circa 1%",
+          "circa 10%",
+          "circa 26%",
+          "circa 100%"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "pH è logaritmico: 0,1 unità = fattore 10^0,1 = 1,26."
+      },
+      "perche": "Il collegamento fra un singolo evento e il clima è oggetto di studi di <b>attribuzione</b>: si stima quanto il riscaldamento ha reso più probabile o più intenso quel tipo di evento, non si dice che «l'ha causato da solo»."
+    },
+    {
+      "testo": "<b>Risposte: mitigazione e adattamento.</b> <b>Mitigazione</b>: ridurre le emissioni o rimuovere CO₂ (energia da fonti non fossili, efficienza, foreste, trasporti, agricoltura). <b>Adattamento</b>: ridurre i danni inevitabili (verde urbano, difese costiere, gestione dell'acqua, colture resistenti alla siccità). L'Accordo di Parigi (2015) fissa l'obiettivo di tenere il riscaldamento «ben al di sotto di 2 °C» e proseguire gli sforzi verso 1,5 °C; i Paesi presentano impegni volontari (NDC). Il <b>bilancio di carbonio</b> residuo per una probabilità del 50% di restare entro 1,5 °C era a fine 2025 di circa <b>170 GtCO₂</b>, circa quattro anni di emissioni attuali (170/42,2 ≈ 4,0). <b>Che cosa spetta alla scienza</b>: misurare, stimare effetti e probabilità, calcolare i bilanci. <b>Che cosa spetta alle scelte collettive</b> (politica, economia, etica): quanto rischio accettare, con quali strumenti e come ripartire costi e responsabilità. Entrambe sono necessarie; non vanno confuse.",
+      "spiegazioni_alternative": [
+        "Mitigazione = meno emissioni. Adattamento = meno danni.",
+        "Bilancio residuo 1,5 °C ≈ 170 GtCO₂ ≈ 4 anni di emissioni attuali."
+      ],
+      "esempio_svolto": [
+        "Piantare alberi: mitigazione (assorbimento) e adattamento (ombra).",
+        "Sistemi di allerta per ondate di calore: adattamento."
+      ],
+      "prova": {
+        "domanda": "Realizzare argini e difese contro mareggiate più alte è un esempio di…",
+        "opzioni": [
+          "mitigazione",
+          "attribuzione",
+          "adattamento",
+          "forzante radiativo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Gli argini non riducono le emissioni: riducono i danni."
+      },
+      "perche": "In classe si può discutere degli strumenti (tecnologie, costi, tempi) citando dati e fonti. Il corso non prende parte per una soluzione politica: serve a leggere i numeri e capire che cosa dicono."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale istituzione ha il compito di valutare la letteratura scientifica sul clima per i governi?",
+      "opzioni": [
+        "l'IPCC",
+        "la NOAA",
+        "l'UNESCO",
+        "l'ESA"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "l'IPCC",
+      "spiegazione": "L'IPCC (WMO e UNEP, 1988) produce rapporti di valutazione, non ricerca originale."
+    },
+    {
+      "domanda": "CO₂ globale: 278 ppm nel 1750 e 423,9 ppm nel 2024. Di quanto è aumentata in percentuale? Un decimale.",
+      "risposta_numerica": 52.5,
+      "tolleranza": 0.3,
+      "suggerimento": "(423,9/278 − 1) · 100.",
+      "spiegazione": "423,9/278 = 1,5248: +52,5%."
+    },
+    {
+      "domanda": "Quale evidenza distingue la CO₂ da combustibili fossili da quella dei vulcani o del mare?",
+      "opzioni": [
+        "l'aumento della temperatura media di un solo anno",
+        "il colore della luce solare osservata al tramonto",
+        "la distanza fra l'osservatorio e il vulcano più vicino",
+        "il calo del rapporto ¹³C/¹²C e del ¹⁴C, insieme al calo dell'ossigeno"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "il calo del rapporto ¹³C/¹²C e del ¹⁴C, insieme al calo dell'ossigeno",
+      "spiegazione": "La CO₂ fossile è povera di ¹³C e senza ¹⁴C, e la combustione consuma O₂."
+    },
+    {
+      "domanda": "Forzante della CO₂ da 278 a 423,9 ppm: 5,35 · ln(C/C₀). Quanti W/m²? Due decimali.",
+      "risposta_numerica": 2.26,
+      "tolleranza": 0.03,
+      "suggerimento": "ln(423,9/278) = 0,422.",
+      "spiegazione": "5,35 · 0,4224 = 2,26 W/m²."
+    },
+    {
+      "domanda": "Che cosa significa che la sensibilità climatica (ECS) è «3 °C, intervallo probabile 2,5-4 °C»?",
+      "opzioni": [
+        "la temperatura aumenterà di certo di 3 °C entro il 2050, qualunque sia l'andamento delle emissioni",
+        "la stima centrale è un riscaldamento di 3 °C per raddoppio di CO₂, con un intervallo di probabilità dichiarato",
+        "i modelli climatici non sono in grado di dire nulla di preciso sul riscaldamento futuro",
+        "la CO₂ può far salire la temperatura di sicuro fra 2,5 e 4 °C nel giro di un anno"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "la stima centrale è un riscaldamento di 3 °C per raddoppio di CO₂, con un intervallo di probabilità dichiarato",
+      "spiegazione": "ECS è la risposta all'equilibrio a un raddoppio, espressa con un intervallo di probabilità."
+    },
+    {
+      "domanda": "Quanti anni di emissioni (42,2 GtCO₂/anno) corrisponde un bilancio residuo di 170 GtCO₂? Un decimale.",
+      "risposta_numerica": 4,
+      "tolleranza": 0.2,
+      "suggerimento": "170/42,2.",
+      "spiegazione": "170/42,2 = 4,03 anni."
+    },
+    {
+      "domanda": "L'anno 2024 ha avuto un'anomalia di 1,55 °C. Significa che l'obiettivo di 1,5 °C dell'Accordo di Parigi è stato superato?",
+      "opzioni": [
+        "no: l'obiettivo si riferisce a una media pluriennale, non a un solo anno",
+        "sì: basta un solo anno oltre la soglia per dichiararlo superato",
+        "no: perché la misura non è stata fatta con strumenti affidabili",
+        "sì: perché l'obiettivo di Parigi era di 1,5 °C come massimo giornaliero"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "no: l'obiettivo si riferisce a una media pluriennale, non a un solo anno",
+      "spiegazione": "Per la soglia si considera una media su circa 20 anni; un anno è più influenzato da El Niño."
+    },
+    {
+      "domanda": "Quale affermazione distingue correttamente scienza e politica sul clima?",
+      "opzioni": [
+        "la scienza decide quali leggi e quali tecnologie vadano adottate nei singoli Paesi",
+        "la politica si occupa di misurare la temperatura media del pianeta con i satelliti",
+        "la scienza stima effetti e probabilità; strumenti e rischio accettabile sono scelte collettive",
+        "non c'è differenza: sono due modi diversi di indicare le stesse attività di ricerca"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "la scienza stima effetti e probabilità; strumenti e rischio accettabile sono scelte collettive",
+      "spiegazione": "Gli scienziati forniscono dati e stime; le scelte comuni appartengono ad altri ambiti."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5sc-04a",
+      "type": "problema",
+      "lez": "Z5sc04",
+      "liv": "base",
+      "titolo": "Misure di CO₂: Mauna Loa e globale",
+      "q": "Dati NOAA: media annua a Mauna Loa 315,98 ppm nel 1959 e 421,08 ppm nel 2023. Dati WMO: CO₂ globale 423,9 ppm nel 2024, circa 278 ppm nel 1750.",
+      "dati": [
+        "1959: 315,98 ppm",
+        "2023: 421,08 ppm",
+        "2024: 423,9 ppm (globale)",
+        "1750: 278 ppm",
+        "ΔF = 5,35 · ln(C/C₀)"
+      ],
+      "parti": [
+        {
+          "q": "Aumento percentuale rispetto al 1750 (%).",
+          "sol": {
+            "v": 52.5,
+            "tol": 0.3
+          },
+          "hint": [
+            "(423,9 ÷ 278 − 1) · 100."
+          ],
+          "svolto": [
+            "423,9 ÷ 278 = 1,525: +52,5%."
+          ]
+        },
+        {
+          "q": "Crescita media annua 1959-2023 (ppm/anno), con due decimali.",
+          "sol": {
+            "v": 1.64,
+            "tol": 0.02
+          },
+          "hint": [
+            "Sono 64 anni."
+          ],
+          "svolto": [
+            "(421,08 − 315,98) ÷ 64 = 1,64 ppm/anno."
+          ]
+        },
+        {
+          "q": "Forzante radiativo dal 1750 al 2024 (W/m²), due decimali.",
+          "sol": {
+            "v": 2.26,
+            "tol": 0.02
+          },
+          "hint": [
+            "5,35 · ln(423,9/278)."
+          ],
+          "svolto": [
+            "5,35 · ln(1,525) = 5,35 · 0,422 = 2,26 W/m²."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-04b",
+      "type": "completa",
+      "lez": "Z5sc04",
+      "liv": "medio",
+      "titolo": "Le impronte dell'origine fossile",
+      "q": "Completa scegliendo dai menu.",
+      "righe": [
+        "Nella CO₂ atmosferica il rapporto ¹³C/¹²C {{s:*diminuisce|aumenta|non cambia}} perché il carbonio di origine organica è povero di ¹³C.",
+        "Nei combustibili fossili il ¹⁴C è {{s:abbondante|*assente}}, perché sono troppo antichi.",
+        "Se aumenta la CO₂ disciolta nell'oceano, il pH {{s:*diminuisce|aumenta}} e l'oceano diventa più acido.",
+        "Un calo di 0,1 unità di pH moltiplica [H⁺] per circa {{n:1,26}}."
+      ]
+    },
+    {
+      "id": "esz5sc-04c",
+      "type": "problema",
+      "lez": "Z5sc04",
+      "liv": "verifica",
+      "titolo": "Emissioni, ppm e livello del mare",
+      "q": "1 ppm di CO₂ atmosferica corrisponde a circa 7,8 GtCO₂. Nel 2025 le emissioni globali sono circa 42,2 GtCO₂ (Global Carbon Budget 2025). Il livello del mare sale di circa 4,1 mm/anno (2016-2025).",
+      "dati": [
+        "1 ppm ≈ 7,8 GtCO₂",
+        "emissioni 2025: 42,2 GtCO₂",
+        "livello del mare: 4,1 mm/anno"
+      ],
+      "parti": [
+        {
+          "q": "Quante GtCO₂ corrispondono a un aumento di 2,3 ppm?",
+          "sol": {
+            "v": 17.9,
+            "tol": 0.2
+          },
+          "hint": [
+            "2,3 · 7,8."
+          ],
+          "svolto": [
+            "2,3 · 7,8 = 17,9 GtCO₂."
+          ]
+        },
+        {
+          "q": "Quale percentuale delle emissioni del 2025 resta nell'atmosfera, se l'aumento è di 2,3 ppm?",
+          "sol": {
+            "v": 42.5,
+            "tol": 0.5
+          },
+          "hint": [
+            "17,9 ÷ 42,2."
+          ],
+          "svolto": [
+            "17,94 ÷ 42,2 = 0,425: 42,5%. Il resto è assorbito da oceano e vegetazione."
+          ]
+        },
+        {
+          "q": "Di quanti mm sale il mare in 30 anni se il ritmo resta 4,1 mm/anno?",
+          "sol": {
+            "v": 123,
+            "tol": 1
+          },
+          "hint": [
+            "4,1 · 30."
+          ],
+          "svolto": [
+            "4,1 · 30 = 123 mm (circa 12 cm)."
+          ]
+        },
+        {
+          "q": "Di quante volte aumenta [H⁺] se il pH scende di 0,3?",
+          "sol": {
+            "v": 2,
+            "tol": 0.02
+          },
+          "hint": [
+            "10^0,3."
+          ],
+          "svolto": [
+            "10^0,3 = 2,00: concentrazione raddoppiata."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5sc-04ap",
+      "type": "aperta",
+      "lez": "Z5sc04",
+      "liv": "medio",
+      "titolo": "Come sappiamo che la CO₂ in più è di origine umana",
+      "q": "Spiega con almeno due prove indipendenti perché l'aumento di CO₂ atmosferica è dovuto soprattutto alle attività umane.",
+      "parole": [
+        50,
+        120
+      ],
+      "traccia": [
+        "Che cosa dicono gli isotopi del carbonio?",
+        "Che cosa dice il confronto fra le emissioni e l'aumento misurato?"
+      ],
+      "modello": "Una prima prova sono gli isotopi: la CO₂ in più ha meno carbonio-13 e il carbonio-14 diminuisce, perché i combustibili fossili sono molto antichi e non contengono più carbonio-14. Una seconda prova è il bilancio: le emissioni umane sono circa 42 miliardi di tonnellate di CO₂ all'anno e l'atmosfera ne trattiene circa il 40-45%, il resto è assorbito da oceano e vegetazione. Inoltre l'ossigeno atmosferico diminuisce leggermente, come accade con la combustione. Le eruzioni vulcaniche emettono solo circa un centesimo di questo valore.",
+      "concetti": [
+        {
+          "k": "iso",
+          "nome": "Isotopi del carbonio",
+          "sin": [
+            "isotop",
+            "carbonio-13",
+            "carbonio-14",
+            "13c",
+            "14c"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "fos",
+          "nome": "Combustibili fossili antichi",
+          "sin": [
+            "fossili",
+            "antichi",
+            "combustibili"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "bil",
+          "nome": "Bilancio emissioni e aumento",
+          "sin": [
+            "bilancio",
+            "emissioni",
+            "trattiene",
+            "miliardi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "oce",
+          "nome": "Oceano e vegetazione assorbono",
+          "sin": [
+            "oceano",
+            "vegetazione"
+          ],
+          "peso": 2,
+          "les": true
+        },
+        {
+          "k": "vul",
+          "nome": "Vulcani molto minori",
+          "sin": [
+            "vulcan",
+            "centesimo"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

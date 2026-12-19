@@ -1,0 +1,141 @@
+{
+  "id": "ast9",
+  "titolo": "Egitto: piramidi, templi e pittura",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "L'arte egizia dura circa 3000 anni con regole quasi immutate. Tutto serve a un'idea: garantire all'eternità il faraone e il suo regno.",
+    "goals": [
+      "Descrivere la piramide e la sua evoluzione",
+      "Riconoscere i templi: Abu Simbel e la colonna egizia",
+      "Leggere la pittura e la regola della frontalità",
+      "Collegare arte, religione e potere del faraone"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Le piramidi</b> sono tombe monumentali del faraone, che per gli Egizi è un dio in terra e vive per sempre se il corpo e il nome sono conservati. L'evoluzione: la <b>mastaba</b> (tomba a tronco di piramide), la <b>piramide a gradoni</b> di Djoser a Saqqara (circa 2650 a.C., architetto Imhotep), la piramide liscia. La <b>Grande Piramide di Cheope</b> a Giza (circa 2560 a.C.) era alta circa 146 m ed è rimasta l'edificio più alto del mondo per quasi 4000 anni. Dentro: camere, corridoi e la camera del re. Con Chefren e Micerino a Giza forma il complesso, vicino alla Sfinge. Le pietre erano blocchi di calcare, trasportati con slitte, rampe e battelli sul Nilo. Non sappiamo con certezza come furono sollevate: ci sono ipotesi, non prove definitive.",
+      "spiegazioni_alternative": [
+        "Mastaba → piramide a gradoni → piramide liscia.",
+        "Piramide = tomba, non tempio. Cheope: circa 146 m."
+      ],
+      "esempio_svolto": [
+        "Numeri",
+        "Base quadrata di circa 230 m di lato, altezza circa 146 m. Il rapporto fa angoli di circa 51 gradi sulle facce."
+      ],
+      "prova": {
+        "domanda": "La piramide era soprattutto…",
+        "opzioni": [
+          "la tomba del faraone",
+          "un tempio per il popolo",
+          "un faro",
+          "una fortezza"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Tomba per l'eternità."
+      },
+      "perche": "Costruire una piramide richiedeva organizzazione dello Stato, scrittura, matematica e migliaia di lavoratori: l'opera misura la potenza del faraone.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>I templi.</b> Il tempio egizio è la casa del dio, aperta solo ai sacerdoti: un lungo percorso dall'ingresso, con <b>piloni</b> (due torri trapezoidali), cortile, <b>sala ipostila</b> (con molte colonne) e il santuario buio in fondo, più basso e più buio man mano che si avanza. Le <b>colonne egizie</b> imitano le piante del Nilo: <b>papiro</b>, <b>loto</b>, <b>palma</b>. Il sistema è trilitico (come in Grecia). <b>Abu Simbel</b> (Nubia, tempio di Ramses II, XIII sec. a.C.) è scavato nella roccia, con quattro statue colossali del re alte circa 20 m; negli anni Sessanta fu <b>spostato</b> blocco per blocco per salvarlo dall'invaso della diga di Assuan.",
+      "spiegazioni_alternative": [
+        "Tempio = percorso verso il buio del santuario.",
+        "Colonne: papiro, loto, palma."
+      ],
+      "esempio_svolto": [
+        "Salvataggio",
+        "Abu Simbel fu tagliato in oltre mille blocchi e rimontato più in alto: uno dei primi grandi salvataggi internazionali di un monumento."
+      ],
+      "prova": {
+        "domanda": "Le colonne egizie si ispirano…",
+        "opzioni": [
+          "alle piante del Nilo",
+          "alle armi",
+          "agli animali",
+          "alle montagne"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Papiro, loto, palma."
+      },
+      "perche": "Le colonne a forma di piante ricordano il Nilo: la natura è parte della religione. Le statue giganti dicono che il faraone è un dio.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Pittura e scultura.</b> L'arte egizia segue un <b>canone</b>: figure umane con la testa e le gambe di profilo, l'occhio e il torace di fronte, i piedi di lato; l'importanza si indica con la dimensione. Regola della <b>frontalità</b>: le statue sono rigide, simmetriche, guardano avanti, con un piede avanti ma senza movimento. Le pitture hanno colori piatti (ocra, blu, verde, nero) e sono in <b>registri</b> con i geroglifici. Servivano a garantire nell'aldilà il cibo, i servi e la vita del defunto. La <b>maschera di Tutankhamon</b> (circa 1330 a.C., oro con paste vitree e lapislazzuli, scoperta da Howard Carter nel 1922) mostra la perfezione tecnica dei maestri orafi.",
+      "spiegazioni_alternative": [
+        "Canone: testa di profilo, occhio e busto di fronte.",
+        "Frontalità = rigida, simmetrica, senza movimento."
+      ],
+      "esempio_svolto": [
+        "Confronto",
+        "Statua egizia: blocco compatto, gambe unite al pilastro. Kouros greco: spazio libero, corpo che si sta per muovere."
+      ],
+      "prova": {
+        "domanda": "Nella pittura egizia l'occhio è raffigurato…",
+        "opzioni": [
+          "di fronte, su una testa di profilo",
+          "sempre di profilo",
+          "in prospettiva",
+          "chiuso"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Canone egizio."
+      },
+      "perche": "La stabilità dello stile è voluta: cambiare l'immagine voleva dire cambiare l'ordine del mondo. Paragonala con il kouros greco, che invece cambia in pochi decenni.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "La piramide a gradoni di Djoser fu progettata da…",
+      "opzioni": [
+        "Imhotep",
+        "Fidia",
+        "Cheope",
+        "Carter"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Imhotep",
+      "spiegazione": "Saqqara, circa 2650 a.C."
+    },
+    {
+      "domanda": "Altezza originaria della piramide di Cheope (m), circa:",
+      "risposta_numerica": 146,
+      "tolleranza": 3,
+      "suggerimento": "Un po' meno di centocinquanta.",
+      "spiegazione": "Circa 146 m."
+    },
+    {
+      "domanda": "La sala ipostila è…",
+      "opzioni": [
+        "una sala con molte colonne",
+        "una tomba nascosta nella roccia",
+        "un cortile aperto con un altare",
+        "un obelisco davanti al tempio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "una sala con molte colonne",
+      "spiegazione": "Sala a colonne del tempio."
+    },
+    {
+      "domanda": "Perché Abu Simbel fu spostato?",
+      "opzioni": [
+        "Per salvarlo dall'invaso della diga di Assuan",
+        "Per un terremoto che lo aveva danneggiato",
+        "Per esporlo in un grande museo europeo",
+        "Per proteggerlo da una guerra vicina"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Per salvarlo dall'invaso della diga di Assuan",
+      "spiegazione": "Anni Sessanta."
+    },
+    {
+      "domanda": "La Tomba di Tutankhamon fu scoperta nel…",
+      "risposta_numerica": 1922,
+      "tolleranza": 0,
+      "suggerimento": "Primo dopoguerra.",
+      "spiegazione": "1922, Howard Carter."
+    }
+  ]
+}

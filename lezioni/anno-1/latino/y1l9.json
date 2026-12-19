@@ -1,0 +1,174 @@
+{
+  "id": "y1l9",
+  "titolo": "Il pronome relativo: qui, quae, quod",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Il libro che leggo»: in italiano «che» non cambia. In latino il relativo ha tre generi, due numeri e sei casi, e porta due informazioni diverse nello stesso momento.",
+    "goals": [
+      "Declinare qui, quae, quod",
+      "Applicare la regola: genere e numero dall'antecedente, caso dalla funzione",
+      "Analizzare e tradurre una frase relativa",
+      "Usare quocum, quibuscum"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>pronome relativo</b> è <b>qui, quae, quod</b>. Singolare: <b>qui, quae, quod; cuius; cui; quem, quam, quod; quo, qua, quo</b>. Plurale: <b>qui, quae, quae; quorum, quarum, quorum; quibus; quos, quas, quae; quibus</b>. Il relativo introduce una <b>proposizione relativa</b> e ha due legami. Con l'<b>antecedente</b> (il nome a cui si riferisce) concorda in <b>genere e numero</b>. Con il <b>verbo della relativa</b> ha una funzione sintattica, che ne determina il <b>caso</b>. Esempio: <b>Liber, quem lego, longus est.</b> <i>quem</i> è maschile singolare (come <i>liber</i>) e accusativo perché è l'oggetto di <i>lego</i>. Se cambi il verbo, cambia il caso: <b>Liber, qui in mensa est, longus est</b> (<i>qui</i> è nominativo, soggetto di <i>est</i>). Con <b>cum</b> si forma <b>quocum, quacum, quibuscum</b>.",
+      "approfondimento": "Il relativo si traduce con «che», «il quale», «cui» (con preposizione). La scelta dipende dal caso: nominativo e accusativo = «che»; genitivo = «di cui, il cui»; dativo = «a cui»; ablativo = «con/da/in cui». Tradurre sempre «che» è l'errore più comune: ti fa perdere la funzione. Per esempio <i>puella, cui librum dedi</i> = «la ragazza a cui diedi il libro», e non «che».",
+      "spiegazioni_alternative": [
+        "Genere e numero: dall'antecedente. Caso: dalla funzione nella relativa.",
+        "quocum, quacum, quibuscum = con cui."
+      ],
+      "esempio_svolto": [
+        "Scegliere la forma in «Puer, ___ magister laudavit, laetus est»",
+        "Antecedente: puer, maschile singolare. Nella relativa il maestro loda il ragazzo: quindi <i>puer</i> è oggetto del verbo.",
+        "Caso richiesto: accusativo; genere e numero: maschile singolare.",
+        "Forma: <b>quem</b>. Traduzione: «Il ragazzo, che il maestro ha lodato, è lieto.»"
+      ],
+      "prova": {
+        "domanda": "Quale forma completa «Urbs, ___ video, magna est»?",
+        "opzioni": [
+          "quam, accusativo singolare femminile",
+          "quae, nominativo singolare femminile",
+          "quem, accusativo singolare maschile",
+          "cuius, genitivo singolare"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'antecedente urbs è femminile singolare e funge da oggetto di video: quam."
+      },
+      "perche": "Perché due informazioni diverse? Perché il relativo fa due lavori: è un <b>pronome</b> (sostituisce un nome nella relativa, e quindi ha un caso) e un <b>connettivo</b> (lega la relativa al nome della principale, e quindi concorda con lui). L'italiano esprime il caso con le preposizioni («a cui», «di cui», «che»).",
+      "interattivo": true
+    },
+    {
+      "testo": "Per <b>analizzare</b> una frase relativa: 1) trova l'<b>antecedente</b>; 2) leggi il <b>verbo della relativa</b> e chiediti che funzione svolge il relativo; 3) scegli il <b>caso</b>; 4) traduci la principale, poi la relativa. Esempio: <b>Servus, quem dominus laudavit, laetus est.</b> Principale: <i>servus laetus est</i> (con sum: «il servo è lieto», dove <i>laetus</i> è la parte nominale del predicato). Relativa: <i>quem dominus laudavit</i>: <i>quem</i> è accusativo maschile singolare (oggetto, perché <i>dominus</i> è il soggetto), <i>laudavit</i> è perfetto. Traduzione: «Il servo che il padrone ha lodato è lieto.» Se il relativo fosse <b>nominativo</b>: <b>Servus, qui dominum laudavit, laetus est.</b> Qui è il soggetto della relativa e <i>dominum</i> l'oggetto: «Il servo che ha lodato il padrone è lieto.» Stesse parole, ruoli opposti: decide il caso.",
+      "approfondimento": "Una relativa può precedere l'antecedente: <i>Quem dominus laudavit, servus laetus est</i>. L'antecedente a volte manca, e il relativo vale «colui che»: <i>Qui venit, laudatur</i> («Chi viene è lodato»; qui è soggetto di venit, laudatur è un presente passivo che vedrai nella lezione sulla voce passiva). L'italiano «chi» traduce questo uso.",
+      "spiegazioni_alternative": [
+        "1) antecedente, 2) funzione, 3) caso, 4) traduzione.",
+        "qui nominativo: soggetto. quem/quam/quod: oggetto."
+      ],
+      "esempio_svolto": [
+        "Analizzare Puella, cui librum dedi, laeta est",
+        "Antecedente: puella, femminile singolare. In dedi (perfetto, «diedi») manca il destinatario: è <i>cui</i>.",
+        "cui è dativo: complemento di termine della relativa.",
+        "Traduzione: «La ragazza a cui ho dato un libro è lieta.»"
+      ],
+      "prova": {
+        "domanda": "In «Servus, qui dominum laudavit, laetus est» che funzione ha «qui»?",
+        "opzioni": [
+          "Oggetto della relativa, accusativo",
+          "Soggetto della relativa, nominativo",
+          "Soggetto della principale, nominativo",
+          "Complemento di mezzo, ablativo"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "qui è nominativo: soggetto di laudavit nella relativa. L'oggetto è dominum."
+      },
+      "perche": "Questo metodo evita l'errore classico dello studente: guardare solo la forma del relativo e dedurre la funzione. La forma <i>quem</i> ti dà il caso (accusativo); il verbo ti dice che cosa fa il relativo; l'antecedente ti dà genere e numero.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il relativo si incontra spesso con una <b>preposizione</b>: <b>in qua, ad quem, cum quibus, de quo</b>. La preposizione regge il caso del relativo come reggerebbe quello del nome: <i>urbs, in qua habito</i> («la città in cui abito»), <i>vir, ad quem veni</i> («l'uomo da cui sono andato»). Altre forme comuni: <b>cuius</b> (genitivo) = «il cui, di cui»: <i>vir, cuius filius</i> («l'uomo il cui figlio»). <b>Quod</b> neutro può anche riferirsi a un'intera frase («il che»): <i>Venit, quod me delectavit</i> («Venne, e ciò mi fece piacere»). Una confusione tipica è <b>qui</b> relativo contro <b>qui</b> interrogativo-indefinito e <b>quod</b> congiunzione («perché»). Controlla sempre se c'è un antecedente e se il verbo è al <b>modo indicativo</b> (relativa semplice). L'interrogativo <b>quis, quid</b> («chi? che cosa?») ha altre forme. Per il momento ti basta distinguere: se la parola è dopo una virgola e dopo un nome, è un relativo.",
+      "approfondimento": "Un'osservazione sulla traduzione. L'italiano ha «che», «cui» e «il quale». «Il quale» serve a evitare ambiguità: <i>La sorella dell'amica, la quale...</i>. Il latino risolve con la concordanza: se <i>quae</i> concorda con <i>soror</i> (femminile singolare) non può riferirsi ad <i>amici</i> (genitivo di amicus, maschile).",
+      "spiegazioni_alternative": [
+        "preposizione + relativo: in qua, ad quem, cum quibus. Il caso lo dà la preposizione.",
+        "cuius = il cui, di cui. cui = a cui."
+      ],
+      "esempio_svolto": [
+        "Tradurre Vir, cuius filius miles est, laetus est",
+        "Antecedente: vir (m. sing.). cuius: genitivo singolare, specificazione di filius: «il cui figlio».",
+        "filius miles est: «il figlio è soldato».",
+        "Traduzione: «L'uomo il cui figlio è soldato è lieto.»"
+      ],
+      "prova": {
+        "domanda": "Come si traduce «urbs, in qua habito»?",
+        "opzioni": [
+          "la città a cui abito",
+          "la città che abito",
+          "la città in cui abito",
+          "la città da cui abito"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "in + ablativo = stato in luogo: «in cui». «Che» sarebbe l'accusativo senza preposizione (quam habito)."
+      },
+      "perche": "Il caso del relativo non dipende da ciò che c'è prima, ma da ciò che c'è dopo: il verbo o la preposizione della relativa. Se leggi <i>in qua</i>, la preposizione <i>in</i> + ablativo ti dice subito che il relativo è ablativo.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Da che cosa dipende il genere del relativo?",
+      "opzioni": [
+        "Dalla declinazione del nome",
+        "Dal verbo della relativa, insieme al caso",
+        "Dal soggetto della principale, sempre",
+        "Dall'antecedente, insieme al numero"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Dall'antecedente, insieme al numero",
+      "spiegazione": "Genere e numero vengono dall'antecedente; il caso viene dalla funzione nella relativa."
+    },
+    {
+      "domanda": "Completa: «Pueri, ___ magister laudavit, laeti sunt.»",
+      "opzioni": [
+        "quos, accusativo plurale",
+        "qui, nominativo plurale",
+        "quibus, dativo o ablativo plurale",
+        "quorum, genitivo plurale"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "quos, accusativo plurale",
+      "spiegazione": "L'antecedente pueri è maschile plurale. I ragazzi sono oggetto di laudavit (soggetto: magister), quindi accusativo plurale: quos."
+    },
+    {
+      "domanda": "Traduci «Vir, qui epistulam scripsit, amicus meus est».",
+      "opzioni": [
+        "L'uomo a cui ho scritto la lettera è mio amico",
+        "L'uomo che ha scritto la lettera è mio amico",
+        "L'uomo, che scrive la lettera, è mio amico",
+        "La lettera che l'uomo scrisse è mia amica"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "L'uomo che ha scritto la lettera è mio amico",
+      "spiegazione": "qui è nominativo (soggetto di scripsit), epistulam è oggetto. Perfetto: «ha scritto»."
+    },
+    {
+      "domanda": "Come si traduce «liber, cuius titulus longus est» (titulus, -i m., titolo)?",
+      "opzioni": [
+        "il libro a cui il titolo è lungo",
+        "il libro che è lungo come il titolo",
+        "il libro il cui titolo è lungo",
+        "il libro con un titolo lungo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "il libro il cui titolo è lungo",
+      "spiegazione": "cuius è genitivo: «il cui titolo». «A cui» sarebbe dativo (cui), le altre due ignorano la funzione di specificazione."
+    },
+    {
+      "domanda": "Delle forme qui, quae, quod, quem, quam, cui, quo, quibus, quante possono essere un nominativo del relativo?",
+      "risposta_numerica": 3,
+      "tolleranza": 0,
+      "suggerimento": "Nominativo singolare: qui, quae, quod. Il plurale riutilizza qui e quae.",
+      "spiegazione": "qui, quae, quod: 3. Le altre sono accusativi (quem, quam), dativo (cui), ablativi (quo) o dativo/ablativo plurale (quibus)."
+    },
+    {
+      "domanda": "Quante forme diverse ha in tutto il relativo qui, quae, quod (singolare e plurale, tutti i generi e casi)? (qui, quae, quod, cuius, cui, quem, quam, quo, qua, quorum, quarum, quibus, quos, quas)",
+      "risposta_numerica": 14,
+      "tolleranza": 0,
+      "suggerimento": "La lista tra parentesi ha già tolto le ripetizioni: contale.",
+      "spiegazione": "Le forme distinte sono 14: qui, quae, quod, cuius, cui, quem, quam, quo, qua, quorum, quarum, quibus, quos, quas."
+    },
+    {
+      "domanda": "Come si dice «l'uomo con cui cammino» (ambulo, 1ª singolare)?",
+      "opzioni": [
+        "vir cum quem ambulo, con l'accusativo dopo cum",
+        "vir cum quae ambulo, con il femminile",
+        "vir quibuscum ambulo, con il plurale",
+        "vir quocum ambulo, con quo + cum"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "vir quocum ambulo, con quo + cum",
+      "spiegazione": "Con cum il relativo è all'ablativo e forma una parola sola: quocum. Cum quem sarebbe accusativo, quibuscum plurale, quae femminile o plurale."
+    }
+  ]
+}

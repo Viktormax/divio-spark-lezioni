@@ -1,0 +1,246 @@
+{
+  "id": "Z2la07",
+  "titolo": "Il riflessivo e i possessivi: suus o eius?",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Marco ama il suo cane». Suo di chi? Di Marco o di qualcun altro? In italiano non si capisce. In latino sì: esistono due parole diverse, e la scelta cambia il senso della frase.",
+    "goals": [
+      "Usare se, sibi, sui nel significato riflessivo",
+      "Distinguere suus da eius, eorum, earum",
+      "Concordare i possessivi con la cosa posseduta",
+      "Tradurre i possessivi con il giusto riferimento"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il pronome <b>riflessivo</b> di terza persona è <b>sui, sibi, se, se</b> (genitivo, dativo, accusativo, ablativo). Non ha nominativo, e vale per singolare e plurale, maschile e femminile. Si riferisce al <b>soggetto</b> della frase: «Marcus <b>se</b> lavat» = «Marco si lava». «Puellae <b>sibi</b> donum dederunt» = «Le ragazze diedero un dono a sé stesse». «Caesar <b>de se</b> scripsit» = «Cesare scrisse di sé». Con la preposizione cum si ha <b>secum</b> (con sé), come <i>mecum</i> (con me) e <i>tecum</i> (con te): cum si attacca dopo.",
+      "spiegazioni_alternative": [
+        "se, sibi, sui = sé; il soggetto della frase è la persona di cui si parla.",
+        "secum = con sé; mecum = con me."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Caesar de se scripsit»",
+        "<b>De se</b>: «di sé» (ablativo, de + se).",
+        "Soggetto: Caesar.",
+        "«Cesare scrisse di sé»."
+      ],
+      "prova": {
+        "domanda": "«Pueri secum librum portant» significa:",
+        "opzioni": [
+          "I ragazzi dividono il libro",
+          "I ragazzi portano un libro con me",
+          "I ragazzi portano un libro con sé",
+          "I ragazzi portano un libro con loro (altri)"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "secum = cum + se: «con sé», cioè con i ragazzi stessi."
+      },
+      "perche": "Se non c'è il soggetto in italiano («si lava»), nel latino lo trovi in se. Se è sempre lo stesso soggetto della frase.",
+      "interattivo": true
+    },
+    {
+      "testo": "I <b>possessivi</b> sono <b>meus</b> (mio), <b>tuus</b> (tuo), <b>noster</b> (nostro), <b>vester</b> (vostro) e <b>suus</b> (suo, proprio, loro). Si declinano come aggettivi della prima classe e concordano con la <b>cosa posseduta</b>, non con il possessore. «Puer <b>suam</b> matrem amat»: suam è femminile accusativo perché matrem è femminile accusativo. «Puellae <b>suos</b> amicos vocant»: suos è maschile accusativo plurale. Il possessivo di prima e seconda persona è «normale». <b>Suus</b> è speciale perché si riferisce sempre al soggetto della frase.",
+      "spiegazioni_alternative": [
+        "Possessivo = concordanza con il nome posseduto.",
+        "Suus = proprio del soggetto della frase."
+      ],
+      "esempio_svolto": [
+        "Scegliere la forma di suus per «le sue sorelle»",
+        "Soggetto: Marcus. Oggetto: sorores (f. pl. accusativo).",
+        "Possessivo: suas.",
+        "«Marcus suas sorores amat»."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta per «Le ragazze amano i propri genitori»?",
+        "opzioni": [
+          "Puellae suas parentes amant",
+          "Puellae eius parentes amant",
+          "Puellae eorum parentes amant",
+          "Puellae suos parentes amant"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "parentes è maschile plurale (genitori) accusativo: suos. suas non concorda. Eius/eorum non indicano «proprio»."
+      },
+      "perche": "L'errore tipico è far concordare il possessivo con chi possiede. Concorda sempre con ciò che è posseduto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Ecco il punto delicato. <b>Suus</b> = «proprio», riferito al <b>soggetto</b>. <b>Eius, eorum, earum</b> = «di lui, di lei, di loro», riferito a <b>un'altra persona</b>. «Marcus <b>suum</b> librum legit» = «Marco legge il <b>proprio</b> libro». «Marcus <b>eius</b> librum legit» = «Marco legge il libro <b>di lui</b>» (di un altro, già nominato). «Pueri <b>suos</b> amicos vocant» = «I ragazzi chiamano i <b>propri</b> amici». «Pueri <b>eorum</b> amicos vocant» = «I ragazzi chiamano gli amici <b>di loro</b> (di altri)». Regola pratica: chiediti chi possiede. Se è il soggetto: suus. Se è un altro: eius, eorum, earum.",
+      "spiegazioni_alternative": [
+        "Possessore = soggetto → suus. Possessore diverso → eius, eorum, earum.",
+        "Eius, eorum, earum non cambiano genere/numero col posseduto."
+      ],
+      "esempio_svolto": [
+        "Decidere tra suus e eius in «Marco vede il fratello e saluta suo padre» (padre di Marco)",
+        "Il padre è di Marco, soggetto.",
+        "Soggetto = possessore → <b>suum</b>: «patrem suum salutat».",
+        "Se fosse il padre del fratello, si direbbe «eius patrem»."
+      ],
+      "prova": {
+        "domanda": "«Dux milites eius laudavit» significa:",
+        "opzioni": [
+          "Il comandante lodò i suoi stessi soldati",
+          "Il comandante lodò i soldati di lui (di un altro)",
+          "Il comandante lodò i propri soldati",
+          "Il comandante lodò sé e i soldati"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "eius non è riflessivo: la persona di cui sono i soldati è un'altra, già nominata."
+      },
+      "perche": "Eius e eorum sono genitivi di is: non concordano mai (restano uguali) perché sono genitivi di una persona, non aggettivi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Spesso il latino <b>omette</b> il possessivo quando il senso è chiaro. «Marcus patrem amat» può voler dire «Marco ama <b>suo</b> padre» (se è il padre di Marco). «Manum extendit» = «tese la mano» (la propria). Quindi: se il possessore è chiaro, si può non scrivere nulla. Se il possessore è ambiguo, si usano suus, eius, eorum, earum. In traduzione dall'italiano al latino (e viceversa) ti serve una scelta chiara: quando il possessore è il soggetto, suus; quando è altro, eius o eorum; quando è ovvio e basta, nulla.",
+      "spiegazioni_alternative": [
+        "Possessivo omesso quando il possessore è evidente.",
+        "Suus: mai riferito a un altro soggetto che non sia quello della frase."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Puer patrem salutat»",
+        "Il possessivo manca.",
+        "Il padre è quasi certamente del ragazzo.",
+        "«Il ragazzo saluta il padre» (suo)."
+      ],
+      "prova": {
+        "domanda": "«Puella manum extendit» significa:",
+        "opzioni": [
+          "La ragazza tese la mano (la propria)",
+          "La ragazza tese la mano di un'altra",
+          "La ragazza tende la mano di lui",
+          "La ragazza ha la mano di tutti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Con le parti del corpo si omette spesso il possessivo: è la mano della ragazza."
+      },
+      "perche": "In italiano il possessivo è obbligatorio quasi sempre («il mio libro»). In latino no: questo è un tratto di sintesi della lingua."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale parola significa «con sé»?",
+      "opzioni": [
+        "secum",
+        "cum eis",
+        "sibi cum",
+        "mecum"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "secum",
+      "spiegazione": "secum = cum + se: «con sé»."
+    },
+    {
+      "domanda": "«Pater filium suum laudat» significa:",
+      "opzioni": [
+        "Il padre loda il figlio di un altro",
+        "Il figlio loda il padre",
+        "Il padre loda il proprio figlio",
+        "Il padre loda il figlio di lui"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Il padre loda il proprio figlio",
+      "spiegazione": "suum si riferisce al soggetto (pater): «il proprio figlio»."
+    },
+    {
+      "domanda": "«Puer librum eius legit». Di chi è il libro?",
+      "opzioni": [
+        "Di nessuna persona precisa",
+        "Del lettore del testo",
+        "Di un'altra persona già nominata",
+        "Del ragazzo stesso, il soggetto"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Di un'altra persona già nominata",
+      "spiegazione": "eius non è riflessivo: indica un'altra persona."
+    },
+    {
+      "domanda": "Con quale parola concorda il possessivo in «Marcus matrem suam amat»?",
+      "opzioni": [
+        "Con nessuna",
+        "Con amat",
+        "Con matrem (accusativo femminile)",
+        "Con Marcus (nominativo maschile)"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Con matrem (accusativo femminile)",
+      "spiegazione": "Il possessivo concorda con il nome posseduto."
+    },
+    {
+      "domanda": "Qual è la forma corretta per «Caesar lodò i propri soldati»?",
+      "opzioni": [
+        "Caesar milites suas laudavit",
+        "Caesar milites suos laudavit",
+        "Caesar milites eius laudavit",
+        "Caesar suos laudavit milites ei"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Caesar milites suos laudavit",
+      "spiegazione": "suos concorda con milites (maschile plurale accusativo) e si riferisce al soggetto."
+    },
+    {
+      "domanda": "Nella frase «Pueri suos amicos et eorum parentes vocant» quanti possessivi riflessivi (suus) compaiono?",
+      "risposta_numerica": 1,
+      "tolleranza": 0,
+      "suggerimento": "Conta solo le forme di suus, non quelle di eorum.",
+      "spiegazione": "Solo «suos» (1). Eorum è genitivo di is."
+    },
+    {
+      "domanda": "«Servi sibi cibum parant» significa:",
+      "opzioni": [
+        "Il cibo prepara i servi",
+        "I servi preparano il cibo per loro (altri)",
+        "I servi preparano il cibo per sé",
+        "I servi preparano il cibo per lui"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "I servi preparano il cibo per sé",
+      "spiegazione": "sibi = dativo del riflessivo: «a sé, per sé»."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-07-a",
+      "type": "completa",
+      "lez": "Z2la07",
+      "liv": "base",
+      "titolo": "Suus o eius",
+      "q": "Scegli la forma giusta.",
+      "righe": [
+        "<b>Marcus {{s:*suum|eius|eorum}} librum legit.</b> (il proprio libro)",
+        "<b>Marcus {{s:suum|*eius|suos}} librum legit.</b> (il libro di un altro)",
+        "<b>Pueri {{s:*suos|eorum|eius}} amicos vocant.</b> (i propri amici)",
+        "<b>Puellae {{s:suos|*earum|suas}} matrem laudant.</b> (la madre di altre ragazze)"
+      ]
+    },
+    {
+      "id": "esz2la-07-b",
+      "type": "completa",
+      "lez": "Z2la07",
+      "liv": "medio",
+      "titolo": "Il riflessivo",
+      "q": "Completa con la forma del riflessivo e traduci.",
+      "righe": [
+        "Con sé: {{t:secum}}",
+        "«Caesar de se scripsit». Traduci: {{r:Cesare scrisse di sé|Cesare ha scritto di sé|Cesare scrisse su di sé}}",
+        "«Servi sibi cibum parant». Traduci: {{r:I servi preparano il cibo per sé|I servi preparano il cibo per se stessi|Gli schiavi preparano il cibo per sé}}",
+        "«Puer patrem suum amat»: il possessivo concorda con {{s:puer|*patrem|amat}}."
+      ]
+    },
+    {
+      "id": "esz2la-07-c",
+      "type": "completa",
+      "lez": "Z2la07",
+      "liv": "verifica",
+      "titolo": "Possessivi in frase",
+      "q": "Traduci scegliendo il possessivo giusto.",
+      "righe": [
+        "<b>Pater filium suum laudat.</b>",
+        "Il figlio di chi? {{s:*del padre stesso|di un’altra persona}}",
+        "<b>Dux milites eius laudavit.</b>",
+        "I soldati di chi? {{s:del comandante stesso|*di un’altra persona}}",
+        "<b>Pueri suos libros et eorum epistulas portant.</b> Quante parole indicano un possesso proprio? {{n:1}}"
+      ]
+    }
+  ]
+}

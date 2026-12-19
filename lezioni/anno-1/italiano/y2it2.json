@@ -1,0 +1,181 @@
+{
+  "id": "y2it2",
+  "titolo": "Il verbo: forma attiva, passiva e riflessiva",
+  "anno": 1,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "«Luca ha rotto il vaso», «Il vaso è stato rotto», «Il vaso si è rotto»: tre frasi, lo stesso vaso rotto, ma in ognuna cambia chi viene messo in primo piano e chi resta nell'ombra.",
+    "goals": [
+      "Distinguere verbi transitivi e intransitivi e scegliere l'ausiliare",
+      "Trasformare una frase dall'attiva alla passiva e viceversa",
+      "Riconoscere il «si» riflessivo, passivante e impersonale",
+      "Usare infinito, participio e gerundio"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un verbo è <b>transitivo</b> se l'azione passa a un complemento oggetto: <i>Luca mangia una mela</i>. È <b>intransitivo</b> se l'azione resta al soggetto: <i>Luca dorme</i>, <i>Luca arriva</i>. I transitivi vogliono <b>avere</b> (<i>ho letto</i>); gli intransitivi spesso vogliono <b>essere</b> (<i>sono arrivato</i>), ma non sempre: <i>ho dormito</i>, <i>ho camminato</i>. Molti verbi hanno entrambi gli usi: <i>Ho finito il libro</i> (transitivo), <i>Il film è finito</i> (intransitivo).",
+      "approfondimento": "Casi limite. Alcuni intransitivi vogliono <i>avere</i> (dormire, camminare, ridere, viaggiare) perché indicano un'attività del soggetto; altri vogliono <i>essere</i> (andare, venire, nascere, morire, partire) perché indicano un movimento o un cambiamento di stato. I verbi del tempo atmosferico ammettono entrambi: <i>è piovuto</i> / <i>ha piovuto</i>. Errore tipico: «ho andato» invece di <i>sono andato</i>.",
+      "spiegazioni_alternative": [
+        "Test rapido: prova ad aggiungere «qualcosa» dopo il verbo. «Luca mangia qualcosa» funziona, «Luca dorme qualcosa» no.",
+        "Con l'intransitivo di movimento (andare, arrivare, partire) di solito vuoi essere."
+      ],
+      "esempio_svolto": [
+        "Trova il tipo del verbo",
+        "«Il treno è partito»: domanda «chi? che cosa?» al verbo: nessun oggetto. Intransitivo con <i>essere</i>.",
+        "«Il capotreno ha fischiato il segnale»: fischiato che cosa? Il segnale. Transitivo con <i>avere</i>.",
+        "«Ho corso per un'ora»: nessun oggetto, ma l'ausiliare è <i>avere</i> perché correre indica un'attività."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene un verbo intransitivo?",
+        "opzioni": [
+          "I ragazzi sono arrivati tardi.",
+          "I ragazzi hanno comprato un gelato.",
+          "I ragazzi leggono il giornale.",
+          "I ragazzi preparano la cena."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "«Arrivare» non ha complemento oggetto. Negli altri casi «un gelato», «il giornale», «la cena» sono oggetti."
+      },
+      "perche": "Sapere se un verbo è transitivo serve a scegliere l'ausiliare e a capire se la frase si può volgere al passivo: solo il complemento oggetto può diventare il nuovo soggetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Nella forma <b>attiva</b> il soggetto compie l'azione: <i>Il cane morde il postino</i>. Nella <b>passiva</b> la subisce: <i>Il postino è morso dal cane</i>. L'oggetto diventa soggetto e il vecchio soggetto diventa <b>complemento d'agente</b>. Il passivo si forma con <b>essere</b> (o <b>venire</b>) + <b>participio passato</b>, concordato con il soggetto. Nella forma <b>riflessiva</b> l'azione torna al soggetto: <i>Marta si pettina</i>. Attenzione al <b>si</b>: <i>Si vendono libri</i> (passivante), <i>Si dorme bene</i> (impersonale).",
+      "approfondimento": "Casi limite. 1) Solo i verbi transitivi si possono volgere al passivo: «Ho dormito» non ha passivo. 2) Con il «si» passivante il verbo si accorda con il soggetto grammaticale: <i>Si vende una casa</i>, <i>Si vendono due case</i>. 3) Con il «si» impersonale nei tempi composti si usa <i>essere</i>, e l'aggettivo va al plurale: <i>Si è mangiato bene</i>, <i>Si è contenti</i>. Errore tipico: «Si vende case» per <i>Si vendono case</i>.",
+      "spiegazioni_alternative": [
+        "Per passare dall'attiva alla passiva: 1) l'oggetto diventa soggetto; 2) il verbo diventa essere + participio; 3) il soggetto diventa «da + agente».",
+        "Se puoi aggiungere «da sé / da solo» è riflessivo; se il soggetto è una cosa e c'è «si», di solito è un passivante."
+      ],
+      "esempio_svolto": [
+        "Trasforma in passivo",
+        "Frase attiva: «La giuria ha premiato Chiara.»",
+        "1) Trova l'oggetto: Chiara. Diventa il soggetto.",
+        "2) Il verbo: <i>ha premiato</i> (passato prossimo) → <i>è stata premiata</i> (essere al passato prossimo + participio femminile).",
+        "3) Il vecchio soggetto diventa complemento d'agente: <i>dalla giuria</i>.",
+        "Risultato: «Chiara è stata premiata dalla giuria.»"
+      ],
+      "prova": {
+        "domanda": "Trasforma in passivo: «Il cuoco prepara il pranzo.»",
+        "opzioni": [
+          "Il pranzo prepara il cuoco.",
+          "Il cuoco è preparato dal pranzo.",
+          "Il cuoco si prepara il pranzo.",
+          "Il pranzo è preparato dal cuoco."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il pranzo (oggetto) diventa soggetto; il cuoco diventa complemento d'agente."
+      },
+      "perche": "Il passivo serve quando l'agente non interessa o non si conosce («Il portone è stato forzato») oppure quando vuoi mettere in primo piano chi subisce l'azione. Nei testi scientifici e amministrativi è molto usato.",
+      "interattivo": true
+    },
+    {
+      "testo": "Tre modi non hanno persona: sono i <b>modi indefiniti</b>. L'<b>infinito</b> (<i>cantare</i>, <i>aver cantato</i>) è il nome del verbo e funziona anche come nome: <i>Cantare mi rilassa</i>. Il <b>participio</b> presente (<i>cantante</i>) fa da nome o da aggettivo; il passato (<i>cantato</i>) forma i tempi composti e il passivo. Il <b>gerundio</b> (<i>cantando</i>, <i>avendo cantato</i>) dice come, quando o perché si compie l'azione: <i>Studiando ogni giorno, migliori</i> (= se studi ogni giorno). Il suo soggetto è di norma lo stesso della frase principale.",
+      "approfondimento": "Errore tipico: gerundio con un soggetto diverso. «Passeggiando per strada, mi è caduto il cappello»: il cappello non passeggia. Si corregge con una subordinata: <i>Mentre passeggiavo per strada, mi è caduto il cappello</i>. Altro caso: molti participi presenti sono diventati nomi o aggettivi (<i>studente, cantante, brillante</i>) e non si usano più come verbi.",
+      "spiegazioni_alternative": [
+        "Infinito = nome del verbo. Participio = metà nome/aggettivo e metà verbo. Gerundio = «facendo questo…».",
+        "Per controllare il gerundio chiediti: chi compie l'azione del gerundio? Se non è il soggetto della frase, riscrivi."
+      ],
+      "esempio_svolto": [
+        "Dal gerundio alla subordinata",
+        "«Uscendo da scuola, ho incontrato Anna.»",
+        "Che cosa indica «uscendo»? Il tempo: <i>quando sono uscito</i>.",
+        "Riscrivi: «Quando sono uscito da scuola, ho incontrato Anna.»",
+        "Il soggetto è lo stesso (io) in entrambe le azioni: il gerundio è corretto."
+      ],
+      "prova": {
+        "domanda": "In quale frase il gerundio è usato in modo scorretto?",
+        "opzioni": [
+          "Leggendo il giornale, mi è squillato il telefono.",
+          "Leggendo il giornale, ho scoperto la notizia.",
+          "Correndo ogni mattina, ti senti meglio.",
+          "Avendo finito, sono uscito."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Chi legge e chi squilla non sono la stessa persona: il telefono non legge. Gli altri gerundi hanno lo stesso soggetto della principale."
+      },
+      "perche": "I modi indefiniti permettono di comprimere due frasi in una: «Poiché ho studiato, ho superato la prova» diventa «Avendo studiato, ho superato la prova». Sono la porta d'ingresso all'analisi del periodo."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Completa: «Marta ___ al mare.»",
+      "opzioni": [
+        "è andato",
+        "è andata",
+        "ha andato",
+        "ha andata"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "è andata",
+      "spiegazione": "Andare è intransitivo di movimento: ausiliare essere, e il participio concorda con il soggetto femminile."
+    },
+    {
+      "domanda": "Trasforma al passivo: «La preside ha convocato i genitori.»",
+      "opzioni": [
+        "I genitori sono convocati la preside.",
+        "I genitori sono stati convocati dalla preside.",
+        "I genitori hanno convocato la preside.",
+        "La preside è stata convocata dai genitori."
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "I genitori sono stati convocati dalla preside.",
+      "spiegazione": "L'oggetto (i genitori) diventa soggetto, il verbo va al passato prossimo passivo e la preside diventa complemento d'agente."
+    },
+    {
+      "domanda": "Quanti verbi di modo finito ci sono in «Avendo finito i compiti, sono uscito e ho incontrato Marta»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "«Avendo finito» è un gerundio, un modo indefinito.",
+      "spiegazione": "Sono uscito e ho incontrato sono di modo finito. «Avendo finito» è gerundio."
+    },
+    {
+      "domanda": "In «Si vendono due appartamenti» il «si» è…",
+      "opzioni": [
+        "un pronome complemento oggetto",
+        "passivante: «appartamenti» è il soggetto",
+        "riflessivo: gli appartamenti si vendono da soli",
+        "impersonale: il soggetto è «qualcuno»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "passivante: «appartamenti» è il soggetto",
+      "spiegazione": "Il verbo è plurale perché concorda con «appartamenti», che è il soggetto. Gli appartamenti sono venduti."
+    },
+    {
+      "domanda": "Quale frase contiene un errore di accordo con il «si»?",
+      "opzioni": [
+        "Si è contenti di partire.",
+        "Si dorme bene qui.",
+        "Si vende case al mare.",
+        "Si vendono case al mare."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Si vende case al mare.",
+      "spiegazione": "«Case» è il soggetto e va al plurale: Si vendono case."
+    },
+    {
+      "domanda": "Quale frase si può trasformare al passivo?",
+      "opzioni": [
+        "Il ramo è caduto per il vento.",
+        "Il vento soffia forte stasera.",
+        "Il ramo cade sempre d'inverno.",
+        "Il vento ha spezzato il ramo."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Il vento ha spezzato il ramo.",
+      "spiegazione": "Solo il verbo transitivo con oggetto diretto (spezzato il ramo) ammette il passivo."
+    },
+    {
+      "domanda": "In «Uscendo da casa, ho visto la neve» il gerundio indica…",
+      "opzioni": [
+        "il tempo: quando sono uscito",
+        "la causa: poiché sono uscito",
+        "lo scopo: per uscire",
+        "la condizione: se esco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il tempo: quando sono uscito",
+      "spiegazione": "Il senso è «quando sono uscito da casa»: il gerundio ha valore temporale."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "id": "Z2ch03",
+  "titolo": "La configurazione elettronica",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Un cinema ha file di posti e ogni persona si siede dove c'è posto, dalla fila più vicina allo schermo. Gli elettroni fanno lo stesso: occupano prima i livelli con meno energia. Capire dove si siedono ti permette di prevedere come si comporta ogni elemento.",
+    "goals": [
+      "Contare i posti disponibili in livelli e sottolivelli",
+      "Scrivere la configurazione elettronica di atomi con Z fino a 20",
+      "Individuare gli elettroni di valenza",
+      "Scrivere la configurazione di semplici ioni"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il livello n ha <b>n sottolivelli</b>. Livello 1: solo 1s. Livello 2: 2s e 2p. Livello 3: 3s, 3p, 3d. Posti: s = 2, p = 6, d = 10, f = 14 elettroni. Il livello n ospita al massimo <b>2n²</b> elettroni: livello 1 → 2, livello 2 → 8, livello 3 → 18, livello 4 → 32.",
+      "esempio_svolto": [
+        "Quanti elettroni può contenere il livello 3?",
+        "Sottolivelli: 3s (2), 3p (6), 3d (10).",
+        "Totale: 2 + 6 + 10 = 18.",
+        "Controllo con 2n²: 2 · 3² = <b>18</b>."
+      ],
+      "prova": {
+        "domanda": "Quanti elettroni può contenere il livello 2?",
+        "opzioni": [
+          "2",
+          "8",
+          "6",
+          "18"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "2s (2) più 2p (6) = 8. Con la formula, 2 · 2² = 8."
+      },
+      "perche": "I numeri 2, 6, 10, 14 vengono dagli orbitali: 1, 3, 5, 7 orbitali, con 2 elettroni ciascuno."
+    },
+    {
+      "testo": "Gli elettroni occupano i sottolivelli in questo ordine di energia crescente: <b>1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p</b>. Nota che 4s viene prima di 3d. Tre regole. <b>Energia minima</b>: si riempiono prima i sottolivelli più bassi. <b>Pauli</b>: due soli elettroni per orbitale, con spin opposto. <b>Hund</b>: in orbitali dello stesso sottolivello gli elettroni si dispongono prima uno per orbitale, poi si accoppiano.",
+      "esempio_svolto": [
+        "Dove si dispongono i 7 elettroni dell'azoto (Z = 7)?",
+        "1s² (2 elettroni), poi 2s² (altri 2): ne restano 3.",
+        "I 3 elettroni vanno in 2p, che ha 3 orbitali: per Hund uno in ciascuno, tutti spaiati.",
+        "Configurazione: <b>1s² 2s² 2p³</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è l'ordine di riempimento corretto?",
+        "opzioni": [
+          "3p, poi 3d, poi 4s",
+          "3p, poi 4s, poi 3d",
+          "4s, poi 3p, poi 3d",
+          "3d, poi 4s, poi 3p"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "L'ordine è 3s, 3p, 4s, 3d: il 4s ha energia più bassa del 3d."
+      },
+      "perche": "Hund: gli elettroni sono tutti negativi, si respingono, quindi stanno in orbitali separati finché possibile."
+    },
+    {
+      "testo": "Scrivi la configurazione tenendo conto che gli elettroni sono pari a Z. Esempi: C (6) <b>1s² 2s² 2p²</b>; Ne (10) <b>1s² 2s² 2p⁶</b>; Na (11) <b>1s² 2s² 2p⁶ 3s¹</b>; Cl (17) <b>1s² 2s² 2p⁶ 3s² 3p⁵</b>; K (19) <b>1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹</b>. Forma breve: il «core» del gas nobile precedente tra parentesi. Na = [Ne] 3s¹, Cl = [Ne] 3s² 3p⁵, Ca = [Ar] 4s².",
+      "spiegazioni_alternative": [
+        "Riempi i sottolivelli uno alla volta, nell'ordine, e fermati quando hai usato tutti gli elettroni."
+      ],
+      "esempio_svolto": [
+        "Scrivere la configurazione dello zolfo (Z = 16).",
+        "1s² (2), 2s² (4), 2p⁶ (10), 3s² (12).",
+        "Ne restano 16 − 12 = 4: vanno in 3p.",
+        "S: <b>1s² 2s² 2p⁶ 3s² 3p⁴</b>, in breve [Ne] 3s² 3p⁴.",
+        "Controllo: 2 + 2 + 6 + 2 + 4 = 16."
+      ],
+      "prova": {
+        "domanda": "Qual è la configurazione del magnesio (Z = 12)?",
+        "opzioni": [
+          "1s² 2s² 2p⁶ 3s¹",
+          "1s² 2s² 2p⁴ 3s⁶",
+          "1s² 2s² 2p⁶ 3p²",
+          "1s² 2s² 2p⁶ 3s²"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "10 elettroni riempiono 1s, 2s e 2p, i 2 rimasti vanno in 3s."
+      },
+      "perche": "Il controllo finale è sempre sommare gli esponenti: devono dare Z."
+    },
+    {
+      "testo": "Gli <b>elettroni di valenza</b> sono quelli del livello più esterno (il numero n più alto). Sono loro a formare i legami. Cl: livello 3 con 3s² 3p⁵ → <b>7</b> elettroni di valenza. Mg: 3s² → <b>2</b>. K: 4s¹ → <b>1</b>. Il numero del livello più esterno coincide con il <b>periodo</b> nella tavola periodica. Gli altri sono elettroni di <b>core</b>.",
+      "esempio_svolto": [
+        "Quanti elettroni di valenza ha il fosforo (Z = 15)?",
+        "Configurazione: 1s² 2s² 2p⁶ 3s² 3p³.",
+        "Livello più esterno: il 3, con 3s² e 3p³.",
+        "Elettroni di valenza: 2 + 3 = <b>5</b>."
+      ],
+      "prova": {
+        "domanda": "Quanti elettroni di valenza ha il calcio (Z = 20)?",
+        "opzioni": [
+          "2",
+          "8",
+          "20",
+          "4"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ca: [Ar] 4s². Il livello più esterno, il 4, ha solo 2 elettroni."
+      },
+      "perche": "Atomi con gli stessi elettroni di valenza si comportano in modo simile. Ne parleremo con la tavola periodica."
+    },
+    {
+      "testo": "Gli ioni si ottengono togliendo o aggiungendo elettroni <b>al livello più esterno</b>. Na → Na⁺: perde 3s¹, resta 1s² 2s² 2p⁶, uguale al neon. Cl → Cl⁻: prende un elettrone in 3p, diventa 1s² 2s² 2p⁶ 3s² 3p⁶, uguale all'argon. Ca → Ca²⁺ perde i due 4s e diventa come l'argon. Specie con la stessa configurazione si dicono <b>isoelettroniche</b>. Perdere o prendere elettroni porta a una configurazione da gas nobile, molto stabile.",
+      "esempio_svolto": [
+        "Quale gas nobile ha la stessa configurazione di O²⁻ (Z = 8)?",
+        "O: 1s² 2s² 2p⁴ (8 elettroni).",
+        "O²⁻ ha 10 elettroni: 1s² 2s² 2p⁶.",
+        "È la configurazione del <b>neon</b> (Z = 10). Anche Na⁺, Mg²⁺, F⁻ la hanno."
+      ],
+      "prova": {
+        "domanda": "Quale ione ha la stessa configurazione dell'argon?",
+        "opzioni": [
+          "Na⁺",
+          "Mg²⁺",
+          "K⁺",
+          "O²⁻"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "K ha 19 elettroni, K⁺ ne ha 18 come Ar. Na⁺ e Mg²⁺ ne hanno 10, come Ne, come O²⁻."
+      },
+      "perche": "Gli ioni più comuni sono quelli che raggiungono la configurazione di un gas nobile: livello esterno pieno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quanti elettroni può contenere al massimo il livello 4?",
+      "risposta_numerica": 32,
+      "tolleranza": 0.1,
+      "suggerimento": "Formula 2n².",
+      "spiegazione": "2 · 4² = 32."
+    },
+    {
+      "domanda": "Configurazione elettronica corretta del carbonio (Z = 6):",
+      "opzioni": [
+        "1s² 2s⁴",
+        "1s² 2p⁴",
+        "1s² 2s² 2p⁶",
+        "1s² 2s² 2p²"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "1s² 2s² 2p²",
+      "spiegazione": "2 + 2 + 2 = 6. Il 2s si riempie prima del 2p."
+    },
+    {
+      "domanda": "Quanti elettroni di valenza ha l'ossigeno (Z = 8)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0.1,
+      "suggerimento": "Configurazione 1s² 2s² 2p⁴: conta il livello 2.",
+      "spiegazione": "2s² 2p⁴ = 6 elettroni."
+    },
+    {
+      "domanda": "Quanti elettroni ha in totale la configurazione 1s² 2s² 2p⁶ 3s² 3p⁶ 4s²?",
+      "risposta_numerica": 20,
+      "tolleranza": 0.1,
+      "suggerimento": "Somma gli esponenti.",
+      "spiegazione": "2 + 2 + 6 + 2 + 6 + 2 = 20: è il calcio."
+    },
+    {
+      "domanda": "Quale scrittura è sbagliata?",
+      "opzioni": [
+        "3s²",
+        "3p⁶",
+        "2p⁷",
+        "4s¹"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "2p⁷",
+      "spiegazione": "Il sottolivello p ha 3 orbitali, quindi al massimo 6 elettroni."
+    },
+    {
+      "domanda": "Nell'azoto (2p³) i tre elettroni 2p, per la regola di Hund, stanno…",
+      "opzioni": [
+        "due in un orbitale e uno in un altro",
+        "uno per orbitale, tutti spaiati",
+        "tutti e tre nello stesso orbitale",
+        "in orbitali 3p"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "uno per orbitale, tutti spaiati",
+      "spiegazione": "Prima si occupano tutti gli orbitali, poi si formano le coppie."
+    },
+    {
+      "domanda": "Quale atomo ha la configurazione [Ne] 3s² 3p¹?",
+      "opzioni": [
+        "Alluminio, Z = 13",
+        "Silicio, Z = 14",
+        "Sodio, Z = 11",
+        "Boro, Z = 5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Alluminio, Z = 13",
+      "spiegazione": "10 + 2 + 1 = 13 elettroni: è l'alluminio."
+    },
+    {
+      "domanda": "Perché lo ione Mg²⁺ è isoelettronico con il neon?",
+      "opzioni": [
+        "Ha 10 elettroni, come il neon",
+        "Ha 12 protoni, come il neon",
+        "Ha lo stesso numero di neutroni",
+        "Ha la stessa massa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ha 10 elettroni, come il neon",
+      "spiegazione": "Mg ha 12 elettroni e ne perde 2: 10, come Ne."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-03-b",
+      "type": "completa",
+      "lez": "Z2ch03",
+      "liv": "base",
+      "titolo": "Completa la configurazione",
+      "min": 5,
+      "q": "Scrivi l'ultimo sottolivello. Per gli esponenti puoi scrivere cifre normali, per esempio 2p3.",
+      "righe": [
+        "N (Z = 7): 1s² 2s² {{t:2p³|2p3|2p^3}}",
+        "Na (Z = 11): 1s² 2s² 2p⁶ {{t:3s¹|3s1|3s^1}}",
+        "Cl (Z = 17): 1s² 2s² 2p⁶ 3s² {{t:3p⁵|3p5|3p^5}}",
+        "Ca (Z = 20): [Ar] {{t:4s²|4s2|4s^2}}"
+      ]
+    },
+    {
+      "id": "esz2ch-03-m",
+      "type": "problema",
+      "lez": "Z2ch03",
+      "liv": "medio",
+      "titolo": "Il potassio",
+      "min": 6,
+      "q": "Il potassio ha Z = 19 e configurazione 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹.",
+      "dati": [
+        "Z = 19"
+      ],
+      "parti": [
+        {
+          "q": "Quanti elettroni di valenza ha?",
+          "sol": {
+            "v": 1
+          },
+          "hint": [
+            "Conta gli elettroni del livello più esterno, il 4."
+          ]
+        },
+        {
+          "q": "Quanti elettroni può contenere al massimo il livello 3?",
+          "sol": {
+            "v": 18
+          },
+          "hint": [
+            "Formula 2n²."
+          ],
+          "errs": [
+            {
+              "v": 8,
+              "msg": "8 è la capacità del livello 2. Per il livello 3: 2 · 3² = 18."
+            }
+          ]
+        },
+        {
+          "q": "Il suo ione K⁺ ha la stessa configurazione di quale gas nobile?",
+          "kind": "testo",
+          "sol": [
+            "argon",
+            "Ar"
+          ],
+          "hint": [
+            "K⁺ ha 18 elettroni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-03-o",
+      "type": "ordina",
+      "lez": "Z2ch03",
+      "liv": "base",
+      "titolo": "Ordine di riempimento",
+      "q": "Ordina i sottolivelli per energia crescente.",
+      "items": [
+        "1s",
+        "2s",
+        "2p",
+        "3s",
+        "3p",
+        "4s",
+        "3d"
+      ],
+      "nota": "Il 4s si riempie prima del 3d.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-03-c",
+      "type": "completa",
+      "lez": "Z2ch03",
+      "liv": "medio",
+      "titolo": "Gli ioni e i gas nobili",
+      "min": 5,
+      "q": "Completa.",
+      "righe": [
+        "Na⁺ ha la stessa configurazione del {{t:neon|Ne}}.",
+        "Cl⁻ ha la stessa configurazione dell'{{t:argon|Ar}}.",
+        "Mg²⁺ ha {{n:10}} elettroni.",
+        "O²⁻ ha {{n:10}} elettroni, cioè 1s² 2s² {{t:2p⁶|2p6|2p^6}}."
+      ]
+    },
+    {
+      "id": "esz2ch-03-v",
+      "type": "problema",
+      "lez": "Z2ch03",
+      "liv": "verifica",
+      "titolo": "Lo zolfo",
+      "min": 8,
+      "q": "Lo zolfo ha Z = 16.",
+      "dati": [
+        "Z = 16"
+      ],
+      "parti": [
+        {
+          "q": "Quanti elettroni ci sono nel sottolivello 3p?",
+          "sol": {
+            "v": 4
+          },
+          "hint": [
+            "1s² 2s² 2p⁶ 3s² usano 12 elettroni."
+          ],
+          "svolto": [
+            "16 − 12 = 4 elettroni in 3p."
+          ]
+        },
+        {
+          "q": "Quanti elettroni di valenza ha?",
+          "sol": {
+            "v": 6
+          },
+          "hint": [
+            "3s² 3p⁴."
+          ],
+          "errs": [
+            {
+              "v": 4,
+              "msg": "4 sono solo gli elettroni 3p: conta anche i due di 3s."
+            }
+          ]
+        },
+        {
+          "q": "Quanti elettroni ha lo ione S²⁻?",
+          "sol": {
+            "v": 18
+          },
+          "hint": [
+            "Carica negativa: elettroni in più."
+          ]
+        },
+        {
+          "q": "Quale configurazione breve ha l'atomo di zolfo?",
+          "kind": "scelta",
+          "o": [
+            "[Ne] 3s² 3p⁶",
+            "[Ar] 4s²",
+            "[Ne] 3s² 3p⁴",
+            "[He] 2s² 2p⁴"
+          ],
+          "a": 2
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-03-ap",
+      "type": "aperta",
+      "lez": "Z2ch03",
+      "liv": "medio",
+      "titolo": "La regola di Hund",
+      "q": "Spiega come si dispongono i tre elettroni 2p dell'azoto e perché.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Quanti orbitali ha il sottolivello p?",
+        "Che cosa fanno gli elettroni, tutti negativi?"
+      ],
+      "modello": "Il sottolivello 2p ha tre orbitali. Secondo la regola di Hund gli elettroni occupano prima ogni orbitale da soli, e solo dopo si accoppiano. Nell'azoto i tre elettroni 2p stanno quindi uno per orbitale, tutti spaiati. Il motivo è che gli elettroni hanno carica negativa e si respingono: stare in orbitali diversi è più stabile.",
+      "concetti": [
+        {
+          "k": "tre",
+          "nome": "Tre orbitali p",
+          "sin": [
+            "tre orbitali",
+            "3 orbitali",
+            "tre"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "hu",
+          "nome": "Uno per orbitale (Hund)",
+          "sin": [
+            "hund",
+            "uno per orbitale",
+            "da soli",
+            "ognuno"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sp",
+          "nome": "Spaiati",
+          "sin": [
+            "spaiat",
+            "non accoppiat"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ri",
+          "nome": "Si respingono (carica negativa)",
+          "sin": [
+            "respingono",
+            "respinge",
+            "repulsione",
+            "carica negativa",
+            "negativ"
+          ],
+          "peso": 3
+        }
+      ]
+    }
+  ]
+}

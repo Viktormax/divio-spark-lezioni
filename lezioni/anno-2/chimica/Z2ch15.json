@@ -1,0 +1,428 @@
+{
+  "id": "Z2ch15",
+  "titolo": "I tipi di reazione",
+  "anno": 2,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Un ferro lasciato sotto la pioggia arrugginisce. Un pezzo di zinco immerso in una soluzione blu di rame si copre di rame rosso. Un'aspirina frizzante fa bollicine. Sono tre reazioni, ma ricadono in poche famiglie. Riconoscerle permette di prevedere i prodotti senza impararli a memoria.",
+    "goals": [
+      "Riconoscere sintesi, decomposizione, scambio semplice e doppio scambio",
+      "Prevedere uno spostamento con la serie di reattività",
+      "Prevedere un precipitato con le regole di solubilità",
+      "Scrivere combustioni e neutralizzazioni bilanciate"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Sintesi</b>: due o più sostanze danno un solo prodotto. 2 Mg + O₂ → 2 MgO. N₂ + 3 H₂ → 2 NH₃. CaO + H₂O → Ca(OH)₂. <b>Decomposizione</b>: una sostanza dà più prodotti, di solito con calore o elettricità. CaCO₃ → CaO + CO₂. 2 H₂O₂ → 2 H₂O + O₂. 2 KClO₃ → 2 KCl + 3 O₂. La decomposizione è l'inversa della sintesi.",
+      "esempio_svolto": [
+        "Classifica: 2 HgO → 2 Hg + O₂ e 2 Na + Cl₂ → 2 NaCl.",
+        "HgO: un reagente, due prodotti → <b>decomposizione</b>.",
+        "Na + Cl₂: due reagenti, un prodotto → <b>sintesi</b>."
+      ],
+      "prova": {
+        "domanda": "Qual è una reazione di sintesi?",
+        "opzioni": [
+          "CaCO₃ → CaO + CO₂",
+          "2 H₂ + O₂ → 2 H₂O",
+          "Zn + 2 HCl → ZnCl₂ + H₂",
+          "2 H₂O → 2 H₂ + O₂"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Due reagenti, un solo prodotto. L'ultima è la sua inversa."
+      },
+      "perche": "La classificazione guarda il numero di sostanze a sinistra e a destra."
+    },
+    {
+      "testo": "<b>Scambio semplice</b>: un elemento prende il posto di un altro in un composto. Zn + 2 HCl → ZnCl₂ + H₂. Fe + CuSO₄ → FeSO₄ + Cu. Avviene se l'elemento che entra è più <b>reattivo</b>. Serie dei metalli, dal più al meno reattivo: <b>K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au</b>. Un metallo sposta quelli che stanno dopo di lui, e quelli prima dell'idrogeno spostano H dagli acidi. Cu + HCl non reagisce. Anche gli alogeni: Cl₂ + 2 NaBr → 2 NaCl + Br₂.",
+      "esempio_svolto": [
+        "Avviene Cu + ZnSO₄ → CuSO₄ + Zn? E Zn + CuSO₄?",
+        "Nella serie Zn sta prima di Cu: Zn è più reattivo di Cu.",
+        "Cu non sposta Zn: <b>non avviene</b>.",
+        "Zn + CuSO₄ → ZnSO₄ + Cu: <b>avviene</b>, e si deposita rame rosso."
+      ],
+      "prova": {
+        "domanda": "Quale reazione avviene?",
+        "opzioni": [
+          "Mg + 2 HCl → MgCl₂ + H₂",
+          "Cu + 2 HCl → CuCl₂ + H₂",
+          "Ag + HCl → AgCl + H",
+          "Au + 3 HCl → AuCl₃ + H₂"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il magnesio è prima dell'idrogeno e lo sposta. Cu, Ag e Au sono dopo H."
+      },
+      "perche": "Gli elementi più reattivi cedono gli elettroni più facilmente e restano come ioni, spingendo l'altro fuori dal composto."
+    },
+    {
+      "testo": "<b>Doppio scambio</b>: due composti si scambiano i partner. AB + CD → AD + CB. Avviene se si forma un <b>precipitato</b>, un <b>gas</b> o un composto molecolare come l'<b>acqua</b>. Regole di solubilità. Solubili: nitrati, sali di Na⁺, K⁺, NH₄⁺, cloruri e bromuri (tranne Ag⁺ e Pb²⁺), solfati (tranne Ba²⁺ e Pb²⁺). Insolubili: carbonati, fosfati, idrossidi e solfuri, tranne quelli degli alcalini e dell'ammonio. Esempi: AgNO₃ + NaCl → <b>AgCl↓</b> + NaNO₃. BaCl₂ + Na₂SO₄ → <b>BaSO₄↓</b> + 2 NaCl.",
+      "spiegazioni_alternative": [
+        "Se mescolando due soluzioni limpide compare un solido, hai formato un sale insolubile."
+      ],
+      "esempio_svolto": [
+        "Prevedi i prodotti di Pb(NO₃)₂ + 2 KI.",
+        "Scambio i partner: PbI₂ e KNO₃.",
+        "Regole: ioduri di Pb²⁺ insolubili, nitrati sempre solubili.",
+        "<b>Pb(NO₃)₂ + 2 KI → PbI₂↓ + 2 KNO₃</b>: si forma un solido giallo."
+      ],
+      "prova": {
+        "domanda": "Quale sale è insolubile in acqua?",
+        "opzioni": [
+          "BaSO₄",
+          "NaNO₃",
+          "KCl",
+          "(NH₄)₂SO₄"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I solfati di bario sono insolubili. Nitrati, sali di K⁺ e di NH₄⁺ sono solubili."
+      },
+      "perche": "Se tutti i prodotti restano sciolti non succede niente: gli ioni cambiano solo posizione tra le molecole d'acqua."
+    },
+    {
+      "testo": "<b>Neutralizzazione</b>: acido + idrossido → sale + acqua. HCl + NaOH → NaCl + H₂O. H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O. 2 HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2 H₂O. Il sale ha il catione della base e l'anione dell'acido. Un acido con un carbonato dà sale, acqua e <b>anidride carbonica</b>: CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. Per questo il calcare frizza con l'aceto.",
+      "esempio_svolto": [
+        "Scrivi la neutralizzazione di H₃PO₄ con NaOH, per dare Na₃PO₄.",
+        "Il sale Na₃PO₄ ha 3 Na, quindi servono 3 NaOH.",
+        "H₃PO₄ + 3 NaOH → Na₃PO₄ + ? H₂O.",
+        "H: 3 + 3 = 6 → 3 H₂O. <b>H₃PO₄ + 3 NaOH → Na₃PO₄ + 3 H₂O</b>."
+      ],
+      "prova": {
+        "domanda": "Quali prodotti dà HCl + KOH?",
+        "opzioni": [
+          "KClO + H₂",
+          "K + HClO",
+          "KCl + H₂O",
+          "KH + OCl"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Neutralizzazione: sale (cloruro di potassio) e acqua."
+      },
+      "perche": "H⁺ dell'acido e OH⁻ della base formano acqua. Gli altri ioni restano e formano il sale."
+    },
+    {
+      "testo": "<b>Combustione</b>: una sostanza reagisce con l'ossigeno liberando calore e luce. Idrocarburo + O₂ → CO₂ + H₂O se l'ossigeno è sufficiente. Con poco ossigeno si ha una combustione incompleta, con <b>CO</b> o carbonio: 2 CH₄ + 3 O₂ → 2 CO + 4 H₂O. I metalli bruciano formando ossidi: 4 Al + 3 O₂ → 2 Al₂O₃. Le reazioni che liberano calore sono <b>esotermiche</b>. Quelle che lo assorbono sono <b>endotermiche</b>: la decomposizione del calcare ne è un esempio.",
+      "esempio_svolto": [
+        "Scrivi e bilancia la combustione completa di C₈H₁₈ (ottano).",
+        "C₈H₁₈ + O₂ → 8 CO₂ + 9 H₂O.",
+        "O a destra: 16 + 9 = 25, quindi 25/2 O₂.",
+        "Moltiplico per 2: <b>2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O</b>."
+      ],
+      "prova": {
+        "domanda": "Il CO si forma quando una combustione è…",
+        "opzioni": [
+          "completa, con ossigeno in eccesso",
+          "incompleta, per poco ossigeno",
+          "endotermica, con assorbimento di calore",
+          "una sintesi di acqua e carbonio"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Senza ossigeno sufficiente il carbonio si ferma a CO invece di arrivare a CO₂."
+      },
+      "perche": "Il monossido di carbonio è velenoso: si forma quando manca ossigeno, per esempio in una caldaia malfunzionante."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Classifica: CaCO₃ → CaO + CO₂",
+      "opzioni": [
+        "Sintesi",
+        "Scambio semplice",
+        "Doppio scambio",
+        "Decomposizione"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Decomposizione",
+      "spiegazione": "Un reagente, due prodotti."
+    },
+    {
+      "domanda": "Classifica: Zn + CuSO₄ → ZnSO₄ + Cu",
+      "opzioni": [
+        "Sintesi",
+        "Decomposizione",
+        "Scambio semplice",
+        "Neutralizzazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Scambio semplice",
+      "spiegazione": "Lo zinco sposta il rame."
+    },
+    {
+      "domanda": "Avviene la reazione Fe + MgCl₂ → FeCl₂ + Mg?",
+      "opzioni": [
+        "No, Fe è meno reattivo di Mg",
+        "Sì, Fe sposta Mg dal cloruro",
+        "Sì, ma solo se si scalda",
+        "Sì, con formazione di acqua"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "No, Fe è meno reattivo di Mg",
+      "spiegazione": "Mg sta prima di Fe nella serie di reattività: Fe non lo può spostare."
+    },
+    {
+      "domanda": "Quale sale precipita mescolando AgNO₃ e NaCl?",
+      "opzioni": [
+        "NaNO₃",
+        "Ag₂O",
+        "NaCl",
+        "AgCl"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "AgCl",
+      "spiegazione": "Il cloruro di argento è insolubile. NaNO₃ è solubile."
+    },
+    {
+      "domanda": "Quante moli di acqua si formano da 1 mol di H₂SO₄ con KOH in eccesso (H₂SO₄ + 2 KOH → K₂SO₄ + ? H₂O)?",
+      "risposta_numerica": 2,
+      "tolleranza": 0.1,
+      "suggerimento": "Bilancia gli H.",
+      "spiegazione": "H: 2 + 2 = 4 a sinistra, quindi 2 H₂O."
+    },
+    {
+      "domanda": "CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. Quale effetto si osserva?",
+      "opzioni": [
+        "Un solido giallo",
+        "Effervescenza",
+        "Un colore blu",
+        "Nessun effetto"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Effervescenza",
+      "spiegazione": "Si libera CO₂, un gas."
+    },
+    {
+      "domanda": "Qual è il sale che si forma da HNO₃ e Ca(OH)₂?",
+      "opzioni": [
+        "CaNO₃",
+        "Ca(NO₃)₂",
+        "Ca(NO₂)₂",
+        "CaN₂O₆"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Ca(NO₃)₂",
+      "spiegazione": "Catione Ca²⁺ della base, anione NO₃⁻ dell'acido: servono due nitrati."
+    },
+    {
+      "domanda": "Somma dei coefficienti di 2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O:",
+      "risposta_numerica": 61,
+      "tolleranza": 0.1,
+      "suggerimento": "2 + 25 + 16 + 18.",
+      "spiegazione": "2 + 25 + 16 + 18 = 61."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2ch-15-b",
+      "type": "completa",
+      "lez": "Z2ch15",
+      "liv": "base",
+      "titolo": "Classifica le reazioni",
+      "min": 6,
+      "q": "Scegli il tipo.",
+      "righe": [
+        "2 Mg + O₂ → 2 MgO è una {{s:*sintesi|decomposizione|scambio semplice|doppio scambio}}.",
+        "CaCO₃ → CaO + CO₂ è una {{s:sintesi|*decomposizione|scambio semplice|doppio scambio}}.",
+        "Zn + CuSO₄ → ZnSO₄ + Cu è uno {{s:sintesi|decomposizione|*scambio semplice|doppio scambio}}.",
+        "AgNO₃ + NaCl → AgCl + NaNO₃ è un {{s:sintesi|decomposizione|scambio semplice|*doppio scambio}}."
+      ]
+    },
+    {
+      "id": "esz2ch-15-m",
+      "type": "problema",
+      "lez": "Z2ch15",
+      "liv": "medio",
+      "titolo": "Prevedere le reazioni",
+      "min": 8,
+      "q": "Serie di reattività dei metalli: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au.",
+      "dati": [
+        "Serie: K > Na > Ca > Mg > Al > Zn > Fe > Pb > (H) > Cu > Ag > Au"
+      ],
+      "parti": [
+        {
+          "q": "Avviene Fe + CuSO₄ → FeSO₄ + Cu?",
+          "kind": "scelta",
+          "o": [
+            "No, Cu è più reattivo di Fe",
+            "Sì, Fe è più reattivo di Cu"
+          ],
+          "a": 1,
+          "hint": [
+            "Fe sta prima di Cu."
+          ]
+        },
+        {
+          "q": "Avviene Cu + 2 HCl → CuCl₂ + H₂?",
+          "kind": "scelta",
+          "o": [
+            "Sì",
+            "No, Cu sta dopo H nella serie"
+          ],
+          "a": 1,
+          "hint": [
+            "Solo i metalli prima di H sostituiscono H negli acidi."
+          ]
+        },
+        {
+          "q": "Quale precipitato si forma da AgNO₃ + NaCl?",
+          "kind": "testo",
+          "sol": [
+            "AgCl",
+            "cloruro di argento"
+          ],
+          "hint": [
+            "Cloruri di Ag⁺ insolubili."
+          ]
+        },
+        {
+          "q": "Quale sale si forma da HNO₃ + Ca(OH)₂?",
+          "kind": "testo",
+          "sol": [
+            "Ca(NO₃)₂",
+            "Ca(NO3)2",
+            "nitrato di calcio"
+          ],
+          "hint": [
+            "Ione Ca²⁺ della base e anione dell'acido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-15-v",
+      "type": "problema",
+      "lez": "Z2ch15",
+      "liv": "verifica",
+      "titolo": "Neutralizzazione con l'acido solforico",
+      "min": 10,
+      "q": "H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O. Si neutralizzano 0,50 mol di H₂SO₄. M(K₂SO₄) = 174,3 g/mol; M(H₂O) = 18,0 g/mol.",
+      "dati": [
+        "M(K₂SO₄) = 174,3 g/mol",
+        "M(H₂O) = 18,0 g/mol"
+      ],
+      "parti": [
+        {
+          "q": "Quante moli di KOH servono?",
+          "sol": {
+            "v": 1,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "hint": [
+            "Rapporto 1 : 2."
+          ]
+        },
+        {
+          "q": "Quante moli di acqua si formano?",
+          "sol": {
+            "v": 1,
+            "u": "mol",
+            "tol": 0.01
+          },
+          "hint": [
+            "Rapporto 1 : 2."
+          ]
+        },
+        {
+          "q": "Quanti grammi di K₂SO₄ si formano?",
+          "sol": {
+            "v": 87.2,
+            "u": "g",
+            "tolRel": 0.005
+          },
+          "hint": [
+            "0,50 mol di sale."
+          ],
+          "svolto": [
+            "0,50 · 174,3 = 87,15 ≈ 87,2 g."
+          ]
+        },
+        {
+          "q": "Quanti grammi di acqua si formano?",
+          "sol": {
+            "v": 18,
+            "u": "g",
+            "tolRel": 0.01
+          },
+          "hint": [
+            "1,0 mol · 18,0 g/mol."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2ch-15-o",
+      "type": "ordina",
+      "lez": "Z2ch15",
+      "liv": "medio",
+      "titolo": "Serie di reattività",
+      "q": "Ordina i metalli dal più al meno reattivo.",
+      "items": [
+        "Sodio",
+        "Magnesio",
+        "Zinco",
+        "Rame",
+        "Argento"
+      ],
+      "nota": "Più è in alto nella serie, più facilmente perde elettroni.",
+      "min": 3
+    },
+    {
+      "id": "esz2ch-15-ap",
+      "type": "aperta",
+      "lez": "Z2ch15",
+      "liv": "medio",
+      "titolo": "Zinco e rame con l'acido",
+      "q": "Lo zinco reagisce con l'acido cloridrico e sviluppa idrogeno, il rame no. Spiega perché usando la serie di reattività.",
+      "parole": [
+        30,
+        90
+      ],
+      "traccia": [
+        "Dove si trovano Zn e Cu rispetto all'idrogeno?",
+        "Che cosa fa un metallo più reattivo?"
+      ],
+      "modello": "Nella serie di reattività lo zinco sta prima dell'idrogeno, il rame dopo. Un metallo che sta prima dell'idrogeno è più reattivo e lo sposta dall'acido, formando un sale e idrogeno gassoso. Il rame, che sta dopo l'idrogeno, è meno reattivo e non riesce a spostarlo, quindi non reagisce con l'acido.",
+      "concetti": [
+        {
+          "k": "ser",
+          "nome": "Serie di reattività",
+          "sin": [
+            "serie",
+            "reattiv"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "pri",
+          "nome": "Zn prima di H, Cu dopo",
+          "sin": [
+            "prima dell'idrogeno",
+            "prima di h",
+            "dopo l'idrogeno",
+            "dopo h"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "spo",
+          "nome": "Il metallo più reattivo sposta l'idrogeno",
+          "sin": [
+            "sposta",
+            "spostare",
+            "sostituisce"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "sal",
+          "nome": "Si forma un sale e idrogeno",
+          "sin": [
+            "sale",
+            "cloruro",
+            "idrogeno"
+          ],
+          "peso": 1
+        }
+      ]
+    }
+  ]
+}

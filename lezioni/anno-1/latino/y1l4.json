@@ -1,0 +1,174 @@
+{
+  "id": "y1l4",
+  "titolo": "La quarta declinazione",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Sei casi, due numeri, e una forma, fructus, che compare in sei posti diversi della tabella. La quarta declinazione ha pochi nomi ma molto frequenti: esercito, senato, mano, casa.",
+    "goals": [
+      "Riconoscere i nomi di quarta declinazione dall'enunciato",
+      "Declinare fructus, manus, domus e il neutro cornu",
+      "Risolvere l'ambiguità di -us con la concordanza",
+      "Usare domus come i nomi di città (domi, domum, domo)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "I nomi di <b>quarta declinazione</b> hanno il genitivo singolare in <b>-us</b>. Enunciato tipico: <b>fructus, -us, m.</b> (frutto), <b>exercitus, -us, m.</b> (esercito), <b>senatus, -us, m.</b> (senato), <b>manus, -us, f.</b> (mano), <b>domus, -us, f.</b> (casa). Quasi tutti terminano in <b>-us</b> e sono maschili; i neutri terminano in <b>-u</b> (<b>cornu, -us</b>, corno; <b>genu, -us</b>, ginocchio). Eccezioni di genere da ricordare: <b>manus</b>, <b>domus</b> e <b>tribus</b> sono <b>femminili</b>, anche se escono in -us. Le desinenze: singolare <b>-us, -us, -ui, -um, -u, -us</b>; plurale <b>-us, -uum, -ibus, -us, -ibus, -us</b>. Il tema è <b>fructu-</b>: la <b>u</b> è la vocale tematica, come la a di rosa e la o di lupus. Nota il dativo e ablativo plurale in <b>-ibus</b>, già visto nella 3ª declinazione.",
+      "approfondimento": "Il neutro in -u segue un'altra logica, la stessa dei neutri delle altre declinazioni: nominativo, accusativo e vocativo sono uguali, e al plurale terminano in <b>-a</b> (<i>cornua</i>). La regola «neutri in -a al plurale» vale quindi per tutte le declinazioni che hai studiato.",
+      "spiegazioni_alternative": [
+        "Quarta declinazione: gen. sing. in -us. Maschili in -us, neutri in -u; femminili: manus, domus, tribus.",
+        "Desinenze: -us -us -ui -um -u -us / -us -uum -ibus -us -ibus -us."
+      ],
+      "esempio_svolto": [
+        "Declinare exercitus al genitivo plurale",
+        "Enunciato: exercitus, -us, m. Tema: exercitu-.",
+        "Genitivo plurale: desinenza -uum.",
+        "Forma: <b>exercituum</b>, «degli eserciti»."
+      ],
+      "prova": {
+        "domanda": "Quale forma è un ablativo singolare di «manus, -us, f.»?",
+        "opzioni": [
+          "manibus, con la desinenza plurale -ibus",
+          "manus, uguale al nominativo singolare",
+          "manui, con la desinenza -ui del dativo",
+          "manu, con la desinenza -u della 4ª declinazione"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "L'ablativo singolare della 4ª è -u: manu, «con la mano». Manui è dativo singolare, manibus è dativo e ablativo plurale, manus è nominativo, genitivo o vocativo singolare e nominativo, accusativo o vocativo plurale."
+      },
+      "perche": "Perché -us compare in tanti posti? Perché in latino alcune desinenze si sono fuse nel tempo. Il costo per te è l'ambiguità di <b>fructus</b>: singolare (nominativo, genitivo, vocativo) o plurale (nominativo, accusativo, vocativo). La soluzione è sempre la stessa: la <b>concordanza</b> con verbo e aggettivi.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il problema pratico è <b>fructus</b>: nominativo, genitivo e vocativo singolare; nominativo, accusativo e vocativo plurale. Come si decide? 1) Guarda il <b>verbo</b>: se è singolare (<i>exercitus venit</i>) il nome è singolare; se è plurale (<i>exercitus venerunt</i>) è plurale. 2) Guarda l'<b>aggettivo</b> concordato: <i>exercitus magnus</i> (singolare), <i>exercitus magnos</i> (accusativo plurale: <i>magnos</i> è accusativo plurale maschile). 3) Il <b>significato</b> e l'ordine della frase aiutano a distinguere soggetto e oggetto. Esempio: <b>Magistratus senatum convocaverunt.</b> <i>Magistratus</i> è nominativo plurale (verbo plurale), <i>senatum</i> è accusativo singolare: «I magistrati convocarono il senato.» Un altro esempio: <b>Milites manibus pugnaverunt.</b> <i>Manibus</i> è ablativo plurale di mezzo: «I soldati combatterono con le mani.»",
+      "approfondimento": "Un trucco per ricordare: se in una frase compaiono due nomi in -us, uno solo può essere soggetto. L'altro è un genitivo, un accusativo plurale o un vocativo. Cerca quello che concorda con il verbo e un eventuale aggettivo; l'altro, di solito, va dopo.",
+      "spiegazioni_alternative": [
+        "fructus = 6 posti nella tabella. Decidi con: verbo, aggettivo, significato.",
+        "Soggetto = concorda con il verbo. Oggetto = accusativo. Il resto = complementi."
+      ],
+      "esempio_svolto": [
+        "Tradurre Exercitus Romanus in Galliam venit",
+        "exercitus: soggetto; Romanus: aggettivo concordato in nominativo singolare (verbo singolare).",
+        "in + accusativo (Galliam): moto a luogo. venit: perfetto di venio (veni), 3ª singolare.",
+        "Traduzione: «L'esercito romano venne in Gallia.»"
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Gallorum equitatus Romanos impetu vicit»? (equitatus, -us, m., cavalleria; impetus, -us, m., assalto; vinco, vici)",
+        "opzioni": [
+          "La cavalleria dei Galli vinse i Romani con un assalto",
+          "I Romani vinsero la cavalleria dei Galli con un assalto",
+          "La cavalleria dei Galli vince i Romani con un assalto",
+          "La cavalleria dei Galli vinse i Romani con molti assalti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "equitatus (nominativo sing., soggetto), Romanos (accusativo plurale), impetu (ablativo singolare di mezzo), vicit (perfetto). Le altre inverti ruoli, tempo o numero."
+      },
+      "perche": "Il metodo non cambia: il verbo guida. Il verbo concorda con il soggetto per persona e numero, quindi ti dice quali forme di -us sono nominativi e quali no. Poi trovi l'oggetto, poi i complementi.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Domus</b> è il nome più importante della 4ª declinazione e ha forme <b>miste</b> con la 2ª: ablativo singolare <b>domo</b> (non domu), accusativo plurale <b>domos</b> o <b>domus</b>, genitivo plurale <b>domuum</b> o <b>domorum</b>. Come i nomi di città, <b>domus</b> ha un <b>locativo</b>: <b>domi</b> (a casa), e nei complementi di luogo non vuole preposizione: <b>domum</b> (a casa, moto a luogo), <b>domo</b> (da casa, moto da luogo). Esempi: <i>Domi manet</i> (Rimane a casa), <i>Domum redit</i> (Torna a casa), <i>Domo discedit</i> (Parte da casa). Se aggiungi un aggettivo, la regola resta: <i>in domo Caesaris</i> (nella casa di Cesare) vuole la preposizione, perché non è più il semplice «a casa». Altri nomi di 4ª frequenti sono <b>senatus</b>, <b>metus</b> (paura), <b>adventus</b> (arrivo), <b>magistratus</b>, <b>exercitus</b>, <b>portus</b> (porto), <b>lacus</b> (lago), <b>spiritus</b> (soffio), <b>usus</b> (uso), <b>motus</b> (movimento), <b>casus</b> (caso). Molti sono nomi d'azione derivati da un verbo: <i>venio → adventus</i>.",
+      "approfondimento": "Il nome di città con complementi di luogo senza preposizione (<i>Romam</i>, <i>Roma</i>, <i>Romae</i>) e <b>domus</b> (e <b>rus</b>, «campagna») seguono la stessa regola: moto a luogo = accusativo, moto da luogo = ablativo, stato in luogo = locativo (genitivo o ablativo). Questa regola vale però solo per i complementi di luogo; negli altri casi domus è un nome come gli altri.",
+      "spiegazioni_alternative": [
+        "domi = a casa; domum = a casa (moto); domo = da casa. Nessuna preposizione.",
+        "in domo = nella casa (con aggettivo o genitivo e preposizione)."
+      ],
+      "esempio_svolto": [
+        "Tradurre Pueri domum redierunt",
+        "domum: accusativo senza preposizione = moto a luogo («a casa»).",
+        "redierunt: perfetto di redeo (redii), 3ª plurale, «tornarono».",
+        "Traduzione: «I ragazzi tornarono a casa.» Non «la casa»: la regola dei luoghi ha la precedenza."
+      ],
+      "prova": {
+        "domanda": "Quale forma significa «da casa» (moto da luogo)?",
+        "opzioni": [
+          "domum, accusativo senza preposizione",
+          "domo, ablativo senza preposizione",
+          "domi, locativo senza preposizione",
+          "domus, nominativo, perché è sempre uguale"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Moto da luogo = ablativo: domo. Domum è moto a luogo, domi stato in luogo."
+      },
+      "perche": "<b>Domus</b> è irregolare perché accanto alle forme della 4ª aveva forme della 2ª declinazione, e la lingua ha conservato entrambe. Per i complementi di luogo non servono eccezioni da imparare a caso: basta applicare la regola dei nomi di città.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale caso e numero ha «fructuum» in «fructuum copia»?",
+      "opzioni": [
+        "Dativo plurale, di 4ª declinazione",
+        "Genitivo singolare, di 2ª declinazione",
+        "Genitivo plurale, di 4ª declinazione",
+        "Accusativo plurale, di 4ª declinazione"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Genitivo plurale, di 4ª declinazione",
+      "spiegazione": "La desinenza -uum è il genitivo plurale della 4ª: «abbondanza di frutti»."
+    },
+    {
+      "domanda": "Dativo singolare di «manus, -us, f.»?",
+      "opzioni": [
+        "manu, che è la forma dell'ablativo",
+        "manum, che è accusativo",
+        "manibus, che è plurale",
+        "manui, con la desinenza -ui"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "manui, con la desinenza -ui",
+      "spiegazione": "Il dativo singolare della 4ª è -ui: manui. Manu è ablativo singolare."
+    },
+    {
+      "domanda": "Traduci «Milites manibus pugnaverunt».",
+      "opzioni": [
+        "I soldati combatterono con le mani",
+        "Le mani combatterono contro i soldati",
+        "Il soldato ha combattuto con le mani",
+        "I soldati combatterono con la mano"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I soldati combatterono con le mani",
+      "spiegazione": "milites è nominativo plurale, manibus è ablativo plurale di mezzo, pugnaverunt è perfetto 3ª plurale. Le altre risposte scambiano ruoli, numero del soggetto o numero del complemento."
+    },
+    {
+      "domanda": "«Consul senatui epistulam dedit.» Che funzione ha «senatui»?",
+      "opzioni": [
+        "Genitivo singolare, specificazione: «del senato»",
+        "Dativo singolare, termine: «al senato»",
+        "Nominativo plurale, soggetto: «i senatori»",
+        "Ablativo singolare, mezzo: «con il senato»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Dativo singolare, termine: «al senato»",
+      "spiegazione": "-ui è la desinenza di dativo singolare della 4ª: il console diede (dedit, perfetto di do) la lettera al senato. Il genitivo sarebbe senatus, l'ablativo senatu."
+    },
+    {
+      "domanda": "Quante forme diverse ha «fructus, -us, m.» in tutta la declinazione (singolare e plurale, vocativo incluso)?",
+      "risposta_numerica": 6,
+      "tolleranza": 0,
+      "suggerimento": "Elenca: fructus, fructui, fructum, fructu, fructuum, fructibus.",
+      "spiegazione": "Sei forme: fructus, fructui, fructum, fructu (singolare e plurale) e fructuum, fructibus (solo plurale)."
+    },
+    {
+      "domanda": "Tra i nomi lupus, manus, exercitus, servus, cornu, domus, senatus, murus, quanti hanno l'enunciato di 4ª declinazione (genitivo in -us)?",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "Lupus, servus e murus hanno il genitivo in -i.",
+      "spiegazione": "manus, exercitus, cornu, domus, senatus: 5. lupus, servus, murus sono di 2ª (lupi, servi, muri)."
+    },
+    {
+      "domanda": "Quale frase significa «torniamo a casa»?",
+      "opzioni": [
+        "Domo redimus, con l'ablativo",
+        "Domi redimus, con il locativo",
+        "Domum redimus, con l'accusativo",
+        "Domus redimus, con il nominativo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Domum redimus, con l'accusativo",
+      "spiegazione": "Moto a luogo con domus: accusativo senza preposizione, domum. Domo sarebbe «da casa», domi «a casa» (stato in luogo), domus un nominativo."
+    }
+  ]
+}

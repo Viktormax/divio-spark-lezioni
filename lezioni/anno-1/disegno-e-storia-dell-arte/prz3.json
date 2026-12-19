@@ -1,0 +1,139 @@
+{
+  "id": "prz3",
+  "titolo": "Leggere un disegno tecnico e quotare",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "Un artigiano riceve tre disegni e deve costruire il pezzo. Deve poter capire forma e misure senza fare domande: è questa la forza del disegno tecnico.",
+    "goals": [
+      "Leggere le quote",
+      "Passare dalla scala alle misure reali",
+      "Disegnare un'insieme di viste in scala",
+      "Controllare la coerenza tra le viste"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>La quotatura.</b> Le <b>quote</b> sono le misure scritte sul disegno. Regole: ogni quota si scrive <b>una sola volta</b>; si usano <b>linee di misura</b> sottili con frecce e <b>linee di riferimento</b> che escono dal contorno senza toccarlo; le misure sono in <b>millimetri</b> (senza scrivere \"mm\"); si scrivono sopra la linea di misura; i diametri hanno il simbolo <b>Ø</b>, i raggi <b>R</b>. Le quote sono sempre quelle <b>reali</b>, indipendentemente dalla scala del disegno. Si mettono le quote dove la forma si vede meglio: la larghezza e l'altezza in PV, la profondità in PO.",
+      "spiegazioni_alternative": [
+        "Quota = misura vera, in mm, scritta una volta sola.",
+        "Ø = diametro, R = raggio."
+      ],
+      "esempio_svolto": [
+        "Quotare una scatola",
+        "50 (larghezza), 40 (altezza) in PV; 30 (profondità) in PO. Totale: 3 quote per tre viste."
+      ],
+      "prova": {
+        "domanda": "In un disegno in scala 1:2, una quota 80 indica…",
+        "opzioni": [
+          "80 mm reali",
+          "40 mm reali",
+          "160 mm reali",
+          "80 cm"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Le quote sono sempre le misure reali."
+      },
+      "perche": "Quote duplicate possono contraddirsi: se le due quote di uno stesso lato non coincidono, chi costruisce non sa quale seguire. Una sola quota per misura elimina il problema."
+    },
+    {
+      "testo": "<b>Controlli di coerenza.</b> Prima di consegnare un disegno controlla: (1) le tre viste hanno le stesse dimensioni nelle parti corrispondenti (larghezza di PV = larghezza di PO; altezza di PV = altezza di PL; profondità di PO = profondità di PL); (2) gli spigoli nascosti sono tratteggiati; (3) c'è la scala; (4) le quote sono tutte presenti e non duplicate; (5) gli assi di simmetria ci sono. Un disegno tecnico è un documento: va letto da un'altra persona senza spiegazioni.",
+      "spiegazioni_alternative": [
+        "Controlla le 3 coincidenze: larghezza, altezza, profondità.",
+        "Scala e quote sempre presenti."
+      ],
+      "esempio_svolto": [
+        "Errore",
+        "PV larga 50, PO larga 48: c'è un errore, perché le due larghezze devono coincidere."
+      ],
+      "prova": {
+        "domanda": "La profondità di un oggetto si legge sia in PO sia in…",
+        "opzioni": [
+          "PL",
+          "PV",
+          "nessun'altra vista",
+          "nella scala"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "PL ha larghezza uguale alla profondità."
+      },
+      "perche": "Il disegno è una forma di comunicazione: la \"lista di controllo\" è la stessa che usano gli studi di progettazione."
+    },
+    {
+      "testo": "<b>Esempio completo.</b> Un blocco di legno 60 × 40 × 30 mm da disegnare in scala 1:2 su un foglio A4. Dimensioni sul foglio: 30 × 20 × 15 mm. PV: rettangolo 30 × 15 mm; PL: rettangolo 20 × 15 mm; PO: rettangolo 30 × 20 mm. Le tre viste vanno allineate con le linee di richiamo; le quote sono 60, 40 e 30 (le misure vere). Se il blocco ha un foro cilindrico passante, nella vista dove si vede è un cerchio; nelle altre è disegnato con due linee tratteggiate (parti nascoste). Rifai il disegno con il simulatore per verificare le proporzioni.",
+      "spiegazioni_alternative": [
+        "Divide ogni misura per il denominatore della scala.",
+        "Le quote restano quelle vere (60, 40, 30)."
+      ],
+      "esempio_svolto": [
+        "Conversione",
+        "Blocco 60×40×30 in scala 1:2: sul foglio 30×20×15 mm."
+      ],
+      "prova": {
+        "domanda": "Un blocco 60×40×30 mm in scala 1:2: la larghezza sul foglio è…",
+        "opzioni": [
+          "30 mm",
+          "60 mm",
+          "120 mm",
+          "15 mm"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "60 ÷ 2 = 30."
+      },
+      "perche": "Mettere insieme scala, viste e quote è l'esercizio completo: se tutto torna, il pezzo si può costruire.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un blocco di 60 mm in scala 1:2 sul foglio misura (mm)…",
+      "risposta_numerica": 30,
+      "tolleranza": 0,
+      "suggerimento": "Divido per 2.",
+      "spiegazione": "60 ÷ 2 = 30."
+    },
+    {
+      "domanda": "Le quote in un disegno in scala sono…",
+      "opzioni": [
+        "le misure reali",
+        "le misure sul foglio",
+        "sempre in cm",
+        "facoltative"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "le misure reali",
+      "spiegazione": "Indicano l'oggetto vero."
+    },
+    {
+      "domanda": "Il simbolo del diametro è…",
+      "opzioni": [
+        "Ø",
+        "R",
+        "D",
+        "∅∅"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Ø",
+      "spiegazione": "Convenzione."
+    },
+    {
+      "domanda": "Se la larghezza in PV è 50 e in PO è 48, il disegno…",
+      "opzioni": [
+        "ha un errore",
+        "è corretto",
+        "è in scala diversa",
+        "non ha PO"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ha un errore",
+      "spiegazione": "Devono coincidere."
+    },
+    {
+      "domanda": "Una stanza di 5 m in scala 1:100 misura sul foglio (cm)…",
+      "risposta_numerica": 5,
+      "tolleranza": 0,
+      "suggerimento": "500 cm ÷ 100.",
+      "spiegazione": "5 cm."
+    }
+  ]
+}

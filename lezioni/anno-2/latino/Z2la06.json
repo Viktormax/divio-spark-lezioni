@@ -1,0 +1,248 @@
+{
+  "id": "Z2la06",
+  "titolo": "Is, hic, ille, idem, ipse: i dimostrativi in uso",
+  "anno": 2,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "«Eum vidi.» Chi ho visto? Non c'è nessun nome: c'è solo un pronome. Il latino non ha «lui», «lo», «gli» come parole separate. Ha un solo pronome per tutte le terze persone: is, ea, id.",
+    "goals": [
+      "Usare is, ea, id come pronome di terza persona",
+      "Distinguere hic, iste, ille",
+      "Tradurre «hic... ille» come «questo... quello»",
+      "Declinare idem e ipse"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "In latino non esiste un pronome personale di terza persona. Si usa il dimostrativo <b>is, ea, id</b>. «<b>Eum</b> vidi» = «<b>Lo</b> vidi». «<b>Ei</b> librum dedi» = «<b>Gli</b> diedi il libro». «Mater <b>eorum</b>» = «la madre <b>di loro</b>». <b>Is</b> sostituisce un nome già detto. Concorda per genere e numero con ciò che sostituisce, ma il caso dipende dalla funzione: l'oggetto va all'accusativo, il termine al dativo. Se il nome non c'è, si traduce in base al contesto: «lui, lei, essi, loro».",
+      "spiegazioni_alternative": [
+        "is = lui; ea = lei; id = ciò; ei/ii = loro; eae = loro (f.).",
+        "Genere/numero come il nome ripreso; caso dalla funzione."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Marcum vidi; eum laudavi»",
+        "<b>Eum</b>: accusativo di is, riprende Marcum.",
+        "Tutti e due i verbi al perfetto.",
+        "«Vidi Marco; lo lodai»."
+      ],
+      "prova": {
+        "domanda": "In «Puellam vidi; ei donum dedi» che cosa vuol dire «ei»?",
+        "opzioni": [
+          "Lei (nominativo)",
+          "A lei (dativo di ea)",
+          "Con lei (ablativo)",
+          "Di lei (genitivo)"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "ei è il dativo singolare di is, ea, id. Riprende puellam e vale «a lei»."
+      },
+      "perche": "Is, ea, id è il «lui, lei, esso». Nella frase italiana sono pronomi atoni (lo, la, gli, le); in latino sono forme di is.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Is</b> viene spesso prima di un relativo: «<b>is qui</b>» = «colui che»; «<b>ea quae</b>» = «le cose che»; «<b>id quod</b>» = «ciò che». Esempi: «<b>Eum qui venit</b> laudo» (lodo colui che viene). «<b>Ea quae</b> vides pulchra sunt» (le cose che vedi sono belle). «<b>Id quod</b> dicis verum est» (ciò che dici è vero). Il pronome fa da antecedente e il relativo spiega chi o che cosa. Per tradurre: 1) trova l'antecedente (is, ea, id); 2) trova il relativo; 3) traduci con «colui che», «ciò che», «coloro che».",
+      "spiegazioni_alternative": [
+        "is qui = colui che; ea quae = le cose che / coloro che (f.); id quod = ciò che.",
+        "Se manca il nome, is + qui è la soluzione."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Ei qui laborant laudantur»",
+        "<b>Ei qui</b>: «coloro che» (ei = nominativo plurale).",
+        "<b>Laborant</b>: presente, 3ª plurale.",
+        "«Coloro che lavorano sono lodati»."
+      ],
+      "prova": {
+        "domanda": "«Id quod dicis verum est» significa:",
+        "opzioni": [
+          "Questo che dici è lui",
+          "Ciò dice il vero",
+          "Lui dice che è vero",
+          "Ciò che dici è vero"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "id quod = «ciò che». Il verbo dicis è 2ª singolare: «tu dici»."
+      },
+      "perche": "La coppia is... qui si può sempre sciogliere in «colui che», «colei che», «coloro che», «ciò che».",
+      "interattivo": true
+    },
+    {
+      "testo": "Tre dimostrativi per indicare <b>vicino</b> e <b>lontano</b>. <b>Hic, haec, hoc</b>: «questo», vicino a chi parla (o l'ultimo nominato). <b>Iste, ista, istud</b>: «codesto», vicino a chi ascolta, spesso con nota di disprezzo. <b>Ille, illa, illud</b>: «quello», lontano, o il primo nominato (anche «quel famoso»). Hic e ille insieme: «Cicero et Caesar clari fuerunt: <b>hic</b> imperator, <b>ille</b> orator.» «Cicerone e Cesare furono famosi: <b>questo</b> (Cesare) condottiero, <b>quello</b> (Cicerone) oratore.» Hic indica l'ultimo nome della frase, ille il primo. Come aggettivi concordano col nome: «hic puer»; come pronomi stanno da soli: «hic venit» (costui viene).",
+      "spiegazioni_alternative": [
+        "hic = il più vicino (ultimo nominato); ille = il più lontano (primo nominato).",
+        "Aggettivo: hic liber. Pronome: hic venit."
+      ],
+      "esempio_svolto": [
+        "Decidere chi è «hic» in «Marcus et Paulus amici sunt: hic fortis, ille sapiens»",
+        "Ultimo nome citato: Paulus → hic = Paolo.",
+        "Primo nome: Marcus → ille = Marco.",
+        "«Paolo è forte, Marco è saggio»."
+      ],
+      "prova": {
+        "domanda": "«Haec urbs magna est, illa parva». Che cosa significa?",
+        "opzioni": [
+          "Quella città è questa",
+          "Le città sono grandi",
+          "Questa città è piccola, quella è grande",
+          "Questa città è grande, quella è piccola"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "haec = questa (vicina); illa = quella (lontana)."
+      },
+      "perche": "Per ricordare: hic = «qui», ille = «là». L'ultimo nome citato è il più vicino, il primo è il più lontano.",
+      "interattivo": true
+    },
+    {
+      "testo": "Altri due: <b>idem, eadem, idem</b> («lo stesso, il medesimo») e <b>ipse, ipsa, ipsum</b> («stesso», in persona, rafforzativo). <b>Idem</b> è formato da is + -dem: «<b>idem puer</b>» = «lo stesso ragazzo». Occhio all'accusativo: <b>eundem, eandem, idem</b> (non eumdem). <b>Ipse</b> rafforza: «<b>ipse Caesar</b>» = «Cesare in persona». «Ipsa puella» = «la ragazza stessa». Non è riflessivo: «Se laudat» significa «loda sé stesso»; «Ipse laudat» significa «egli stesso loda». Tradurre bene: idem = «lo stesso (che prima)», ipse = «proprio / in persona / da solo».",
+      "spiegazioni_alternative": [
+        "idem, eadem, idem; accusativo eundem, eandem, idem.",
+        "ipse rafforza il nome; non va confuso con se."
+      ],
+      "esempio_svolto": [
+        "Tradurre «Idem puer venit» e «Ipse puer venit»",
+        "<b>Idem puer</b>: «lo stesso ragazzo» (come quello di prima).",
+        "<b>Ipse puer</b>: «il ragazzo in persona».",
+        "«Viene lo stesso ragazzo» / «Viene il ragazzo in persona»."
+      ],
+      "prova": {
+        "domanda": "«Ipse dominus venit» significa:",
+        "opzioni": [
+          "Il padrone vede sé stesso",
+          "Lo stesso padrone venne",
+          "Il padrone stesso lo vede",
+          "Il padrone in persona viene"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "ipse rafforza dominus: «il padrone in persona»."
+      },
+      "perche": "Idem dice «uguale a un altro»; ipse dice «proprio lui, non un altro».",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si traduce «eam vidi»?",
+      "opzioni": [
+        "Lei vide",
+        "Vidi quella cosa",
+        "La vidi",
+        "Vidi sé stessa"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "La vidi",
+      "spiegazione": "eam è accusativo singolare femminile di is: «la»."
+    },
+    {
+      "domanda": "«Ea quae dicis falsa sunt» significa:",
+      "opzioni": [
+        "Lei dice cose false",
+        "Le cose che dice sono false",
+        "Le cose che dici sono false",
+        "Quella cosa è falsa"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Le cose che dici sono false",
+      "spiegazione": "ea quae = «le cose che»; dicis = «tu dici»."
+    },
+    {
+      "domanda": "Qual è l'accusativo singolare maschile di «idem»?",
+      "opzioni": [
+        "idem",
+        "eodem",
+        "eundem",
+        "eumdem"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "eundem",
+      "spiegazione": "idem = is + dem; all'accusativo eum + dem diventa eundem."
+    },
+    {
+      "domanda": "«Marcus et Paulus venerunt: hic laetus, ille tristis». Chi è triste?",
+      "opzioni": [
+        "Entrambi",
+        "Marco: ille indica il primo nome",
+        "Paolo: hic indica il primo nome",
+        "Non si può dire"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Marco: ille indica il primo nome",
+      "spiegazione": "ille = il più lontano = primo nominato (Marcus). Hic = Paulus."
+    },
+    {
+      "domanda": "«Ipsa puella» significa:",
+      "opzioni": [
+        "La ragazza stessa a sé",
+        "Quella ragazza",
+        "La stessa ragazza di prima",
+        "La ragazza in persona"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "La ragazza in persona",
+      "spiegazione": "ipse rafforza il nome. Non è idem."
+    },
+    {
+      "domanda": "Quale parola significa «di loro» riferito a persone (maschile plurale)?",
+      "opzioni": [
+        "eorum",
+        "eius",
+        "earum",
+        "eis"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "eorum",
+      "spiegazione": "eorum è il genitivo plurale maschile di is. earum è femminile."
+    },
+    {
+      "domanda": "Nella frase «Ea quae vides, pulchra sunt» quante parole sono forme di is, ea, id?",
+      "risposta_numerica": 1,
+      "tolleranza": 0,
+      "suggerimento": "Cerca solo la forma del pronome is, ea, id.",
+      "spiegazione": "Solo «ea» (1). Quae è relativo, pulchra è aggettivo."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2la-06-a",
+      "type": "completa",
+      "lez": "Z2la06",
+      "liv": "base",
+      "titolo": "Is, ea, id",
+      "q": "Completa con la forma di is, ea, id e traduci.",
+      "righe": [
+        "Accusativo singolare maschile: {{t:eum}}",
+        "Genitivo plurale femminile: {{t:earum}}",
+        "Dativo singolare (tutti i generi): {{t:ei}}",
+        "«Marcum vidi; eum laudavi». Traduci: {{r:Vidi Marco; lo lodai|Ho visto Marco; l'ho lodato|Vidi Marco e lo lodai}}"
+      ]
+    },
+    {
+      "id": "esz2la-06-b",
+      "type": "completa",
+      "lez": "Z2la06",
+      "liv": "medio",
+      "titolo": "Hic, ille, idem, ipse",
+      "q": "Scegli il significato giusto.",
+      "righe": [
+        "<b>Haec urbs magna est, illa parva.</b> «illa» significa {{s:questa|*quella|la stessa}}.",
+        "<b>Ipse Caesar venit.</b> «ipse» significa {{s:lo stesso|*in persona|quello}}.",
+        "<b>Idem puer venit.</b> «idem» significa {{s:*lo stesso|in persona|questo}}.",
+        "<b>Eos qui laborant laudo.</b> «eos qui» significa {{s:*coloro che|ciò che|colui che}}.",
+        "Accusativo singolare maschile di «idem»: {{t:eundem}}"
+      ]
+    },
+    {
+      "id": "esz2la-06-c",
+      "type": "completa",
+      "lez": "Z2la06",
+      "liv": "verifica",
+      "titolo": "Traduzioni con i dimostrativi",
+      "q": "Traduci le frasi.",
+      "righe": [
+        "<b>Ea quae dicis falsa sunt.</b>",
+        "Traduci: {{r:Le cose che dici sono false|Ciò che dici è falso|Le cose che dici sono sbagliate}}",
+        "<b>Is qui laborat laudatur.</b>",
+        "Traduci: {{r:Colui che lavora è lodato|Chi lavora è lodato|Colui che lavora viene lodato}}",
+        "<b>Cicero et Caesar clari fuerunt: hic imperator, ille orator.</b> Chi era l'oratore? {{s:*Cicerone|Cesare}}"
+      ]
+    }
+  ]
+}

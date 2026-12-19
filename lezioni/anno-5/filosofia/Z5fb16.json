@@ -1,0 +1,513 @@
+{
+  "id": "Z5fb16",
+  "titolo": "Popper: falsificazione e società aperta",
+  "anno": 5,
+  "materia": "Filosofia",
+  "introduzione": {
+    "hook": "Nel 1697 l'esploratore olandese Willem de Vlamingh vede in Australia occidentale dei cigni neri. Per secoli gli europei erano stati certi che «tutti i cigni sono bianchi»: mille osservazioni a favore. Ne bastò una contraria. Karl Popper parte da qui per dire che cosa distingue la scienza.",
+    "goals": [
+      "Spiegare il problema dell'induzione e l'asimmetria fra conferma e smentita",
+      "Definire la falsificabilità e il criterio di demarcazione",
+      "Descrivere congetture, confutazioni e corroborazione",
+      "Presentare critiche e alternative (Duhem-Quine, Kuhn, Lakatos, Feyerabend)",
+      "Spiegare società aperta e paradosso della tolleranza"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Karl Popper</b> (1902-1994) nasce a Vienna in una famiglia di origine ebraica. Frequenta gli ambienti vicini al Circolo, ma non ne fa parte. Nel 1934 pubblica <i>Logica della scoperta scientifica</i> (datato 1935). Nel 1937 emigra in Nuova Zelanda, dove scrive <i>La società aperta e i suoi nemici</i> (1945). Dal 1946 insegna a Londra. Il suo punto di partenza è <b>Hume</b> (Z4): l'induzione, cioè il passaggio da casi osservati a leggi universali, non ha una giustificazione logica.",
+      "spiegazioni_alternative": [
+        "Induzione = dai casi alla legge. Hume: non si giustifica logicamente. Popper: la scienza non usa l'induzione per provare."
+      ],
+      "esempio_svolto": [
+        "Il problema dell'induzione",
+        "Ho visto il Sole sorgere ogni giorno.",
+        "Concludo: «sorgerà anche domani».",
+        "Hume: questo passaggio non è logicamente necessario."
+      ],
+      "prova": {
+        "domanda": "Che cosa sostiene Hume sull'induzione?",
+        "opzioni": [
+          "Che è l'unico metodo valido in tutte le scienze",
+          "Che dimostra con certezza le leggi di natura",
+          "Che non ha una giustificazione logica necessaria",
+          "Che coincide con la deduzione"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "L'esperienza passata non garantisce il futuro."
+      },
+      "perche": "Popper rovescia il problema: se l'induzione non si può giustificare, la scienza non può essere fatta di induzioni. Deve funzionare in un altro modo.",
+      "interattivo": true
+    },
+    {
+      "testo": "La logica offre una <b>asimmetria</b>. Mille cigni bianchi non <b>provano</b> che «tutti i cigni sono bianchi»; un solo cigno nero la <b>confuta</b>. Quindi, secondo Popper, una teoria non può essere verificata in modo definitivo, ma può essere <b>smentita</b>. Una teoria è <b>scientifica</b> se è <b>falsificabile</b>: se indica quali osservazioni la smentirebbero. È il suo <b>criterio di demarcazione</b>: distingue la scienza da ciò che non lo è. Attenzione: «non scientifica» non vuol dire «senza senso». Qui Popper prende le distanze dal Circolo.",
+      "spiegazioni_alternative": [
+        "Falsificabile = può essere smentita da una possibile osservazione.",
+        "Criterio di demarcazione = linea fra scienza e non scienza."
+      ],
+      "esempio_svolto": [
+        "Falsificabile o no?",
+        "«Domani a Cagliari ci saranno più di 30 °C a mezzogiorno»: si controlla, può essere falsa.",
+        "«Gli spiriti influenzano il destino in modi che nessuno può osservare»: nessuna osservazione la smentisce.",
+        "La prima è scientifica nel senso di Popper, la seconda no."
+      ],
+      "prova": {
+        "domanda": "Che cosa rende scientifica una teoria per Popper?",
+        "opzioni": [
+          "Indica osservazioni che potrebbero smentirla",
+          "È stata verificata in moltissimi casi",
+          "È approvata da tutta la comunità scientifica",
+          "È espressa con formule matematiche precise"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La falsificabilità è il criterio di demarcazione."
+      },
+      "perche": "Una teoria forte corre rischi: fa previsioni che potrebbero risultare false. Per Popper una teoria che non può essere smentita da nulla non è un merito, ma un difetto.",
+      "interattivo": true
+    },
+    {
+      "testo": "Un caso classico: il <b>29 maggio 1919</b>, durante un'eclissi di Sole, Arthur Eddington e altri misurano la posizione di alcune stelle vicine al Sole. Per la gravitazione newtoniana la luce sarebbe deviata di circa <b>0,87 secondi d'arco</b>; per la relatività generale di Einstein, il doppio, circa <b>1,75</b>. Le misure danno valori più vicini a Einstein. Per Popper è una <b>previsione rischiosa</b>: poteva fallire. Ne uscì <b>corroborata</b>, non provata.",
+      "approfondimento": "Gli storici notano che le misure del 1919 avevano incertezze e che la loro interpretazione fu discussa. Il caso resta un esempio didattico di previsione che poteva fallire.",
+      "spiegazioni_alternative": [
+        "Previsione rischiosa = poteva essere smentita. Corroborata = ha superato il test, per ora.",
+        "Newton: 0,87″. Einstein: 1,75″. Misura: più vicina a Einstein."
+      ],
+      "esempio_svolto": [
+        "Il rapporto fra le due previsioni",
+        "Einstein: 1,75 secondi d'arco.",
+        "Newton: 0,87 secondi d'arco.",
+        "1,75 diviso 0,87 è circa 2: la previsione relativistica è circa il doppio."
+      ],
+      "prova": {
+        "domanda": "Perché l'eclissi del 1919 è un buon esempio per Popper?",
+        "opzioni": [
+          "Dimostrò in modo definitivo la verità della relatività",
+          "Mostrò che le teorie scientifiche non si possono controllare",
+          "Confermò la gravitazione di Newton",
+          "La teoria di Einstein faceva una previsione che poteva risultare falsa"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il rischio di smentita rende forte la corroborazione."
+      },
+      "perche": "La teoria di Einstein si esponeva a una smentita. Popper la contrappone a teorie che «spiegano tutto» e non rischiano nulla (vedi astrologia, e per lui anche le teorie di Freud, Adler e Marx così come venivano usate)."
+    },
+    {
+      "testo": "Per Popper la scienza procede per <b>congetture e confutazioni</b>: si propongono ipotesi audaci, si cercano controlli severi, si eliminano gli errori. Una teoria sopravvissuta è <b>corroborata</b>, mai definitivamente vera. Evitare le <b>ipotesi ad hoc</b>: modifiche fatte solo per salvare la teoria dalla smentita. Leggi la tesi in parafrasi.",
+      "spiegazioni_alternative": [
+        "Metodo: congettura, controllo severo, eliminazione dell'errore.",
+        "Ad hoc = aggiustamento per evitare la smentita."
+      ],
+      "esempio_svolto": [
+        "Un'ipotesi ad hoc",
+        "Teoria: «tutti i cigni sono bianchi».",
+        "Viene visto un cigno nero: «non è un vero cigno».",
+        "La correzione salva la teoria, ma la svuota: è ad hoc."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa che una teoria è «corroborata»?",
+        "opzioni": [
+          "È stata dimostrata in modo definitivo",
+          "Ha superato controlli severi, ma resta provvisoria",
+          "È stata approvata dalla maggioranza",
+          "È stata confermata in un solo esperimento"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Popper evita la parola «vera»: parla di teorie non ancora confutate."
+      },
+      "perche": "La visione popperiana è modesta e critica: la scienza è un cammino di errori eliminati, non una raccolta di verità definitive. Insegna anche a non temere la critica.",
+      "interattivo": true
+    },
+    {
+      "testo": "Popper è stato criticato. <b>Duhem e Quine</b>: un esperimento controlla un insieme di ipotesi, non una sola; quando un test fallisce non è chiaro quale parte rivedere. <b>Thomas Kuhn</b> (<i>La struttura delle rivoluzioni scientifiche</i>, 1962) osserva che gli scienziati di fatto lavorano dentro <b>paradigmi</b> e non abbandonano una teoria per una sola anomalia: dopo periodi di «scienza normale» ci sono <b>rivoluzioni</b>. <b>Lakatos</b> parla di «programmi di ricerca»; <b>Feyerabend</b> (<i>Contro il metodo</i>, 1975) nega che esista un metodo unico.",
+      "spiegazioni_alternative": [
+        "Kuhn = paradigmi e rivoluzioni. Popper = confutazioni. Duhem-Quine = non si testa mai una sola ipotesi."
+      ],
+      "esempio_svolto": [
+        "Una anomalia, due letture",
+        "Un pianeta non rispetta la traiettoria prevista.",
+        "Popper: la teoria è smentita, la si cambia.",
+        "Kuhn/Duhem-Quine: forse c'è un'altra causa (un altro pianeta?), si cerca prima di abbandonare la teoria."
+      ],
+      "prova": {
+        "domanda": "Che cos'è un «paradigma» per Kuhn?",
+        "opzioni": [
+          "L'insieme di teorie e metodi di una comunità",
+          "Una teoria provata una volta per tutte",
+          "Un metodo sperimentale unico e universale",
+          "Un errore di calcolo ripetuto da molti"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il paradigma orienta la «scienza normale» fino alla crisi."
+      },
+      "perche": "Le critiche non cancellano Popper: mostrano che il metodo scientifico è meno lineare di come lo descriveva. Il dibattito (Popper, Kuhn, Lakatos, Feyerabend) è uno dei grandi temi di epistemologia del Novecento.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con <i>La società aperta e i suoi nemici</i> (1945), scritta in esilio mentre in Europa trionfano totalitarismi, Popper applica lo stesso spirito critico alla politica. La società <b>chiusa</b> è tribale e autoritaria, in cui non si discute. La società <b>aperta</b> è quella in cui si critica e si cambia con riforme graduali, senza violenza: la democrazia è il sistema che permette di <b>cambiare governo senza spargimento di sangue</b>. Popper critica Platone, Hegel e Marx, ritenuti «nemici» perché puntano a progetti totali; le sue letture sono discusse dagli storici. Aggiunge il <b>paradosso della tolleranza</b>: tollerare tutto, anche gli intolleranti, distrugge la tolleranza.",
+      "approfondimento": "Le letture di Platone e Hegel proposte da Popper sono molto discusse: molti studiosi le considerano troppo polemiche. Il valore del libro sta più nel quadro generale (criticabilità, riformismo) che nei giudizi sui singoli autori.",
+      "spiegazioni_alternative": [
+        "Società aperta = si può criticare e cambiare. Società chiusa = si obbedisce a una verità unica.",
+        "Paradosso della tolleranza: non si può tollerare chi vuole eliminare la tolleranza."
+      ],
+      "esempio_svolto": [
+        "Due modi di cambiare governo",
+        "Società chiusa: un cambio avviene con la forza o non avviene.",
+        "Società aperta: si cambia con le elezioni.",
+        "Popper: la prova di una democrazia è che si possa mandare a casa un governo senza violenza."
+      ],
+      "prova": {
+        "domanda": "Che cos'è il paradosso della tolleranza?",
+        "opzioni": [
+          "Essere tolleranti con tutti porta sempre alla felicità",
+          "Più si tollera, più la società diventa chiusa",
+          "Tollerare tutto, anche chi vuole eliminare la tolleranza, la distrugge",
+          "La tolleranza non può essere definita in alcun modo"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Per salvare la tolleranza bisogna porle un limite."
+      },
+      "perche": "Il filo che lega Popper scienziato e Popper politico è la fallibilità: nessuno ha la verità in tasca, quindi bisogna poter criticare e correggere. Si collega a Locke, Mill e Arendt."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Che cosa dimostra il cigno nero secondo Popper?",
+      "opzioni": [
+        "Mille conferme provano definitivamente una legge",
+        "I cigni bianchi non esistono",
+        "Una sola osservazione può confutare una legge universale",
+        "L'osservazione non serve alla scienza"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Una sola osservazione può confutare una legge universale",
+      "spiegazione": "C'è un'asimmetria logica fra conferma e smentita."
+    },
+    {
+      "domanda": "Che cos'è il criterio di demarcazione?",
+      "opzioni": [
+        "Il criterio che distingue la scienza da ciò che non lo è",
+        "Il criterio che sceglie il miglior politico",
+        "Il criterio che divide la logica dalla matematica",
+        "Il criterio che definisce i confini degli Stati"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il criterio che distingue la scienza da ciò che non lo è",
+      "spiegazione": "Per Popper è la falsificabilità."
+    },
+    {
+      "domanda": "Quale delle seguenti teorie è falsificabile?",
+      "opzioni": [
+        "«Ogni evento ha una causa nascosta che nessuno potrà mai osservare»",
+        "«Qualsiasi risultato dimostra che la teoria è giusta»",
+        "«Il destino decide tutto, qualunque cosa accada»",
+        "«Questa sostanza fonde a 327 °C a pressione normale»"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "«Questa sostanza fonde a 327 °C a pressione normale»",
+      "spiegazione": "Si può controllare con una misura e potrebbe risultare falsa."
+    },
+    {
+      "domanda": "Perché l'eclissi del 1919 è un caso di previsione rischiosa?",
+      "opzioni": [
+        "Tutti avevano già accettato la teoria di Einstein da anni",
+        "Le due teorie davano valori diversi e Einstein poteva essere smentito",
+        "La misura era perfettamente certa in ogni dettaglio",
+        "Nessuna previsione era stata fatta prima dell'eclissi"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Le due teorie davano valori diversi e Einstein poteva essere smentito",
+      "spiegazione": "Il test poteva dare torto alla relatività."
+    },
+    {
+      "domanda": "Quale critica a Popper viene dagli studiosi della storia della scienza?",
+      "opzioni": [
+        "La scienza non usa mai l'osservazione dei fatti",
+        "La logica è inutile nella ricerca scientifica",
+        "Popper non conosceva abbastanza la fisica",
+        "Non si abbandona una teoria per una sola anomalia"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Non si abbandona una teoria per una sola anomalia",
+      "spiegazione": "È la critica di Kuhn: lavorano dentro paradigmi."
+    },
+    {
+      "domanda": "Perché la democrazia è un esempio di società aperta?",
+      "opzioni": [
+        "Perché elimina ogni forma di conflitto",
+        "Perché permette di cambiare governo senza violenza",
+        "Perché è sempre decisa da esperti",
+        "Perché dura per sempre senza correzioni"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Perché permette di cambiare governo senza violenza",
+      "spiegazione": "Per Popper è la capacità di correggere l'errore politico."
+    },
+    {
+      "domanda": "Fra la Logica della scoperta scientifica (1934) e La struttura delle rivoluzioni scientifiche (1962) passano…",
+      "risposta_numerica": 28,
+      "tolleranza": 0,
+      "suggerimento": "1962 meno 1934.",
+      "spiegazione": "1962 - 1934 = 28 anni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz5fb-16-a",
+      "type": "ordina",
+      "lez": "Z5fb16",
+      "liv": "medio",
+      "titolo": "Il metodo di Popper",
+      "q": "Ordina il ciclo del metodo scientifico secondo Popper.",
+      "items": [
+        "Si parte da un problema",
+        "Si propone una congettura audace",
+        "Si sottopone a controlli severi",
+        "Se è smentita si elimina o si corregge",
+        "Nasce un nuovo problema"
+      ],
+      "hint": [
+        "Il ciclo si chiude con un nuovo problema."
+      ],
+      "svolto": [
+        "Problema, congettura, controlli, eliminazione dell’errore, nuovo problema."
+      ]
+    },
+    {
+      "id": "esz5fb-16-b",
+      "type": "problema",
+      "lez": "Z5fb16",
+      "liv": "medio",
+      "titolo": "Falsificabile o no?",
+      "q": "Per ogni frase scegli se è falsificabile.",
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "«A mezzogiorno di domani a Cagliari ci saranno più di 30 gradi.»",
+          "o": [
+            "Falsificabile",
+            "Non falsificabile",
+            "Senza significato"
+          ],
+          "a": 0,
+          "hint": [
+            "Si può controllare."
+          ],
+          "svolto": [
+            "Falsificabile: una misura può smentirla."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Ogni evento è già stato deciso dal destino, comunque vada.»",
+          "o": [
+            "Falsificabile",
+            "Verificata per sempre",
+            "Non falsificabile"
+          ],
+          "a": 2,
+          "hint": [
+            "Nessun fatto la smentisce."
+          ],
+          "svolto": [
+            "Non falsificabile."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "«Tutti i metalli si dilatano col calore.»",
+          "o": [
+            "Non falsificabile",
+            "Falsificabile",
+            "Provata per sempre"
+          ],
+          "a": 1,
+          "hint": [
+            "Un solo contro-esempio la smentirebbe."
+          ],
+          "svolto": [
+            "Falsificabile."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5fb-16-c",
+      "type": "problema",
+      "lez": "Z5fb16",
+      "liv": "verifica",
+      "titolo": "Eclissi del 1919",
+      "q": "Per la gravitazione newtoniana la luce delle stelle vicine al Sole sarebbe deviata di circa 0,87 secondi d’arco; per la relatività generale di circa 1,75.",
+      "dati": [
+        "Newton: 0,87″",
+        "Einstein: 1,75″",
+        "Misura ipotetica: 1,60″"
+      ],
+      "parti": [
+        {
+          "q": "Quante volte è maggiore la previsione di Einstein? Arrotonda a un decimale.",
+          "sol": {
+            "v": 2,
+            "tol": 0.1
+          },
+          "hint": [
+            "Dividi 1,75 per 0,87."
+          ],
+          "svolto": [
+            "1,75 / 0,87 = 2,01: circa il doppio."
+          ]
+        },
+        {
+          "q": "Di quanti secondi d’arco differiscono le due previsioni?",
+          "sol": {
+            "v": 0.88,
+            "tol": 0.01
+          },
+          "hint": [
+            "1,75 meno 0,87."
+          ],
+          "svolto": [
+            "1,75 - 0,87 = 0,88."
+          ]
+        },
+        {
+          "q": "Una misura ipotetica di 1,60″ dista di quanti secondi d’arco dalla previsione newtoniana?",
+          "sol": {
+            "v": 0.73,
+            "tol": 0.01
+          },
+          "hint": [
+            "1,60 meno 0,87."
+          ],
+          "errs": [
+            {
+              "v": 0.15,
+              "msg": "0,15 è lo scarto da Einstein (1,75): qui si chiede quello da Newton."
+            }
+          ],
+          "svolto": [
+            "1,60 - 0,87 = 0,73: la misura è molto più vicina a Einstein (scarto 0,15)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz5fb-16-ap",
+      "type": "aperta",
+      "lez": "Z5fb16",
+      "liv": "verifica",
+      "ver": true,
+      "titolo": "Tipologia B: falsificabilità e scienza",
+      "q": "<b>Tipologia B.</b> «Una teoria è tanto più scientifica quanto più si espone alla smentita.» Argomenta una tesi in riferimento a Popper e a una critica (Kuhn, Duhem-Quine o altri).",
+      "parole": [
+        80,
+        170
+      ],
+      "traccia": [
+        "Che cosa dice Popper?",
+        "Che esempio usa?",
+        "Quale critica gli si può rivolgere?"
+      ],
+      "modello": "Secondo Popper una teoria è scientifica se è falsificabile, cioè se indica osservazioni che potrebbero smentirla. Un solo cigno nero basta a smentire la legge «tutti i cigni sono bianchi», mentre mille cigni bianchi non la provano. La previsione di Einstein, controllata nell’eclissi del 1919, era rischiosa e fu corroborata. Kuhn obietta che gli scienziati lavorano dentro paradigmi e non abbandonano una teoria per una sola anomalia. Sostengo che il criterio di Popper valga come ideale di apertura alla critica, anche se la pratica scientifica è più complessa.",
+      "concetti": [
+        {
+          "k": "fal",
+          "nome": "Falsificabilità",
+          "sin": [
+            "falsificabil",
+            "smentita",
+            "smentire",
+            "confutare"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "cig",
+          "nome": "Esempio dei cigni o dell’eclissi",
+          "sin": [
+            "cigno",
+            "cigni",
+            "eclissi",
+            "Einstein"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "cri",
+          "nome": "Una critica",
+          "sin": [
+            "Kuhn",
+            "paradigm",
+            "Duhem",
+            "Quine",
+            "Lakatos",
+            "Feyerabend"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "dem",
+          "nome": "Criterio di demarcazione",
+          "sin": [
+            "demarcazione"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "tes",
+          "nome": "Una tesi",
+          "sin": [
+            "sostengo",
+            "tesi",
+            "quindi"
+          ],
+          "peso": 1
+        }
+      ],
+      "griglia": [
+        {
+          "k": "tes",
+          "nome": "Tesi: formuli una tesi",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "I concetti attesi sono presenti."
+        },
+        {
+          "k": "arg",
+          "nome": "Argomento: usi un esempio e una critica",
+          "peso": 3,
+          "liv": [
+            "Non spiego",
+            "Elenco i fatti",
+            "Collego le ragioni con chiarezza"
+          ],
+          "desc": "Valuta tu: la catena delle ragioni è completa?"
+        },
+        {
+          "k": "les",
+          "nome": "Lessico: usi 2-3 termini tecnici corretti",
+          "peso": 1,
+          "auto": "lessico",
+          "liv": [
+            "Nessuno",
+            "Alcuni",
+            "Tutti"
+          ],
+          "desc": "Falsificabilità, demarcazione."
+        },
+        {
+          "k": "par",
+          "nome": "Parole proprie e forma",
+          "peso": 2,
+          "auto": "forma",
+          "liv": [
+            "Copio dal testo",
+            "Misto",
+            "Propria e ordinata"
+          ],
+          "desc": "Frasi complete e punteggiatura."
+        }
+      ]
+    }
+  ]
+}

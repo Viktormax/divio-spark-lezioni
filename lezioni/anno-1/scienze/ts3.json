@@ -1,0 +1,140 @@
+{
+  "id": "ts3",
+  "titolo": "La Terra: forma, dimensioni e abitabilità",
+  "anno": 1,
+  "materia": "Scienze",
+  "introduzione": {
+    "hook": "Duemila anni prima dei satelliti, un greco di nome Eratostene misurò la circonferenza della Terra con un bastone e un po' di geometria. Poi: perché proprio la Terra è un pianeta abitabile?",
+    "goals": [
+      "Dare le prove della sfericità della Terra",
+      "Descrivere il geoide",
+      "Capire il metodo di Eratostene",
+      "Elencare le condizioni di abitabilità"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "La Terra è praticamente una <b>sfera</b>, ma più esattamente un <b>geoide</b>: leggermente <b>schiacciata ai poli</b> per effetto della rotazione. Il raggio equatoriale è circa <b>6378 km</b>, quello polare circa <b>6357 km</b> (21 km in meno); il raggio medio è circa <b>6371 km</b>. La circonferenza all'equatore è circa <b>40 075 km</b>. Le <b>prove</b> della sfericità: la nave che sparisce all'orizzonte partendo dallo scafo; l'ombra circolare della Terra sulla Luna durante le eclissi; la diversa altezza delle stelle a latitudini diverse; i fusi orari; le foto dallo spazio.",
+      "spiegazioni_alternative": [
+        "Schiacciamento: circa 21 km su 6371 km, meno dello 0,4%: su un pallone da calcio sarebbe invisibile."
+      ],
+      "esempio_svolto": [
+        "Circonferenza dal raggio",
+        "C = 2πR = 2 · 3,1416 · 6371 ≈ <b>40 030 km</b> (con il raggio medio)."
+      ],
+      "prova": {
+        "domanda": "Il geoide è la forma della Terra…",
+        "opzioni": [
+          "quasi sferica, schiacciata ai poli",
+          "piatta",
+          "a cubo",
+          "allungata ai poli"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il raggio polare è un po' minore di quello equatoriale."
+      },
+      "perche": "La forma quasi sferica è un effetto della gravità, che tira tutta la materia verso il centro; la rotazione la \"gonfia\" leggermente all'equatore."
+    },
+    {
+      "testo": "<b>Eratostene</b> (III secolo a.C.) notò che a Siene (oggi Assuan) a mezzogiorno del solstizio d'estate il Sole illuminava il fondo di un pozzo (era allo zenit), mentre ad Alessandria un'asta verticale faceva un'ombra, con un angolo di circa <b>7,2°</b>. Poiché 7,2° è <b>1/50 di 360°</b>, e la distanza tra le due città era circa <b>5000 stadi</b>, la circonferenza doveva essere 50 volte maggiore: <b>250 000 stadi</b>. Il risultato, a seconda di quanto valesse lo stadio, è molto vicino al valore moderno di circa 40 000 km. Il ragionamento funziona perché i raggi del Sole arrivano praticamente <b>paralleli</b>.",
+      "spiegazioni_alternative": [
+        "Proporzione: 7,2° sta a 360° come 5000 stadi stanno alla circonferenza."
+      ],
+      "esempio_svolto": [
+        "La proporzione di Eratostene",
+        "7,2 : 360 = 5000 : C → C = 5000 · 360 / 7,2 = <b>250 000 stadi</b>."
+      ],
+      "prova": {
+        "domanda": "Se 7,2° corrispondono a 5000 stadi, 360° corrispondono a…",
+        "opzioni": [
+          "250 000 stadi",
+          "50 000 stadi",
+          "25 000 stadi",
+          "500 000 stadi"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "360/7,2 = 50 e 50 · 5000 = 250 000."
+      },
+      "perche": "Un angolo misurato ad Alessandria è uguale all'angolo al centro della Terra tra le due città. Una proporzione tra angoli e distanze fornisce la circonferenza."
+    },
+    {
+      "testo": "Perché sulla Terra c'è la vita? Un insieme di condizioni. <b>Distanza dal Sole</b>: nella \"zona abitabile\", dove l'acqua può restare <b>liquida</b>. <b>Massa e gravità</b>: abbastanza grandi (g ≈ 9,8 m/s²) da trattenere un'<b>atmosfera</b>. <b>Atmosfera</b>: contiene ossigeno, fa da schermo contro i raggi UV (strato di ozono) e col suo <b>effetto serra</b> naturale mantiene una temperatura media di circa 15 °C invece di circa −18 °C. <b>Campo magnetico</b>: deflette il vento solare, che altrimenti eroderebbe l'atmosfera. <b>Acqua</b>: solvente della vita. Anche la <b>Luna</b> aiuta a stabilizzare l'inclinazione dell'asse e quindi il clima nel lungo periodo.",
+      "spiegazioni_alternative": [
+        "Effetto serra naturale = utile (senza, il mondo sarebbe gelato). Il problema è l'aumento causato dalle attività umane."
+      ],
+      "esempio_svolto": [
+        "Effetto serra naturale",
+        "Temperatura media con atmosfera: circa 15 °C. Senza: circa −18 °C. Differenza: 15 − (−18) = <b>33 °C</b>."
+      ],
+      "prova": {
+        "domanda": "Una condizione per l'abitabilità della Terra è…",
+        "opzioni": [
+          "la presenza di acqua liquida",
+          "l'assenza di atmosfera",
+          "la vicinanza estrema al Sole",
+          "la mancanza di gravità"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "La temperatura permette l'acqua liquida."
+      },
+      "perche": "Mercurio è troppo piccolo e caldo per tenere un'atmosfera; Marte ha perso gran parte della sua; Venere ha un effetto serra fuori controllo (circa 460 °C). La Terra sta in un equilibrio delicato."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale non è una prova della sfericità della Terra?",
+      "opzioni": [
+        "Il Sole che si muove nel cielo da est a ovest",
+        "La nave che scompare dallo scafo",
+        "L'ombra circolare sulla Luna nelle eclissi",
+        "Le foto dallo spazio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Il Sole che si muove nel cielo da est a ovest",
+      "spiegazione": "Il moto apparente del Sole dipende dalla rotazione, non prova la forma."
+    },
+    {
+      "domanda": "Il raggio polare della Terra rispetto a quello equatoriale è…",
+      "opzioni": [
+        "un poco minore",
+        "un poco maggiore",
+        "esattamente uguale",
+        "la metà"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un poco minore",
+      "spiegazione": "La Terra è schiacciata ai poli."
+    },
+    {
+      "domanda": "Perché il metodo di Eratostene funziona?",
+      "opzioni": [
+        "I raggi del Sole arrivano quasi paralleli",
+        "La Terra è piatta",
+        "Siene e Alessandria sono sullo stesso parallelo",
+        "Il Sole è vicinissimo"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "I raggi del Sole arrivano quasi paralleli",
+      "spiegazione": "Il Sole è lontano: i raggi sono praticamente paralleli."
+    },
+    {
+      "domanda": "Che cosa fa l'effetto serra naturale?",
+      "opzioni": [
+        "Mantiene la temperatura media a circa 15 °C",
+        "Produce tutto l'ossigeno che respiriamo",
+        "Causa le eclissi di Sole e di Luna",
+        "Provoca le maree e le correnti oceaniche"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Mantiene la temperatura media a circa 15 °C",
+      "spiegazione": "Senza, la media sarebbe di circa −18 °C."
+    },
+    {
+      "domanda": "Con R = 6371 km, quanto vale la circonferenza 2πR in km? (arrotonda all'unità o alle decine)",
+      "risposta_numerica": 40030,
+      "tolleranza": 50,
+      "suggerimento": "2 · 3,1416 · 6371. Scrivi il numero senza punti.",
+      "spiegazione": "≈ 40 030 km."
+    }
+  ]
+}

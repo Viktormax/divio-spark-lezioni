@@ -1,0 +1,123 @@
+{
+  "id": "fl2",
+  "titolo": "Il limite",
+  "anno": 5,
+  "materia": "Matematica",
+  "introduzione": {
+    "hook": "Come si descrive \"cosa succede vicino a un punto\" senza essere in quel punto? Con il limite: guardi i valori di f(x) mentre x si avvicina, da una parte e dall'altra. È l'idea su cui poggiano derivate e integrali.",
+    "goals": [
+      "Capire il limite come \"avvicinamento\"",
+      "Distinguere limite destro e sinistro",
+      "Riconoscere quando il limite non esiste"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>limite</b> di f(x) per x che tende ad a è il valore L a cui si avvicina f(x) quando x si avvicina ad a (senza bisogno di arrivarci). Si scrive <b>lim f(x) = L</b>. Muovi lo slider e vedi i valori a sinistra e a destra convergere.",
+      "spiegazioni_alternative": [
+        "Il limite dice a quale valore si avvicina f(x) quando x si avvicina ad a, anche se in a la funzione non esiste. Non importa il valore in a, ma il comportamento attorno ad a. Esempio: (x²−1)/(x−1) vicino a x = 1 si avvicina a 2."
+      ],
+      "esempio_svolto": [
+        "lim (x → 0) sin x / x",
+        "x = ±0,1: ≈ 0,998. x = ±0,01: ≈ 0,99998.",
+        "I valori tendono a <b>1</b> da entrambi i lati."
+      ],
+      "prova": {
+        "domanda": "Il limite dipende dal valore che f assume proprio in a?",
+        "opzioni": [
+          "No, solo da quelli vicini",
+          "Sì, sempre",
+          "Solo se f è crescente",
+          "Solo se a = 0"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il limite guarda i punti vicini ad a, non a."
+      },
+      "perche": "In x = 0 la funzione sin x / x non è definita (0/0), eppure intorno a 0 i valori sono vicinissimi a 1. Il limite descrive proprio questo comportamento.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il limite esiste se i due <b>limiti laterali</b> (da sinistra x → a⁻ e da destra x → a⁺) esistono e sono <b>uguali</b>. Se sono diversi, o se uno tende a ±∞, il limite non esiste (o vale ±∞ se entrambi tendono allo stesso infinito).",
+      "spiegazioni_alternative": [
+        "Guarda da sinistra e da destra: se arrivi allo stesso valore il limite esiste. Se i due arrivi sono diversi (salto), il limite non c'è. Se entrambi vanno verso +∞, il limite è +∞."
+      ],
+      "esempio_svolto": [
+        "f(x) = 1/x con x → 0",
+        "Da destra: 100, 1000, ... tende a +∞.",
+        "Da sinistra: −100, −1000, ... tende a −∞.",
+        "I due lati sono diversi: <b>il limite non esiste</b>."
+      ],
+      "prova": {
+        "domanda": "f vale −1 per x &lt; 0 e 1 per x &gt; 0. Il limite per x → 0?",
+        "opzioni": [
+          "non esiste",
+          "vale 0",
+          "vale 1",
+          "vale −1"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I limiti laterali sono diversi."
+      },
+      "perche": "Il segno di x salta da −1 a +1 in 0: da sinistra tende a −1, da destra a +1. Due strade diverse, nessun valore comune.",
+      "interattivo": true
+    },
+    {
+      "testo": "Casi di limite: <b>finito</b> in un punto, <b>infinito</b> in un punto (c'è un asintoto verticale), <b>finito</b> all'infinito (c'è un asintoto orizzontale), <b>infinito</b> all'infinito. Esempio: lim (x → +∞) 1/x = 0, lim (x → +∞) x² = +∞.",
+      "spiegazioni_alternative": [
+        "Quattro situazioni: limite finito in un punto (grafico \"chiuso\"), infinito in un punto (asintoto verticale), finito all'infinito (asintoto orizzontale), infinito all'infinito (la funzione cresce senza fine). Esempio: 1/x per x grande tende a 0."
+      ],
+      "prova": {
+        "domanda": "lim (x → +∞) 1/x²",
+        "opzioni": [
+          "0",
+          "+∞",
+          "1",
+          "non esiste"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il denominatore cresce senza limite."
+      },
+      "perche": "Dire che il limite è +∞ non significa che f arriva a un numero: significa che cresce oltre ogni limite."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "lim (x → 2) (x² + 1).",
+      "risposta_numerica": 5,
+      "tolleranza": 0.01,
+      "suggerimento": "Sostituisci x = 2.",
+      "spiegazione": "5."
+    },
+    {
+      "domanda": "lim (x → +∞) 3/x.",
+      "risposta_numerica": 0,
+      "tolleranza": 0.01,
+      "suggerimento": "Il denominatore cresce.",
+      "spiegazione": "0."
+    },
+    {
+      "domanda": "I limiti laterali sono 2 e 3: il limite…",
+      "opzioni": [
+        "non esiste",
+        "è uguale a 2",
+        "è uguale a 3",
+        "è uguale a 5"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "non esiste",
+      "spiegazione": "Devono coincidere."
+    },
+    {
+      "domanda": "lim (x → 0⁺) 1/x.",
+      "opzioni": [
+        "+∞",
+        "−∞",
+        "0",
+        "1"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "+∞",
+      "spiegazione": "Valori positivi sempre più grandi."
+    }
+  ]
+}

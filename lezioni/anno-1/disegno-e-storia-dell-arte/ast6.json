@@ -1,0 +1,146 @@
+{
+  "id": "ast6",
+  "titolo": "L'architettura romana: arco, volta, cupola",
+  "anno": 1,
+  "materia": "Disegno e storia dell'arte",
+  "introduzione": {
+    "hook": "I Greci costruivano con pilastri e travi. I Romani inventarono qualcosa di molto più potente: archi, volte e cupole in calcestruzzo. Con queste tecniche costruirono il Pantheon e il Colosseo.",
+    "goals": [
+      "Descrivere arco, volta a botte, crociera e cupola",
+      "Capire l'importanza del calcestruzzo",
+      "Leggere Colosseo, Pantheon e acquedotti",
+      "Distinguere ordini sovrapposti e addossati"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Arco a tutto sesto</b>: semicerchio di blocchi (<b>conci</b>) tenuti insieme dalla spinta reciproca; il blocco centrale è la <b>chiave di volta</b>. Se ripetuto in profondità forma una <b>volta a botte</b>; due volte a botte che si incrociano formano una <b>volta a crociera</b>; un arco che ruota attorno al centro forma una <b>cupola</b>. Rispetto al sistema trilitico i Romani coprono spazi molto più larghi. Ciò è possibile grazie al <b>calcestruzzo</b> (<i>opus caementicium</i>): malta di calce e pozzolana con pietrisco, che si può gettare in forme e che indurisce anche sott'acqua. Gli edifici si rivestivano poi di mattoni o marmo.",
+      "spiegazioni_alternative": [
+        "Arco = semicerchio di pietre. Volta a botte = arco esteso. Crociera = due botti che si incrociano. Cupola = arco ruotato.",
+        "Calcestruzzo romano = malta + pietrisco, si getta e indurisce."
+      ],
+      "esempio_svolto": [
+        "Chiave di volta",
+        "È il concio al centro in alto: se lo togli, l'arco crolla. Da qui il modo di dire \"chiave di volta\" per l'elemento essenziale."
+      ],
+      "prova": {
+        "domanda": "Una volta a botte è…",
+        "opzioni": [
+          "un arco prolungato in profondità",
+          "un arco che ruota",
+          "un architrave",
+          "una colonna"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un tunnel semicircolare."
+      },
+      "perche": "L'arco trasforma il peso in spinte laterali: se i muri laterali (spalle) sono forti, la struttura regge. È un'idea ingegneristica che arriva fino al Medioevo e oltre.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Il Colosseo</b> (Anfiteatro Flavio, Roma, inaugurato nel 80 d.C. da Tito): ellisse di circa 189 × 156 m, circa 50.000 spettatori. La facciata ha <b>tre ordini di arcate sovrapposte</b>: dorico (toscano) al primo, ionico al secondo, corinzio al terzo; sopra l'<b>attico</b> con lesene corinzie. Gli ordini sono <b>addossati</b> (semicolonne appoggiate ai pilastri come decorazione): la struttura portante è l'arco, la colonna è decorativa. Dentro, corridoi radiali con volte a botte e scale permettevano di riempire e svuotare l'arena in pochi minuti (ottanta ingressi). <b>Pantheon</b> (Adriano, circa 118-128 d.C.): pronao con 16 colonne corinzie e rotonda con <b>cupola emisferica</b> di 43,3 m di diametro, alta quanto larga, con un'apertura circolare (<b>oculo</b>) di 9 m che illumina l'interno. È rimasta la cupola in calcestruzzo non armato più grande del mondo per oltre 1300 anni.",
+      "spiegazioni_alternative": [
+        "Colosseo: tre ordini (dorico, ionico, corinzio) uno sopra l'altro.",
+        "Pantheon: altezza della cupola = diametro. L'interno contiene una sfera."
+      ],
+      "esempio_svolto": [
+        "Ordini sovrapposti",
+        "Dal basso verso l'alto: dorico (il più robusto, regge di più), ionico, corinzio (il più decorato). Un criterio logico."
+      ],
+      "prova": {
+        "domanda": "Il Pantheon ha un'apertura circolare in cima chiamata…",
+        "opzioni": [
+          "oculo",
+          "cavea",
+          "peristasi",
+          "fornice"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'unica sorgente di luce."
+      },
+      "perche": "Il Colosseo è un capolavoro di organizzazione: pianta, scale e uscite pensate per gestire folle enormi. Il Pantheon è un capolavoro di geometria: l'interno è una sfera perfetta.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Ingegneria per tutti.</b> Gli <b>acquedotti</b> portavano l'acqua da sorgenti lontane con una pendenza costante (circa 1-2 per mille) attraverso gallerie e ponti ad arcate: il <b>Pont du Gard</b> (Francia, I sec. d.C.) ha 3 ordini di arcate ed è alto circa 49 m. Le <b>strade</b> (Via Appia, 312 a.C.) avevano strati di pietra e ghiaia e un profilo bombato per far defluire l'acqua. Le <b>terme</b>, le <b>basiliche</b> (edifici per tribunali e commerci) e il <b>foro</b> (piazza della vita pubblica) completavano la città. L'urbanistica romana segue lo schema <b>ortogonale</b>: <i>cardo</i> (asse nord-sud) e <i>decumano</i> (est-ovest) che si incrociano al foro.",
+      "spiegazioni_alternative": [
+        "Acquedotto = acqua che scorre solo per gravità, con pendenza minima.",
+        "Cardo = nord-sud. Decumano = est-ovest."
+      ],
+      "esempio_svolto": [
+        "Pendenza",
+        "Un acquedotto lungo 50 km con pendenza dell'1 per mille perde 50 m di quota: il dislivello fa scorrere l'acqua."
+      ],
+      "prova": {
+        "domanda": "Il foro era…",
+        "opzioni": [
+          "la piazza centrale della vita pubblica",
+          "un anfiteatro",
+          "un acquedotto",
+          "un tempio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Politica, commercio, giustizia."
+      },
+      "perche": "La forza di Roma era l'infrastruttura: acqua, strade, porti, fognature. È ciò che teneva insieme un impero di milioni di persone.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Come si chiama il concio centrale di un arco?",
+      "opzioni": [
+        "Chiave di volta",
+        "Architrave",
+        "Capitello",
+        "Fregio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Chiave di volta",
+      "spiegazione": "Chiude l'arco."
+    },
+    {
+      "domanda": "La cupola del Pantheon ha un diametro di circa (m)…",
+      "risposta_numerica": 43,
+      "tolleranza": 1,
+      "suggerimento": "Poco più di quarantatré.",
+      "spiegazione": "43,3 m."
+    },
+    {
+      "domanda": "Il Colosseo ha tre ordini di arcate sovrapposti, più l'attico. Dal basso gli ordini sono: …",
+      "opzioni": [
+        "dorico, ionico, corinzio",
+        "corinzio, ionico, dorico",
+        "ionico, dorico, corinzio",
+        "tutti dorici"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dorico, ionico, corinzio",
+      "spiegazione": "Dal più robusto al più decorato."
+    },
+    {
+      "domanda": "L'opus caementicium è…",
+      "opzioni": [
+        "il calcestruzzo romano",
+        "un tipo di colonna",
+        "una strada",
+        "un affresco"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "il calcestruzzo romano",
+      "spiegazione": "Malta e pietrisco."
+    },
+    {
+      "domanda": "Il cardo è la strada orientata…",
+      "opzioni": [
+        "nord-sud",
+        "est-ovest",
+        "in diagonale",
+        "circolare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "nord-sud",
+      "spiegazione": "Il decumano è est-ovest."
+    }
+  ]
+}

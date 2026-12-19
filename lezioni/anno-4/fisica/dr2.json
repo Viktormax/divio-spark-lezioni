@@ -1,0 +1,144 @@
+{
+  "id": "dr2",
+  "titolo": "Rotolamento ed energia",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una sfera piena, un disco e un anello, tutti con la stessa massa e lo stesso raggio, partono insieme dalla cima di un piano inclinato. Vince sempre la stessa: la sfera piena. E l'anello arriva ultimo. Perché?",
+    "goals": [
+      "Scrivere l'energia cinetica di un corpo che rotola",
+      "Applicare la conservazione dell'energia",
+      "Prevedere chi vince una gara di rotolamento",
+      "Capire l'ruolo di I/(mR²)"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Un corpo che <b>rotola senza strisciare</b> ha due energie cinetiche: di traslazione ½mv² e di rotazione ½Iω². Con <b>v = ωR</b> e I = k·mR² (k dipende dalla forma: sfera piena 2/5 = 0,4; disco 1/2 = 0,5; guscio sferico 2/3; anello 1), l'energia totale è K = ½mv² + ½·k·mR²·(v/R)² = <b>½mv²·(1 + k)</b>. Un corpo che scende di un'altezza h parte da U = mgh, che diventa energia cinetica: mgh = ½mv²(1 + k), da cui <b>v = √(2gh/(1 + k))</b>. Più k è grande (più massa lontana dall'asse), più energia va in rotazione e meno in traslazione: il corpo va più lento. Non servono né massa né raggio: conta solo la forma.",
+      "spiegazioni_alternative": [
+        "v = √(2gh/(1+k)). k più piccolo → v più grande → vince.",
+        "k = I/(mR²): sfera 0,4; disco 0,5; guscio 2/3; anello 1."
+      ],
+      "esempio_svolto": [
+        "Velocità alla fine di una discesa",
+        "Altezza 1 m. Sfera piena (k = 0,4): v = √(2·9,8/1,4) = √14 ≈ 3,74 m/s. Anello (k = 1): v = √9,8 ≈ 3,13 m/s."
+      ],
+      "prova": {
+        "domanda": "Tra questi corpi, che rotolano senza strisciare, quale vince una discesa su un piano inclinato?",
+        "opzioni": [
+          "la sfera piena",
+          "l'anello",
+          "il disco",
+          "il guscio sferico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Ha il k più piccolo (0,4)."
+      },
+      "perche": "Una parte dell'energia \"finisce\" nella rotazione. Se tutta la massa è sul bordo (anello), k è massimo e la rotazione \"ruba\" più energia: l'anello è lentissimo."
+    },
+    {
+      "testo": "La <b>gara</b>. Sul piano inclinato di angolo θ, un corpo che rotola senza strisciare ha accelerazione <b>a = g·sinθ/(1 + k)</b>: senza rotazione sarebbe g·sinθ (un blocco che scivola senza attrito). Per k = 0,4 (sfera) a = 0,714 g sinθ; per k = 1 (anello) a = 0,5 g sinθ. A 25° (sin = 0,423): sfera 2,96 m/s², disco 2,76, guscio 2,49, anello 2,07. Su 3 m i tempi sono rispettivamente 2,01 s, 2,09 s, 2,20 s, 2,41 s. Premi \"Avvia\" nel simulatore e cambia l'inclinazione: la classifica non cambia mai, perché non dipende da massa, raggio o inclinazione.",
+      "spiegazioni_alternative": [
+        "La classifica dipende solo dalla forma, non da massa o raggio.",
+        "Un blocco che scivola senza attrito batte tutti: nessuna energia va in rotazione."
+      ],
+      "esempio_svolto": [
+        "Lattine",
+        "Una lattina piena di sugo e una vuota: la piena si comporta come un cilindro pieno (k = 0,5), quella vuota come un anello (k ≈ 1). La piena arriva prima."
+      ],
+      "prova": {
+        "domanda": "Per un corpo che rotola senza strisciare su un piano inclinato, l'accelerazione dipende da…",
+        "opzioni": [
+          "la forma (k) e l'inclinazione, non da massa e raggio",
+          "la massa",
+          "il raggio",
+          "tutte le tre"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = g sinθ/(1+k)."
+      },
+      "perche": "Questo è un esperimento classico: lo faceva già Galileo con le sfere sul piano inclinato. Si può fare a casa con una lattina piena e una vuota, o con un uovo sodo e uno crudo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Perché serve l'attrito.</b> Il rotolamento puro richiede un attrito <b>statico</b> tra corpo e piano: è lui che fornisce il momento che fa girare la ruota; ma non dissipa energia perché il punto di contatto è istantaneamente fermo. Se il piano è liscio (ghiaccio), la sfera scivola senza ruotare e va più veloce (a = g sinθ), ma non c'è più il rotolamento. Altre applicazioni: i <b>volani</b> (massa lontana dall'asse per accumulare molta energia di rotazione), le ruote delle bici (cerchio leggero: meno I), i <b>pattinatori</b> e la guida delle automobili (accelerare o frenare cambia la distribuzione di carico sulle ruote). Il rapporto I/(mR²) è un modo semplice di descrivere \"quanto la massa è distribuita lontano dal centro\".",
+      "spiegazioni_alternative": [
+        "Attrito statico: il punto di contatto è fermo un istante, non dissipa.",
+        "Volano: massa sul bordo = molta energia di rotazione, a parità di massa."
+      ],
+      "esempio_svolto": [
+        "Volano",
+        "Disco di 10 kg, R = 0,5 m, a 100 rad/s: K = ½·(½·10·0,25)·10⁴ = 6250 J, quanto 6 kg di acqua che cadono da 100 m."
+      ],
+      "prova": {
+        "domanda": "Nel rotolamento senza strisciare, l'attrito statico tra ruota e piano…",
+        "opzioni": [
+          "non dissipa energia",
+          "dissipa sempre energia",
+          "è nullo",
+          "impedisce il moto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il punto di contatto è istantaneamente fermo."
+      },
+      "perche": "Il rotolamento è un caso in cui l'attrito non \"spreca\" energia, ma aiuta il moto. Un fatto che sorprende molte persone."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Un corpo che rotola ha energia cinetica totale…",
+      "opzioni": [
+        "½mv² + ½Iω²",
+        "soltanto ½mv²",
+        "soltanto ½Iω²",
+        "soltanto mgh"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "½mv² + ½Iω²",
+      "spiegazione": "Traslazione più rotazione."
+    },
+    {
+      "domanda": "Quale ha il coefficiente k = I/(mR²) più basso?",
+      "opzioni": [
+        "Sfera piena",
+        "Anello",
+        "Disco",
+        "Guscio sferico"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Sfera piena",
+      "spiegazione": "0,4 contro 0,5, 2/3 e 1."
+    },
+    {
+      "domanda": "Altezza di discesa 1 m, sfera piena (k = 0,4), g = 9,8. Quanto vale v (m/s)?",
+      "risposta_numerica": 3.74,
+      "tolleranza": 0.02,
+      "suggerimento": "v = √(2gh/(1+k)).",
+      "spiegazione": "√(19,6/1,4) = √14 ≈ 3,74."
+    },
+    {
+      "domanda": "Chi arriva per ultimo nella gara di rotolamento?",
+      "opzioni": [
+        "L'anello",
+        "La sfera piena",
+        "Il disco",
+        "Nessuno, arrivano insieme"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "L'anello",
+      "spiegazione": "Ha il k più alto."
+    },
+    {
+      "domanda": "Se due dischi hanno stesso k ma masse diverse, in una gara…",
+      "opzioni": [
+        "arrivano insieme",
+        "vince il più pesante",
+        "vince il più leggero",
+        "dipende dal raggio"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "arrivano insieme",
+      "spiegazione": "a = g sinθ/(1+k) non dipende da m."
+    }
+  ]
+}

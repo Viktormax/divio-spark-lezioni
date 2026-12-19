@@ -1,0 +1,453 @@
+{
+  "id": "z3l03",
+  "titolo": "Il congiuntivo indipendente",
+  "anno": 3,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Il congiuntivo da solo: un invito, un dubbio, un desiderio.",
+    "goals": [
+      "Riconoscere esortativo, proibitivo, ottativo, dubitativo, potenziale",
+      "Usare ne e noli per il divieto",
+      "Tradurre con i modi italiani appropriati",
+      "Distinguere il congiuntivo indipendente da quello subordinato"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Esortativo.</b> Il congiuntivo presente alla 1ª persona plurale (e alla 3ª) esprime un invito o un ordine: <i>Eamus!</i> «Andiamo!»; <i>Veniat!</i> «Venga!». La negazione è <b>ne</b>: <i>Ne eamus</i>, «non andiamo». Catullo apre il carme 5 con due esortativi: <i>Vivamus, mea Lesbia, atque amemus</i> (primo verso).",
+      "spiegazioni_alternative": [
+        "Esortativo = congiuntivo presente da solo.",
+        "Negazione: ne."
+      ],
+      "esempio_svolto": [
+        "Esortare con il congiuntivo",
+        "Eamus: 1ª plurale, «andiamo».",
+        "Ne timeamus: negazione con ne, «non temiamo».",
+        "Veniat: 3ª singolare, «venga»."
+      ],
+      "prova": {
+        "domanda": "Che valore ha «Eamus»?",
+        "opzioni": [
+          "Dubitativo: «Dobbiamo andare?»",
+          "Esortativo: «Andiamo!»",
+          "Ottativo: «Magari andassimo»",
+          "Potenziale: «potremmo andare»"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Il congiuntivo presente alla 1ª plurale senza altri segnali è un invito."
+      },
+      "perche": "Il congiuntivo esortativo è la forma latina dell'invito: «Facciamo», «Andiamo», «Mettiamoci...». In italiano si traduce con il presente o con l'imperativo.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Proibitivo.</b> Per vietare a una persona si usa <b>noli</b> (plurale <b>nolite</b>) + infinito: <i>Noli timere</i>, «non temere»; <i>Nolite discedere</i>, «non andatevene». In alternativa si usa <b>ne + congiuntivo perfetto</b> alla 2ª persona: <i>Ne timueris</i>, «non temere». Il perfetto non indica qui il passato: è la forma abituale del divieto. Alla 3ª persona si usa il presente: <i>Ne veniat</i>, «non venga».",
+      "spiegazioni_alternative": [
+        "Divieto: noli, nolite + infinito.",
+        "Oppure: ne + congiuntivo perfetto (2ª persona)."
+      ],
+      "esempio_svolto": [
+        "Vietare in due modi",
+        "Noli venire: «non venire».",
+        "Ne veneris: stesso senso, forma più solenne.",
+        "Ne veniat: 3ª persona, «non venga»."
+      ],
+      "prova": {
+        "domanda": "Quale frase esprime il divieto «non dire questo»?",
+        "opzioni": [
+          "Nolo hoc dicere",
+          "Hoc non dixi",
+          "Noli hoc dicere",
+          "Ut hoc dicas"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Noli + infinito è il divieto. Nolo hoc dicere significa «non voglio dire questo»; le altre non vietano."
+      },
+      "perche": "Il latino non dice «non fare» con l'imperativo negativo (<i>non fac</i>, non esiste nella prosa classica). Per vietare bisogna ricordare una delle due formule."
+    },
+    {
+      "testo": "<b>Ottativo.</b> Esprime un desiderio, con <b>utinam</b> + congiuntivo (negativo: <i>utinam ne</i> o solo <i>ne</i>). Il tempo cambia il senso: <b>presente o perfetto</b> = desiderio realizzabile (<i>Utinam veniat!</i> «Magari venga!»); <b>imperfetto</b> = desiderio irrealizzabile nel presente (<i>Utinam adesset!</i> «Magari fosse qui!»); <b>piuccheperfetto</b> = irrealizzabile nel passato (<i>Utinam venisset!</i> «Magari fosse venuto!»). Senza utinam esistono formule fisse: <i>Valeas!</i> «Stai bene!», <i>Sit tibi terra levis</i> «Ti sia lieve la terra».",
+      "spiegazioni_alternative": [
+        "Ottativo = utinam + congiuntivo.",
+        "Presente: possibile; imperfetto e piuccheperfetto: irreale."
+      ],
+      "esempio_svolto": [
+        "Il tempo cambia il desiderio",
+        "Utinam veniat: speranza possibile.",
+        "Utinam veniret: rimpianto per il presente.",
+        "Utinam venisset: rimpianto per il passato."
+      ],
+      "prova": {
+        "domanda": "Che desiderio esprime «Utinam adesset!»?",
+        "opzioni": [
+          "Irreale nel presente: «Magari fosse qui!»",
+          "Possibile: «Magari sia qui!»",
+          "Irreale nel passato: «Magari fosse stato qui!»",
+          "Un divieto: «Non sia qui!»"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "L'imperfetto congiuntivo con utinam dice un desiderio che ora non si avvera."
+      },
+      "perche": "L'italiano usa «magari», «volesse il cielo» e il congiuntivo. Il tempo latino ti dice se il desiderio è ancora possibile oppure no."
+    },
+    {
+      "testo": "<b>Dubitativo (deliberativo).</b> È una domanda su che cosa fare: <i>Quid faciam?</i> «Che cosa devo fare?»; <i>Quo eamus?</i> «Dove dobbiamo andare?». Presente; nel passato imperfetto: <i>Quid facerem?</i> «Che cosa dovevo fare?». Negazione: <i>non</i>. <b>Potenziale.</b> Dice ciò che può accadere o che si potrebbe dire, e si traduce con il condizionale: <i>Dicas</i> «si direbbe», <i>Velim</i> «vorrei», <i>Nolim</i> «non vorrei», <i>Crederes</i> «si sarebbe creduto» (passato). Negazione: <i>non</i>. La 2ª persona singolare è spesso generica («si»).",
+      "spiegazioni_alternative": [
+        "Dubitativo = domanda su che fare (quid faciam?).",
+        "Potenziale = condizionale (velim, dicas)."
+      ],
+      "esempio_svolto": [
+        "Dubbio o possibilità",
+        "Quid faciam? domanda: dubitativo, «che devo fare?».",
+        "Velim: potenziale, «vorrei».",
+        "Dicas: potenziale con valore generico, «si direbbe»."
+      ],
+      "prova": {
+        "domanda": "Che cosa significa «Quid faciam?»",
+        "opzioni": [
+          "Che cosa farò?",
+          "Che cosa ho fatto?",
+          "Che cosa facevo?",
+          "Che cosa devo fare?"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "È un dubitativo: faciam è un congiuntivo presente che esprime incertezza sul da farsi."
+      },
+      "perche": "Dubitativo e potenziale usano la negazione <i>non</i>; esortativo, proibitivo e ottativo usano <i>ne</i>. È un modo rapido per capire a quale gruppo appartiene una frase negativa."
+    },
+    {
+      "testo": "Come riconoscere un congiuntivo <b>indipendente</b>? Il verbo è da solo (oppure accompagnato da <i>ne</i>, <i>utinam</i>, <i>non</i>) e non dipende da un altro verbo. Se invece c'è una congiunzione (<i>ut, ne, cum, qui</i>) e un verbo reggente, il congiuntivo è <b>subordinato</b> (lezioni successive). Confronta <i>Veniat!</i> («Venga!», indipendente) con <i>Rogo ut veniat</i> («Chiedo che venga», subordinato): il verbo è lo stesso, la funzione no.",
+      "spiegazioni_alternative": [
+        "Indipendente: nessun reggente.",
+        "Subordinato: dipende da un verbo, con ut, ne, cum o qui."
+      ],
+      "esempio_svolto": [
+        "Indipendente o subordinato?",
+        "Utinam veniat: nessun verbo reggente, indipendente.",
+        "Rogo ut veniat: rogo regge veniat, subordinato.",
+        "Il modo è lo stesso; cambia la funzione."
+      ],
+      "prova": {
+        "domanda": "Quale frase contiene un congiuntivo indipendente?",
+        "opzioni": [
+          "Venit ut videat.",
+          "Utinam veniat!",
+          "Tam fortis est ut vincat.",
+          "Rogo ut venias."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Solo Utinam veniat! ha un congiuntivo da solo. Nelle altre il congiuntivo dipende da un reggente e da ut."
+      },
+      "perche": "Per ricordare le negazioni: ne con esortativo, proibitivo, ottativo; non con dubitativo e potenziale.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Quale uso ha il congiuntivo in «Ne feceris»?",
+      "opzioni": [
+        "Esortativo",
+        "Dubitativo",
+        "Proibitivo",
+        "Ottativo"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Proibitivo",
+      "spiegazione": "Ne + congiuntivo perfetto alla 2ª persona è la formula del divieto: «non fare»."
+    },
+    {
+      "domanda": "Quale desiderio esprime «Utinam vicissemus!»?",
+      "opzioni": [
+        "Possibile: «Magari vinciamo!»",
+        "Irreale nel passato: «Magari avessimo vinto!»",
+        "Un invito: «Vinciamo!»",
+        "Irreale nel presente: «Magari vincessimo ora!»"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Irreale nel passato: «Magari avessimo vinto!»",
+      "spiegazione": "Il piuccheperfetto congiuntivo con utinam dice un desiderio che non si è realizzato nel passato."
+    },
+    {
+      "domanda": "Quale frase contiene un potenziale?",
+      "opzioni": [
+        "Utinam hoc sciam.",
+        "Ne hoc scias.",
+        "Velim hoc scire.",
+        "Quid hoc sciam?"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Velim hoc scire.",
+      "spiegazione": "Velim è il potenziale di volo: «vorrei». Le altre sono un proibitivo, un ottativo e un dubitativo."
+    },
+    {
+      "domanda": "Come si vieta a più persone di partire?",
+      "opzioni": [
+        "Nolite abire!",
+        "Noli abire!",
+        "Ut abeatis!",
+        "Nolimus abire!"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Nolite abire!",
+      "spiegazione": "Nolite è il plurale di noli. Noli è singolare; nolimus significa «non vogliamo»."
+    },
+    {
+      "domanda": "«Quid faciam?» è:",
+      "opzioni": [
+        "un dubitativo: «che devo fare?»",
+        "un ottativo: «che io faccia!»",
+        "un potenziale: «che farei?»",
+        "un esortativo: «facciamo!»"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "un dubitativo: «che devo fare?»",
+      "spiegazione": "Il congiuntivo in una domanda su che cosa fare è un dubitativo (deliberativo)."
+    },
+    {
+      "domanda": "In «Rogo ut veniat» il congiuntivo veniat è:",
+      "opzioni": [
+        "potenziale: «verrebbe»",
+        "esortativo: «venga!»",
+        "ottativo: «magari venga»",
+        "subordinato: dipende da rogo"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "subordinato: dipende da rogo",
+      "spiegazione": "Veniat dipende da rogo ed è introdotto da ut: è un congiuntivo subordinato. In frase da sola sarebbe un esortativo."
+    },
+    {
+      "domanda": "Quanti congiuntivi ci sono in: Vivamus atque amemus. Ne feceris. Quid faciam?",
+      "risposta_numerica": 4,
+      "tolleranza": 0,
+      "suggerimento": "Conta vivamus, amemus, feceris, faciam.",
+      "spiegazione": "I congiuntivi sono vivamus, amemus (esortativi), feceris (proibitivo) e faciam (dubitativo): quattro."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esla3-z3l03-a",
+      "type": "completa",
+      "lez": "z3l03",
+      "liv": "base",
+      "titolo": "Riconosci l'uso",
+      "q": "Scegli l'uso del congiuntivo e completa la traduzione.",
+      "righe": [
+        "<i>Eamus!</i> è un congiuntivo {{s:*esortativo|proibitivo|dubitativo}}: «{{r:Andiamo}}!»",
+        "<i>Noli timere.</i> esprime un {{s:ottativo|*divieto|dubbio}}: «Non {{r:temere|avere paura|aver paura}}»",
+        "<i>Utinam veniat!</i> è un congiuntivo {{s:esortativo|*ottativo|potenziale}}",
+        "<i>Quid faciam?</i> è un congiuntivo {{s:*dubitativo|proibitivo|ottativo}}: «Che cosa {{r:devo fare|debbo fare|faccio|dovrei fare}}?»"
+      ],
+      "hint": [
+        "Se è da solo e invita, è esortativo.",
+        "Utinam apre un desiderio."
+      ],
+      "svolto": [
+        "Eamus: 1ª plurale, invito.",
+        "Noli + infinito: divieto.",
+        "Utinam + congiuntivo: desiderio.",
+        "Quid faciam?: dubbio sul da farsi."
+      ]
+    },
+    {
+      "id": "esla3-z3l03-b",
+      "type": "completa",
+      "lez": "z3l03",
+      "liv": "medio",
+      "titolo": "Traduci i congiuntivi indipendenti",
+      "q": "Completa le traduzioni.",
+      "righe": [
+        "<i>Vivamus atque amemus.</i> «{{r:Viviamo}} e {{r:amiamo}}.»",
+        "<i>Utinam adesset!</i> «{{r:Magari|Se solo}} fosse qui!»",
+        "<i>Nolite discedere!</i> «Non {{r:andatevene|andate via|allontanatevi}}!»",
+        "<i>Velim hoc scire.</i> «{{r:Vorrei}} {{r:saperlo|sapere questo|sapere ciò}}.»"
+      ],
+      "hint": [
+        "Esortativo: 1ª plurale presente italiano.",
+        "Potenziale: condizionale.",
+        "Nolite è il plurale di noli."
+      ],
+      "svolto": [
+        "Vivamus, amemus: «viviamo», «amiamo».",
+        "Utinam + imperfetto: desiderio irreale ora.",
+        "Nolite + infinito: divieto al plurale.",
+        "Velim: potenziale, «vorrei»."
+      ]
+    },
+    {
+      "id": "esla3-z3l03-c",
+      "type": "problema",
+      "lez": "z3l03",
+      "liv": "verifica",
+      "titolo": "Un ottativo irreale",
+      "q": "Analizza la frase.",
+      "dati": [
+        "<i>Utinam amicus veniret!</i>"
+      ],
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Il verbo «veniret» è:",
+          "o": [
+            "presente congiuntivo di venio, 3ª singolare",
+            "imperfetto indicativo di venio, 3ª singolare",
+            "imperfetto congiuntivo di venio, 3ª singolare",
+            "perfetto congiuntivo di venio, 3ª singolare"
+          ],
+          "a": 2,
+          "svolto": [
+            "Venire + t dà veniret: segno -re-."
+          ],
+          "hint": [
+            "Cerca il segno -re-."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Che uso ha il congiuntivo?",
+          "o": [
+            "Ottativo irreale presente",
+            "Dubitativo",
+            "Ottativo realizzabile",
+            "Potenziale"
+          ],
+          "a": 0,
+          "svolto": [
+            "Utinam + imperfetto: desiderio che ora non si avvera."
+          ],
+          "hint": [
+            "Che cosa apre la frase?"
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Traduzione migliore:",
+          "o": [
+            "Che l'amico non venga!",
+            "Magari l'amico verrà!",
+            "Magari l'amico venisse!",
+            "Magari l'amico sia venuto!"
+          ],
+          "a": 2,
+          "svolto": [
+            "Imperfetto congiuntivo italiano per il desiderio irreale presente."
+          ],
+          "hint": [
+            "Il desiderio non è realizzabile ora."
+          ]
+        }
+      ],
+      "min": 6
+    },
+    {
+      "id": "esla3-z3l03-ap",
+      "type": "aperta",
+      "lez": "z3l03",
+      "liv": "medio",
+      "titolo": "Congiuntivo latino e italiano",
+      "q": "Perché il congiuntivo latino non si traduce sempre con il congiuntivo italiano? Porta almeno due esempi con la traduzione.",
+      "parole": [
+        50,
+        110
+      ],
+      "modello": "Il congiuntivo latino ha molte funzioni, e l'italiano le rende con modi diversi. Per esempio <i>Vivamus atque amemus</i> è un invito: si traduce «viviamo e amiamo». <i>Quaero quid agas</i> è una domanda riferita e si traduce con l'indicativo: «chiedo che cosa fai». <i>Velim</i> è un potenziale e diventa un condizionale: «vorrei». Quindi bisogna riconoscere prima la funzione del congiuntivo e poi scegliere il modo italiano più naturale.",
+      "concetti": [
+        {
+          "k": "fun",
+          "nome": "Il congiuntivo latino ha più funzioni",
+          "sin": [
+            "funzion*",
+            "usi",
+            "valori",
+            "tanti significati"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "mod",
+          "nome": "L'italiano usa modi diversi (indicativo, condizionale, imperativo)",
+          "sin": [
+            "indicativo",
+            "condizionale",
+            "imperativo",
+            "esortazione",
+            "altri modi"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "ric",
+          "nome": "Si riconosce prima la funzione",
+          "sin": [
+            "riconosc*",
+            "prima la funzione",
+            "dipende dalla funzione",
+            "dal contesto"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "ex",
+          "nome": "Esempi con traduzione",
+          "sin": [
+            "viviamo",
+            "vorrei",
+            "che cosa fai",
+            "chiedo",
+            "magari"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "lat",
+          "nome": "Termini grammaticali o latini",
+          "sin": [
+            "esortativo",
+            "potenziale",
+            "interrogativa indiretta",
+            "ottativo",
+            "vivamus",
+            "velim",
+            "quaero"
+          ],
+          "peso": 2,
+          "les": true
+        }
+      ],
+      "traccia": [
+        "Quali funzioni hai incontrato?",
+        "Che modo italiano usi per ognuna?"
+      ],
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Contenuto: funzioni del congiuntivo e traduzioni",
+          "peso": 4,
+          "auto": "concetti",
+          "desc": "Controlla le informazioni principali."
+        },
+        {
+          "k": "les",
+          "nome": "Uso dei termini: nomi degli usi e parole latine",
+          "peso": 2,
+          "auto": "lessico"
+        },
+        {
+          "k": "esp",
+          "nome": "Esempio dal testo latino citato e tradotto",
+          "peso": 2,
+          "liv": [
+            "Nessuna citazione latina",
+            "Una parola latina senza spiegazione",
+            "Una frase latina con la traduzione"
+          ],
+          "desc": "Valuta tu: confronta con il testo latino."
+        },
+        {
+          "k": "for",
+          "nome": "Forma: frasi complete, punteggiatura, ortografia",
+          "peso": 2,
+          "auto": "forma"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "hp2",
+  "titolo": "Dalla caccia all'agricoltura: la rivoluzione neolitica",
+  "anno": 1,
+  "materia": "Storia",
+  "introduzione": {
+    "hook": "Per circa 290 000 dei 300 000 anni di storia di Homo sapiens nessuno ha coltivato un campo. Poi, in pochi millenni, tutto cambia: case fisse, scorte, capi. Perché?",
+    "goals": [
+      "Descrivere la vita dei cacciatori-raccoglitori",
+      "Spiegare la rivoluzione neolitica",
+      "Collegare agricoltura, popolazione e specializzazione",
+      "Capire perché le scorte richiedono un'organizzazione"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Nel <b>Paleolitico</b> gli uomini vivevano in piccole <b>bande</b> di poche decine di persone, <b>nomadi</b>: si spostavano seguendo le stagioni, gli animali da cacciare e le piante da raccogliere. Strumenti di <b>pietra scheggiata</b> (punte, raschiatoi), lance, e il <b>fuoco</b>, che serviva per scaldarsi, difendersi e cuocere. Le bande vivevano in grotte e ripari o in tende e capanne. Nelle grotte di Chauvet (Francia, circa 36 000 anni fa) e di Lascaux (circa 17 000 anni fa) restano pitture di animali: forse riti di caccia, forse racconti. Il gruppo era piccolo perché la natura non fornisce cibo in abbondanza: più persone avrebbero esaurito presto le risorse di una zona.",
+      "spiegazioni_alternative": [
+        "Paleolitico = pietra scheggiata, nomadi, caccia e raccolta, fuoco.",
+        "Nomade = si sposta. Stanziale = resta in un luogo."
+      ],
+      "esempio_svolto": [
+        "Perché le bande erano piccole",
+        "Con circa 0,1 persone/km², una banda di 30 persone ha bisogno di circa 300 km² (30 / 0,1). Più persone, più territorio: oltre un certo numero la banda si divide."
+      ],
+      "prova": {
+        "domanda": "Un gruppo del Paleolitico era di solito…",
+        "opzioni": [
+          "una piccola banda nomade",
+          "una grande città",
+          "un impero",
+          "un villaggio di agricoltori"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Poche decine di persone, sempre in cammino."
+      },
+      "perche": "Spostarsi continuamente significa non poter possedere molto: ciò che non si può trasportare non si ha. Le società paleolitiche avevano pochissimi beni e, probabilmente, poche differenze di ricchezza."
+    },
+    {
+      "testo": "Intorno al <b>9500 a.C.</b>, nella <b>Mezzaluna fertile</b> (l'arco di terre fertili tra l'Egitto, il Levante e la Mesopotamia), alcune comunità cominciano a coltivare cereali (grano, orzo) e legumi e ad <b>allevare</b> capre, pecore, bovini, maiali: è l'<b>agricoltura</b>, l'inizio del <b>Neolitico</b>. Seguono i <b>villaggi stabili</b>, la <b>pietra levigata</b>, la <b>ceramica</b> per conservare e cuocere, la <b>tessitura</b>. L'agricoltura nutre molte più persone sullo stesso territorio: la <b>popolazione cresce</b>. Provalo qui sotto. Nel Neolitico arriva anche in Italia (circa 6000 a.C.); in Sardegna l'<b>ossidiana</b> del Monte Arci, una roccia vulcanica tagliente, viene scambiata in tutto il Mediterraneo occidentale.",
+      "spiegazioni_alternative": [
+        "Più cibo per km² → più persone per km². Per questo gli agricoltori diventano molti più dei cacciatori.",
+        "Mezzaluna fertile = l'area, a forma di arco, dove nascono le prime coltivazioni."
+      ],
+      "esempio_svolto": [
+        "Stima della popolazione",
+        "Territorio di 150 km². Caccia e raccolta (0,1 persone/km²): 150 · 0,1 = <b>15</b> persone.",
+        "Agricoltura semplice (2 persone/km²): 150 · 2 = <b>300</b> persone: venti volte tanto."
+      ],
+      "prova": {
+        "domanda": "La Mezzaluna fertile è…",
+        "opzioni": [
+          "la regione del Vicino Oriente dove nasce l'agricoltura",
+          "una fase lunare",
+          "un tipo di grano",
+          "un fiume"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Un arco di terre fertili tra Egitto e Mesopotamia."
+      },
+      "perche": "Coltivare significa lavorare molto, ma più cibo in meno spazio: è questo, non la comodità, a fare la differenza. Le prime popolazioni agricole stavano spesso peggio di salute dei cacciatori, ma erano molto più numerose.",
+      "interattivo": true
+    },
+    {
+      "testo": "Con l'agricoltura nascono le <b>scorte</b>: il raccolto si conserva in <b>granai</b>. Il cibo in eccesso, l'<b>eccedenza</b>, ha tre effetti: <b>(1)</b> non tutti devono più produrre cibo, e nascono artigiani, sacerdoti, guerrieri (<b>specializzazione</b>); <b>(2)</b> c'è qualcosa da possedere, da scambiare e da difendere (<b>proprietà</b>, commercio, guerra); <b>(3)</b> le <b>disuguaglianze</b> crescono. Il granaio va custodito, le razioni distribuite, i raccolti calcolati: serve qualcuno che lo faccia. Nel simulatore regola razione e raccolto durante una siccità. Le cause della rivoluzione neolitica sono ancora discusse tra gli storici. Le ipotesi: fine dell'ultima glaciazione (circa 11 700 anni fa), clima più mite, piante selvatiche abbondanti, aumento della popolazione.",
+      "spiegazioni_alternative": [
+        "Eccedenza = cibo in più rispetto a quanto serve oggi. Si conserva e si scambia.",
+        "Scorte durano = scorte iniziali ÷ (razione − raccolto), se la razione è maggiore del raccolto."
+      ],
+      "esempio_svolto": [
+        "Quanto durano le scorte?",
+        "Scorte 100, razione 60, raccolto 20: ogni anno si perdono 60 − 20 = 40. Durata = 100 / 40 = <b>2,5 anni</b>.",
+        "Razionando a 40: 100 / (40 − 20) = <b>5 anni</b>."
+      ],
+      "prova": {
+        "domanda": "L'eccedenza agricola permette…",
+        "opzioni": [
+          "la specializzazione dei mestieri",
+          "di eliminare ogni fatica",
+          "di annullare le disuguaglianze",
+          "di fermare il commercio"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Non tutti devono più produrre cibo."
+      },
+      "perche": "Le scorte trasformano la vita: ci si può permettere di non lavorare i campi, e quindi di inventare mestieri e istituzioni. Ma proprio perché c'è cibo da gestire, qualcuno finisce per avere più potere di altri.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "I gruppi del Paleolitico erano…",
+      "opzioni": [
+        "bande nomadi di cacciatori-raccoglitori",
+        "villaggi stabili di agricoltori e pastori",
+        "città fortificate con mura e templi",
+        "regni con un re e un esercito"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "bande nomadi di cacciatori-raccoglitori",
+      "spiegazione": "Poche decine di persone in movimento."
+    },
+    {
+      "domanda": "Che cos'è una eccedenza?",
+      "opzioni": [
+        "Cibo in più rispetto a quanto serve subito",
+        "Una carestia dopo un cattivo raccolto",
+        "Un tipo di grano coltivato nel Neolitico",
+        "Un attrezzo per macinare i cereali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cibo in più rispetto a quanto serve subito",
+      "spiegazione": "Si può conservare, scambiare, difendere."
+    },
+    {
+      "domanda": "Quale conseguenza ha l'agricoltura?",
+      "opzioni": [
+        "Cresce la popolazione e nascono villaggi",
+        "Gli uomini tornano presto a essere nomadi",
+        "Si smette di lavorare e si vive d'avanzo",
+        "Scompaiono le disuguaglianze sociali"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Cresce la popolazione e nascono villaggi",
+      "spiegazione": "Più cibo per km² e vita sedentaria."
+    },
+    {
+      "domanda": "Un territorio di 150 km² con agricoltura semplice (2 persone/km²) sfama circa quante persone?",
+      "risposta_numerica": 300,
+      "tolleranza": 0,
+      "suggerimento": "150 · 2.",
+      "spiegazione": "150 × 2 = 300."
+    },
+    {
+      "domanda": "Scorte iniziali 100, razione annua 60, raccolto in siccità 20. Dopo quanti anni finiscono le scorte?",
+      "risposta_numerica": 2.5,
+      "tolleranza": 0.05,
+      "suggerimento": "100 / (60 − 20).",
+      "spiegazione": "Si perdono 40 unità all'anno: 100/40 = 2,5 anni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esst1-hp2-ap",
+      "type": "aperta",
+      "lez": "hp2",
+      "liv": "medio",
+      "titolo": "La rivoluzione neolitica",
+      "q": "Spiega che cos’è stata la rivoluzione neolitica e quali conseguenze ebbe sulla vita delle comunità umane.",
+      "parole": [
+        40,
+        110
+      ],
+      "traccia": [
+        "Che cosa cambia nel modo di procurarsi il cibo?",
+        "Che cosa cambia nel modo di abitare?",
+        "Che cosa nasce grazie al cibo in più?"
+      ],
+      "modello": "Nel Neolitico gli esseri umani iniziarono a coltivare le piante e ad allevare gli animali, invece di vivere solo di caccia e raccolta. Passarono così dal nomadismo alla vita sedentaria e costruirono i primi villaggi. L’agricoltura produceva un surplus di cibo, che permise alla popolazione di crescere e fece nascere mestieri specializzati, come il vasaio e il tessitore. Con il tempo comparvero anche differenze di ricchezza e di potere.",
+      "concetti": [
+        {
+          "k": "agr",
+          "nome": "Agricoltura",
+          "sin": [
+            "agricoltura",
+            "coltivar",
+            "coltivazion"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "all",
+          "nome": "Allevamento / addomesticazione",
+          "sin": [
+            "allevar",
+            "allevamento",
+            "addomestic"
+          ],
+          "peso": 1
+        },
+        {
+          "k": "sed",
+          "nome": "Da nomadi a sedentari, villaggi",
+          "sin": [
+            "sedentari",
+            "villaggi",
+            "stabili",
+            "non più nomadi",
+            "smisero di spostarsi"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "sur",
+          "nome": "Surplus (cibo in più)",
+          "sin": [
+            "surplus",
+            "eccedenza",
+            "scorte",
+            "cibo in più",
+            "più cibo"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "spe",
+          "nome": "Mestieri specializzati",
+          "sin": [
+            "mestieri",
+            "specializz",
+            "artigian",
+            "vasai"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "dis",
+          "nome": "Disuguaglianze e poteri",
+          "sin": [
+            "differenze di ricchezza",
+            "disuguaglianz",
+            "ricchi",
+            "potere",
+            "gerarchi"
+          ],
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "neolitico+metalli",
+            "neolitico+ferro"
+          ],
+          "msg": "La lavorazione dei metalli viene dopo il Neolitico: qui il cambiamento riguarda agricoltura e allevamento."
+        }
+      ]
+    }
+  ]
+}

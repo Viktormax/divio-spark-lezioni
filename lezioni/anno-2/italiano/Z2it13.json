@@ -1,0 +1,273 @@
+{
+  "id": "Z2it13",
+  "titolo": "Rime, strofe e forme: terzina, ottava, sonetto",
+  "anno": 2,
+  "materia": "Italiano",
+  "introduzione": {
+    "hook": "Un sonetto sembra una poesia qualunque, ma è una macchina: 14 versi, due quartine, due terzine, rime in ordine. Chi sa riconoscere queste forme legge la poesia come un architetto legge una pianta.",
+    "goals": [
+      "Distinguere rima baciata, alternata, incrociata e incatenata",
+      "Riconoscere la strofa dal numero di versi",
+      "Ricavare lo schema di una terzina e di un’ottava",
+      "Riconoscere la struttura del sonetto"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Gli schemi delle rime si scrivono con le lettere. <b>Baciata</b> AABB (due versi vicini). <b>Alternata</b> ABAB. <b>Incrociata</b> ABBA. <b>Incatenata</b> ABA BCB (la rima centrale della terzina torna nella successiva). Nella strofa di Carducci ci sono rime baciate (BB, EE) e una rima fra due versi lontani (C).",
+      "spiegazioni_alternative": [
+        "Stessa lettera = stesso suono finale. Lettere diverse = suoni diversi."
+      ],
+      "esempio_svolto": [
+        "Ricavare lo schema",
+        "colli (A), sale (B), maestrale (B), mar (C).",
+        "Poi borgo (D), tini (E), vini (E), rallegrar (C).",
+        "Schema: ABBC DEEC."
+      ],
+      "prova": {
+        "domanda": "Come si chiama lo schema AABB?",
+        "opzioni": [
+          "Rima alternata",
+          "Rima incrociata",
+          "Rima incatenata",
+          "Rima baciata"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Due versi vicini rimano tra loro."
+      },
+      "perche": "Uno schema è un riassunto sonoro. Basta guardarlo per sapere quanti suoni diversi ci sono e come si ripetono.",
+      "interattivo": true
+    },
+    {
+      "testo": "Le strofe prendono il nome dal numero di versi. <b>Distico</b> (2), <b>terzina</b> (3), <b>quartina</b> (4), <b>sestina</b> (6), <b>ottava</b> (8). La <b>terzina</b> è la strofa della Commedia, con rima <b>incatenata</b> ABA BCB CDC. L’<b>ottava</b> è la strofa dei poemi cavallereschi (Ariosto, Tasso).",
+      "spiegazioni_alternative": [
+        "Nome = numero: 2 distico, 3 terzina, 4 quartina, 6 sestina, 8 ottava."
+      ],
+      "esempio_svolto": [
+        "Contare i versi di una strofa",
+        "Una poesia con quattro versi è una quartina.",
+        "Il Furioso è scritto in ottave: ogni strofa ha otto endecasillabi."
+      ],
+      "prova": {
+        "domanda": "Quanti versi ha un’ottava?",
+        "opzioni": [
+          "6",
+          "8",
+          "10",
+          "4"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Ottava = otto versi."
+      },
+      "perche": "Nella terzina, ogni terzina «aggancia» la successiva con la rima centrale. È un meccanismo che dà alla Commedia un movimento continuo: si procede come per i gradini di una scala.",
+      "interattivo": true
+    },
+    {
+      "testo": "L’<b>ottava</b> ha lo schema <b>ABABABCC</b>: sei versi a rima alternata e poi due a rima baciata. È la strofa del <i>Furioso</i>. Ariosto la apre così: «Le donne, i cavalier, l’arme, gli amori…». L’ultima coppia chiude il pensiero con un effetto di «sigillo».",
+      "spiegazioni_alternative": [
+        "Ottava: ABAB ABCC. Sei versi che alternano e due che chiudono."
+      ],
+      "esempio_svolto": [
+        "Riconoscere l’ottava",
+        "Versi 1, 3, 5: amori, Mori, furori: rima A.",
+        "Versi 2, 4, 6: canto, tanto, vanto: rima B.",
+        "Versi 7-8: Troiano, romano: rima C."
+      ],
+      "prova": {
+        "domanda": "Quale schema ha l’ottava ariostesca?",
+        "opzioni": [
+          "ABBAABBA",
+          "ABABABCC",
+          "ABCABC",
+          "AABBCCDD"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Sei versi a rima alternata e due a rima baciata."
+      },
+      "perche": "Le rime in -ori e in -anto si alternano per sei versi. Poi arriva la coppia finale in -ano: il lettore sente che l’ottava è finita.",
+      "interattivo": true
+    },
+    {
+      "testo": "Il <b>sonetto</b> ha 14 endecasillabi: due <b>quartine</b> e due <b>terzine</b>. Le quartine rimano di solito ABBA ABBA. Le terzine CDE CDE oppure CDC DCD. Nasce nella Scuola siciliana e arriva a Petrarca con questa forma. Spesso le quartine presentano un’immagine o un problema, e le terzine concludono o cambiano punto di vista (la «volta»).",
+      "spiegazioni_alternative": [
+        "Quartine: situazione. Terzine: conclusione. ABBA ABBA CDE CDE."
+      ],
+      "esempio_svolto": [
+        "Dividere il sonetto",
+        "Versi 1-4 e 5-8: due quartine, rime ABBA ABBA.",
+        "Versi 9-11 e 12-14: due terzine, rime CDE CDE."
+      ],
+      "prova": {
+        "domanda": "Quanti versi hanno le terzine di un sonetto, in tutto?",
+        "opzioni": [
+          "8",
+          "4",
+          "14",
+          "6"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Due terzine da tre versi: 6. Le quartine sono 8, il totale è 14."
+      },
+      "perche": "Il sonetto è così: 8 versi per mostrare la situazione, 6 versi per rispondere. Petrarca descrive un uomo che fugge la gente per nascondere la sua pena d’amore, e nelle terzine conclude che l’Amore lo segue comunque.",
+      "interattivo": true
+    },
+    {
+      "testo": "Altre forme. La <b>canzone</b> è una lunga composizione di strofe uguali, tipica della poesia amorosa di Petrarca. La <b>ballata</b> era destinata al canto e alla danza. Il <b>madrigale</b> è breve, di pochi versi. Il <b>verso libero</b> non ha rime né metro fisso. Si può riconoscere la forma contando i versi, guardando la rima e chiedendosi: ha uno schema fisso o no?",
+      "spiegazioni_alternative": [
+        "Forma chiusa = schema fisso. Verso libero = niente schema."
+      ],
+      "esempio_svolto": [
+        "Riconoscere la forma",
+        "Una poesia di 14 endecasillabi in quartine e terzine: sonetto.",
+        "Un poema narrativo in strofe da otto versi: ottave."
+      ],
+      "prova": {
+        "domanda": "Quale forma ha 14 versi?",
+        "opzioni": [
+          "Il sonetto",
+          "La terzina",
+          "L’ottava",
+          "Il distico"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Il sonetto ha 14 versi."
+      },
+      "perche": "La forma non è solo una gabbia: dà un ritmo e suggerisce un tono. Il sonetto invita alla concentrazione, l’ottava alla narrazione.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Lo schema ABBA è una rima…",
+      "opzioni": [
+        "Baciata",
+        "Alternata",
+        "Incrociata",
+        "Incatenata"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Incrociata",
+      "spiegazione": "Il primo rima con l’ultimo e i due in mezzo tra loro."
+    },
+    {
+      "domanda": "Qual è lo schema delle prime due terzine della Commedia?",
+      "opzioni": [
+        "ABAB CDCD",
+        "AABB CCDD",
+        "ABA BCB",
+        "ABC ABC"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "ABA BCB",
+      "spiegazione": "La rima centrale della prima si ripresenta come rima esterna della seconda."
+    },
+    {
+      "domanda": "Quanti versi ha in tutto un sonetto?",
+      "opzioni": [
+        "14",
+        "12",
+        "16",
+        "8"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "14",
+      "spiegazione": "Quattro + quattro + tre + tre."
+    },
+    {
+      "domanda": "Come finisce una ottava?",
+      "opzioni": [
+        "Con una terzina",
+        "Con un verso tronco",
+        "Con un distico in prosa",
+        "Con due versi a rima baciata"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Con due versi a rima baciata",
+      "spiegazione": "CC chiude il pensiero."
+    },
+    {
+      "domanda": "Un componimento in strofe di quattro versi è fatto di…",
+      "opzioni": [
+        "Terzine",
+        "Quartine",
+        "Ottave",
+        "Distici"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Quartine",
+      "spiegazione": "Quattro versi: quartina."
+    },
+    {
+      "domanda": "«cantò / amò» che rima è?",
+      "opzioni": [
+        "Una rima fra due sdrucciole",
+        "Una rima fra due parole tronche",
+        "Un’assonanza",
+        "Un’allitterazione"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Una rima fra due parole tronche",
+      "spiegazione": "Le due parole sono tronche e rimano da -ò."
+    },
+    {
+      "domanda": "Quale forma è associata a Petrarca?",
+      "opzioni": [
+        "Ottava e verso libero",
+        "Haiku e distico",
+        "Terzina incatenata",
+        "Sonetto e canzone"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Sonetto e canzone",
+      "spiegazione": "Il Canzoniere raccoglie soprattutto sonetti e canzoni."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2it-13a",
+      "type": "completa",
+      "lez": "Z2it13",
+      "liv": "base",
+      "titolo": "Rime e strofe",
+      "q": "Completa.",
+      "righe": [
+        "Lo schema AABB è una rima {{t:baciata}}.",
+        "Lo schema ABAB è una rima {{t:alternata}}.",
+        "Una strofa di quattro versi si chiama {{t:quartina}}.",
+        "Il sonetto ha {{n:14}} versi."
+      ],
+      "mod": "z2itapo"
+    },
+    {
+      "id": "esz2it-13b",
+      "type": "ordina",
+      "lez": "Z2it13",
+      "liv": "medio",
+      "titolo": "Le parti del sonetto",
+      "q": "Ordina le parti del sonetto.",
+      "items": [
+        "Prima quartina",
+        "Seconda quartina",
+        "Prima terzina",
+        "Seconda terzina"
+      ],
+      "nota": "Otto versi per la situazione, sei per la risposta.",
+      "mod": "z2itapo"
+    },
+    {
+      "id": "esz2it-13c",
+      "type": "completa",
+      "lez": "Z2it13",
+      "liv": "verifica",
+      "titolo": "Schemi di rime",
+      "q": "Completa.",
+      "righe": [
+        "La terzina della Commedia ha rima {{t:incatenata}}.",
+        "L’ottava ha schema {{s:ABBAABBA|*ABABABCC|AABBCCDD}}.",
+        "Il sonetto di Petrarca «Solo et pensoso» ha schema {{s:*ABBA ABBA CDE CDE|ABAB ABAB CDC DCD|AABB CCDD EEFF GG}}.",
+        "Le terzine di un sonetto sono in tutto {{n:6}} versi."
+      ],
+      "mod": "z2itapo"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "y1l15",
+  "titolo": "Tradurre una frase: il metodo e l'aiuto lessicale",
+  "anno": 1,
+  "materia": "Latino",
+  "introduzione": {
+    "hook": "Una frase latina non si legge da sinistra a destra come una frase italiana: si smonta in pezzi e si rimonta. Il metodo è sempre lo stesso, e qui lo applichi con un aiuto lessicale che puoi ridurre un po' alla volta.",
+    "goals": [
+      "Applicare il metodo: verbo, soggetto, oggetto, complementi, concordanze",
+      "Usare l'enunciato e il dizionario per trovare la forma di base",
+      "Riconoscere le relative e i tempi del passato in una frase composta",
+      "Controllare la traduzione con una rilettura"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il metodo in sei passi. 1) <b>Segmenta</b>: dividi la frase in gruppi, usando le virgole, <i>et</i> e i verbi. 2) Trova i <b>verbi di modo finito</b>: ogni verbo ha un soggetto. 3) Per ogni verbo cerca il <b>soggetto</b> (nominativo) e l'<b>oggetto</b> (accusativo). 4) Assegna i <b>complementi</b> (preposizioni, ablativi, dativi, genitivi). 5) Controlla le <b>concordanze</b> (aggettivo-nome, relativo-antecedente, soggetto-verbo). 6) <b>Traduci</b> e rileggi: la frase ha senso in italiano? Il tempo è quello del verbo latino? Applichiamolo: <b>Romani, qui diu cum Etruscis pugnaverant, Veios ceperunt.</b> Verbi: <i>pugnaverant</i> (piuccheperfetto), <i>ceperunt</i> (perfetto di capio). Principale: <i>Romani ... Veios ceperunt</i>. Relativa: <i>qui ... pugnaverant</i>. Con il kit puoi scorrere i passi e attivare, un livello alla volta, l'aiuto lessicale.",
+      "approfondimento": "La distinzione tra principale e subordinata ti aiuta a ordinare i tempi: la principale (<i>ceperunt</i>, perfetto) è il «punto di riferimento»; la relativa (<i>pugnaverant</i>, piuccheperfetto) è anteriore. Nella traduzione l'italiano deve rispettare questa gerarchia: «avevano combattuto» è corretto, «combatterono» (perfetto) sarebbe un errore.",
+      "spiegazioni_alternative": [
+        "1 segmenta · 2 verbi · 3 soggetti e oggetti · 4 complementi · 5 concordanze · 6 traduci e rileggi.",
+        "Parti dal verbo, mai dalla prima parola."
+      ],
+      "esempio_svolto": [
+        "Scomporre Romani Veios ceperunt",
+        "Verbo: ceperunt, perfetto di capio, 3ª plurale.",
+        "Soggetto: Romani (nominativo plurale). Oggetto: Veios (accusativo plurale).",
+        "Traduzione: «I Romani conquistarono Veio.» Poi si aggiungono i complementi."
+      ],
+      "prova": {
+        "domanda": "Come si traduce «Romani, qui diu cum Etruscis pugnaverant, Veios ceperunt»?",
+        "opzioni": [
+          "Gli Etruschi, che avevano combattuto a lungo con i Romani, conquistarono Veio",
+          "I Romani, che combattevano a lungo con gli Etruschi, conquistarono Veio",
+          "I Romani, che avevano combattuto a lungo contro gli Etruschi, conquistarono Veio",
+          "I Romani, che avevano combattuto a lungo, conquistarono gli Etruschi di Veio"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "pugnaverant è piuccheperfetto (avevano combattuto), Romani è soggetto, cum Etruscis indica l'avversario, Veios è l'oggetto. Le altre cambiano tempo, ruoli o perdono un complemento."
+      },
+      "perche": "Un testo latino ha di solito più verbi di quanti ne vedi al primo sguardo. Partire dal verbo evita la traduzione parola per parola, che è la fonte della maggior parte degli errori: il verbo ti dice quante proposizioni ci sono e quali nomi sono soggetti.",
+      "interattivo": true
+    },
+    {
+      "testo": "Come usare il <b>dizionario</b> quando una parola non si trova. 1) Riconosci la <b>desinenza</b> e toglila. 2) Individua la <b>forma di base</b>: per un nome il nominativo e il genitivo, per un verbo l'enunciato. 3) Cerca il lemma e scegli il significato adatto al contesto. Esempio: <b>Hannibal Alpes superavit et in Italiam exercitum duxit.</b> <i>superavit</i>: desinenza -it, tema superav- → <i>supero, superare, superavi</i>; qui «superò». <i>duxit</i>: tema dux- → <i>duco, ducere, duxi</i>; «condusse». <i>Alpes</i>: nominativo o accusativo plurale (3ª declinazione); il verbo è singolare e <i>Hannibal</i> è già soggetto, quindi è accusativo plurale: oggetto. <i>in Italiam</i>: in + accusativo, moto a luogo. <i>exercitum</i>: accusativo singolare di exercitus (4ª), oggetto del secondo verbo. Traduzione: «Annibale superò le Alpi e condusse l'esercito in Italia.» Un errore frequente è tradurre <i>superavit</i> con «sorpassò»: il verbo ha un significato di «oltrepassare, vincere» che dipende dall'oggetto (<i>superare Alpes</i> = «valicare»).",
+      "approfondimento": "Il significato giusto non è sempre il primo che il dizionario propone. <i>Superare Alpes</i> è «valicare le Alpi», ma <i>superare hostes</i> è «vincere i nemici». Quando il dizionario offre più significati, scegli quello che si accorda con il tipo di oggetto: luogo, persona, cosa.",
+      "spiegazioni_alternative": [
+        "Dalla forma al lemma: togli la desinenza, trova il tema, cerca l'enunciato.",
+        "Se il dizionario dà più significati, scegli in base all'oggetto e al contesto."
+      ],
+      "esempio_svolto": [
+        "Trovare il lemma di duxit",
+        "Desinenza -it: perfetto, 3ª singolare. Tema: dux-.",
+        "dux- = duc- + s: il verbo è duco, ducere, duxi, ductum.",
+        "Significato: «condurre». Traduzione di duxit: «condusse»."
+      ],
+      "prova": {
+        "domanda": "Perché in «Hannibal Alpes superavit» la parola «Alpes» non è il soggetto?",
+        "opzioni": [
+          "È nominativo plurale: ma superavit richiede il genitivo",
+          "È ablativo plurale: manca la preposizione",
+          "È genitivo singolare: dipende da Hannibal",
+          "È accusativo plurale: il verbo è singolare e il soggetto è Hannibal"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Alpes (3ª declinazione, plurale) ha identici nominativo e accusativo. Poiché superavit è singolare e Hannibal è il nominativo singolare, Alpes è l'oggetto."
+      },
+      "perche": "Un dizionario non contiene forme flesse ma lemmi. La competenza che ti serve è quella di ridurre una forma al suo lemma. Più enunciati conosci, meno aiuto lessicale ti servirà.",
+      "interattivo": true
+    },
+    {
+      "testo": "Gli errori tipici da evitare. 1) Tradurre <b>nell'ordine delle parole</b>. 2) Ignorare il <b>tempo</b> del verbo: <i>pugnaverant</i> non è «combatterono». 3) Confondere i <b>casi</b> con la stessa forma (<i>Alpes</i>, <i>hostes</i>, <i>milites</i>). 4) Dimenticare che il <b>relativo</b> concorda in genere e numero con l'antecedente e prende il caso dalla sua funzione. 5) Tradurre <b>cum</b> sempre con «con»: con pugno vuol dire «contro». Prova con <b>Caesar, qui Gallos vicerat, ad urbem rediit.</b> Verbi: <i>vicerat</i> (piuccheperfetto di vinco), <i>rediit</i> (perfetto di redeo). Soggetto della principale: <i>Caesar</i>. Relativa: <i>qui Gallos vicerat</i>: <i>qui</i> è soggetto, <i>Gallos</i> oggetto. <i>ad urbem</i>: moto a luogo (con <i>urbs</i> senza altre indicazioni indica Roma). Traduzione: «Cesare, che aveva vinto i Galli, tornò a Roma.» Rileggi: l'ordine dei fatti è giusto (prima vinse, poi tornò)? Sì: il piuccheperfetto indica il fatto anteriore.",
+      "approfondimento": "La rilettura è parte del metodo, non un extra. Chiediti: la traduzione ha senso come testo italiano? I tempi dicono quale fatto è accaduto prima? Gli oggetti sono quelli giusti? Se la frase italiana suona strana, in genere c'è un errore di caso o di tempo.",
+      "spiegazioni_alternative": [
+        "Errori: ordine delle parole, tempo ignorato, casi uguali, relativo, cum = con.",
+        "Rileggi sempre: senso, tempi, soggetti e oggetti."
+      ],
+      "esempio_svolto": [
+        "Controllare Caesar, qui Gallos vicerat, ad urbem rediit",
+        "Tempi: vicerat (piuccheperfetto, prima), rediit (perfetto, dopo). Corretto: «aveva vinto» e «tornò».",
+        "Soggetti: qui = Caesar (stesso soggetto, relativo).",
+        "Traduzione finale: «Cesare, che aveva vinto i Galli, tornò a Roma.»"
+      ],
+      "prova": {
+        "domanda": "Qual è il primo passo del metodo di traduzione?",
+        "opzioni": [
+          "Trovare i verbi di modo finito e analizzarli",
+          "Tradurre la prima parola della frase",
+          "Cercare ogni parola nel dizionario",
+          "Tradurre nell'ordine delle parole latine"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "I verbi indicano quante proposizioni ci sono e quali nomi sono soggetti. Gli altri approcci portano a errori di funzione."
+      },
+      "perche": "Questi errori hanno una cosa in comune: partire dalla forma italiana che somiglia e non dalla funzione latina. Chiedersi «che funzione ha questa parola?» prima di tradurla è il rimedio.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Traduci «Hannibal Alpes superavit et in Italiam exercitum duxit».",
+      "opzioni": [
+        "Le Alpi superarono Annibale e condussero l'esercito in Italia",
+        "Annibale superò le Alpi e condusse l'esercito in Italia",
+        "Annibale supera le Alpi e conduce l'esercito in Italia",
+        "Annibale superò le Alpi e l'esercito condusse l'Italia"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Annibale superò le Alpi e condusse l'esercito in Italia",
+      "spiegazione": "Hannibal è soggetto di entrambi i verbi, Alpes ed exercitum sono oggetti, in Italiam è moto a luogo, i verbi sono perfetti."
+    },
+    {
+      "domanda": "Qual è il lemma di «ceperunt»? (cepi, captum)",
+      "opzioni": [
+        "cepio, cepis, cepi, ceptum, cepire",
+        "cedo, cedis, cessi, cessum, cedere",
+        "capio, capis, cepi, captum, capere",
+        "credo, credis, credidi, creditum, credere"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "capio, capis, cepi, captum, capere",
+      "spiegazione": "cep- è il tema del perfetto di capio (allungamento della vocale). Le altre sono verbi diversi o forme inventate."
+    },
+    {
+      "domanda": "In «Romani, qui diu cum Etruscis pugnaverant, Veios ceperunt», che caso è «qui» e perché?",
+      "opzioni": [
+        "Ablativo singolare: dipende da diu",
+        "Accusativo plurale maschile: oggetto di ceperunt",
+        "Nominativo singolare maschile: soggetto di ceperunt",
+        "Nominativo plurale maschile: soggetto della relativa"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Nominativo plurale maschile: soggetto della relativa",
+      "spiegazione": "qui concorda con Romani (m. pl.) ed è soggetto di pugnaverant: nominativo plurale."
+    },
+    {
+      "domanda": "Come si traduce «cum» in «cum Etruscis pugnaverant»?",
+      "opzioni": [
+        "contro: con pugno indica l'avversario",
+        "con, nel senso di insieme a un alleato",
+        "da, nel senso di provenienza dei nemici",
+        "per, nel senso di scopo della battaglia"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "contro: con pugno indica l'avversario",
+      "spiegazione": "pugnare cum aliquo significa combattere contro qualcuno. La compagnia richiederebbe un verbo come venio o maneo."
+    },
+    {
+      "domanda": "Quanti verbi di modo finito ci sono in «Romani, qui diu cum Etruscis pugnaverant, Veios ceperunt»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Cerca le parole con desinenza verbale: pugnaverant e ceperunt.",
+      "spiegazione": "Due: pugnaverant (nella relativa) e ceperunt (nella principale)."
+    },
+    {
+      "domanda": "Quante parole all'accusativo ci sono in «Caesar, qui Gallos vicerat, ad urbem rediit»?",
+      "risposta_numerica": 2,
+      "tolleranza": 0,
+      "suggerimento": "Gallos e urbem: Caesar e qui sono nominativi.",
+      "spiegazione": "Gallos (oggetto) e urbem (dopo ad): 2 accusativi."
+    },
+    {
+      "domanda": "Quale frase rispetta l'ordine dei fatti di «Caesar, qui Gallos vicerat, ad urbem rediit»?",
+      "opzioni": [
+        "Cesare tornò a Roma e poi vinse i Galli",
+        "Cesare, che aveva vinto i Galli, tornò a Roma",
+        "Cesare vinse i Galli mentre tornava a Roma",
+        "I Galli, che avevano vinto Cesare, tornarono a Roma"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "Cesare, che aveva vinto i Galli, tornò a Roma",
+      "spiegazione": "vicerat è piuccheperfetto: la vittoria precede il ritorno. Le altre invertono l'ordine o i ruoli."
+    }
+  ]
+}

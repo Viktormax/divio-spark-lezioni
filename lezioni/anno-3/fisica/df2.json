@@ -1,0 +1,140 @@
+{
+  "id": "df2",
+  "titolo": "Equazione di Bernoulli",
+  "anno": 3,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Un aereo sta in aria perché l'aria sopra l'ala corre più veloce di quella sotto. La spiegazione completa è complicata, ma il principio di base è semplice e si chiama Bernoulli.",
+    "goals": [
+      "Enunciare l'equazione di Bernoulli",
+      "Interpretarla come conservazione dell'energia",
+      "Spiegare l'effetto Venturi",
+      "Risolvere problemi con pressione, velocità e quota"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Per un fluido <b>ideale</b> (incomprimibile, senza viscosità) in moto stazionario, lungo un filetto fluido vale l'<b>equazione di Bernoulli</b>: <b>p + ½ρv² + ρgh = costante</b>. I tre termini sono: la <b>pressione</b> p, l'<b>energia cinetica per unità di volume</b> ½ρv² e l'<b>energia potenziale per unità di volume</b> ρgh. È la conservazione dell'energia scritta \"per metro cubo\" di fluido. Conseguenza: a pari quota, dove la velocità è maggiore la pressione è minore. Esempio: se v sale da 1 a 4 m/s in un tubo orizzontale, la pressione cala di ½·1000·(16 − 1) = <b>7500 Pa</b>.",
+      "spiegazioni_alternative": [
+        "Tre energie per metro cubo: pressione, cinetica, potenziale. La somma resta costante.",
+        "Tubo orizzontale: h è uguale, quindi p + ½ρv² = cost."
+      ],
+      "esempio_svolto": [
+        "Variazione di pressione",
+        "Acqua (ρ = 1000 kg/m³), tubo orizzontale, v₁ = 1 m/s, v₂ = 4 m/s: Δp = p₁ − p₂ = ½·1000·(4² − 1²) = <b>7500 Pa</b>."
+      ],
+      "prova": {
+        "domanda": "In un tubo orizzontale, dove la velocità è maggiore la pressione è…",
+        "opzioni": [
+          "minore",
+          "maggiore",
+          "uguale",
+          "nulla"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "p + ½ρv² = costante."
+      },
+      "perche": "Se un volume di fluido accelera, serve energia: la prende dalla pressione. Per questo velocità alta ↔ pressione bassa, e viceversa."
+    },
+    {
+      "testo": "<b>Effetto Venturi.</b> Un tubo con una strozzatura combina continuità e Bernoulli: nella parte stretta il fluido accelera (continuità) e quindi la pressione <b>cala</b> (Bernoulli). Misurando la differenza di pressione tra la parte larga e quella stretta (con due tubicini verticali) si ricava la velocità: v₁ = √(2Δp / (ρ((A₁/A₂)² − 1))). Il <b>tubo di Venturi</b> è usato per misurare la portata di acqua e gas. Lo stesso effetto spiega perché l'aria in moto veloce vicino a una finestra aperta può far sbattere la tenda verso l'esterno, e perché lo spruzzatore di un profumo aspira il liquido: l'aria veloce ha pressione più bassa.",
+      "spiegazioni_alternative": [
+        "Strozzatura: aumenta la velocità e scende la pressione.",
+        "Lo spruzzatore aspira il liquido perché sopra il tubicino la pressione è più bassa."
+      ],
+      "esempio_svolto": [
+        "Spruzzatore",
+        "L'aria soffiata in orizzontale sopra un tubicino verticale ha pressione più bassa dell'atmosfera: la differenza spinge il liquido verso l'alto, dentro il getto."
+      ],
+      "prova": {
+        "domanda": "Nella parte stretta di un tubo di Venturi la pressione è…",
+        "opzioni": [
+          "minore che nella parte larga",
+          "maggiore",
+          "uguale",
+          "dipende solo dalla quota"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Velocità maggiore → pressione minore."
+      },
+      "perche": "Misure di pressione e velocità sono due modi di descrivere la stessa cosa. Con un semplice manometro si misura una velocità.",
+      "interattivo": true
+    },
+    {
+      "testo": "Bernoulli con differenze di quota. Per due punti 1 e 2: p₁ + ½ρv₁² + ρgh₁ = p₂ + ½ρv₂² + ρgh₂. Con <b>fluido fermo</b> (v = 0) si ritrova la legge di Stevin: p₂ − p₁ = ρg(h₁ − h₂). Il caso più importante è il serbatoio con un foro: la superficie libera (pressione atmosferica, velocità trascurabile) e il getto (pressione atmosferica, velocità v) danno ½ρv² = ρgh, cioè <b>v = √(2gh)</b>, la <b>legge di Torricelli</b>: la velocità di uscita è quella di un corpo che cade da h. Per un'acqua a 5 m sopra il foro: v = √(2·9,8·5) ≈ <b>9,9 m/s</b>. Nel simulatore cambia altezza dell'acqua e del foro e osserva la gittata.",
+      "spiegazioni_alternative": [
+        "Torricelli: v = √(2gh). La massa e la densità non compaiono.",
+        "h è l'altezza della superficie libera sopra il foro."
+      ],
+      "esempio_svolto": [
+        "Getto da un serbatoio",
+        "Foro 80 cm sotto la superficie: v = √(2·9,8·0,8) = √15,68 ≈ <b>3,96 m/s</b>."
+      ],
+      "prova": {
+        "domanda": "Quanto vale la velocità di uscita da un foro posto 5 m sotto la superficie libera? (g = 9,8 m/s²)",
+        "opzioni": [
+          "circa 9,9 m/s",
+          "circa 49 m/s",
+          "circa 5 m/s",
+          "circa 4,9 m/s"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "√(2·9,8·5) = √98 ≈ 9,9."
+      },
+      "perche": "La legge di Torricelli dimostra che Bernoulli è energia: l'energia potenziale dell'acqua in alto si trasforma in energia cinetica del getto.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "L'equazione di Bernoulli esprime la conservazione…",
+      "opzioni": [
+        "dell'energia",
+        "della massa",
+        "della carica",
+        "del momento angolare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "dell'energia",
+      "spiegazione": "È l'energia per unità di volume."
+    },
+    {
+      "domanda": "Acqua (ρ = 1000 kg/m³) in tubo orizzontale: v passa da 1 a 3 m/s. Di quanto cala la pressione in Pa?",
+      "risposta_numerica": 4000,
+      "tolleranza": 1,
+      "suggerimento": "½ρ(v₂² − v₁²) = ½·1000·(9 − 1).",
+      "spiegazione": "500·8 = 4000 Pa."
+    },
+    {
+      "domanda": "Con v = 0 (fluido fermo) Bernoulli diventa…",
+      "opzioni": [
+        "la legge di Stevin",
+        "la legge di Archimede",
+        "la legge di Pascal",
+        "la legge di Torricelli"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la legge di Stevin",
+      "spiegazione": "p₂ − p₁ = ρg(h₁ − h₂)."
+    },
+    {
+      "domanda": "Velocità di uscita da un foro 2 m sotto la superficie (g = 9,8 m/s²), in m/s:",
+      "risposta_numerica": 6.26,
+      "tolleranza": 0.05,
+      "suggerimento": "√(2·9,8·2) = √39,2.",
+      "spiegazione": "√39,2 ≈ 6,26."
+    },
+    {
+      "domanda": "Il tubo di Venturi serve a misurare…",
+      "opzioni": [
+        "la portata di un fluido",
+        "la temperatura",
+        "la viscosità",
+        "la densità del liquido"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "la portata di un fluido",
+      "spiegazione": "Dalla differenza di pressione si ricava la velocità e quindi la portata."
+    }
+  ]
+}

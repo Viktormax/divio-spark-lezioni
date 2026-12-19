@@ -1,0 +1,295 @@
+{
+  "id": "ing3",
+  "titolo": "Past simple: verbi regolari e irregolari",
+  "anno": 1,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Yesterday I played, I went, I saw. Il passato dell'inglese è semplice: una sola forma per tutte le persone.",
+    "goals": [
+      "Formare il past simple regolare",
+      "Conoscere i verbi irregolari più comuni",
+      "Usare il past simple con le espressioni di tempo",
+      "Pronunciare -ed"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Regolari</b>: verbo + <b>-ed</b> (work → worked); -e finale: solo -d (live → lived); consonante + y: -ied (study → studied); verbi brevi: raddoppio (stop → stopped). <b>Pronuncia -ed</b>: /t/ dopo suoni sordi (worked), /d/ dopo sonori (played), /ɪd/ dopo t e d (wanted). La forma è uguale per tutte le persone: I worked, he worked, they worked. <b>Irregolari</b> comuni: be → was/were, have → had, go → went, do → did, make → made, see → saw, take → took, come → came, eat → ate, buy → bought, think → thought, write → wrote, know → knew, give → gave, get → got. <b>Espressioni di tempo</b>: yesterday, last week, in 2020, two days ago.",
+      "spiegazioni_alternative": [
+        "Una forma per tutte le persone.",
+        "Irregolari: da imparare con le tre colonne."
+      ],
+      "esempio_svolto": [
+        "Scrivi",
+        "study → studied, stop → stopped, buy → bought, go → went."
+      ],
+      "prova": {
+        "domanda": "Past simple di \"go\":",
+        "opzioni": [
+          "went",
+          "goed",
+          "gone",
+          "goes"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Irregolare."
+      },
+      "perche": "Le espressioni di tempo finito (yesterday, ago, last…) indicano che si usa il past simple, non il present perfect."
+    },
+    {
+      "testo": "<b>Negativa e domanda.</b> Ausiliare <b>did</b> per tutte le persone: negativa <b>didn't</b> + verbo base: I didn't go. Domanda: <b>Did</b> + soggetto + verbo base: Did you see the film? Short answers: Yes, I did. / No, I didn't. Con parola interrogativa: What did you do? Dopo <b>did</b> il verbo torna alla forma base (la marca del passato è su did): Did she <b>go</b>? non Did she went. <b>To be</b> non usa did: was/were; negativa wasn't/weren't; domanda Was he there?",
+      "spiegazioni_alternative": [
+        "Did + verbo base.",
+        "Was/were: senza did."
+      ],
+      "esempio_svolto": [
+        "Trasforma",
+        "She visited Rome → She didn't visit Rome. Did she visit Rome?"
+      ],
+      "prova": {
+        "domanda": "Quale è corretta?",
+        "opzioni": [
+          "Did he see the film?",
+          "Did he saw the film?",
+          "Does he saw the film?",
+          "Did he seen the film?"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Did + base."
+      },
+      "perche": "Come con do/does: un solo elemento porta il tempo. Se il passato è su did, il verbo resta base."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Yesterday I ___ football.",
+      "opzioni": [
+        "played",
+        "play",
+        "plays",
+        "playing"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "played",
+      "spiegazione": "Regolare."
+    },
+    {
+      "domanda": "She ___ to Milan last year.",
+      "opzioni": [
+        "went",
+        "goed",
+        "go",
+        "gone"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "went",
+      "spiegazione": "Irregolare."
+    },
+    {
+      "domanda": "We ___ see the match.",
+      "opzioni": [
+        "didn't",
+        "don't",
+        "wasn't",
+        "hadn't"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "didn't",
+      "spiegazione": "Passato negativo."
+    },
+    {
+      "domanda": "Past di \"stop\":",
+      "opzioni": [
+        "stopped",
+        "stoped",
+        "stopt",
+        "stopping"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "stopped",
+      "spiegazione": "Raddoppio."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esen1-ing3-a",
+      "type": "completa",
+      "lez": "ing3",
+      "liv": "medio",
+      "titolo": "Past simple",
+      "q": "Completa con il past simple.",
+      "righe": [
+        "Yesterday I {{t:went}} to the cinema.",
+        "She {{t:saw}} a film with her friends.",
+        "We {{t:didn’t|didn't|did not}} play football last Sunday.",
+        "They {{t:were}} at home on Friday evening.",
+        "He {{t:bought}} a new bag on Saturday."
+      ]
+    },
+    {
+      "id": "esen1-ing3-ap",
+      "type": "aperta",
+      "lez": "ing3",
+      "liv": "verifica",
+      "titolo": "Last weekend",
+      "q": "Write 40-70 words about last weekend (past simple). Say where you went, who you were with and what you did.",
+      "parole": [
+        40,
+        75
+      ],
+      "modello": "Last Saturday I went to the beach with my cousins. We played volleyball and we swam in the sea. In the afternoon we had a pizza and we talked for hours. On Sunday I stayed at home. I studied for a test and I watched a film with my parents. It was a nice weekend.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: what, where, who",
+          "peso": 3,
+          "auto": "concetti"
+        },
+        {
+          "k": "gra",
+          "nome": "Grammar: past simple (regular and irregular verbs)",
+          "peso": 3,
+          "liv": [
+            "Many mistakes",
+            "Some mistakes",
+            "Mostly correct"
+          ],
+          "desc": "Valuta tu: went, had, saw... e la forma -ed dei verbi regolari. Dopo did/didn’t il verbo torna alla base."
+        },
+        {
+          "k": "les",
+          "nome": "Vocabulary and time words",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Very few words",
+            "Some useful words",
+            "Varied words and time expressions (last Saturday, on Sunday, in the afternoon)"
+          ]
+        },
+        {
+          "k": "len",
+          "nome": "Length",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Spelling and punctuation",
+          "peso": 1,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "whe",
+          "nome": "Where you went",
+          "sin": [
+            "went to",
+            "beach",
+            "park",
+            "home",
+            "cinema",
+            "city",
+            "visited",
+            "stayed"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "who",
+          "nome": "Who you were with",
+          "sin": [
+            "with my",
+            "with a friend",
+            "with friends",
+            "with the family",
+            "cousins",
+            "parents",
+            "brother",
+            "sister",
+            "friends"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "act",
+          "nome": "What you did (past verbs)",
+          "sin": [
+            "played",
+            "watched",
+            "studied",
+            "swam",
+            "had",
+            "ate",
+            "talked",
+            "saw",
+            "visited",
+            "walked",
+            "listened",
+            "cooked"
+          ],
+          "peso": 3
+        },
+        {
+          "k": "t1",
+          "nome": "Time expressions",
+          "sin": [
+            "last Saturday",
+            "last Sunday",
+            "last weekend",
+            "on Saturday",
+            "on Sunday",
+            "in the afternoon",
+            "in the morning",
+            "yesterday"
+          ],
+          "les": true,
+          "peso": 1
+        },
+        {
+          "k": "op",
+          "nome": "An opinion or ending",
+          "sin": [
+            "was",
+            "were",
+            "nice",
+            "great",
+            "fun",
+            "boring",
+            "tired"
+          ],
+          "les": true,
+          "peso": 1
+        }
+      ],
+      "errori": [
+        {
+          "sin": [
+            "I go to the beach last",
+            "I go last",
+            "I goed",
+            "I seed",
+            "I eated",
+            "I haved"
+          ],
+          "msg": "Attento ai verbi: nel passato «go» diventa went, «see» diventa saw, «eat» diventa ate, «have» diventa had."
+        },
+        {
+          "sin": [
+            "did not went",
+            "didn’t went",
+            "didn't went",
+            "did you went"
+          ],
+          "msg": "Dopo did / didn’t il verbo torna alla forma base: I didn’t go."
+        }
+      ]
+    }
+  ]
+}

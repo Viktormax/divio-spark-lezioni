@@ -1,0 +1,135 @@
+{
+  "id": "ce2",
+  "titolo": "Campo elettrico",
+  "anno": 4,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Una carica \"sa\" della presenza di un'altra a distanza? Faraday risolse l'enigma: ogni carica modifica lo spazio attorno a sé, creando un campo.",
+    "goals": [
+      "Definire il campo elettrico",
+      "Calcolare E di una carica puntiforme",
+      "Disegnare le linee di campo",
+      "Calcolare il campo di un condensatore piano"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Il <b>campo elettrico</b> in un punto è la forza per unità di carica: <b>E = F/q</b> (carica di prova positiva), in <b>N/C</b> (= V/m). Una carica puntiforme Q crea <b>E = k·Q/r²</b>, radiale: uscente se Q&gt;0, entrante se Q&lt;0. Una carica q nel campo subisce <b>F = q·E</b>. Nella simulazione sposta q₁, q₂: vedi il campo sommarsi.",
+      "spiegazioni_alternative": [
+        "E è la \"forza che sentirebbe una carica unitaria positiva\" in quel punto.",
+        "Per carica negativa, F ha verso opposto a E."
+      ],
+      "esempio_svolto": [
+        "Q = 5 nC, r = 0,2 m",
+        "E = 9×10⁹·5×10⁻⁹/0,04 = <b>1125 N/C</b>",
+        "Su un elettrone: F = 1,6×10⁻¹⁹·1125 = 1,8×10⁻¹⁶ N."
+      ],
+      "prova": {
+        "domanda": "Il campo di una carica puntiforme diminuisce con…",
+        "opzioni": [
+          "1/r²",
+          "1/r",
+          "r",
+          "non cambia"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "E = kQ/r²."
+      },
+      "perche": "Il campo separa chi lo genera da chi lo subisce: E dipende solo dalle sorgenti. Poi la forza su qualunque carica è F = qE. È l'idea che porta alle onde elettromagnetiche.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Linee di campo</b>: la tangente in ogni punto dà la direzione di E; la densità delle linee indica l'intensità. Escono dalle cariche positive, entrano nelle negative, non si incrociano mai. <b>Campo uniforme</b>: linee parallele ed equidistanti, come tra due piani paralleli carichi con carica opposta: <b>E = σ/ε₀</b> (σ = Q/S densità superficiale). Una carica in campo uniforme subisce accelerazione costante a = qE/m: moto simile a un proiettile.",
+      "spiegazioni_alternative": [
+        "Linee fitte = campo forte. Linee distanti = campo debole.",
+        "Se le linee si incrociassero ci sarebbero due direzioni per E: impossibile."
+      ],
+      "esempio_svolto": [
+        "Elettrone in E = 2×10⁴ N/C",
+        "a = 1,6×10⁻¹⁹·2×10⁴/9,1×10⁻³¹ ≈ <b>3,5×10¹⁵ m/s²</b>",
+        "(la gravità è trascurabile)"
+      ],
+      "prova": {
+        "domanda": "In un campo uniforme una carica si muove con accelerazione…",
+        "opzioni": [
+          "costante",
+          "crescente",
+          "nulla",
+          "oscillante"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "a = qE/m."
+      },
+      "perche": "Il campo del piano infinito non dipende dalla distanza: man mano che ci si allontana si vede meno piano ma si ricevono contributi da più area, e i due effetti si compensano."
+    },
+    {
+      "testo": "<b>Moto in campo uniforme (deflessione)</b>: una carica che entra ⟂ ad E con velocità v₀ percorre una parabola: x = v₀t, y = ½·(qE/m)·t². È il principio dei vecchi tubi catodici (televisori e oscilloscopi): il fascio di elettroni viene deviato verticalmente dal campo. Combina cinematica (proiettili) e campo elettrico.",
+      "spiegazioni_alternative": [
+        "Orizzontale: velocità costante. Verticale: accelerazione costante dovuta al campo."
+      ],
+      "esempio_svolto": [
+        "Elettrone, v₀ = 10⁷ m/s, E = 10³ N/C, L = 5 cm",
+        "t = 0,05/10⁷ = 5×10⁻⁹ s; y = ½·1,76×10¹⁴·(5×10⁻⁹)² ≈ <b>2,2 mm</b>"
+      ],
+      "prova": {
+        "domanda": "La traiettoria in un campo uniforme ⟂ a v₀ è…",
+        "opzioni": [
+          "una parabola",
+          "una retta",
+          "una circonferenza",
+          "un'ellisse"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Come un proiettile."
+      },
+      "perche": "È un moto parabolico identico a quello nel campo gravitazionale, solo con a = qE/m al posto di g. Per questo si riusano le stesse equazioni."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Q = 2 µC, r = 0,3 m: E (kN/C)",
+      "risposta_numerica": 200,
+      "tolleranza": 2,
+      "suggerimento": "9e9·2e-6/0,09.",
+      "spiegazione": "2×10⁵ N/C = 200 kN/C."
+    },
+    {
+      "domanda": "E = 500 N/C, q = 4 µC: F (mN)",
+      "risposta_numerica": 2,
+      "tolleranza": 0.05,
+      "suggerimento": "qE.",
+      "spiegazione": "2 mN."
+    },
+    {
+      "domanda": "Raddoppiando r, E…",
+      "opzioni": [
+        "diventa un quarto",
+        "si dimezza, diventa 1/2",
+        "raddoppia, diventa 2E",
+        "resta invariato"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "diventa un quarto",
+      "spiegazione": "1/r²."
+    },
+    {
+      "domanda": "σ = 8,85×10⁻⁶ C/m²: E = σ/ε₀ (×10⁶ N/C)",
+      "risposta_numerica": 1,
+      "tolleranza": 0.02,
+      "suggerimento": "8,85e-6/8,85e-12.",
+      "spiegazione": "10⁶."
+    },
+    {
+      "domanda": "Una carica negativa in un campo E sente una forza…",
+      "opzioni": [
+        "opposta a E",
+        "concorde a E",
+        "nulla",
+        "perpendicolare"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "opposta a E",
+      "spiegazione": "F = qE."
+    }
+  ]
+}

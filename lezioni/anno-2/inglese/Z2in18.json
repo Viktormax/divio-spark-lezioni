@@ -1,0 +1,445 @@
+{
+  "id": "Z2in18",
+  "titolo": "All, both, each, every, none, either, neither",
+  "anno": 2,
+  "materia": "Inglese",
+  "introduzione": {
+    "hook": "Quattro amici, tre biglietti. «All of us want to go.» «Each of us can have one ticket, but none of us can have two.» Ci sono molte parole per dire «tutti», «ognuno», «nessuno». Quando si capisce se si parla di due persone o di più, e se serve «of», la scelta diventa semplice.",
+    "goals": [
+      "Distinguere all, most, some, none (tre o più)",
+      "Distinguere both, either, neither (solo due)",
+      "Distinguere each ed every",
+      "Usare of + pronome e accordare il verbo"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "Quando si parla di <b>tre o più</b> cose o persone: <b>all</b> (tutti), <b>most</b> (la maggior parte), <b>some</b> (alcuni), <b>none</b> (nessuno). <i>All the students passed. Most of them are happy. Some are tired. None failed.</i> Con un nome diretto non serve <i>of</i>: <i>all students</i>, <i>most people</i>. Con <i>the</i>, <i>them</i>, <i>my</i> si usa <b>of</b>: <i>all of the students, most of them, some of my friends</i>.",
+      "esempio_svolto": [
+        "Scegli",
+        "Situazione: 28 studenti su 30 hanno superato il test.",
+        "Quasi tutti: most.",
+        "Frase: Most of the students passed.",
+        "Se fossero tutti: All of the students passed."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Most the of them live near the school.",
+          "Most of them live near the school.",
+          "Most them live near the school.",
+          "Most of live near the school."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con un pronome si usa of: most of them."
+      },
+      "perche": "Una buona abitudine: pensa a una percentuale. None è 0%. Most è oltre il 50%. All è 100%.",
+      "interattivo": true
+    },
+    {
+      "testo": "Quando si parla di <b>due</b> cose o persone: <b>both</b> (tutti e due), <b>either</b> (uno dei due, a scelta), <b>neither</b> (nessuno dei due). <i>Both my parents work. You can take either bus. Neither of them speaks French.</i> Con <b>both</b> il verbo è plurale. Con <b>either</b> e <b>neither</b> il verbo è singolare nell'inglese più formale, anche se nel parlato si usa il plurale: <i>Neither of them is here.</i>",
+      "esempio_svolto": [
+        "Scegli",
+        "Situazione: hai due panini e non ti piace nessuno dei due.",
+        "Neither.",
+        "Frase: I like neither of them.",
+        "Oppure: I don't like either of them."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Both of my sisters play the guitar.",
+          "Both of my sisters plays the guitar.",
+          "Both my sisters is playing the guitar.",
+          "Both of sisters play the guitar."
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Both vuole il verbo plurale."
+      },
+      "perche": "Se parli di due cose, usa both/either/neither. Per più di due, all/any/none. Questo è un buon modo per fissare la differenza.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Each</b> ed <b>every</b> = «ogni, ciascuno», <b>sempre singolari</b>. <b>Every</b> guarda il gruppo intero: <i>Every student has a book</i> (tutti, senza eccezioni). <b>Each</b> guarda un elemento alla volta: <i>Each student has a different book.</i> <b>Each</b> si usa con due o più, anche con <i>of</i>: <i>Each of the boys has a ticket.</i> <b>Every</b> non si usa con <i>of</i> + nome: si dice <i>every one of them</i>. Il verbo dopo each ed every è singolare.",
+      "esempio_svolto": [
+        "Scegli",
+        "Frase: «Every student ___ a laptop.»",
+        "Every è singolare: has.",
+        "Frase: Every student has a laptop.",
+        "Con each: Each of the students has a different laptop."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Every student have a book.",
+          "Every of students has a book.",
+          "Every student has a book.",
+          "Every students has a book."
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Every + nome singolare + verbo singolare."
+      },
+      "perche": "Le due parole sono quasi interscambiabili. Se vuoi dire «tutti senza eccezione», every. Se vuoi parlare di come ciascuno ha qualcosa di proprio, each.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>None</b> e <b>neither</b> in una frase. <i>None of the books is/are interesting.</i> Nell'inglese formale si usa il singolare, nel parlato il plurale. Entrambe le forme si accettano. Altri verbi singolari: <i>everyone, everything, somebody</i>. Con <b>all</b>, il verbo segue il nome: <i>All the students are here. All the milk is gone.</i> Con <b>most</b> e <b>some</b> si segue il nome dopo of: <i>most of the water is, most of the books are.</i>",
+      "esempio_svolto": [
+        "Accorda il verbo",
+        "Frase: «All of the cake ___ gone.»",
+        "Cake è non numerabile (qui): singolare, is.",
+        "Frase: All of the cake is gone.",
+        "Con un plurale: All of the cakes are gone."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "Most of the students is here.",
+          "Most of students are here today the.",
+          "Most the students are here.",
+          "Most of the students are here."
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Il verbo segue il nome plurale dopo of."
+      },
+      "perche": "Con i quantificatori più grandi (all, most, some), il verbo guarda il nome: se è non numerabile (water), singolare; se è plurale (books), plurale.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Attenzione a</b>: 1) <b>All</b> e <b>every</b> non sono intercambiabili: <i>all day</i> (tutto il giorno) e <i>every day</i> (ogni giorno). 2) <b>Both of</b> + pronome: <i>both of us</i>. 3) <b>All</b> non è «tutti»: <i>all people</i> è raro; si dice <i>everyone</i> o <i>all the people</i>. 4) <b>Neither</b> è già negativo: <i>Neither of them doesn't</i> è sbagliato. Correggi con attenzione.",
+      "esempio_svolto": [
+        "Correggi la frase",
+        "Frase sbagliata: «Neither of them don't like fish.»",
+        "Neither è già negativo: niente don't.",
+        "Frase corretta: Neither of them likes fish.",
+        "Oppure: Neither of them like fish (parlato)."
+      ],
+      "prova": {
+        "domanda": "Quale frase è corretta?",
+        "opzioni": [
+          "I go to school all days.",
+          "I go to school every day.",
+          "I go to school all day every.",
+          "I go to school every days."
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Every day = ogni giorno; every vuole il singolare."
+      },
+      "perche": "Una domanda da farsi: parlo di due o di più? Parlo del gruppo o di uno per uno? Il verbo è singolare o plurale?"
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Completa: «___ of the students passed.» (tutti)",
+      "opzioni": [
+        "All",
+        "Every",
+        "Each",
+        "Neither"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "All",
+      "spiegazione": "All of + nome plurale; every non si usa con of + nome."
+    },
+    {
+      "domanda": "Quale frase dice che nessuno dei due genitori parla cinese?",
+      "opzioni": [
+        "Both of my parents speak Chinese.",
+        "All of my parents speak Chinese.",
+        "Neither of my parents speaks not Chinese.",
+        "Neither of my parents speaks Chinese."
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "Neither of my parents speaks Chinese.",
+      "spiegazione": "Neither: tra due, e già negativo. Both e all dicono il contrario; l'ultima ha una doppia negazione."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Every child like ice cream.",
+        "Every of the child likes ice cream.",
+        "Every child likes ice cream.",
+        "Every children like ice cream."
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "Every child likes ice cream.",
+      "spiegazione": "Every + singolare + verbo singolare."
+    },
+    {
+      "domanda": "Completa: «You can sit on ___ chair. They are both free.»",
+      "opzioni": [
+        "neither",
+        "both",
+        "every",
+        "either"
+      ],
+      "risposta_corretta": 3,
+      "risposta_corretta_testo": "either",
+      "spiegazione": "Either = l'una o l'altra."
+    },
+    {
+      "domanda": "Quale frase è corretta?",
+      "opzioni": [
+        "Both of them are tired.",
+        "Both of them is tired.",
+        "Both them are tired.",
+        "Both is them tired."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Both of them are tired.",
+      "spiegazione": "Both + verbo plurale."
+    },
+    {
+      "domanda": "Quale frase è sbagliata?",
+      "opzioni": [
+        "Neither of them doesn't know the answer.",
+        "Neither of them knows the answer.",
+        "None of them knows the answer.",
+        "Neither student knows the answer."
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "Neither of them doesn't know the answer.",
+      "spiegazione": "Neither è già negativo: doppia negazione."
+    },
+    {
+      "domanda": "Completa: «I have been here ___ day this week.» (ogni giorno)",
+      "opzioni": [
+        "each of",
+        "both",
+        "every",
+        "all"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "every",
+      "spiegazione": "Every day = ogni giorno."
+    }
+  ],
+  "esercizi": [
+    {
+      "id": "esz2in18-a",
+      "type": "completa",
+      "lez": "Z2in18",
+      "liv": "base",
+      "titolo": "All, both, none",
+      "q": "Completa con all, both, none, neither o every.",
+      "lingua": "en",
+      "righe": [
+        "{{t:All}} the students passed the test.",
+        "{{t:Both}} my parents work in a hospital.",
+        "{{t:Every}} student has a laptop.",
+        "{{t:Neither}} of the two books is interesting."
+      ],
+      "hint": [
+        "Due elementi: both/neither. Tre o più: all/none."
+      ],
+      "svolto": [
+        "All + plurale.",
+        "Both: tutti e due.",
+        "Every + singolare.",
+        "Neither: nessuno dei due."
+      ]
+    },
+    {
+      "id": "esz2in18-b",
+      "type": "problema",
+      "lez": "Z2in18",
+      "liv": "medio",
+      "titolo": "Il verbo giusto",
+      "q": "Scegli la forma corretta.",
+      "lingua": "en",
+      "min": 6,
+      "parti": [
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "Every child like ice cream.",
+            "Every of the child likes ice cream.",
+            "Every child likes ice cream.",
+            "Every children like ice cream."
+          ],
+          "a": 2,
+          "svolto": [
+            "Every + singolare + verbo singolare."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è corretta?",
+          "o": [
+            "Both of them are tired.",
+            "Both of them is tired.",
+            "Both them are tired.",
+            "Both is them tired."
+          ],
+          "a": 0,
+          "svolto": [
+            "Both + plurale."
+          ]
+        },
+        {
+          "kind": "scelta",
+          "q": "Quale frase è sbagliata?",
+          "o": [
+            "None of them knows the answer.",
+            "Neither student knows the answer.",
+            "Neither of them doesn't know it.",
+            "Neither of them knows the answer."
+          ],
+          "a": 2,
+          "svolto": [
+            "Neither è già negativo: doppia negazione."
+          ]
+        },
+        {
+          "kind": "testo",
+          "q": "Completa con una parola: «I go to school ___ day.» (ogni)",
+          "sol": [
+            "every"
+          ],
+          "svolto": [
+            "Every day = ogni giorno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esz2in18-c",
+      "type": "ordina",
+      "lez": "Z2in18",
+      "liv": "verifica",
+      "titolo": "Una frase sul gruppo",
+      "q": "Metti in ordine i pezzi della frase.",
+      "lingua": "en",
+      "items": [
+        "Most of",
+        "the students",
+        "in my class",
+        "are happy,",
+        "but none of them wants homework."
+      ],
+      "nota": "Most of the + plurale + verbo plurale."
+    },
+    {
+      "id": "esz2in18-ap",
+      "type": "aperta",
+      "lez": "Z2in18",
+      "liv": "medio",
+      "titolo": "La mia classe",
+      "q": "Write 40-80 words about your class or your family. Use at least four quantifiers from the lessons (for example all, most, some, none, both, every, a few, much, many, enough).",
+      "lingua": "en",
+      "parole": [
+        40,
+        80
+      ],
+      "traccia": [
+        "Almeno quattro quantificatori diversi.",
+        "Controlla il verbo dopo every, each, both, none.",
+        "Una frase con much o many e una con too o enough."
+      ],
+      "modello": "Most of the students in my class are friendly. Every morning we meet at the gate, and some of us walk together. Both my best friends are good at maths, but neither of them likes sport. We don't have many free hours, and there isn't enough time for all the clubs. A few of us play the guitar, but none of us is a real musician.",
+      "griglia": [
+        {
+          "k": "con",
+          "nome": "Content: a description of a group",
+          "peso": 3,
+          "auto": "concetti",
+          "desc": "Persone, abitudini, quantità."
+        },
+        {
+          "k": "gra",
+          "nome": "Grammar: quantifiers",
+          "peso": 3,
+          "liv": [
+            "Many mistakes",
+            "Some mistakes",
+            "Mostly correct"
+          ],
+          "desc": "Valuta tu: il verbo dopo every, each, both, none; much e many."
+        },
+        {
+          "k": "les",
+          "nome": "Vocabulary",
+          "peso": 2,
+          "auto": "lessico",
+          "liv": [
+            "Very few structures",
+            "Some structures",
+            "Many structures from the lesson"
+          ]
+        },
+        {
+          "k": "len",
+          "nome": "Length",
+          "peso": 1,
+          "auto": "lunghezza",
+          "liv": [
+            "Much too short",
+            "Almost right",
+            "Right length"
+          ]
+        },
+        {
+          "k": "for",
+          "nome": "Spelling and punctuation",
+          "peso": 1,
+          "auto": "forma"
+        }
+      ],
+      "concetti": [
+        {
+          "k": "mos",
+          "nome": "most / some / all",
+          "sin": [
+            "most of",
+            "most",
+            "some of",
+            "all of",
+            "all the",
+            "some",
+            "all"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "bot",
+          "nome": "both / neither / each / every",
+          "sin": [
+            "both",
+            "neither",
+            "every",
+            "each",
+            "either"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "qua",
+          "nome": "many / much / few / enough",
+          "sin": [
+            "many",
+            "much",
+            "a few",
+            "enough",
+            "too",
+            "few",
+            "little",
+            "a lot of"
+          ],
+          "peso": 2
+        },
+        {
+          "k": "non",
+          "nome": "none",
+          "sin": [
+            "none",
+            "nobody",
+            "no one"
+          ],
+          "peso": 1,
+          "les": true
+        }
+      ]
+    }
+  ]
+}

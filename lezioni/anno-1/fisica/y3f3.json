@@ -1,0 +1,204 @@
+{
+  "id": "y3f3",
+  "titolo": "Baricentro e stabilità dell'equilibrio",
+  "anno": 1,
+  "materia": "Fisica",
+  "introduzione": {
+    "hook": "Perché una cassa alta e stretta si ribalta e una larga e bassa no? Perché un funambolo regge una lunga asta? La risposta è il baricentro: il punto in cui si può pensare concentrato il peso. Qui impari a calcolarlo e a prevedere se un oggetto resta in equilibrio.",
+    "goals": [
+      "Definire il baricentro e calcolarlo per sistemi di masse puntiformi",
+      "Usare l'equilibrio dei momenti per risolvere problemi con leve e travi",
+      "Distinguere equilibrio stabile, instabile, indifferente",
+      "Prevedere il ribaltamento con la condizione \"la verticale per G cade nella base\""
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Baricentro di due masse</b>. Il baricentro G è il punto di applicazione della forza peso totale. Per due masse m₁ e m₂ a distanza d, preso l'origine in m₁: <b>x_G = (m₂·d)/(m₁ + m₂)</b>. G sta sul segmento che le unisce, più vicino alla massa maggiore. Con 2 kg e 6 kg distanti 4 m: x_G = 6·4/8 = <b>3 m</b> dalla massa da 2 kg (1 m da quella da 6 kg). Usa la simulazione.",
+      "esempio_svolto": [
+        "Due masse da 2 kg e 6 kg poste a 4 m. Posizione del baricentro e verifica con i momenti.",
+        "x_G = 6·4/(2 + 6) = <b>3 m</b> dalla massa da 2 kg.",
+        "Verifica: momenti rispetto a G: 2 · 3 = 6 kg·m e 6 · 1 = 6 kg·m: sono uguali, la trave è in equilibrio sostenuta in G."
+      ],
+      "prova": {
+        "domanda": "Due masse uguali a 10 m di distanza hanno il baricentro…",
+        "opzioni": [
+          "sulla prima massa",
+          "a 5 m da ciascuna",
+          "a 2 m dalla prima",
+          "fuori dal segmento"
+        ],
+        "risposta_corretta": 1,
+        "spiegazione": "Con m₁ = m₂, x_G = d/2."
+      },
+      "perche": "Il baricentro è una media pesata delle posizioni: le masse grandi contano di più. Se le masse sono uguali, G è al centro; se una massa è molto maggiore, G coincide quasi con essa.",
+      "interattivo": true
+    },
+    {
+      "testo": "<b>Più masse, in due dimensioni</b>. In generale <b>x_G = Σ mᵢxᵢ/Σ mᵢ</b> e <b>y_G = Σ mᵢyᵢ/Σ mᵢ</b>. Esempio: 1 kg in (0, 0), 2 kg in (4, 0), 3 kg in (0, 6): massa totale 6 kg; x_G = (0 + 8 + 0)/6 = 4/3 ≈ <b>1,33 m</b>; y_G = (0 + 0 + 18)/6 = <b>3 m</b>. Per oggetti omogenei con un centro di simmetria G coincide con il centro; per figure composte si usa lo stesso metodo con le masse (o le aree) dei pezzi concentrate nei rispettivi centri. Esempio: asta omogenea di 1 m e 2 kg con una massa da 1 kg all'estremità: x_G = (2·0,5 + 1·1)/3 = <b>0,67 m</b> dall'altro estremo.",
+      "esempio_svolto": [
+        "Asta omogenea 1,0 m e 2,0 kg con una massa di 1,0 kg a un estremo. Baricentro dall'estremo libero.",
+        "Il centro dell'asta è a 0,5 m: contributo 2,0 · 0,5 = 1,0 kg·m.",
+        "Massa all'estremo: 1,0 · 1,0 = 1,0 kg·m.",
+        "x_G = 2,0/3,0 = <b>0,67 m</b>."
+      ],
+      "prova": {
+        "domanda": "Tre masse uguali ai vertici di un triangolo equilatero: il baricentro è…",
+        "opzioni": [
+          "in un vertice",
+          "a metà di un lato",
+          "fuori dal triangolo",
+          "nel centro del triangolo"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "Le masse sono uguali: media semplice delle posizioni, il centro."
+      },
+      "perche": "Il baricentro può stare fuori dal corpo (anello, ferro di cavallo): non serve materiale in quel punto. Per un corpo omogeneo con asse di simmetria G è sull'asse."
+    },
+    {
+      "testo": "<b>Equilibrio dei momenti: altalena e leva</b>. Un corpo rigido con perno è in equilibrio se la somma dei momenti rispetto al perno è zero: <b>F₁·b₁ = F₂·b₂</b>. Esempio: su un'altalena un bambino di 40 kg si siede a 2,0 m dal perno; dove deve sedersi uno di 25 kg per l'equilibrio? 40·2,0 = 25·x → x = <b>3,2 m</b>. Il peso va moltiplicato per il braccio (distanza perpendicolare dal perno): g si semplifica perché compare dalle due parti.",
+      "esempio_svolto": [
+        "Altalena lunga 8,0 m con perno al centro. Bambino da 40 kg a 2,0 m dal perno; dove va un bambino di 25 kg?",
+        "Momenti: 40 · 2,0 = 25 · x.",
+        "x = 80/25 = <b>3,2 m</b> (il braccio massimo è 4,0 m: c'è posto).",
+        "Se i due bambini si sedessero alla stessa distanza dal perno l'altalena scenderebbe dalla parte del più pesante: per questo il più leggero va più lontano."
+      ],
+      "prova": {
+        "domanda": "Una leva ha perno a 0,5 m da un peso di 80 N. Quale forza a 2,0 m dal perno la equilibra?",
+        "opzioni": [
+          "20 N",
+          "5 N",
+          "40 N",
+          "160 N"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "80 · 0,5 = F · 2,0 → F = 20 N."
+      },
+      "perche": "La stessa condizione dice dove stanno le forze di reazione: il perno regge la somma dei pesi (65 kg, cioè circa 637 N). Un'asta con carico agli estremi è equilibrata se il perno è nel baricentro."
+    },
+    {
+      "testo": "<b>Tipi di equilibrio</b>. Un corpo appoggiato o sospeso è in <b>equilibrio stabile</b> se, spostato di poco, ritorna nella posizione iniziale (G sale quando lo si sposta); <b>instabile</b> se se ne allontana (G scende); <b>indifferente</b> se resta nella nuova posizione (G alla stessa quota: una palla su un piano). Per un corpo sospeso, l'equilibrio stabile si ha con G <b>sotto</b> il punto di sospensione; instabile con G sopra.",
+      "esempio_svolto": [
+        "Una matita in piedi sulla punta, una matita sdraiata, una sfera su un tavolo. Classifica.",
+        "In piedi sulla punta: <b>instabile</b> (G scende a ogni piccolo spostamento).",
+        "Sdraiata sul fianco: <b>stabile</b> (per ruotarla G deve salire un poco).",
+        "Sfera su un piano orizzontale: <b>indifferente</b> (G alla stessa quota)."
+      ],
+      "prova": {
+        "domanda": "Un cono appoggiato sul fianco sul tavolo, che rotola, è in equilibrio…",
+        "opzioni": [
+          "stabile",
+          "instabile",
+          "non è in equilibrio",
+          "indifferente"
+        ],
+        "risposta_corretta": 3,
+        "spiegazione": "G resta alla stessa quota rotolando: indifferente."
+      },
+      "perche": "Il criterio energetico è semplice: l'equilibrio è stabile dove l'energia potenziale del peso (m·g·quota di G) è minima, instabile dove è massima, indifferente dove è costante."
+    },
+    {
+      "testo": "<b>Corpo appoggiato: quando si ribalta</b>. Un corpo su un piano è in equilibrio se la <b>retta verticale per G cade dentro la base di appoggio</b>. Inclinando il piano di un angolo θ, la cassa di larghezza w e altezza h (G al centro) si ribalta quando tan θ > w/h. Con w = 0,60 m e h = 1,80 m: θ = arctan(1/3) = <b>18,4°</b>. Una cassa più larga o più bassa è più stabile; ecco perché i camion si caricano con il carico pesante in basso. Prova nella simulazione: aumenta θ fino a oltre 18,4°.",
+      "approfondimento": "Il ribaltamento è un fatto geometrico, non dipende dalla massa: una cassa leggera e una pesante con le stesse dimensioni si ribaltano allo stesso angolo (con attrito sufficiente a non farla scivolare prima).",
+      "esempio_svolto": [
+        "Cassa omogenea larga 0,60 m e alta 1,80 m su un piano inclinato (attrito sufficiente). Angolo critico.",
+        "G al centro: a metà larghezza e a metà altezza.",
+        "Si ribalta quando la verticale per G passa per lo spigolo: tan θ = (w/2)/(h/2) = w/h = 1/3.",
+        "θ = arctan(1/3) = <b>18,4°</b>."
+      ],
+      "prova": {
+        "domanda": "Quale cassa è più difficile da ribaltare?",
+        "opzioni": [
+          "larga 0,5 m e alta 1,0 m",
+          "larga 0,3 m e alta 1,5 m",
+          "larga 1,0 m e alta 0,50 m",
+          "larga 0,2 m e alta 1,0 m"
+        ],
+        "risposta_corretta": 2,
+        "spiegazione": "Più è larga e bassa, più alto è l'angolo critico (arctan(w/h))."
+      },
+      "perche": "Un corpo più largo ha una base che comprende più posizioni di G: serve una spinta maggiore per portare la verticale fuori dalla base. Abbassare G (carico in basso) fa lo stesso.",
+      "interattivo": true
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Masse da 2 kg e 6 kg poste a 4 m: distanza del baricentro dalla massa da 2 kg (m):",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "x_G = m₂·d/(m₁ + m₂).",
+      "spiegazione": "6·4/8 = 3."
+    },
+    {
+      "domanda": "Masse: 1 kg in (0,0), 2 kg in (4,0), 3 kg in (0,6) (m). Coordinata x del baricentro (m):",
+      "risposta_numerica": 1.33,
+      "tolleranza": 0.02,
+      "suggerimento": "Σ m·x / Σ m.",
+      "spiegazione": "8/6 = 1,333."
+    },
+    {
+      "domanda": "Stesse masse: coordinata y del baricentro (m):",
+      "risposta_numerica": 3,
+      "tolleranza": 0.01,
+      "suggerimento": "Σ m·y / Σ m.",
+      "spiegazione": "18/6 = 3."
+    },
+    {
+      "domanda": "Altalena: 40 kg a 2,0 m dal perno; a che distanza (m) deve sedersi un bambino di 25 kg per l'equilibrio?",
+      "risposta_numerica": 3.2,
+      "tolleranza": 0.01,
+      "suggerimento": "m₁·b₁ = m₂·b₂.",
+      "spiegazione": "40 · 2,0 = 25 · x → x = 3,2."
+    },
+    {
+      "domanda": "Cassa larga 0,60 m, alta 1,80 m: angolo critico di ribaltamento in gradi.",
+      "risposta_numerica": 18.4,
+      "tolleranza": 0.2,
+      "suggerimento": "tan θ = larghezza/altezza.",
+      "spiegazione": "arctan(0,6/1,8) = 18,43°."
+    },
+    {
+      "domanda": "Asta omogenea di 1,0 m e 2,0 kg con una massa di 1,0 kg a un estremo: baricentro dall'estremo libero (m, due decimali):",
+      "risposta_numerica": 0.67,
+      "tolleranza": 0.01,
+      "suggerimento": "Somma i momenti rispetto all'estremo libero.",
+      "spiegazione": "(2·0,5 + 1·1)/3 = 0,667."
+    },
+    {
+      "domanda": "Un corpo omogeneo con centro di simmetria ha il baricentro…",
+      "opzioni": [
+        "sempre nel punto più basso",
+        "nel centro di simmetria",
+        "sempre sulla superficie",
+        "dipende solo dalla massa"
+      ],
+      "risposta_corretta": 1,
+      "risposta_corretta_testo": "nel centro di simmetria",
+      "spiegazione": "Per simmetria il momento si annulla attorno al centro."
+    },
+    {
+      "domanda": "Un pendolo fermo con G sotto il punto di sospensione è in equilibrio…",
+      "opzioni": [
+        "instabile",
+        "indifferente",
+        "stabile",
+        "non è in equilibrio"
+      ],
+      "risposta_corretta": 2,
+      "risposta_corretta_testo": "stabile",
+      "spiegazione": "Se lo si sposta, G sale e il peso lo riporta indietro."
+    },
+    {
+      "domanda": "Aumentando la larghezza della base di una cassa, mantenendo l'altezza, l'angolo critico di ribaltamento…",
+      "opzioni": [
+        "aumenta",
+        "diminuisce",
+        "resta uguale",
+        "dipende dalla massa"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "aumenta",
+      "spiegazione": "tan θ = w/h cresce con w."
+    }
+  ]
+}

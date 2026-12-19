@@ -1,0 +1,120 @@
+{
+  "id": "ch12",
+  "titolo": "Misura, errore e cifre significative",
+  "anno": 1,
+  "materia": "Chimica",
+  "introduzione": {
+    "hook": "Nessuno strumento misura con precisione infinita. Dire \"12,3 g\" e \"12,30 g\" non è la stessa cosa: la seconda promette una precisione maggiore.",
+    "goals": [
+      "Conoscere portata e sensibilità",
+      "Distinguere precisione e accuratezza",
+      "Contare le cifre significative"
+    ]
+  },
+  "schede": [
+    {
+      "testo": "<b>Portata</b>: il valore massimo misurabile dallo strumento. <b>Sensibilità</b>: la più piccola variazione che lo strumento riesce a rilevare (la divisione più piccola della scala). Un cilindro graduato da 100 mL con divisioni da 1 mL ha sensibilità 1 mL e portata 100 mL: non si può dichiarare \"23,47 mL\".",
+      "spiegazioni_alternative": [
+        "Un righello con i millimetri ti permette di dire \"12,3 cm\" ma non \"12,34 cm\": quell'ultima cifra non esiste per lo strumento."
+      ],
+      "prova": {
+        "domanda": "La sensibilità di uno strumento è…",
+        "opzioni": [
+          "la più piccola variazione misurabile",
+          "il valore massimo misurabile",
+          "il prezzo",
+          "l'errore casuale"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Dipende dalla divisione minima."
+      },
+      "perche": "Il risultato di una misura è un intervallo: il valore e un'incertezza."
+    },
+    {
+      "testo": "<b>Precisione</b>: le misure ripetute danno risultati vicini tra loro. <b>Accuratezza</b>: la misura è vicina al valore vero. Si può essere precisi ma non accurati (bilancia starata). <b>Errore casuale</b>: piccole variazioni imprevedibili; si riduce ripetendo la misura e facendo la <b>media</b>. <b>Errore sistematico</b>: sposta sempre nello stesso verso (strumento non tarato).",
+      "spiegazioni_alternative": [
+        "Bersaglio: tiri tutti vicini tra loro = preciso. Tiri al centro = accurato. Tiri vicini ma lontani dal centro = preciso, non accurato."
+      ],
+      "prova": {
+        "domanda": "Misure vicine tra loro ma tutte lontane dal valore vero indicano…",
+        "opzioni": [
+          "precisione senza accuratezza",
+          "accuratezza senza precisione",
+          "errore casuale grande",
+          "strumento perfetto"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Probabile errore sistematico."
+      },
+      "perche": "Ripetere la misura non elimina un errore sistematico: serve tarare lo strumento."
+    },
+    {
+      "testo": "<b>Cifre significative</b>: le cifre certe più la prima incerta. Regole: gli zeri <b>iniziali</b> non contano (0,0045 ha 2 cifre significative); gli zeri <b>in mezzo</b> contano (3005 ha 4); gli zeri <b>finali dopo la virgola</b> contano (2,50 ha 3). Nel <b>prodotto e quotiente</b> il risultato ha tante cifre significative quante il dato che ne ha meno; nelle <b>somme</b> ha tante cifre decimali quante il dato che ne ha meno.",
+      "spiegazioni_alternative": [
+        "Conta le cifre dal primo numero diverso da zero in poi. 0,0230 → 2, 3, 0 → tre cifre significative."
+      ],
+      "esempio_svolto": [
+        "Moltiplica 2,5 cm × 3,24 cm",
+        "2,5 ha 2 cifre significative, 3,24 ne ha 3.",
+        "Prodotto = 8,1 (calcolatrice) → arrotondo a <b>2 cifre: 8,1 cm²</b>"
+      ],
+      "prova": {
+        "domanda": "Quante cifre significative ha 0,0230?",
+        "opzioni": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "risposta_corretta": 0,
+        "spiegazione": "Contano 2, 3 e lo zero finale."
+      },
+      "perche": "Un risultato con troppe cifre mente: promette una precisione che i dati non hanno."
+    }
+  ],
+  "quiz": [
+    {
+      "domanda": "Una bilancia segna sempre 0,5 g in più del vero. L'errore è…",
+      "opzioni": [
+        "sistematico",
+        "casuale",
+        "di sensibilità",
+        "di portata"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "sistematico",
+      "spiegazione": "Sposta sempre nello stesso verso."
+    },
+    {
+      "domanda": "Cifre significative di 3005:",
+      "risposta_numerica": 4,
+      "tolleranza": 0.1,
+      "suggerimento": "Gli zeri in mezzo contano.",
+      "spiegazione": "3, 0, 0, 5."
+    },
+    {
+      "domanda": "Per ridurre l'errore casuale conviene…",
+      "opzioni": [
+        "ripetere la misura e fare la media",
+        "usare un solo tentativo",
+        "cambiare unità",
+        "arrotondare molto"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "ripetere la misura e fare la media",
+      "spiegazione": "La media attenua le variazioni."
+    },
+    {
+      "domanda": "2,50 ha…",
+      "opzioni": [
+        "tre cifre significative",
+        "due cifre significative",
+        "una cifra significativa",
+        "quattro cifre significative"
+      ],
+      "risposta_corretta": 0,
+      "risposta_corretta_testo": "tre cifre significative",
+      "spiegazione": "Lo zero finale dopo la virgola conta."
+    }
+  ]
+}
