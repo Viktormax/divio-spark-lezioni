@@ -8,7 +8,7 @@ Spark insegna anche un metodo: sessioni brevi, un passo alla volta, errori spieg
 
 Prima pubblicazione di tutte le lezioni. Sono bozze: la revisione è in corso e chiunque può segnalare errori aprendo una issue.
 
-L'elenco completo è in [`lezioni/INDICE.md`](lezioni/INDICE.md).
+Le lezioni seguono l'ordine del menu dell'app (campi `modulo` e `ordine` nei file). L'elenco completo è in [`lezioni/INDICE.md`](lezioni/INDICE.md).
 
 ## Cosa trovi
 

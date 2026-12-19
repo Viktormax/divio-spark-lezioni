@@ -3,6 +3,8 @@
   "titolo": "Python: variabili, tipi ed espressioni",
   "anno": 1,
   "materia": "Matematica",
+  "modulo": "Programmare in Python",
+  "ordine": 46,
   "introduzione": {
     "hook": "Un programma è un algoritmo scritto in modo che un computer possa eseguirlo. Python è un linguaggio leggibile, usato nella scuola e nella ricerca. Qui il programma lo fai girare passo per passo e guardi come cambiano le variabili: capire che cosa succede riga per riga è la vera abilità.",
     "goals": [
@@ -20,7 +22,7 @@
       ],
       "esempio_svolto": [
         "Che cosa stampa il programma del simulatore?",
-        "Riga 2: scrive il testo Ciao, Scuola Mirai.",
+        "Riga 2: scrive il testo Ciao, Spark.",
         "Riga 3: crea la variabile nome con il testo \"Ada\". Riga 4: print scrive i due elementi separati da uno spazio: Ciao, Ada.",
         "Riga 5: 3 + 4 * 2 si calcola con la priorità solita: prima 4 · 2 = 8, poi 3 + 8 = <b>11</b>."
       ],
